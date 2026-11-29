@@ -1580,6 +1580,7 @@
      "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/"
     }
    ],
+   "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Ohne Natura-Beef-Aufschrift ist das Programm nicht belegt, gezeigt ist das Schweizer Gesetz als Mindestwert. STS bewertete Naturafarm-Rind 2023 mit 8 Punkten, damals gleich wie Natura-Beef. Packung prüfen."
   },
   {
@@ -1987,6 +1988,7 @@
      "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
     }
    ],
+   "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop verlangt für Import-Eigenmarken BTS. Das ist nicht bewertet; angezeigt ist das EU-Gesetz als Mindeststandard."
   },
   {
@@ -2003,6 +2005,7 @@
      "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
     }
    ],
+   "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop verlangt für Import-Eigenmarken BTS. Das ist nicht bewertet; angezeigt ist das EU-Gesetz als Mindeststandard. Marke auf der Packung nicht bestätigt."
   },
   {
@@ -2104,6 +2107,7 @@
      "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
     }
    ],
+   "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop-Freilandeier sind nicht bewertet. Falls Suisse Garantie Freiland auf der Packung: Ausreichend."
   },
   {
@@ -2120,6 +2124,7 @@
      "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
     }
    ],
+   "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop-Bodenhaltung ist nicht bewertet. Falls Suisse Garantie auf der Packung: Ausreichend."
   },
   {
@@ -2233,6 +2238,7 @@
      "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
     }
    ],
+   "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop-Milchprogramm ist nicht bewertet. Ob es noch gilt, ist unklar."
   },
   {
@@ -2249,6 +2255,7 @@
      "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
     }
    ],
+   "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Pro Montagna ist ein Herkunftszeichen und nicht bewertet. Angezeigt ist das Schweizer Gesetz."
   },
   {
@@ -2281,6 +2288,7 @@
      "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
     }
    ],
+   "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Heumilch ist nicht bewertet. Kein aktuelles Trinkmilchprodukt gefunden."
   },
   {
@@ -2433,6 +2441,7 @@
      "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
     }
    ],
+   "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Laut Aldi von IP-Suisse-Höfen, Wiesenmilch aber nicht angegeben. Falls IP-Suisse Wiesenmilch: Gut."
   },
   {
@@ -2592,6 +2601,7 @@
      "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
     }
    ],
+   "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Ohne Tierwohl-Label, Mindeststandard EU-Gesetz. Lidl garantiert für Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C."
   },
   {
@@ -2986,6 +2996,96 @@
    "citations": [
     {
      "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Naturaplan Bio",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Coop Naturaplan Bio trägt bei Schweizer Produkten die Knospe.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Naturaplan Bio",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Coop Naturaplan Bio trägt bei Schweizer Produkten die Knospe.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Naturaplan Bio",
+   "tier": "GUT",
+   "metrics": {
+    "points": 17
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Coop Naturaplan Bio trägt bei Schweizer Produkten die Knospe.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "Naturaplan Bio",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Coop Naturaplan Bio trägt bei Schweizer Produkten die Knospe.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Naturaplan Bio",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 6
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Coop Naturaplan Bio trägt bei Schweizer Produkten die Knospe.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "Naturaplan Bio",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Coop Naturaplan Bio trägt bei Schweizer Produkten die Knospe.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
      "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
     }
    ]

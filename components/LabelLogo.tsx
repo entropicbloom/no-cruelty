@@ -27,12 +27,12 @@ const RULES: [RegExp, string, string][] = [
  * The logo of a label named in the product name, i.e. one the pack carries. The rating basis
  * (ratedAs) is not used: a mapped or derived rating does not mean the pack shows that label.
  */
-export function labelLogoFor(it: ShopItem): { src: string; alt: string } | null {
+export function labelLogoFor(it: Pick<ShopItem, "label">): { src: string; alt: string } | null {
   const hit = RULES.find(([re]) => re.test(it.label));
   return hit ? { src: `/labels/${hit[1]}`, alt: hit[2] } : null;
 }
 
-export function LabelLogo({ item, size = 40 }: { item: ShopItem; size?: number }) {
+export function LabelLogo({ item, size = 40 }: { item: Pick<ShopItem, "label">; size?: number }) {
   const logo = labelLogoFor(item);
   if (!logo) return null;
   return (

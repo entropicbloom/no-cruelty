@@ -38,6 +38,8 @@ export interface Entry {
   metrics: Record<string, number>;
   notes?: string;
   caveat?: string;
+  /** the label itself is unrated; the value is what the origin guarantees at minimum */
+  floor?: boolean;
   citations?: Citation[];
   investigatedAt?: string;
 }

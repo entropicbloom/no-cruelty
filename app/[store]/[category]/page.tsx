@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { CategoryGlyph } from "../../../components/Animals";
 import BackLink from "../../../components/BackLink";
 import { LabelLogo } from "../../../components/LabelLogo";
+import { ScoreBox } from "../../../components/ScoreBox";
 import { Rail, Scale } from "../../../components/Rail";
 import {
   CATEGORIES,
@@ -203,35 +204,6 @@ function verdict(it: ShopItem): { text: string; color?: string } | null {
   return null;
 }
 
-function ScoreBox({ it, big }: { it: ShopItem; big?: boolean }) {
-  const size = big ? "h-[68px] w-[68px]" : "h-14 w-14";
-  const floor = it.kind === "floor";
-  if (it.kind === "none" || (it.points == null && it.aliScore == null)) {
-    return (
-      <span className={`${size} flex shrink-0 items-center justify-center rounded-xl border-2 border-dashed border-ink/20 text-[20px] text-ink/35`}>
-        ?
-      </span>
-    );
-  }
-  // dark grade shades so white text keeps WCAG AA contrast
-  const graded = it.grade ? GRADE_TEXT[it.grade] : null;
-  const value = it.points != null ? `${welfareScore(it.points)}` : `${it.aliScore}`;
-  return (
-    <span
-      className={`${size} flex shrink-0 flex-col items-center justify-center rounded-xl leading-none ${
-        graded ? "text-white" : "border-2 border-ink/25 text-ink"
-      } ${floor && graded ? "outline-dashed outline-2 outline-offset-2" : ""}`}
-      style={graded ? { background: graded, outlineColor: graded } : undefined}
-    >
-      <span className={`${big ? "text-[25px]" : "text-[21px]"} font-semibold tabular-nums tracking-[-0.02em]`}>
-        {floor ? "≥" : ""}
-        {value}
-      </span>
-      <span className="mt-0.5 text-[11px]">{it.points != null ? "von 100" : "von 10"}</span>
-    </span>
-  );
-}
-
 function Tile({ item: it, cat, big }: { item: ShopItem; cat: Category; big?: boolean }) {
   const src = it.sourceId ? sourceById.get(it.sourceId) : undefined;
   const hasRail = it.kind !== "none" && (it.points != null || it.aliScore != null);
@@ -243,7 +215,13 @@ function Tile({ item: it, cat, big }: { item: ShopItem; cat: Category; big?: boo
     <li id={it.id} className="scroll-mt-6">
       <details className={`group rounded-2xl border bg-white shadow-[0_1px_0_#cdd4c6] ${big ? "border-ink/30" : "border-line"}`}>
         <summary className="flex cursor-pointer items-center gap-3 p-3">
-          <ScoreBox it={it} big={big} />
+          <ScoreBox
+            grade={it.grade}
+            points={it.kind === "none" ? null : it.points}
+            aliScore={it.kind === "none" ? null : it.aliScore}
+            floor={it.kind === "floor"}
+            big={big}
+          />
           <span className="min-w-0 flex-1">
             <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{it.label}</span>
             {v && (
