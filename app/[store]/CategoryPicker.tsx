@@ -45,15 +45,15 @@ export default function CategoryPicker({ store }: { store: StoreId }) {
         return (
           <section key={g} className="mt-9">
             <h2 className="text-[15px] font-medium text-muted">{g}</h2>
-            <ul className="mt-3 grid grid-cols-3 gap-x-2 gap-y-5">
+            <ul className="mt-3 grid grid-cols-3 gap-2.5">
               {inGroup.map((c) => (
                 <li key={c.id}>
                   <Link
                     href={`/${store}/${c.id}`}
-                    className="flex flex-col items-center gap-2 rounded-lg px-1 py-2 text-center hover:bg-sheet active:bg-line/50"
+                    className="flex h-full flex-col items-center justify-center gap-2 rounded-2xl border border-line bg-white px-1.5 pb-3 pt-4 text-center shadow-[0_1px_0_#cdd4c6] active:translate-y-px active:shadow-none"
                   >
-                    <CategoryGlyph animal={c.animal} product={c.product} size={58} />
-                    <span className="text-[14px] font-medium leading-tight">{c.name}</span>
+                    <CategoryGlyph animal={c.animal} product={c.product} size={54} />
+                    <span className="text-[13.5px] font-medium leading-tight">{c.name}</span>
                   </Link>
                 </li>
               ))}

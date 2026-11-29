@@ -1,0 +1,2994 @@
+{
+ "id": "sts-label-kompass",
+ "name": "STS-Label-Kompass",
+ "publisher": "Schweizer Tierschutz STS",
+ "url": "https://sts-label-kompass.ch/label-produkt-suchen/",
+ "language": "de",
+ "region": "CH",
+ "scoreSystem": {
+  "type": "tiered",
+  "tiers": [
+   {
+    "key": "SEHR_GUT",
+    "rank": 1,
+    "label": "Sehr gut",
+    "color": "green",
+    "description": "Stufe im STS-Label-Kompass"
+   },
+   {
+    "key": "GUT",
+    "rank": 2,
+    "label": "Gut",
+    "color": "yellow",
+    "description": "Stufe im STS-Label-Kompass"
+   },
+   {
+    "key": "AUSREICHEND",
+    "rank": 3,
+    "label": "Ausreichend",
+    "color": "orange",
+    "description": "Stufe im STS-Label-Kompass"
+   },
+   {
+    "key": "UNBEFRIEDIGEND",
+    "rank": 4,
+    "label": "Unbefriedigend",
+    "color": "red",
+    "description": "Stufe im STS-Label-Kompass"
+   }
+  ],
+  "secondaryMetric": {
+   "key": "points",
+   "name": "Punkte bis zur Bestwertung",
+   "lowerIsBetter": true
+  }
+ },
+ "productTypes": {
+  "beef": {
+   "de": "Rindfleisch",
+   "en": "Beef"
+  },
+  "veal": {
+   "de": "Kalbfleisch",
+   "en": "Veal"
+  },
+  "pork": {
+   "de": "Schweinefleisch",
+   "en": "Pork"
+  },
+  "chicken": {
+   "de": "Pouletfleisch",
+   "en": "Chicken"
+  },
+  "eggs": {
+   "de": "Eier",
+   "en": "Eggs"
+  },
+  "milk": {
+   "de": "Milch",
+   "en": "Milk"
+  }
+ },
+ "entries": [
+  {
+   "productType": "beef",
+   "label": "Silvestri Weiderind",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 11
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Silvestri Weiderind",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-silvestri-weiderind/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Silvestri Alpschwein",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 12
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Silvestri Alpschwein",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-silvestri-alpschwein/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Coop Naturafarm",
+   "tier": "GUT",
+   "metrics": {
+    "points": 23
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Coop Naturafarm",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-coop-naturafarm/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "Weltweit ohne geprüfte Standards",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Weltweit ohne geprüfte Standards",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-weltweit-ohne-gepruefte-standards/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Weltweit ohne geprüfte Standards",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 54
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Weltweit ohne geprüfte Standards",
+     "url": "https://sts-label-kompass.ch/label-produkt/huehnereier-weltweit-ohne-gepruefte-standards/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Weltweit ohne geprüfte Standards",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Weltweit ohne geprüfte Standards",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Weltweit ohne geprüfte Standards",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Weltweit ohne geprüfte Standards",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Silvestri Weiderind Bio",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 11
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Silvestri Weiderind Bio",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-silvestri-weiderind-bio/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Weltweit ohne geprüfte Standards",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Weltweit ohne geprüfte Standards",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "Weltweit ohne geprüfte Standards",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 54
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Weltweit ohne geprüfte Standards",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "Demeter",
+   "tier": "GUT",
+   "metrics": {
+    "points": 16
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Demeter",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-demeter/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "KAGfreiland",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 13
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: KAGfreiland",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-kag-freiland/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "Knospe (Bio-Suisse)",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "IP-Suisse Wiesenmilch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: IP-Suisse Wiesenmilch",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "tier": "GUT",
+   "metrics": {
+    "points": 23
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: BTS + RAUS (CH-Tierwohlprogramm)",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-bts-raus-ch-tierwohlprogramm/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "Suisse Garantie",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 38
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Suisse Garantie",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "CH-Gesetzgebung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: CH-Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "EU Gesetzgebung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 47
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: EU Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "Coop Naturafarm",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Coop Naturafarm",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-coop-naturafarm/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "Demeter",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 6
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Demeter",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-demeter/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "KAGfreiland",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 7
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: KAGfreiland",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-kag-freiland/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "Knospe (Bio-Suisse)",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "IP-Suisse Freilandpoulet",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: IP-Suisse Freilandpoulet",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ip-suisse-freilandpoulet/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 26
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: BTS + RAUS (CH-Tierwohlprogramm)",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-bts-raus-ch-tierwohlprogramm/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "CH-Gesetzgebung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 42
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: CH-Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "EU Gesetzgebung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: EU Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Silvestri Milchkalb",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Silvestri Milchkalb",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-silvestri-milchkalb/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Natura-Veal",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 11
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Natura-Veal",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-natura-veal/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "KAGfreiland",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 11
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: KAGfreiland",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-kag-freiland/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Demeter",
+   "tier": "GUT",
+   "metrics": {
+    "points": 20
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Demeter",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-demeter/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Knospe (Bio-Suisse)",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "IP-Suisse",
+   "tier": "GUT",
+   "metrics": {
+    "points": 23
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: IP-Suisse",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 32
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: BTS + RAUS (CH-Tierwohlprogramm)",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-bts-raus-ch-tierwohlprogramm/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Suisse Garantie",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Suisse Garantie",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "CH-Gesetzgebung",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: CH-Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "EU Gesetzgebung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 45
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: EU Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Coop Naturafarm",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 13
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Coop Naturafarm",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-coop-naturafarm/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Demeter (Hahn im Glück)",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Demeter (Hahn im Glück)",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-demeter/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "KAGfreiland",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 5
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: KAGfreiland",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-kag-freiland/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Knospe (Bio-Suisse)",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 6
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "IP-Suisse",
+   "tier": "GUT",
+   "metrics": {
+    "points": 21
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: IP-Suisse",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 29
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: BTS + RAUS (CH-Tierwohlprogramm)",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-bts-raus-ch-tierwohlprogramm/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Suisse Garantie Freilandhaltung",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 26
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Suisse Garantie Freilandhaltung",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-suisse-garantie-freilandhaltung/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Suisse Garantie Bodenhaltung",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 34
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Suisse Garantie Bodenhaltung",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-suisse-garantie-bodenhaltung/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "CH-Gesetzgebung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: CH-Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "EU Gesetzgebung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 48
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: EU Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Lidl Cura Porc",
+   "tier": "GUT",
+   "metrics": {
+    "points": 21
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Lidl Cura Porc",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-lidl-terra-natura/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Silvestri Freilandschwein",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 12
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Silvestri Freilandschwein",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-silvestri-freilandschwein/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Demeter",
+   "tier": "GUT",
+   "metrics": {
+    "points": 16
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Demeter",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-demeter-schweiz/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "KAGfreiland",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 9
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: KAGfreiland",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-kag-freiland/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Knospe (Bio-Suisse)",
+   "tier": "GUT",
+   "metrics": {
+    "points": 17
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "IP-Suisse",
+   "tier": "GUT",
+   "metrics": {
+    "points": 23
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: IP-Suisse",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 32
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: BTS + RAUS (CH- Tierwohlprogramm)",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-bts-raus-ch-tierwohlprogramm/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Suisse Garantie",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 34
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Suisse Garantie",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "CH-Gesetzgebung",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 35
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: CH-Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "EU Gesetzgebung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 46
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: EU Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Natura-Beef-Bio",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 13
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Natura-Beef-Bio",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-natura-beef-bio/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Natura-Beef",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 13
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Natura-Beef",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-natura-beef/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Demeter",
+   "tier": "GUT",
+   "metrics": {
+    "points": 20
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Demeter",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-demeter/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "KAGfreiland",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: KAGfreiland",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-kag-freiland/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Knospe (Bio-Suisse)",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Knospe (Bio-Suisse)",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "IP-Suisse",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: IP-Suisse",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 29
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: BTS + RAUS (CH-Tierwohlprogramm)",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-bts-raus-ch-tierwohlprogramm/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Suisse Garantie",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: Suisse Garantie",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "CH-Gesetzgebung",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: CH-Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "EU Gesetzgebung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 47
+   },
+   "citations": [
+    {
+     "title": "STS-Label-Kompass: EU Gesetzgebung",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Migros Bio Weide-Beef",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/"
+    }
+   ],
+   "caveat": "Weide-Beef-Zusatzregeln sind nicht separat bewertet; angezeigt ist die Knospe."
+  },
+  {
+   "productType": "beef",
+   "label": "Weide-Beef",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "notes": "Bewertet als IP-Suisse. Zuordnung: Migros Luzern: Teilnahme an IP-SUISSE ist Voraussetzung für Weide-Beef-Betriebe; Labelinfo bewertet Weide-Beef auf Basis der IP-SUISSE-Richtlinien.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ip-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://luzern.migros.ch/de/supermarkt/aus-der-region/weidebeef.html"
+    }
+   ],
+   "caveat": "Weide-Beef ist nicht separat bewertet. Die Betriebe sind IP-Suisse-Betriebe, angezeigt ist IP-Suisse."
+  },
+  {
+   "productType": "beef",
+   "label": "Migros Bio Rind",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "IP-SUISSE Rind",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "notes": "Bewertet als IP-Suisse.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Swiss Black Angus",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "notes": "Bewertet als IP-Suisse. Zuordnung: Migros: Die Richtlinien für Swiss Black Angus stammen von IP-Suisse und Swiss Black Angus; Migipedia zeigt das IP-SUISSE-Label auf dem Produkt.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ip-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://corporate.migros.ch/en/story/swiss-black-angus"
+    }
+   ],
+   "caveat": "Swiss Black Angus ist nicht separat bewertet. Grundlage sind die IP-Suisse-Richtlinien."
+  },
+  {
+   "productType": "beef",
+   "label": "Migros / M-Classic Rind ohne Label",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Nur Swissness-Zeichen. Einzelne Artikel können IP-Suisse sein, ohne es anzugeben."
+  },
+  {
+   "productType": "beef",
+   "label": "M-Budget Rind",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "M-Budget hat keinen eigenen Tierwohlstandard. Für Schweizer Fleisch gilt das Gesetz."
+  },
+  {
+   "productType": "beef",
+   "label": "Sélection Irish Beef",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 47
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Rindfleisch Uruguay",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als Weltweit ohne geprüfte Standards.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ],
+   "caveat": "Nur als Aktion; Verfügbarkeit 2026 nicht bestätigt."
+  },
+  {
+   "productType": "veal",
+   "label": "IP-SUISSE Kalb",
+   "tier": "GUT",
+   "metrics": {
+    "points": 23
+   },
+   "notes": "Bewertet als IP-Suisse.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Aus der Region IP-SUISSE Kalb",
+   "tier": "GUT",
+   "metrics": {
+    "points": 23
+   },
+   "notes": "Bewertet als IP-Suisse.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "M-Classic / Migros Kalb ohne Label",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Herkunft und Label nicht geprüft. Kann auch IP-Suisse sein."
+  },
+  {
+   "productType": "pork",
+   "label": "IP-SUISSE Schwein",
+   "tier": "GUT",
+   "metrics": {
+    "points": 23
+   },
+   "notes": "Bewertet als IP-Suisse.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Migros Bio Schwein, Schweiz",
+   "tier": "GUT",
+   "metrics": {
+    "points": 17
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Zuordnung: Migros: In der Schweiz verarbeitete Migros-Bio-Produkte tragen die Bio-Suisse-Knospe (15.08.2024).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://corporate.migros.ch/en/news/migros-focuses-on-swiss-organic-farming"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "IP-SUISSE Wiesenschwein",
+   "tier": "GUT",
+   "metrics": {
+    "points": 23
+   },
+   "notes": "Bewertet als IP-Suisse. Zuordnung: Produkttest Migipedia: Wiesenschwein-Produkte werden als 'IP-SUISSE Wiesenschwein' verkauft.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://migipedia.migros.ch/de/produkttest/ip-suisse-wiesenschwein-speck-und-schinken-testen"
+    }
+   ],
+   "caveat": "Wiesenschwein ist nicht separat bewertet; angezeigt ist IP-Suisse. Aktuelle Verfügbarkeit unklar."
+  },
+  {
+   "productType": "pork",
+   "label": "M-Classic / Migros Schwein",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 35
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "M-Budget Schwein",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 35
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "M-Budget hat keinen eigenen Tierwohlstandard. Für Schweizer Fleisch gilt das Gesetz."
+  },
+  {
+   "productType": "pork",
+   "label": "Schweinefleisch Import (Deutschland)",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 46
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/"
+    }
+   ],
+   "caveat": "Nur als Verarbeitungsfleisch, nicht als Frischfleisch im Verkauf."
+  },
+  {
+   "productType": "chicken",
+   "label": "Migros Bio Poulet",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "M-Classic / Migros Poulet Schweiz",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 42
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Kein Tierwohl-Label auf der Packung. Für Schweizer Poulet gilt das Gesetz."
+  },
+  {
+   "productType": "chicken",
+   "label": "M-Classic / Migros Poulet",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "M-Budget Poulet",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 42
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Herkunft Schweiz nicht für alle Artikel angegeben."
+  },
+  {
+   "productType": "chicken",
+   "label": "Poulet Import (Brasilien)",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 54
+   },
+   "notes": "Bewertet als Weltweit ohne geprüfte Standards.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ],
+   "caveat": "Nur alte Belege; aktuelle Verfügbarkeit unklar."
+  },
+  {
+   "productType": "eggs",
+   "label": "Migros Bio Eier Schweiz",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 6
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Freilandeier Schweiz IP-SUISSE",
+   "tier": "GUT",
+   "metrics": {
+    "points": 21
+   },
+   "notes": "Bewertet als IP-Suisse.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ip-suisse/"
+    }
+   ],
+   "caveat": "Die Packung zeigt IP-SUISSE; der frühere Migros-Freiland-Eintrag ist nicht mehr bewertet."
+  },
+  {
+   "productType": "eggs",
+   "label": "Aus der Region IP-SUISSE Freilandeier",
+   "tier": "GUT",
+   "metrics": {
+    "points": 21
+   },
+   "notes": "Bewertet als IP-Suisse.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Demeter Eier Schweiz",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "notes": "Bewertet als Demeter (Hahn im Glück).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-demeter/"
+    }
+   ],
+   "caveat": "Verfügbarkeit nicht bestätigt."
+  },
+  {
+   "productType": "eggs",
+   "label": "Alnatura Demeter Eier",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "notes": "Bewertet als Demeter (Hahn im Glück).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-demeter/"
+    }
+   ],
+   "caveat": "Herkunft und Verfügbarkeit nicht bestätigt."
+  },
+  {
+   "productType": "eggs",
+   "label": "M-Budget Eier Bodenhaltung, Import",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 48
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-eu-gesetzgebung/"
+    }
+   ],
+   "caveat": "Importeier ohne Label. KAT ist nicht auf der Packung und nicht bewertet."
+  },
+  {
+   "productType": "milk",
+   "label": "Aus der Region IP-SUISSE Wiesenmilch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "Migros Bio Milch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Zuordnung: Migros: In der Schweiz verarbeitete Migros-Bio-Produkte tragen die Bio-Suisse-Knospe (15.08.2024).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://corporate.migros.ch/en/news/migros-focuses-on-swiss-organic-farming"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "Demeter Vollmilch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 16
+   },
+   "notes": "Bewertet als Demeter.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-demeter/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "M-Budget Milch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch. Zuordnung: Migros: Seit 2022 ist IP-Suisse Wiesenmilch Mindeststandard für Migros-Trinkmilch; die Packung trägt das IP-SUISSE-Label.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://corporate.migros.ch/en/story/minimum-standards-meadow-milk"
+    }
+   ],
+   "caveat": "Die Packung trägt IP-SUISSE; die alte M-Budget-Bewertung ist überholt."
+  },
+  {
+   "productType": "milk",
+   "label": "Heidi Milch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch. Zuordnung: Migros: Seit 2022 ist IP-Suisse Wiesenmilch Mindeststandard für Migros-Trinkmilch; die Packung trägt das IP-SUISSE-Label.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://corporate.migros.ch/en/story/minimum-standards-meadow-milk"
+    }
+   ],
+   "caveat": "Die Packung trägt IP-SUISSE; die alte Heidi-Bewertung ist überholt."
+  },
+  {
+   "productType": "beef",
+   "label": "Naturafarm Natura-Beef",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 13
+   },
+   "notes": "Bewertet als Natura-Beef.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-natura-beef/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Naturafarm Rind",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Ohne Natura-Beef-Aufschrift ist das Programm nicht belegt, gezeigt ist das Schweizer Gesetz als Mindestwert. STS bewertete Naturafarm-Rind 2023 mit 8 Punkten, damals gleich wie Natura-Beef. Packung prüfen."
+  },
+  {
+   "productType": "beef",
+   "label": "Naturaplan Bio Natura-Beef",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 13
+   },
+   "notes": "Bewertet als Natura-Beef-Bio.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-natura-beef-bio/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Naturaplan Bio Demeter Rind",
+   "tier": "GUT",
+   "metrics": {
+    "points": 20
+   },
+   "notes": "Bewertet als Demeter.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-demeter/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Fine Food Angus Schweiz",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Fine Food ist eine Genusslinie ohne Tierwohlstandard."
+  },
+  {
+   "productType": "beef",
+   "label": "Coop Rind Schweiz",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Falls Suisse Garantie auf der Packung: gleiche Stufe (Ausreichend)."
+  },
+  {
+   "productType": "beef",
+   "label": "Prix Garantie Rind Schweiz",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Prix Garantie hat keinen eigenen Tierwohlstandard."
+  },
+  {
+   "productType": "beef",
+   "label": "Prix Garantie Rind",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 47
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/"
+    }
+   ],
+   "caveat": "Importanteil (Rind aus Österreich). Herkunft einzelner Artikel ungeklärt."
+  },
+  {
+   "productType": "beef",
+   "label": "Angus / Rind Uruguay",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als Weltweit ohne geprüfte Standards.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Ojo de Agua",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als Weltweit ohne geprüfte Standards.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Naturafarm Natura-Veal",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 11
+   },
+   "notes": "Bewertet als Natura-Veal.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-natura-veal/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Naturafarm Kalb",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 11
+   },
+   "notes": "Bewertet als Natura-Veal. Zuordnung: Coop: Natura-Veal hat das frühere Naturafarm-Kalb bis 2021 vollständig ersetzt.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-natura-veal/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://www.coop.ch/en/brands-inspiration/own-brands/naturafarm/animal-welfare-programmes/natura-beef-natura-veal.html"
+    }
+   ],
+   "caveat": "Packungen nur mit 'Naturafarm'. Laut Coop stammt Naturafarm-Kalb seit 2021 von Natura-Veal."
+  },
+  {
+   "productType": "veal",
+   "label": "Naturaplan Bio Kalb",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Zuordnung: Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-knospe-bio-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    }
+   ],
+   "caveat": "Falls Natura-Veal Bio: im Label-Kompass nicht separat bewertet."
+  },
+  {
+   "productType": "veal",
+   "label": "Naturaplan Bio Demeter Kalb",
+   "tier": "GUT",
+   "metrics": {
+    "points": 20
+   },
+   "notes": "Bewertet als Demeter.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-demeter/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Prix Garantie Kalb Schweiz",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Prix Garantie hat keinen eigenen Tierwohlstandard."
+  },
+  {
+   "productType": "veal",
+   "label": "Coop Kalb Schweiz",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Naturafarm Schwein",
+   "tier": "GUT",
+   "metrics": {
+    "points": 23
+   },
+   "notes": "Bewertet als Coop Naturafarm.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-coop-naturafarm/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Naturaplan Bio Schwein",
+   "tier": "GUT",
+   "metrics": {
+    "points": 17
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Zuordnung: Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Prix Garantie Schwein Schweiz",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 35
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Prix Garantie hat keinen eigenen Tierwohlstandard."
+  },
+  {
+   "productType": "pork",
+   "label": "Coop Schwein Schweiz",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 35
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Bell BBQ Spareribs",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 46
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "Naturafarm Freiland Poulet",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "notes": "Bewertet als Coop Naturafarm.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-coop-naturafarm/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "Naturaplan Bio Poulet",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Zuordnung: Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-knospe-bio-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "Naturaplan Bio Zweinutzungshuhn",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Zuordnung: Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-knospe-bio-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    }
+   ],
+   "caveat": "Nur in ausgewählten Filialen; kein aktuelles Produkt gefunden."
+  },
+  {
+   "productType": "chicken",
+   "label": "Prix Garantie Poulet Schweiz",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 42
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Prix Garantie hat keinen eigenen Tierwohlstandard."
+  },
+  {
+   "productType": "chicken",
+   "label": "Prix Garantie Poulet",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
+    }
+   ],
+   "caveat": "Prix Garantie ist von der BTS-Vorgabe für Coop-Importe ausgenommen."
+  },
+  {
+   "productType": "chicken",
+   "label": "Poulet Import ohne Label",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
+    }
+   ],
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop verlangt für Import-Eigenmarken BTS. Das ist nicht bewertet; angezeigt ist das EU-Gesetz als Mindeststandard."
+  },
+  {
+   "productType": "chicken",
+   "label": "Qualité & Prix Poulet tiefgekühlt",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
+    }
+   ],
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop verlangt für Import-Eigenmarken BTS. Das ist nicht bewertet; angezeigt ist das EU-Gesetz als Mindeststandard. Marke auf der Packung nicht bestätigt."
+  },
+  {
+   "productType": "chicken",
+   "label": "Poulet Brasilien",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 54
+   },
+   "notes": "Bewertet als Weltweit ohne geprüfte Standards.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ],
+   "caveat": "Brasilianisches Poulet, in der Schweiz verarbeitet."
+  },
+  {
+   "productType": "eggs",
+   "label": "Naturafarm Freilandeier",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 13
+   },
+   "notes": "Bewertet als Coop Naturafarm.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-coop-naturafarm/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Naturaplan Bio Eier",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 6
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Zuordnung: Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Naturaplan Bio Eier vom Zweinutzungshuhn",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 6
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Zuordnung: Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    }
+   ],
+   "caveat": "Zweinutzungshuhn ist nicht separat bewertet; angezeigt ist die Knospe."
+  },
+  {
+   "productType": "eggs",
+   "label": "Naturaplan Bio Demeter Eier",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 8
+   },
+   "notes": "Bewertet als Demeter (Hahn im Glück).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-demeter/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Coop Freilandeier Schweiz",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop-Freilandeier sind nicht bewertet. Falls Suisse Garantie Freiland auf der Packung: Ausreichend."
+  },
+  {
+   "productType": "eggs",
+   "label": "Coop Schweizer Eier Bodenhaltung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop-Bodenhaltung ist nicht bewertet. Falls Suisse Garantie auf der Packung: Ausreichend."
+  },
+  {
+   "productType": "eggs",
+   "label": "Prix Garantie Eier Bodenhaltung Schweiz",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Prix Garantie hat keinen eigenen Tierwohlstandard."
+  },
+  {
+   "productType": "eggs",
+   "label": "Prix Garantie Eier Bodenhaltung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 48
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Prix Garantie Picnic-Eier Freiland",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Freilandhaltung ohne Label; für Schweizer Eier gilt das Gesetz als Grundlage."
+  },
+  {
+   "productType": "milk",
+   "label": "Naturaplan Bio Milch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse). Zuordnung: Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "Naturaplan Demeter Bio Milch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 16
+   },
+   "notes": "Bewertet als Demeter.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-demeter/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "Coop Milch IP-SUISSE",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ],
+   "caveat": "Nicht für jede Packung geprüft."
+  },
+  {
+   "productType": "milk",
+   "label": "Coop Vollmilch ohne Zusatzlabel",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop-Milchprogramm ist nicht bewertet. Ob es noch gilt, ist unklar."
+  },
+  {
+   "productType": "milk",
+   "label": "Pro Montagna Bergmilch",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Pro Montagna ist ein Herkunftszeichen und nicht bewertet. Angezeigt ist das Schweizer Gesetz."
+  },
+  {
+   "productType": "milk",
+   "label": "Prix Garantie Milch",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Prix Garantie hat keinen eigenen Tierwohlstandard."
+  },
+  {
+   "productType": "milk",
+   "label": "Heumilch",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Heumilch ist nicht bewertet. Kein aktuelles Trinkmilchprodukt gefunden."
+  },
+  {
+   "productType": "beef",
+   "label": "Saveurs Suisses Rind",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Gourmet Finest Cuisine Rind tiefgekühlt",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Primana Rind tiefgekühlt",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-suisse-garantie/"
+    }
+   ],
+   "caveat": "Tierart der Köttbullar nicht angegeben."
+  },
+  {
+   "productType": "beef",
+   "label": "Country's Best Rindshackfleisch",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 47
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Gourmet Finest Cuisine Black Angus",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als Weltweit ohne geprüfte Standards.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Saveurs Suisses Schwein",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 34
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Gourmet Finest Cuisine Fondue Chinoise Schwein",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 34
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "Country's Best Poulet",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Saveurs Suisses Freilandeier",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 26
+   },
+   "notes": "Bewertet als Suisse Garantie Freilandhaltung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-suisse-garantie-freilandhaltung/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "Milfina Vollmilch",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Laut Aldi von IP-Suisse-Höfen, Wiesenmilch aber nicht angegeben. Falls IP-Suisse Wiesenmilch: Gut."
+  },
+  {
+   "productType": "milk",
+   "label": "Saveurs Suisses Milch",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 38
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Qualité Suisse Bio-Weiderind",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 11
+   },
+   "notes": "Bewertet als Silvestri Weiderind Bio. Zuordnung: Bio Suisse führt Lidl Bio-Weiderind als Silvestri-Programm; ältere Packungen zeigen das Silvestri-Logo.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-silvestri-weiderind-bio/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://bioaktuell.ch/fileadmin/documents/ba/Markt/Fleisch/Bio_Rindfleisch_Absatzmoeglichkeiten_2023_def.pdf"
+    }
+   ],
+   "caveat": "Neuere Packungen zeigen das Silvestri-Logo vorne nicht mehr. Bitte Packung prüfen."
+  },
+  {
+   "productType": "beef",
+   "label": "Qualité Suisse Rind",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Qualité Suisse ist ein Herkunftszeichen ohne Tierwohlstandard."
+  },
+  {
+   "productType": "beef",
+   "label": "Deluxe Fondue Chinoise Rind",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Carnesi Black Angus",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als Weltweit ohne geprüfte Standards.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ]
+  },
+  {
+   "productType": "veal",
+   "label": "Deluxe Fondue Chinoise Kalb",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Cura Porc",
+   "tier": "GUT",
+   "metrics": {
+    "points": 21
+   },
+   "notes": "Bewertet als Lidl Cura Porc.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-lidl-terra-natura/"
+    }
+   ],
+   "caveat": "Früher Terra Natura. Der STS führt Cura Porc im Label-Kompass."
+  },
+  {
+   "productType": "pork",
+   "label": "Qualité Suisse Schwein",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 35
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Einzelne Artikel könnten Cura Porc sein."
+  },
+  {
+   "productType": "pork",
+   "label": "Deluxe Schwein",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 35
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "Carnesi Poulet",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
+    }
+   ],
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Ohne Tierwohl-Label, Mindeststandard EU-Gesetz. Lidl garantiert für Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C."
+  },
+  {
+   "productType": "eggs",
+   "label": "Terra Natura Schweizer Freilandeier",
+   "tier": "GUT",
+   "metrics": {
+    "points": 21
+   },
+   "notes": "Bewertet als IP-Suisse. Zuordnung: Lidl-Packung Terra Natura Eier: 'Diese Eier stammen von einem IP-SUISSE Bauernhof'.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ip-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://gesagt-getan.lidl.ch/de/stories/terra-natura-schweizer-produkte-mit-gutem-gewissen-geniessen"
+    }
+   ],
+   "caveat": "Terra Natura ist nicht separat bewertet. Laut Packung stammen die Eier von IP-Suisse-Höfen."
+  },
+  {
+   "productType": "eggs",
+   "label": "Qualité Suisse Eier Bodenhaltung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Suisse Garantie nicht bestätigt; falls vorhanden: Ausreichend."
+  },
+  {
+   "productType": "milk",
+   "label": "Terra Natura Milch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch. Zuordnung: Lidl Terra Natura Milchprodukte stammen laut Packung von IP-SUISSE ('IP-SUISSE mit Mengenausgleich').",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://gesagt-getan.lidl.ch/de/stories/terra-natura-schweizer-produkte-mit-gutem-gewissen-geniessen"
+    }
+   ],
+   "caveat": "Mit Mengenausgleich: Die Milch in der Packung stammt nicht zwingend von IP-Suisse-Höfen."
+  },
+  {
+   "productType": "milk",
+   "label": "Qualité Suisse Milch",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 38
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Finest Beef Angus",
+   "tier": "GUT",
+   "metrics": {
+    "points": 22
+   },
+   "notes": "Bewertet als IP-Suisse.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ip-suisse/"
+    }
+   ],
+   "caveat": "Die Packung zeigt IP-SUISSE. Swiss Black Angus selbst ist nicht bewertet."
+  },
+  {
+   "productType": "beef",
+   "label": "Suter Viande Rind",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-suisse-garantie/"
+    }
+   ],
+   "caveat": "Nur in Filialen der Romandie."
+  },
+  {
+   "productType": "beef",
+   "label": "Denner Fondue Chinoise Rind",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-suisse-garantie/"
+    }
+   ],
+   "caveat": "Saisonal."
+  },
+  {
+   "productType": "beef",
+   "label": "Denner Rindshackfleisch",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-suisse-garantie/"
+    }
+   ],
+   "caveat": "Nur über Open Food Facts belegt."
+  },
+  {
+   "productType": "beef",
+   "label": "Cevapcici aus Rindfleisch",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 36
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Black Angus Rindsfilet",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als Weltweit ohne geprüfte Standards.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ]
+  },
+  {
+   "productType": "beef",
+   "label": "Argentine Premium Beef Entrecôte",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als Weltweit ohne geprüfte Standards.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/"
+    }
+   ],
+   "caveat": "Saisonales Angebot."
+  },
+  {
+   "productType": "beef",
+   "label": "Rindsfiletmedaillon",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 47
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/"
+    }
+   ],
+   "caveat": "Saisonales Angebot."
+  },
+  {
+   "productType": "veal",
+   "label": "Denner Kalbsmedaillons",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 45
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "IP-SUISSE Kräuterschwein",
+   "tier": "GUT",
+   "metrics": {
+    "points": 23
+   },
+   "notes": "Bewertet als IP-Suisse.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/"
+    }
+   ],
+   "caveat": "Kräuterschwein ist nicht separat bewertet; die Packung trägt IP-SUISSE."
+  },
+  {
+   "productType": "pork",
+   "label": "IP-SUISSE Schweinsbraten",
+   "tier": "GUT",
+   "metrics": {
+    "points": 23
+   },
+   "notes": "Bewertet als IP-Suisse.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "pork",
+   "label": "Denner Schwein",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 34
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-suisse-garantie/"
+    }
+   ],
+   "caveat": "Bei einem Artikel nennt denner.ch Deutschland als Herkunft, die Packung zeigt Suisse Garantie."
+  },
+  {
+   "productType": "pork",
+   "label": "Bigler Cordon bleu Schwein",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 34
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "chicken",
+   "label": "IP-SUISSE Poulet",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als IP-Suisse Freilandpoulet.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ip-suisse-freilandpoulet/"
+    }
+   ],
+   "caveat": "IP-Suisse Poulet mit Weidegang; der Kompass-Eintrag heisst Freilandpoulet (frz. 'SST et pâturage')."
+  },
+  {
+   "productType": "chicken",
+   "label": "Denner Pouletbrustgeschnetzeltes",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 51
+   },
+   "notes": "Bewertet als EU Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "IP-SUISSE Freilandeier",
+   "tier": "GUT",
+   "metrics": {
+    "points": 21
+   },
+   "notes": "Bewertet als IP-Suisse.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ip-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Bio-Eier Schweiz (Knospe)",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 6
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Picknick-Eier Schweiz",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 26
+   },
+   "notes": "Bewertet als Suisse Garantie Freilandhaltung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-suisse-garantie-freilandhaltung/"
+    }
+   ]
+  },
+  {
+   "productType": "eggs",
+   "label": "Denner Eier Bodenhaltung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "notes": "Bewertet als CH-Gesetzgebung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Nur ältere Belege. Falls Suisse Garantie auf der Packung: Ausreichend."
+  },
+  {
+   "productType": "milk",
+   "label": "Denner Milch",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 38
+   },
+   "notes": "Bewertet als Suisse Garantie.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/"
+    }
+   ]
+  },
+  {
+   "productType": "milk",
+   "label": "Emmi Bio Milch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse).",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    }
+   ]
+  }
+ ]
+}

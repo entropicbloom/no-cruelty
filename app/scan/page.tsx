@@ -16,16 +16,16 @@ export default function Page() {
       </header>
       <Scanner />
       <footer className="mt-auto pt-10 text-[11px] text-muted">
-        Daten aktuell ausschliesslich von{" "}
+        Bewertungen vom{" "}
         <a
-          href="https://essenmitherz.ch/label-und-marken/"
+          href="https://sts-label-kompass.ch/label-produkt-suchen/"
           target="_blank"
           rel="noreferrer"
           className="text-ink underline decoration-line underline-offset-2"
         >
-          Essen mit Herz
+          STS-Label-Kompass
         </a>{" "}
-        (Schweizer Tierschutz STS).
+        des Schweizer Tierschutz STS. Eigenmarken sind wie in der Laden-Ansicht dem Label zugeordnet, das sie tragen.
       </footer>
     </main>
   );

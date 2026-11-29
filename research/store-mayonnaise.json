@@ -1,0 +1,476 @@
+[
+  {
+    "store": "migros",
+    "brandLabel": "Thomy Mayonnaise / Thomynaise",
+    "examples": [
+      "Thomy Mayonnaise à la Française (Tube, Glas, Mini)",
+      "Thomynaise Light",
+      "Thomynaise Extra Light",
+      "Thomy Mayonnaise mit Avocadoöl"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "Freiland",
+    "eggOrigin": "nicht angegeben (Herstellung Basel/CH, Squeeze-Flasche Polen)",
+    "evidence": [
+      "https://www.thomy.ch/de/produkte/mayonnaise/mayonnaise-francaise/",
+      "https://www.thomy.ch/de/produkte/mayonnaise",
+      "https://migipedia.migros.ch/en/thomy-mayonnaise-mini",
+      "https://migipedia.migros.ch/en/thomy-thomynaise-light?community=qanda"
+    ],
+    "confidence": "medium",
+    "note": "thomy.ch: Mayonnaise à la Française nur mit Eiern «aus kontrollierter Freilandhaltung»; Thomynaise-Seiten verweisen auf dieselbe Aussage. Herkunft der Eier nennt Thomy für die Schweiz nicht. Migipedia-Community schreibt «mehrere europäische Länder» (nicht offiziell); ein österreichisches Gastro-Datenblatt nennt «Eier EU und Nicht-EU» (anderes Produkt). M-Infoline (ca. 2022): wegen Vogelgrippe-Stallpflicht wurde die Freiland-Deklaration auf der Thomynaise-Tube angepasst. Haltung Freiland belegt, Land nicht: darum eggStandard unbekannt. Wird das Land EU bestätigt, wäre es EU Freiland."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Thomy Bio Mayo",
+    "examples": [
+      "THOMY Bio Mayo 265 g"
+    ],
+    "eggStandard": "Knospe",
+    "eggHousing": "Bio (Freiland)",
+    "eggOrigin": "nicht angegeben (Bio-Suisse-Partner, Land nicht genannt)",
+    "evidence": [
+      "https://www.thomy.ch/de/produkte/mayonnaise/bio-mayo/",
+      "https://www.thomy.ch/de/planethomy",
+      "https://migipedia.migros.ch/en/thomy-bio-mayonnaise"
+    ],
+    "confidence": "medium",
+    "note": "thomy.ch: «Alle Zutaten erfüllen die strengen Auflagen des Bio-Knospe Labels», Eier «aus kontrollierter Freilandhaltung»; PLANETHOMY: Partner haben sich für die BioSuisse-Richtlinien entschieden. Knospe-Logo auf der Packung nicht selbst gesehen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Bio Mayonnaise",
+    "examples": [
+      "Migros Bio Mayonnaise 265 g"
+    ],
+    "eggStandard": "EU-Bio",
+    "eggHousing": "Freiland (Bio)",
+    "eggOrigin": "Ausland (EU); Eigelb «aus ausländischer Bio-Produktion», Zertifizierer FR-BIO-01, OFF-Herkunft Frankreich/Österreich",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7617027018944/mayonnaise-migros-bio",
+      "https://www.codecheck.info/p/lebensmittel/mayo-ketchup-senf/mayonnaise/migros-bio-mayonnaise.html"
+    ],
+    "confidence": "medium",
+    "note": "Zutatenliste (OFF, Stand 2026): «Eigelb* 8,4% (aus Freilandhaltung) … * Aus ausländischer Bio-Produktion», Label FR-BIO-01/AB. Passt zum bestehenden Katalogeintrag (EU-Bio). Quelle ist Open Food Facts/Codecheck, nicht migros.ch."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Mayo / M-Classic Mayonnaise",
+    "examples": [
+      "Migros Mayo Original 265 g Tube",
+      "M-Classic Mayonnaise mit Zitrone",
+      "M-Classic Mayonnaise mit Senf"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "Freiland",
+    "eggOrigin": "nicht angegeben (Herstellung «Suisse ou France»)",
+    "evidence": [
+      "https://m-classic.migros.ch/de/produkte/m-classic-mayonnaise-mit-zitrone.html",
+      "https://www.codecheck.info/p/mehr/nicht-kategorisiert/2842915345.html"
+    ],
+    "confidence": "medium",
+    "note": "M-Classic Mayonnaise mit Zitrone (Snippet m-classic.migros.ch): «Eigelb 7.6% (aus Freilandhaltung)», «Elaboré en Suisse ou en France». Migros Mayo Original (Codecheck, erfasst 01.06.2026): «Eigelb 10% (von Eiern aus Freilandhaltung)». Seiten selbst nicht abrufbar (DNS/403). Eierland nicht genannt; mit EU-Herkunft wäre es EU Freiland."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Mayonnaise",
+    "examples": [
+      "M-Budget Mayonnaise 265 g"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "Boden",
+    "eggOrigin": "nicht angegeben (OFF-Herkunft Produkt: Schweiz)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7617027071567/mayonnaise-migros",
+      "https://migipedia.migros.ch/en/m-budget-mayonnaise"
+    ],
+    "confidence": "low",
+    "note": "OFF (Stand 2026): «Eigelb 6.5% (aus Bodenhaltung)». Land der Eier nicht angegeben. Ob die Packung noch verkauft wird, ist nicht geprüft. Bei CH-Eiern wäre es CH Bodenhaltung, bei EU-Eiern EU Boden."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Bio Tartare (Mayonnaise-Sauce)",
+    "examples": [
+      "Migros Bio Tartare"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "Freiland (Bio)",
+    "eggOrigin": "nicht angegeben",
+    "evidence": [
+      "https://ch.openfoodfacts.org/produkt/7613312022238/mayonnaise-sauce-migros"
+    ],
+    "confidence": "low",
+    "note": "OFF: Mayonnaise 80% mit «Eigelb (aus Freilandhaltung)», Zertifizierer CH-BIO-006. Knospe ist in der Quelle nicht genannt, darum nicht als Knospe erfasst."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Hugo Reitzel Schweizer Mayonnaise",
+    "examples": [
+      "Hugo Reitzel Swiss Mayonnaise 180 g"
+    ],
+    "eggStandard": "CH Freiland",
+    "eggHousing": "Freiland",
+    "eggOrigin": "Schweiz",
+    "evidence": [
+      "https://migipedia.migros.ch/en/hugo-reitzel-swiss-mayonnaise",
+      "https://cdn.api.groupe-pomona.fr/public/products/0260985/branch/ch/medias/mayonnaise-suisse-squeeze-tube-180g-reitzel_0260985_ch_technical.pdf"
+    ],
+    "confidence": "low",
+    "note": "Dass Migros das Produkt aktuell führt, stützt sich nur auf die Migipedia-Seite. Eierangabe siehe Coop-Eintrag."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Thomy Mayonnaise / Thomynaise",
+    "examples": [
+      "Thomy Mayonnaise à la Française 170/265/350/880 g",
+      "Thomy Mayonnaise mit Senf",
+      "Thomynaise Light",
+      "Thomy Mayo mit Avocado-/Mandel-/Hanföl",
+      "Thomy Mayonnaise Squeeze (PL)"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "Freiland",
+    "eggOrigin": "nicht angegeben (Herstellung Basel/CH, Squeeze-Flasche Polen)",
+    "evidence": [
+      "https://www.thomy.ch/de/produkte/mayonnaise/mayonnaise-francaise/",
+      "https://www.thomy.ch/de/produkte/mayonnaise",
+      "https://www.coop.ch/en/food/pantry/dressings-cold-sauces/mayonnaise/thomy-mayonnaise-a-la-francaise/p/3022364",
+      "https://www.coop.ch/en/food/pantry/dressings-cold-sauces/mayonnaise/thomy-mayonnaise-a-la-francaise/p/3022398",
+      "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/senf/thomy-mayonnaise-mit-senf/p/7399366",
+      "https://www.coop.ch/en/food/pantry/dressings-cold-sauces/mayonnaise/thomy-mayonnaise-squeeze/p/6709603"
+    ],
+    "confidence": "medium",
+    "note": "thomy.ch: Mayonnaise à la Française nur mit Eiern «aus kontrollierter Freilandhaltung»; Thomynaise-Seiten verweisen auf dieselbe Aussage. Herkunft der Eier nennt Thomy für die Schweiz nicht. Migipedia-Community schreibt «mehrere europäische Länder» (nicht offiziell); ein österreichisches Gastro-Datenblatt nennt «Eier EU und Nicht-EU» (anderes Produkt). M-Infoline (ca. 2022): wegen Vogelgrippe-Stallpflicht wurde die Freiland-Deklaration auf der Thomynaise-Tube angepasst. Haltung Freiland belegt, Land nicht: darum eggStandard unbekannt. Wird das Land EU bestätigt, wäre es EU Freiland."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Thomy Bio Mayo",
+    "examples": [
+      "THOMY Bio Mayo 265 g"
+    ],
+    "eggStandard": "Knospe",
+    "eggHousing": "Bio (Freiland)",
+    "eggOrigin": "nicht angegeben (Bio-Suisse-Partner, Land nicht genannt)",
+    "evidence": [
+      "https://www.thomy.ch/de/produkte/mayonnaise/bio-mayo/",
+      "https://www.thomy.ch/de/planethomy",
+      "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/mayonnaise/thomy-bio-mayo/p/4593400"
+    ],
+    "confidence": "medium",
+    "note": "thomy.ch: «Alle Zutaten erfüllen die strengen Auflagen des Bio-Knospe Labels», Eier «aus kontrollierter Freilandhaltung»; PLANETHOMY: Partner haben sich für die BioSuisse-Richtlinien entschieden. Knospe-Logo auf der Packung nicht selbst gesehen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Naturaplan Bio Mayonnaise",
+    "examples": [
+      "Naturaplan Bio Mayonnaise 265 g",
+      "Naturaplan Bio Mayonnaise Light 265 g"
+    ],
+    "eggStandard": "Knospe",
+    "eggHousing": "Bio",
+    "eggOrigin": "Schweiz, Europa",
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/dressings-cold-sauces/mayonnaise/naturaplan-organic-mayonnaise/p/3352322",
+      "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/mayonnaise/naturaplan-bio-mayonnaise/p/7149729",
+      "https://world-de.openfoodfacts.org/produkt/7610807017977/mayonnaise-bio-coop",
+      "https://www.codecheck.info/p/lebensmittel/mayo-ketchup-senf/mayonnaise/coop-naturaplan-bio-mayonnaise.html"
+    ],
+    "confidence": "medium",
+    "note": "Snippet coop.ch: «EIGELB pasteurisiert 7% (Schweiz, Europa)», alle landwirtschaftlichen Zutaten bio; OFF/Codecheck: Knospe, Hersteller Gautschi Spezialitäten AG, Utzenstorf. Die zwei Coop-Seiten nennen 6 % bzw. 7 % Eigelb; eine Seite war als ausverkauft markiert. Haltungsform nicht explizit, ergibt sich aus Knospe."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Mayonnaise (Coop-Eigenmarke, ev. Qualité & Prix)",
+    "examples": [
+      "Mayonnaise 265 g (Art. 3549177)",
+      "Mayo -50% Fett 265 g"
+    ],
+    "eggStandard": "EU Boden",
+    "eggHousing": "Boden",
+    "eggOrigin": "Niederlande, Belgien, Deutschland",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/mayonnaise/mayonnaise/p/3549177",
+      "https://world.openfoodfacts.org/product/7613356373464/mayo-coop"
+    ],
+    "confidence": "medium",
+    "note": "Snippet coop.ch (Art. 3549177): Eigelb 6 % aus Bodenhaltung, Rohstoffherkunft Niederlande. OFF Mayo -50% Fett: «Eigelb 5% (aus Bodenhaltung [Niederlande, Belgien, Deutschland])». Ob die Linie als Qualité & Prix läuft, ist nicht bestätigt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Mayonnaise",
+    "examples": [
+      "Prix Garantie Mayonnaise à la française 265 g"
+    ],
+    "eggStandard": "EU Boden",
+    "eggHousing": "Boden",
+    "eggOrigin": "Niederlande, Belgien, Deutschland",
+    "evidence": [
+      "https://www.coop.ch/en/food/inventories/dressings-cold-sauces/mayonnaise/prix-garantie-french-style-mayonnaise/p/3460327"
+    ],
+    "confidence": "medium",
+    "note": "Snippet coop.ch: Eigelb 4,5 % «aus Bodenhaltung [Niederlande, Belgien, Deutschland]», hergestellt in der Schweiz. Ein zweiter Snippet derselben Seite (andere Version/Preis) nannte Freilandeier; Widerspruch nicht aufgelöst, darum medium."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Hugo Reitzel Schweizer Mayonnaise",
+    "examples": [
+      "Hugo Schweizer Mayonnaise 180 g",
+      "Hugo Swiss Mayonnaise 360 g"
+    ],
+    "eggStandard": "CH Freiland",
+    "eggHousing": "Freiland",
+    "eggOrigin": "Schweiz",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/mayonnaise/hugo-schweizer-mayonnaise/p/6128274",
+      "https://www.coop.ch/en/food/pantry/dressings-cold-sauces/mayonnaise/hugo-swiss-mayonnaise/p/6814707",
+      "https://cdn.api.groupe-pomona.fr/public/products/0260985/branch/ch/medias/mayonnaise-suisse-squeeze-tube-180g-reitzel_0260985_ch_technical.pdf"
+    ],
+    "confidence": "medium",
+    "note": "Snippet coop.ch: «EIGELB* (Eier aus Freilandhaltung)», in der Schweiz hergestellt. Technisches Datenblatt (Grossist Pomona, CH): «jaune d'OEUFS suisse (œufs d'élevage en plein air)». Achtung: eine andere Reitzel-Mayonnaise (OFF 7610161127572) nennt «œufs d'élevage au sol»; das betrifft nicht die «Schweizer Mayonnaise»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Saucen auf Mayonnaise-Basis",
+    "examples": [
+      "Betty Bossi Curry Sauce 120 g",
+      "Betty Bossi Cocktail-Sauce (im Gemüse & Dip)",
+      "Betty Bossi Thousand Island Dressing"
+    ],
+    "eggStandard": "EU Freiland",
+    "eggHousing": "Freiland (Curry); Boden (Cocktail im Gemüse & Dip)",
+    "eggOrigin": "Europa (Curry); Schweiz, Europa (Cocktail)",
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/dressings-cold-sauces/cold-sauces/dip-appetizer-sauces/betty-bossi-curry-sauce/p/3521130",
+      "https://www.coop.ch/de/lebensmittel/fruechte-gemuese/weitere-gemuese/vorbereitetes-gemuese/betty-bossi-gemuese-dip/p/4612797"
+    ],
+    "confidence": "low",
+    "note": "Curry Sauce: «EIGELB [aus Freilandhaltung [Europa]]» (Snippet). Die Cocktail-Sauce im Gemüse-&-Dip-Set nennt «Eier aus Bodenhaltung [Schweiz, Europa]», wäre also EU Boden. Eine reine Betty-Bossi-Mayonnaise wurde nicht gefunden. Betty Bossi ist je Produkt verschieden; für die App eher pro Produkt erfassen oder weglassen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Heinz Mayonnaise / Mayo Mix",
+    "examples": [
+      "Heinz Mayonnaise 220 ml",
+      "Heinz Mayo Mix 415 ml",
+      "Heinz Mayonnaise Truffle"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "Freiland",
+    "eggOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/dressings-cold-sauces/mayonnaise/heinz-mayo-mix/p/6996199",
+      "https://www.coop.ch/en/food/inventories/dressings-cold-sauces/mayonnaise/heinz-mayonnaise/p/6741061"
+    ],
+    "confidence": "low",
+    "note": "Mayo Mix: «Von Eiern aus Freilandhaltung» (Snippet). Für Heinz Mayonnaise 220 ml nur «Eigelb pasteurisiert 5%» ohne Haltung gesehen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Hellmann's",
+    "examples": [
+      "Hellmann's Real Mayonnaise",
+      "Hellmann's Truffle Mayo"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "unbekannt",
+    "eggOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.coop.ch/en/brands/hellmann-s/c/BRAND_hellmann_s"
+    ],
+    "confidence": "low",
+    "note": "Coop führt Hellmann's (Markenseite, 6 Produkte). Keine Eierangabe gefunden."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Thomy Mayonnaise / Thomynaise",
+    "examples": [
+      "Thomy Mayonnaise französische Art 265 g",
+      "Thomy Thomynaise 280 g"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "Freiland",
+    "eggOrigin": "nicht angegeben (Herstellung Basel/CH, Squeeze-Flasche Polen)",
+    "evidence": [
+      "https://www.thomy.ch/de/produkte/mayonnaise/mayonnaise-francaise/",
+      "https://www.thomy.ch/de/produkte/mayonnaise",
+      "https://www.aldi-suisse.ch/de/produkt/thomy-mayonnaise-franzoesische-art-000000000288215001",
+      "https://www.aldi-suisse.ch/de/produkte/vorraete/dressings-oele-saucen/k/158816141843305703"
+    ],
+    "confidence": "medium",
+    "note": "thomy.ch: Mayonnaise à la Française nur mit Eiern «aus kontrollierter Freilandhaltung»; Thomynaise-Seiten verweisen auf dieselbe Aussage. Herkunft der Eier nennt Thomy für die Schweiz nicht. Migipedia-Community schreibt «mehrere europäische Länder» (nicht offiziell); ein österreichisches Gastro-Datenblatt nennt «Eier EU und Nicht-EU» (anderes Produkt). M-Infoline (ca. 2022): wegen Vogelgrippe-Stallpflicht wurde die Freiland-Deklaration auf der Thomynaise-Tube angepasst. Haltung Freiland belegt, Land nicht: darum eggStandard unbekannt. Wird das Land EU bestätigt, wäre es EU Freiland."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Le Gusto Mayonnaise",
+    "examples": [
+      "Le Gusto Mayonnaise Classic 265 g",
+      "Le Gusto Mayonnaise Light 265 g"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "Boden (Light); Classic nicht angegeben",
+    "eggOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/le-gusto-mayonnaise-classic-000000000288445001",
+      "https://www.codecheck.info/p/lebensmittel/mayo-ketchup-senf/mayonnaise/le-gusto-mayonnaise-light.html",
+      "https://de.openfoodfacts.org/produkt/4099200408446/mayonnaise-light-mit-freilandeiern-aldi"
+    ],
+    "confidence": "low",
+    "note": "aldi-suisse.ch zeigt keine Zutaten. Codecheck (Sema GmbH Allschwil / Aldi Schweiz): «Eigelb pasteurisiert 5% (aus Bodenhaltung)»; OFF (DE/CH): «jaune d'oeuf pasteurisé 5 % (d'élevage au sol)», obwohl der OFF-Produktname «mit Freilandeiern» lautet. Classic nicht belegt."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Le Gusto Mayonnaise-Spezialitäten",
+    "examples": [
+      "Thunfisch",
+      "Tartare",
+      "Knoblauch",
+      "Senf"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "unbekannt",
+    "eggOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/le-gusto-mayonnaise-spezialitaet-thunfisch-000000000492869004"
+    ],
+    "confidence": "low",
+    "note": "Produktseite ohne Zutaten (nur MSC-Logo beim Thunfisch)."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi BIO Mayonnaise",
+    "examples": [
+      "BIO Mayonnaise 265 g"
+    ],
+    "eggStandard": "EU-Bio",
+    "eggHousing": "Bio",
+    "eggOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/bio-mayonnaise-000000000000616562"
+    ],
+    "confidence": "medium",
+    "note": "aldi-suisse.ch zeigt das EU-Bio-Logo, keine Knospe, keine Zutaten. EU-Bio gilt für das Produkt; Land der Eier unbekannt."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Heinz Feinkostsaucen",
+    "examples": [
+      "Heinz Andalouse",
+      "Heinz Feinkostsauce Knoblauch / Cocktail / Mango-Curry"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "unbekannt",
+    "eggOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkte/vorraete/dressings-oele-saucen/k/158816141843305703"
+    ],
+    "confidence": "low",
+    "note": "Dass diese Saucen Mayonnaise-basiert sind, ist eine Annahme aus dem Namen; Eierangaben nicht gesehen."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Thomy Mayonnaise / Thomynaise",
+    "examples": [
+      "Thomy Mayonnaise",
+      "Thomy Mayonnaise Senf"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "Freiland",
+    "eggOrigin": "nicht angegeben (Herstellung Basel/CH, Squeeze-Flasche Polen)",
+    "evidence": [
+      "https://www.thomy.ch/de/produkte/mayonnaise/mayonnaise-francaise/",
+      "https://www.thomy.ch/de/produkte/mayonnaise",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13575/s/thomy-mayonnaise-0001091/category/2/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15701/s/thomy-mayonnaise-senf-5107012/category/2/"
+    ],
+    "confidence": "medium",
+    "note": "thomy.ch: Mayonnaise à la Française nur mit Eiern «aus kontrollierter Freilandhaltung»; Thomynaise-Seiten verweisen auf dieselbe Aussage. Herkunft der Eier nennt Thomy für die Schweiz nicht. Migipedia-Community schreibt «mehrere europäische Länder» (nicht offiziell); ein österreichisches Gastro-Datenblatt nennt «Eier EU und Nicht-EU» (anderes Produkt). M-Infoline (ca. 2022): wegen Vogelgrippe-Stallpflicht wurde die Freiland-Deklaration auf der Thomynaise-Tube angepasst. Haltung Freiland belegt, Land nicht: darum eggStandard unbekannt. Wird das Land EU bestätigt, wäre es EU Freiland."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Kania Mayonnaise",
+    "examples": [
+      "Kania Mayonnaise classic/light 265 g",
+      "Kania Mayonnaise Squeezer"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "unbekannt",
+    "eggOrigin": "nicht angegeben",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13580/s/mayonnaise-0003216/category/2/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16540/s/mayonnaise-squeezer-0011319/category/2/"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch zeigt keine Zutaten. Kania-Delikatess-Mayonnaise in Deutschland: Bodenhaltung (supermarktcheck.de); das ist ein anderes Produkt und hier nicht übernommen."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Kania Mayonnaise-Spezialitäten",
+    "examples": [
+      "Mayonnaise à l'ail / Knoblauch 265 g",
+      "weitere Sorten"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "Freiland (Knoblauch-Sorte)",
+    "eggOrigin": "nicht angegeben (Produkt in der Schweiz hergestellt)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13579/s/mayonnaise-spezialitaeten-0003134/category/2/",
+      "https://world.openfoodfacts.org/product/20630867/mayonnaise-a-l-ail-lidl"
+    ],
+    "confidence": "low",
+    "note": "OFF (OCR der Packung, CH): «4,5% jaune d'œuf* … *d'élevage en plein air … Produit en Suisse». Andere Sorten nicht geprüft."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Thomy Mayonnaise / Thomynaise",
+    "examples": [
+      "Thomy Mayonnaise à la française 2x265 g",
+      "Thomy Mayonnaise mit Senf 2x265 g"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "Freiland",
+    "eggOrigin": "nicht angegeben (Herstellung Basel/CH, Squeeze-Flasche Polen)",
+    "evidence": [
+      "https://www.thomy.ch/de/produkte/mayonnaise/mayonnaise-francaise/",
+      "https://www.thomy.ch/de/produkte/mayonnaise",
+      "https://www.denner.ch/de/aktionen/thomy-mayonnaise-mit-senf~p1035733",
+      "https://www.denner.ch/de/aktionen-und-sortiment/thomy-mayonnaise-a-la-francaise~p1021714"
+    ],
+    "confidence": "medium",
+    "note": "thomy.ch: Mayonnaise à la Française nur mit Eiern «aus kontrollierter Freilandhaltung»; Thomynaise-Seiten verweisen auf dieselbe Aussage. Herkunft der Eier nennt Thomy für die Schweiz nicht. Migipedia-Community schreibt «mehrere europäische Länder» (nicht offiziell); ein österreichisches Gastro-Datenblatt nennt «Eier EU und Nicht-EU» (anderes Produkt). M-Infoline (ca. 2022): wegen Vogelgrippe-Stallpflicht wurde die Freiland-Deklaration auf der Thomynaise-Tube angepasst. Haltung Freiland belegt, Land nicht: darum eggStandard unbekannt. Wird das Land EU bestätigt, wäre es EU Freiland."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mayonnaise",
+    "examples": [
+      "Denner Mayonnaise 265 g",
+      "Denner Mayonnaise Light"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "unbekannt",
+    "eggOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.denner.ch//de/aktionen/article/denner-mayonnaise/",
+      "https://ch.openfoodfacts.org/produkt/7610029196276/mayonnaise-light-denner"
+    ],
+    "confidence": "low",
+    "note": "Denner-Seite (Snippet): 265 g, CHF 1.50; Seite selbst lieferte 404. OFF Mayonnaise Light: nur «Eigelb», keine Haltung."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Hero Saucen (Mayonnaise-basiert)",
+    "examples": [
+      "Hero Sauce Tartare",
+      "Hero Sauce Cocktail",
+      "Hero Sauce Knoblauch",
+      "Hero Sauce Curry"
+    ],
+    "eggStandard": "unbekannt",
+    "eggHousing": "unbekannt",
+    "eggOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/hero-sauce-tartare~p1023648"
+    ],
+    "confidence": "low",
+    "note": "Auf denner.ch in Aktion gesehen; keine Zutaten geprüft."
+  }
+]

@@ -1,0 +1,228 @@
+// Writes a plain-text version of the app for AI agents and other programs into public/:
+//   /llms.txt                 entry point: method, scales, index of all files
+//   /quellen.md               method and sources in full
+//   /<store>.md               all categories of a store with their rankings in short
+//   /<store>/<category>.md    one ranking with every detail behind each entry
+//   /daten/katalog.json       the complete generated catalog
+//   /recherche/*              raw research files
+// Runs before `next build` and `next dev` (package.json pre-scripts). Output is gitignored.
+import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const SITE = "https://tierwohl.flaessig.com";
+const REPO = "https://github.com/entropicbloom/no-cruelty";
+const catalog = JSON.parse(readFileSync(join(root, "data/shop-catalog.json"), "utf8"));
+const { stores, categories } = JSON.parse(readFileSync(join(root, "lib/taxonomy.json"), "utf8"));
+
+const GRADE = { SEHR_GUT: "Sehr gut", GUT: "Gut", AUSREICHEND: "Ausreichend", UNBEFRIEDIGEND: "Unbefriedigend" };
+const KIND = {
+  direct: "Direkt: das Label auf der Packung ist von der Quelle selbst bewertet.",
+  mapped:
+    "Bewertet als: Eigenmarke, die die Quelle nicht einzeln bewertet. Gezeigt ist die Bewertung des zertifizierten Labels, das die Marke trägt (Zuordnung durch dieses Projekt, nicht durch den STS).",
+  derived:
+    "Abgeleitet: Bewertung des Rohstoffs übernommen (Milch für Milchprodukte, Fleisch der enthaltenen Tierart für Wurst, bei Mischungen die schlechteste Tierart, Eier für Teigwaren und Mayonnaise). Dieselbe Art haben auch Zuchtfisch und Meeresfrüchte, bewertet über ihr Zertifikat (ALI-Benchmark), und Truthahn und Lamm, bewertet über den Standard, den sie erfüllen (STS-Punkte aus der Coop-Tierwohlmatrix 2023).",
+  floor:
+    "Mindestwert: das eigentliche Label ist nicht bewertet. Gezeigt ist der Wert, den die Herkunft mindestens garantiert (Schweizer oder EU-Gesetz, bei Schweizer Bio ohne Knospe RAUS). Das tatsächliche Tierwohl kann besser sein, die Punkte sind eine Obergrenze.",
+  none: "Ohne Bewertung: für dieses Produkt gibt es keine Tierwohl-Bewertung der Labels.",
+};
+const CONFIDENCE = {
+  high: "hoch (Label und Herkunft im Sortiment belegt)",
+  medium: "mittel (teilweise belegt, Packung prüfen)",
+  low: "tief (Label oder Herkunft nicht eindeutig belegt)",
+};
+const sourceById = Object.fromEntries(catalog.sources.map((s) => [s.id, s]));
+const date = new Date(catalog.generated).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
+
+// Same ordering as rank() in lib/shop.ts
+const key = (i) =>
+  i.kind === "none" ? 10_000 : i.points != null ? i.points - (i.kind === "floor" ? 0.5 : 0) : i.aliScore != null ? 1000 + (10 - i.aliScore) : 9_000;
+const rank = (items) => [...items].sort((a, b) => key(a) - key(b) || a.label.localeCompare(b.label, "de"));
+const isSts = (i) => i.kind !== "none" && i.points != null;
+const isAli = (i) => i.kind !== "none" && i.points == null && i.aliScore != null;
+
+/** "derived" also covers farmed fish (certificate) and turkey/lamb (standard from the Matrix 2023). */
+function kindText(i) {
+  if (i.kind === "derived" && isAli(i))
+    return "Zertifikat: der Fisch trägt ein Zuchtfisch-Zertifikat, dessen Tierwohl-Vorgaben das Aquatic Life Institute bewertet.";
+  if (i.kind === "derived" && i.sourceId === "coop-tierwohlmatrix-2023")
+    return "Abgeleitet: gezeigt sind die STS-Punkte des Standards oder Rohstoffs unter «Bewertet als», aus der Coop-Tierwohlmatrix 2023, weil der aktuelle Label-Kompass diesen Standard oder diese Tierart nicht bewertet.";
+  return KIND[i.kind];
+}
+
+function score(i) {
+  if (isSts(i)) {
+    const g = i.grade ? `, Stufe ${i.kind === "floor" ? "mindestens " : ""}${GRADE[i.grade]}` : ", ohne Stufe (ältere STS-Punkte)";
+    const ws = Math.round(100 * (1 - i.points / catalog.pointsMax));
+    return `Tierwohl-Wert ${i.kind === "floor" ? "mindestens " : ""}${ws} von 100 (${i.kind === "floor" ? "höchstens " : ""}${i.points} fehlende STS-Punkte)${g}`;
+  }
+  if (isAli(i)) return `${i.aliScore} von 10 Punkten (ALI-Benchmark, mehr ist besser)`;
+  return "keine Bewertung";
+}
+
+function itemMd(i, place) {
+  const src = i.sourceId ? sourceById[i.sourceId] : null;
+  const lines = [`### ${place ? `${place}. ` : ""}${i.label}`, ""];
+  const add = (k, v) => v && lines.push(`- ${k}: ${v}`);
+  add("Bewertung", score(i));
+  add("Art der Bewertung", kindText(i));
+  add("Bewertet als", i.ratedAs);
+  if (src) add("Quelle der Bewertung", `${src.name} (${src.publisher}), ${i.sourceUrl ?? src.url}`);
+  add("Zuordnung", i.basis && `${i.basis}${i.basisUrl ? ` Beleg: ${i.basisUrl}` : ""}`);
+  add("Herkunft", i.origin);
+  add("Beispielprodukte", i.examples);
+  add("Hinweis", i.note);
+  add("Sicherheit der Sortimentsangabe", CONFIDENCE[i.confidence]);
+  if (i.evidence?.length) lines.push(`- Im Sortiment laut: ${i.evidence.join(", ")}`);
+  lines.push(`- Eintrag in der App: ${SITE}/${i.store}/${i.category}#${i.id}`);
+  return lines.join("\n");
+}
+
+/** Places with ties: equal sort key, equal place. */
+function places(list) {
+  let prev = null, place = 0;
+  return list.map((i, n) => {
+    if (key(i) !== prev) place = n + 1;
+    prev = key(i);
+    return [i, place];
+  });
+}
+
+function table(list, ranked = true) {
+  const rows = places(list).map(([i, p]) => `| ${ranked ? p : ""} | ${i.label} | ${score(i)} | ${i.kind} |`);
+  return ["| Rang | Label | Bewertung | Art |", "|---|---|---|---|", ...rows].join("\n");
+}
+
+const COMPARE = `So vergleichst du zwei Einträge:
+- Die App zeigt einen Tierwohl-Wert von 0 bis 100, mehr ist besser: 100 × (1 − STS-Punkte / ${catalog.pointsMax}). Er ist nur eine Umrechnung der STS-Punkte und ändert die Reihenfolge nicht.
+- STS-Punkte zählen, was einem Label bis zur Bestwertung des Schweizer Tierschutz STS fehlt. Weniger Punkte sind besser, 0 ist die Bestwertung, 54 der höchste vergebene Wert. Zum Einordnen: das Schweizer Gesetz liegt je nach Tierart bei 35 bis 42 Punkten, das EU-Gesetz bei 45 bis 51, Produkte ohne geprüfte Standards weltweit bei 51 bis 54.
+- Bei der Art «floor» (Mindestwert) sind die STS-Punkte eine Obergrenze und der Tierwohl-Wert eine Untergrenze: das Produkt ist mindestens so gut, vielleicht besser. Bei gleichen Punkten steht ein Mindestwert deshalb vor einer festen Bewertung.
+- Einträge «ohne Stufe» stammen aus der Coop-Tierwohlmatrix 2023 (ältere STS-Punkte). Der STS hat seine Methode seither teils angepasst, der Vergleich mit aktuellen Label-Kompass-Punkten ist nur ungefähr.
+- ALI-Punkte (Zuchtfisch, 0 bis 10, mehr ist besser) sind eine andere Skala und nicht mit STS-Punkten vergleichbar.
+- Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Die Gründe für einen Punktunterschied (Auslauf, Platz, Transport, Schlachtung usw.) stehen auf der Seite des Labels im STS-Label-Kompass, verlinkt bei «Quelle der Bewertung».`;
+
+const out = join(root, "public");
+for (const s of stores) rmSync(join(out, s.id), { recursive: true, force: true });
+for (const d of ["daten", "recherche"]) rmSync(join(out, d), { recursive: true, force: true });
+mkdirSync(out, { recursive: true });
+const write = (rel, text) => {
+  mkdirSync(dirname(join(out, rel)), { recursive: true });
+  writeFileSync(join(out, rel), text.trimEnd() + "\n");
+};
+
+const index = [];
+for (const s of stores) {
+  const storeParts = [
+    `# Tierwohl-Rangliste bei ${s.name}`,
+    "",
+    `Alle Produktgruppen mit tierischen Produkten bei ${s.name}, Labels und Marken nach Tierwohl sortiert. Sortiment Stand ${date}. Details pro Gruppe in der verlinkten Datei. Methode: ${SITE}/quellen.md`,
+  ];
+  for (const c of categories) {
+    const items = rank(catalog.items.filter((i) => i.store === s.id && i.category === c.id));
+    const sts = items.filter(isSts), ali = items.filter(isAli), rest = items.filter((i) => !isSts(i) && !isAli(i));
+    const rel = `${s.id}/${c.id}.md`;
+    index.push({ s, c, rel, n: items.length });
+    const note = catalog.categoryNotes[c.id];
+    const parts = [
+      `# ${c.name} bei ${s.name}: Labels nach Tierwohl`,
+      "",
+      `${items.length} Labels und Marken. Sortiment Stand ${date}, kann je nach Filiale abweichen. Webseite: ${SITE}/${s.id}/${c.id}. Methode und alle Quellen: ${SITE}/quellen.md`,
+    ];
+    if (note) parts.push("", `Hinweis zur Produktgruppe: ${note}`);
+    parts.push("", COMPARE);
+    if (!items.length) parts.push("", `Für diese Produktgruppe sind bei ${s.name} keine Labels erfasst.`);
+    const section = (title, list, ranked) => {
+      if (!list.length) return;
+      parts.push("", `## ${title}`, "", table(list, ranked), "");
+      for (const [i, p] of places(list)) parts.push(itemMd(i, ranked ? p : null), "");
+    };
+    section("Rangliste nach STS-Punkten", sts, true);
+    section("Zuchtfisch nach Zertifikat (ALI-Benchmark)", ali, true);
+    section("Ohne Tierwohl-Bewertung", rest, false);
+    write(rel, parts.join("\n"));
+    if (items.length) {
+      storeParts.push("", `## ${c.name}`, "", `Details: ${SITE}/${rel}`);
+      if (sts.length) storeParts.push("", "Nach STS-Punkten:", "", table(sts));
+      if (ali.length) storeParts.push("", "Zuchtfisch nach ALI-Benchmark (eigene Skala):", "", table(ali));
+      if (rest.length) storeParts.push("", "Ohne Tierwohl-Bewertung:", "", table(rest, false));
+    }
+  }
+  write(`${s.id}.md`, storeParts.join("\n"));
+}
+
+const sourcesMd = catalog.sources.map((s) => `- ${s.name}, ${s.publisher}${s.year ? `, ${s.year}` : ""}: ${s.url}\n  Skala: ${s.scale}`).join("\n");
+
+const METHOD = `## Was bewertet wird
+
+Die Ranglisten vergleichen die Vorgaben der Labels: Auslauf, Platz, Transport, Schlachtung und mehr. Sie sagen nichts über einzelne Betriebe oder ein bestimmtes Produkt aus. Hauptquelle ist der STS-Label-Kompass des Schweizer Tierschutz STS (Nachfolger von «Essen mit Herz»). Er bewertet Rind, Kalb, Schwein, Poulet, Eier und Milch in vier Stufen (Sehr gut, Gut, Ausreichend, Unbefriedigend) und zählt die Punkte, die einem Label bis zur Bestwertung fehlen. Weniger Punkte sind besser.
+
+## Wie Produkte zu einer Bewertung kommen
+
+Jeder Eintrag hat eine Art der Bewertung (Feld \`kind\` in katalog.json):
+${Object.entries(KIND).map(([k, v]) => `- ${k}: ${v}`).join("\n")}
+
+Ältere STS-Punkte: Manche Standards bewertet der aktuelle Label-Kompass nicht, etwa EU-Bio, BTS-Poulet, Truthahn oder Lamm. Dafür gelten die STS-Punkte, die Coop 2023 in seiner Tierwohlmatrix veröffentlicht hat. Sie haben keine Stufe und sind mit «STS 2023» markiert.
+
+Stufen: Eine Stufe wird nur genannt, wenn der Label-Kompass sie selbst vergibt. Der STS veröffentlicht keine Punktgrenzen der Stufen. Aus den bewerteten Labels abgeleitet liegen sie ungefähr bei: Sehr gut bis ${catalog.gradeThresholds[0].maxPoints}, Gut bis ${catalog.gradeThresholds[1].maxPoints}, Ausreichend bis ${catalog.gradeThresholds[2].maxPoints}, Unbefriedigend darüber (Maximum ${catalog.pointsMax}).
+
+${COMPARE}`;
+
+write(
+  "quellen.md",
+  `# Tierwohl im Laden: Quellen und Methode
+
+${METHOD}
+
+## Quellen der Bewertungen
+
+${sourcesMd}
+
+## Sortiment
+
+Welche Labels ein Laden führt, wurde am ${date} aus Online-Shops, Produktseiten und Berichten der Händler erhoben. Jeder Eintrag nennt seine Belege. Das Angebot wechselt und unterscheidet sich zwischen Filialen.
+
+Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner oder dem STS. Quellcode, Build-Skripte und alle Korrekturen: ${REPO}`,
+);
+
+// Raw data and research
+mkdirSync(join(out, "daten"), { recursive: true });
+cpSync(join(root, "data/shop-catalog.json"), join(out, "daten/katalog.json"));
+const research = readdirSync(join(root, "research")).filter((f) => /\.(md|json)$/.test(f)).sort();
+for (const f of research) cpSync(join(root, "research", f), join(out, "recherche", f));
+
+write(
+  "llms.txt",
+  `# Tierwohl im Laden
+
+> Schweizer Web-App: Labels und Marken tierischer Produkte bei Migros, Coop, Aldi, Lidl und Denner, nach Tierwohl sortiert. Bewertungen vom Schweizer Tierschutz STS (STS-Label-Kompass, ältere STS-Punkte aus der Coop-Tierwohlmatrix 2023) und für Zuchtfisch vom Aquatic Life Institute. Alle Texte auf Deutsch. Sortiment Stand ${date}.
+
+Diese Dateien sind für KI-Agenten und andere Programme gedacht. Jede Rangliste gibt es als Markdown mit allen Details: Punkte, Stufe, wie die Bewertung zustande kam, Zuordnung mit Beleg, Hinweise und die Quellen fürs Sortiment. Damit lässt sich beantworten, warum ein Produkt vor einem anderen steht.
+
+${COMPARE}
+
+## Methode und Daten
+
+- [Quellen und Methode](${SITE}/quellen.md): Bewertungsarten, Skalen, alle Quellen
+- [Katalog als JSON](${SITE}/daten/katalog.json): alle ${catalog.items.length} Einträge mit allen Feldern; Feldbeschreibung in ${REPO}/blob/main/lib/shop.ts
+- [Quellcode und Korrekturen](${REPO}): Build-Skript scripts/build_shop_catalog.py, Korrekturen nach Prüfung in scripts/corrections.py
+
+## Läden
+
+${stores.map((s) => `- [${s.name}](${SITE}/${s.id}.md): alle Produktgruppen in Kurzform`).join("\n")}
+
+## Ranglisten pro Laden und Produktgruppe
+
+${index
+  .filter((x) => x.n)
+  .map((x) => `- [${x.c.name} bei ${x.s.name}](${SITE}/${x.rel}): ${x.n} Labels und Marken`)
+  .join("\n")}
+
+## Optional
+
+Rohrecherche, teilweise auf Englisch. Einzelne Aussagen sind durch spätere Prüfungen überholt; massgeblich ist katalog.json.
+
+${research.map((f) => `- [${f}](${SITE}/recherche/${f})`).join("\n")}`,
+);
+
+console.log(`agent docs: ${index.length} rankings, ${research.length} research files`);

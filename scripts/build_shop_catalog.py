@@ -88,15 +88,16 @@ SOURCES = [
 ]
 
 CATEGORY_NOTES = {
-    "turkey": "Der STS-Label-Kompass bewertet Truthahn nicht. Für Schweizer Truthahn zeigen wir ältere STS-Punkte von 2023, ohne Stufe.",
-    "lamb": "Für Lamm gibt es keine aktuelle Label-Bewertung. Bekannt ist nur der STS-Wert für die Schweizer Gesetzgebung.",
+    "turkey": "Die Werte für Truthahn beruhen auf STS-Punkten von 2023 (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
+    "lamb": "Die Werte für Lamm beruhen auf dem STS-Wert von 2023 für Schweizer Lamm (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "other_meat": "Für Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung von Labels.",
     "fish_seafood": "Für Wildfang gibt es keine Tierwohl-Bewertung, MSC bewertet Bestände, nicht das Tierwohl. Zuchtfisch-Zertifikate wie ASC bewertet das Aquatic Life Institute, Bio Suisse und EU-Bio sind dort nicht enthalten.",
     "cheese": "Käse, Butter und Joghurt übernehmen die Milch-Bewertung des Labels. Das gilt nur für Kuhmilch.",
     "cream_butter": "Butter und Rahm übernehmen die Milch-Bewertung des Labels.",
     "yogurt_quark": "Joghurt und Quark übernehmen die Milch-Bewertung des Labels.",
     "charcuterie": "Wurst und Aufschnitt übernehmen die Fleisch-Bewertung der enthaltenen Tierart, bei Mischungen die schlechteste.",
-    "egg_products": "Eierteigwaren übernehmen die Bewertung der verwendeten Eier, wenn der Hersteller sie angibt.",
+    "egg_products": "Bewertet nach den Eiern, die der Hersteller angibt.",
+    "mayonnaise": "Bewertet nach den Eiern, die der Hersteller angibt.",
 }
 
 # English helper text the research agents put in brackets; not part of the pack name.
@@ -311,3 +312,69 @@ if problems:
     print(f"\n{len(problems)} problems:")
     for p in problems:
         print("  " + p)
+
+# ---------------------------------------------------------------------------
+# Source file for the photo scanner (/scan): Label-Kompass ratings plus the
+# retailer labels from the shop catalog that carry a Kompass grade, as aliases.
+# ---------------------------------------------------------------------------
+GRADE_KEY = {"Sehr gut": "SEHR_GUT", "Gut": "GUT", "Ausreichend": "AUSREICHEND", "Unbefriedigend": "UNBEFRIEDIGEND"}
+SCAN_TYPES = {
+    "beef": ("Rindfleisch", "Beef"), "veal": ("Kalbfleisch", "Veal"), "pork": ("Schweinefleisch", "Pork"),
+    "chicken": ("Pouletfleisch", "Chicken"), "eggs": ("Eier", "Eggs"), "milk": ("Milch", "Milk"),
+}
+kompass_src = json.loads((ROOT / "research" / "label-kompass-2026-11.json").read_text())
+scan_entries, seen_scan = [], set()
+
+def add_scan(cat, label, grade_key, points, **extra):
+    k = (cat, norm_key(label))
+    if k in seen_scan:
+        return
+    seen_scan.add(k)
+    scan_entries.append({"productType": cat, "label": label, "tier": grade_key, "metrics": {"points": points}, **extra})
+
+def norm_key(s):
+    return " ".join(s.lower().replace("-", " ").split())
+
+for r in kompass_src["ratings"]:
+    add_scan(r["category"], r["label"].replace("CH- Tierwohl", "CH-Tierwohl"), GRADE_KEY[r["grade"]], r["points"],
+             citations=[{"title": f"STS-Label-Kompass: {r['label']}", "url": r["url"]}])
+for i in items:
+    if i["category"] not in SCAN_TYPES or not i.get("grade") or i["kind"] not in ("direct", "mapped", "floor"):
+        continue
+    if i["kind"] == "direct" and norm_key(i["label"]) == norm_key(i.get("ratedAs") or ""):
+        continue
+    notes = f"Bewertet als {i['ratedAs']}." if i.get("ratedAs") else None
+    if i.get("basis"):
+        notes = f"{notes} Zuordnung: {i['basis']}" if notes else f"Zuordnung: {i['basis']}"
+    cites = [{"title": "STS-Label-Kompass", "url": i["sourceUrl"]}] if i.get("sourceUrl") else []
+    if i.get("basisUrl"):
+        cites.append({"title": "Beleg für die Zuordnung", "url": i["basisUrl"]})
+    extra = {"notes": notes, "citations": cites}
+    if i["kind"] == "floor":
+        extra["caveat"] = "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein."
+    if i.get("note"):
+        extra["caveat"] = f"{extra.get('caveat', '')} {i['note']}".strip()
+    add_scan(i["category"], i["label"], i["grade"], i["points"], **{k: v for k, v in extra.items() if v})
+
+scan_source = {
+    "id": "sts-label-kompass",
+    "name": "STS-Label-Kompass",
+    "publisher": "Schweizer Tierschutz STS",
+    "url": "https://sts-label-kompass.ch/label-produkt-suchen/",
+    "language": "de",
+    "region": "CH",
+    "scoreSystem": {
+        "type": "tiered",
+        "tiers": [
+            {"key": "SEHR_GUT", "rank": 1, "label": "Sehr gut", "color": "green", "description": "Stufe im STS-Label-Kompass"},
+            {"key": "GUT", "rank": 2, "label": "Gut", "color": "yellow", "description": "Stufe im STS-Label-Kompass"},
+            {"key": "AUSREICHEND", "rank": 3, "label": "Ausreichend", "color": "orange", "description": "Stufe im STS-Label-Kompass"},
+            {"key": "UNBEFRIEDIGEND", "rank": 4, "label": "Unbefriedigend", "color": "red", "description": "Stufe im STS-Label-Kompass"},
+        ],
+        "secondaryMetric": {"key": "points", "name": "Punkte bis zur Bestwertung", "lowerIsBetter": True},
+    },
+    "productTypes": {k: {"de": v[0], "en": v[1]} for k, v in SCAN_TYPES.items()},
+    "entries": scan_entries,
+}
+(ROOT / "data" / "sources" / "sts-label-kompass.json").write_text(json.dumps(scan_source, ensure_ascii=False, indent=1) + "\n")
+print(f"scanner source: {len(scan_entries)} entries")

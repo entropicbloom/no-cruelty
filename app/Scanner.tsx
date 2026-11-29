@@ -312,11 +312,11 @@ function ManualPanel({
 
 function TierDot({ tier }: { tier: string }) {
   const color =
-    tier === "TOP" || tier === "EXCELLENT"
+    tier === "SEHR_GUT" || tier === "TOP"
       ? "bg-top"
-      : tier === "OK" || tier === "GOOD"
+      : tier === "GUT" || tier === "OK"
       ? "bg-ok"
-      : tier === "UNCOOL" || tier === "POOR"
+      : tier === "AUSREICHEND" || tier === "UNCOOL"
       ? "bg-uncool"
       : "bg-nogo";
   return <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${color}`} aria-hidden />;
@@ -415,7 +415,8 @@ function MatchCard({
       : match.tier.color === "orange"
       ? "bg-uncool"
       : "bg-nogo";
-  const steps = match.entry.metrics?.steps;
+  const metric = match.source.scoreSystem.secondaryMetric;
+  const metricValue = metric ? match.entry.metrics?.[metric.key] : undefined;
   return (
     <div
       className={`overflow-hidden rounded-2xl border border-line bg-white ${
@@ -442,11 +443,11 @@ function MatchCard({
         <div className="text-ink">
           <span className="text-muted">Label:</span> <span className="font-medium">{match.entry.label}</span>
         </div>
-        {typeof steps === "number" && (
+        {metric && typeof metricValue === "number" && (
           <div className="text-ink">
-            <span className="text-muted">Schritte zum Optimum:</span>{" "}
-            <span className="font-medium">{steps}</span>{" "}
-            <span className="text-muted">(weniger ist besser)</span>
+            <span className="text-muted">{metric.name}:</span>{" "}
+            <span className="font-medium">{metricValue}</span>{" "}
+            {metric.lowerIsBetter && <span className="text-muted">(weniger ist besser)</span>}
           </div>
         )}
         {match.entry.notes && (

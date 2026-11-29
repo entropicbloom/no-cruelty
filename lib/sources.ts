@@ -1,7 +1,7 @@
 import type { Entry, LookupMatch, Source, Tier } from "./types";
-import essenmitherz from "../data/sources/essenmitherz.ch.json";
+import stsKompass from "../data/sources/sts-label-kompass.json";
 
-const CURATED: Source[] = [essenmitherz as unknown as Source].filter((s) => !s.aiGenerated);
+const CURATED: Source[] = [stsKompass as unknown as Source].filter((s) => !s.aiGenerated);
 
 let extraSources: Source[] = [];
 
@@ -86,6 +86,13 @@ export function sortMatches(matches: LookupMatch[]): LookupMatch[] {
   });
 }
 
+const STORE_WORDS = new Set(["coop", "migros", "aldi", "lidl", "denner"]);
+const GENERIC_WORDS = new Set([
+  "bio", "schweiz", "suisse", "swiss", "ch", "eu", "import", "aus", "der", "region",
+  "eier", "milch", "poulet", "rind", "schwein", "kalb", "fleisch", "beef", "angus",
+  "freiland", "freilandeier", "freilandhaltung", "boden", "bodenhaltung", "weide", "vollmilch", "drink",
+]);
+
 export function matchesIn(
   source: Source,
   productType: string,
@@ -94,20 +101,34 @@ export function matchesIn(
   const inScope = source.entries.filter((e: Entry) => e.productType === productType);
   if (inScope.length === 0) return [];
   const out: LookupMatch[] = [];
+  const push = (entry: Entry, cand: string, score: number) =>
+    out.push({ source, entry, tier: tierOf(source, entry.tier), matchedLabel: cand, matchScore: score });
   for (const cand of candidateLabels) {
     let best: { entry: Entry; score: number } | null = null;
     for (const entry of inScope) {
       const s = similarity(cand, entry.label);
       if (!best || s > best.score) best = { entry, score: s };
     }
-    if (best && best.score >= 0.55) {
-      out.push({
-        source,
-        entry: best.entry,
-        tier: tierOf(source, best.entry.tier),
-        matchedLabel: cand,
-        matchScore: best.score,
+    if (best && best.score >= 0.55) push(best.entry, cand, best.score);
+    // A bare brand ("M-Budget", "Prix Garantie") matches every entry whose name contains all its words,
+    // e.g. "M-Budget Schwein"; several variants (Schweiz, EU) are all returned. Store names are often
+    // printed next to the brand ("Coop Naturaplan"), so a second try drops them. Generic words alone
+    // ("Bio", "Schweiz") never match: at least one distinctive word is required.
+    if (best && best.score === 1) continue; // exact name: no variants
+    const all = normalize(cand).split(" ").filter(Boolean);
+    const withoutStore = all.filter((w) => !STORE_WORDS.has(w));
+    const tries = withoutStore.length < all.length ? [all, withoutStore] : [all];
+    for (const words of tries) {
+      const distinctive = words.some((w) => !GENERIC_WORDS.has(w) && !STORE_WORDS.has(w));
+      // a store name plus another word is a retailer brand ("Migros Bio")
+      const storeBrand = words.length >= 2 && words.some((w) => STORE_WORDS.has(w));
+      if (!distinctive && !storeBrand) continue;
+      const hits = inScope.filter((entry) => {
+        const tokens = new Set(normalize(entry.label).split(" "));
+        return words.every((w) => tokens.has(w));
       });
+      for (const entry of hits) if (!(entry === best?.entry && best.score >= 0.55)) push(entry, cand, 0.6);
+      if (hits.length) break;
     }
   }
   return out;

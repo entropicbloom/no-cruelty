@@ -34,7 +34,7 @@ If the product is clearly an animal product but doesn't match any of the keys ab
 KNOWN LABELS per product type (you may emit close variants — fuzzy matching is done downstream):
 ${labelLines}
 
-For labels, list ALL plausible candidates you see — official welfare/bio labels (e.g. "Bio Knospe", "Demeter", "IP-SUISSE"), retailer welfare brands (e.g. "Coop Naturafarm", "Migros Bio"), and the bare store/price-line (e.g. "M-Budget", "Prix Garantie", "M-Classic"). Include foreign-language equivalents when visible. If you see no labels and the product looks like a generic supermarket item, emit the relevant baseline ("CH-Gesetz" for Swiss origin without label, "EU-Gesetz" for EU origin without label, "weltweit" for non-EU import without label).
+For labels, list ALL plausible candidates you see — official welfare/bio labels (e.g. "Bio Knospe", "Demeter", "IP-SUISSE"), retailer welfare brands (e.g. "Coop Naturafarm", "Migros Bio"), and the bare store/price-line (e.g. "M-Budget", "Prix Garantie", "M-Classic"). Include foreign-language equivalents when visible. If you see no labels and the product looks like a generic supermarket item, emit the relevant baseline ("CH-Gesetzgebung" for Swiss origin without label, "EU Gesetzgebung" for EU origin without label, "Weltweit ohne geprüfte Standards" for non-EU import without label).
 
 Confidence:
 - high: product type is unambiguous AND at least one label is clearly readable

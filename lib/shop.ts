@@ -1,9 +1,10 @@
 import catalogJson from "../data/shop-catalog.json";
+import taxonomy from "./taxonomy.json";
 
 export type StoreId = "migros" | "coop" | "aldi" | "lidl" | "denner";
 export type Grade = "SEHR_GUT" | "GUT" | "AUSREICHEND" | "UNBEFRIEDIGEND";
 export type AnimalKey = "cow" | "calf" | "pig" | "hen" | "turkey" | "sheep" | "rabbit" | "fish";
-export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "sausage" | "noodle";
+export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "sausage" | "noodle" | "mayo";
 
 /**
  * direct  : the pack carries a label the source rates for this product type
@@ -63,13 +64,7 @@ export interface ShopCatalog {
 
 export const catalog = catalogJson as unknown as ShopCatalog;
 
-export const STORES: { id: StoreId; name: string }[] = [
-  { id: "migros", name: "Migros" },
-  { id: "coop", name: "Coop" },
-  { id: "aldi", name: "Aldi" },
-  { id: "lidl", name: "Lidl" },
-  { id: "denner", name: "Denner" },
-];
+export const STORES = taxonomy.stores as { id: StoreId; name: string }[];
 
 export interface Category {
   id: string;
@@ -80,23 +75,7 @@ export interface Category {
   keywords: string[];
 }
 
-export const CATEGORIES: Category[] = [
-  { id: "beef", name: "Rind", group: "Fleisch", animal: "cow", keywords: ["rindfleisch", "hackfleisch", "gehacktes", "steak", "entrecote", "burger", "siedfleisch", "beef"] },
-  { id: "veal", name: "Kalb", group: "Fleisch", animal: "calf", keywords: ["kalbfleisch", "kalbsbratwurst", "geschnetzeltes", "schnitzel", "veal"] },
-  { id: "pork", name: "Schwein", group: "Fleisch", animal: "pig", keywords: ["schweinefleisch", "kotelett", "speck", "filet", "nierstück", "bratspeck"] },
-  { id: "chicken", name: "Poulet", group: "Fleisch", animal: "hen", keywords: ["huhn", "hähnchen", "pouletbrust", "chicken", "geflügel", "nuggets", "flügeli"] },
-  { id: "turkey", name: "Truthahn", group: "Fleisch", animal: "turkey", keywords: ["trute", "truten", "pute", "geflügel"] },
-  { id: "lamb", name: "Lamm", group: "Fleisch", animal: "sheep", keywords: ["schaf", "lammfleisch", "gigot", "lammkotelett"] },
-  { id: "other_meat", name: "Weiteres Fleisch", group: "Fleisch", animal: "rabbit", keywords: ["kaninchen", "wild", "reh", "hirsch", "ziege", "gitzi", "pferd", "ente"] },
-  { id: "charcuterie", name: "Wurst und Aufschnitt", group: "Fleisch", animal: "pig", product: "sausage", keywords: ["wurst", "cervelat", "bratwurst", "schinken", "salami", "aufschnitt", "trockenfleisch", "bündnerfleisch", "wienerli"] },
-  { id: "milk", name: "Milch", group: "Milch und Eier", animal: "cow", product: "milk", keywords: ["vollmilch", "drink", "lait", "milchdrink"] },
-  { id: "cream_butter", name: "Butter und Rahm", group: "Milch und Eier", animal: "cow", product: "butter", keywords: ["butter", "rahm", "sahne", "vollrahm", "kaffeerahm", "doppelrahm"] },
-  { id: "cheese", name: "Käse", group: "Milch und Eier", animal: "cow", product: "cheese", keywords: ["gruyere", "emmentaler", "mozzarella", "raclette", "fondue", "hüttenkäse", "appenzeller", "tilsiter"] },
-  { id: "yogurt_quark", name: "Joghurt und Quark", group: "Milch und Eier", animal: "cow", product: "yogurt", keywords: ["jogurt", "yoghurt", "quark", "skyr", "dessert", "crème"] },
-  { id: "eggs", name: "Eier", group: "Milch und Eier", animal: "hen", product: "egg", keywords: ["ei", "freiland", "bodenhaltung", "freilandeier"] },
-  { id: "egg_products", name: "Eierteigwaren", group: "Milch und Eier", animal: "hen", product: "noodle", keywords: ["teigwaren", "nudeln", "pasta", "spätzli", "hörnli", "eiernudeln"] },
-  { id: "fish_seafood", name: "Fisch und Meeresfrüchte", group: "Fisch", animal: "fish", keywords: ["lachs", "forelle", "thunfisch", "crevetten", "garnelen", "zander", "egli", "muscheln", "dorsch", "pangasius"] },
-];
+export const CATEGORIES = taxonomy.categories as Category[];
 
 export const GRADE_NAMES: Record<Grade, string> = {
   SEHR_GUT: "Sehr gut",
@@ -154,4 +133,22 @@ export function norm(s: string) {
     .replace(/[̀-ͯ]/g, "")
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
+}
+
+/**
+ * STS points of the Swiss legal minimum per category, used as a reference tick on the scale.
+ * Label-Kompass "CH-Gesetzgebung" for the six rated species; dairy uses milk, egg products use eggs,
+ * charcuterie uses pork; turkey and lamb from the Coop Tierwohlmatrix 2023.
+ */
+export const CH_LAW_POINTS: Record<string, number> = {
+  beef: 36, veal: 36, pork: 35, chicken: 42, turkey: 42, lamb: 35, charcuterie: 35,
+  milk: 39, cream_butter: 39, cheese: 39, yogurt_quark: 39, eggs: 40, egg_products: 40, mayonnaise: 40,
+};
+
+/**
+ * Welfare score 0-100, more is better, for display only (ranking uses the STS points).
+ * 100 = STS best score (0 points missing), 0 = pointsMax (54) points missing.
+ */
+export function welfareScore(points: number): number {
+  return Math.round(100 * (1 - points / catalog.pointsMax));
 }

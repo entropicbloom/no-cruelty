@@ -1,55 +1,65 @@
 import Link from "next/link";
-import { AnimalGlyph } from "../components/Animals";
+import { AnimalGlyph, BookIcon, CameraIcon } from "../components/Animals";
 import { STORES } from "../lib/shop";
+
+const LOGO: Record<string, string> = {
+  migros: "/stores/migros.svg",
+  coop: "/stores/coop.svg",
+  aldi: "/stores/aldi.png",
+  lidl: "/stores/lidl.svg",
+  denner: "/stores/denner.svg",
+};
 
 export default function Start() {
   return (
-    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-6 pb-10 pt-10">
-      <div className="flex items-end gap-1" aria-hidden>
-        <AnimalGlyph animal="cow" size={58} />
-        <AnimalGlyph animal="pig" size={50} />
-        <AnimalGlyph animal="hen" size={40} />
-        <AnimalGlyph animal="sheep" size={46} />
+    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-5 pb-8 pt-8">
+      <div className="flex items-end gap-1 px-1" aria-hidden>
+        <AnimalGlyph animal="cow" size={52} />
+        <AnimalGlyph animal="pig" size={44} />
+        <AnimalGlyph animal="hen" size={36} />
+        <AnimalGlyph animal="sheep" size={42} />
       </div>
       <div className="mt-1 h-px w-full bg-ink/25" />
 
-      <h1 className="mt-8 text-[34px] font-semibold leading-[1.05] tracking-[-0.02em]">
-        Was im Regal ist gut für die Tiere?
-      </h1>
-      <p className="mt-3 max-w-[30ch] text-[16px] leading-snug text-muted">
-        Wähle deinen Laden. Danach siehst du die Labels jeder Produktgruppe nach Tierwohl sortiert.
-      </p>
+      <h1 className="mt-6 px-1 text-[30px] font-semibold leading-[1.05] tracking-[-0.02em]">Wo kaufst du ein?</h1>
 
-      <nav aria-label="Laden wählen" className="mt-9">
-        <ul className="divide-y divide-line border-y border-line">
-          {STORES.map((s) => (
-            <li key={s.id}>
+      <nav aria-label="Laden wählen" className="mt-5">
+        <ul className="grid grid-cols-2 gap-3">
+          {STORES.map((s, i) => (
+            <li key={s.id} className={i === STORES.length - 1 && STORES.length % 2 ? "col-span-2" : ""}>
               <Link
                 href={`/${s.id}`}
-                className="group flex items-baseline justify-between py-3.5 text-[30px] font-semibold tracking-[-0.02em] active:opacity-60"
+                className="flex h-[88px] items-center justify-center rounded-2xl border border-line bg-white px-4 shadow-[0_1px_0_#cdd4c6] active:translate-y-px active:shadow-none"
               >
-                {s.name}
-                <svg width="22" height="16" viewBox="0 0 22 16" className="text-ink/35 transition-transform group-hover:translate-x-1" aria-hidden>
-                  <path d="M1 8h19M13 1l7 7-7 7" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={LOGO[s.id]} alt={s.name} className="max-h-[52px] max-w-[75%] object-contain" />
               </Link>
             </li>
           ))}
         </ul>
       </nav>
 
-      <div className="mt-auto space-y-2 pt-12 text-[14px]">
-        <Link href="/scan" className="block underline decoration-line underline-offset-4 hover:decoration-ink">
-          Packung fotografieren und Label erkennen lassen
+      <div className="mt-6 grid grid-cols-2 gap-3">
+        <Link
+          href="/scan"
+          className="flex flex-col items-start gap-2 rounded-2xl border border-line bg-sheet p-4 text-[15px] font-medium leading-tight active:translate-y-px"
+        >
+          <CameraIcon size={32} />
+          Packung scannen
         </Link>
-        <Link href="/quellen" className="block underline decoration-line underline-offset-4 hover:decoration-ink">
-          Woher die Bewertungen kommen
+        <Link
+          href="/quellen"
+          className="flex flex-col items-start gap-2 rounded-2xl border border-line bg-sheet p-4 text-[15px] font-medium leading-tight active:translate-y-px"
+        >
+          <BookIcon size={32} />
+          Quellen und Methode
         </Link>
-        <p className="pt-3 text-[12px] leading-relaxed text-muted">
-          Unabhängiges Projekt ohne Verbindung zu den Detailhändlern. Bewertungen vom Schweizer Tierschutz STS und weiteren
-          genannten Quellen.
-        </p>
       </div>
+
+      <p className="mt-auto px-1 pt-10 text-[12px] leading-relaxed text-muted">
+        Unabhängiges Projekt ohne Verbindung zu den Detailhändlern. Bewertungen vom Schweizer Tierschutz STS und weiteren
+        genannten Quellen.
+      </p>
     </main>
   );
 }
