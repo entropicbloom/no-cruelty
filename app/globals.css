@@ -4,16 +4,37 @@
 
 :root {
   color-scheme: light;
+  --ink: #1e2b23;
 }
 
 html,
 body {
-  background: #fafaf7;
-  color: #0a0a0a;
+  background: #edf0e8;
+  color: #1e2b23;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
 * {
   -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid #1e2b23;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+
+/* The search field shows focus through its underline; draw a plain clear button in ink. */
+.search-input:focus-visible { outline: none; }
+.search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  height: 14px;
+  width: 14px;
+  cursor: pointer;
+  background: linear-gradient(45deg, transparent 43%, #1e2b23 43%, #1e2b23 57%, transparent 57%),
+    linear-gradient(-45deg, transparent 43%, #1e2b23 43%, #1e2b23 57%, transparent 57%);
 }

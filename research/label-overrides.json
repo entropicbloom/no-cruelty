@@ -1,0 +1,1266 @@
+{
+"mic0a81eec": [
+"Weide-Beef",
+"auch «Weiderind Aus der Region»"
+],
+"mi24096f95": [
+"Migros Bio Rind, Import",
+null
+],
+"micf6a2ca5": [
+"IP-SUISSE Rind",
+"z. B. Rinds-Entrecôte IP-SUISSE"
+],
+"mi771af15d": [
+"Migros / M-Classic Rind ohne Label",
+"Rindshackfleisch, Siedfleisch, Huftsteak"
+],
+"mi4ba21b23": [
+"M-Budget Rind",
+null
+],
+"mia39008b0": [
+"Sélection Irish Beef",
+"Entrecôte, Filet, Hohrücken"
+],
+"miea2b7b33": [
+"IP-SUISSE Kalb",
+"Plätzli, Geschnetzeltes, Piccata, Haxen"
+],
+"mid54b002d": [
+"Aus der Region IP-SUISSE Kalb",
+"Kalbsfilet, Kalbsnierstück"
+],
+"mie866697f": [
+"M-Classic / Migros Kalb ohne Label",
+null
+],
+"mifad4a8d7": [
+"IP-SUISSE Schwein",
+null
+],
+"mi38254b9d": [
+"Migros Bio Schwein, Schweiz",
+null
+],
+"mia6c8dae2": [
+"Migros Bio Schwein, Import",
+null
+],
+"mi43dd02ca": [
+"IP-SUISSE Wiesenschwein",
+null
+],
+"mi9bf3f2b4": [
+"M-Classic / Migros Schwein",
+null
+],
+"mi457b6b14": [
+"M-Budget Schwein",
+null
+],
+"mie1c6b354": [
+"Schweinefleisch Import (Deutschland)",
+"als Verarbeitungsfleisch"
+],
+"mi5307d35d": [
+"Migros Bio Poulet",
+null
+],
+"mi17d79218": [
+"M-Classic / Migros Poulet Schweiz",
+null
+],
+"mi92a1b365": [
+"M-Classic / Migros Poulet",
+null
+],
+"miefbb1f52": [
+"M-Budget Poulet",
+"Poulet, Pouletschenkel, Streifen"
+],
+"mi2c1ce516": [
+"Poulet Import (Brasilien)",
+null
+],
+"mi11e6b329": [
+"Trutensteaks Import (Ungarn, Deutschland)",
+null
+],
+"mide133eb8": [
+"Don Pollo Truten-Aufschnitt",
+null
+],
+"mi109ca41e": [
+"IP-SUISSE Lamm",
+"Lammgigot, Lammhackfleisch, Milchlamm"
+],
+"mia1330aa8": [
+"Aus der Region IP-SUISSE Lamm",
+"Lammfilet, Milchlamm-Gigot"
+],
+"mi616751b6": [
+"Lamm Import ohne Label",
+"Lammnierstück, Lammracks"
+],
+"mi22a2c3f0": [
+"M-Classic / Migros Kaninchen",
+null
+],
+"mi31f43446": [
+"Horse Line Pferdefleisch",
+"Steak, Filet, Entrecôte"
+],
+"mi3506c57a": [
+"Hirsch",
+"Hirsch-Entrecôte, Hirschpfeffer"
+],
+"miafb6cece": [
+"Rehschnitzel",
+"Theke, saisonal"
+],
+"mi934d547c": [
+"IP-SUISSE Wurst und Schinken",
+"Cervelas, Vorderschinken, Bratspeck"
+],
+"mi694bb865": [
+"IP-SUISSE Wiesenschwein Schinken und Speck",
+null
+],
+"mi1360241a": [
+"Migros Bio Charcuterie",
+"Salami, Bündnerfleisch, Rohschinken"
+],
+"mia41a1717": [
+"Aus der Region / Spécialité Suisse / Malbuner",
+null
+],
+"mi2f6d21f2": [
+"M-Budget Wurst und Aufschnitt",
+"Schinken, Cervelas, Bratwurst, Salami"
+],
+"mi64990d2d": [
+"Bündnerfleisch IGP (Sélection, Spécialité Suisse)",
+null
+],
+"mi32ea615a": [
+"Charcuterie Import (Italien, Spanien)",
+"Citterio, Beretta, Parma, Chorizo"
+],
+"mi9f8584aa": [
+"Migros Bio Eier Schweiz",
+null
+],
+"mid2983ec8": [
+"Freilandeier Schweiz IP-SUISSE",
+null
+],
+"mi1ad0330c": [
+"Aus der Region IP-SUISSE Freilandeier",
+null
+],
+"mi52b997b2": [
+"Demeter Eier Schweiz",
+null
+],
+"mi01fe9a32": [
+"Alnatura Demeter Eier",
+null
+],
+"mibc4f5c22": [
+"Migros Bio Eier, Import",
+null
+],
+"mi8eefcc7b": [
+"M-Budget Eier Bodenhaltung, Import",
+null
+],
+"mi69287405": [
+"M-Budget Freilandeier",
+"15 Stück"
+],
+"mia63ffddb": [
+"Migros High Protein Eier, Import",
+null
+],
+"mie5d2df89": [
+"Migros Eier Bodenhaltung Schweiz",
+null
+],
+"mi9ce2d8ed": [
+"Aus der Region IP-SUISSE Wiesenmilch",
+null
+],
+"mi2be44b9f": [
+"Migros Bio Milch",
+null
+],
+"mi4a5871fe": [
+"Demeter Vollmilch",
+null
+],
+"mie6366262": [
+"M-Budget Milch",
+"Packung zeigt IP-SUISSE"
+],
+"mi77989f51": [
+"Heidi Milch",
+"Bergmilch, Packung zeigt IP-SUISSE"
+],
+"mic45fbe70": [
+"Migros nachhaltige Milch",
+"früherer Migros-Standard"
+],
+"miebee44b0": [
+"Valflora Vollrahm IP-SUISSE",
+null
+],
+"mi505ce9c7": [
+"Valflora Halbrahm / Kaffeerahm",
+null
+],
+"mi2cbe67f2": [
+"Aus der Region IP-SUISSE Butter",
+null
+],
+"mi6daf6d5e": [
+"Migros Bio Butter",
+null
+],
+"mi4ff4cc79": [
+"Heidi Vorzugsbutter",
+null
+],
+"miaf8e803c": [
+"M-Budget Butter",
+"Kochbutter, Butter-Mödeli"
+],
+"micb365db6": [
+"Migros Bio Mozzarella",
+null
+],
+"mi13ee5d28": [
+"M-Budget Käse",
+"Schmelzkäse, Fontal"
+],
+"mi4d7c2029": [
+"Käse Import (Italien)",
+"Fontal, Taleggio"
+],
+"mi79b60912": [
+"Aus der Region IP-SUISSE Joghurt",
+null
+],
+"mi95e7bff8": [
+"Migros Bio Joghurt",
+null
+],
+"mid652a6e5": [
+"M-Budget Joghurt / Quark",
+null
+],
+"mib19a90cb": [
+"Migros ASC Lachs",
+null
+],
+"mi0f048c8c": [
+"M-Classic ASC Lachs",
+null
+],
+"mi9185179d": [
+"M-Budget ASC Lachs",
+null
+],
+"mi83097b3a": [
+"Pelican ASC Lachs",
+"tiefgekühlt"
+],
+"mia41704fe": [
+"Sélection ASC Sashimi-Lachs",
+null
+],
+"miaa8acc6a": [
+"Migros Bio Lachs",
+"Filet, Rauchlachs"
+],
+"mi749f88d7": [
+"Alnatura Origin Bio-Lachs",
+null
+],
+"mi506047d7": [
+"Migros MSC Wildlachs",
+"Sockeye, Alaska"
+],
+"mi9782b99a": [
+"Pelican MSC Alaska-Seelachs",
+"Fischstäbchen, Filets"
+],
+"mi7d378b2f": [
+"Pelican MSC Kabeljau",
+null
+],
+"mi6fe98061": [
+"M-Classic MSC Thon",
+null
+],
+"mife7b51ca": [
+"M-Classic ASC Crevetten",
+null
+],
+"mi38025304": [
+"M-Budget ASC Crevetten",
+null
+],
+"mied1a3a1b": [
+"Meeresfrüchte-Mix MSC/ASC",
+null
+],
+"micb98a649": [
+"ASC Pangasius",
+"M-Budget, Pelican Basa"
+],
+"mib4d2e284": [
+"Aus der Region Forelle",
+"Filets, ganz, Lachsforelle"
+],
+"miab945758": [
+"Bio Forellenfilets",
+null
+],
+"mi72b06b6c": [
+"Aus der Region Zander",
+"Züri-Zander, Gotthard-Zander"
+],
+"mi5835d230": [
+"Aus der Region Eglifilets",
+null
+],
+"mi69a6f1da": [
+"Pelican MSC Eglifilets",
+null
+],
+"mi976183d5": [
+"M-Budget Spätzli",
+"Eier aus Freilandhaltung"
+],
+"mida6bff59": [
+"Anna's Best Spätzli",
+"Eier aus Freilandhaltung"
+],
+"mid9712fd9": [
+"Aus der Region Quarkspätzli",
+"Eier aus Freilandhaltung"
+],
+"mi4c5f087c": [
+"M-Classic Eierflädli / Suppen-Perlen",
+"Eier aus Freilandhaltung"
+],
+"mi09a6a16f": [
+"Garofalo Lasagneblätter",
+"Eier aus Freilandhaltung"
+],
+"mi7e0de697": [
+"Jowa Backwaren",
+"Berliner, Lebkuchen"
+],
+"mi6807ab46": [
+"M-Classic / Anna's Best Eierteigwaren",
+"Eierstandard nicht angegeben"
+],
+"miaa95ae9b": [
+"Migros Bio Teigwaren und Mayonnaise",
+"Bio-Eier aus Import"
+],
+"cod5044302": [
+"Naturafarm Rind",
+"ohne Natura-Beef-Aufschrift"
+],
+"co01db107c": [
+"Naturaplan Bio Natura-Beef",
+null
+],
+"coda9cb8f1": [
+"Naturaplan Bio Demeter Rind",
+"Fleischpakete"
+],
+"codba6ec0e": [
+"Pro Montagna Trockenfleisch und Charcuterie",
+null
+],
+"co9386e97b": [
+"Fine Food Angus Schweiz",
+null
+],
+"coafcf3453": [
+"Prix Garantie Rind Schweiz",
+null
+],
+"coa5f4e598": [
+"Prix Garantie Rind",
+null
+],
+"cob6d5dfc8": [
+"Angus / Rind Uruguay",
+null
+],
+"co2ceb85a3": [
+"Naturafarm Natura-Veal",
+null
+],
+"co46f26090": [
+"Naturafarm Kalb",
+"ohne Natura-Veal-Aufschrift"
+],
+"co288ca12c": [
+"Naturaplan Bio Demeter Kalb",
+"Fleischpakete"
+],
+"cob4ae9b68": [
+"Prix Garantie Kalb Schweiz",
+null
+],
+"cocf979a5e": [
+"Prix Garantie Schwein Schweiz",
+null
+],
+"co60ef675a": [
+"Bell BBQ Spareribs",
+null
+],
+"co951aea87": [
+"Naturaplan Bio Zweinutzungshuhn",
+null
+],
+"co735b8102": [
+"Coop Poulet Schweiz",
+"Pouletbrust neu «Mit Wintergarten»"
+],
+"co56c0d071": [
+"Prix Garantie Poulet Schweiz",
+null
+],
+"co4dbc3bc9": [
+"Prix Garantie Poulet",
+null
+],
+"co73bbfc12": [
+"Poulet Import ohne Label",
+null
+],
+"cod3dbfbfc": [
+"Qualité & Prix Poulet tiefgekühlt",
+null
+],
+"co83e02e62": [
+"Poulet Brasilien",
+"Aufschnitt, geräucherte Pouletbrust"
+],
+"codae0ce5a": [
+"Truten Import ohne Label",
+"Aufschnitt, Würfel, paniert"
+],
+"coa8444ce0": [
+"Truten Schweiz",
+"z. B. Truten Tonnato"
+],
+"cod1731655": [
+"Prix Garantie Lamm Schweiz",
+null
+],
+"coe0da2e25": [
+"Lamm Schweiz ohne Label",
+"Theke"
+],
+"co0f7944cf": [
+"Lamm Import ohne Label",
+null
+],
+"coc537358f": [
+"Pro Montagna Bio Gitzi",
+null
+],
+"co224607b5": [
+"Kaninchen Schweiz",
+"IP-Suisse-Haltung, ohne Label auf der Packung"
+],
+"co03ee794c": [
+"Pferd Import",
+"auch Prix Garantie"
+],
+"co35c3f6e6": [
+"Wild Import ohne Label",
+"Hirsch und andere"
+],
+"co6bbf118a": [
+"Naturafarm Wurst und Aufschnitt",
+"Cervelas, Wienerli, Nostrano"
+],
+"cofc666643": [
+"Naturaplan Bio Charcuterie",
+"Salami, Wienerli, Rohschinken"
+],
+"co636575fa": [
+"Pro Montagna Wurst und Trockenfleisch",
+"Salsiz, Saucisson, Mostbröckli"
+],
+"co47045556": [
+"Prix Garantie Charcuterie Schweiz",
+"Salami, Landjäger, Bratwurst"
+],
+"co19817c1d": [
+"Prix Garantie Cervelas",
+"Fleisch aus CH, AT, DE"
+],
+"co937644d4": [
+"Bell / Coop Charcuterie ohne Label",
+null
+],
+"co49aca429": [
+"Charcuterie Import",
+"Fine Food Ibérico, Citterio, Negroni"
+],
+"co28c33a8f": [
+"Truten- und Poulet-Aufschnitt Import",
+null
+],
+"co092fa1bb": [
+"Naturafarm Freilandeier",
+null
+],
+"coe4c12f24": [
+"Naturaplan Bio Eier",
+null
+],
+"co3e85b531": [
+"Naturaplan Bio Eier vom Zweinutzungshuhn",
+null
+],
+"cobbbeef40": [
+"Naturaplan Bio Demeter Eier",
+null
+],
+"coe8047942": [
+"Coop Freilandeier Schweiz",
+"ohne Naturafarm"
+],
+"co3dcd9256": [
+"Prix Garantie Eier Bodenhaltung Schweiz",
+null
+],
+"cocaa5b0c1": [
+"Prix Garantie Eier Bodenhaltung",
+"15er-Packung"
+],
+"co2507842a": [
+"Prix Garantie Picnic-Eier Freiland",
+null
+],
+"cof0a0b070": [
+"Freilandeier Import ohne Label",
+null
+],
+"co8a5fe914": [
+"Naturaplan Bio Milch",
+null
+],
+"cocf37cc58": [
+"Coop Milch IP-SUISSE",
+"Vollmilch, Milchdrink"
+],
+"co7d1a0748": [
+"Coop Vollmilch ohne Zusatzlabel",
+null
+],
+"coaa8045a6": [
+"Heumilch",
+null
+],
+"cof882c3da": [
+"Naturaplan Bio Butter und Rahm",
+null
+],
+"co9940ac1a": [
+"Coop Rahm IP-SUISSE",
+null
+],
+"co2f7a77a1": [
+"Heumilch Butter und Rahm",
+null
+],
+"co25f21a37": [
+"Prix Garantie Butter und Rahm",
+null
+],
+"codd956b51": [
+"Coop Butter und Rahm ohne Label",
+null
+],
+"coab730f9c": [
+"Pro Montagna Bergkäse / Alpkäse",
+null
+],
+"co18fddea9": [
+"Heumilch Käse",
+null
+],
+"cof296ffe8": [
+"Prix Garantie Käse Schweiz",
+null
+],
+"co134fc398": [
+"Prix Garantie Käse",
+null
+],
+"coddc2eab4": [
+"Käse Import ohne Label",
+"Gouda, Sapori d'Italia"
+],
+"co4ab8ac50": [
+"Schweizer Käse ohne Tierwohl-Label",
+"Markenkäse, Coop-Standard"
+],
+"co401629b3": [
+"Naturaplan Bio Joghurt und Quark",
+null
+],
+"cobb37a1dc": [
+"Coop Joghurt und Quark ohne Label",
+null
+],
+"coc50e8e14": [
+"Prix Garantie Joghurt und Quark",
+null
+],
+"co9b19760b": [
+"Naturaplan Bio Lachs",
+null
+],
+"cof075b51b": [
+"Naturaplan Bio Crevetten",
+null
+],
+"co88ca57b5": [
+"Bio-Forelle Schweiz",
+null
+],
+"coe2dabb40": [
+"ASC-Fisch",
+"auch Prix Garantie ASC"
+],
+"co9d9533eb": [
+"MSC-Fisch",
+"auch Prix Garantie MSC"
+],
+"co58e5219f": [
+"Schweizer Egli, Felchen, Zander",
+"Wildfang und Zucht"
+],
+"co7e96b6be": [
+"Pro Montagna Bergmakkaroni",
+"Eier aus Freilandhaltung"
+],
+"coa4997503": [
+"Fine Food Eierteigwaren",
+"Tagliatelle, Pappardelle"
+],
+"co23fca831": [
+"Naturaplan Bio Eiernudeln",
+null
+],
+"al35f797d8": [
+"Retour aux Sources Bio-Weiderind",
+null
+],
+"al7c791954": [
+"Saveurs Suisses Rind",
+null
+],
+"al44582dc8": [
+"Gourmet Finest Cuisine Rind tiefgekühlt",
+"Fondue Chinoise, Tatar"
+],
+"al43934650": [
+"Primana Rind tiefgekühlt",
+"Burger, Köttbullar"
+],
+"alb036f1cf": [
+"Country's Best Rindshackfleisch",
+null
+],
+"al5eaf4c8a": [
+"Saveurs Suisses Kalbs-Cipollata",
+null
+],
+"al7e91e82b": [
+"Saveurs Suisses Schwein",
+null
+],
+"al12453427": [
+"Gourmet Finest Cuisine Fondue Chinoise Schwein",
+null
+],
+"al45e19e5c": [
+"Saveurs Suisses Poulet",
+null
+],
+"al12fd7cb6": [
+"Aldi Bio Pouletbrust",
+null
+],
+"al07439acb": [
+"Country's Best Poulet",
+null
+],
+"al57c8cb86": [
+"Primana / Gourmet Finest Cuisine Poulet",
+null
+],
+"al9eec7f31": [
+"Primana Poulet tiefgekühlt",
+"Pouletballs, Burger"
+],
+"al369bfc9d": [
+"Country's Best Truten",
+null
+],
+"alc3f5d065": [
+"Gourmet Finest Cuisine Fondue Chinoise Truten",
+null
+],
+"alc38f4421": [
+"Gourmet Finest Cuisine Knusperente",
+null
+],
+"ale289c918": [
+"Saveurs Suisses Wurst und Aufschnitt",
+"Schwein, Rind, Kalb"
+],
+"al950bcfb5": [
+"Saveurs Suisses Geflügel-Aufschnitt",
+null
+],
+"al64aacead": [
+"Nature Suisse Schinken",
+"IP-Suisse"
+],
+"alabe8ce2c": [
+"Retour aux Sources Bündnerfleisch",
+null
+],
+"al55e1605b": [
+"Charcuterie Import",
+null
+],
+"al4996ce39": [
+"Charcuterie ohne Marke, Import",
+"Schwarzwälder Schinken, Rohschinken"
+],
+"al076cc31e": [
+"Retour aux Sources Bio-Eier",
+null
+],
+"ale5801598": [
+"Saveurs Suisses Freilandeier",
+"Ostschweiz"
+],
+"alffa66096": [
+"Aldi Bio Eier",
+"660 g"
+],
+"al53a26c42": [
+"Freilandeier Import",
+null
+],
+"al0b3af57c": [
+"Eier Bodenhaltung",
+null
+],
+"al8ac95f1f": [
+"Retour aux Sources Bio-Milch",
+null
+],
+"al52db7686": [
+"Milfina Vollmilch",
+"«Von IP-Suisse-Bauernhöfen»"
+],
+"al506f6348": [
+"Saveurs Suisses Milch",
+null
+],
+"al5a100bd4": [
+"Retour aux Sources / Bio Butter und Rahm",
+null
+],
+"al281043bd": [
+"Butter ohne Marke",
+null
+],
+"aldb0437b7": [
+"Milfina / Milsani Rahm",
+null
+],
+"al16dba023": [
+"Retour aux Sources Bio-Käse",
+"Mozzarella, Reibkäse"
+],
+"al920b0196": [
+"Aldi Bio Rahmkäse",
+null
+],
+"al4f065867": [
+"Saveurs Suisses Käse",
+"AOP-Käse"
+],
+"alc16d798a": [
+"Import- und Markenkäse",
+"Cucina, Milsani, Babybel"
+],
+"al1ebbce0b": [
+"Retour aux Sources / Bio Joghurt und Quark",
+null
+],
+"al4c9f727e": [
+"Saveurs Suisses Joghurt und Quark",
+null
+],
+"al6afd0886": [
+"Milsani Joghurt",
+null
+],
+"alb537f5ce": [
+"Almare Seafood ASC",
+"Dorade, Räucherlachs, Crevetten"
+],
+"alea3ccddc": [
+"Golden Seafood Norwegischer Lachs (GGN)",
+null
+],
+"al8c970d48": [
+"Aldi Bio Lachsfilet",
+"EU-Bio"
+],
+"al8ceaedcc": [
+"Golden Seafood ASC Riesengarnelen",
+null
+],
+"alf7e575a9": [
+"Zuchtfisch ohne Label",
+"Pangasius, Crevetten, Garnelen"
+],
+"al0620a4bb": [
+"Golden Seafood MSC Alaska-Seelachs",
+null
+],
+"al5d504932": [
+"Almare MSC Weisser Thunfisch",
+null
+],
+"ale16e2263": [
+"Wildlachs",
+"Gourmet, Golden Seafood"
+],
+"alc8ed2afe": [
+"Wildfisch ohne Label",
+"Thunfisch, Hering, Sardinen, Fischstäbchen"
+],
+"li57282e6f": [
+"Qualité Suisse Bio-Weiderind",
+null
+],
+"li93d5f6b9": [
+"Qualité Suisse Rind",
+"Hackfleisch, Entrecôte, Ragout"
+],
+"li67d88952": [
+"Carnesi Black Angus",
+null
+],
+"li1560cbdd": [
+"Deluxe Black Angus Bresaola",
+null
+],
+"li21066c00": [
+"Qualité Suisse Kalbsbratwurst / Cipollata",
+null
+],
+"li119dd30d": [
+"Qualité Suisse Poulet-Kalbsbratwurst",
+null
+],
+"li1e2e6a6f": [
+"Cura Porc",
+"früher Terra Natura"
+],
+"li74380c0a": [
+"Qualité Suisse Schwein",
+null
+],
+"lif73145ea": [
+"Deluxe Schwein",
+"Fondue Chinoise, Schweinsfilet getrocknet"
+],
+"li1051bfac": [
+"Lidl Bio Poulet",
+null
+],
+"lid7ab07b6": [
+"Qualité Suisse Poulet",
+"Brust, Schenkel, Flügeli, Nuggets"
+],
+"li14226590": [
+"Carnesi Poulet",
+null
+],
+"licb7963a8": [
+"Poulet ohne Marke",
+null
+],
+"li5303ad71": [
+"Chef Select / Findus Poulet",
+"paniert, Nuggets"
+],
+"libe3f5a95": [
+"Qualité Suisse Truten",
+"Cipollata, Aufschnitt"
+],
+"lif319f1f6": [
+"Carnesi Truten",
+null
+],
+"li2cb90719": [
+"Deluxe Fondue Chinoise Truten",
+null
+],
+"li0d6d3cac": [
+"Lamm ohne Marke",
+"Filet, Nierstück"
+],
+"li93b143e8": [
+"Deluxe Hafermastgans",
+null
+],
+"lib2c1cadc": [
+"Feyel Enten- und Gänsebrust",
+null
+],
+"lif0777616": [
+"Cura Porc Wurst und Schinken",
+"Schwein"
+],
+"lic02529a8": [
+"Cura Porc Wurst mit Rind",
+"Cervelas, Fleischkäse"
+],
+"li3807de73": [
+"Qualité Suisse Charcuterie",
+"Rohschinken, Salsiz, Landjäger"
+],
+"li5d969173": [
+"Dulano",
+null
+],
+"li62f5c044": [
+"Italiamo / Deluxe Charcuterie Italien",
+"Parma, San Daniele, Salame"
+],
+"li33ed434f": [
+"Charcuterie Spanien",
+"Jamón Ibérico, Fuet"
+],
+"lia4b837b8": [
+"Schweizer Markenwurst",
+"Malbuner, Grischuna"
+],
+"lia1e26589": [
+"Lidl Bio Eier Schweiz",
+"Henne & Hahn, Bio Pic-Nic"
+],
+"li1c10470b": [
+"Qualité Suisse Eier Bodenhaltung",
+null
+],
+"li68534507": [
+"Freilandeier Import",
+"«ohne Kükentöten»"
+],
+"liaf207bab": [
+"Eier Bodenhaltung Import",
+null
+],
+"lic6d38fda": [
+"Bschüssig Teigwaren",
+"3-Eier"
+],
+"li5e42353e": [
+"Combino Eierteigwaren",
+null
+],
+"lic1dac661": [
+"Terra Natura Milch",
+null
+],
+"li5f491b01": [
+"Qualité Suisse Milch",
+null
+],
+"libae6b633": [
+"Lidl Bio Milch Schweiz",
+"Qualité Suisse Bio, Milbona Bio"
+],
+"li2e49f3ed": [
+"Terra Natura Rahm",
+null
+],
+"libff3c827": [
+"Qualité Suisse Butter und Rahm",
+null
+],
+"lid9acce47": [
+"Qualité Suisse Bio Butter",
+null
+],
+"li9ae8ccca": [
+"Die Butter und Schweizer Markenbutter",
+"Floralp, Züger, Cremo"
+],
+"li79332b36": [
+"Qualité Suisse Joghurt und Quark",
+null
+],
+"li081942e5": [
+"Qualité Suisse Bio Joghurt und Quark",
+null
+],
+"lib130dfc6": [
+"Qualité Suisse Käse",
+"Gruyère, Emmentaler, Raclette"
+],
+"li0c7c21a0": [
+"Lidl Bio Käse Schweiz",
+"Bio Emmentaler, Gruyère, Mozzarella"
+],
+"li08aefe66": [
+"Terra Natura Käse",
+null
+],
+"li1a4521c9": [
+"Milbona Käse Import",
+"Parmigiano, Camembert, Gouda"
+],
+"li9326f6ba": [
+"Milbona Bio Käse Import, Kuhmilch",
+"Parmigiano, Grana"
+],
+"li4827ef2d": [
+"Milbona Bio Käse Import, Schaf/Ziege/Büffel",
+"Feta, Büffelmozzarella"
+],
+"li68181d28": [
+"ASC-Fisch",
+"Fisher's Choice, Deluxe, Ocean Sea"
+],
+"li7a8c380c": [
+"Fisher's Choice Bio Lachs",
+"EU-Bio"
+],
+"li69e5ee95": [
+"MSC-Fisch",
+"Nixe, Ocean Sea, Findus"
+],
+"liae45b8f8": [
+"Wildfisch ohne Zertifikat",
+"Pulpo, Sardellen, Felchen"
+],
+"de0700b47f": [
+"Finest Beef Angus",
+"IP-SUISSE"
+],
+"de74899fae": [
+"Suter Viande Rind",
+"nur Westschweiz"
+],
+"def6a3bf15": [
+"Denner Fondue Chinoise Rind",
+null
+],
+"dead7a6dd1": [
+"Denner Rindshackfleisch",
+null
+],
+"deb587d519": [
+"Denner Kalbs-Cipollata",
+"Kalb und Schwein"
+],
+"de71732cf5": [
+"IP-SUISSE Kräuterschwein",
+null
+],
+"de7f88fbf7": [
+"IP-SUISSE Schweinsbraten",
+null
+],
+"dec2bf61d6": [
+"Denner Schwein",
+"Filet, Hackfleisch"
+],
+"de8dcdfcdd": [
+"Bigler Cordon bleu Schwein",
+null
+],
+"de67c3deda": [
+"IP-SUISSE Poulet",
+null
+],
+"dee775cc8e": [
+"Carna Gallo Poulet Cordon bleu",
+null
+],
+"de401a3dc6": [
+"Denner Poulet",
+"Brust, Minifilets, Schenkel"
+],
+"deaf4aa792": [
+"Denner Chicken Nuggets",
+null
+],
+"deb8bb5849": [
+"Denner Truten",
+null
+],
+"decc96d2fd": [
+"Denner Truten IP-SUISSE",
+"Brust, Burger, Schinken"
+],
+"de1b68fd8b": [
+"Denner Geflügel-Cipollata",
+"Poulet und Trute"
+],
+"de5214def1": [
+"Denner Lamm",
+"Nierstück, Racks"
+],
+"de9d37fec0": [
+"Denner Wild",
+"Hirsch, Reh, Wildschwein"
+],
+"de69568118": [
+"IP-SUISSE Wurst und Schinken",
+null
+],
+"de27989eee": [
+"Finest Beef Angus Trockenfleisch und Salami",
+"IP-SUISSE"
+],
+"de16f97514": [
+"Denner Wurstwaren",
+null
+],
+"de58d6fb0e": [
+"Hero Fleischkäse",
+null
+],
+"de014f6b0c": [
+"Schweizer Wurstwaren ohne Label",
+"Rapelli, Grischuna, Rolli"
+],
+"deb6591abc": [
+"Denner Trockenfleisch und Salami",
+null
+],
+"de3590f618": [
+"IP-SUISSE Freilandeier",
+null
+],
+"de8ec82fa3": [
+"Bio-Eier Schweiz (Knospe)",
+null
+],
+"de748e4ca7": [
+"Picknick-Eier Schweiz",
+"gefärbt"
+],
+"dea2830280": [
+"Denner Eier Bodenhaltung",
+null
+],
+"de8ffba46d": [
+"IP-SUISSE Wiesenmilch",
+null
+],
+"de4fc66ff1": [
+"Denner Milch",
+null
+],
+"de7a0286ac": [
+"Emmi Bio Milch",
+null
+],
+"deb4aab55f": [
+"IP-SUISSE Vorzugsbutter",
+null
+],
+"de4cd257c8": [
+"IP-SUISSE Käse",
+null
+],
+"de1121f5a1": [
+"Denner Raclette",
+null
+],
+"de1cb96dc2": [
+"Denner Cottage Cheese",
+null
+],
+"de325b41ad": [
+"Schweizer AOP- und Regionalkäse",
+"ohne Tierwohl-Label"
+],
+"de37b98b1d": [
+"Denner Mozzarella / Camembert",
+null
+],
+"de0d5f59f1": [
+"IP-SUISSE Joghurt",
+null
+],
+"de7d3ecb1b": [
+"Denner Joghurt",
+null
+],
+"defc70ba4b": [
+"Denner ASC Lachs",
+null
+],
+"def0a31e76": [
+"ASC Lachs und Forelle",
+"Laschinger, Seafood 4 You"
+],
+"de65e1d7e8": [
+"Seafood 4 You Bio Räucherlachs",
+"EU-Bio"
+],
+"de1a2590d1": [
+"Denner ASC Pangasius, Dorade, Crevetten",
+null
+],
+"de64c5ba92": [
+"Ancora MSC Wildlachs",
+null
+],
+"de56dc28a8": [
+"Denner MSC Thon",
+null
+],
+"dec2c4694f": [
+"Denner MSC Kabeljau / Seelachs",
+null
+],
+"de94fc20de": [
+"Hero Eier-Ravioli",
+"Freilandeier"
+],
+"de68eb7faa": [
+"Denner Eierteigwaren",
+"keine Käfigeier"
+]
+}

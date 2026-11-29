@@ -1,0 +1,1325 @@
+{
+  "store": "migros",
+  "accessed": "2026-11-29",
+  "entries": [
+    {
+      "category": "beef",
+      "brandLabel": "Migros Bio Weide-Beef (Bio Suisse Knospe + Weide-Beef, incl. 'Aus der Region' variants)",
+      "emhLabel": "Migros Bio-Weide-Beef",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://migipedia.migros.ch/en/bio-sliced-beef",
+        "https://migipedia.migros.ch/en/bio-stewing-beef",
+        "https://migipedia.migros.ch/en/aus-der-region-bio-minced-beef-steak",
+        "https://migipedia.migros.ch/de/migros-bio-weide-rind-entrecote"
+      ],
+      "notes": "Pages show the labels Swissness, Weide-Beef and Bio Suisse Knospe. The Entrecôte page says 'Aus zertifizierter Schweizer Bio-Produktion'. Sold as packaged meat and at the counter."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Weide-Beef / 'Weiderind Aus der Region' (no Bio)",
+      "emhLabel": "Migros Weide-Beef",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://migipedia.migros.ch/en/weiderind-aus-der-region-stewing-beef",
+        "https://migipedia.migros.ch/en/weiderind-aus-der-region-minced-pasture-raised-beef",
+        "https://migipedia.migros.ch/en/weiderind-aus-der-region-beef-rump",
+        "https://migipedia.migros.ch/en/aus-der-region-weide-beef-burger",
+        "https://luzern.migros.ch/de/supermarkt/aus-der-region/weidebeef.html"
+      ],
+      "notes": "Labels shown: Weide-Beef, Swissness, Aus der Region. Migros Luzern says IP-SUISSE participation is a precondition for Weide-Beef farms. There is also a counter item 'Aus der Region Weiderind-Steak, IP-SUISSE' (https://migipedia.migros.ch/en/aus-der-region-weiderind-steak-ip-suisse-an-der-theke-erhael)."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Migros Bio (Bio Suisse Knospe, without Weide-Beef mark)",
+      "emhLabel": "Migros Bio CH",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/bio-minced-beef-220220030020",
+        "https://migipedia.migros.ch/en/bio-burgers",
+        "https://migipedia.migros.ch/en/bio-beef-sirloin-220260010040"
+      ],
+      "notes": "Pages show Knospe and Swissness. The Bio Burgers are 'made from Swiss beef'. Some of these may in practice also be Weide-Beef. Migros Bio meat from abroad carries at least EU-Bio and no Knospe; no imported Bio beef was found (that would map to 'EU-Bio')."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "IP-SUISSE (TerraSuisse), e.g. Rinds Entrecôte IP-SUISSE",
+      "emhLabel": "IP-SUISSE",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://migipedia.migros.ch/de/rinds-entrecote-220260000210?id=a7d2a330-9abc-11ea-a7a8-33da342c6149",
+        "https://migipedia.migros.ch/en/beef-entrecote-ip-suisse-220260055810"
+      ],
+      "notes": "Page shows the labels Swissness and IP-SUISSE."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Swiss Black Angus",
+      "emhLabel": "Swiss Black Angus",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://corporate.migros.ch/en/story/swiss-black-angus",
+        "https://migipedia.migros.ch/en/rindsmoeckli-swiss-black-angus"
+      ],
+      "notes": "Corporate story (15.08.2022) says the meat 'finds its way into Migros stores'. Only one product was found (Rindsmöckli). Unclear whether it is a standard line or regional."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Migros / M-Classic beef without animal-welfare label (Swissness only), e.g. Rindshackfleisch, Rindssiedfleisch, M-Classic Rindshuftsteak",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH (Swissness label); one older forum post mentions mince declared 'Schweiz/Deutschland'",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-rindshackfleisch",
+        "https://migipedia.migros.ch/de/migros-rindssiedfleisch",
+        "https://migipedia.migros.ch/en/m-classic-rindshuftsteak?community=qanda",
+        "https://migipedia.migros.ch/de/forum/allgemein/rinderhackfleisch"
+      ],
+      "notes": "The former M-Classic line now appears as 'Migros'. Pages show only Swissness. Some may in practice be IP-SUISSE without saying so, which would rank them higher than CH-Gesetz."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "M-Budget (e.g. M-Budget Rindsplätzli, M-Budget Hackfleisch gemischt)",
+      "emhLabel": "M-Budget",
+      "origin": "CH (Swissness label shown)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-rindsplaetzli",
+        "https://migipedia.migros.ch/en/m-budget-hackfleisch-gemischt-220221085000"
+      ],
+      "notes": "Several former M-Budget URLs are now titled 'Migros ...', so M-Budget fresh beef may have been folded into the 'Migros' brand. Current status unclear."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Migros Sélection Irish Beef (Entrecôte, Filet, Hohrücken, Fore Rib)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "IE",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/de/selection-rinds-hohruecken",
+        "https://migipedia.migros.ch/en/selection-fillet-of-beef",
+        "https://migipedia.migros.ch/en/selection-beef-sirloin",
+        "https://migipedia.migros.ch/en/selection-beef-fore-rib"
+      ],
+      "notes": "Product text calls it 'Irish Beef' from Angus, Limousin and Charolais, kept outdoors. It carries no animal-welfare label. Migros says over 95% of its beef is Swiss and premium cuts are partly imported."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Rindfleisch Uruguay (promotional, no label)",
+      "emhLabel": "weltweit",
+      "origin": "UY",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-classic-rindshuftsteak?community=qanda"
+      ],
+      "notes": "A Migros reply (undated) says Uruguay beef in one piece is sold only as a promotion. Not confirmed for 2026."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "IP-SUISSE / TerraSuisse veal (Plätzli, Geschnetzeltes, Piccata, Steak, Haxen, Nierstück)",
+      "emhLabel": "IP-SUISSE",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://migipedia.migros.ch/de/kalbsplaetzli-ip-suisse-220450020010?id=6714c6f0-b864-11ef-ab6e-217d91b700c0",
+        "https://migipedia.migros.ch/de/kalbsgeschnetzeltes-ip-suisse-220424020010",
+        "https://migipedia.migros.ch/de/kalbspiccata-ip-suisse",
+        "https://migipedia.migros.ch/de/kalbssteak-ip-suisse-220460010010",
+        "https://migipedia.migros.ch/de/forum/allgemein/weisses-helles-kalbfleisch"
+      ],
+      "notes": "Piccata page: IP-SUISSE farm, group pens on straw, whole milk and hay. A Migros forum reply says most of its veal is sold as TerraSuisse/IP-SUISSE. This appears to be the main veal line."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Aus der Region IP-SUISSE veal (Kalbsfilet, Kalbsnierstück)",
+      "emhLabel": "IP-SUISSE",
+      "origin": "CH (regional)",
+      "confidence": "high",
+      "evidence": [
+        "https://migipedia.migros.ch/de/aus-der-region-kalbsfilet-ip-suisse?id=3d0bce00-acfa-11ef-91e1-6957f8081a15",
+        "https://migipedia.migros.ch/de/kalbsnierstueck-ip-suisse-220460000011"
+      ],
+      "notes": "Labels shown: Aus der Region, Swissness, IP-SUISSE. Same EMH rating as plain IP-SUISSE veal."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "M-Classic / Migros veal without label (e.g. M-Classic Calf's Liver, Kalbsleber)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH (assumed)",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-classic-calfs-liver",
+        "https://migipedia.migros.ch/en/calfs-liver-220410000000"
+      ],
+      "notes": "Neither label nor origin was verified. Offal only. It may in practice be IP-SUISSE."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "IP-SUISSE / TerraSuisse (incl. \"Aus der Region\" TerraSuisse)",
+      "emhLabel": "IP-SUISSE",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/aus-der-region-terrasuisse-pork-cutlets",
+        "https://migipedia.migros.ch/en/schweinsfilet-ip-suisse-220662000010",
+        "https://migipedia.migros.ch/en/schweinsvoressen-ip-suisse-220622040011"
+      ],
+      "notes": "Cutlets page shows the labels Aus der Region, Swissness and IP-SUISSE at 15.15 CHF / 530 g. Several fresh pork cuts are sold as IP-SUISSE."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Migros Bio (Bio Suisse Knospe, CH)",
+      "emhLabel": "Migros Bio (CH)",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/de/bio-schweinsfilet",
+        "https://migipedia.migros.ch/de/forum/migros/bio-fleisch"
+      ],
+      "notes": "Search results show the Bio Schweinsfilet with Migros Bio and Swissness labels; the page did not render when fetched. An older forum reply says Migros Bio pork comes almost entirely from Swiss Bio Suisse farms."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Migros Bio (import, EU)",
+      "emhLabel": "Migros Bio (EU)",
+      "origin": "EU (likely IT)",
+      "confidence": "low",
+      "evidence": [
+        "https://www.codecheck.info/p/lebensmittel/fleisch-wurstwaren/salami-rohwurst/migros-bio-hobelfleisch.html",
+        "https://www.codecheck.info/p/lebensmittel/fleisch-wurstwaren/salami-rohwurst/migros-bio-italienischer-salami-geschnitten.html"
+      ],
+      "notes": "No fresh Migros Bio pork from the EU found. The EU-Bio share probably sits in charcuterie (codecheck user data: some Bio Hobelfleisch ingredients foreign organic; one Bio Italian salami listed with origin Italy, another with origin Schweiz). Not verified on a Migros page."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "IP-SUISSE Wiesenschwein",
+      "emhLabel": "Wiesenschwein",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/produkttest/ip-suisse-wiesenschwein-speck-und-schinken-testen",
+        "https://migipedia.migros.ch/en/forum/products/kundenschwindel-wiesenschwein"
+      ],
+      "notes": "Wiesenschwein AG supplies Winzerschinken and Bratspeck to Migros charcuterie (product test, probably 2023). A forum thread about 4 years old mentions an in-store flyer for Wiesenschwein pork. No current fresh-meat page found; availability may depend on the regional cooperative."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "M-Classic / Migros (no label, Swissness)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/migros-pork-cutlets",
+        "https://migipedia.migros.ch/en/pork-cutlets-220658200000"
+      ],
+      "notes": "Only label shown is Swissness (Migros Pork Cutlets, 7.80 CHF / 400 g). Mapping to CH-Gesetz is an inference. Migros said in January 2025 its pork is almost 100% Swiss."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "M-Budget",
+      "emhLabel": "M-Budget",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-schweins-filet",
+        "https://migipedia.migros.ch/de/migros-schweinsstotzenplaetzli?community=qanda"
+      ],
+      "notes": "M-Budget Schweinsfilet is listed (4.4 stars, 78 ratings) but the page did not render. M-Infoline said about 6 years ago that all M-Budget fresh meat is Swiss until further notice."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Imported pork (processing meat, DE)",
+      "emhLabel": "EU-Gesetzgebung",
+      "origin": "DE",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/forum/migros/billigfleisch-in-der-migros",
+        "https://www.tierimrecht.org/documents/8098/Berner-Zeitung-2025-01-27-Tierschuetzer-empoert-Migros-importiert-billiges-Fleisch.pdf"
+      ],
+      "notes": "Per Migipedia (undated), Micarna imports German pork only as processing meat and sells no imported fresh pork. Berner Zeitung (27.01.2025): Migros pork just under 100% Swiss. Imported pork mainly matters for charcuterie."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Optigal (incl. \"Aus der Region\"; some packs with IP-SUISSE logo)",
+      "emhLabel": "Optigal",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/optigal-sliced-chicken-breast",
+        "https://migipedia.migros.ch/en/optigal-aus-der-region-chicken",
+        "https://www.cash.ch/news/migros-stellt-optigal-poulets-auf-langsam-wachsende-rasse-um-965858"
+      ],
+      "notes": "Optigal Sliced Chicken Breast carries Swissness and IP-SUISSE labels. cash.ch (03.09.2026): Optigal is moving to a slower-growing breed under rules developed with IP-Suisse (more space, raised levels, enrichment, no pasture required); first birds from autumn 2026, about 61 farms by end of 2026, whole range by end of 2027. EMH rating (UNCOOL, 30 steps) may become outdated. Not EMH 'IP-SUISSE BTS und Weidegang' since pasture is not required. Optigal is 40-50% of Migros chicken sales (SRF, via search snippet)."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Migros Bio (Bio Suisse Knospe)",
+      "emhLabel": "Migros Bio (CH)",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/bio-chicken-whole-241060000000",
+        "https://migipedia.migros.ch/en/migros-bio-pouletbrust-241101600000",
+        "https://migipedia.migros.ch/en/bio-chicken-thighs-241102230000"
+      ],
+      "notes": "Search results show Bio Suisse Knospe and Swissness on Bio Chicken Breast (8.40 CHF / 150 g) and whole Bio chicken (23.40 CHF / 1.2 kg). Reviewers say it is often out of stock."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "M-Classic / Migros (Swissness)",
+      "emhLabel": "M-Classic",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/de/migros-pouletschnitzel?community=qanda"
+      ],
+      "notes": "M-Classic Pouletschnitzel: Migros says it is from Switzerland and produced under Swiss animal welfare rules."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Migros / M-Classic (import, HU)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "HU",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/migros-pouletschnitzel?community=qanda"
+      ],
+      "notes": "About 10 months ago Migros quoted CHF 1.90/100 g for Swiss and CHF 1.27/100 g for Hungarian schnitzel, so a Hungarian version exists; brand on pack unclear. Poultry more than 85% Swiss (January 2025); older answers say about 80%. Older forum posts also mention DE and BR."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "M-Budget (Schweizer Poulet / Pouletschenkel / strips)",
+      "emhLabel": "M-Budget",
+      "origin": "CH (at least partly; not shown for all items)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-schweizer-poulet",
+        "https://migipedia.migros.ch/en/m-budget-pouletschenkel",
+        "https://migipedia.migros.ch/en/m-budget-chicken-breast-strips-with-seasoning-brine"
+      ],
+      "notes": "Search results list 'M-Budget Schweizer Poulet' (11.95 CHF / 2 kg). No origin shown for the strips or the Pouletschenkel."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Don Pollo",
+      "emhLabel": "Don Pollo",
+      "origin": "import (BR per user reports) / partly CH-processed",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/don-pollo-nuggets-pouletbrust",
+        "https://migipedia.migros.ch/en/forum/general/gefluegel-aus-brasilienwarum",
+        "https://migipedia.migros.ch/en/don-pollo-pouletaufschnitt"
+      ],
+      "notes": "Migros convenience and cold-cut poultry brand. Origin not stated on the pages; users report Brazil; some products carry Swissness. EMH lists Don Pollo under chicken (NO_GO)."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Imported chicken (BR)",
+      "emhLabel": "weltweit",
+      "origin": "BR",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/forum/general/gefluegel-aus-brasilienwarum",
+        "https://migipedia.migros.ch/en/forum/general/pouletbruestli-mit-schweizerkreuz-aus-brasilien"
+      ],
+      "notes": "Migros confirmed Brazilian poultry in an old forum thread (about 7 years ago), citing availability and price. No current evidence."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Migros Trutenschnitzel (no label, Swissness)",
+      "emhLabel": null,
+      "origin": "CH (by Swissness) / meat origin unclear",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/migros-trutenschnitzel?id=4f1b4280-80d5-11ee-9550-818b23a4d806"
+      ],
+      "notes": "Label Swissness, 6.95 CHF / 243 g. Meat origin not shown. EMH has no turkey category; closest analog chicken CH-Gesetz."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Imported turkey steaks (HU, DE)",
+      "emhLabel": null,
+      "origin": "HU, DE",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/forum/general/truten-steaks-nicht-aus-der-schweiz"
+      ],
+      "notes": "About 7 years ago users reported Migros turkey steaks from HU and DE. M-Infoline said Swiss turkey schnitzel and strips are sold only in larger branches of the Aare cooperative. In a 2025 thread Migros said the turkey range is shrinking because of low demand. Analog: chicken EU-Gesetz."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Le Gaulois",
+      "emhLabel": null,
+      "origin": "FR (brand origin; not stated on page)",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/le-gaulois-trutenschnitzel?id=82a34a70-d973-11ee-a8df-f392f4c8acf2"
+      ],
+      "notes": "Le Gaulois Trutenschnitzel, 9.25 CHF / 250 g. French brand; meat origin not shown. Analog: chicken EU-Gesetz."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Don Pollo (turkey cold cuts, seasoned breast)",
+      "emhLabel": null,
+      "origin": "import (unclear)",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/don-pollo-turkey-breast-wafer-thin",
+        "https://migipedia.migros.ch/en/don-pollo-trutenbrust-gewuerzt"
+      ],
+      "notes": "Wafer-thin turkey breast, 2.95 CHF / 150 g. No label or origin shown; a user says Don Pollo cold cuts are not from Switzerland. Analog: chicken 'Don Pollo' (NO_GO)."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "M-Budget Trutenbrust geschnitten",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-trutenbrust-geschnitten"
+      ],
+      "notes": "Appears in search results but redirects to the homepage; possibly delisted."
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "IP-SUISSE / TerraSuisse lamb (Lammgigot Steak, Gigot gerollt, Lammhackfleisch, Milchlamm Gigot)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://migipedia.migros.ch/en/migros-lamb-leg-steak",
+        "https://migipedia.migros.ch/de/lamm-gigot-gerollt",
+        "https://migipedia.migros.ch/en/lammhackfleisch-ip-suisse",
+        "https://migipedia.migros.ch/de/milchlamm-gigot-ip-suisse-220834950011"
+      ],
+      "notes": "EMH has no lamb productType. The closest analog is IP-SUISSE in the other species."
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "Aus der Region IP-SUISSE lamb (Lamm Filet, Milchlamm Gigot)",
+      "emhLabel": null,
+      "origin": "CH (regional)",
+      "confidence": "high",
+      "evidence": [
+        "https://migipedia.migros.ch/en/aus-der-region-lamb-fillet",
+        "https://migipedia.migros.ch/en/migros-aus-der-region-leg-of-suckling-lamb"
+      ],
+      "notes": "Labels shown: Swissness, Aus der Region, IP-SUISSE. Closest analog is IP-SUISSE."
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "Imported lamb without label (Lammnierstück, Lamm Racks)",
+      "emhLabel": null,
+      "origin": "IE / NZ (Migros reply: loins increasingly from Ireland; NZ previously)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/lamb-loin-220860015092",
+        "https://migipedia.migros.ch/en/migros-lamb-loin-220860010892",
+        "https://migipedia.migros.ch/de/lamm-racks?id=c5e190a0-96d5-11f0-b931-210ad7fbc9dd",
+        "https://migipedia.migros.ch/de/forum/allgemein/antibiotikafleisch-aus-dem-sortiment"
+      ],
+      "notes": "Reviewers say 'not from Switzerland' and that the pack does not state the origin. Closest analog is EU-Gesetz (IE) or weltweit (NZ). The Racks page was reviewed in 2025 (id suggests Sep 2025)."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "M-Classic / Migros Kaninchen (whole, Vorderviertel, geschnitten)",
+      "emhLabel": null,
+      "origin": "HU",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-classic-kaninchen",
+        "https://migipedia.migros.ch/de/m-classic-kaninchen-ganz",
+        "https://migipedia.migros.ch/en/m-classic-kaninchen-vorderviertel",
+        "https://migipedia.migros.ch/en/migros-rabbit-chopped"
+      ],
+      "notes": "Rabbit. Reviews cite Hungarian origin and ask why there is no Swiss rabbit. Migros says partner farms in Hungary follow its own guidelines, and its corporate page bans enclosures without retreat for CH and HU. No Swiss or IP-SUISSE rabbit was found. Closest analog is EU-Gesetz, possibly better under Migros's own HU requirements."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Hors Line / Horse Line Pferdefleisch (Steak, Filet, Entrecôte)",
+      "emhLabel": null,
+      "origin": "import, country unknown (Canada until 2014; Migros dropped supplier Bouvry)",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/hors-line-pferdesteak",
+        "https://migipedia.migros.ch/en/horse-line-horse-fillet",
+        "https://migipedia.migros.ch/en/hors-line-pferdeentrecote",
+        "https://migipedia.migros.ch/de/forum/migros/pferdefleischhaltung"
+      ],
+      "notes": "Horse. The product exists, but the current origin was not found. Closest analog is weltweit."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Hirsch (Hirsch Entrecôte, M-Classic/Migros Hirschpfeffer gekocht)",
+      "emhLabel": null,
+      "origin": "mostly NZ (old forum info); current origin unverified",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/hirsch-entrecote",
+        "https://migipedia.migros.ch/en/migros-venison-stew-cooked-222822060000",
+        "https://migipedia.migros.ch/de/forum/allgemein/bedenkliche-produkte"
+      ],
+      "notes": "Game (farmed deer). Closest analog is weltweit. A seasonal autumn range is likely."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Rehschnitzel (counter/seasonal)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/rehschnitzel?id=9893b610-47ea-11ed-be4a-3b07753b3c51"
+      ],
+      "notes": "Game (roe deer). One reviewer mentions fresh deer at the counter. The origin may be wild CH/AT/EU, which was not verified."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Entenbrust St-Sever / Delpeyrat (incl. geräuchert)",
+      "emhLabel": null,
+      "origin": "FR",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/entenbrust?id=c7e61bc0-ee1e-11ee-80b3-35603967a27e",
+        "https://migipedia.migros.ch/en/entenbrust-geraeuchert",
+        "https://migipedia.migros.ch/en/ente-leber-roh?community=qanda"
+      ],
+      "notes": "Duck. Third-party brands from southwest France (foie gras region). France as origin is inferred from the brands; the pages do not state it. Closest analog is EU-Gesetz. Migros's corporate page includes ducks in its animal-welfare M-Check since 2024."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "IP-SUISSE (Giant Cervelas, Vorderschinken, Bratspeck, Tradition Saftschinken, Spicy Griller)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/giant-cervelas-230533350110",
+        "https://migipedia.migros.ch/en/blade-ham-231500191210",
+        "https://migipedia.migros.ch/en/bratspeck-ip-suisse-233520695110"
+      ],
+      "notes": "Labels shown: IP-SUISSE and Swissness. Analog: pork IP-SUISSE."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "IP-SUISSE Wiesenschwein (Winzerschinken, Bratspeck)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/produkttest/ip-suisse-wiesenschwein-speck-und-schinken-testen"
+      ],
+      "notes": "Supplied by Wiesenschwein AG to Migros charcuterie (product test, about 2023). Analog: pork Wiesenschwein (TOP)."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Migros Bio (salami, Bündnerfleisch, Bündner Rohschinken, Schweinswürstchen, Salsiccia)",
+      "emhLabel": null,
+      "origin": "mostly CH; some IT/EU",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/migros-bio-buendner-rohschinken-233011083900",
+        "https://migipedia.migros.ch/en/migros-bio-schweinswuerstchen?id=eb95b270-d6ac-11ef-ba55-a7d40e7f4e34",
+        "https://www.codecheck.info/p/lebensmittel/fleisch-wurstwaren/salami-rohwurst/migros-bio-italienische-salami.html"
+      ],
+      "notes": "Analog: pork Migros Bio (CH), or Migros Bio (EU) for imported items. Origin must be checked per product."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Aus der Region / Spécialité Suisse / Malbuner Aus der Region (no animal-welfare label)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/specialite-suisse-aus-der-region-cooked-ham",
+        "https://migipedia.migros.ch/en/malbuner-aus-der-region-crusted-ham-231513581200",
+        "https://migipedia.migros.ch/en/malbuner-meat-loaf-swiss-meat"
+      ],
+      "notes": "Analog: pork CH-Gesetz. 'Aus der Region' is a regional label, not an animal-welfare label."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "M-Budget (Hinterschinken, Cervelas, Bratwurst, Geflügel-Cervelas, Trockenfleisch, Beef Salami)",
+      "emhLabel": null,
+      "origin": "CH for Geflügel-Cervelas (Swissness); others unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-ham-hock",
+        "https://migipedia.migros.ch/en/m-budget-chicken-cervelas",
+        "https://migipedia.migros.ch/en/m-budget-dried-meat-233000581302",
+        "https://migipedia.migros.ch/en/m-budget-beef-salami"
+      ],
+      "notes": "No origin shown. M-Budget Trockenfleisch is possibly imported beef (unverified). Analog: pork/beef M-Budget (NO_GO)."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Bündnerfleisch (Spécialité Suisse / Sélection, IGP)",
+      "emhLabel": null,
+      "origin": "unclear (old forum post: TerraSuisse beef for Sélection; IGP allows imported beef)",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/7623186317088/bundnerfleisch-specialite-suisse-migros",
+        "https://migipedia.migros.ch/en/selection-trueffel-buendnerfleisch",
+        "https://www.beobachter.ch/konsum/vo-da-bundner-berga-aber-das-fleisch-stammt-aus-sudamerika-949112"
+      ],
+      "notes": "Openfoodfacts (edited 26.03.2026) shows no meat origin. Beobachter (July 2026) shows IGP Bündnerfleisch can be made from UY/PY beef, but its example is a Denner brand, not Migros."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Imported Italian/Spanish charcuterie (Citterio, Beretta Prosciutto di Parma/San Daniele, Salami Strolghino, Chorizo picante)",
+      "emhLabel": null,
+      "origin": "IT, ES",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/citterio-raw-ham-smoked",
+        "https://migipedia.migros.ch/en/citterio-salami-citterino",
+        "https://world.openfoodfacts.org/product/8007660174609/salami-strolghino-migros",
+        "https://world.openfoodfacts.org/product/8410320006316/chorizo-picante-migros"
+      ],
+      "notes": "Migros staff name Beretta Parma and San Daniele hams and Sélection Culatello in a forum reply. Analog: pork EU-Gesetzgebung."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Swiss Black Angus Salami",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://ch.openfoodfacts.org/produkt/7613404160794/swiss-black-angus-salami-ger%C3%A4uchert-migros"
+      ],
+      "notes": "Analog: beef 'Swiss Black Angus' (TOP). Only an openfoodfacts entry; availability unverified."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Migros Bio Eier CH Freiland 53g+ (Bio Suisse Knospe)",
+      "emhLabel": "Migros Bio CH",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://migipedia.migros.ch/en/bio-eggs-53-free-range",
+        "https://migipedia.migros.ch/de/migros-bio-eier-ch-freiland-53g"
+      ],
+      "notes": "Page shows the Swissness and Bio Suisse Knospe labels. 10 eggs CHF 7.80; a 6-pack at CHF 4.90 was also seen."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Eier 53+ Freiland (CH, IP-SUISSE)",
+      "emhLabel": "Migros Freiland (CH)",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://migipedia.migros.ch/en/eggs-53-free-range-196042200600",
+        "https://migipedia.migros.ch/en/eggs-53-free-range-196025001000"
+      ],
+      "notes": "Page shows the Swissness and IP-SUISSE labels; 6 eggs CHF 3.30. Since the IP-SUISSE label is printed, EMH 'IP-SUISSE' (OK, 16 steps) is an alternative mapping to 'Migros Freiland (CH)' (OK, 20 steps). The app must pick one."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Aus der Region IP-SUISSE Eier aus der Zentralschweiz Freiland",
+      "emhLabel": "IP-SUISSE",
+      "origin": "CH (Zentralschweiz)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/ip-suisse-aus-der-region-eggs-from-central-switzerland-free-196055401000"
+      ],
+      "notes": "Regional line sold only by Genossenschaft Luzern. Confirmed from the search title only; the page came back empty."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Demeter Eier CH Freiland 53g+",
+      "emhLabel": "Demeter Hahn im Glück",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/demeter-eier-ch-freiland-53g-196045700600",
+        "https://corporate.migros.ch/en/story/demeterhof"
+      ],
+      "notes": "Migros has sold its own Demeter eggs since 2020, and the brother roosters are raised. The mapping to EMH 'Demeter Hahn im Glück' is an inference: the snapshot has no plain 'Demeter' egg entry. The product page came back empty, so current availability is unverified. One user claimed Demeter eggs were delisted, which contradicts the corporate page."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Alnatura Demeter Eier / Alnatura Origin Demeter Eier",
+      "emhLabel": "Alnatura Demeter",
+      "origin": "CH (assumed)",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/alnatura-demeter-eier",
+        "https://migipedia.migros.ch/en/alnatura-origin-demeter-eier"
+      ],
+      "notes": "Both product pages exist on Migipedia (Alnatura is sold in CH through Migros), but both came back empty, so origin, price and the Mobilstall variant (EMH 'Alnatura Demeter Mobilstall') are unverified."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Bio Eier 53+, Import, Freiland (Migros Bio-Richtlinien)",
+      "emhLabel": "EU-Bio",
+      "origin": "Import (country not stated; a user guessed NL)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/bio-eggs-53-imported-free-range",
+        "https://migipedia.migros.ch/en/forum/shopping/lieferengpass-freilandeier"
+      ],
+      "notes": "10 eggs CHF 4.95, 219 ratings. In a forum reply, Migros says the item is sold only in Genossenschaft Ostschweiz. There is also 'Bio Eier 53+, Import, Picknick' (https://migipedia.migros.ch/de/bio-eier-53-import-picknick)."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "M-Budget Eier 53+, Import, Bodenhaltung",
+      "emhLabel": "KAT Bodenhaltung",
+      "origin": "Import (EU, country not stated)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-eggs-53-imported-cage-free",
+        "https://corporate.migros.ch/en/responsibility/sustainability/sustainability-guidelines/animal-welfare"
+      ],
+      "notes": "15 eggs CHF 4.95, 2157 ratings. The KAT mapping is an inference: Migros bans cages for CH and EU eggs, and its processing arm uses KAT barn eggs. KAT is not shown on the page. If KAT does not apply, use 'EU-Gesetz'. EMH has no M-Budget egg entry. Also sold: M-Budget Picknick-Eier 48+ Import Bodenhaltung (https://migipedia.migros.ch/en/m-budget-picnic-eggs-48-imported-cage-free)."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "M-Budget Eier Freiland (15 Stk)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/forum/products/uova-173755"
+      ],
+      "notes": "Only seen in a forum thread about 2 years old (CHF 5.95). Origin and current availability unknown. If CH, maps to 'Migros Freiland (CH)'; if imported, to 'KAT Freilandhaltung'."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Migros High Protein Eier, Import, Freiland",
+      "emhLabel": "KAT Freilandhaltung",
+      "origin": "Import (country not stated)",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/migros-high-protein-protein-imported-free-range"
+      ],
+      "notes": "Seen only as a search title. The KAT mapping is an inference."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Migros Bodenhaltung CH (hen eggs)",
+      "emhLabel": "Migros Bodenhaltung (CH)",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/forum/migros/gekochte-eier-sind-5-minuten-eier"
+      ],
+      "notes": "NO current Swiss barn-egg pack for hens was found. The only CH Bodenhaltung item found was Wachteleier CH Bodenhaltung 10g+ (quail). An undated forum post says Migros is phasing barn eggs out. Probably not sold now; kept only as a fallback."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Aus der Region IP-SUISSE Wiesenmilch (Vollmilch / Milch-Drink, past.)",
+      "emhLabel": "IP-SUISSE Wiesenmilch",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://migipedia.migros.ch/en/ip-suisse-aus-der-region-meadow-whole-milk-35-fat-pasteurize",
+        "https://migipedia.migros.ch/en/wiesenmilch-m-drink-past-204000600400",
+        "https://corporate.migros.ch/en/story/minimum-standards-meadow-milk"
+      ],
+      "notes": "Migros says IP-Suisse Wiesenmilch has been the minimum standard for its fresh milk since early 2022. Also sold: Vollmilch Past Flasche IP-SUISSE (https://migipedia.migros.ch/en/ip-suisse-aus-der-region-whole-milk-past-bottle) and aha! lactose-free whole milk, labelled IP-SUISSE (https://migipedia.migros.ch/en/aha-whole-milk-35-fat)."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Migros Bio Vollmilch / Milch-Drink (Bio Suisse Knospe)",
+      "emhLabel": "Migros Bio",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/migros-bio-vollmilch-past?community=qanda",
+        "https://migipedia.migros.ch/de/bio-vollmilch-past-204002200000"
+      ],
+      "notes": "Product pages came back empty. A M-Check snippet mentions Bio UHT milk drink at 4/5 stars for animal welfare."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Demeter Vollmilch 3.5% past. (not homogenised)",
+      "emhLabel": "Demeter",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/demeter-whole-milk-35-fat-pasteurized",
+        "https://migipedia.migros.ch/en/demeter-whole-milk"
+      ],
+      "notes": "Search snippet shows the Demeter and Swissness labels. Migros says only some Demeter farms practise mother-bonded calf rearing."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "M-Budget Vollmilch UHT / Milch teilentrahmt (pack shows IP-SUISSE)",
+      "emhLabel": "M-Budget",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-vollmilch-ip-suisse",
+        "https://migipedia.migros.ch/en/m-budget-milch-teilentr-ip-suisse",
+        "https://migipedia.migros.ch/en/forum/general/faire-produkte-zb-milch"
+      ],
+      "notes": "CONFLICT: EMH rates 'M-Budget' milk UNCOOL (37 steps), but the pack carries the IP-SUISSE label (2 l CHF 2.25). Migros said that from the end of 2021 it would sell only drinking milk to IP-SUISSE Wiesenmilch, Bio or Demeter standard. The EMH M-Budget entry may be outdated; consider mapping to 'IP-SUISSE Wiesenmilch'."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Heidi Vollmilch / Milch-Drink hoch pasteurisiert (IP-SUISSE, Berg)",
+      "emhLabel": "Heidi Milch",
+      "origin": "CH (Jura, mountain zones I-IV)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/heidi-ip-suisse-whole-milk-35-fat-high-pasteurized?community=reviews",
+        "https://migipedia.migros.ch/en/forum/products/woher-kommt-die-heidi-milch"
+      ],
+      "notes": "Same conflict as M-Budget: EMH rates Heidi UNCOOL (36 steps), but Migros says the milk has come exclusively from IP-Suisse farms since July 2021, and the product is labelled IP-SUISSE. CHF 1.85/l."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Migros nachhaltige Milch (former Migros base standard, 2018)",
+      "emhLabel": "Migros nachhaltige Milch",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://lebensmittelpraxis.de/industrie-aktuell/mopro/22050-migros-schweizer-milch-wird-aufgewertet.html",
+        "https://corporate.migros.ch/en/story/minimum-standards-meadow-milk"
+      ],
+      "notes": "For drinking milk this was replaced by IP-SUISSE Wiesenmilch in 2022. It may still be the base standard for processed dairy (yoghurt, cheese, cream); no source confirms or denies this. Probably no current drinking-milk product maps here."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Heumilch / Faireswiss / Valflora milk / Pro Montagna milk",
+      "emhLabel": null,
+      "origin": "n/a",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/forum/general/heumilch-das-andere-laktosefrei"
+      ],
+      "notes": "NOT found at Migros (negative entry, do not show in ranking). Migros said it had no plans for Heumilch (limited shelf space). No Faireswiss, Pro Montagna or Valflora drinking milk found. Pro Montagna is a Coop brand."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Valflora Vollrahm UHT 35% (IP-SUISSE)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/valflora-vollrahm-uh-ip-suisse",
+        "https://migipedia.migros.ch/en/valflora-ip-suisse-double-cream-35-milk-fat-uht-204111300000"
+      ],
+      "notes": "Milk standard: IP-SUISSE Wiesenmilch (the product URL names IP-SUISSE). CHF 2.15/250 ml to 6.75/l."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Valflora Halbrahm UHT 25% / Valflora Kaffeerahm",
+      "emhLabel": null,
+      "origin": "CH (assumed)",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/valflora-halbrahm-uht-204115100000",
+        "https://migipedia.migros.ch/en/valflora-kaffeerahm-204126100000"
+      ],
+      "notes": "Milk standard unknown: no IP-SUISSE marker seen. Possibly Migros nachhaltige Milch."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Aus der Region IP-SUISSE Butter (gesalzen / Vorzugsbutter Premium)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://migipedia.migros.ch/en/aus-der-region-butter-salted-204209000100",
+        "https://migipedia.migros.ch/en/ip-suisse-aus-der-region-premium-butter"
+      ],
+      "notes": "Milk standard: IP-SUISSE Wiesenmilch. Page shows the Swissness and IP-SUISSE labels. Regional line."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Migros Bio Butter (Bio Butter Tub; Bio Joghurtbutter)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/bio-butter-tub",
+        "https://migipedia.migros.ch/en/bio-yoghurt-butter"
+      ],
+      "notes": "Milk standard: Migros Bio (Bio Suisse Knospe). Reviewers say the Bio Joghurtbutter was dropped from the range."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Heidi Vorzugsbutter (Schweizer Bergmilch)",
+      "emhLabel": null,
+      "origin": "CH (mountain)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/heidi-butter"
+      ],
+      "notes": "Milk standard: Heidi Milch, probably IP-SUISSE since 2021 (not confirmed for butter). 200 g CHF 4.30."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "M-Budget Kochbutter / Butter-Mödeli",
+      "emhLabel": null,
+      "origin": "made in CH; cream origin possibly FR",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-cooking-butter",
+        "https://migipedia.migros.ch/en/m-budget-butter-moedeli-204243000000",
+        "https://migipedia.migros.ch/en/forum/general/budget-kochbutter"
+      ],
+      "notes": "Milk standard: closest is EMH milk 'M-Budget'. A forum post from about 6 years ago reported 'Origin butter: FR'. Another Migros answer (search snippets only) says the M-Budget, Kochbutter, Valflora and Bio butters are 100% Swiss cream. The sources disagree."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Migros Bio Mozzarella (Bio Suisse Knospe)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/bio-mozzarella-200608600000",
+        "https://migipedia.migros.ch/en/bio-mozzarella-cubed-200704100000"
+      ],
+      "notes": "Milk standard: Migros Bio."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Emmentaler AOP (own brand; Aus der Region Höhlengereift; Schmelzkäse)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/emmentaler-mild",
+        "https://migipedia.migros.ch/en/emmentaler-aus-der-region-hard-cheese",
+        "https://migipedia.migros.ch/en/emmentaler-processed-cheese"
+      ],
+      "notes": "Milk standard: AOP carries no welfare standard; closest EMH milk label is 'CH-Gesetz'. Unknown whether Migros nachhaltige Milch or IP-SUISSE applies. The Aus der Region variant may differ."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "M-Budget Schmelzkäse / M-Budget Fontal",
+      "emhLabel": null,
+      "origin": "CH (assumed)",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-processed-cheese",
+        "https://migipedia.migros.ch/en/m-budget-fontal"
+      ],
+      "notes": "Milk standard: closest is EMH milk 'M-Budget'; milk origin not stated."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Imported Italian cheeses (Fontal Italiano, Taleggio Peghero)",
+      "emhLabel": null,
+      "origin": "IT",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/fontal-italiano",
+        "https://migipedia.migros.ch/de/taleggio-peghero"
+      ],
+      "notes": "Milk standard: closest is EMH milk 'EU-Gesetz'. No label shown; origin from the product name. Fontal Italiano CHF 6.50/250 g. Imported Gouda, Brie, Feta or Parmigiano pages were not checked, but Migros very likely sells them."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Joghurt Nature IP-SUISSE (Aus der Region)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/joghurt-nature-ip-suisse"
+      ],
+      "notes": "Milk standard: IP-SUISSE Wiesenmilch. 107 ratings."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Migros Bio Joghurt (Nature, Kirsche, Birchermüesli, Fairtrade Schokolade)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/bio-yoghurt-plain-205050100000",
+        "https://migipedia.migros.ch/de/migros-bio-joghurt-kirsche",
+        "https://migipedia.migros.ch/en/migros-bio-birchermueesli-joghurt"
+      ],
+      "notes": "Milk standard: Migros Bio (Bio Suisse Knospe per search snippet)."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "M-Budget Joghurt Nature / M-Budget Magerquark",
+      "emhLabel": null,
+      "origin": "CH (Swissness label)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-yoghurt-plain",
+        "https://migipedia.migros.ch/en/m-budget-low-fat-quark"
+      ],
+      "notes": "Milk standard: closest is EMH milk 'M-Budget'. Page shows only the Swissness label, no IP-SUISSE. Yoghurt 500 g CHF 0.80; Magerquark 500 g CHF 1.30."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Migros ASC Lachsfilet (farmed)",
+      "emhLabel": null,
+      "origin": "import, presumably Norway (not shown on page)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/migros-asc-salmon-fillet-with-skin",
+        "https://migipedia.migros.ch/en/forum/general/lachs-bio-sushi-et-al"
+      ],
+      "notes": "Farmed, ASC (5.55 CHF/250 g in snippet). A Migros forum reply, about 6 years old, says farmed salmon is sold only as Bio or ASC and wild salmon only as MSC."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "M-Classic ASC Lachsfilets (farmed)",
+      "emhLabel": null,
+      "origin": "import, unknown country",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-classic-asc-lachsfilets"
+      ],
+      "notes": "Farmed, ASC."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "M-Budget ASC Atlantische Lachsfilets (farmed)",
+      "emhLabel": null,
+      "origin": "import, unknown country",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/de/m-budget-asc-atlantische-lachsfilets",
+        "https://world.openfoodfacts.org/product/7623186063718/lachsfillet-m-budget"
+      ],
+      "notes": "Budget line, farmed, ASC. OpenFoodFacts gives no origin."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Pelican ASC Lachsfilets (frozen, farmed)",
+      "emhLabel": null,
+      "origin": "import, unknown country",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/pelican-asc-salmon-fillets-252008600000"
+      ],
+      "notes": "Farmed, ASC."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Sélection ASC Sashimi Lachs (farmed)",
+      "emhLabel": null,
+      "origin": "Norway (per older Migros forum reply on sushi salmon)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/selection-asc-sashimi-lachs?id=4c2c47e0-151d-11ef-9596-313503c2b7c2",
+        "https://migipedia.migros.ch/en/forum/general/lachs-bio-sushi-et-al"
+      ],
+      "notes": "Farmed, ASC."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Migros Bio Lachsfilet (mit/ohne Haut, counter) / Bio Rauchlachs (farmed)",
+      "emhLabel": null,
+      "origin": "import, country not verified (Ireland/Norway likely)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/bio-salmon-fillet",
+        "https://migipedia.migros.ch/en/migros-bio-lachsfilet-mit-haut-250230120000",
+        "https://migipedia.migros.ch/en/migros-bio-lachsfilet-ohne-haut-an-der-theke",
+        "https://migipedia.migros.ch/en/bio-smoked-salmon-with-dill",
+        "https://bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2025/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2025_de.pdf"
+      ],
+      "notes": "Farmed. Migros Bio aquaculture follows the Migros Bio guidelines without the Knospe. No origin shown."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Alnatura Origin Lachs Filets (Bio, farmed)",
+      "emhLabel": null,
+      "origin": "import, unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/alnatura-origin-lachs-filets"
+      ],
+      "notes": "Third-party organic brand sold at Migros."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Migros MSC Wildlachs Sockeye Alaska (wild)",
+      "emhLabel": null,
+      "origin": "USA/Alaska",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/de/migros-msc-wildlachsfilet-mit-haut",
+        "https://migipedia.migros.ch/de/migros-wildlachs-sockeye-alaska?community=qanda",
+        "https://migipedia.migros.ch/en/migros-smoked-sockeye-salmon"
+      ],
+      "notes": "Wild, MSC."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Pelican MSC Fischstäbchen / Filets Gourmet Alaska-Seelachs (wild)",
+      "emhLabel": null,
+      "origin": "NW Pacific FAO 61, Russia per user forum post (unverified)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/pelican-msc-fish-fingers-alaska-pollack",
+        "https://migipedia.migros.ch/en/pelican-filets-gourmet-msc-bordelaise-alaska-pollack",
+        "https://migipedia.migros.ch/en/forum/general/russland-boykott"
+      ],
+      "notes": "Wild, MSC, trawl-caught. A non-MSC Bordelaise listing also exists; its status is unclear."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Pelican MSC Kabeljau Rückenfilet / Fischstäbchen Atlantischer Dorsch (wild)",
+      "emhLabel": null,
+      "origin": "Atlantic, country not verified",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/pelican-msc-cod-atlantic-back-fillet-165004700000",
+        "https://migipedia.migros.ch/en/pelican-fish-fingers-breaded-atlantic-cod"
+      ],
+      "notes": "Wild, MSC."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "M-Classic MSC Thon (rosa in Öl/Salzwasser, weisser Thon) (wild)",
+      "emhLabel": null,
+      "origin": "Western Indian Ocean catch, processed in Thailand",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-clas-msc-thon-oel-155g",
+        "https://migipedia.migros.ch/en/m-classic-msc-white-tuna-in-soya-oil",
+        "https://world.openfoodfacts.org/product/7613312266540/thon-rose-en-saumure-m-classic"
+      ],
+      "notes": "Wild skipjack, MSC, hook and line."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "M-Classic ASC Crevetten (gekocht, ganze, Black Tiger) (farmed)",
+      "emhLabel": null,
+      "origin": "import, country not verified",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-classic-asc-crevetten-gekocht-251400832000",
+        "https://migipedia.migros.ch/en/m-classic-asc-ganze-crevetten-gekocht",
+        "https://migipedia.migros.ch/en/m-classic-asc-black-tiger-crevetten-251400833500"
+      ],
+      "notes": "Farmed, ASC."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "M-Budget ASC White Tiger Crevetten roh (farmed)",
+      "emhLabel": null,
+      "origin": "import, unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-asc-white-tiger-crevetten-roh"
+      ],
+      "notes": "Budget line, farmed, ASC."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "MSC ASC Mixed Seafood (wild and farmed mix)",
+      "emhLabel": null,
+      "origin": "import, unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/msc-asc-mixed-seafood?id=2b746f70-f6b1-11ef-b4d2-25a080bc0659"
+      ],
+      "notes": "Both labels, 6.95 CHF/200 g."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "M-Budget ASC Pangasiusfilets / Pelican ASC Basa (farmed)",
+      "emhLabel": null,
+      "origin": "import (Vietnam typical, not verified)",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-asc-pangasiusfilets",
+        "https://migipedia.migros.ch/en/pelican-asc-basa-in-a-light-lemon-coating"
+      ],
+      "notes": "Farmed, ASC."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Aus der Region Forellenfilets / Forelle ganz / Lachsforellenfilet (farmed)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/de/forellenfilets-mit-haut",
+        "https://migipedia.migros.ch/en/forelle-ganz",
+        "https://migipedia.migros.ch/en/aus-der-region-salmon-trout-fillet-251202801100"
+      ],
+      "notes": "Farmed Swiss trout, regional label plus Swissness. For Swiss fish, Migros requires stunning before killing."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Bio Forellenfilets (farmed)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/bio-forellenfilets"
+      ],
+      "notes": "Page exists. Origin and certifier not seen."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Aus der Region Züri-Zanderfilet / Zanderfilet Zucht / Gotthard Zander (farmed)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/zueri-zanderfilet-mit-haut",
+        "https://migipedia.migros.ch/en/zanderfilet-zucht",
+        "https://migipedia.migros.ch/en/gotthard-zander"
+      ],
+      "notes": "Farmed pike-perch, regional label. Farm location not confirmed."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Aus der Region Züri-Eglifilets",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/zueri-eglifilets-ohne-haut",
+        "https://migipedia.migros.ch/en/aus-der-region-zurich-perch-fillets-with-skin"
+      ],
+      "notes": "Farmed or wild not stated."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Pelican MSC Eglifilets 500 g (wild)",
+      "emhLabel": null,
+      "origin": "import, unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/msc-eglifilets-500g-block"
+      ],
+      "notes": "Wild, MSC, imported perch."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Eglifilets ohne Haut (no label seen)",
+      "emhLabel": null,
+      "origin": "mostly import per user forum post",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/eglifilets-ohne-haut",
+        "https://migipedia.migros.ch/de/forum/allgemein/schweizer-fische-ruemlang"
+      ],
+      "notes": "Label status unknown."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "M-Budget Spätzli (Eier aus Freilandhaltung)",
+      "emhLabel": "KAT Freilandhaltung",
+      "origin": "egg origin not stated",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-budget-spaetzli"
+      ],
+      "notes": "Analog only; EMH does not rate egg ingredients. If the eggs are Swiss, use \"Migros Freiland (CH)\"."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Anna's Best Spätzli / Gemüse-Spätzli (Eier aus Freilandhaltung)",
+      "emhLabel": "KAT Freilandhaltung",
+      "origin": "egg origin not stated",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/annas-best-spaetzli-130121300000",
+        "https://migipedia.migros.ch/en/annas-best-gemuese-spaetzli"
+      ],
+      "notes": "Analog."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Aus der Region Quarkspätzli (Vollei aus Freilandhaltung)",
+      "emhLabel": "Migros Freiland (CH)",
+      "origin": "CH presumed",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/aus-der-region-quark-spaetzle?id=962e5260-a2e6-11ee-898f-3d312b839958"
+      ],
+      "notes": "Analog. Swiss egg origin is inferred from the regional label only."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "M-Classic Eierflädli / Suppen-Perlen (Eier aus Freilandhaltung)",
+      "emhLabel": "KAT Freilandhaltung",
+      "origin": "egg origin not stated",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/m-classic-egg-pancake-strips",
+        "https://migipedia.migros.ch/en/m-classic-suppen-perlen-106084700000"
+      ],
+      "notes": "Analog."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Garofalo Lasagneblätter (Eier aus Freilandhaltung 19%)",
+      "emhLabel": "KAT Freilandhaltung",
+      "origin": "Italian brand, egg origin not stated",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/garofalo-lasagneblaetter"
+      ],
+      "notes": "Third-party brand; analog."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Migros High Protein Hühnereiweiss (Import, Freilandhaltung)",
+      "emhLabel": "KAT Freilandhaltung",
+      "origin": "import",
+      "confidence": "medium",
+      "evidence": [
+        "https://migipedia.migros.ch/en/oh-high-protein-protein-imported-free-range"
+      ],
+      "notes": "Liquid egg white; analog."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Jowa bakery/desserts (Berliner, Lebkuchen, Schwedenbecher): Freiland or KAT Bodenhaltung",
+      "emhLabel": "KAT Bodenhaltung",
+      "origin": "CH/EU",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/forum/allgemein/berliner-eier-aus-bodenhaltung-und-palmoel",
+        "https://migipedia.migros.ch/de/forum/allgemein/eier-aus-bodenhaltung-im-lebkuchen",
+        "https://migipedia.migros.ch/en/forum/general/schwedenbecher-eier-aus-bodenhaltung"
+      ],
+      "notes": "Old Migros forum replies: Jowa uses only free-range or KAT-certified barn eggs, and a full switch is being examined. Worst-case analog. Policy, not a per-product statement."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "M-Classic / Anna's Best Eierteigwaren (Spaghetti Ei, Knöpfli, Ravioli): standard not stated",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/mclass-spaghet-ei-4x",
+        "https://migipedia.migros.ch/de/m-classic-knoepfli",
+        "https://migipedia.migros.ch/de/forum/allgemein/eier-aus-bodenhaltung-in-migros-teigwaren"
+      ],
+      "notes": "Listed as a gap only; leave out of the ranking unless the standard is verified. A 14-year-old user post said barn eggs."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Migros Bio processed products (Bio pasta, Bio mayonnaise): imported organic eggs",
+      "emhLabel": "EU-Bio",
+      "origin": "import (EU organic)",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/de/forum/allgemein/bio-eier-in-verarbeiteten-bio-produkten"
+      ],
+      "notes": "Forum thread: Migros says it cannot switch all Bio processed products to Swiss organic eggs because there are not enough. Analog."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Thomy Mayonnaise (traceable free-range eggs; French-Style: EU free-range eggs)",
+      "emhLabel": "KAT Freilandhaltung",
+      "origin": "made in Basel; French-Style made in France; eggs from the EU",
+      "confidence": "low",
+      "evidence": [
+        "https://migipedia.migros.ch/en/thomy-mayonnaise-mini",
+        "https://migipedia.migros.ch/en/thomy-french-mayonnaise?community=qanda"
+      ],
+      "notes": "Third-party brand; analog. The egg standard for M-Classic Mayonnaise was not found."
+    }
+  ]
+}

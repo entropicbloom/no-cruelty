@@ -1,0 +1,2564 @@
+{
+ "accessed": "2026-11-29",
+ "sources": [
+  {
+   "id": "sts-label-kompass",
+   "name": "STS-Label-Kompass (successor of Essen mit Herz)",
+   "publisher": "Schweizer Tierschutz STS",
+   "url": "https://sts-label-kompass.ch/label-produkt-suchen/",
+   "year": "2025-2026 (rating pages created 2025-06 to 2025-11, last modified up to 2026-07-08)",
+   "scale": "4 levels per product type: Sehr gut / Gut / Ausreichend / Unbefriedigend, plus \"Punkte bis zur Bestwertung\" (lower is better, 0 = all STS requirements met). Covers Pouletfleisch, Rindfleisch, Kalbfleisch, Schweinefleisch, Huehnereier, Milch (cow).",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "coop-tierwohlmatrix-2023",
+   "name": "Coop Tierwohlmatrix (Grosshandel und Bell Food Group International)",
+   "publisher": "Coop (scores from Schweizer Tierschutz STS, essenmitherz.ch method)",
+   "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
+   "year": "2023 (PDF created 2023-05-25)",
+   "scale": "STS score 0-54 = steps still missing to the STS optimum (lower is better). The colour bands are defined by Coop, not STS.",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "labelinfo",
+   "name": "Labelinfo.ch Bewertung Lebensmittel-Labels",
+   "publisher": "Pusch Praktischer Umweltschutz with IUNR/ZHAW (data: ITC Standards Map)",
+   "url": "https://www.labelinfo.ch/de/vergleich",
+   "year": "2023 (results \"Stand Oktober 2023\"; methodology report April 2024)",
+   "scale": "Per label (not per species): 4 dimensions (Glaubwuerdigkeit, Umweltfreundlichkeit, Sozialvertraeglichkeit, Tierwohl), each 0-4 symbols; overall 5 levels Ausgezeichnet / Sehr empfehlenswert / Empfehlenswert / Bedingt empfehlenswert / Kaum empfehlenswert. Scores measure whether requirements appear in the label rules, not on-farm outcomes.",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wwf-label-ratgeber",
+   "name": "WWF Lebensmittel-Label-Ratgeber",
+   "publisher": "WWF Schweiz (based on Labelinfo.ch data, with ZHAW)",
+   "url": "https://www.wwf.ch/lebensmittel-label-ratgeber",
+   "year": "not stated on page",
+   "scale": "Overall 5 levels, same as Labelinfo.ch; Tierwohl is one of four dimensions. Not used separately here because it reuses Labelinfo.ch data.",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "ali-benchmark-2026",
+   "name": "Aquaculture Certification Schemes Benchmark 2026 (5th edition)",
+   "publisher": "Aquatic Life Institute (ALI)",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026",
+   "year": "2026 (published September 2026)",
+   "scale": "0-10 points: 6 main welfare criteria (water quality, stocking density, enrichment, feed, transport & handling, stunning & slaughter; 0-1 each in 0.25 steps) + 4 points core prohibitions. Assesses written standards only, farmed aquatic animals only.",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "migros-m-check-tierwohl",
+   "name": "M-Check Tierwohl",
+   "publisher": "Migros (criteria by BFH-HAFL); fish via SFP",
+   "url": "https://corporate.migros.ch/en/responsibility/sustainability/reports-and-guidelines/animal-welfare",
+   "year": "since 2021, ongoing",
+   "scale": "1-5 stars per Migros own-brand product. Species incl. broilers, laying hens, turkeys, pigs, cattle, lamb, rabbits, horses; since 2024 ducks, geese, water buffalo. Retailer self-rating; no per-label ratings retrieved.",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "bio-suisse-richtlinien-2026",
+   "name": "Bio Suisse Richtlinien 2026",
+   "publisher": "Bio Suisse",
+   "url": "https://www.bio-suisse.ch/dam/jcr%3Ab7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf",
+   "year": "2026 (valid from 2026-01-01)",
+   "scale": "Regulation, not a rating. Used for the derivation rules (dairy, processed meat, fish).",
+   "accessed": "2026-11-29"
+  }
+ ],
+ "ratings": [
+  {
+   "category": "turkey",
+   "label": "Coop Naturaplan / Bio Suisse",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "rating": "12 STS-Punkte (0-54, lower is better)",
+   "notes": "STS score as published by Coop in its Tierwohlmatrix (2023); column assignment checked by x-position in the PDF. Colour band is Coop-defined. Not on the STS-Label-Kompass.",
+   "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  },
+  {
+   "category": "turkey",
+   "label": "IP-SUISSE",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "rating": "23 STS-Punkte (0-54, lower is better)",
+   "notes": "STS score as published by Coop in its Tierwohlmatrix (2023); column assignment checked by x-position in the PDF. Colour band is Coop-defined. Not on the STS-Label-Kompass.",
+   "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  },
+  {
+   "category": "turkey",
+   "label": "CH-Gesetz (Schweizer Tierschutzverordnung)",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "rating": "42 STS-Punkte (0-54, lower is better)",
+   "notes": "STS score as published by Coop in its Tierwohlmatrix (2023); column assignment checked by x-position in the PDF. Colour band is Coop-defined. Not on the STS-Label-Kompass.",
+   "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  },
+  {
+   "category": "turkey",
+   "label": "BTS",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "rating": "33 STS-Punkte (0-54, lower is better)",
+   "notes": "STS score as published by Coop in its Tierwohlmatrix (2023); column assignment checked by x-position in the PDF. Colour band is Coop-defined. Not on the STS-Label-Kompass.",
+   "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  },
+  {
+   "category": "turkey",
+   "label": "RAUS",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "rating": "28 STS-Punkte (0-54, lower is better)",
+   "notes": "STS score as published by Coop in its Tierwohlmatrix (2023); column assignment checked by x-position in the PDF. Colour band is Coop-defined. Not on the STS-Label-Kompass.",
+   "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  },
+  {
+   "category": "turkey",
+   "label": "BTS & RAUS",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "rating": "25 STS-Punkte (0-54, lower is better)",
+   "notes": "STS score as published by Coop in its Tierwohlmatrix (2023); column assignment checked by x-position in the PDF. Colour band is Coop-defined. Not on the STS-Label-Kompass.",
+   "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  },
+  {
+   "category": "turkey",
+   "label": "Haltungskompass 3 (DE)",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "rating": "37 STS-Punkte (0-54, lower is better)",
+   "notes": "STS score as published by Coop in its Tierwohlmatrix (2023); column assignment checked by x-position in the PDF. Colour band is Coop-defined. Not on the STS-Label-Kompass.",
+   "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  },
+  {
+   "category": "lamb",
+   "label": "CH-Gesetz (Schweizer Tierschutzverordnung)",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "rating": "35 STS-Punkte (0-54, lower is better)",
+   "notes": "Only lamb value in the matrix; no lamb score for any label (Bio Suisse, IP-SUISSE etc.) is published there.",
+   "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "Certified Humane",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "9.50/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "RSPCA Assured",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "8.45/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "ASC",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "7.95/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "Naturland",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "7.15/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "Global Animal Partnership (G.A.P.)",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "7.15/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "Soil Association",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "6.95/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "GLOBALG.A.P.",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "6.90/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "Best Aquaculture Practices (BAP)",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "6.65/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "Friend of the Sea",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "5.35/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "Label Rouge",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "4.60/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "Acquacoltura Sostenibile",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "2.55/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "Marine Eco Label (MEL)",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "1.00/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "Ocean Wise Seafood Program",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "0.75/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-farmed",
+   "label": "Seafood Watch (Monterey Bay Aquarium)",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "0.75/10",
+   "notes": "Welfare requirements in the written standard; not on-farm outcomes. Ocean Wise and Seafood Watch are rating agencies, not labels. Bio Suisse, EU-Bio and MSC are not assessed.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "fish-wild",
+   "label": "MSC",
+   "sourceId": "ali-benchmark-2026",
+   "rating": "not rated",
+   "notes": "ALI 2026 report: MSC assesses stocks, ecosystem and management; \"No criteria for individual animal welfare is addressed.\" A wild-capture welfare benchmark is planned for 2027.",
+   "url": "https://www.ali.fish/resource-library/benchmark-2026"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "KAGfreiland",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (96 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: KAGfreiland 2022, Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/kagfreiland"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Bio Knospe",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (95 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-knospe"
+  },
+  {
+   "category": "fish",
+   "label": "Bio Knospe",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (95 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-knospe"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Bio Suisse Knospe",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (89 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-suisse-knospe"
+  },
+  {
+   "category": "fish",
+   "label": "Bio Suisse Knospe",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (89 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-suisse-knospe"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Coop Naturaplan (Schweizer Herkunft)",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (89 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Coop Naturaplan 2022, Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/coop-naturaplan-schweizer-herkunft"
+  },
+  {
+   "category": "fish",
+   "label": "Coop Naturaplan (Schweizer Herkunft)",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (89 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Coop Naturaplan 2022, Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/coop-naturaplan-schweizer-herkunft"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Silvestri Bio-Weiderind",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (95 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Silvestri Bio-Weiderind 2022, Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/silvestri-bio-weiderind"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "BIO natura (Schweizer Herkunft)",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (87 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: ALDI SUISSE 2022, Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-natura-schweizer-herkunft"
+  },
+  {
+   "category": "fish",
+   "label": "BIO natura (Schweizer Herkunft)",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (87 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: ALDI SUISSE 2022, Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-natura-schweizer-herkunft"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Migros Bio (Schweizer Herkunft)",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (90 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Migros Bio 2022, Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/migros-bio-schweizer-herkunft"
+  },
+  {
+   "category": "fish",
+   "label": "Migros Bio (Schweizer Herkunft)",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (90 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Migros Bio 2022, Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/migros-bio-schweizer-herkunft"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Bio Natur Plus (Schweizer Herkunft)",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (91 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-natur-plus-schweizer-herkunft"
+  },
+  {
+   "category": "fish",
+   "label": "ASC - Aquaculture Stewardship Council",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 2/4 symbols (47 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 2.8. Guidelines assessed: Shrimp 2020, Pangasius 2022, Lachs 2022, Tilapia 2020.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/asc-aquaculture-stewardship-council"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "retour aux sources",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (97 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Prüf nach! 2022, Bio Suisse 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/retour-aux-sources"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Bio Weide-Beef",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (82 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.8. Guidelines assessed: Bio Weide-Beef 2021, Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-weide-beef"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Natura-Beef Bio",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (92 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.8. Guidelines assessed: Natura-Beef 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/natura-beef-bio"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Bio-Siegel",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-siegel"
+  },
+  {
+   "category": "fish",
+   "label": "Bio-Siegel",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-siegel"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Weide-Beef",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 3/4 symbols (68 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: Weide-Beef 2021, IP-SUISSE 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/weide-beef"
+  },
+  {
+   "category": "fish",
+   "label": "FOS - Friend of the Sea",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 1/4 symbols (18 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 0.8. Guidelines assessed: FOS Aquaculture 2021, FOS Wild 2020, FOS Chain of Custody 2021.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/fos-friend-of-the-sea"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Coop Naturafarm",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (75 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: Coop Naturafarm 2020, Coop Naturafarm 2021 (Poulet und Eier), Natura-Beef 2021 (Rinder und Kälber), IP-SUISSE 2022 (Schwein).",
+   "url": "https://www.labelinfo.ch/de/steckbrief/coop-naturafarm"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Suisse Garantie",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 1/4 symbols (36 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 1.4. Guidelines assessed: Suisse Garantie 2021.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/suisse-garantie"
+  },
+  {
+   "category": "fish",
+   "label": "Suisse Garantie",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 1/4 symbols (36 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 1.4. Guidelines assessed: Suisse Garantie 2021.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/suisse-garantie"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Natura-Beef",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (100 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.6. Guidelines assessed: Natura-Beef 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/natura-beef"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Bio Organic (Schweizer Herkunft)",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (87 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-organic-schweizer-herkunft"
+  },
+  {
+   "category": "fish",
+   "label": "Bio Organic (Schweizer Herkunft)",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (87 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-organic-schweizer-herkunft"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Bio Organic Weiderind",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (91 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.8. Guidelines assessed: Silvestri Bio Weiderind 2022, Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-organic-weiderind"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Silvestri Weiderind",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (82 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.6. Guidelines assessed: Silvestri Weiderind 2022, IP-SUISSE 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/silvestri-weiderind"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Bio Natur Plus",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (95 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-natur-plus"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Agriculture Biologique",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/agriculture-biologique"
+  },
+  {
+   "category": "fish",
+   "label": "Agriculture Biologique",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/agriculture-biologique"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "NATURE SUISSE",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (84 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.6. Guidelines assessed: IP-SUISSE 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/nature-suisse"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Silvestri Milchkalb",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (84 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.6. Guidelines assessed: Silvestri Michkalb 2022, IP-SUISSE 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/silvestri-milchkalb"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Bio Organic",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-organic"
+  },
+  {
+   "category": "fish",
+   "label": "Bio Organic",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-organic"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "BIO natura",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.2. Guidelines assessed: ALDI SUISSE 2022, EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-natura"
+  },
+  {
+   "category": "fish",
+   "label": "BIO natura",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.2. Guidelines assessed: ALDI SUISSE 2022, EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/bio-natura"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "AGRI NATURA",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (84 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.6. Guidelines assessed: IP-SUISSE 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/agri-natura"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Terra Natura",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (77 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.6. Guidelines assessed: Terra Natura Schweine 2022, IP-SUISSE 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/terra-natura"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Silvestri Freilandschwein",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (91 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.6. Guidelines assessed: Silvestri Freilandschwein 2022, IP-SUISSE 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/silvestri-freilandschwein"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Demeter (Schweizer Herkunft)",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (99 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Demeter Schweiz 2023, Bio Suisse 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/demeter-schweizer-herkunft"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Demeter",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (87 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.8. Guidelines assessed: Demeter international 2023.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/demeter"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "IP-SUISSE",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (83 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3.6. Guidelines assessed: IP-SUISSE 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/ip-suisse"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Coop Naturaplan",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (95 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Coop Naturaplan 2022, Bio Suisse 2023, Fairtrade 2019.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/coop-naturaplan"
+  },
+  {
+   "category": "fish",
+   "label": "Coop Naturaplan",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (95 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 4. Guidelines assessed: Coop Naturaplan 2022, Bio Suisse 2023, Fairtrade 2019.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/coop-naturaplan"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "Migros Bio",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: Migros Bio 2022, EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/migros-bio"
+  },
+  {
+   "category": "fish",
+   "label": "Migros Bio",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: Migros Bio 2022, EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/migros-bio"
+  },
+  {
+   "category": "fish",
+   "label": "MSC - Marine Stewardship Council",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl not assessed",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 1.5. Guidelines assessed: MSC 2022.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/msc-marine-stewardship-council"
+  },
+  {
+   "category": "animal-products-label-level",
+   "label": "EU-Bio",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/eu-bio"
+  },
+  {
+   "category": "fish",
+   "label": "EU-Bio",
+   "sourceId": "labelinfo",
+   "rating": "Tierwohl 4/4 symbols (93 % of points)",
+   "notes": "Label-level score, same value for every product category the label covers; not species-specific. Overall Labelinfo value 3. Guidelines assessed: EU-Bio 2018.",
+   "url": "https://www.labelinfo.ch/de/steckbrief/eu-bio"
+  }
+ ],
+ "emhChanges": [
+  {
+   "type": "platform",
+   "description": "essenmitherz.ch now redirects (HTTP 301) to sts-label-kompass.ch. https://essenmitherz.ch/label-und-marken/ -> https://sts-label-kompass.ch/label-suchen/. Wayback: essenmitherz.ch/label-und-marken/ still served HTTP 200 on 2026-05-15; root redirect seen from 2026-05-15 on.",
+   "url": "https://sts-label-kompass.ch/label-suchen/"
+  },
+  {
+   "type": "scale",
+   "description": "Tier names changed from TOP/OK/UNCOOL/NO GO to Sehr gut/Gut/Ausreichend/Unbefriedigend; \"Schritte zum Optimum\" is now \"Punkte bis zur Bestwertung\". The mapping by rank (TOP=Sehr gut ... NO_GO=Unbefriedigend) used in currentTierEquivalent is our assumption; STS does not state it.",
+   "url": "https://sts-label-kompass.ch/ueber-sts-label-kompass/methodik/"
+  },
+  {
+   "type": "scope",
+   "description": "Product types unchanged: Pouletfleisch, Rindfleisch, Kalbfleisch, Schweinefleisch, Huehnereier, Milch. No lamb, turkey, goat, fish, cheese, butter or yogurt. 21 labels, 66 label-product ratings (snapshot: 164 entries). Retailer own brands (Naturaplan, Migros Bio, M-Budget, Prix Garantie, Bio Organic, Nature Suisse, Agri Natura, Optigal etc.) are no longer rated separately.",
+   "url": "https://sts-label-kompass.ch/label-produkt-suchen/"
+  },
+  {
+   "type": "changed",
+   "productType": "beef",
+   "label": "Silvestri Weiderind",
+   "snapshotLabel": "Silvestri Weiderind",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 13,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 11,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-silvestri-weiderind/",
+   "pageModified": "2025-12-04"
+  },
+  {
+   "type": "changed",
+   "productType": "pork",
+   "label": "Silvestri Alpschwein",
+   "snapshotLabel": "Alpschwein Silvestri IP-SUISSE",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 13,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 12,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-silvestri-alpschwein/",
+   "pageModified": "2025-11-28"
+  },
+  {
+   "type": "changed",
+   "productType": "pork",
+   "label": "Coop Naturafarm",
+   "snapshotLabel": "Coop Naturafarm",
+   "snapshotTier": "OK",
+   "snapshotSteps": 21,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 23,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-coop-naturafarm/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "unchanged",
+   "productType": "milk",
+   "label": "Weltweit ohne geprüfte Standards",
+   "snapshotLabel": "weltweit",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 51,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 51,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-weltweit-ohne-gepruefte-standards/",
+   "pageModified": "2026-06-16"
+  },
+  {
+   "type": "unchanged",
+   "productType": "eggs",
+   "label": "Weltweit ohne geprüfte Standards",
+   "snapshotLabel": "weltweit",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 54,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 54,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/huehnereier-weltweit-ohne-gepruefte-standards/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "unchanged",
+   "productType": "pork",
+   "label": "Weltweit ohne geprüfte Standards",
+   "snapshotLabel": "weltweit",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 51,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 51,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-weltweit-ohne-gepruefte-standards/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "unchanged",
+   "productType": "veal",
+   "label": "Weltweit ohne geprüfte Standards",
+   "snapshotLabel": "weltweit",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 51,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 51,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-weltweit-ohne-gepruefte-standards/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "changed",
+   "productType": "beef",
+   "label": "Silvestri Weiderind Bio",
+   "snapshotLabel": "Silvestri Bio-Weiderind",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 7,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 11,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-silvestri-weiderind-bio/",
+   "pageModified": "2025-11-28"
+  },
+  {
+   "type": "unchanged",
+   "productType": "beef",
+   "label": "Weltweit ohne geprüfte Standards",
+   "snapshotLabel": "weltweit",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 51,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 51,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "unchanged",
+   "productType": "chicken",
+   "label": "Weltweit ohne geprüfte Standards",
+   "snapshotLabel": "weltweit",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 54,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 54,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-weltweit-ohne-gepruefte-standards/",
+   "pageModified": "2025-11-28"
+  },
+  {
+   "type": "unchanged",
+   "productType": "milk",
+   "label": "Demeter",
+   "snapshotLabel": "Demeter",
+   "snapshotTier": "OK",
+   "snapshotSteps": 16,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 16,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-demeter/",
+   "pageModified": "2026-06-19"
+  },
+  {
+   "type": "unchanged",
+   "productType": "milk",
+   "label": "KAGfreiland",
+   "snapshotLabel": "KAG Freiland",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 13,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 13,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-kag-freiland/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "changed",
+   "productType": "milk",
+   "label": "Knospe (Bio-Suisse)",
+   "snapshotLabel": "Bio Suisse",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 19,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "changed",
+   "productType": "milk",
+   "label": "IP-Suisse Wiesenmilch",
+   "snapshotLabel": "IP-SUISSE Wiesenmilch",
+   "snapshotTier": "OK",
+   "snapshotSteps": 19,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 18,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "added",
+   "productType": "milk",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 23,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-bts-raus-ch-tierwohlprogramm/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "changed",
+   "productType": "milk",
+   "label": "Suisse Garantie",
+   "snapshotLabel": "Suisse Garantie",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 36,
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 38,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/",
+   "pageModified": "2026-06-19"
+  },
+  {
+   "type": "changed",
+   "productType": "milk",
+   "label": "CH-Gesetzgebung",
+   "snapshotLabel": "CH-Gesetz",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 37,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 39,
+   "changedFields": [
+    "tier",
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "unchanged",
+   "productType": "milk",
+   "label": "EU Gesetzgebung",
+   "snapshotLabel": "EU-Gesetz",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 47,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 47,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "changed",
+   "productType": "chicken",
+   "label": "Coop Naturafarm",
+   "snapshotLabel": "Coop Naturafarm",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 4,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 8,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-coop-naturafarm/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "unchanged",
+   "productType": "chicken",
+   "label": "Demeter",
+   "snapshotLabel": "Demeter",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 6,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 6,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-demeter/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "changed",
+   "productType": "chicken",
+   "label": "KAGfreiland",
+   "snapshotLabel": "KAGfreiland",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 5,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 7,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-kag-freiland/",
+   "pageModified": "2025-11-28"
+  },
+  {
+   "type": "unchanged",
+   "productType": "chicken",
+   "label": "Knospe (Bio-Suisse)",
+   "snapshotLabel": "Bio Knospe",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 8,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 8,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-knospe-bio-suisse/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "chicken",
+   "label": "IP-Suisse Freilandpoulet",
+   "snapshotLabel": "IP-SUISSE BTS und Weidegang",
+   "snapshotTier": "OK",
+   "snapshotSteps": 20,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 19,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": true,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ip-suisse-freilandpoulet/",
+   "pageModified": "2026-06-19",
+   "notes": "Matched to \"IP-SUISSE BTS und Weidegang\" by label owner and product type; name differs, equivalence not confirmed."
+  },
+  {
+   "type": "added",
+   "productType": "chicken",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 26,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-bts-raus-ch-tierwohlprogramm/",
+   "pageModified": "2025-11-12"
+  },
+  {
+   "type": "changed",
+   "productType": "chicken",
+   "label": "CH-Gesetzgebung",
+   "snapshotLabel": "CH-Gesetz",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 40,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 42,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "changed",
+   "productType": "chicken",
+   "label": "EU Gesetzgebung",
+   "snapshotLabel": "EU-Gesetz",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 52,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 51,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "changed",
+   "productType": "veal",
+   "label": "Silvestri Milchkalb",
+   "snapshotLabel": "Silvestri Milchkalb",
+   "snapshotTier": "OK",
+   "snapshotSteps": 16,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 18,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-silvestri-milchkalb/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "changed",
+   "productType": "veal",
+   "label": "Natura-Veal",
+   "snapshotLabel": "Natura-Veal",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 9,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 11,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-natura-veal/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "veal",
+   "label": "KAGfreiland",
+   "snapshotLabel": "KAGfreiland",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 10,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 11,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-kag-freiland/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "veal",
+   "label": "Demeter",
+   "snapshotLabel": "Demeter",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 20,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-demeter/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "veal",
+   "label": "Knospe (Bio-Suisse)",
+   "snapshotLabel": "Bio Knospe",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 22,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-knospe-bio-suisse/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "unchanged",
+   "productType": "veal",
+   "label": "IP-Suisse",
+   "snapshotLabel": "IP-SUISSE",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 23,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ip-suisse/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "added",
+   "productType": "veal",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 32,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-bts-raus-ch-tierwohlprogramm/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "veal",
+   "label": "Suisse Garantie",
+   "snapshotLabel": "Suisse Garantie",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 35,
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 36,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-suisse-garantie/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "veal",
+   "label": "CH-Gesetzgebung",
+   "snapshotLabel": "CH-Gesetz",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 35,
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 36,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "veal",
+   "label": "EU Gesetzgebung",
+   "snapshotLabel": "EU-Gesetz",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 46,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 45,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-eu-gesetzgebung/",
+   "pageModified": "2025-11-05"
+  },
+  {
+   "type": "unchanged",
+   "productType": "eggs",
+   "label": "Coop Naturafarm",
+   "snapshotLabel": "Coop Naturafarm",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 13,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 13,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-coop-naturafarm/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "eggs",
+   "label": "Demeter (Hahn im Glück)",
+   "snapshotLabel": "Demeter Hahn im Glück",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 10,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 8,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-demeter/",
+   "pageModified": "2025-11-19"
+  },
+  {
+   "type": "changed",
+   "productType": "eggs",
+   "label": "KAGfreiland",
+   "snapshotLabel": "KAGfreiland",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 9,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 5,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-kag-freiland/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "eggs",
+   "label": "Knospe (Bio-Suisse)",
+   "snapshotLabel": "Bio Suisse",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 12,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 6,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/",
+   "pageModified": "2025-11-28"
+  },
+  {
+   "type": "changed",
+   "productType": "eggs",
+   "label": "IP-Suisse",
+   "snapshotLabel": "IP-SUISSE",
+   "snapshotTier": "OK",
+   "snapshotSteps": 16,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 21,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ip-suisse/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "added",
+   "productType": "eggs",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 29,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-bts-raus-ch-tierwohlprogramm/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "eggs",
+   "label": "Suisse Garantie Freilandhaltung",
+   "snapshotLabel": "Suisse Garantie Freiland",
+   "snapshotTier": "OK",
+   "snapshotSteps": 22,
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 26,
+   "changedFields": [
+    "tier",
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-suisse-garantie-freilandhaltung/",
+   "pageModified": "2025-11-28"
+  },
+  {
+   "type": "changed",
+   "productType": "eggs",
+   "label": "Suisse Garantie Bodenhaltung",
+   "snapshotLabel": "Suisse Garantie Bodenhaltung",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 31,
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 34,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-suisse-garantie-bodenhaltung/",
+   "pageModified": "2026-05-20"
+  },
+  {
+   "type": "changed",
+   "productType": "eggs",
+   "label": "CH-Gesetzgebung",
+   "snapshotLabel": "CH-Gesetz",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 39,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 40,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "unchanged",
+   "productType": "eggs",
+   "label": "EU Gesetzgebung",
+   "snapshotLabel": "EU-Gesetz",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 48,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 48,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-eu-gesetzgebung/",
+   "pageModified": "2025-11-05"
+  },
+  {
+   "type": "changed",
+   "productType": "pork",
+   "label": "Lidl Cura Porc",
+   "snapshotLabel": "Terra Natura",
+   "snapshotTier": "OK",
+   "snapshotSteps": 19,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 21,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": true,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-lidl-terra-natura/",
+   "pageModified": "2026-05-06",
+   "notes": "Matched to Terra Natura because the Kompass URL slug is \"schweinefleisch-lidl-terra-natura\" and the Empfehlungen page still says \"Lidl Terra Natura\"."
+  },
+  {
+   "type": "changed",
+   "productType": "pork",
+   "label": "Silvestri Freilandschwein",
+   "snapshotLabel": "Silvestri Freilandschwein",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 13,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 12,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-silvestri-freilandschwein/",
+   "pageModified": "2025-11-07"
+  },
+  {
+   "type": "changed",
+   "productType": "pork",
+   "label": "Demeter",
+   "snapshotLabel": "Demeter",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 16,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-demeter-schweiz/",
+   "pageModified": "2025-11-06"
+  },
+  {
+   "type": "changed",
+   "productType": "pork",
+   "label": "KAGfreiland",
+   "snapshotLabel": "KAGfreiland",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 8,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 9,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-kag-freiland/",
+   "pageModified": "2026-05-20"
+  },
+  {
+   "type": "unchanged",
+   "productType": "pork",
+   "label": "Knospe (Bio-Suisse)",
+   "snapshotLabel": "Bio Knospe",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 17,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/",
+   "pageModified": "2026-07-08"
+  },
+  {
+   "type": "changed",
+   "productType": "pork",
+   "label": "IP-Suisse",
+   "snapshotLabel": "IP-SUISSE",
+   "snapshotTier": "OK",
+   "snapshotSteps": 21,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 23,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "added",
+   "productType": "pork",
+   "label": "BTS + RAUS (CH- Tierwohlprogramm)",
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 32,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-bts-raus-ch-tierwohlprogramm/",
+   "pageModified": "2026-07-08"
+  },
+  {
+   "type": "added",
+   "productType": "pork",
+   "label": "Suisse Garantie",
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 34,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-suisse-garantie/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "pork",
+   "label": "CH-Gesetzgebung",
+   "snapshotLabel": "CH-Gesetz",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 37,
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 35,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "pork",
+   "label": "EU Gesetzgebung",
+   "snapshotLabel": "EU-Gesetzgebung",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 45,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 46,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
+   "pageModified": "2025-11-05"
+  },
+  {
+   "type": "changed",
+   "productType": "beef",
+   "label": "Natura-Beef-Bio",
+   "snapshotLabel": "Natura-Beef Bio",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 8,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 13,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-natura-beef-bio/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "beef",
+   "label": "Natura-Beef",
+   "snapshotLabel": "Natura-Beef",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 8,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 13,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-natura-beef/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "beef",
+   "label": "Demeter",
+   "snapshotLabel": "Demeter",
+   "snapshotTier": "OK",
+   "snapshotSteps": 16,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 20,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-demeter/",
+   "pageModified": "2026-06-19"
+  },
+  {
+   "type": "changed",
+   "productType": "beef",
+   "label": "KAGfreiland",
+   "snapshotLabel": "KAGfreiland",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 6,
+   "currentGrade": "Sehr gut",
+   "currentTierEquivalent": "TOP",
+   "currentPoints": 8,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-kag-freiland/",
+   "pageModified": "2025-11-06"
+  },
+  {
+   "type": "changed",
+   "productType": "beef",
+   "label": "Knospe (Bio-Suisse)",
+   "snapshotLabel": "Bio Knospe",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 22,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "unchanged",
+   "productType": "beef",
+   "label": "IP-Suisse",
+   "snapshotLabel": "IP-SUISSE",
+   "snapshotTier": "OK",
+   "snapshotSteps": 22,
+   "currentGrade": "Gut",
+   "currentTierEquivalent": "OK",
+   "currentPoints": 22,
+   "changedFields": [],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ip-suisse/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "added",
+   "productType": "beef",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 29,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-bts-raus-ch-tierwohlprogramm/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "beef",
+   "label": "Suisse Garantie",
+   "snapshotLabel": "Suisse Garantie",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 35,
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 36,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-suisse-garantie/",
+   "pageModified": "2026-05-20"
+  },
+  {
+   "type": "changed",
+   "productType": "beef",
+   "label": "CH-Gesetzgebung",
+   "snapshotLabel": "CH-Gesetz",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 35,
+   "currentGrade": "Ausreichend",
+   "currentTierEquivalent": "UNCOOL",
+   "currentPoints": 36,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
+   "pageModified": "2025-10-24"
+  },
+  {
+   "type": "changed",
+   "productType": "beef",
+   "label": "EU Gesetzgebung",
+   "snapshotLabel": "EU-Gesetz",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 46,
+   "currentGrade": "Unbefriedigend",
+   "currentTierEquivalent": "NO_GO",
+   "currentPoints": 47,
+   "changedFields": [
+    "points"
+   ],
+   "matchUncertain": false,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/",
+   "pageModified": "2025-11-05"
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Piya Premium Beef",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 3,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Coop Naturafarm",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 8,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Coop Zweinutzungshuhn",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 6,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Swiss Black Angus",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 13,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Swiss-Premium-Weide-Rind",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 14,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Migros Bio-Weide-Beef",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 11,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Migros Weide-Beef",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 13,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Bio Organic Weiderind",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 11,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Aldi Bio-Weiderind",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 11,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Retour aux Sources Aldi",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 6,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Coop Naturaplan",
+   "snapshotTier": "OK",
+   "snapshotSteps": 16,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Bio natur plus",
+   "snapshotTier": "OK",
+   "snapshotSteps": 16,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Bio Organic CH",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Migros Bio CH",
+   "snapshotTier": "OK",
+   "snapshotSteps": 16,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Nature Suisse",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Nature Suisse Bio",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Agri Natura",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "IP-SUISSE Pure Simmental",
+   "snapshotTier": "OK",
+   "snapshotSteps": 22,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Prix Garantie (CH)",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 35,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "EU-Bio",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 31,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "M-Budget",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 51,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "beef",
+   "label": "Prix Garantie (Import)",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 48,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Coop Naturafarm",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 9,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Natura-Veal Bio",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 9,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Qualivo",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Coop Naturaplan",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Nature Suisse",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Nature Suisse Bio",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Bio natur plus",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Bündner Puurachalb",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Agri Natura",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Swiss-Premium-Kalb",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 29,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "EU-Bio",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 31,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Prix Garantie (CH)",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 35,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "veal",
+   "label": "Prix Garantie (EU)",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 44,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Wiesenschwein",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 12,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Alpschwein Pro Montagna",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 13,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Coop Naturaplan",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Bio natur plus",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Bio Organic (CH)",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Migros Bio (CH)",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Nature Suisse Bio",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Kräuterschwein",
+   "snapshotTier": "OK",
+   "snapshotSteps": 21,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Nature Suisse",
+   "snapshotTier": "OK",
+   "snapshotSteps": 21,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Agri Natura",
+   "snapshotTier": "OK",
+   "snapshotSteps": 21,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "EU-Bio",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 29,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Migros Bio (EU)",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 29,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Prix Garantie (CH)",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 37,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "M-Budget",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 45,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "pork",
+   "label": "Prix Garantie (EU)",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 45,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Coop Zweinutzungshuhn",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 6,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Coop Naturaplan",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 8,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Bio natur plus",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 8,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Bio Organic (CH)",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 8,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Migros Bio (CH)",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 8,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Nature Suisse Bio",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 8,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "EU-Bio",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 28,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Coop Qualité & Prix",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 29,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Optigal",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 30,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Suisse Garantie",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 32,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Prix Garantie (CH)",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 32,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "M-Classic",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 41,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Don Pollo",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 41,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "M-Budget",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 41,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "chicken",
+   "label": "Prix Garantie (Import)",
+   "snapshotTier": "NO_GO",
+   "snapshotSteps": 53,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Zweinutzungshuhn Coop",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 8,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Coop Naturaplan",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 12,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Bio natur plus",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 12,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Migros Bio CH",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 12,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Lidl Bio organic (CH)",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 12,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Alnatura Bio Suisse",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 10,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Alnatura Demeter",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 10,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Alnatura Demeter Mobilstall",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 10,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Retour aux Sources Aldi",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 10,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Migros Freiland (CH)",
+   "snapshotTier": "OK",
+   "snapshotSteps": 20,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Coop Freiland",
+   "snapshotTier": "OK",
+   "snapshotSteps": 19,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Nature Suisse",
+   "snapshotTier": "OK",
+   "snapshotSteps": 20,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Agri Natura",
+   "snapshotTier": "OK",
+   "snapshotSteps": 20,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "KAT Bio",
+   "snapshotTier": "OK",
+   "snapshotSteps": 21,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "KAT Bio Lidl",
+   "snapshotTier": "OK",
+   "snapshotSteps": 21,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "KAT Freilandhaltung",
+   "snapshotTier": "OK",
+   "snapshotSteps": 23,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "EU-Bio",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 28,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Migros Bodenhaltung (CH)",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 29,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Coop Bodenhaltung",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 29,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Prix Garantie (CH)",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 31,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "Prix Garantie (EU)",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 35,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "eggs",
+   "label": "KAT Bodenhaltung",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 35,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Cowpassion MuKa",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 12,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Retour aux Sources Aldi",
+   "snapshotTier": "TOP",
+   "snapshotSteps": 13,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Migros Bio",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Bio Organic",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Nature Suisse Bio",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Coop Naturaplan",
+   "snapshotTier": "OK",
+   "snapshotSteps": 17,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Fairmilk Aldi",
+   "snapshotTier": "OK",
+   "snapshotSteps": 19,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Heumilch Schweiz",
+   "snapshotTier": "OK",
+   "snapshotSteps": 22,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Coop Milch-Programm",
+   "snapshotTier": "OK",
+   "snapshotSteps": 24,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Migros nachhaltige Milch",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 26,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Die Faire Milch - Faireswiss",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 26,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Di fair Milch Säuliamt",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 26,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Grüner Teppich",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 28,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "EU-Bio",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 30,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Pro Montagna",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 36,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Heidi Milch",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 36,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "Prix Garantie",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 37,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  },
+  {
+   "type": "removed",
+   "productType": "milk",
+   "label": "M-Budget",
+   "snapshotTier": "UNCOOL",
+   "snapshotSteps": 37,
+   "notes": "Not present on sts-label-kompass.ch on 2026-11-29."
+  }
+ ]
+}

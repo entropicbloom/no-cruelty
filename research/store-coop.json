@@ -1,0 +1,1245 @@
+{
+  "store": "coop",
+  "accessed": "2026-11-29",
+  "entries": [
+    {
+      "category": "beef",
+      "brandLabel": "Naturafarm Natura-Beef",
+      "emhLabel": "Natura-Beef",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/naturafarm-natura-beef-entrecote-approx/p/3067744",
+        "https://www.coop.ch/en/food/meat-fish/your-butcher-shop/natura-beef-beef-entrecote/p/4688451",
+        "https://www.coop.ch/en/brands-inspiration/own-brands/naturafarm/animal-welfare-programmes/natura-beef-natura-veal.html"
+      ],
+      "notes": "Printed 'Naturafarm Natura-Beef' or 'Natura-Beef' (counter). EMH rates both 'Natura-Beef' (TOP, 8 steps) and 'Coop Naturafarm' (TOP, 8 steps) for beef; same score, so the choice does not change ranking."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Naturafarm (Rind, ohne Natura-Beef-Zusatz)",
+      "emhLabel": "Coop Naturafarm",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/rind/naturafarm-hackfleisch-rind/p/3387924",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/rind/naturafarm-rinds-steak-huft-2-stueck-ca/p/5618219",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/ihr-online-metzger/entrecote/p/4269020"
+      ],
+      "notes": "Mince, Huftsteak, Entrecôte sold as plain 'Naturafarm'. Unclear whether these are all Natura-Beef animals or Naturafarm-Rind/Kuh; EMH score is the same either way."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Naturaplan Bio Natura-Beef",
+      "emhLabel": "Natura-Beef Bio",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/naturaplan-organic-natura-beef-entrecote-ca/p/3382581",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/rind/naturaplan-bio-natura-beef-ragout-ca/p/7370287",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/naturaplan-organic-natura-beef-strips-approx/p/3382856"
+      ],
+      "notes": "Pack says 'Naturaplan Bio Natura-Beef' (Bio Suisse, CH-BIO-006). EMH 'Natura-Beef Bio' is TOP/8; plain 'Coop Naturaplan' beef is only OK/16, so map to the more specific Natura-Beef Bio."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Naturaplan Bio Demeter (Fleischpakete Rind)",
+      "emhLabel": "Demeter",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/demeter-organic-meat-packets/c/m_4008",
+        "https://www.coop.ch/en/food/frozen/meat-fish/meat-poultry/meat-products/organic-demeter-beef-gourmet-pack/p/7368748"
+      ],
+      "notes": "Frozen Demeter meat packets (beef and veal); gourmet pack shown as currently unavailable online. Niche, online/selected stores."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Pro Montagna (Trockenfleisch, Charcuterie)",
+      "emhLabel": null,
+      "origin": "CH (Berggebiet)",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/dried-meat-salami/more-dried-meat/pro-montagna-dried-meat-ca/p/4054612"
+      ],
+      "notes": "Pro Montagna is a mountain-origin brand, not an animal-welfare label; no fresh Pro Montagna beef found, only dried meat. EMH has no Pro Montagna beef entry. If the pack carries the Bio Knospe, use 'Bio Knospe'; otherwise use 'CH-Gesetz'. See also charcuterie."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Fine Food Angus (CH)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/fine-food-angus-sirloin-steak-approx/p/3585018"
+      ],
+      "notes": "Gourmet line, no welfare standard stated. Swiss beef. EMH has no Fine Food entry; mapped to the Swiss baseline 'Suisse Garantie' (same score as CH-Gesetz) only as a fallback. Not the EMH 'Swiss Black Angus' programme (no evidence of that label at Coop)."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Coop Rind Schweiz (ohne Label, z.B. Rinds-Entrecôte 900g, Rindshuft, Bell)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/beef-entrecote/p/3700361",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/rind/rindshuft-ca/p/7216596",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/bell-beef-entrecote-ca/p/6339443"
+      ],
+      "notes": "Unlabelled Swiss beef. Packs may carry the Suisse Garantie mark; EMH 'Suisse Garantie' and 'CH-Gesetz' both UNCOOL/35, so the choice does not change ranking."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Prix Garantie Rind (CH)",
+      "emhLabel": "Prix Garantie (CH)",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/hackfleisch/prix-garantie-rindshackfleisch-low-fett-ca/p/7369961",
+        "https://www.coop.ch/en/food/meat-fish/breaded-ready-to-cook/meat-fish/prix-garantie-beef-meatballs/p/6464065",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/prix-garantie-beef-shoulder-fillet-approx/p/6372789"
+      ],
+      "notes": "Origin per product page; Swiss Prix Garantie carries Swiss cross."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Prix Garantie Rind (Import)",
+      "emhLabel": "Prix Garantie (Import)",
+      "origin": "AT (Rindfleischanteil in Prix Garantie Hackfleisch gemischt); weitere unklar",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/ground-meat/prix-garantie-mixed-mince/p/7438565",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/rind/prix-garantie-rinds-filetsteak-ca/p/7512420"
+      ],
+      "notes": "Prix Garantie mixed mince: 60% CH pork, 40% Austrian beef. Origin of Prix Garantie Rinds-Filetsteak not found in snippets (could be import); check pack."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Angus / Rind Uruguay (ohne Label, z.B. Angus Entrecôte, Rindsfiletsteak Angus, Rinds-Entrecôte 2 Stück)",
+      "emhLabel": "weltweit",
+      "origin": "UY",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/angus-entrecote-ca/p/6483091",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/rindshuftsteak-angus-ca/p/6483125",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/rind/rindsfiletsteak-angus-ca/p/6483094",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/rind/rinds-entrecote-2-stueck-ca/p/3459359"
+      ],
+      "notes": "Production country Uruguay, packed in CH. Frequently on promotion."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Ojo de Agua",
+      "emhLabel": "weltweit",
+      "origin": "AR",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/ojo-de-agua-beef-entrecote-ca/p/4228417",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/ojo-de-agua-beef-rumpsteak-ca/p/4228412"
+      ],
+      "notes": "Argentinian pasture-beef brand; born, raised, slaughtered in Argentina. EMH does not list this brand; 'weltweit' is the fallback."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Naturafarm Natura-Veal / Natura-Veal",
+      "emhLabel": "Natura-Veal",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/veal/naturafarm-natura-veal-strips-approx/p/6695503",
+        "https://www.coop.ch/en/food/meat-fish/your-butcher-shop/natura-veal-whole-veal-fillet/p/7080629",
+        "https://www.coop.ch/content/taten-statt-worte/de/unsere-taten/tat-nr-147.html",
+        "https://www.coop.ch/en/brands-inspiration/own-brands/naturafarm/animal-welfare-programmes/natura-beef-natura-veal.html"
+      ],
+      "notes": "Coop says Natura-Veal fully replaced the old Naturafarm-Kalb label by 2021. Natura-Veal is sold in retail only at Coop (Mutterkuh Schweiz)."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Naturafarm Kalb (Packungen ohne Natura-Veal-Zusatz)",
+      "emhLabel": "Coop Naturafarm",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/veal/naturafarm-piccata-veal-cutlets-2-3-pieces-ca/p/3469410",
+        "https://www.coop.ch/en/food/meat-fish/your-butcher-shop/naturafarm-swiss-veal-fillet/p/4690875",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/veal/naturafarm-veal-chop-1-piece-ca/p/3469417"
+      ],
+      "notes": "Products still named only 'Naturafarm'. Per Coop these are Natura-Veal animals; EMH 'Coop Naturafarm' veal TOP/9 = 'Natura-Veal' TOP/9."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Naturaplan Bio Kalb",
+      "emhLabel": "Coop Naturaplan",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/kalb/naturaplan-bio-kalbssteak-nierstueck-1-stueck/p/3064610"
+      ],
+      "notes": "Bio Suisse. It is unclear whether these are Natura-Veal Bio animals; if they are, 'Natura-Veal Bio' (TOP/9) would apply instead of 'Coop Naturaplan' (OK/23)."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Naturaplan Bio Demeter (Fleischpakete Kalb)",
+      "emhLabel": "Demeter",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/demeter-organic-meat-packets/c/m_4008"
+      ],
+      "notes": "Category lists beef and veal Demeter packets; no individual veal product page seen."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Prix Garantie Kalb (CH)",
+      "emhLabel": "Prix Garantie (CH)",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/veal/prix-garantie-calf-breast-ca/p/3658917",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/veal/prix-garantie-veal-foreshank/p/3551090",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/veal/prix-garantie-veal-meatballs-ca/p/6464071"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Coop Kalb Schweiz (ohne Label, z.B. Kalbshaxe, Bell)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/veal/veal-shank-approx/p/4481975",
+        "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/bell-kalbs-geschnetzeltes-zuercher-ca/p/6709735"
+      ],
+      "notes": "Coop Tierwohl-Report 2023: veal almost entirely Swiss; imports only before Christmas for prime cuts and for veal liver. Import veal not found as a product page."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Naturafarm Schwein",
+      "emhLabel": "Coop Naturafarm",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/schwein/naturafarm-schweins-koteletten-3-stueck/p/5907239",
+        "https://www.coop.ch/en/food/meat-fish/your-butcher-shop/naturafarm-pork-fillet/p/3437903",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/pork/naturafarm-pork-spareribs-ca/p/6551335"
+      ],
+      "notes": "Coop pork category: Naturafarm pork from outdoor husbandry 'according to IP-Suisse guidelines'. EMH pork: Naturafarm OK/21."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Naturaplan Bio Schwein",
+      "emhLabel": "Coop Naturaplan",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/schwein/naturaplan-bio-schweinskotelette/p/6995972",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/pork/naturaplan-organic-pork-fillet-ca/p/3064577",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/schwein/naturaplan-bio-schweinsspareribs-nature-ca/p/7127213"
+      ],
+      "notes": "Bio Suisse. Pork is the one species where EMH ranks Naturaplan (OK/17) above Naturafarm (OK/21)."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Prix Garantie Schwein (CH)",
+      "emhLabel": "Prix Garantie (CH)",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/pork/prix-garantie-pork-escalope-ca/p/3623371",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/pork/prix-garantie-pork-neck-steaks-ca/p/3466007",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/pork/prix-garantie-pork-fillets-ca/p/3466034"
+      ],
+      "notes": "No fresh Prix Garantie pork with EU origin found; EU origin occurs in Prix Garantie sausages (see charcuterie)."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Coop Schwein Schweiz (ohne Label, z.B. Mini Spare Ribs, Bell Spareribs)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/pork/mini-pork-spare-ribs-45-pack/p/7095945",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/schwein/bell-schweins-spareribs-brust-ca/p/7430207"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Bell BBQ Spareribs gegart (Import)",
+      "emhLabel": "EU-Gesetzgebung",
+      "origin": "DE",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/pork/bell-bbq-cooked-ribs-ca/p/5898259"
+      ],
+      "notes": "Pre-cooked; pork and production Germany. Only fresh/chilled pork import found."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Naturafarm Freiland Poulet",
+      "emhLabel": "Coop Naturafarm",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/gefluegel/naturafarm-pouletbrust-2-stueck-ca/p/3066950",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/gefluegel/naturafarm-freilandpoulet/p/3559337",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/naturafarm-free-range-chicken-thighs-2-pieces-ca/p/3066951",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/ground-meat/naturafarm-free-range-chicken-mince-approx/p/6700345"
+      ],
+      "notes": "Slower-growing breed, min. 56 days, Swiss-hatched (guideline). ECC report: ~7% of Coop chickens are Naturafarm."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Naturaplan Bio Poulet",
+      "emhLabel": "Coop Naturaplan",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/naturaplan-organic-chicken-breast-approx/p/7134065",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/gefluegel/naturaplan-bio-poulet-hackfleisch-ca/p/7090614",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/naturaplan-organic-chicken-wings-5-pieces-ca/p/3064251"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Naturaplan Bio Zweinutzungshuhn (Poulet)",
+      "emhLabel": "Coop Zweinutzungshuhn",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/de/unternehmen/medien/medienmitteilungen/2021/coop-engagiert-sich-fuer-die-aufzucht-maennlicher-kueken.html"
+      ],
+      "notes": "Coop says dual-purpose poultry is sold in selected outlets with a green logo; no current meat product page found. Possibly seasonal/regional only."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Coop Poulet Schweiz (Standard, BTS; Brust neu mit Aufschrift 'Mit Wintergarten')",
+      "emhLabel": "Coop Qualité & Prix",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/chicken-breasts-2-pieces-ca/p/3560346",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/gefluegel/pouletschenkel-4-stueck/p/5740593",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/chicken-drumsticks-ch-5-pieces-ca/p/3060731",
+        "https://www.tierimrecht.org/documents/12452/Tages-Anzeiger-2025-12-05-Coop-verkauft-neu-Pouletfleisch-mit-der-Aufschrift-Wintergarten.pdf"
+      ],
+      "notes": "Packs are mostly not branded 'Qualité & Prix' any more; EMH's 'Coop Qualité & Prix' (UNCOOL/29) is the closest entry for Coop's standard Swiss BTS chicken. Since Oct 2025 breast packs say 'Mit Wintergarten' (Tages-Anzeiger 5.12.2025); EMH does not rate that claim."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Prix Garantie Poulet (CH)",
+      "emhLabel": "Prix Garantie (CH)",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/prix-garantie-chicken-legs-approx/p/7205941",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/prix-garantie-chicken-breast-approx/p/7205944",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/prix-garantie-pollo-ca/p/7089797"
+      ],
+      "notes": "Origin of Prix Garantie chicken breast 500g not shown in snippet; legs Swiss."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Prix Garantie Poulet (Import, TK)",
+      "emhLabel": "Prix Garantie (Import)",
+      "origin": "HU",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/frozen/meat-fish/meat-poultry/meat-products/prix-garantie-chicken-thighs/p/7320436"
+      ],
+      "notes": "Frozen thighs 2.5kg, Hungarian chicken. Coop Tierwohl-Report 2023: BTS minimum applies to imports except Prix Garantie."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Poulet Import ohne Label (Slowenien, Niederlande, Ungarn; Coop/Bell, frisch und TK)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "SI, NL, HU",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/gefluegel/pouletbrust-ca/p/6363191",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/chicken-breasts-2-pieces-ca/p/5769190",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/imported-chicken-breasts-2-pieces/p/3067480",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/chicken-legs-approx/p/7449256",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/bell-quick-chicken-breast-roll-approx/p/7059860"
+      ],
+      "notes": "Coop says own-brand imports meet the BTS standard (Tierwohl-Report 2023), which would be better than plain EU law; EMH has no entry for that. 'EU-Gesetz' (NO_GO/52) may understate it."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Qualité & Prix Poulet TK (Import)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "NL, SI",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/frozen/meat-fish/meat-poultry/chicken-breast/p/6644873",
+        "https://www.coop.ch/en/food/frozen/meat-fish/meat-poultry/meat-products/chicken-thigh-fillets/p/7209442"
+      ],
+      "notes": "Search summary attributes these frozen items to Qualité & Prix; brand not confirmed on the page itself. EMH 'Coop Qualité & Prix' probably refers to Swiss chicken, so not applied to imports."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Poulet Brasilien (verarbeitet: Aufschnitt, geräucherte Pouletbrust)",
+      "emhLabel": "weltweit",
+      "origin": "BR",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/ham-cold-cuts/cold-cuts/very-thinly-sliced-chicken-breast-ca/p/3877959",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/ham-cold-cuts/cold-cuts/smoked-chicken-breast-ca/p/5863239"
+      ],
+      "notes": "Processed in CH from Brazilian chicken. Also relevant to charcuterie."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Truten Import ohne Label (Aufschnitt, Würfel, paniert)",
+      "emhLabel": null,
+      "origin": "DE, AT",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/diced-turkey-breast/p/3429403",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/ham-cold-cuts/cold-cuts/turkey-breast-ca/p/6431359",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/ham-cold-cuts/cold-cuts/very-thinly-sliced-turkey-breast-ca/p/3877877",
+        "https://www.coop.ch/en/food/frozen/meat-fish/meat-poultry/breaded-meat/crispy-turkey/p/6408232"
+      ],
+      "notes": "EMH has no turkey category. Most turkey at Coop is German/Austrian. Tierwohl-Report 2023 says Coop-brand turkey is raised to BTS standard."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Truten Schweiz (z.B. Truten Tonnato)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/truten-tonnato-ca/p/6145882"
+      ],
+      "notes": "Only one Swiss-turkey product found. No Naturafarm or Naturaplan turkey found."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Prix Garantie Truten Minutenschnitzel",
+      "emhLabel": null,
+      "origin": "unbekannt",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/prix-garantie-truten-minschnitzca/p/6976853"
+      ],
+      "notes": "Origin not visible; likely import, but not verified."
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "Naturaplan Bio Lamm",
+      "emhLabel": "Coop Naturaplan",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/lamm-gitzi/naturaplan-bio-lammkotelett-butterfly-ca/p/7374850",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/lamb-goat/naturaplan-organic-lamb-rumpsteak-1-piece-ca/p/3064253",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/lamb-goat/naturaplan-organic-leg-of-lamb-2-pieces/p/3064628"
+      ],
+      "notes": "EMH has no lamb category; emhLabel is the brand's name in EMH (rated for other species only)."
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "Pro Montagna Berglamm",
+      "emhLabel": null,
+      "origin": "CH (Berggebiet)",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/lamm-gitzi/pro-montagna-lamm-schulter-ca/p/6073647"
+      ],
+      "notes": "Seasonal: Easter week and late Aug to early Nov, counter only; shoulder currently unavailable online."
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "Prix Garantie Lamm (CH)",
+      "emhLabel": "Prix Garantie (CH)",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/lamb-goat/prix-garantie-lamb-stewing-meat-with-leg-ca/p/3675880"
+      ],
+      "notes": "EMH rates Prix Garantie (CH) for other species only."
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "Lamm Schweiz ohne Label (Theke)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/your-butcher-shop/swiss-lamb-chops/p/3441294",
+        "https://www.coop.ch/en/food/meat-fish/your-butcher-shop/boneless-leg-of-lamb/p/3443786"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "Fine Food Irish Lamb",
+      "emhLabel": "weltweit",
+      "origin": "IE",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/lamb-goat/fine-food-rack-of-irish-lamb-ca/p/3651323",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/lamb-goat/fine-food-shortloin-eye-of-irish-lamb-fillet/p/3651326"
+      ],
+      "notes": "Import; EU origin, so 'EU-Gesetz' would also be defensible."
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "Lamm Import ohne Label (Australien/Neuseeland)",
+      "emhLabel": "weltweit",
+      "origin": "AU, NZ",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/your-butcher-shop/lamb-chops/p/3441295",
+        "https://www.coop.ch/en/meat-labels/meat-cut/filet/lamb-filet/p/3443866",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/lamb-goat/imported-lamb-fillet-mignon-3-pieces-ca/p/3061224"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Pro Montagna Bio Gitzi (Ziege)",
+      "emhLabel": "Bio Knospe",
+      "origin": "CH (Graubünden)",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/frozen/meat-fish/meat-poultry/meat-products/pro-montagna-organic-half-goat/p/6762342",
+        "https://www.coop.ch/en/food/meat-fish/pro-montagna-organic-gitzi-meat-packets/c/m_9573"
+      ],
+      "notes": "Frozen half goat, organic. EMH does not rate goat."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Kaninchen Schweiz (IP-Suisse Haltung, ohne eigenes Packungslabel)",
+      "emhLabel": "IP-SUISSE",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/rabbit/rabbit-hind-quarter-approx/p/7337818",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/rabbit/rabbit-front-quarter-approx/p/7337817"
+      ],
+      "notes": "Tierwohl-Report 2023: Coop has sold only Swiss rabbit since 2008, now raised to IP-Suisse guidelines. EMH does not rate rabbit; 'IP-SUISSE' is the label's name in EMH (other species)."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Pferd Import (Frankreich/Spanien) inkl. Prix Garantie Pferd",
+      "emhLabel": "weltweit",
+      "origin": "FR, ES (teilw. CH)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/pferd/pferde-entrecote-classic-1-stueck-ca/p/4116509",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/horse/horse-steak-1-piece-ca/p/4117258",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/horse/prix-garantie-horse-steak-ca/p/6566839"
+      ],
+      "notes": "Coop has bought no overseas horse meat since 2013 (CH, ES, FR only). EMH does not rate horse; 'EU-Gesetz' would fit FR/ES better than 'weltweit'."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Wild (Hirsch u.a.), Import ohne Label",
+      "emhLabel": null,
+      "origin": "AT (Hirsch); weitere unbekannt",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/game/venison-schnitzel-meat-xxl-approx/p/6652944",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/ihr-online-metzger/hirsch-entrecote/p/4160241"
+      ],
+      "notes": "Coop: all fresh game is wild-caught; deer in charcuterie may be farmed. Seasonal (autumn). EMH does not rate game."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Naturafarm Würste/Aufschnitt (Cervelas, Wienerli, Nostrano, Poulet-Cervelas)",
+      "emhLabel": "Coop Naturafarm",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/sausages/sausages-cervelas/naturafarm-cervelas-sausages-1-pair/p/3065786",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/sausages/wiener-white-sausages/naturafarm-wienerli-sausages-2-pairs/p/3065787",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/dried-meat-salami/whole-salami-salsiz/naturafarm-nostrano-salami-ca/p/3062048",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/ham-cold-cuts/cold-cuts/bell-naturafarm-veal-lyoner/p/5927414"
+      ],
+      "notes": "Pork/beef mix; use the EMH pork or beef score depending on the main meat."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Naturaplan Bio Charcuterie (Salami, Wienerli, Rohschinken)",
+      "emhLabel": "Coop Naturaplan",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/dried-meat-salami/salami-cold-cuts/naturaplan-organic-salami/p/3691388",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/sausages/wiener-white-sausages/naturaplan-organic-wienerli-sausages/p/6562538"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Naturaplan Demeter Bio Landjäger",
+      "emhLabel": "Demeter",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/wuerste/naturaplan-demeter-bio-landjaeger/p/6294303"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Pro Montagna (Salsiz, Saucisson, Trockenfleisch, Mostbröckli)",
+      "emhLabel": null,
+      "origin": "CH (Berggebiet)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/trockenfleisch-salami/salami-ganz-salsiz/pro-montagna-berg-heublumensalsiz/p/5724504",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/wuerste/rauchwuerste-saucisson/pro-montagna-saucisson/p/4558908",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/dried-meat-salami/more-dried-meat/pro-montagna-appenzeller-mostbroeckli-dried-meat-approx/p/4102769"
+      ],
+      "notes": "Mountain-origin brand without its own welfare standard for meat. EMH has 'Alpschwein Pro Montagna' (pork, TOP/13), but no evidence that these products use Alpschwein; do not map without pack evidence."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Prix Garantie Charcuterie (CH-Fleisch: Salami fine, Landjäger, Bratwurst)",
+      "emhLabel": "Prix Garantie (CH)",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/dried-meat-salami/salami-cold-cuts/prix-garantie-salami-fine/p/7339561",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/dried-meat-salami/whole-salami-salsiz/prix-garantie-landjaeger-sausage/p/7220146",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/sausages/sausages-cervelas/prix-garantie-bratwurst/p/7341174"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Prix Garantie Cervelas (Fleisch CH/AT/DE)",
+      "emhLabel": "Prix Garantie (EU)",
+      "origin": "CH, AT, DE",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/sausages/sausages-cervelas/prix-garantie-cervelas/p/6376432"
+      ],
+      "notes": "Mixed origin, so the worst-case EMH entry applies (pork 'Prix Garantie (EU)' NO_GO/45)."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Bell / Coop Charcuterie Schweiz ohne Label",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/sausages/sausages-cervelas/cervelas-sausages/p/3481704",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/dried-meat-salami/whole-salami-salsiz/bell-salametti-3x70g/p/6376955"
+      ],
+      "notes": "Swiss meat, no label beyond Suisse Garantie."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Import-Charcuterie (Fine Food Iberico Bellota, Citterio, Negroni, Bell Brin, Fine Food Fenchelsalami)",
+      "emhLabel": "EU-Gesetzgebung",
+      "origin": "ES, IT, FR",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/dried-meat-salami/raw-ham/fine-food-iberian-bellota-reserva-sliced-ham/p/3586710",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/dried-meat-salami/salami-cold-cuts/citterio-salami-bindone-approx/p/4065816",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/dried-meat-salami/salami-cold-cuts/negroni-milano-salami/p/5747996",
+        "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/trockenfleisch-salami/salami-ganz-salsiz/bell-brin/p/4395097"
+      ],
+      "notes": "Iberico Bellota implies an acorn-fed outdoor finishing phase; EMH does not rate it."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Truten-/Poulet-Aufschnitt Import (DE/AT/BR)",
+      "emhLabel": null,
+      "origin": "DE, AT, BR",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/ham-cold-cuts/cold-cuts/white-turkey-breast-slices/p/3878159",
+        "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/ham-cold-cuts/cold-cuts/smoked-chicken-breast-ca/p/5863239"
+      ],
+      "notes": "See turkey/chicken entries."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Naturafarm Eier aus Freilandhaltung (Freiland+)",
+      "emhLabel": "Coop Naturafarm",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/naturafarm-free-range-eggs-53g-10-pieces/p/3407653",
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/naturafarm-free-range-eggs-53g-6-pieces/p/3080069",
+        "https://www.coop.ch/en/brands-inspiration/own-brands/naturafarm/animal-welfare-programmes/eggs.html"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Naturaplan Bio Eier (Knospe), inkl. Regio-Varianten",
+      "emhLabel": "Coop Naturaplan",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/naturaplan-organic-free-range-eggs-60g-6-pieces/p/3407652",
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/naturaplan-organic-free-range-eggs-switzerland-10-pieces-53g-/p/6622051",
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/naturaplan-organic-zurich-region-eggs-53g-6-pieces/p/4133079"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Naturaplan Bio Eier vom Zweinutzungshuhn",
+      "emhLabel": "Zweinutzungshuhn Coop",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/naturaplan-organic-eggs-from-dual-purpose-chicken-45-g-6-eggs/p/4849796"
+      ],
+      "notes": "EMH egg entry is spelled 'Zweinutzungshuhn Coop' (other species: 'Coop Zweinutzungshuhn')."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Naturaplan Bio Eier Schweiz Demeter",
+      "emhLabel": "Demeter Hahn im Glück",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/naturaplan-organic-free-range-eggs-switzerland-demeter-6-pieces-53g-/p/6292849",
+        "https://www.horizont.net/schweiz/nachrichten/coop-bio-eigenmarke-naturaplan-hahn-im-glueck-192252"
+      ],
+      "notes": "Pack says Naturaplan + Demeter. Coop sells Demeter 'Hahn im Glück' via Naturaplan (horizont.net); whether this exact SKU is Hahn im Glück was not confirmed on the product page. EMH has no generic 'Demeter' egg entry."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Bio 365 Eier",
+      "emhLabel": "EU-Bio",
+      "origin": "unbekannt",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/bio-365-organic-eggs-53-g-10-pack/p/7221718",
+        "https://www.blick.ch/wirtschaft/konkurrenz-fuer-discounter-migros-und-coop-lancieren-billig-bio-ganz-still-und-leise-id20569530.html"
+      ],
+      "notes": "Coop's budget organic line (since Feb 2024), explicitly not Bio Suisse Knospe (Blick). Origin not found. If Swiss, 'CH-Bioverordnung' would apply, which EMH does not list; 'EU-Bio' is a placeholder. EMH does not list Bio 365."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Coop Schweizer Freilandeier (ohne Naturafarm, z.B. 'Eier Freiland Extra gr. CH')",
+      "emhLabel": "Coop Freiland",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/eier-freiland-extra-gr-ch-6st-70g-/p/6843721",
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/bodensee-region-free-range-eggs-53g-10-pieces/p/4488794"
+      ],
+      "notes": "Bodensee-Region eggs currently unavailable online."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Coop Schweizer Eier Bodenhaltung",
+      "emhLabel": "Coop Bodenhaltung",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/swiss-barn-eggs-53g-10-pieces/p/3080143",
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/swiss-barn-eggs-45g-10-pieces/p/3080142"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Prix Garantie Eier Bodenhaltung (CH)",
+      "emhLabel": "Prix Garantie (CH)",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/prix-garantie-barn-eggs-10-pieces/p/7113939"
+      ],
+      "notes": "10-pack labelled Swiss."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Prix Garantie Eier Bodenhaltung (Import)",
+      "emhLabel": "Prix Garantie (EU)",
+      "origin": "NL / EU",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/prix-garantie-imported-barn-eggs-50g-10-pieces/p/3460975",
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/prix-garantie-barn-eggs-53-g-15-eggs/p/6859595"
+      ],
+      "notes": "10-pack import from the Netherlands; 15-pack shows 'Europäische Union' as production country."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Prix Garantie Picnic-Eier Freiland CH",
+      "emhLabel": "Prix Garantie (CH)",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/hard-boiled-eggs/prix-garantie-free-range-eggs-ch-picnic-6-pack/p/6741657"
+      ],
+      "notes": "Boiled, free-range; EMH 'Prix Garantie (CH)' egg score is based on barn eggs, so it understates these."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Import Freilandeier ohne Label (Frankreich)",
+      "emhLabel": "KAT Freilandhaltung",
+      "origin": "FR",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/imported-extra-fresh-free-range-eggs-63g-6-pieces/p/4450858"
+      ],
+      "notes": "Currently unavailable online. KAT certification not confirmed; if not KAT, use 'EU-Gesetz'. Coop sourcing guideline (March 2026) requires a recognised welfare standard for imported eggs and excludes cages."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Naturaplan Bio Milch (Knospe), inkl. Regio-Varianten",
+      "emhLabel": "Coop Naturaplan",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/naturaplan-organic-pasteurized-whole-milk-39-fat/p/3081654",
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/uht-milk/naturaplan-organic-uht-whole-milk-39-fat/p/4407235",
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/naturaplan-organic-aargau-region-pasteurized-whole-milk-39-fat/p/3517038"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Naturaplan Demeter Bio Milch",
+      "emhLabel": "Demeter",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/naturaplan-demeter-organic-pasteurized-whole-milk-39-fat/p/5846403"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Coop Milch IP-Suisse (Wiesenmilch), z.B. Vollmilch past./UHT IP-Suisse, Milchdrink IP-Suisse",
+      "emhLabel": "IP-SUISSE Wiesenmilch",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/pasteurized-whole-milk/p/6638289",
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/uht-milk/whole-milk-uht-35-ip-suisse/p/6850514",
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/uht-milk/ip-suisse-semi-skimmed-milk-uht-15-edge/p/6858137",
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/nordwestschweizer-whole-milk-pasteurized-ip-suisse/p/6689966"
+      ],
+      "notes": "Ingredient list of one IP-Suisse UHT milk says 'MEADOW MILK' (Wiesenmilch). Coop's standard milk now seems largely IP-Suisse. Not confirmed for every SKU."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Coop Vollmilch ohne Zusatzlabel (Coop Milch-Programm)",
+      "emhLabel": "Coop Milch-Programm",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/pasteurized-whole-milk-35-fat/p/3600851",
+        "https://blick.ch/wirtschaft/es-gibt-fast-70-verschiedene-sorten-und-neue-kommen-dazu-label-wirrwarr-bei-der-milch-id15303180.html"
+      ],
+      "notes": "Plain Coop whole milk 3.5% without a visible label. Whether 'Coop Milch-Programm' is still printed or applied could not be verified (coop.ch pages blocked)."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Pro Montagna Bergmilch",
+      "emhLabel": "Pro Montagna",
+      "origin": "CH (Berggebiet)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/pro-montagna-pasteurized-whole-milk/p/4016085",
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/pro-montagna-pasteurized-whole-milk-39-fat/p/4016202"
+      ],
+      "notes": "EMH milk: Pro Montagna UNCOOL/36."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Prix Garantie Milch",
+      "emhLabel": "Prix Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/prix-garantie-whole-milk-35-uht/p/7076403",
+        "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/prix-garantie-whole-milk/p/6465025"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Heumilch (Coop Eigenmarke)",
+      "emhLabel": "Heumilch Schweiz",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/de/labels/heumilch.html",
+        "https://www.coop.ch/de/unternehmen/medien/medienmitteilungen/2018/coop-lanciert-neue-eigenmarke-heumilch.html"
+      ],
+      "notes": "Coop's Heumilch brand (2018) covers cheese, cream, butter; no current Heumilch drinking-milk product page found."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Bio 365 Milch",
+      "emhLabel": "EU-Bio",
+      "origin": "unbekannt",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/c/m_0056?page=1"
+      ],
+      "notes": "The milk category shows a Bio 365 filter with 1 product; product and origin not identified."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Naturaplan Bio Butter/Rahm",
+      "emhLabel": "Coop Naturaplan",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/butter-margarine/unsalted-butter/naturaplan-organic-butter/p/3081476",
+        "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-vollrahm-35-milchfett-pasteurisiert/p/3438342",
+        "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-halbrahm-28-milchfett-past/p/3438343"
+      ],
+      "notes": "EMH scores milk only; dairy products take the milk score of the same label."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "IP-Suisse Rahm (Coop)",
+      "emhLabel": "IP-SUISSE Wiesenmilch",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/cream/full-fat-cream-half-fat-cream/vollrahm-35-milchfett-pasteurisiert-ip-suisse/p/6595388",
+        "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/ips-vollrahm-uht-3x125ml/p/6729853"
+      ],
+      "notes": "Some cream ingredient lists mention mass balance."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Pro Montagna Butter",
+      "emhLabel": "Pro Montagna",
+      "origin": "CH (Berggebiet)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/butter-margarine/unsalted-butter/pro-montagna-premium-butter/p/3888753"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Heumilch Rahm/Butter",
+      "emhLabel": "Heumilch Schweiz",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/de/unternehmen/medien/medienmitteilungen/2018/coop-lanciert-neue-eigenmarke-heumilch.html"
+      ],
+      "notes": "Only the 2018 launch press release mentions Heumilch cream and butter; no current product page found."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Prix Garantie Butter/Rahm",
+      "emhLabel": "Prix Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/butter-margarine/unsalted-butter/c/m_0085",
+        "https://www.coop.ch/en/food/dairy-products-eggs/cream/full-fat-cream-half-fat-cream/vollrahm-uht/p/6719799"
+      ],
+      "notes": "Prix Garantie Vorzugsbutter and UHT cream seen in category listings; origin assumed CH (Swiss butter market), not shown in snippet."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Coop Butter/Rahm ohne Label",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/butter-margarine/cooking-butter-cooking-fat/pasteurized-butter/p/3642453",
+        "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/vollrahm-past-2x500ml/p/6663223"
+      ],
+      "notes": "No imported butter found."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Naturaplan Bio Käse",
+      "emhLabel": "Coop Naturaplan",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/hard-semi-hard-cheese/sbrinz-parmesan-gruyere/naturaplan-organic-le-gruyere-aop-medium-approx/p/7347061",
+        "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/hartkaese-halbhartkaese/emmentaler-kaltbach/naturaplan-bio-emmentaler-mild-ca/p/3598585",
+        "https://www.coop.ch/en/brands-inspiration/own-brands/naturaplan/naturaplan-cheese/c/m_1634"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Pro Montagna (Bio) Bergkäse / Alpkäse",
+      "emhLabel": "Pro Montagna",
+      "origin": "CH (Berggebiet)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/hartkaese-halbhartkaese/bergkaese/pro-montagna-bio-buendner-bergkaese-extra-reif-ca/p/3615782",
+        "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/hard-semi-hard-cheese/alpine-cheese/pro-montagna-glarus-mountain-cheese/p/3447917"
+      ],
+      "notes": "Mix of organic and non-organic cheeses; organic ones would map better to 'Bio Suisse' (milk OK/17)."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Heumilch Käse (Coop Eigenmarke)",
+      "emhLabel": "Heumilch Schweiz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/hard-semi-hard-cheese/other-cheeses/panorama-hay-milk-cheese-ca/p/6589649",
+        "https://www.coop.ch/de/labels/heumilch.html"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Prix Garantie Käse (CH)",
+      "emhLabel": "Prix Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/mozzarella-ricotta/prix-garantie-mozzarella-block/p/6876548",
+        "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/raclette-fondue/raclette/prix-garantie-raclette-slices/p/6846591"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Prix Garantie Käse (Import-Anteil: Frischkäse DE, Cheddar UK in Reibkäse)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "DE, UK",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cream-cheese-fresh-spread/prix-garantie-cream-cheese-plain/p/7496220",
+        "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/grated-cheese/prix-garantie-pizza-gratin-cheese-mix/p/3814257"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Import-Käse ohne Label (Gouda NL, Sapori d'Italia IT u.a.)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "NL, IT, FR u.a.",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/cheese-counter/extra-old-gouda/p/3716085",
+        "https://www.coop.ch/en/brands-inspiration/own-brands/sapori-d-italia/cheese/c/m_9934"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Bio Feta DOP (Import)",
+      "emhLabel": "EU-Bio",
+      "origin": "GR",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/sheep-goat-feta-cheese/feta-halloumi/bio-feta-dop-aus-griechenland-h-180g/p/7086287"
+      ],
+      "notes": "Sheep/goat milk; EMH rates cow milk only."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Schweizer Käse ohne Tierwohl-Label (Markenkäse, Coop Standard)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/hard-cheese-semi-hard-cheese/c/m_0078"
+      ],
+      "notes": "Large unlabelled range; Swiss milk meets the swissmilk green industry standard ('Grüner Teppich', milk UNCOOL/28) since 2024, which would fit better than CH-Gesetz."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Naturaplan Bio Joghurt/Quark/Skyr",
+      "emhLabel": "Coop Naturaplan",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/naturaplan-organic-plain-yoghurt/p/6665497",
+        "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/naturaplan-bio-skyr-nature/p/7396446",
+        "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/naturaplan-bio-petit-suisse-6x50g/p/7293656"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Pro Montagna Bündner Bergjoghurt",
+      "emhLabel": "Pro Montagna",
+      "origin": "CH (Berggebiet)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/forest-garden-berries/pro-montagna-grisons-mountain-wildberry-yogurt/p/3740129",
+        "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/raspberry/pro-montagna-graubuenden-raspberry-mountain-yoghurt/p/7200328"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Qualité & Prix Joghurt",
+      "emhLabel": null,
+      "origin": "CH (vermutet)",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/qualite-prix-jogurt-nature/p/6631801"
+      ],
+      "notes": "EMH rates 'Coop Qualité & Prix' for chicken only; milk origin not shown."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Coop Joghurt/Quark ohne Label (z.B. Halbfettquark nature)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/quark/natural-quark/natural-half-fat-quark/p/3080155",
+        "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/free-from-lactose-free-plain-yogurts/p/4084646"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Prix Garantie Joghurt/Quark",
+      "emhLabel": "Prix Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/prix-garantie-jogurt-nature-15/p/7341117",
+        "https://www.coop.ch/de/aktionen/aktionen-jogurt-quark-desserts/aktionen-quark/c/m_1158"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Naturaplan Bio Lachs (Zucht)",
+      "emhLabel": null,
+      "origin": "IE",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fish/packaged-fresh-fish/naturaplan-organic-salmon-fillets-with-skin-2-pieces-ca/p/5971668",
+        "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/ganze-fische-filets/naturaplan-bio-lachsfilet/p/6740287",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fish/smoked-fish/naturaplan-organic-irish-smoked-salmon/p/5912150"
+      ],
+      "notes": "Farmed. Organic aquaculture, Ireland. EMH does not rate fish."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Naturaplan Bio Crevetten (Zucht)",
+      "emhLabel": null,
+      "origin": "unbekannt",
+      "confidence": "low",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fish/shellfish-seafood/naturaplan-crevetten-black-tiger-roh/p/6562363"
+      ],
+      "notes": "Farmed. URL came from the Wayback CDX index; origin not checked."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Bio Forelle Schweiz (Zucht)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fish/packaged-fresh-fish/bio-forellenfilet-mh/p/4278494",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fish/packaged-fresh-fish/forelle-ganz-200-300g-ch-sb/p/6387612"
+      ],
+      "notes": "Farmed."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "ASC (Zucht; Lachs NO, Dorade, Pangasius), inkl. Prix Garantie ASC",
+      "emhLabel": null,
+      "origin": "NO u.a.",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/meat-fish/packaged-fish/packaged-fresh-fish/prix-garantie-salmon-fillet-with-skin-asc-2x140g/p/6876513"
+      ],
+      "notes": "Farmed. ASC is not an animal-welfare label in the EMH sense."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "MSC (Wildfang), inkl. Prix Garantie MSC",
+      "emhLabel": null,
+      "origin": "diverse",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/ganze-fische-filets/prix-garantie-wildlachsfilet-msc/p/6614293",
+        "https://www.coop.ch/en/food/meat-fish/packaged-fish/smoked-fish/prix-garantie-msc-sockeye-smoked-salmon/p/6539224",
+        "https://www.coop.ch/en/brands-inspiration/quality-labels/msc/msc.html"
+      ],
+      "notes": "Wild-caught."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Schweizer Wildfang (Egli, Felchen) und Zucht (Egli/Zander Frutigen)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/content/taten-statt-worte/de/nachhaltigkeitsthemen/tierwohl/nachhaltiger-fisch/schweizer-fisch.html",
+        "https://www.coop.ch/en/food/meat-fish/seafood-market/perch-fillet-with-skin/p/4097392"
+      ],
+      "notes": "Wild and farmed both present; mostly sold at the counter. The perch fillet page does not say whether it is wild or farmed."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Pro Montagna Bergmakkaroni (Eier aus Freilandhaltung, Berggebiet)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.coop.ch/en/food/inventories/staples/pasta/wholegrain-pasta-products/pro-montagna-mountain-macaroni/p/4798830"
+      ],
+      "notes": "Egg standard stated: free-range."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Fine Food Eierteigwaren (Tagliatelle, Pappardelle)",
+      "emhLabel": null,
+      "origin": "IT (Freilandeier)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/pantry/staples/pasta/noodles/fine-food-tagliatelle-egg-pasta/p/3510133",
+        "https://www.coop.ch/en/food/pantry/staples/pasta/noodles/fine-food-pappardelle-egg-pasta/p/3510131"
+      ],
+      "notes": "18% eggs from free-range hens, Italy. EU free-range (EMH eggs: 'EU-Gesetz' as fallback)."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Gala 3-Eier Teigwaren",
+      "emhLabel": null,
+      "origin": "CH (Eier: Freilandhaltung)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/gala-3-eier-nudeln-breit/p/7032989",
+        "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/spiralen-hoernli/gala-3-eier-drelli/p/7033017"
+      ],
+      "notes": "Brand-name product; egg origin country not stated, only free-range."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Coop Eierfideli",
+      "emhLabel": null,
+      "origin": "Europa (Freilandeier)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/en/food/pantry/stocks-spices/soup-salad-garnishes/egg-vermicelli-noodles/p/4237722"
+      ],
+      "notes": ""
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Naturaplan Bio Nudeln breit 3-Eier",
+      "emhLabel": "EU-Bio",
+      "origin": "Eier aus CH, DE, AT, IT (Bio)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/naturaplan-bio-nudeln-breit-3-eier/p/4841794"
+      ],
+      "notes": "Organic eggs partly imported, so a mix of Knospe and EU-Bio; worst case 'EU-Bio'."
+    }
+  ]
+}
