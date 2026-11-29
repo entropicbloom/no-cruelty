@@ -284,6 +284,16 @@ export const MayoBig = (p: P) => (
   </Svg>
 );
 
+export const CreamCheeseBig = (p: P) => (
+  <Svg {...p}>
+    <path d="M8 16h32l-2.5 15a3 3 0 0 1-3 2.5h-21a3 3 0 0 1-3-2.5Z" fill="#fbfcf8" />
+    <path d="M9.2 23h29.6l-.9 5.5H10.1Z" fill="#8fb3c9" />
+    <path d="M8 16h32l-2.5 15a3 3 0 0 1-3 2.5h-21a3 3 0 0 1-3-2.5Z" {...S} />
+    <path d="M6 11.5h36V16H6Z" fill="#dfe6ec" {...S} />
+    <path d="M18 8.5c1.5-2 10.5-2 12 0" {...S} />
+  </Svg>
+);
+
 // ---------- small UI symbols in the same style ----------
 
 export const CameraIcon = ({ size = 28 }: { size?: number }) => (
@@ -303,8 +313,8 @@ export const BookIcon = ({ size = 28 }: { size?: number }) => (
 // ---------- lookup by key ----------
 
 const ANIMALS = { cow: Cow, calf: Calf, pig: Pig, hen: Hen, turkey: Turkey, sheep: Sheep, rabbit: Rabbit, fish: Fish };
-const PRODUCTS = { milk: MilkCarton, cheese: CheeseWedge, butter: ButterBlock, yogurt: YogurtCup, egg: EggShape, sausage: Sausage, noodle: Noodle, mayo: EggShape };
-const PRODUCTS_BIG = { milk: MilkBig, cheese: CheeseBig, butter: ButterBig, yogurt: YogurtBig, egg: EggsBig, sausage: SausageBig, noodle: NoodleBig, mayo: MayoBig };
+const PRODUCTS = { milk: MilkCarton, cheese: CheeseWedge, butter: ButterBlock, yogurt: YogurtCup, egg: EggShape, sausage: Sausage, noodle: Noodle, mayo: EggShape, creamcheese: YogurtCup };
+const PRODUCTS_BIG = { milk: MilkBig, cheese: CheeseBig, butter: ButterBig, yogurt: YogurtBig, egg: EggsBig, sausage: SausageBig, noodle: NoodleBig, mayo: MayoBig, creamcheese: CreamCheeseBig };
 
 export function AnimalGlyph({ animal, size = 48, className, style }: { animal: keyof typeof ANIMALS; size?: number; className?: string; style?: React.CSSProperties }) {
   const C = ANIMALS[animal];

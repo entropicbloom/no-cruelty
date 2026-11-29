@@ -1,0 +1,1022 @@
+[
+  {
+    "store": "migros",
+    "brandLabel": "Migros Bio Frischkäse / Cottage Cheese / Mascarpone",
+    "examples": [
+      "Migros Bio Frischkäse nature 120 g",
+      "Migros Bio Streichfrischkäse (laktosefrei, Züger) 150 g",
+      "Migros Bio Cottage Cheese nature / Kräuter 200 g und 450 g",
+      "Migros Bio Mascarpone 250 g"
+    ],
+    "milkStandard": "Knospe",
+    "milkOrigin": "Schweiz («De production biologique suisse»; Cottage: «Alle landwirtschaftlichen Zutaten stammen aus der Schweiz»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613269741398",
+      "https://world.openfoodfacts.org/product/7623186312847",
+      "https://world.openfoodfacts.org/product/7613404166321",
+      "https://world.openfoodfacts.org/product/7623186745966",
+      "https://world.openfoodfacts.org/product/7613404831175"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (Stand 2026): Cottage Cheese 200 g mit Labels Bio Suisse und CH-BIO-006, «Alle landwirtschaftlichen Zutaten stammen aus der Schweiz»; Streichfrischkäse und Mascarpone mit Label Bio Suisse; Frischkäse nature 120 g «De production biologique suisse», dort ist nur CH-BIO-006 und Migros Bio erfasst, kein Knospe-Logo. Knospe ist damit für Cottage, Streichfrischkäse und Mascarpone belegt, für den Frischkäse nature nur Schweizer Bio. migros.ch war nicht abrufbar (403)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Bio Ziegen- und Schaffrischkäse",
+    "examples": [
+      "Migros Bio Fromage frais de chèvre français à tartiner 125 g",
+      "Migros Bio Fromage frais au lait de brebis 100 g"
+    ],
+    "milkStandard": "andere Milch",
+    "milkOrigin": "Ziege: EU (Frankreich, FR-BIO-01); Schaf: Schweiz",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404291405",
+      "https://world.openfoodfacts.org/product/7640109536999"
+    ],
+    "confidence": "high",
+    "note": "Keine Kuhmilch. Ziegenfrischkäse aus Frankreich (EU-Bio, FR-BIO-01), Schaffrischkäse hergestellt in der Schweiz (CH-BIO-006). Nur der Vollständigkeit halber erfasst."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Cottage Cheese / Mascarpone / Ricotta",
+    "examples": [
+      "M-Classic Cottage Cheese nature 200 g",
+      "M-Classic Cottage Cheese Schnittlauch, Piment d'Espelette, Meerrettich, Ratatouille",
+      "M-Classic Mascarpone 100 g / 250 g",
+      "M-Classic Ricotta nature"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Cottage: «Magermilch (CH)»; Mascarpone: «Elaboré en Suisse», Rahmherkunft nicht genannt; Ricotta: nicht angegeben",
+    "evidence": [
+      "https://www.migros.ch/de/product/200604800000",
+      "https://migipedia.migros.ch/en/m-classic-cottage-cheese-nature-200604800000",
+      "https://world.openfoodfacts.org/product/7613404412978",
+      "https://m-classic.migros.ch/de/produkte/m-classic-mascarpone.html",
+      "https://world.openfoodfacts.org/product/76166741"
+    ],
+    "confidence": "medium",
+    "note": "Cottage Cheese: Suchsnippet migros.ch nennt «Magermilch (CH)» und das Label «Migros Swissness», Open Food Facts «Lait écrémé (CH)», hergestellt in der Schweiz (CH-2434). Kein Tierwohl-Label genannt. Mascarpone: m-classic.migros.ch-Snippet «Elaboré en Suisse», Herkunft des Doppelrahms nicht genannt; nur der Herstellungsort ist belegt. Für Ricotta wurde keine Angabe gefunden. Die Einstufung CH ohne Label stützt sich auf den Cottage Cheese."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Frischkäse Nature",
+    "examples": [
+      "M-Budget Frischkäse Nature 300 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Dänemark («Dänischer Doppelrahmfrischkäse»), nicht Schweiz laut M-Infoline",
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-frischkaese-nature?community=qanda",
+      "https://migipedia.migros.ch/en/m-budget-cream-cheese-plain",
+      "https://world.openfoodfacts.org/product/7617027783552"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia-Produktbeschreibung (Snippet): «Dänischer Doppelrahmfrischkäse, aus pasteurisierter Milch». M-Infoline antwortete vor etwa 7 Monaten auf die Frage, warum keine Schweizer Milch verwendet wird: keine Umstellung geplant. Open Food Facts: Herkunft Dänemark, Betrieb DK-M198-EF. Das Milchland ist damit nur indirekt belegt (dänischer Frischkäse, nicht Schweizer Milch)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget / Migros Frischkäse Kräuter & Knoblauch",
+    "examples": [
+      "M-Budget Frischkäse Kräuter & Knoblauch 150 g",
+      "Migros Frischkäse Kräuter & Knoblauch 150 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "neu «aus der Schweiz» (M-Infoline, vor 12 Monaten); früher Dänemark",
+    "evidence": [
+      "https://migipedia.migros.ch/de/forum/produkte/migros-m-budget-frischkaese-mit-kraeuter-und",
+      "https://world.openfoodfacts.org/product/7623186680779",
+      "https://world.openfoodfacts.org/product/7610200402400"
+    ],
+    "confidence": "low",
+    "note": "M-Infoline vor 12 Monaten: der frühere Lieferant hat die Produktion eingestellt, «Neu beziehen wir den Frischkäse aus der Schweiz von einem Produzenten» und «Aufgrund der deutlich höheren Rohstoffkosten in der Schweiz» werde statt Rahm pasteurisierte Milch verwendet. Schweizer Milch steht dort nicht wörtlich, sie ergibt sich aus dem Hinweis auf Schweizer Rohstoffkosten. Ein Open-Food-Facts-Eintrag «Migros Frischkäse Kräuter & Knoblauch» (CH-5767, Zutaten Milch, Rahm) passt dazu; ein älterer M-Budget-Eintrag zeigt noch Dänemark (DK-M198-EF). Kein Label belegt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Cottage Cheese / Mascarpone",
+    "examples": [
+      "M-Budget Cottage Cheese nature 750 g",
+      "M-Budget Cottage Cheese Schnittlauch",
+      "M-Budget Mascarpone 250 g / 500 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Cottage «Lait écrémé (CH)», Mascarpone «Rahm (CH)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404013526",
+      "https://world.openfoodfacts.org/product/7613404174371",
+      "https://world.openfoodfacts.org/product/7613404013359"
+    ],
+    "confidence": "medium",
+    "note": "Zutatenlisten auf Open Food Facts nennen Schweizer Magermilch bzw. Schweizer Rahm, Mascarpone hergestellt in der Schweiz (CH-2434). Kein Label erfasst. Quelle ist Open Food Facts, nicht migros.ch."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Aus der Region / De la région Frischkäse, Cottage, Mascarpone",
+    "examples": [
+      "Aus der Region Doppelrahmfrischkäse mit Bergkräutern 125 g",
+      "Aus der Region Cottage Cheese nature",
+      "Aus der Region Mascarpone",
+      "De la région Fromage frais au lait de vache"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Schweizer Frischkäse, aus Bergmilch und Bergrahm»)",
+    "evidence": [
+      "https://migipedia.migros.ch/en/aus-der-region-cream-cheese-with-herbs",
+      "https://migipedia.migros.ch/en/aus-der-region-cottage-cheese-au-naturel",
+      "https://migipedia.migros.ch/en/aus-der-region-mascarpone",
+      "https://world.openfoodfacts.org/product/7613269885221"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia-Snippet zum Bergkräuter-Frischkäse: «Schweizer Frischkäse, aus Bergmilch und Bergrahm». «Aus der Region» ist ein Migros-Regionalprogramm, kein Tierwohl-Label. Für Cottage, Mascarpone und den Westschweizer Fromage frais gibt es nur die Produktseiten ohne Milchangabe; regionale Schweizer Herkunft ist Bedingung des Programms, wurde aber pro Produkt nicht nachgelesen. Sortiment regional unterschiedlich, ein Kommentar meldet den Bergkräuter-Frischkäse als nicht mehr erhältlich."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "aha! Frischkäse / Cottage Cheese / Mascarpone (laktosefrei)",
+    "examples": [
+      "aha! Fromage frais",
+      "aha! Cottage Cheese Natur laktosefrei",
+      "aha! Mascarpone laktosefrei 250 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (Mascarpone «Elaboré en Suisse», Frischkäse CH-5767)",
+    "evidence": [
+      "https://produkte.migros.ch/mascarpone-aha",
+      "https://world.openfoodfacts.org/product/7613269418887",
+      "https://world.openfoodfacts.org/product/7613404400586",
+      "https://world.openfoodfacts.org/product/7623186746055"
+    ],
+    "confidence": "low",
+    "note": "Belegt ist nur die Herstellung in der Schweiz (Snippet produkte.migros.ch «Elaboré en Suisse», Betriebsnummer CH-5767 auf Open Food Facts). Die Milchherkunft nennt keine Quelle. Ein älterer aha!-Cottage-Eintrag (7613269317371) nennt Herstellung Schweiz."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Oh! / YOU Cottage Cheese",
+    "examples": [
+      "Oh! High Protein Cottage Cheese nature, Pfirsich, Ananas",
+      "YOU Cottage Cheese (Blueberries, Ginger Basil)"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Oh!: «lait écrémé (CH)»; YOU: nicht angegeben",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404292280",
+      "https://world.openfoodfacts.org/product/7613404621721",
+      "https://world.openfoodfacts.org/product/7613404068090"
+    ],
+    "confidence": "medium",
+    "note": "Oh! Cottage Cheese laut Open Food Facts mit Schweizer Magermilch, hergestellt in der Schweiz. Für die YOU-Varianten ist die Milchherkunft nicht erfasst. Kein Label."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Alfredo Mascarpone",
+    "examples": [
+      "Alfredo Mascarpone 250 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Double-crème (CH)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7623186463709"
+    ],
+    "confidence": "medium",
+    "note": "Zutatenliste auf Open Food Facts (2026): «Double-crème (CH)». Kein Label erfasst. Nur eine Quelle."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Alnatura Frischkäse / Cottage Cheese",
+    "examples": [
+      "Alnatura Cottage Cheese Natur Bio",
+      "Alnatura Frischkäse Natur"
+    ],
+    "milkStandard": "EU-Bio",
+    "milkOrigin": "Österreich (AT-BIO-902)",
+    "evidence": [
+      "https://www.migros.ch/de/product/200705500000",
+      "https://world.openfoodfacts.org/product/4104420076945",
+      "https://world.openfoodfacts.org/product/4104420182080"
+    ],
+    "confidence": "medium",
+    "note": "Migros führt Alnatura Cottage Cheese (Suchsnippet migros.ch). Open Food Facts: Körniger Frischkäse und Frischkäse Natur von Alnatura mit Herkunft Österreich, EU-Bio, AT-BIO-902. Ob der Frischkäse Natur bei Migros steht, ist nicht bestätigt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Philadelphia",
+    "examples": [
+      "Philadelphia Original / Nature 200 g",
+      "Philadelphia Kräuter / Herbs Garlic",
+      "Philadelphia Balance",
+      "Philadelphia Mousse Nature, Intense Kräuter, mit Milka, Laktosefrei"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Deutschland (Produktion DE; Mondelez-Datenblatt AT: «Herkunft Primärzutat: Milch aus Deutschland»)",
+    "evidence": [
+      "https://www.migros.ch/en/product/212688600000",
+      "https://migipedia.migros.ch/en/philadelphia-cream-cheese-plain-212689300000",
+      "https://world.openfoodfacts.org/product/4000339335428",
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cream-cheese-fresh-spread/philadelphia-cream-cheese-spread/p/3845463",
+      "https://onlineshop.wedl.com/dta.php/vendfiles/wedl/prodspecs/de/390422.pdf"
+    ],
+    "confidence": "medium",
+    "note": "Migros-Packung auf Open Food Facts: hergestellt in Deutschland (DE NI-12060 EG, Werk Bad Fallingbostel). Die Milchherkunft für den Schweizer Markt nennt keine Schweizer Quelle. Ein Produktdatenblatt von Mondelez Austria (Philadelphia Natur Balance 175 g, Stand 09/2026) nennt «Ursprung: DEUTSCHLAND, Herkunft Primärzutat: Milch aus Deutschland»; das gilt für die österreichische Packung, die Schweizer Ware stammt aus demselben Werk. Achtung: «Frischkäse (CH: Vollmilch, Rahm)» in Zutatenlisten ist eine länderspezifische Deklaration für die Schweiz, keine Herkunftsangabe (dieselbe Schreibweise steht auf Packungen für Österreich, und Lidl-Crefée schreibt «Paprika (CH: Peperoni)»). Laut Migipedia gab es zeitweise Lieferunterbrüche wegen Verhandlungen mit dem Hersteller."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Cantadou",
+    "examples": [
+      "Cantadou Knoblauch & Kräuter der Provence",
+      "Cantadou Basilikum & Schnittlauch",
+      "Cantadou Meerrettich",
+      "Cantadou Nature"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich («fabriqué en France avec du lait français», M-Infoline)",
+    "evidence": [
+      "https://migipedia.migros.ch/fr/cantadou-fromage-frais-ail-et-herbes-de-provence?community=qanda",
+      "https://world.openfoodfacts.org/product/3073781018257",
+      "https://grape.groupe-pomona.fr/api/produit/pdf/b-iKSPzURFu4Z6FEmoaNpnE8VzBDersFstoKd0OlsFTY6EKK15mCP4iSFgVNWtDz7IcJ8wsMRzgENcJJwKH6bgMvf4KQGiSed_lRjblIwCs"
+    ],
+    "confidence": "medium",
+    "note": "M-Infoline (vor etwa 7 Jahren): «Le produit Cantadou est fabriqué en France avec du lait français et distribué en Suisse.» Ein Pomona-Datenblatt (Cantadou Raifort) nennt «Lait origine France». Die Antwort ist alt, aktuelle Schweizer Packungen nicht selbst gesehen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Tartare",
+    "examples": [
+      "Tartare L'Original Knoblauch & Kräuter 150 g",
+      "Tartare Wildkräuter 150 g",
+      "Tartare Fleur de Sel"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich (Original: «MILCH und RAHM, pasteurisiert (Herkunft: Frankreich)»); Wildkräuter: «Frischkäse (Herkunft: Deutschland)»",
+    "evidence": [
+      "https://www.migros.ch/en/product/212610200000",
+      "https://world.openfoodfacts.org/product/3272770093798",
+      "https://world.openfoodfacts.org/product/4045357010216",
+      "https://world.openfoodfacts.org/product/7609999001239"
+    ],
+    "confidence": "high",
+    "note": "Suchsnippet migros.ch (Kräuter & Knoblauch): «MILCH und RAHM, pasteurisiert (Herkunft: Frankreich)», Sachbezeichnung «Französischer Doppelrahm-Frischkäse aus pasteurisierter Kuhmilch». Wildkräuter (Open Food Facts, Migros): «Frischkäse (Herkunft: Deutschland)», hergestellt in Deutschland. Fleur de Sel (CH-Barcode): «Fromage frais (origine: Allemagne)». Alle Varianten EU, kein Label."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "St Môret",
+    "examples": [
+      "St Môret Frischkäse Nature 150 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich (Open Food Facts: Origin France; Savencia-Werk Dordogne)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/3272770004817",
+      "https://savencia.com/en/?p=879"
+    ],
+    "confidence": "medium",
+    "note": "Open-Food-Facts-Eintrag mit deutscher Zutatenliste, Laden u. a. Migros: Herkunft Frankreich, Werk Fromarsac, Marsac-sur-l'Isle (FR 24.256.002 CE). Französische Packungen deklarieren «LAIT et CREME pasteurisés (Origine : France)». Die Schweizer Packung selbst nicht gesehen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Boursin",
+    "examples": [
+      "Boursin Knoblauch & Kräuter 150 g",
+      "Boursin Feige & Nüsse"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich («Lait origine France», Pacy-sur-Eure)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/3073781116090",
+      "https://world.openfoodfacts.org/product/3175460030090"
+    ],
+    "confidence": "medium",
+    "note": "Migros führt Boursin laut Markenfilter auf produkte.migros.ch (Snippet). Herkunftsangabe stammt von französischen Packungen auf Open Food Facts («Lait ... et crème pasteurisés (Origine : France)», Werk FR 27.190.001 CE). Die Schweizer Packung nennt möglicherweise kein Milchland."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Kiri",
+    "examples": [
+      "Kiri Natur Portionen"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich laut Bel für Kiri allgemein; Schweizer Packung ohne Angabe",
+    "evidence": [
+      "https://www.groupe-bel.com/wp-content/uploads/2025/11/GROUPE-BEL_Recettes-La-Vache-qui-rit-Kiri.pdf",
+      "https://world.openfoodfacts.org/product/3073781160741"
+    ],
+    "confidence": "low",
+    "note": "Bel schreibt, das Kiri-Würfelchen werde «à partir de lait et de crème d'origine française» hergestellt (Werk Sablé-sur-Sarthe). Der Schweizer Kiri-Natur-Eintrag auf Open Food Facts nennt nur «Frischkäse, Wasser, Milchmineralkonzentrat, Salz», kein Land. Kiri ist eher Schmelzkäse-Zubereitung auf Frischkäsebasis; Migros listet es in der Frischkäse-Kategorie."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Galbani Mascarpone / Ricotta",
+    "examples": [
+      "Galbani Mascarpone laktosefrei 250 g",
+      "Galbani Ricotta"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Rahm bzw. Molke aus der EU, hergestellt in Italien (Coop-Angabe)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/8000430171525",
+      "https://migipedia.migros.ch/en/galbani-ricotta?community=qanda",
+      "https://www.coop.ch/en/food/dairy-products-eggs/cream/cream-specialities/galbani-mascarpone/p/3081488"
+    ],
+    "confidence": "medium",
+    "note": "Bei Migros nur Herstellung Italien belegt (Open Food Facts). Die EU-Rohstoffherkunft stammt aus Coop-Snippets für dieselbe Marke (Mascarpone: Rahm EU; Ricotta: Molke EU). Migipedia-Community: Ricotta aus Kuhmilch, aus Italien importiert."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Emmi Gala",
+    "examples": [
+      "Gala Frischkäse Nature 80 g",
+      "Gala Fines herbes, Bärlauch, Alpenchili"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Emmi: «der Schweizer Frischkäse», hergestellt in Langnau i.E.)",
+    "evidence": [
+      "https://group.emmi.com/che/de/marken-produkte/product-overview-page/emmi-gala-nature-80g",
+      "https://world.openfoodfacts.org/product/7610900058587"
+    ],
+    "confidence": "medium",
+    "note": "Emmi bezeichnet Gala als «der Schweizer Frischkäse», nennt aber das Milchland nicht wörtlich. Open Food Facts (Laden Migros): Herkunft Schweiz, Emmi Fondue AG Langnau, CH-2402. Kein Label auf der Produktseite; Emmi verweist allgemein auf swissmilk green für den Grossteil seiner Schweizer Milch, das ist aber nicht produktbezogen belegt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Hirz Cottage Cheese",
+    "examples": [
+      "Hirz Cottage Cheese nature 450 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in der Schweiz, CH-2408)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610100505737",
+      "https://foodbenchmark.com/products/7610100505737/cottage-cheese"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (Juli 2026, Laden Migros): hergestellt in der Schweiz, Zutaten ohne Herkunftsangabe. Kein Label erfasst. Ob Migros Hirz aktuell führt, ist nur über diese Einträge belegt; der Markenfilter auf produkte.migros.ch zeigte Hirz nicht."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Naturaplan Bio Frischkäse / Hüttenkäse / Mascarpone",
+    "examples": [
+      "Naturaplan Bio Frischkäse Nature 125 g",
+      "Naturaplan Bio Frischkäse Kräuter 125 g",
+      "Naturaplan Bio Frischkäse Meerrettich 125 g",
+      "Naturaplan Bio Hüttenkäse Nature / Kräuter 200 g",
+      "Naturaplan Bio Mascarpone 100 g / 250 g"
+    ],
+    "milkStandard": "Knospe",
+    "milkOrigin": "Schweiz (Milch und Rahm «homogenisiert, pasteurisiert, Schweiz»)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cream-cheese-fresh-spread/naturaplan-organic-natural-cream-cheese/p/3591588",
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cream-cheese-fresh-spread/naturaplan-organic-cream-cheese-with-herbs/p/3591473",
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cottage-cheese/naturaplan-organic-natural-cottage-cheese/p/5777442",
+      "https://www.coop.ch/en/food/dairy-products-eggs/cream/cream-specialities/naturaplan-organic-mascarpone/p/7353639",
+      "https://world.openfoodfacts.org/product/7610845007107",
+      "https://world.openfoodfacts.org/product/7613379367716",
+      "https://world.openfoodfacts.org/product/7611654007135"
+    ],
+    "confidence": "high",
+    "note": "Coop-Snippets: Milch und Rahm aus der Schweiz, alle landwirtschaftlichen Zutaten bio; Mascarpone: Rahm, Milchprotein, Zitronensaft «alles aus der Schweiz». Open Food Facts: Labels Bio Suisse (Knospe) und CH-BIO-006 bei Frischkäse, Hüttenkäse und Mascarpone. Naturaplan ist laut Coop durchgehend Knospe."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Qualité & Prix Cottage Cheese",
+    "examples": [
+      "Qualité & Prix Cottage Cheese nature 200 g",
+      "Qualité & Prix High Protein Cottage Cheese 200 g",
+      "Coop Hüttenkäse Nature 200 g"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz («lait écrémé (pasteurisé [Suisse]), crème (pasteurisé [Suisse])»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613356329775",
+      "https://world.openfoodfacts.org/product/7624841313070",
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cottage-cheese/plain-cottage-cheese/p/3519078"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Cottage Cheese nature mit Schweizer Magermilch und Rahm, hergestellt in der Schweiz; High Protein mit Label Suisse Garantie (CH-5767). Für die Nature-Variante ist das Suisse-Garantie-Logo nicht erfasst, nur Schweizer Milch. Coop-Snippet zum Hüttenkäse 200 g: Magermilch, Rahm, Verdickungsmittel, Salz, ohne Linienname."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Qualité & Prix Mascarpone 500 g",
+    "examples": [
+      "Qualité & Prix Mascarpone 500 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Rahm aus Italien, Deutschland, Belgien; Milch aus Italien",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613331078452"
+    ],
+    "confidence": "medium",
+    "note": "Zutatenliste auf Open Food Facts: «Rahm (Italien, Deutschland, Belgien), Milch (Italien)», hergestellt in Italien (IT 41-4 CE). Nur eine Quelle, Stand der Erfassung unklar."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Mascarpone 200 g (Schweiz) / Free From Mascarpone",
+    "examples": [
+      "Coop Mascarpone 200 g",
+      "Coop Free From Mascarpone laktosefrei 250 g"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz («Vollrahm (Schweiz)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610818925674",
+      "https://world.openfoodfacts.org/product/7613379901422"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Coop Mascarpone 200 g «Vollrahm (Schweiz)», Label Suisse Garantie, CH-5767; Free From Mascarpone hergestellt in der Schweiz, Label Suisse Garantie. Unter welcher Coop-Linie der 200-g-Mascarpone läuft, ist nicht bestätigt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Qualité & Prix Ziegenfrischkäse",
+    "examples": [
+      "Qualité & Prix Ziegenfrischkäse 150 g"
+    ],
+    "milkStandard": "andere Milch",
+    "milkOrigin": "Ziegenmilch aus Frankreich, Spanien",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/3272770095495"
+    ],
+    "confidence": "high",
+    "note": "Keine Kuhmilch: «Ziegenmilch (pasteurisiert [Frankreich, Spanien])». Nur der Vollständigkeit halber erfasst."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Frischkäse Nature 300 g",
+    "examples": [
+      "Prix Garantie Frischkäse nature 300 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Deutschland («Milch aus Deutschland», DE BY 30006 EU)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cream-cheese-fresh-spread/prix-garantie-cream-cheese-plain/p/7496220",
+      "https://world.openfoodfacts.org/product/7613331204806"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippet (Artikel 7496220): Doppelrahmfrischkäse, Milch aus Deutschland, Produktionsland Deutschland, DE BY 30006 EU. Widerspruch: ein Open-Food-Facts-Eintrag (EAN 7613331204806, 300 g, geändert 10/2026) nennt «Milch (pasteurisiert [Schweiz])» und Suisse Garantie (CH-5767). Vermutlich zwei Rezepturen oder ein Lieferantenwechsel; der Coop-Eintrag hat Vorrang. Auf der Packung prüfen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Frischkäse Kräuter & Knoblauch",
+    "examples": [
+      "Prix Garantie Frischkäse mit Kräutern und Knoblauch 150 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Milch Frankreich; Rahm Frankreich, Spanien, Grossbritannien",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cream-cheese-fresh-spread/prix-garantie-cream-cheese-with-herbs-and-garlic/p/7102014",
+      "https://world.openfoodfacts.org/product/3272770088855",
+      "https://world.openfoodfacts.org/product/7627535653599"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippet: Produktionsland Frankreich. Open Food Facts: «Lait (pasteurisé [France]), crème (pasteurisée [France, Espagne, Grande-Bretagne])»; neuerer Eintrag nur «Frischkäse (Milch, Kochsalz)», hergestellt in Frankreich (FR 55.154.001 CE). Ein Teil des Rahms kann aus Grossbritannien stammen (nicht EU)."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Hüttenkäse / Ricotta",
+    "examples": [
+      "Prix Garantie Hüttenkäse Nature 250 g / 750 g",
+      "Prix Garantie Ricotta 250 g"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz (Hüttenkäse: Magermilch und Rahm Schweiz; Ricotta: Molke und Milch Schweiz)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cottage-cheese/prix-garantie-plain-cottage-cheese/p/6407679",
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/mozzarella-ricotta/prix-garantie-ricotta/p/7501406",
+      "https://world.openfoodfacts.org/product/7627534915698",
+      "https://world.openfoodfacts.org/product/7613413935352"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippets: Hüttenkäse «skimmed milk (Switzerland), cream (Switzerland)», Ricotta «whey (Switzerland), milk (Switzerland)», jeweils Produktionsland Schweiz. Suisse-Garantie-Label nur für den Hüttenkäse über Open Food Facts belegt; für die Ricotta wäre es sonst CH ohne Label."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Mascarpone",
+    "examples": [
+      "Prix Garantie Mascarpone 250 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Rahm aus Italien",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627538242134"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (08/2026): «Rahm (Italien), Säureregulator (E 330)», IT 03-74 CE. Nur eine Quelle."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Free From Frischkäse / Hüttenkäse (laktosefrei)",
+    "examples": [
+      "Free From Doppelrahm-Frischkäse laktosefrei 125 g",
+      "Free From Bio Frischkäse nature 150 g",
+      "Free From Hüttenkäse 200 g",
+      "Free From Bio Cottage Cheese"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Vollmilch (Schweiz), Vollrahm (Schweiz)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610818168804",
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/free-from-bio-frischkaese-nature/p/7213364",
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/huettenkaese/free-from-huettenkaese/p/6859545"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Doppelrahm-Frischkäse «aus pasteurisierter, homogenisierter Vollmilch (Schweiz), Vollrahm (Schweiz)», nur «made in Swiss» erfasst. coop.ch-Snippet: Bio-Frischkäse laktosefrei mit Schweizer Milch und Bio-Zutaten; ob Knospe, ist nicht belegt. Hüttenkäse ohne Herkunftsangabe im Snippet. Linie uneinheitlich, Einstufung nach dem Doppelrahm-Frischkäse."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Filona (Züger)",
+    "examples": [
+      "Filona Frischkäse Nature 330 g",
+      "Filona Frischkäse Kräuter 200 g"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz (Suisse-Garantie-Logo, hergestellt in der Schweiz, CH-5767)",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/filona-frischkaese-nature/p/7402028",
+      "https://world.openfoodfacts.org/product/7624841752893",
+      "https://organisator.ch/en/?p=19328"
+    ],
+    "confidence": "medium",
+    "note": "Filona existiert. Züger Frischkäse AG (Oberbüren) hat Filona 2020 mit Coop unter Qualité & Prix lanciert und führt die Marke seit April 2023 als eigene Marke weiter, Rezeptur unverändert (organisator.ch, 20.03.2023), erhältlich bei Coop, Spar, Volg. coop.ch-Snippet: Filona Nature 330 g, Doppelrahm-Frischkäsezubereitung aus Milch, Rahm, Milchprotein, Salz, Johannisbrotkernmehl, hergestellt in der Schweiz. Open Food Facts (Qualité & Prix Filona Kräuter 200 g): Label Suisse Garantie, CH-5767. Milchland wörtlich nirgends genannt, Suisse Garantie setzt Schweizer Milch voraus. Ob die aktuelle Züger-Packung das Logo noch trägt, ist nicht geprüft. Hinweis: In Deutschland heisst eine vegane Züger-Linie ebenfalls Filona, das ist ein anderes Produkt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Philadelphia",
+    "examples": [
+      "Philadelphia Frischkäse Nature 200 g, XL 330 g, Portionen 6x16,67 g",
+      "Philadelphia Kräuter 200 g und 2x200 g",
+      "Philadelphia Balance 2,5 % Fett",
+      "Philadelphia Laktosefrei, Trüffel"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Deutschland (Produktionsland DE laut coop.ch; Milch aus Deutschland laut Mondelez-Datenblatt AT); Trüffel: Produktionsland Spanien",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cream-cheese-fresh-spread/philadelphia-cream-cheese-spread/p/3845463",
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/philadelphia-xl-plain-cream-cheese-spread/p/6539089",
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/philadelphia-frischkaese-trueffel/p/6622002",
+      "https://onlineshop.wedl.com/dta.php/vendfiles/wedl/prodspecs/de/390422.pdf",
+      "https://world.openfoodfacts.org/product/7622210230416"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippets: Nature, Kräuter, XL und Balance mit Produktionsland Deutschland, Trüffel mit Spanien. coop.ch nennt das Milchland nicht. Das Mondelez-Austria-Datenblatt (Natur Balance, 09/2026) nennt «Herkunft Primärzutat: Milch aus Deutschland»; für die Schweizer Packung ist das nicht direkt belegt, darum medium. «(CH: Vollmilch, Rahm)» in Zutatenlisten ist keine Herkunftsangabe, sondern die Schweizer Deklarationsvariante."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Cantadou",
+    "examples": [
+      "Cantadou Knoblauch & Kräuter 2x125 g",
+      "Cantadou Meerrettich, Nature"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich (M-Infoline, Pomona-Datenblatt)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cream-cheese-fresh-spread/cantadou-spreadable-cream-cheese-with-garlic-herbs-2x125g/p/3080810",
+      "https://world.openfoodfacts.org/product/3073781124644",
+      "https://migipedia.migros.ch/fr/cantadou-fromage-frais-ail-et-herbes-de-provence?community=qanda"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (Laden Coop): hergestellt in Frankreich. Milchherkunft Frankreich laut M-Infoline (für Migros, vor etwa 7 Jahren) und Pomona-Datenblatt. Coop selbst nennt das Milchland im Snippet nicht."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Tartare",
+    "examples": [
+      "Tartare Frischkäse Kräuter & Knoblauch 150 g",
+      "Tartare Fleur de Sel 150 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich bzw. Deutschland je nach Sorte",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-frischkaese-kraeuter-knoblauch/p/4011282",
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cream-cheese-fresh-spread/tartare-cheese-spread-with-sea-salt/p/4143865",
+      "https://www.migros.ch/en/product/212610200000",
+      "https://world.openfoodfacts.org/product/7609999001239"
+    ],
+    "confidence": "medium",
+    "note": "Coop führt Tartare Kräuter & Knoblauch und Fleur de Sel (Snippets, Fleur de Sel online zeitweise nicht verfügbar). Herkunft aus der Migros-Produktseite (Kräuter & Knoblauch: Milch und Rahm aus Frankreich) und Open Food Facts (Fleur de Sel: Frischkäse aus Deutschland). Coop-Seiten selbst nicht abrufbar (403)."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "St Môret",
+    "examples": [
+      "St Môret Frischkäse Nature"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/3272770004817",
+      "https://savencia.com/en/?p=879"
+    ],
+    "confidence": "medium",
+    "note": "Coop führt St Môret laut Markenfilter im Coop-Snippet. Herkunft Frankreich laut Open Food Facts (Werk Fromarsac, Dordogne) und französischen Packungen («Origine : France»)."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Boursin",
+    "examples": [
+      "Boursin Frischkäse Knoblauch & Kräuter 150 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich («Lait origine France»)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cream-cheese-fresh-spread/boursin-garlic-herb-cream-cheese/p/3845298",
+      "https://world.openfoodfacts.org/product/3073781116090"
+    ],
+    "confidence": "medium",
+    "note": "Sortiment aus coop.ch-Snippet. Herkunft von französischen Packungen (Open Food Facts), Werk Pacy-sur-Eure. Die Schweizer Packung nicht selbst gesehen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Kiri",
+    "examples": [
+      "Kiri 18 Portionen 324 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich laut Bel für Kiri allgemein",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cream-cheese-fresh-spread/kiri-18-portions/p/4280480",
+      "https://www.groupe-bel.com/wp-content/uploads/2025/11/GROUPE-BEL_Recettes-La-Vache-qui-rit-Kiri.pdf"
+    ],
+    "confidence": "low",
+    "note": "Coop listet Kiri in der Kategorie Frischkäse & Aufstrich. Bel: Kiri-Würfel aus Milch und Rahm französischer Herkunft (Werk Sablé-sur-Sarthe). Für die Schweizer Packung keine Milchangabe gefunden."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Emmi Gala",
+    "examples": [
+      "Emmi Gala Frischkäse Nature 80 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Schweizer Frischkäse», Emmi)",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/emmi-gala-frischkaese-nature/p/3081179",
+      "https://group.emmi.com/che/de/marken-produkte/product-overview-page/emmi-gala-nature-80g",
+      "https://world.openfoodfacts.org/product/7610900058150"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippet: Schweizer Doppelrahmfrischkäse. Emmi: «der Schweizer Frischkäse»; das Milchland steht nicht wörtlich da. Kein Label."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Toni's Frischkäse (Emmi)",
+    "examples": [
+      "Toni's Frischkäse Nature 125 g",
+      "Toni's Frischkäse Kräuter & Knoblauch, Meerrettich, Chili & Kräuter"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («100% Schweizer Milch», «Magermilch suisse, crème suisse»)",
+    "evidence": [
+      "https://group.emmi.com/che/de/marken-produkte/product-overview-page/toni-s-frischkaese-nature-125g",
+      "https://group.emmi.com/che/de/medien-investoren/medienmitteilungen/toni-nimmt-es-mit-den-grossen-auf",
+      "https://world.openfoodfacts.org/product/7610900226207"
+    ],
+    "confidence": "medium",
+    "note": "Emmi-Produktseite (Snippet, Seite selbst gab 502): hergestellt in der Zentralschweiz aus 100% Schweizer Milch. Open Food Facts (Laden Coop): «fromage frais au lait écrémé suisse pasteurisé, crème suisse». Lanciert bei Coop (Medienmitteilung, etwa 8 Jahre alt); aktuelle Listung bei Coop nicht direkt geprüft. Kein Label genannt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Hirz Hüttenkäse",
+    "examples": [
+      "Hirz Hüttenkäse Nature 200 g",
+      "Hirz Cottage Cheese Schnittlauch 1/4 Fett 200 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (Produktionsland Schweiz)",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/huettenkaese/hirz-huettenkaese-nature/p/3081176",
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cottage-cheese/hirz-cottage-cheese-with-chives-14-fat/p/3081210"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippet: Magermilch, Rahm, Salz, Milchprotein, Verdickungsmittel; Produktionsland Schweiz. Kein Milchland und kein Label genannt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Galbani Mascarpone / Ricotta",
+    "examples": [
+      "Galbani Mascarpone 250 g / 500 g / laktosefrei",
+      "Galbani Ricotta Cremosa 250 g",
+      "Galbani Ricotta 100 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Rahm bzw. Molke aus der EU, Produktionsland Italien",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/cream/cream-specialities/galbani-mascarpone/p/3081488",
+      "https://www.coop.ch/en/food/dairy-products-eggs/cream/cream-specialities/galbani-mascarpone/p/3510352",
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/mozzarella-ricotta/ricotta-cremosa-galbani/p/3080325"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippets: Mascarpone 500 g Produktionsland Italien, Rahm aus der EU; 250 g Produktionsland «Europäische Union»; Ricotta Cremosa: Molke aus der EU, Produktionsland Italien. Genaues Land der Milch nicht genannt."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Milsani Hüttenkäse",
+    "examples": [
+      "Milsani Hüttenkäse nature 250 g"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz (Suisse-Garantie-Logo); Milchland nicht wörtlich genannt",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/milsani-huettenkaese-nature-000000000000578243",
+      "https://world.openfoodfacts.org/product/4061463864741"
+    ],
+    "confidence": "high",
+    "note": "aldi-suisse.ch zeigt beim Produkt das Suisse-Garantie-Emblem, keine Zutaten. Open Food Facts: Magermilch, Rahm, Milchprotein, Label Suisse Garantie."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "BIO / Nature Suisse Bio Cottage Cheese, Frischkäse, Mascarpone",
+    "examples": [
+      "Nature Suisse Bio Bio-Cottage Cheese laktosefrei 200 g",
+      "BIO Frischkäse mit Kräutern",
+      "BIO Mascarpone 250 g"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz (Bio, Suisse Garantie, Cottage CH-5767); keine Knospe belegt",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/sortiment/bio/detailseite/ps/p/nature-suisse-bio-bio-cottage-cheese-1/",
+      "https://world.openfoodfacts.org/product/4099200400440",
+      "https://world.openfoodfacts.org/product/4099200426457",
+      "https://world.openfoodfacts.org/product/4099200422084"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts: Bio Cottage Cheese (Laden Aldi, 11/2026) mit Labels Organic und Suisse Garantie, CH-5767; BIO Frischkäse mit Kräutern und BIO Mascarpone (Aldi-Barcodebereich 4099200) ebenfalls mit Suisse Garantie, Laden nicht erfasst. Schweizer Bio nach Bio-Verordnung, Knospe nicht genannt; EU-Bio wäre falsch, weil die Herkunft Schweiz ist. Die aktuelle Aldi-Seite zum Cottage Cheese war nicht abrufbar (400), nur ein älteres Snippet. Frischkäse und Mascarpone sind im aktuellen Onlinesortiment nicht gefunden worden."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Milsani Frischkäsering",
+    "examples": [
+      "Milsani Frischkäsezubereitung Ring Schnittlauch 125 g",
+      "Milsani Frischkäsering Ananas 125 g",
+      "Milsani Frischkäsering Paprika (Peperoni) 125 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/milsani-frischkaesering-schnittlauch-000000000112480002",
+      "https://www.aldi-suisse.ch/de/produkt/milsani-frischkaesering-paprika-000000000112480004"
+    ],
+    "confidence": "low",
+    "note": "aldi-suisse.ch nennt weder Herkunft noch Zutaten, kein Label-Emblem. Packungsfoto (Peperoni) zeigt «Frischkäsezubereitung», keine Herkunft, mehrsprachige Hinweise inkl. Ungarisch; das lässt auf eine Produktion im Ausland schliessen, ist aber kein Beleg."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Milfina / Milsani Doppelrahm-Frischkäse",
+    "examples": [
+      "Milfina Frischkäse Doppelrahm 300 g",
+      "Milfina Frischkäse light 200 g",
+      "Milfina cremiger Frischkäse 150 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Dänemark (Open Food Facts Herkunft, DK-M198-EF); andere Sorten nicht angegeben",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4099200020037",
+      "https://www.aldi-suisse.ch/de/sortiment/new-lifestyle/detailseite/ps/p/milfina-frischkaese-6/",
+      "https://world.openfoodfacts.org/product/4099200026251"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (Laden Aldi, 04/2026): Fromage frais double crème 300 g, Herkunft Dänemark, Betrieb DK-M198-EF (derselbe Code wie M-Budget Frischkäse). Ein anderer Milfina-Eintrag zeigt einen österreichischen Betriebscode. Im aktuellen Onlinesortiment von aldi-suisse.ch (Kategorie Käse, 2 Seiten) war kein Doppelrahm-Frischkäse gelistet; Aldi nannte 2024 einen Eigenmarken-Frischkäse 300 g für CHF 1.79. Verfügbarkeit und aktuelle Herkunft unsicher."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Emmi Gala",
+    "examples": [
+      "Emmi Gala Frischkäse Nature"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Schweizer Frischkäse», Emmi)",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/p.emmi-emmi-gala-frischkaese-nature.000000000000489643.html",
+      "https://group.emmi.com/che/de/marken-produkte/product-overview-page/emmi-gala-nature-80g"
+    ],
+    "confidence": "low",
+    "note": "Nur eine ältere Aldi-Produktempfehlungsseite belegt Gala bei Aldi Suisse; im aktuellen Onlinesortiment nicht gefunden. Herkunft wie bei Migros/Coop."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Frischkäse / Goldessa / Frischkäse Spezialitäten",
+    "examples": [
+      "Milbona Frischkäse Original, Kräuter, Light/Balance 300 g",
+      "Goldessa Frischkäse Original, Kräuter, Light 200 g",
+      "Milbona Frischkäse Spezialitäten (z. B. Ananas-Mandel)"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14275/s/frischkaese-0074726/",
+      "https://world.openfoodfacts.org/product/4056489089797",
+      "https://world.openfoodfacts.org/product/4056489089803",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/20946/s/goldessa-frischkaese-0137854/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/12377",
+      "https://world.openfoodfacts.org/product/4056489203612"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch zeigt keine Herkunft und keine Zutaten. Packungsfoto (Balance 300 g) ohne Schweizer Label oder Herkunftsangabe. Open Food Facts: ein Milbona Frischkäse-Becher Kräuter 200 g mit deutschem Betriebscode (DE BY-13022 EG); ob das dasselbe Produkt wie die 300-g-Schale ist, ist offen. Goldessa und Frischkäse Spezialitäten: weder auf sortiment.lidl.ch noch auf Open Food Facts eine Herkunft oder ein Betriebscode."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Crefée",
+    "examples": [
+      "Crefée Frischkäse cremig, diverse Sorten 150 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "nicht angegeben (hergestellt in Deutschland, DE BY-706 EG)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/12375",
+      "https://world.openfoodfacts.org/product/20094546"
+    ],
+    "confidence": "low",
+    "note": "Nur der Herstellungsort ist belegt: Open Food Facts (Laden Lidl, 11/2026) «Made in Germany», DE BY-706 EG. Das Milchland nennt keine Quelle, darum low. Die Zutatenliste schreibt «Paprika (CH: Peperoni)», was zeigt, dass «CH:» auf diesen Packungen eine Schweizer Deklarationsvariante ist."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Qualité Suisse Cottage Cheese",
+    "examples": [
+      "Qualité Suisse Cottage Cheese Nature 250 g",
+      "Qualité Suisse High Protein Cottage Cheese 250 g",
+      "Cottage Cheese XXL nature 500 g"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz (Suisse-Garantie-Logo, CH-5767 Oberbüren)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15999/s/cottage-cheese-5100168/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16000/s/high-protein-cottage-cheese-5107538/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18380/s/cottage-cheese-xxl-5112814/",
+      "https://world.openfoodfacts.org/product/4056489078050",
+      "https://world.openfoodfacts.org/product/20631338"
+    ],
+    "confidence": "high",
+    "note": "Packungsfoto auf sortiment.lidl.ch (Cottage Cheese Nature 250 g) selbst angesehen: Marke Qualité Suisse, Suisse-Garantie-Logo, Betriebsnummer CH 5767. Open Food Facts: High Protein mit Herkunft Schweiz und Suisse Garantie. Die XXL-Variante trägt im Bildnamen ebenfalls «QS»."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Mascarpone / Italiamo Ricotta",
+    "examples": [
+      "Milbona Mascarpone 250 g",
+      "Milbona Mascarpone Free From laktosefrei 250 g",
+      "Italiamo Ricotta 250 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (laktosefreier Mascarpone hergestellt in Italien, IT 03-74 CE)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13937/s/mascarpone-6009177/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13954/s/ricotta-6009418/",
+      "https://world.openfoodfacts.org/product/4056489098607"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch nennt keine Herkunft. Open Food Facts: laktosefreier Milbona-Mascarpone aus Italien, Rahmherkunft nicht genannt. Ricotta der Marke Italiamo, keine Angaben."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Ziegenfrischkäse Pyramide",
+    "examples": [
+      "Milbona Ziegenfrischkäse Pyramide Classic, Schnittlauch 150 g"
+    ],
+    "milkStandard": "andere Milch",
+    "milkOrigin": "nicht angegeben",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/17310/s/ziegenfrischkaese-pyramide-0129874/"
+    ],
+    "confidence": "high",
+    "note": "Ziegenmilch, nicht Kuhmilch. Nur der Vollständigkeit halber erfasst."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Philadelphia",
+    "examples": [
+      "Philadelphia Frischkäse Original 200 g",
+      "Philadelphia Frischkäse Kräuter 200 g",
+      "Philadelphia Balance Nature 200 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Deutschland (Produktion DE; Milch aus Deutschland laut Mondelez-Datenblatt AT)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/12371",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/12370",
+      "https://www.lidl.ch/p/de-CH/philadelphia-frischkaese-balance-nature/p10048704",
+      "https://onlineshop.wedl.com/dta.php/vendfiles/wedl/prodspecs/de/390422.pdf"
+    ],
+    "confidence": "medium",
+    "note": "Lidl nennt keine Herkunft. Einstufung wie bei Coop/Migros: Produktionsland Deutschland (coop.ch, Open Food Facts), Milch aus Deutschland laut Mondelez-Datenblatt für Österreich."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Tartare",
+    "examples": [
+      "Tartare Frischkäse diverse Sorten 150 g",
+      "Tartare Frischkäse Knoblauch & Kräuter 250 g (Aktion)"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich bzw. Deutschland je nach Sorte (Angaben von Migros/OFF)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/12374/s/tartare-frischkaese-0002911/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18078/s/tartare-frischkaese-0003830/",
+      "https://www.migros.ch/en/product/212610200000"
+    ],
+    "confidence": "medium",
+    "note": "Lidl nennt keine Herkunft; Bildnamen zeigen Kräuter und Balance. Herkunft der Marke aus Migros-Seite (Frankreich) und Open Food Facts (Deutschland für Wildkräuter/Fleur de Sel)."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Cottage Cheese",
+    "examples": [
+      "Denner Cottage Cheese nature 200 g und 3x200 g"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz (Suisse Garantie, CH-2434)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029156188",
+      "https://world.openfoodfacts.org/product/7610029173437",
+      "https://world.openfoodfacts.org/product/7610029173482"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (mehrere Einträge, Laden Denner): Herkunft Schweiz, Label Suisse Garantie, hergestellt in der Schweiz (CH-2434). denner.ch selbst wurde nicht als Quelle gefunden."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Philadelphia",
+    "examples": [
+      "Philadelphia Frischkäse Original 2x200 g",
+      "Philadelphia Frischkäse Kräuter 2x200 g",
+      "Philadelphia Frischkäse Balance 2x200 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Deutschland (Produktion DE; Milch aus Deutschland laut Mondelez-Datenblatt AT)",
+    "evidence": [
+      "https://www.denner.ch/de/aktionen-und-sortiment/philadelphia-frischkaese-kraeuter~p900814",
+      "https://www.denner.ch/de/aktionen-und-sortiment/philadelphia-frischkaese-balance~p663181",
+      "https://www.denner.ch/fr/actions-et-assortiment/fromage-frais-original-philadelphia~p900384",
+      "https://onlineshop.wedl.com/dta.php/vendfiles/wedl/prodspecs/de/390422.pdf"
+    ],
+    "confidence": "medium",
+    "note": "Denner nennt keine Herkunft. Einstufung wie bei Coop/Migros."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Hirz Cottage Cheese",
+    "examples": [
+      "Hirz Hüttenkäse Nature 2x200 g",
+      "Hirz Cottage Cheese Schnittlauch 2x200 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (Produktionsland Schweiz)",
+    "evidence": [
+      "https://www.denner.ch/de/aktionen-und-sortiment/hirz-huettenkaese-nature~p900964",
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/huettenkaese/hirz-huettenkaese-nature/p/3081176"
+    ],
+    "confidence": "low",
+    "note": "Sortiment aus denner.ch-Snippets. Kein Milchland, kein Label gefunden, siehe Coop-Eintrag."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Galbani Mascarpone",
+    "examples": [
+      "Galbani Mascarpone 500 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Rahm aus der EU, Produktionsland Italien (Coop-Angabe)",
+    "evidence": [
+      "https://www.denner.ch/de/aktionen-und-sortiment/galbani-mascarpone~p1008273",
+      "https://www.coop.ch/en/food/dairy-products-eggs/cream/cream-specialities/galbani-mascarpone/p/3081488"
+    ],
+    "confidence": "medium",
+    "note": "Denner listet Galbani Mascarpone 500 g (Aktion 2025). Herkunft aus dem coop.ch-Snippet für denselben Artikel."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Cantadou",
+    "examples": [
+      "Cantadou Knoblauch & Kräuter der Provence 2x140 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich (M-Infoline, Pomona-Datenblatt)",
+    "evidence": [
+      "https://www.denner.ch/fr/actions/article/fromage-frais-cantadou/?output=iframe%252&cHash=6c747247ebb9b9182caddfb2870aa1b9",
+      "https://migipedia.migros.ch/fr/cantadou-fromage-frais-ail-et-herbes-de-provence?community=qanda"
+    ],
+    "confidence": "medium",
+    "note": "Bei Denner nur als Aktion belegt (Februar 2025). Ob Cantadou im festen Sortiment ist, ist unklar."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Tartare",
+    "examples": [
+      "Tartare L'Original Frischkäse Kräuter & Knoblauch 2x150 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich (Migros-Angabe zu Tartare Kräuter & Knoblauch)",
+    "evidence": [
+      "https://www.denner.ch//de/aktionen/article/tartare-loriginal-frischkaese-2/of/aktionen-der-folgewoche/gf/milch/kaese/eier/?output=iframe'&amp%3BcHash=bb965466ff92de9aa6754e0e022cdc75",
+      "https://www.migros.ch/en/product/212610200000"
+    ],
+    "confidence": "medium",
+    "note": "Bei Denner nur als Aktion belegt (Februar 2025). Herkunft aus der Migros-Produktseite für dieselbe Sorte."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Naturella Frischkäse",
+    "examples": [
+      "Naturella Frischkäse Kräuter 175 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "nicht angegeben (hergestellt in Deutschland, DE BY-77706 EG)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4019300150762"
+    ],
+    "confidence": "low",
+    "note": "Nur ein Open-Food-Facts-Eintrag (11/2026, Laden Denner): hergestellt in Deutschland, Milchland nicht genannt. Ein anderer Naturella-Eintrag (Laden Aldi) nennt Herkunft «Germany, Europe». Bei Denner nicht über denner.ch bestätigt."
+  }
+]

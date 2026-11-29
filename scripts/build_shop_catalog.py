@@ -95,6 +95,7 @@ CATEGORY_NOTES = {
     "cheese": "Käse, Butter und Joghurt übernehmen die Milch-Bewertung des Labels. Das gilt nur für Kuhmilch.",
     "cream_butter": "Butter und Rahm übernehmen die Milch-Bewertung des Labels.",
     "yogurt_quark": "Joghurt und Quark übernehmen die Milch-Bewertung des Labels.",
+    "cream_cheese": "Frischkäse übernimmt die Milch-Bewertung des Labels, bei Marken ohne Label die Herkunft der Milch, die der Hersteller angibt.",
     "charcuterie": "Wurst und Aufschnitt übernehmen die Fleisch-Bewertung der enthaltenen Tierart, bei Mischungen die schlechteste.",
     "egg_products": "Bewertet nach den Eiern, die der Hersteller angibt.",
     "mayonnaise": "Bewertet nach den Eiern, die der Hersteller angibt.",
