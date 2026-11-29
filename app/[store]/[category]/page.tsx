@@ -2,9 +2,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CategoryGlyph } from "../../../components/Animals";
 import BackLink from "../../../components/BackLink";
-import { Rail } from "../../../components/Rail";
+import { LabelLogo } from "../../../components/LabelLogo";
+import { Rail, Scale } from "../../../components/Rail";
 import {
   CATEGORIES,
+  CH_LAW_POINTS,
   GRADE_TEXT,
   GRADE_NAMES,
   STORES,
@@ -13,6 +15,7 @@ import {
   getStore,
   itemsFor,
   rank,
+  welfareScore,
   type AnimalKey,
   type Category,
   type Grade,
@@ -24,10 +27,18 @@ export function generateStaticParams() {
   return STORES.flatMap((s) => CATEGORIES.map((c) => ({ store: s.id, category: c.id })));
 }
 export function generateMetadata({ params }: { params: { store: string; category: string } }) {
-  return { title: `${getCategory(params.category)?.name} bei ${getStore(params.store)?.name} · Tierwohl im Laden` };
+  return {
+    title: `${getCategory(params.category)?.name} bei ${getStore(params.store)?.name} · Tierwohl im Laden`,
+    // Text version with every detail, for AI agents (written by scripts/build_agent_docs.mjs)
+    alternates: { types: { "text/markdown": `/${params.store}/${params.category}.md` } },
+  };
 }
 
 const sourceById = new Map(catalog.sources.map((s) => [s.id, s]));
+const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
+
+/** Same order key as rank(): equal keys are equally good. */
+const sortKey = (i: ShopItem) => (i.points != null ? i.points - (i.kind === "floor" ? 0.5 : 0) : 1000 + (10 - (i.aliScore ?? 0)));
 
 export default function RankingPage({ params }: { params: { store: string; category: string } }) {
   const store = getStore(params.store);
@@ -35,73 +46,99 @@ export default function RankingPage({ params }: { params: { store: string; categ
   if (!store || !cat) notFound();
 
   const items = rank(itemsFor(store.id, cat.id));
-  // One list for everything with STS points (Label-Kompass and older STS points), best first.
   const sts = items.filter((i) => i.kind !== "none" && i.points != null);
   const ali = items.filter((i) => i.kind !== "none" && i.points == null && i.aliScore != null);
   const unrated = items.filter((i) => i.kind === "none" || (i.points == null && i.aliScore == null));
   const note = catalog.categoryNotes[cat.id];
   const usedSources = [...new Set(items.map((i) => i.sourceId).filter(Boolean))] as string[];
 
+  // Best choice: everything tied with the first entry of the main list (max. 3)
+  const main = sts.length ? sts : ali;
+  const best = main.filter((i) => sortKey(i) === sortKey(main[0])).slice(0, 3);
+  const rest = main.slice(best.length);
+  const law = CH_LAW_POINTS[cat.id];
+
   return (
-    <main className="mx-auto w-full max-w-md px-6 pb-16 pt-4">
+    <main className="mx-auto w-full max-w-md px-5 pb-16 pt-4">
       <BackLink href={`/${store.id}`}>{store.name}</BackLink>
 
-      <header className="mt-3 flex items-end justify-between gap-4">
-        <div>
-          <h1 className="text-[34px] font-semibold leading-none tracking-[-0.02em]">{cat.name}</h1>
-          <p className="mt-2 text-[15px] text-muted">
-            {items.length === 1 ? "1 Label" : `${items.length} Labels und Marken`} bei {store.name}
-          </p>
-        </div>
-        <CategoryGlyph animal={cat.animal} product={cat.product} size={64} />
+      <header className="mt-2 flex items-center justify-between gap-4">
+        <h1 className="text-[32px] font-semibold leading-none tracking-[-0.02em]">{cat.name}</h1>
+        <CategoryGlyph animal={cat.animal} product={cat.product} size={60} />
       </header>
 
-      {note && <p className="mt-5 border-l-2 border-ink/30 pl-3 text-[15px] leading-snug text-muted">{note}</p>}
-
       {items.length === 0 && (
-        <p className="mt-10 text-[16px] text-muted">
-          Für diese Produktgruppe haben wir bei {store.name} noch keine Labels erfasst.
-        </p>
+        <p className="mt-10 text-[16px] text-muted">Für diese Produktgruppe haben wir bei {store.name} noch keine Labels erfasst.</p>
       )}
 
-      {sts.length > 0 && (
-        <section className="mt-6">
-          <Legend />
-          <ul className="divide-y divide-line">
-            {sts.map((it) => (
-              <Row key={it.id} item={it} cat={cat} />
+      {best.length > 0 && (
+        <section className="mt-5">
+          <h2 className="mb-2 text-[15px] font-medium text-muted">{best.length > 1 ? "Beste Wahl, gleich gut" : "Beste Wahl"}</h2>
+          <ul className="space-y-2.5">
+            {best.map((it) => (
+              <Tile key={it.id} item={it} cat={cat} big />
             ))}
           </ul>
         </section>
       )}
 
-      {ali.length > 0 && (
-        <section className="mt-10">
-          <h2 className="text-[20px] font-semibold tracking-[-0.01em]">Zuchtfisch nach Zertifikat</h2>
-          <p className="mt-1 text-[14px] leading-snug text-muted">
-            Bewertet wird, wie viel Tierwohl die Richtlinien eines Zertifikats verlangen (Aquatic Life Institute, 0 bis 10
-            Punkte). Mehr Punkte, weiter links.
-          </p>
-          <ul className="mt-1 divide-y divide-line">
+      {rest.length > 0 && (
+        <section className="mt-7">
+          <h2 className="mb-2 text-[15px] font-medium text-muted">{sts.length ? "Weitere, nach Tierwohl" : "Weitere Zertifikate"}</h2>
+          <ul className="space-y-2.5">
+            {rest.map((it) => (
+              <Tile key={it.id} item={it} cat={cat} />
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {sts.length > 0 && ali.length > 0 && (
+        <section className="mt-7">
+          <h2 className="mb-2 text-[15px] font-medium text-muted">Zuchtfisch nach Zertifikat</h2>
+          <ul className="space-y-2.5">
             {ali.map((it) => (
-              <Row key={it.id} item={it} cat={cat} />
+              <Tile key={it.id} item={it} cat={cat} />
             ))}
           </ul>
         </section>
       )}
 
       {unrated.length > 0 && (
-        <section className="mt-10">
-          <h2 className="text-[20px] font-semibold tracking-[-0.01em] text-muted">Ohne Tierwohl-Bewertung</h2>
-          <ul className="mt-1 divide-y divide-line">
+        <section className="mt-7">
+          <h2 className="mb-2 text-[15px] font-medium text-muted">Ohne Tierwohl-Bewertung</h2>
+          <ul className="space-y-2.5">
             {unrated.map((it) => (
-              <Row key={it.id} item={it} cat={cat} />
+              <Tile key={it.id} item={it} cat={cat} />
             ))}
           </ul>
         </section>
       )}
 
-      <footer className="mt-12 space-y-2 text-[13px] leading-relaxed text-muted">
+      {(sts.length > 0 || ali.length > 0) && (
+        <section className="mt-10 rounded-2xl border border-line p-4">
+          <h2 className="text-[15px] font-medium">So liest du den Tierwohl-Wert</h2>
+          {sts.length > 0 && (
+            <>
+              <p className="mt-1 text-[14px] leading-snug text-muted">
+                Tierwohl-Wert von 0 bis 100, mehr ist besser. 100 ist die Bestwertung des Schweizer Tierschutz STS. Ein «≥» heisst:
+                das Label selbst ist nicht bewertet, das Produkt erreicht mindestens diesen Wert.
+              </p>
+              <div className="mt-3">
+                <Scale animal={cat.animal} law={law} />
+              </div>
+            </>
+          )}
+          {ali.length > 0 && (
+            <p className="mt-2 text-[14px] leading-snug text-muted">
+              Zuchtfisch: Punkte von 0 bis 10 für die Tierwohl-Vorgaben des Zertifikats (Aquatic Life Institute). Mehr ist besser.
+            </p>
+          )}
+        </section>
+      )}
+
+      <footer className="mt-6 space-y-2 text-[13px] leading-relaxed text-muted">
+        {note && <p>{note}</p>}
         <p>
           Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Sortiment Stand{" "}
           {new Date(catalog.generated).toLocaleDateString("de-CH")}, kann je nach Filiale abweichen.
@@ -114,29 +151,26 @@ export default function RankingPage({ params }: { params: { store: string; categ
               return s ? (
                 <span key={id}>
                   {i > 0 && ", "}
-                  <a href={s.url} target="_blank" rel="noreferrer" className="underline decoration-line underline-offset-2 hover:decoration-ink">
+                  <a href={s.url} target="_blank" rel="noreferrer" className={A}>
                     {s.name}
                   </a>
                 </span>
               ) : null;
             })}
             .{" "}
-            <Link href="/quellen" className="underline decoration-line underline-offset-2 hover:decoration-ink">
+            <Link href="/quellen" className={A}>
               Wie das Ranking entsteht
             </Link>
           </p>
         )}
+        <p>
+          <a href={`/${store.id}/${cat.id}.md`} className={A}>
+            Diese Liste als Text
+          </a>{" "}
+          mit allen Details, zum Beispiel für KI-Assistenten.
+        </p>
       </footer>
     </main>
-  );
-}
-
-function Legend() {
-  return (
-    <div className="flex justify-between border-b border-line pb-2 text-[12px] text-muted">
-      <span>STS-Bestwertung, 0 Punkte</span>
-      <span>Gesetz oder weniger</span>
-    </div>
   );
 }
 
@@ -147,8 +181,7 @@ function kindLine(it: ShopItem): string | null {
     case "derived":
       return it.ratedAs ? `abgeleitet von ${it.ratedAs}` : "abgeleitet";
     case "floor":
-      // "mind." already precedes the grade; without a grade say it here
-      return it.ratedAs ? (it.grade ? it.ratedAs : `mindestens ${it.ratedAs}`) : null;
+      return it.ratedAs ? `mindestens ${it.ratedAs}` : null;
     default:
       return it.ratedAs && it.ratedAs !== it.label ? it.ratedAs : null;
   }
@@ -162,51 +195,77 @@ function railAnimal(it: ShopItem, cat: Category): AnimalKey {
   return (cat.id === "charcuterie" && species && SPECIES_ANIMAL[species]) || cat.animal;
 }
 
-function Row({ item: it, cat }: { item: ShopItem; cat: Category }) {
+/** Short verdict under the label name: the Label-Kompass grade, else what kind of value it is. */
+function verdict(it: ShopItem): { text: string; color?: string } | null {
+  if (it.grade) return { text: `${it.kind === "floor" ? "mindestens " : ""}${GRADE_NAMES[it.grade]}`, color: GRADE_TEXT[it.grade] };
+  if (it.points != null) return { text: it.kind === "floor" ? "Mindestwert, ältere STS-Punkte" : "ältere STS-Punkte" };
+  if (it.aliScore != null) return { text: `Zertifikat ${it.ratedAs ?? ""}`.trim() };
+  return null;
+}
+
+function ScoreBox({ it, big }: { it: ShopItem; big?: boolean }) {
+  const size = big ? "h-[68px] w-[68px]" : "h-14 w-14";
+  const floor = it.kind === "floor";
+  if (it.kind === "none" || (it.points == null && it.aliScore == null)) {
+    return (
+      <span className={`${size} flex shrink-0 items-center justify-center rounded-xl border-2 border-dashed border-ink/20 text-[20px] text-ink/35`}>
+        ?
+      </span>
+    );
+  }
+  // dark grade shades so white text keeps WCAG AA contrast
+  const graded = it.grade ? GRADE_TEXT[it.grade] : null;
+  const value = it.points != null ? `${welfareScore(it.points)}` : `${it.aliScore}`;
+  return (
+    <span
+      className={`${size} flex shrink-0 flex-col items-center justify-center rounded-xl leading-none ${
+        graded ? "text-white" : "border-2 border-ink/25 text-ink"
+      } ${floor && graded ? "outline-dashed outline-2 outline-offset-2" : ""}`}
+      style={graded ? { background: graded, outlineColor: graded } : undefined}
+    >
+      <span className={`${big ? "text-[25px]" : "text-[21px]"} font-semibold tabular-nums tracking-[-0.02em]`}>
+        {floor ? "≥" : ""}
+        {value}
+      </span>
+      <span className="mt-0.5 text-[11px]">{it.points != null ? "von 100" : "von 10"}</span>
+    </span>
+  );
+}
+
+function Tile({ item: it, cat, big }: { item: ShopItem; cat: Category; big?: boolean }) {
   const src = it.sourceId ? sourceById.get(it.sourceId) : undefined;
   const hasRail = it.kind !== "none" && (it.points != null || it.aliScore != null);
-  const frac = it.points != null ? it.points / catalog.pointsMax : it.aliScore != null ? (10 - it.aliScore) / 10 : 0;
-  const value = it.points != null ? `${it.points}` : it.aliScore != null ? `${it.aliScore}` : null;
+  const frac = it.points != null ? welfareScore(it.points) / 100 : it.aliScore != null ? it.aliScore / 10 : 0;
+  const v = verdict(it);
   const meta = [it.origin, kindLine(it)].filter(Boolean).join(", ");
 
   return (
     <li id={it.id} className="scroll-mt-6">
-      <details className="group">
-        <summary className="cursor-pointer py-3.5">
-          <div className="flex items-baseline justify-between gap-3">
-            <span className="text-[18px] font-medium leading-snug">{it.label}</span>
-            <span className="flex shrink-0 items-baseline gap-2 text-[15px] tabular-nums text-muted">
-              {value && (
-                <span>
-                  {it.kind === "floor" ? "≤ " : ""}
-                  {value}
-                  <span className="text-[12px]"> {it.points != null ? "Pkt." : "/10"}</span>
-                </span>
-              )}
-              <svg width="12" height="12" viewBox="0 0 12 12" className="self-center text-ink/40 transition-transform group-open:rotate-180" aria-label="Details">
-                <path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </span>
-          </div>
-          {it.examples && <p className="mt-0.5 text-[14px] leading-snug">{it.examples}</p>}
-          <p className="mt-0.5 text-[13px] leading-snug text-muted">
-            {it.grade && (
-              <span className="font-medium" style={{ color: GRADE_TEXT[it.grade] }}>
-                {it.kind === "floor" ? "mind. " : ""}
-                {GRADE_NAMES[it.grade]}
-                {meta ? ", " : ""}
+      <details className={`group rounded-2xl border bg-white shadow-[0_1px_0_#cdd4c6] ${big ? "border-ink/30" : "border-line"}`}>
+        <summary className="flex cursor-pointer items-center gap-3 p-3">
+          <ScoreBox it={it} big={big} />
+          <span className="min-w-0 flex-1">
+            <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{it.label}</span>
+            {v && (
+              <span className={`mt-0.5 block text-[13.5px] font-medium ${v.color ? "" : "text-muted"}`} style={{ color: v.color }}>
+                {v.text}
               </span>
             )}
-            {meta}
-          </p>
-          {hasRail && (
-            <div className="mt-2">
-              <Rail animal={railAnimal(it, cat)} frac={frac} floor={it.kind === "floor"} kind={it.points != null ? "sts" : "ali"} />
-            </div>
-          )}
+            {hasRail && (
+              <span className="mt-1 block">
+                <Rail animal={railAnimal(it, cat)} frac={frac} floor={it.kind === "floor"} kind={it.points != null ? "sts" : "ali"} size={24} />
+              </span>
+            )}
+          </span>
+          <LabelLogo item={it} size={big ? 44 : 38} />
+          <svg width="14" height="14" viewBox="0 0 12 12" className="shrink-0 self-start text-ink/40 transition-transform group-open:rotate-180" aria-label="Details">
+            <path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
         </summary>
 
-        <div className="mb-5 space-y-2.5 border-l-2 border-ink/20 pl-3 text-[15px] leading-snug">
+        <div className="space-y-2 border-t border-line px-4 pb-4 pt-3 text-[14.5px] leading-snug">
+          {it.examples && <p>{it.examples}</p>}
+          {meta && <p className="text-muted">{meta}</p>}
           <Explanation it={it} srcName={src?.name} srcUrl={it.sourceUrl ?? src?.url} />
           {it.basis && (
             <p className="text-muted">
@@ -214,7 +273,7 @@ function Row({ item: it, cat }: { item: ShopItem; cat: Category }) {
               {it.basisUrl && (
                 <>
                   {" "}
-                  <a href={it.basisUrl} target="_blank" rel="noreferrer" className="underline decoration-line underline-offset-2 hover:decoration-ink">
+                  <a href={it.basisUrl} target="_blank" rel="noreferrer" className={A}>
                     Beleg
                   </a>
                 </>
@@ -224,9 +283,7 @@ function Row({ item: it, cat }: { item: ShopItem; cat: Category }) {
           {it.note && <p className="text-muted">{it.note}</p>}
           {it.confidence !== "high" && (
             <p className="text-[13px] text-muted">
-              {it.confidence === "low"
-                ? "Unsicher: Label oder Herkunft auf der Packung nicht eindeutig belegt."
-                : "Teilweise belegt: bitte Packung prüfen."}
+              {it.confidence === "low" ? "Unsicher: Label oder Herkunft auf der Packung nicht eindeutig belegt." : "Teilweise belegt: bitte Packung prüfen."}
             </p>
           )}
           {it.evidence.length > 0 && (
@@ -236,7 +293,7 @@ function Row({ item: it, cat }: { item: ShopItem; cat: Category }) {
                 <span key={h}>
                   {i > 0 && ", "}
                   {urls.length === 1 ? (
-                    <a href={urls[0]} target="_blank" rel="noreferrer" className="underline decoration-line underline-offset-2 hover:decoration-ink">
+                    <a href={urls[0]} target="_blank" rel="noreferrer" className={A}>
                       {h}
                     </a>
                   ) : (
@@ -245,7 +302,7 @@ function Row({ item: it, cat }: { item: ShopItem; cat: Category }) {
                       {urls.map((u, j) => (
                         <span key={u}>
                           {j > 0 && ", "}
-                          <a href={u} target="_blank" rel="noreferrer" className="underline decoration-line underline-offset-2 hover:decoration-ink">
+                          <a href={u} target="_blank" rel="noreferrer" className={A}>
                             {j + 1}
                           </a>
                         </span>
@@ -269,7 +326,7 @@ function Explanation({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; 
   }
   const link = srcName ? (
     srcUrl ? (
-      <a href={srcUrl} target="_blank" rel="noreferrer" className="underline decoration-line underline-offset-2 hover:decoration-ink">
+      <a href={srcUrl} target="_blank" rel="noreferrer" className={A}>
         {srcName}
       </a>
     ) : (
@@ -279,8 +336,9 @@ function Explanation({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; 
   if (!it.grade && it.points != null) {
     return (
       <p>
-        {it.kind === "floor" ? "Höchstens " : ""}
-        {it.points} Punkte bis zur STS-Bestwertung{it.ratedAs && <> ({it.ratedAs})</>}
+        {it.kind === "floor" ? "Mindestens " : ""}Tierwohl-Wert {welfareScore(it.points)} von 100{it.ratedAs && <> ({it.ratedAs})</>}. Grundlage:{" "}
+        {it.kind === "floor" ? "höchstens " : ""}
+        {it.points} fehlende Punkte bis zur STS-Bestwertung
         {link && <> laut {link}</>}.
       </p>
     );
@@ -299,7 +357,13 @@ function Explanation({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; 
       <span className="font-medium" style={{ color: GRADE_TEXT[it.grade as Grade] }}>
         {g}
       </span>
-      {it.points != null && <>, {it.points} Punkte bis zur Bestwertung</>}
+      {it.points != null && (
+        <>
+          , Tierwohl-Wert {it.kind === "floor" ? "mindestens " : ""}
+          {welfareScore(it.points)} von 100 ({it.kind === "floor" ? "höchstens " : ""}
+          {it.points} fehlende STS-Punkte)
+        </>
+      )}
       {it.ratedAs && <> ({it.ratedAs})</>}
       {link && <> laut {link}</>}.
     </p>

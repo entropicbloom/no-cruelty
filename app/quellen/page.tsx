@@ -52,8 +52,9 @@ export default function Quellen() {
             <dt className="font-medium">Abgeleitet</dt>
             <dd className="text-muted">
               Für Käse, Butter, Rahm und Joghurt übernehmen wir die Milch-Bewertung desselben Labels, nur bei Kuhmilch. Für
-              Wurst die Fleisch-Bewertung der enthaltenen Tierart, bei Mischungen die schlechteste. Für Eierteigwaren die
-              Bewertung der Eier, wenn der Hersteller sie angibt.
+              Wurst die Fleisch-Bewertung der enthaltenen Tierart, bei Mischungen die schlechteste. Für Teigwaren und Mayonnaise die
+              Bewertung der Eier, wenn der Hersteller sie angibt. Bei Truthahn und Lamm die Bewertung des Standards, den das
+              Fleisch erfüllt, zum Beispiel das Schweizer Gesetz.
             </dd>
           </div>
           <div>
@@ -95,15 +96,16 @@ export default function Quellen() {
       </section>
 
       <section className="mt-9 space-y-3">
-        <h2 className="text-[20px] font-semibold tracking-[-0.01em]">Die Linie mit dem Tier</h2>
+        <h2 className="text-[20px] font-semibold tracking-[-0.01em]">Tierwohl-Wert und Linie mit dem Tier</h2>
         <div className="py-1" aria-hidden>
           <AnimalGlyph animal="pig" size={34} />
         </div>
         <p>
-          Links steht die STS-Bestwertung (0 Punkte), rechts das gesetzliche Minimum oder weniger. Das Tier steht dort, wo
-          das Label liegt, die Liste ist nach Punkten sortiert. Die Farbbänder zeigen grob, wo die vier Stufen des
-          Label-Kompass liegen. Die genauen Grenzen veröffentlicht der STS nicht. Eine Stufe zeigen wir deshalb nur, wenn der
-          Label-Kompass sie selbst vergibt.
+          Die App rechnet die STS-Punkte in einen Tierwohl-Wert von 0 bis 100 um, damit mehr besser ist: 100 minus den Anteil der
+          fehlenden Punkte an 54, dem schlechtesten Wert im Label-Kompass. Aus 13 fehlenden Punkten wird 76, aus 54 wird 0. Die
+          Reihenfolge ändert sich dadurch nicht. Auf der Linie steht links 0, rechts 100, das Tier steht beim Wert des
+          Labels. Die Farbbänder zeigen grob, wo die vier Stufen des Label-Kompass liegen. Die genauen Grenzen veröffentlicht
+          der STS nicht. Eine Stufe zeigen wir deshalb nur, wenn der Label-Kompass sie selbst vergibt.
         </p>
       </section>
 
@@ -131,6 +133,35 @@ export default function Quellen() {
           {new Date(catalog.generated).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" })} aus
           Online-Shops, Produktseiten und Berichten der Händler erhoben. Jeder Eintrag verlinkt seine Belege. Das Angebot
           wechselt und unterscheidet sich zwischen Filialen. Unsichere Einträge sind beim Aufklappen markiert.
+        </p>
+      </section>
+
+      <section className="mt-9 space-y-3">
+        <h2 className="text-[20px] font-semibold tracking-[-0.01em]">Als Text für Programme</h2>
+        <p>
+          Alle Ranglisten gibt es auch als Text mit allen Details und Belegen, damit KI-Assistenten und andere Programme
+          Fragen dazu beantworten können, etwa warum ein Label vor einem anderen steht. Einstieg ist{" "}
+          <a className={A} href="/llms.txt">
+            llms.txt
+          </a>
+          . Dort sind auch der vollständige Katalog als JSON und die Rohrecherche verlinkt.
+        </p>
+      </section>
+
+      <section className="mt-9 space-y-3">
+        <h2 className="text-[20px] font-semibold tracking-[-0.01em]">Logos</h2>
+        <p className="text-[14px] text-muted">
+          Die Logos gehören den jeweiligen Labelorganisationen und Detailhändlern. Wir zeigen sie nur, damit du das Label im
+          Laden wiedererkennst. Ein Logo heisst nicht, dass jedes Produkt der Marke das Label trägt, massgeblich ist die
+          Packung. Label-Logos wie im{" "}
+          <a className={A} href="https://sts-label-kompass.ch/label-produkt-suchen/" target="_blank" rel="noreferrer">
+            STS-Label-Kompass
+          </a>
+          ; Logos von MSC, GLOBALG.A.P., EU-Bio und der Läden von{" "}
+          <a className={A} href="https://commons.wikimedia.org/" target="_blank" rel="noreferrer">
+            Wikimedia Commons
+          </a>{" "}
+          (gemeinfrei).
         </p>
       </section>
 

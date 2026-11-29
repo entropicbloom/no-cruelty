@@ -154,12 +154,17 @@ LABELS = {
     "al4996ce39": ["Charcuterie ohne Marke, Import", "Schwarzwälder Schinken, Mostbröckli"],
     "li9ae8ccca": ["Floralp / Züger Butter", "Suisse Garantie"],
     "co636575fa": ["Pro Montagna Wurst und Trockenfleisch", "Salsiz, Saucisson, Mostbröckli, Charcuterie"],
+    # mayonnaise now has its own category (see MAYO below)
+    "miaa95ae9b": ["Migros Bio Teigwaren", "Bio-Eier aus Import"],
 }
 
 # Not sold by the store (audit: Migros sells only free-range Swiss eggs since 2020, IP-Suisse milk minimum since 2022,
 # no fresh Migros Bio pork from the EU), Aldi Fairmilk (brand page lists no products), duplicate Pro Montagna entry.
 # Not added: Migros Bio Knospe cheese. The audit gave no product page as evidence (2026-11-29).
-REMOVE = {"mie5d2df89", "mic45fbe70", "mia6c8dae2", "alc12b81a0", "codba6ec0e"}
+REMOVE = {"mie5d2df89", "mic45fbe70", "mia6c8dae2", "alc12b81a0", "codba6ec0e",
+          # 2026-11-29: egg products split into Teigwaren and Mayonnaise. Thomy (Migros) is now in the
+          # mayonnaise research; egg white and bakery goods are neither and carry no rating.
+          "mi9c346474", "mi59c06b52", "mi7e0de697"}
 
 # Evidence merged from removed duplicates: target id -> source id
 MERGE_EVIDENCE = {"co636575fa": "codba6ec0e"}
@@ -194,3 +199,53 @@ ADD = [
      "noteDe": "Trägt Suisse Garantie. Übernommen von der Milch.", "confidence": "medium",
      "evidence": ["https://sortiment.lidl.ch/de/catalog/product/view/id/13681/"], "_label": ["Die Butter", "Suisse Garantie"]},
 ]
+
+
+# ---------------------------------------------------------------------------
+# Mayonnaise (research/store-mayonnaise.json, 2026-11-29). Rated by the eggs the
+# manufacturer states, like egg pasta.
+# ---------------------------------------------------------------------------
+import json as _json
+import re
+from pathlib import Path as _Path
+
+_MAYO = _json.loads((_Path(__file__).resolve().parent.parent / "research" / "store-mayonnaise.json").read_text())
+_MX = "coop-tierwohlmatrix-2023"
+_HOUSING = {"Freiland": "Freilandeier", "Boden": "Eier aus Bodenhaltung"}
+
+
+def _mayo_entry(r):
+    std, housing = r["eggStandard"], (r.get("eggHousing") or "").split(" ")[0]
+    e = {"store": r["store"], "category": "mayonnaise", "fishType": None, "brandLabel": r["brandLabel"],
+         "origin": None, "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
+         "evidence": r["evidence"]}
+    if std == "Knospe":
+        e.update(ratingKind="derived", derivedFrom=kompass("eggs", "Knospe (Bio-Suisse)"),
+                 noteDe="Bio-Eier nach Knospe-Richtlinien laut Produktangaben. Übernommen von den Eiern.")
+    elif std == "EU-Bio":
+        e.update(ratingKind="derived", matrix={"category": "eggs", "label": "EU-Bio"},
+                 noteDe=f"Bio ohne Knospe: EU-Bio-Logo oder Bio-Eier aus dem Ausland laut Produktangaben. Übernommen von den Eiern. {EU_BIO}")
+    elif std == "EU Boden":
+        e.update(ratingKind="derived", matrix={"category": "eggs", "label": "EU Bodenhaltung"}, origin="NL/BE/DE",
+                 noteDe="Eier aus Bodenhaltung aus den Niederlanden, Belgien und Deutschland laut Produktangaben. Gezeigt sind die STS-Punkte für EU-Bodenhaltung von 2023.")
+    elif std == "EU Freiland":
+        # Betty Bossi: curry sauce free-range, cocktail sauce barn eggs; the line takes the worse
+        e.update(ratingKind="derived", matrix={"category": "eggs", "label": "EU Bodenhaltung"}, origin="Europa",
+                 noteDe="Je nach Sauce Freiland- oder Bodenhaltungseier aus Europa. Gezeigt ist die schlechtere Haltung, EU-Bodenhaltung (STS-Punkte von 2023).")
+    elif std == "CH Freiland":
+        e.update(ratingKind="floor", kompassLabel="CH-Gesetzgebung", derivedFrom=kompass("eggs", "CH-Gesetzgebung"), origin="CH",
+                 noteDe="Schweizer Freilandeier laut Produktangaben, ohne bewertetes Label. Gezeigt ist das Schweizer Gesetz als Mindestwert.")
+    else:
+        # housing only when stated for the whole line (no per-variant qualifier) and not from a weak source
+        h = r.get("eggHousing") or ""
+        what = _HOUSING.get(housing) if not re.search(r"[(;]", h) and r["confidence"] != "low" else None
+        e.update(ratingKind="none",
+                 noteDe=(f"{what} laut Produktangaben, Herkunft nicht angegeben, daher keine Bewertung." if what
+                         else "Haltung oder Herkunft der Eier nicht für die ganze Linie angegeben, daher keine Bewertung."))
+    name = r["brandLabel"].split(" (")[0]
+    ex = ", ".join(x.split(" (")[0] for x in (r.get("examples") or [])[:3])
+    e["_label"] = [name, ex or None]
+    return e
+
+
+ADD += [_mayo_entry(r) for r in _MAYO]
