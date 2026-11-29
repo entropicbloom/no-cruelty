@@ -25,6 +25,21 @@ BIO_RAUS = (
 )
 EU_BIO = "EU-Bio ist im aktuellen Label-Kompass nicht bewertet. Gezeigt sind die STS-Punkte für EU-Bio von 2023."
 
+BIO_FISH = (
+    "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) "
+    "erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht."
+)
+LIDL_C = (
+    "Lidl gibt an, dass alles frische Geflügel, auch aus Import, seit 2023 mindestens das STS-Tierwohlrating C erreicht. "
+    "Gezeigt ist deshalb das Schweizer Gesetz als Mindestwert. Das ist eine Angabe von Lidl, vom STS nicht geprüft."
+)
+LIDL_C_BASIS = {"text": "Lidl Schweiz, Medienmitteilung vom 16.03.2023: Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
+                "url": "https://www.presseportal.ch/de/pm/100016795/100904467"}
+WILD = "Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt."
+STS_IMPORT = "Laut STS (Blick, 2019) stammen rund zwei Drittel des importierten {what} aus Haltungen, die in der Schweiz verboten wären."
+DUCK = ("In der Schweiz sind Stopfen und Lebendrupf verboten, und Enten und Gänse brauchen eine Schwimmgelegenheit. "
+        "Die EU hat keine eigenen Haltungsvorschriften für Enten und Gänse.")
+
 # id -> fields to set
 SET = {
     # --- Swiss organic without Knospe: floor at RAUS (matrix 2023) instead of CH law ---
@@ -87,9 +102,10 @@ SET = {
                    "noteDe": "Suisse Garantie ist für Poulet im Label-Kompass nicht bewertet. Gezeigt sind die STS-Punkte von 2023."},
     "lid7ab07b6": {"ratingKind": "direct", "matrix": {"category": "chicken", "label": "Suisse Garantie"}, "kompassLabel": None, "derivedFrom": None,
                    "noteDe": "Trägt laut lidl.ch Suisse Garantie, für Poulet im Label-Kompass nicht bewertet. Gezeigt sind die STS-Punkte von 2023. Lidl garantiert für Frischgeflügel mindestens STS-Tierwohlrating C."},
-    "li14226590": {"ratingKind": "floor", "origin": "DE, AT",
-                   "noteDe": "Ohne Tierwohl-Label, Mindeststandard EU-Gesetz. Lidl garantiert für Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C."},
-    "lif319f1f6": {"noteDe": "Für Truten aus Import gibt es keine Bewertung. Lidl garantiert für Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C."},
+    "li14226590": {"ratingKind": "floor", "origin": "DE, AT", "kompassLabel": "CH-Gesetzgebung", "matrix": None, "derivedFrom": None,
+                   "mappingBasis": LIDL_C_BASIS, "noteDe": f"Ohne Tierwohl-Label. {LIDL_C}"},
+    "lif319f1f6": {"ratingKind": "floor", "matrix": {"category": "turkey", "label": "Schweizer Tierschutzverordnung"}, "kompassLabel": None, "derivedFrom": None,
+                   "mappingBasis": LIDL_C_BASIS, "noteDe": f"Ohne Tierwohl-Label. {LIDL_C}"},
 
     # --- Coop Naturafarm beef without Natura-Beef mark: programme not proven, floor at CH law ---
     "cod5044302": {"ratingKind": "floor", "kompassLabel": "CH-Gesetzgebung", "matrix": None, "derivedFrom": None,
@@ -128,9 +144,29 @@ SET = {
     "li1e2e6a6f": {"confidence": "high", "noteDe": "Früher Terra Natura. Der STS führt Cura Porc im Label-Kompass."},
     "lif0777616": {"noteDe": "Früher Terra Natura. Übernommen von Cura Porc Schwein."},
 
-    # --- Fish notes ---
-    **{i: {"noteDe": "Bio Suisse und EU-Bio sind im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet (Naturland schon). Für Wildfang gibt es keine Tierwohl-Bewertung."}
-       for i in ["miaa8acc6a", "mi749f88d7", "miab945758", "co9b19760b", "cof075b51b", "co88ca57b5", "al8c970d48", "li7a8c380c", "lib03b60de", "de65e1d7e8"]},
+    # --- Organic farmed fish (research/missing-ratings-2026-11-29.json): no score anywhere, notes only ---
+    **{i: {"noteDe": BIO_FISH} for i in ["mi749f88d7", "al8c970d48", "li7a8c380c", "lib03b60de", "de65e1d7e8"]},
+    **{i: {"noteDe": f"{BIO_FISH} Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio und bei Lachs und Forellen eine Betäubung mit Kopfschlag oder Strom."}
+       for i in ["miaa8acc6a", "miab945758"]},
+    "co9b19760b": {"noteDe": f"{BIO_FISH} Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³ und eine Betäubung mit Strom, Schlag oder Nelkenöl."},
+    "co88ca57b5": {"noteDe": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Für Knospe-Forellen gelten höchstens 20 kg Fisch pro m³ (im Durchfluss bis 30 kg), das Schweizer Gesetz erlaubt 80 kg."},
+    # Knospe shrimp must be Naturland-certified (Bio Suisse Richtlinien 2026, Teil V 4.4.2); Coop: Naturaplan shrimp farms are Bio Suisse certified
+    "cof075b51b": {"ratingKind": "floor", "kompassLabel": None, "matrix": None, "aliScore": 7.15, "origin": "Vietnam", "confidence": "medium",
+                   "derivedFrom": {"category": "fish_seafood", "label": "Naturland", "source": "ali-benchmark-2026", "url": "https://www.ali.fish/resource-library/benchmark-2026"},
+                   "mappingBasis": {"text": "Laut Coop sind die Naturaplan-Crevettenzuchten in Vietnam nach Bio Suisse zertifiziert. Bio Suisse verlangt für Crevetten eine Naturland-Zertifizierung.",
+                                    "url": "https://www.taten-statt-worte.ch/de/nachhaltigkeitsthemen/tierwohl/nachhaltiger-fisch/zucht.html"},
+                   "noteDe": "Gezeigt ist der Naturland-Wert des Aquatic Life Institute als Mindestwert. Bio Suisse selbst ist dort nicht bewertet, ihre Zusatzregeln für Crevetten betreffen das Tierwohl kaum."},
+    "liac3552d0": {"noteDe": "Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung. In Norwegen verlangt das Gesetz eine Betäubung vor oder beim Töten und höchstens 25 kg Lachs pro m³. Packung auf ASC oder GGN prüfen."},
+
+    # --- Lidl: fresh poultry incl. imports at least STS-Tierwohlrating C (Lidl's claim) -> floor at Swiss law ---
+    "licb7963a8": {"ratingKind": "floor", "kompassLabel": "CH-Gesetzgebung", "matrix": None, "derivedFrom": None, "noteDe": LIDL_C, "mappingBasis": LIDL_C_BASIS},
+    "li1051bfac": {"ratingKind": "floor", "kompassLabel": "CH-Gesetzgebung", "matrix": None, "derivedFrom": None, "mappingBasis": LIDL_C_BASIS,
+                   "noteDe": f"Herkunft Schweiz oder EU, Lidl-Bio trägt keine Knospe. {LIDL_C}"},
+
+    # --- origin found (research/missing-ratings-2026-11-29.json) ---
+    "co0d5c8972": {"ratingKind": "direct", "matrix": {"category": "eggs", "label": "EU-Bio"}, "kompassLabel": None, "derivedFrom": None, "origin": "Frankreich",
+                   "confidence": "medium",
+                   "noteDe": f"Bio 365 trägt keine Knospe. Laut Presseberichten (2024) stammen die Eier aus Frankreich, der Eiercode zeigt das Land (zum Beispiel 0-FR). {EU_BIO}"},
 
     # --- second review (2026-11-29) ---
     "liaa8874b9": {"ratingKind": "floor", "matrix": {"category": "beef", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
@@ -141,13 +177,16 @@ SET = {
                    "noteDe": "Poulet und Truten mit Suisse Garantie. Für Suisse-Garantie-Poulet gibt es 32 STS-Punkte (2023), für Truten nur das Schweizer Gesetz (42). Gezeigt ist der schlechtere Wert."},
     "de1b68fd8b": {"ratingKind": "derived", "matrix": {"category": "turkey", "label": "Schweizer Tierschutzverordnung"}, "kompassLabel": None, "derivedFrom": None,
                    "noteDe": "Poulet und Truten mit Suisse Garantie. Für Suisse-Garantie-Poulet gibt es 32 STS-Punkte (2023), für Truten nur das Schweizer Gesetz (42). Gezeigt ist der schlechtere Wert."},
-    "mia63ffddb": {"noteDe": "Herkunftsland nicht angegeben. Aus der EU wären es 38 STS-Punkte (EU-Freilandhaltung, 2023)."},
+    "mia63ffddb": {"ratingKind": "direct", "matrix": {"category": "eggs", "label": "EU Freilandhaltung"}, "kompassLabel": None, "derivedFrom": None,
+                   "origin": "Deutschland, Niederlande", "confidence": "medium",
+                   "noteDe": "Flüssiges Eiweiss aus Freilandeiern aus Deutschland und den Niederlanden laut Migros (2022). Freilandhaltung nach EU-Recht, gezeigt sind die STS-Punkte von 2023."},
     "al53a26c42": {"noteDe": "Herkunftsland nicht angegeben. Aus der EU wären es 38 STS-Punkte (EU-Freilandhaltung, 2023)."},
     "co4ab8ac50": {"noteDe": "Ohne Tierwohl-Label gilt das Schweizer Gesetz, übernommen von der Milch. swissmilk green ist im Label-Kompass nicht bewertet (STS 2023: 28 Punkte), auf diesen Packungen aber nicht belegt."},
 }
 
 # Display-label fixes that belong to the overrides
 LABELS = {
+    "mia63ffddb": ["Migros High Protein Eiweiss, Import", None],
     "mi24096f95": ["Migros Bio Rind", "Knospe, Schweiz"],
     "mi505ce9c7": ["Valflora Kaffeerahm", None],
     "coab730f9c": ["Pro Montagna Bergkäse / Alpkäse", "ohne Bio"],
@@ -249,3 +288,42 @@ def _mayo_entry(r):
 
 
 ADD += [_mayo_entry(r) for r in _MAYO]
+
+
+# ---------------------------------------------------------------------------
+# Notes appended to the existing note, with their sources added to the evidence
+# (research/missing-ratings-2026-11-29.json, each claim checked by a second agent).
+# ---------------------------------------------------------------------------
+_ASS = "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf"
+_FAIRFISH = "https://fair-fish.net/page/QK6/which-labels"
+_EUROGROUP = "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
+_BLICK = "https://www.blick.ch/schweiz/ein-jahr-nach-fair-food-initiative-das-tierleid-geht-weiter-id15540338.html"
+_AGRIDEA = "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
+_BS_RL = "https://www.bio-suisse.ch/dam/jcr%3Ab7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf"
+_MIGROS_BIO = "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf"
+_LIDL_PM = "https://www.presseportal.ch/de/pm/100016795/100904467"
+
+# id -> (sentence appended to the note, or "", extra evidence urls)
+APPEND = {
+    **{i: (WILD, [_FAIRFISH, _EUROGROUP]) for i in [
+        "mi506047d7", "mi9782b99a", "mi7d378b2f", "mi6fe98061", "mi69a6f1da", "co9d9533eb", "al0620a4bb", "al5d504932",
+        "ale16e2263", "alc8ed2afe", "li69e5ee95", "liae45b8f8", "de64c5ba92", "de56dc28a8", "dec2c4694f", "mied1a3a1b"]},
+    **{i: ("", [_ASS]) for i in ["mi749f88d7", "al8c970d48", "li7a8c380c", "lib03b60de", "de65e1d7e8"]},
+    "co9b19760b": ("", [_ASS, _BS_RL]),
+    **{i: ("", [_ASS, _MIGROS_BIO]) for i in ["miaa8acc6a", "miab945758"]},
+    "co88ca57b5": ("", [_BS_RL, "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"]),
+    "cof075b51b": ("", [_BS_RL, "https://www.taten-statt-worte.ch/de/nachhaltigkeitsthemen/tierwohl/nachhaltiger-fisch/zucht.html"]),
+    "liac3552d0": ("", ["https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250", "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"]),
+    **{i: ("", [_LIDL_PM]) for i in ["licb7963a8", "li1051bfac", "li14226590", "lif319f1f6"]},
+    "co0d5c8972": ("", ["https://www.20min.ch/story/33-prozent-billiger-coop-gruendet-label-bio-365-103089685"]),
+    "mia63ffddb": ("", ["https://migipedia.migros.ch/de/migros-high-protein-eiweiss-import-freiland?community=qanda"]),
+    **{i: (STS_IMPORT.format(what="Lamm- und Schaffleischs"), [_BLICK]) for i in ["mi616751b6", "co110e0810", "co0f7944cf", "de5214def1"]},
+    **{i: (STS_IMPORT.format(what="Pferdefleischs") + " Die EU kennt keine eigenen Haltungsvorschriften für Pferde.", [_BLICK, _AGRIDEA])
+       for i in ["co03ee794c", "mi31f43446", "al438f5c06", "de3f6134fa"]},
+    "mi22a2c3f0": ("Kaninchenfleisch aus einer in der Schweiz verbotenen Haltung muss den Hinweis «Aus in der Schweiz nicht zugelassener Haltungsform» tragen, "
+                   "ausser der Importeur weist eine gleichwertige Haltung nach.", ["https://www.fedlex.admin.ch/eli/cc/2003/738/de", _BLICK]),
+    **{i: (DUCK, ["https://www.fedlex.admin.ch/eli/cc/2008/416/de", _AGRIDEA]) for i in ["mic597eb0a", "de83c6c357", "alc38f4421", "li93b143e8"]},
+    "lib2c1cadc": (f"Laut Lidl stammt die geräucherte Entenbrust von ungestopften Tieren. {DUCK}",
+                   ["https://www.lidl.ch/p/de-CH/feyel-entenbrust-geraeuchert-aktion-nur-in-der-deutsch-und-westschweiz-gueltig/p10062650",
+                    "https://www.fedlex.admin.ch/eli/cc/2008/416/de", _AGRIDEA]),
+}

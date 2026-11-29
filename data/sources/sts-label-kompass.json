@@ -2589,20 +2589,66 @@
   },
   {
    "productType": "chicken",
-   "label": "Carnesi Poulet",
+   "label": "Lidl Bio Poulet",
    "tier": "UNBEFRIEDIGEND",
    "metrics": {
-    "points": 51
+    "points": 42
    },
-   "notes": "Bewertet als EU Gesetzgebung.",
+   "notes": "Bewertet als CH-Gesetzgebung. Zuordnung: Lidl Schweiz, Medienmitteilung vom 16.03.2023: Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
    "citations": [
     {
      "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/"
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://www.presseportal.ch/de/pm/100016795/100904467"
     }
    ],
    "floor": true,
-   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Ohne Tierwohl-Label, Mindeststandard EU-Gesetz. Lidl garantiert für Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C."
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Herkunft Schweiz oder EU, Lidl-Bio trägt keine Knospe. Lidl gibt an, dass alles frische Geflügel, auch aus Import, seit 2023 mindestens das STS-Tierwohlrating C erreicht. Gezeigt ist deshalb das Schweizer Gesetz als Mindestwert. Das ist eine Angabe von Lidl, vom STS nicht geprüft."
+  },
+  {
+   "productType": "chicken",
+   "label": "Carnesi Poulet",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 42
+   },
+   "notes": "Bewertet als CH-Gesetzgebung. Zuordnung: Lidl Schweiz, Medienmitteilung vom 16.03.2023: Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://www.presseportal.ch/de/pm/100016795/100904467"
+    }
+   ],
+   "floor": true,
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Ohne Tierwohl-Label. Lidl gibt an, dass alles frische Geflügel, auch aus Import, seit 2023 mindestens das STS-Tierwohlrating C erreicht. Gezeigt ist deshalb das Schweizer Gesetz als Mindestwert. Das ist eine Angabe von Lidl, vom STS nicht geprüft."
+  },
+  {
+   "productType": "chicken",
+   "label": "Poulet ohne Marke",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 42
+   },
+   "notes": "Bewertet als CH-Gesetzgebung. Zuordnung: Lidl Schweiz, Medienmitteilung vom 16.03.2023: Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://www.presseportal.ch/de/pm/100016795/100904467"
+    }
+   ],
+   "floor": true,
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Lidl gibt an, dass alles frische Geflügel, auch aus Import, seit 2023 mindestens das STS-Tierwohlrating C erreicht. Gezeigt ist deshalb das Schweizer Gesetz als Mindestwert. Das ist eine Angabe von Lidl, vom STS nicht geprüft."
   },
   {
    "productType": "eggs",

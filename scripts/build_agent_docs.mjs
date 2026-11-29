@@ -24,7 +24,7 @@ const KIND = {
   derived:
     "Abgeleitet: Bewertung des Rohstoffs übernommen (Milch für Milchprodukte, Fleisch der enthaltenen Tierart für Wurst, bei Mischungen die schlechteste Tierart, Eier für Teigwaren und Mayonnaise). Dieselbe Art haben auch Zuchtfisch und Meeresfrüchte, bewertet über ihr Zertifikat (ALI-Benchmark), und Truthahn und Lamm, bewertet über den Standard, den sie erfüllen (STS-Punkte aus der Coop-Tierwohlmatrix 2023).",
   floor:
-    "Mindestwert: das eigentliche Label ist nicht bewertet. Gezeigt ist der Wert, den die Herkunft mindestens garantiert (Schweizer oder EU-Gesetz, bei Schweizer Bio ohne Knospe RAUS). Das tatsächliche Tierwohl kann besser sein, die Punkte sind eine Obergrenze.",
+    "Mindestwert: das eigentliche Label ist nicht bewertet. Gezeigt ist der Wert, den die Herkunft mindestens garantiert (Schweizer oder EU-Gesetz, bei Schweizer Bio ohne Knospe RAUS, oder ein Mindeststandard, den der Händler selbst angibt, z. B. Lidl für frisches Geflügel; bei Zuchtfisch der ALI-Wert eines Zertifikats, das das Label vorschreibt). Das tatsächliche Tierwohl kann besser sein, die Punkte sind eine Obergrenze.",
   none: "Ohne Bewertung: für dieses Produkt gibt es keine Tierwohl-Bewertung der Labels.",
 };
 const CONFIDENCE = {
@@ -57,7 +57,7 @@ function score(i) {
     const ws = Math.round(100 * (1 - i.points / catalog.pointsMax));
     return `Tierwohl-Wert ${i.kind === "floor" ? "mindestens " : ""}${ws} von 100 (${i.kind === "floor" ? "höchstens " : ""}${i.points} fehlende STS-Punkte)${g}`;
   }
-  if (isAli(i)) return `${i.aliScore} von 10 Punkten (ALI-Benchmark, mehr ist besser)`;
+  if (isAli(i)) return `${i.kind === "floor" ? "mindestens " : ""}${i.aliScore} von 10 Punkten (ALI-Benchmark, mehr ist besser)`;
   return "keine Bewertung";
 }
 

@@ -895,12 +895,13 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für importiertes Lammfleisch gibt es keine STS-Bewertung.",
+   "note": "Für importiertes Lammfleisch gibt es keine STS-Bewertung. Laut STS (Blick, 2019) stammen rund zwei Drittel des importierten Lamm- und Schaffleischs aus Haltungen, die in der Schweiz verboten wären.",
    "evidence": [
     "https://migipedia.migros.ch/en/lamb-loin-220860015092",
     "https://migipedia.migros.ch/en/migros-lamb-loin-220860010892",
     "https://migipedia.migros.ch/de/lamm-racks?id=c5e190a0-96d5-11f0-b931-210ad7fbc9dd",
-    "https://migipedia.migros.ch/de/forum/allgemein/antibiotikafleisch-aus-dem-sortiment"
+    "https://migipedia.migros.ch/de/forum/allgemein/antibiotikafleisch-aus-dem-sortiment",
+    "https://www.blick.ch/schweiz/ein-jahr-nach-fair-food-initiative-das-tierleid-geht-weiter-id15540338.html"
    ],
    "confidence": "medium"
   },
@@ -922,12 +923,14 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Kaninchenfleisch gibt es keine Tierwohl-Bewertung.",
+   "note": "Für Kaninchenfleisch gibt es keine Tierwohl-Bewertung. Kaninchenfleisch aus einer in der Schweiz verbotenen Haltung muss den Hinweis «Aus in der Schweiz nicht zugelassener Haltungsform» tragen, ausser der Importeur weist eine gleichwertige Haltung nach.",
    "evidence": [
     "https://migipedia.migros.ch/en/m-classic-kaninchen",
     "https://migipedia.migros.ch/de/m-classic-kaninchen-ganz",
     "https://migipedia.migros.ch/en/m-classic-kaninchen-vorderviertel",
-    "https://migipedia.migros.ch/en/migros-rabbit-chopped"
+    "https://migipedia.migros.ch/en/migros-rabbit-chopped",
+    "https://www.fedlex.admin.ch/eli/cc/2003/738/de",
+    "https://www.blick.ch/schweiz/ein-jahr-nach-fair-food-initiative-das-tierleid-geht-weiter-id15540338.html"
    ],
    "confidence": "medium"
   },
@@ -949,12 +952,14 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Pferdefleisch gibt es keine Tierwohl-Bewertung.",
+   "note": "Für Pferdefleisch gibt es keine Tierwohl-Bewertung. Laut STS (Blick, 2019) stammen rund zwei Drittel des importierten Pferdefleischs aus Haltungen, die in der Schweiz verboten wären. Die EU kennt keine eigenen Haltungsvorschriften für Pferde.",
    "evidence": [
     "https://migipedia.migros.ch/en/hors-line-pferdesteak",
     "https://migipedia.migros.ch/en/horse-line-horse-fillet",
     "https://migipedia.migros.ch/en/hors-line-pferdeentrecote",
-    "https://migipedia.migros.ch/de/forum/migros/pferdefleischhaltung"
+    "https://migipedia.migros.ch/de/forum/migros/pferdefleischhaltung",
+    "https://www.blick.ch/schweiz/ein-jahr-nach-fair-food-initiative-das-tierleid-geht-weiter-id15540338.html",
+    "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
    ],
    "confidence": "low"
   },
@@ -1026,11 +1031,13 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Enten- und Gänsefleisch gibt es keine Tierwohl-Bewertung.",
+   "note": "Für Enten- und Gänsefleisch gibt es keine Tierwohl-Bewertung. In der Schweiz sind Stopfen und Lebendrupf verboten, und Enten und Gänse brauchen eine Schwimmgelegenheit. Die EU hat keine eigenen Haltungsvorschriften für Enten und Gänse.",
    "evidence": [
     "https://migipedia.migros.ch/en/entenbrust?id=c7e61bc0-ee1e-11ee-80b3-35603967a27e",
     "https://migipedia.migros.ch/en/entenbrust-geraeuchert",
-    "https://migipedia.migros.ch/en/ente-leber-roh?community=qanda"
+    "https://migipedia.migros.ch/en/ente-leber-roh?community=qanda",
+    "https://www.fedlex.admin.ch/eli/cc/2008/416/de",
+    "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
    ],
    "confidence": "medium"
   },
@@ -1443,24 +1450,25 @@
    "store": "migros",
    "category": "eggs",
    "fishType": null,
-   "label": "Migros High Protein Eier, Import",
+   "label": "Migros High Protein Eiweiss, Import",
    "examples": null,
    "packName": "Migros High Protein Eier, Import, Freiland",
-   "origin": "Import",
-   "kind": "none",
+   "origin": "Deutschland, Niederlande",
+   "kind": "direct",
    "grade": null,
-   "points": null,
+   "points": 38,
    "aliScore": null,
-   "ratedAs": null,
-   "sourceId": null,
-   "sourceUrl": null,
+   "ratedAs": "EU Freilandhaltung, STS 2023",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunftsland nicht angegeben. Aus der EU wären es 38 STS-Punkte (EU-Freilandhaltung, 2023).",
+   "note": "Flüssiges Eiweiss aus Freilandeiern aus Deutschland und den Niederlanden laut Migros (2022). Freilandhaltung nach EU-Recht, gezeigt sind die STS-Punkte von 2023.",
    "evidence": [
-    "https://migipedia.migros.ch/en/migros-high-protein-protein-imported-free-range"
+    "https://migipedia.migros.ch/en/migros-high-protein-protein-imported-free-range",
+    "https://migipedia.migros.ch/de/migros-high-protein-eiweiss-import-freiland?community=qanda"
    ],
-   "confidence": "low"
+   "confidence": "medium"
   },
   {
    "id": "mi9ce2d8ed",
@@ -2069,13 +2077,15 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio Suisse und EU-Bio sind im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet (Naturland schon). Für Wildfang gibt es keine Tierwohl-Bewertung.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio und bei Lachs und Forellen eine Betäubung mit Kopfschlag oder Strom.",
    "evidence": [
     "https://migipedia.migros.ch/en/bio-salmon-fillet",
     "https://migipedia.migros.ch/en/migros-bio-lachsfilet-mit-haut-250230120000",
     "https://migipedia.migros.ch/en/migros-bio-lachsfilet-ohne-haut-an-der-theke",
     "https://migipedia.migros.ch/en/bio-smoked-salmon-with-dill",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2025/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2025_de.pdf"
+    "https://bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2025/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2025_de.pdf",
+    "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf"
    ],
    "confidence": "medium"
   },
@@ -2097,9 +2107,10 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio Suisse und EU-Bio sind im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet (Naturland schon). Für Wildfang gibt es keine Tierwohl-Bewertung.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht.",
    "evidence": [
-    "https://migipedia.migros.ch/en/alnatura-origin-lachs-filets"
+    "https://migipedia.migros.ch/en/alnatura-origin-lachs-filets",
+    "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf"
    ],
    "confidence": "low"
   },
@@ -2121,11 +2132,13 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
     "https://migipedia.migros.ch/de/migros-msc-wildlachsfilet-mit-haut",
     "https://migipedia.migros.ch/de/migros-wildlachs-sockeye-alaska?community=qanda",
-    "https://migipedia.migros.ch/en/migros-smoked-sockeye-salmon"
+    "https://migipedia.migros.ch/en/migros-smoked-sockeye-salmon",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "medium"
   },
@@ -2147,11 +2160,13 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-msc-fish-fingers-alaska-pollack",
     "https://migipedia.migros.ch/en/pelican-filets-gourmet-msc-bordelaise-alaska-pollack",
-    "https://migipedia.migros.ch/en/forum/general/russland-boykott"
+    "https://migipedia.migros.ch/en/forum/general/russland-boykott",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "medium"
   },
@@ -2173,10 +2188,12 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-msc-cod-atlantic-back-fillet-165004700000",
-    "https://migipedia.migros.ch/en/pelican-fish-fingers-breaded-atlantic-cod"
+    "https://migipedia.migros.ch/en/pelican-fish-fingers-breaded-atlantic-cod",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "medium"
   },
@@ -2198,11 +2215,13 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
     "https://migipedia.migros.ch/en/m-clas-msc-thon-oel-155g",
     "https://migipedia.migros.ch/en/m-classic-msc-white-tuna-in-soya-oil",
-    "https://world.openfoodfacts.org/product/7613312266540/thon-rose-en-saumure-m-classic"
+    "https://world.openfoodfacts.org/product/7613312266540/thon-rose-en-saumure-m-classic",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "medium"
   },
@@ -2276,9 +2295,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Mischung aus Wildfang (MSC) und Zucht (ASC). Für Wildfang gibt es keine Tierwohl-Bewertung.",
+   "note": "Mischung aus Wildfang (MSC) und Zucht (ASC). Für Wildfang gibt es keine Tierwohl-Bewertung. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
-    "https://migipedia.migros.ch/en/msc-asc-mixed-seafood?id=2b746f70-f6b1-11ef-b4d2-25a080bc0659"
+    "https://migipedia.migros.ch/en/msc-asc-mixed-seafood?id=2b746f70-f6b1-11ef-b4d2-25a080bc0659",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "medium"
   },
@@ -2352,9 +2373,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio Suisse und EU-Bio sind im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet (Naturland schon). Für Wildfang gibt es keine Tierwohl-Bewertung.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio und bei Lachs und Forellen eine Betäubung mit Kopfschlag oder Strom.",
    "evidence": [
-    "https://migipedia.migros.ch/en/bio-forellenfilets"
+    "https://migipedia.migros.ch/en/bio-forellenfilets",
+    "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf"
    ],
    "confidence": "low"
   },
@@ -2427,9 +2450,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
-    "https://migipedia.migros.ch/en/msc-eglifilets-500g-block"
+    "https://migipedia.migros.ch/en/msc-eglifilets-500g-block",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "low"
   },
@@ -3599,10 +3624,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für importiertes Lammfleisch gibt es keine STS-Bewertung.",
+   "note": "Für importiertes Lammfleisch gibt es keine STS-Bewertung. Laut STS (Blick, 2019) stammen rund zwei Drittel des importierten Lamm- und Schaffleischs aus Haltungen, die in der Schweiz verboten wären.",
    "evidence": [
     "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/lamb-goat/fine-food-rack-of-irish-lamb-ca/p/3651323",
-    "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/lamb-goat/fine-food-shortloin-eye-of-irish-lamb-fillet/p/3651326"
+    "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/lamb-goat/fine-food-shortloin-eye-of-irish-lamb-fillet/p/3651326",
+    "https://www.blick.ch/schweiz/ein-jahr-nach-fair-food-initiative-das-tierleid-geht-weiter-id15540338.html"
    ],
    "confidence": "high"
   },
@@ -3624,11 +3650,12 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für importiertes Lammfleisch gibt es keine STS-Bewertung.",
+   "note": "Für importiertes Lammfleisch gibt es keine STS-Bewertung. Laut STS (Blick, 2019) stammen rund zwei Drittel des importierten Lamm- und Schaffleischs aus Haltungen, die in der Schweiz verboten wären.",
    "evidence": [
     "https://www.coop.ch/en/food/meat-fish/your-butcher-shop/lamb-chops/p/3441295",
     "https://www.coop.ch/en/meat-labels/meat-cut/filet/lamb-filet/p/3443866",
-    "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/lamb-goat/imported-lamb-fillet-mignon-3-pieces-ca/p/3061224"
+    "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/lamb-goat/imported-lamb-fillet-mignon-3-pieces-ca/p/3061224",
+    "https://www.blick.ch/schweiz/ein-jahr-nach-fair-food-initiative-das-tierleid-geht-weiter-id15540338.html"
    ],
    "confidence": "high"
   },
@@ -3700,11 +3727,13 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Pferdefleisch gibt es keine Tierwohl-Bewertung.",
+   "note": "Für Pferdefleisch gibt es keine Tierwohl-Bewertung. Laut STS (Blick, 2019) stammen rund zwei Drittel des importierten Pferdefleischs aus Haltungen, die in der Schweiz verboten wären. Die EU kennt keine eigenen Haltungsvorschriften für Pferde.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/pferd/pferde-entrecote-classic-1-stueck-ca/p/4116509",
     "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/horse/horse-steak-1-piece-ca/p/4117258",
-    "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/horse/prix-garantie-horse-steak-ca/p/6566839"
+    "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/horse/prix-garantie-horse-steak-ca/p/6566839",
+    "https://www.blick.ch/schweiz/ein-jahr-nach-fair-food-initiative-das-tierleid-geht-weiter-id15540338.html",
+    "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
    ],
    "confidence": "high"
   },
@@ -4075,22 +4104,23 @@
    "label": "Bio 365 Eier",
    "examples": null,
    "packName": "Bio 365 Eier",
-   "origin": "Herkunft unklar",
-   "kind": "none",
+   "origin": "Frankreich",
+   "kind": "direct",
    "grade": null,
-   "points": null,
+   "points": 28,
    "aliScore": null,
-   "ratedAs": null,
-   "sourceId": null,
-   "sourceUrl": null,
+   "ratedAs": "EU-Bio, STS 2023",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Bio 365 trägt keine Knospe; Herkunft der Eier unbekannt, daher keine Bewertung.",
+   "note": "Bio 365 trägt keine Knospe. Laut Presseberichten (2024) stammen die Eier aus Frankreich, der Eiercode zeigt das Land (zum Beispiel 0-FR). EU-Bio ist im aktuellen Label-Kompass nicht bewertet. Gezeigt sind die STS-Punkte für EU-Bio von 2023.",
    "evidence": [
     "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/bio-365-organic-eggs-53-g-10-pack/p/7221718",
-    "https://www.blick.ch/wirtschaft/konkurrenz-fuer-discounter-migros-und-coop-lancieren-billig-bio-ganz-still-und-leise-id20569530.html"
+    "https://www.blick.ch/wirtschaft/konkurrenz-fuer-discounter-migros-und-coop-lancieren-billig-bio-ganz-still-und-leise-id20569530.html",
+    "https://www.20min.ch/story/33-prozent-billiger-coop-gruendet-label-bio-365-103089685"
    ],
-   "confidence": "low"
+   "confidence": "medium"
   },
   {
    "id": "coe8047942",
@@ -4938,11 +4968,13 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio Suisse und EU-Bio sind im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet (Naturland schon). Für Wildfang gibt es keine Tierwohl-Bewertung.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³ und eine Betäubung mit Strom, Schlag oder Nelkenöl.",
    "evidence": [
     "https://www.coop.ch/en/food/meat-fish/packaged-fish/packaged-fresh-fish/naturaplan-organic-salmon-fillets-with-skin-2-pieces-ca/p/5971668",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/ganze-fische-filets/naturaplan-bio-lachsfilet/p/6740287",
-    "https://www.coop.ch/en/food/meat-fish/packaged-fish/smoked-fish/naturaplan-organic-irish-smoked-salmon/p/5912150"
+    "https://www.coop.ch/en/food/meat-fish/packaged-fish/smoked-fish/naturaplan-organic-irish-smoked-salmon/p/5912150",
+    "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf",
+    "https://www.bio-suisse.ch/dam/jcr%3Ab7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf"
    ],
    "confidence": "high"
   },
@@ -4954,21 +4986,23 @@
    "label": "Naturaplan Bio Crevetten",
    "examples": null,
    "packName": "Naturaplan Bio Crevetten (Zucht)",
-   "origin": "Herkunft unklar",
-   "kind": "none",
+   "origin": "Vietnam",
+   "kind": "floor",
    "grade": null,
    "points": null,
-   "aliScore": null,
-   "ratedAs": null,
-   "sourceId": null,
-   "sourceUrl": null,
-   "basis": null,
-   "basisUrl": null,
-   "note": "Bio Suisse und EU-Bio sind im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet (Naturland schon). Für Wildfang gibt es keine Tierwohl-Bewertung.",
+   "aliScore": 7.15,
+   "ratedAs": "Naturland",
+   "sourceId": "ali-benchmark-2026",
+   "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
+   "basis": "Laut Coop sind die Naturaplan-Crevettenzuchten in Vietnam nach Bio Suisse zertifiziert. Bio Suisse verlangt für Crevetten eine Naturland-Zertifizierung.",
+   "basisUrl": "https://www.taten-statt-worte.ch/de/nachhaltigkeitsthemen/tierwohl/nachhaltiger-fisch/zucht.html",
+   "note": "Gezeigt ist der Naturland-Wert des Aquatic Life Institute als Mindestwert. Bio Suisse selbst ist dort nicht bewertet, ihre Zusatzregeln für Crevetten betreffen das Tierwohl kaum.",
    "evidence": [
-    "https://www.coop.ch/en/food/meat-fish/packaged-fish/shellfish-seafood/naturaplan-crevetten-black-tiger-roh/p/6562363"
+    "https://www.coop.ch/en/food/meat-fish/packaged-fish/shellfish-seafood/naturaplan-crevetten-black-tiger-roh/p/6562363",
+    "https://www.bio-suisse.ch/dam/jcr%3Ab7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf",
+    "https://www.taten-statt-worte.ch/de/nachhaltigkeitsthemen/tierwohl/nachhaltiger-fisch/zucht.html"
    ],
-   "confidence": "low"
+   "confidence": "medium"
   },
   {
    "id": "co88ca57b5",
@@ -4988,10 +5022,12 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio Suisse und EU-Bio sind im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet (Naturland schon). Für Wildfang gibt es keine Tierwohl-Bewertung.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Für Knospe-Forellen gelten höchstens 20 kg Fisch pro m³ (im Durchfluss bis 30 kg), das Schweizer Gesetz erlaubt 80 kg.",
    "evidence": [
     "https://www.coop.ch/en/food/meat-fish/packaged-fish/packaged-fresh-fish/bio-forellenfilet-mh/p/4278494",
-    "https://www.coop.ch/en/food/meat-fish/packaged-fish/packaged-fresh-fish/forelle-ganz-200-300g-ch-sb/p/6387612"
+    "https://www.coop.ch/en/food/meat-fish/packaged-fish/packaged-fresh-fish/forelle-ganz-200-300g-ch-sb/p/6387612",
+    "https://www.bio-suisse.ch/dam/jcr%3Ab7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf",
+    "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
    ],
    "confidence": "medium"
   },
@@ -5038,11 +5074,13 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/ganze-fische-filets/prix-garantie-wildlachsfilet-msc/p/6614293",
     "https://www.coop.ch/en/food/meat-fish/packaged-fish/smoked-fish/prix-garantie-msc-sockeye-smoked-salmon/p/6539224",
-    "https://www.coop.ch/en/brands-inspiration/quality-labels/msc/msc.html"
+    "https://www.coop.ch/en/brands-inspiration/quality-labels/msc/msc.html",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "high"
   },
@@ -5663,9 +5701,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Pferdefleisch gibt es keine Tierwohl-Bewertung.",
+   "note": "Für Pferdefleisch gibt es keine Tierwohl-Bewertung. Laut STS (Blick, 2019) stammen rund zwei Drittel des importierten Pferdefleischs aus Haltungen, die in der Schweiz verboten wären. Die EU kennt keine eigenen Haltungsvorschriften für Pferde.",
    "evidence": [
-    "https://www.aldi-suisse.ch/de/produkt/alpina-pferde-mostbroeckli-mostbroeckli-000000000290567001"
+    "https://www.aldi-suisse.ch/de/produkt/alpina-pferde-mostbroeckli-mostbroeckli-000000000290567001",
+    "https://www.blick.ch/schweiz/ein-jahr-nach-fair-food-initiative-das-tierleid-geht-weiter-id15540338.html",
+    "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
    ],
    "confidence": "medium"
   },
@@ -5687,9 +5727,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Enten- und Gänsefleisch gibt es keine Tierwohl-Bewertung.",
+   "note": "Für Enten- und Gänsefleisch gibt es keine Tierwohl-Bewertung. In der Schweiz sind Stopfen und Lebendrupf verboten, und Enten und Gänse brauchen eine Schwimmgelegenheit. Die EU hat keine eigenen Haltungsvorschriften für Enten und Gänse.",
    "evidence": [
-    "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fleisch/k/158816141843305505"
+    "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fleisch/k/158816141843305505",
+    "https://www.fedlex.admin.ch/eli/cc/2008/416/de",
+    "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
    ],
    "confidence": "low"
   },
@@ -6393,9 +6435,10 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio Suisse und EU-Bio sind im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet (Naturland schon). Für Wildfang gibt es keine Tierwohl-Bewertung.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht.",
    "evidence": [
-    "https://www.aldi-suisse.ch/de/produkt/bio-frisches-lachsfilet-mit-haut-000000000000635479"
+    "https://www.aldi-suisse.ch/de/produkt/bio-frisches-lachsfilet-mit-haut-000000000000635479",
+    "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf"
    ],
    "confidence": "high"
   },
@@ -6467,9 +6510,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
-    "https://www.aldi-suisse.ch/de/produkt/golden-seafood-alaska-seelachsfilets-000000000000444402"
+    "https://www.aldi-suisse.ch/de/produkt/golden-seafood-alaska-seelachsfilets-000000000000444402",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "high"
   },
@@ -6491,9 +6536,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
-    "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041"
+    "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "medium"
   },
@@ -6515,10 +6562,12 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041",
-    "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504"
+    "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "medium"
   },
@@ -6540,10 +6589,12 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041",
-    "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504"
+    "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "low"
   },
@@ -6852,22 +6903,23 @@
    "examples": null,
    "packName": "Bio Poulet (Bio Pouletbrust, Bio Poulet ganz, Bio Poulet Innenfilet, Bio Pouletschenkel)",
    "origin": "Herkunft unklar",
-   "kind": "none",
-   "grade": null,
-   "points": null,
+   "kind": "floor",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 42,
    "aliScore": null,
-   "ratedAs": null,
-   "sourceId": null,
-   "sourceUrl": null,
-   "basis": null,
-   "basisUrl": null,
-   "note": "Herkunft unbekannt (Schweiz oder EU). Lidl-Bio trägt keine Knospe. Keine Bewertung.",
+   "ratedAs": "CH-Gesetzgebung",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
+   "basis": "Lidl Schweiz, Medienmitteilung vom 16.03.2023: Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
+   "basisUrl": "https://www.presseportal.ch/de/pm/100016795/100904467",
+   "note": "Herkunft Schweiz oder EU, Lidl-Bio trägt keine Knospe. Lidl gibt an, dass alles frische Geflügel, auch aus Import, seit 2023 mindestens das STS-Tierwohlrating C erreicht. Gezeigt ist deshalb das Schweizer Gesetz als Mindestwert. Das ist eine Angabe von Lidl, vom STS nicht geprüft.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15671/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15432/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19614/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/22077/",
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/22078/"
+    "https://sortiment.lidl.ch/de/catalog/product/view/id/22078/",
+    "https://www.presseportal.ch/de/pm/100016795/100904467"
    ],
    "confidence": "low"
   },
@@ -6911,21 +6963,22 @@
    "origin": "Deutschland, Österreich",
    "kind": "floor",
    "grade": "UNBEFRIEDIGEND",
-   "points": 51,
+   "points": 42,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung",
+   "ratedAs": "CH-Gesetzgebung",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Ohne Tierwohl-Label, Mindeststandard EU-Gesetz. Lidl garantiert für Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
+   "basis": "Lidl Schweiz, Medienmitteilung vom 16.03.2023: Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
+   "basisUrl": "https://www.presseportal.ch/de/pm/100016795/100904467",
+   "note": "Ohne Tierwohl-Label. Lidl gibt an, dass alles frische Geflügel, auch aus Import, seit 2023 mindestens das STS-Tierwohlrating C erreicht. Gezeigt ist deshalb das Schweizer Gesetz als Mindestwert. Das ist eine Angabe von Lidl, vom STS nicht geprüft.",
    "evidence": [
     "https://www.lidl.ch/p/de-CH/carnesi-pouletbrust/p10062498",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19180/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19182/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19181/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19183/",
-    "https://www.lidl.ch/l/de/prospekt/lidl-aktuell-kw48/ar/0"
+    "https://www.lidl.ch/l/de/prospekt/lidl-aktuell-kw48/ar/0",
+    "https://www.presseportal.ch/de/pm/100016795/100904467"
    ],
    "confidence": "high"
   },
@@ -6938,22 +6991,23 @@
    "examples": null,
    "packName": "Unbranded fresh Pouletbrust / Pouletschenkel / Innenfilet (non-Qualité-Suisse items)",
    "origin": "Import",
-   "kind": "none",
-   "grade": null,
-   "points": null,
+   "kind": "floor",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 42,
    "aliScore": null,
-   "ratedAs": null,
-   "sourceId": null,
-   "sourceUrl": null,
-   "basis": null,
-   "basisUrl": null,
-   "note": "Herkunft unbekannt, daher keine Bewertung möglich.",
+   "ratedAs": "CH-Gesetzgebung",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
+   "basis": "Lidl Schweiz, Medienmitteilung vom 16.03.2023: Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
+   "basisUrl": "https://www.presseportal.ch/de/pm/100016795/100904467",
+   "note": "Lidl gibt an, dass alles frische Geflügel, auch aus Import, seit 2023 mindestens das STS-Tierwohlrating C erreicht. Gezeigt ist deshalb das Schweizer Gesetz als Mindestwert. Das ist eine Angabe von Lidl, vom STS nicht geprüft.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14707/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13000/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/12993/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/18478/",
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/12998/"
+    "https://sortiment.lidl.ch/de/catalog/product/view/id/12998/",
+    "https://www.presseportal.ch/de/pm/100016795/100904467"
    ],
    "confidence": "low"
   },
@@ -7020,22 +7074,23 @@
    "examples": null,
    "packName": "Carnesi Truten (Truten Hackfleisch, Trutenbrust Schnitzel/Filet/Ministeaks, Truten-Innenfilet)",
    "origin": "Deutschland",
-   "kind": "none",
+   "kind": "floor",
    "grade": null,
-   "points": null,
+   "points": 42,
    "aliScore": null,
-   "ratedAs": null,
-   "sourceId": null,
-   "sourceUrl": null,
-   "basis": null,
-   "basisUrl": null,
-   "note": "Für Truten aus Import gibt es keine Bewertung. Lidl garantiert für Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
+   "ratedAs": "Schweizer Gesetz, STS 2023",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
+   "basis": "Lidl Schweiz, Medienmitteilung vom 16.03.2023: Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
+   "basisUrl": "https://www.presseportal.ch/de/pm/100016795/100904467",
+   "note": "Ohne Tierwohl-Label. Lidl gibt an, dass alles frische Geflügel, auch aus Import, seit 2023 mindestens das STS-Tierwohlrating C erreicht. Gezeigt ist deshalb das Schweizer Gesetz als Mindestwert. Das ist eine Angabe von Lidl, vom STS nicht geprüft.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/20700/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15652/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15653/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15654/",
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/19123/"
+    "https://sortiment.lidl.ch/de/catalog/product/view/id/19123/",
+    "https://www.presseportal.ch/de/pm/100016795/100904467"
    ],
    "confidence": "medium"
   },
@@ -7133,9 +7188,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Enten- und Gänsefleisch gibt es keine Tierwohl-Bewertung.",
+   "note": "Für Enten- und Gänsefleisch gibt es keine Tierwohl-Bewertung. In der Schweiz sind Stopfen und Lebendrupf verboten, und Enten und Gänse brauchen eine Schwimmgelegenheit. Die EU hat keine eigenen Haltungsvorschriften für Enten und Gänse.",
    "evidence": [
-    "https://www.lidl.ch/l/de/prospekt/festliche-spezialitaeten-29-10-24-12/ar/0"
+    "https://www.lidl.ch/l/de/prospekt/festliche-spezialitaeten-29-10-24-12/ar/0",
+    "https://www.fedlex.admin.ch/eli/cc/2008/416/de",
+    "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
    ],
    "confidence": "high"
   },
@@ -7157,9 +7214,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Enten- und Gänsefleisch gibt es keine Tierwohl-Bewertung.",
+   "note": "Für Enten- und Gänsefleisch gibt es keine Tierwohl-Bewertung. Laut Lidl stammt die geräucherte Entenbrust von ungestopften Tieren. In der Schweiz sind Stopfen und Lebendrupf verboten, und Enten und Gänse brauchen eine Schwimmgelegenheit. Die EU hat keine eigenen Haltungsvorschriften für Enten und Gänse.",
    "evidence": [
-    "https://www.lidl.ch/p/de-CH/feyel-entenbrust-geraeuchert-aktion-nur-in-der-deutsch-und-westschweiz-gueltig/p10062650"
+    "https://www.lidl.ch/p/de-CH/feyel-entenbrust-geraeuchert-aktion-nur-in-der-deutsch-und-westschweiz-gueltig/p10062650",
+    "https://www.fedlex.admin.ch/eli/cc/2008/416/de",
+    "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
    ],
    "confidence": "medium"
   },
@@ -8120,10 +8179,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio Suisse und EU-Bio sind im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet (Naturland schon). Für Wildfang gibt es keine Tierwohl-Bewertung.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16102/",
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/15150/"
+    "https://sortiment.lidl.ch/de/catalog/product/view/id/15150/",
+    "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf"
    ],
    "confidence": "medium"
   },
@@ -8145,9 +8205,10 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio Suisse und EU-Bio sind im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet (Naturland schon). Für Wildfang gibt es keine Tierwohl-Bewertung.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht.",
    "evidence": [
-    "https://www.lidl.ch/p/de-CH/blueyou-bio-black-tiger-garnelen/p10062709"
+    "https://www.lidl.ch/p/de-CH/blueyou-bio-black-tiger-garnelen/p10062709",
+    "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf"
    ],
    "confidence": "medium"
   },
@@ -8169,10 +8230,12 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung.",
+   "note": "Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung. In Norwegen verlangt das Gesetz eine Betäubung vor oder beim Töten und höchstens 25 kg Lachs pro m³. Packung auf ASC oder GGN prüfen.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/20185/",
-    "https://www.lidl.ch/p/de-CH/fisher-s-choice-xxl-lachsfilet/p10062618"
+    "https://www.lidl.ch/p/de-CH/fisher-s-choice-xxl-lachsfilet/p10062618",
+    "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250",
+    "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
    ],
    "confidence": "medium"
   },
@@ -8194,14 +8257,16 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14455/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15978/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13397/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/11283/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13626/",
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/21295/"
+    "https://sortiment.lidl.ch/de/catalog/product/view/id/21295/",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "high"
   },
@@ -8223,10 +8288,12 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
     "https://www.lidl.ch/p/de-CH/deluxe-pulpotentakel/p10062493",
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/16406/"
+    "https://sortiment.lidl.ch/de/catalog/product/view/id/16406/",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "medium"
   },
@@ -8832,10 +8899,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für importiertes Lammfleisch gibt es keine STS-Bewertung.",
+   "note": "Für importiertes Lammfleisch gibt es keine STS-Bewertung. Laut STS (Blick, 2019) stammen rund zwei Drittel des importierten Lamm- und Schaffleischs aus Haltungen, die in der Schweiz verboten wären.",
    "evidence": [
     "https://www.denner.ch/de/aktionen/denner-lammnierstueck~p1003137",
-    "https://www.denner.ch/de/aktionen/denner-lammracks-ca.350~p1101689"
+    "https://www.denner.ch/de/aktionen/denner-lammracks-ca.350~p1101689",
+    "https://www.blick.ch/schweiz/ein-jahr-nach-fair-food-initiative-das-tierleid-geht-weiter-id15540338.html"
    ],
    "confidence": "medium"
   },
@@ -8909,9 +8977,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Enten- und Gänsefleisch gibt es keine Tierwohl-Bewertung.",
+   "note": "Für Enten- und Gänsefleisch gibt es keine Tierwohl-Bewertung. In der Schweiz sind Stopfen und Lebendrupf verboten, und Enten und Gänse brauchen eine Schwimmgelegenheit. Die EU hat keine eigenen Haltungsvorschriften für Enten und Gänse.",
    "evidence": [
-    "https://www.denner.ch/de/aktionen/pierre-gueracade-feine-entenbrust~p1008483"
+    "https://www.denner.ch/de/aktionen/pierre-gueracade-feine-entenbrust~p1008483",
+    "https://www.fedlex.admin.ch/eli/cc/2008/416/de",
+    "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
    ],
    "confidence": "low"
   },
@@ -8933,9 +9003,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Pferdefleisch gibt es keine Tierwohl-Bewertung.",
+   "note": "Für Pferdefleisch gibt es keine Tierwohl-Bewertung. Laut STS (Blick, 2019) stammen rund zwei Drittel des importierten Pferdefleischs aus Haltungen, die in der Schweiz verboten wären. Die EU kennt keine eigenen Haltungsvorschriften für Pferde.",
    "evidence": [
-    "https://world.openfoodfacts.org/product/2271765008305"
+    "https://world.openfoodfacts.org/product/2271765008305",
+    "https://www.blick.ch/schweiz/ein-jahr-nach-fair-food-initiative-das-tierleid-geht-weiter-id15540338.html",
+    "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
    ],
    "confidence": "low"
   },
@@ -9663,10 +9735,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio Suisse und EU-Bio sind im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet (Naturland schon). Für Wildfang gibt es keine Tierwohl-Bewertung.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht.",
    "evidence": [
     "https://www.denner.ch/de/aktionen/seafood-4-you-bio-raeucherlachs~p1009059",
-    "https://www.denner.ch/de/aktionen/seafood-4-you-bio-raeucherlachs~p1004038"
+    "https://www.denner.ch/de/aktionen/seafood-4-you-bio-raeucherlachs~p1004038",
+    "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf"
    ],
    "confidence": "high"
   },
@@ -9739,9 +9812,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
-    "https://www.denner.ch/de/aktionen/ancora-alaska-wildlachs~p1003584"
+    "https://www.denner.ch/de/aktionen/ancora-alaska-wildlachs~p1003584",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "medium"
   },
@@ -9763,10 +9838,12 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
     "https://www.denner.ch/de/aktionen/denner-thon-rosa~p1002689",
-    "https://www.denner.ch/de/aktionen/denner-thon-rosa~p1002690"
+    "https://www.denner.ch/de/aktionen/denner-thon-rosa~p1002690",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "high"
   },
@@ -9788,12 +9865,14 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.",
+   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7617100309785",
     "https://world.openfoodfacts.org/product/4014760001548",
     "https://world.openfoodfacts.org/product/7617100298188",
-    "https://world.openfoodfacts.org/product/4260630710830"
+    "https://world.openfoodfacts.org/product/4260630710830",
+    "https://fair-fish.net/page/QK6/which-labels",
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "low"
   },
