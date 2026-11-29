@@ -60,7 +60,8 @@ export function similarity(a: string, b: string): number {
   const nb = normalize(b);
   if (na === nb) return 1;
   if (!na || !nb) return 0;
-  if (na.includes(nb) || nb.includes(na)) {
+  // substring only on word boundaries: "freiland" must not match "kagfreiland"
+  if (` ${na} `.includes(` ${nb} `) || ` ${nb} `.includes(` ${na} `)) {
     return Math.min(na.length, nb.length) / Math.max(na.length, nb.length);
   }
   const ta = new Set(na.split(" "));
@@ -76,22 +77,52 @@ export function tierOf(source: Source, key: string): Tier {
   return t;
 }
 
+/**
+ * Best match first. Among equally good matches (e.g. "Prix Garantie" with a Swiss and an import variant)
+ * the worse rating comes first (worse grade, then more missing points), so the scanner never shows
+ * more welfare than the pack proves.
+ */
 export function sortMatches(matches: LookupMatch[]): LookupMatch[] {
   return [...matches].sort((a, b) => {
     const aiA = a.source.aiGenerated ? 1 : 0;
     const aiB = b.source.aiGenerated ? 1 : 0;
     if (aiA !== aiB) return aiA - aiB;
-    if (a.tier.rank !== b.tier.rank) return a.tier.rank - b.tier.rank;
-    return b.matchScore - a.matchScore;
+    if (Math.abs(a.matchScore - b.matchScore) > 0.001) return b.matchScore - a.matchScore;
+    if (a.tier.rank !== b.tier.rank) return b.tier.rank - a.tier.rank;
+    return (b.entry.metrics?.points ?? 0) - (a.entry.metrics?.points ?? 0);
   });
 }
 
 const STORE_WORDS = new Set(["coop", "migros", "aldi", "lidl", "denner"]);
+/** Words that say nothing about the label on their own ("Bio", "Schweiz", "Freilandeier"). */
 const GENERIC_WORDS = new Set([
   "bio", "schweiz", "suisse", "swiss", "ch", "eu", "import", "aus", "der", "region",
   "eier", "milch", "poulet", "rind", "schwein", "kalb", "fleisch", "beef", "angus",
   "freiland", "freilandeier", "freilandhaltung", "boden", "bodenhaltung", "weide", "vollmilch", "drink",
 ]);
+/** Label names made only of generic words. */
+const LABEL_PHRASES = ["bio suisse", "weide beef"];
+/** Words that make a rating better. An entry with such words only matches if the pack shows all of them. */
+const QUALIFIERS = new Set(["bio", "demeter", "knospe", "kagfreiland", "naturafarm", "natura", "silvestri", "qualite", "ip"]);
+/** Naturaplan is Coop's organic line; the Knospe is Bio Suisse's label. */
+const IMPLIES: Record<string, string[]> = { naturaplan: ["bio"], knospe: ["bio"] };
+
+const words = (s: string) => normalize(s).split(" ").filter(Boolean);
+
+function withImplied(ws: string[]): Set<string> {
+  const c = new Set(ws);
+  for (const w of ws) for (const x of IMPLIES[w] ?? []) c.add(x);
+  if (c.has("bio") && c.has("suisse")) c.add("knospe"); // "Bio Suisse" is the Knospe
+  return c;
+}
+
+function qualifiersOk(cand: string[], entryLabel: string): boolean {
+  const c = withImplied(cand);
+  return words(entryLabel).filter((w) => QUALIFIERS.has(w)).every((w) => c.has(w));
+}
+
+/** A candidate word matches an entry word exactly or as its start ("freiland" → "freilandhaltung"). */
+const wordMatches = (w: string, t: string) => t === w || (w.length >= 5 && t.startsWith(w));
 
 export function matchesIn(
   source: Source,
@@ -103,33 +134,53 @@ export function matchesIn(
   const out: LookupMatch[] = [];
   const push = (entry: Entry, cand: string, score: number) =>
     out.push({ source, entry, tier: tierOf(source, entry.tier), matchedLabel: cand, matchScore: score });
+
   for (const cand of candidateLabels) {
+    const cw = words(cand);
+    if (!cw.length) continue;
+
+    // 1. exact name
+    const exact = inScope.find((e) => normalize(e.label) === cw.join(" "));
+    if (exact) {
+      push(exact, cand, 1);
+      continue;
+    }
+
+    // Only generic words ("Eier Schweiz", "Bio") say nothing about the label.
+    const distinctive = (ws: string[]) =>
+      ws.some((w) => !GENERIC_WORDS.has(w) && !STORE_WORDS.has(w)) ||
+      (ws.length >= 2 && ws.some((w) => STORE_WORDS.has(w))) || // retailer brand: "Migros Bio"
+      LABEL_PHRASES.some((p) => ws.join(" ").includes(p));
+    if (!distinctive(cw)) continue;
+
+    // 2. every entry containing all words; equally plausible, the sort puts the worse rating first.
+    // Store names are often printed next to the brand ("Coop Naturaplan"): second try without them.
+    const withoutStore = cw.filter((w) => !STORE_WORDS.has(w));
+    const tries = withoutStore.length && withoutStore.length < cw.length ? [cw, withoutStore] : [cw];
+    let found = false;
+    for (const ws of tries) {
+      if (!distinctive(ws)) continue; // "Aldi Suisse" without the store is just "Suisse"
+      const hits = inScope.filter((entry) => {
+        if (!qualifiersOk(cw, entry.label)) return false;
+        const tokens = words(entry.label);
+        return ws.every((w) => tokens.some((t) => wordMatches(w, t)));
+      });
+      hits.forEach((entry) => push(entry, cand, 0.7));
+      if (hits.length) {
+        found = true;
+        break;
+      }
+    }
+    if (found) continue;
+
+    // 3. fuzzy match as a last resort
     let best: { entry: Entry; score: number } | null = null;
     for (const entry of inScope) {
-      const s = similarity(cand, entry.label);
-      if (!best || s > best.score) best = { entry, score: s };
+      if (!qualifiersOk(cw, entry.label)) continue;
+      const sc = similarity(cand, entry.label);
+      if (!best || sc > best.score) best = { entry, score: sc };
     }
-    if (best && best.score >= 0.55) push(best.entry, cand, best.score);
-    // A bare brand ("M-Budget", "Prix Garantie") matches every entry whose name contains all its words,
-    // e.g. "M-Budget Schwein"; several variants (Schweiz, EU) are all returned. Store names are often
-    // printed next to the brand ("Coop Naturaplan"), so a second try drops them. Generic words alone
-    // ("Bio", "Schweiz") never match: at least one distinctive word is required.
-    if (best && best.score === 1) continue; // exact name: no variants
-    const all = normalize(cand).split(" ").filter(Boolean);
-    const withoutStore = all.filter((w) => !STORE_WORDS.has(w));
-    const tries = withoutStore.length < all.length ? [all, withoutStore] : [all];
-    for (const words of tries) {
-      const distinctive = words.some((w) => !GENERIC_WORDS.has(w) && !STORE_WORDS.has(w));
-      // a store name plus another word is a retailer brand ("Migros Bio")
-      const storeBrand = words.length >= 2 && words.some((w) => STORE_WORDS.has(w));
-      if (!distinctive && !storeBrand) continue;
-      const hits = inScope.filter((entry) => {
-        const tokens = new Set(normalize(entry.label).split(" "));
-        return words.every((w) => tokens.has(w));
-      });
-      for (const entry of hits) if (!(entry === best?.entry && best.score >= 0.55)) push(entry, cand, 0.6);
-      if (hits.length) break;
-    }
+    if (best && best.score >= 0.55) push(best.entry, cand, Math.min(best.score, 0.69));
   }
   return out;
 }

@@ -46,9 +46,9 @@ Cloudflare Workers free tier: 30 s wall time per request, 100 k req/day. Anthrop
 - Each source is self-describing: tier system (rank 1 = best), optional secondary metric, product types, entries with `{productType, label, tier, metrics, ...}`.
 - `lib/sources.ts` loads curated sources at module init via explicit ESM imports.
 - The LLM-research source is registered dynamically by `lib/llm-db.ts` via `registerExtraSource()`.
-- Lookup fuzzy-matches labels (`similarity()` in `lib/sources.ts`, threshold 0.55) and sorts results: non-AI first, then best tier, then highest match score.
-- Current curated source: `sts-label-kompass.json`, **generated** at the end of `scripts/build_shop_catalog.py`: the 66 Kompass ratings plus catalog items with a Kompass grade as aliases (e.g. «Migros Bio Rind» → Knospe). Tiers SEHR_GUT/GUT/AUSREICHEND/UNBEFRIEDIGEND, metric `points`.
-- Lookup also matches a bare brand («M-Budget», «Prix Garantie») against every entry containing all its words, and retries without a store name («Coop Naturaplan»). Generic words alone («Bio», «Schweiz», store names; `GENERIC_WORDS` in `lib/sources.ts`) never match.
+- Matching (`matchesIn` in `lib/sources.ts`), per detected label: (1) exact name; (2) otherwise every entry containing all its words (a word may be the start of an entry word, «Freiland» → «Freilandhaltung»), retried without a store name («Coop Naturaplan»); (3) only then fuzzy `similarity()` (threshold 0.55, substring on word boundaries). Labels of only generic words («Bio», «Eier Schweiz»; `GENERIC_WORDS`) never match, except label phrases like «Bio Suisse» and a store name plus a word («Migros Bio»); the retry without the store name needs a distinctive word too. An entry with qualifier words (bio, demeter, knospe, kagfreiland, naturafarm, natura, silvestri, qualite, ip) matches only if the pack shows all of them (Naturaplan and Knospe imply bio, «Bio Suisse» implies Knospe).
+- Current curated source: `sts-label-kompass.json`, **generated** at the end of `scripts/build_shop_catalog.py`: the 66 Kompass ratings, catalog items with a Kompass grade as aliases (e.g. «Migros Bio Rind» → Knospe) and «Naturaplan Bio» → Knospe per product type (196 entries). Tiers SEHR_GUT/GUT/AUSREICHEND/UNBEFRIEDIGEND, metric `points`, `floor` flag.
+- Sort (`sortMatches`): non-AI first, then match score, then the worse rating (grade, then points) first: among equally good matches the scanner shows the cautious one. Labels sold only as unrated `floor` items without a grade (e.g. Retour aux Sources) are not in the scanner source and give no match.
 
 ## LLM-DB persistence
 
@@ -65,7 +65,7 @@ Defaults set in code:
 
 Both use `tool_choice` to force structured output.
 
-- Vision (`lib/vision.ts`) uses the `identify_product` tool with `productType` enum and free-form `labels` array; downstream fuzzy match catches variants. System prompt embeds the full catalog (190 labels).
+- Vision (`lib/vision.ts`) uses the `identify_product` tool with `productType` enum and free-form `labels` array; downstream fuzzy match catches variants. System prompt embeds the full catalog (196 labels).
 - Research (`lib/research.ts`) uses Anthropic `web_search_20250305` (beta tool) plus a `report_research` tool. Multi-turn loop, default 6 turns and 8 searches. Wall-time-sensitive on Cloudflare free tier.
 
 Cost ballpark: vision ~$0.01 per scan, research ~$0.02–0.05 per unknown combo (cached afterwards within the worker instance).
@@ -73,14 +73,13 @@ Cost ballpark: vision ~$0.01 per scan, research ~$0.02–0.05 per unknown combo 
 ## Scanner UI (`/scan`)
 
 - `app/scan/page.tsx` + interactive `app/Scanner.tsx` (client component). Uses the Label-Kompass source above.
-- Tabs: Foto / Manuell
+- Two mode tiles: Foto / Aus Liste wählen (no pills). Same `ScoreBox` (`components/ScoreBox.tsx`), rail and label logos as the rankings; the result scrolls into view.
 - Camera uses `<input type="file" accept="image/*" capture="environment">` (no `getUserMedia`, maximises mobile compatibility)
 - Client-side resize to max 1280 px before upload
-- Manual tab: product-type grid with emoji icons in `PRODUCT_ICONS`, then label tile list with tier dots
-- Result card: color-coded tier header (Kompass grade → green/yellow/orange/red), label, the source's secondary metric ("Punkte bis zur Bestwertung"), notes, citations, source attribution with link
-- AI source matches get a "KI-Recherche" chip in the header and show `notes` + `citations`
+- List mode: product tiles with the category glyphs, then labels best first with score box and logo (`/api/catalog` returns points and floor)
+- Result: tile with 0 to 100 score («≥» for floor entries, `entry.floor`), grade, rail, notes, caveat, citations as source links; other matches below as «Könnte auch sein»
 
-The "KI-Tiefenrecherche starten" button in the empty-match panel is currently **commented out** in `app/Scanner.tsx` (search for "Tiefenrecherche temporär deaktiviert"). The `/api/research` endpoint is still mounted; flip the comment to re-enable.
+The "KI-Tiefenrecherche" (`ResearchPanel` in `app/Scanner.tsx`) is **not rendered**; see the comment "Tiefenrecherche temporär deaktiviert" in `ResultPanel` for how to wire it back. The `/api/research` endpoint is still mounted.
 
 ## Env vars (Cloudflare Pages → Settings → Variables and Secrets)
 
@@ -110,7 +109,6 @@ The "KI-Tiefenrecherche starten" button in the empty-match panel is currently **
 
 - Persistence for the research cache (KV)
 - Whether to re-enable the KI-Tiefenrecherche button in the UI
-- Scanner shows STS points, the store view the 0 to 100 score; could be unified
 - Origin-country law note (no points) for imported turkey/lamb: offered to the user, not decided
 - Logos for ASC, Naturaplan, Migros Bio are missing
 

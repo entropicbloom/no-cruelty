@@ -6,11 +6,11 @@ export const runtime = "edge";
 export async function GET(): Promise<NextResponse> {
   const sources = loadSources();
   const productTypes = allProductTypes();
-  const labelsByType: Record<string, { label: string; tier: string; sourceId: string }[]> = {};
+  const labelsByType: Record<string, { label: string; tier: string; sourceId: string; points?: number; floor?: boolean }[]> = {};
   for (const src of sources) {
     for (const e of src.entries) {
       if (!labelsByType[e.productType]) labelsByType[e.productType] = [];
-      labelsByType[e.productType].push({ label: e.label, tier: e.tier, sourceId: src.id });
+      labelsByType[e.productType].push({ label: e.label, tier: e.tier, sourceId: src.id, points: e.metrics?.points, floor: e.floor });
     }
   }
   for (const pt of Object.keys(labelsByType)) {

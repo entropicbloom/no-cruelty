@@ -351,10 +351,20 @@ for i in items:
         cites.append({"title": "Beleg für die Zuordnung", "url": i["basisUrl"]})
     extra = {"notes": notes, "citations": cites}
     if i["kind"] == "floor":
+        extra["floor"] = True
         extra["caveat"] = "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein."
     if i.get("note"):
         extra["caveat"] = f"{extra.get('caveat', '')} {i['note']}".strip()
     add_scan(i["category"], i["label"], i["grade"], i["points"], **{k: v for k, v in extra.items() if v})
+
+# Coop's organic line carries the Knospe (Bio Suisse) on Swiss products; a pack showing only "Naturaplan Bio"
+# is rated as Knospe, not as one of its special lines (Natura-Beef, Demeter).
+for cat in SCAN_TYPES:
+    r = K.get((cat, "Knospe (Bio-Suisse)"))
+    if r:
+        add_scan(cat, "Naturaplan Bio", GRADE_KEY[r["grade"]], r["points"],
+                 notes="Bewertet als Knospe (Bio-Suisse). Coop Naturaplan Bio trägt bei Schweizer Produkten die Knospe.",
+                 citations=[{"title": "STS-Label-Kompass: Knospe (Bio-Suisse)", "url": r["url"]}])
 
 scan_source = {
     "id": "sts-label-kompass",
