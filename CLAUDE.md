@@ -19,7 +19,7 @@ Mobile web app «Tierwohl im Laden». Entry point: choose a store (Migros, Coop,
 Static frontend + serverless edge backend:
 
 - Static (CDN): `/`, all JS/CSS bundles
-- Edge Workers (`runtime = "edge"`): `/api/catalog`, `/api/identify`, `/api/lookup`, `/api/research`
+- Edge Workers (`runtime = "edge"`): `/api/identify`, `/api/lookup`, `/api/research`
 
 No Node.js filesystem at runtime. JSON data is imported via ESM (`import x from "../data/sources/foo.json"`) so it gets bundled into the worker at build time.
 
@@ -36,7 +36,7 @@ Cloudflare Workers free tier: 30 s wall time per request, 100 k req/day. Anthrop
 - Grade colour bands use derived thresholds (14.5/24.5/38.5/54); STS does not publish them. A grade word is shown only when the Kompass assigns it.
 - Matrix 2023 points are only roughly comparable with current Kompass points (method changed); /quellen says so.
 - Design: tiles and buttons with symbols, little running text (user wants it visual). Familjen Grotesk, paper #edf0e8, ink #1e2b23, hand-drawn animal and product SVGs in `components/Animals.tsx` (product icon for dairy, eggs, sausage, pasta, mayo), rail in `components/Rail.tsx`. Score boxes use the dark `GRADE_TEXT` shades for white-text contrast. Avoid generic UI elements (pills, pulsing dots).
-- Logos: stores in `public/stores` (Wikimedia Commons, public domain/CC0), labels in `public/labels` (from the STS-Label-Kompass site; MSC, GLOBALG.A.P., EU-Bio from Commons). `components/LabelLogo.tsx` shows a logo only when the label is named in the product name, never from the rating basis. Sources named on /quellen.
+- Logos: stores in `public/stores` (Wikimedia Commons, public domain/CC0; `coop.svg` is the Swiss orange logo, Commons «Coop.svg», viewBox added), labels in `public/labels` (from the STS-Label-Kompass site; MSC, GLOBALG.A.P., EU-Bio from Commons). `components/LabelLogo.tsx` shows a logo only when the label is named in the product name, never from the rating basis. Sources named on /quellen.
 - Agent text: `scripts/build_agent_docs.mjs` (runs as `prebuild`/`predev`) writes `public/llms.txt`, `public/quellen.md`, `public/<store>.md`, `public/<store>/<category>.md`, `public/daten/katalog.json`, `public/recherche/*`. Generated, gitignored.
 - Audit history: `research/audit-2026-11-29.md`.
 
@@ -73,10 +73,10 @@ Cost ballpark: vision ~$0.01 per scan, research ~$0.02–0.05 per unknown combo 
 ## Scanner UI (`/scan`)
 
 - `app/scan/page.tsx` + interactive `app/Scanner.tsx` (client component). Uses the Label-Kompass source above.
-- Two mode tiles: Foto / Aus Liste wählen (no pills). Same `ScoreBox` (`components/ScoreBox.tsx`), rail and label logos as the rankings; the result scrolls into view.
+- Photo only (the list mode was removed; the rankings per store cover that). Same `ScoreBox` (`components/ScoreBox.tsx`), rail and label logos as the rankings; the result scrolls into view.
 - Camera uses `<input type="file" accept="image/*" capture="environment">` (no `getUserMedia`, maximises mobile compatibility)
 - Client-side resize to max 1280 px before upload
-- List mode: product tiles with the category glyphs, then labels best first with score box and logo (`/api/catalog` returns points and floor)
+- No match: links to the store rankings (`/`)
 - Result: tile with 0 to 100 score («≥» for floor entries, `entry.floor`), grade, rail, notes, caveat, citations as source links; other matches below as «Könnte auch sein»
 
 The "KI-Tiefenrecherche" (`ResearchPanel` in `app/Scanner.tsx`) is **not rendered**; see the comment "Tiefenrecherche temporär deaktiviert" in `ResultPanel` for how to wire it back. The `/api/research` endpoint is still mounted.

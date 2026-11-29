@@ -1,36 +1,19 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
-import { CameraIcon, CategoryGlyph } from "../components/Animals";
+import { CameraIcon } from "../components/Animals";
 import { LabelLogo } from "../components/LabelLogo";
 import { Rail } from "../components/Rail";
 import { ScoreBox } from "../components/ScoreBox";
 import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, welfareScore, type Grade } from "../lib/shop";
-
-type Mode = "camera" | "manual";
-
-interface CatalogLabel {
-  label: string;
-  tier: string;
-  sourceId: string;
-  points?: number;
-  floor?: boolean;
-}
-
-interface Catalog {
-  productTypes: Record<string, { de: string; en: string; sources: string[] }>;
-  labelsByProductType: Record<string, CatalogLabel[]>;
-  sources: { id: string; name: string; url: string; region: string }[];
-}
 
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
 const asGrade = (tier: string): Grade | null => (tier in GRADE_NAMES ? (tier as Grade) : null);
 const categoryOf = (productType: string) => CATEGORIES.find((c) => c.id === productType);
 
 export default function Scanner() {
-  const [mode, setMode] = useState<Mode>("camera");
-  const [catalog, setCatalog] = useState<Catalog | null>(null);
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<IdentifyResult | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -42,13 +25,6 @@ export default function Scanner() {
   useEffect(() => {
     if (result) resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [result]);
-
-  useEffect(() => {
-    fetch("/api/catalog")
-      .then((r) => r.json())
-      .then(setCatalog)
-      .catch(() => setError("Die Label-Liste konnte nicht geladen werden. Seite neu laden."));
-  }, []);
 
   async function handleFile(file: File) {
     setBusy(true);
@@ -73,43 +49,9 @@ export default function Scanner() {
     }
   }
 
-  async function manualLookup(productType: string, label: string) {
-    setBusy(true);
-    setError(null);
-    setResult(null);
-    setPreview(null);
-    try {
-      const res = await fetch("/api/lookup", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ productType, label }),
-      });
-      const json = await res.json();
-      if (!res.ok) throw new Error(json.error ?? "Nachschlagen fehlgeschlagen.");
-      setResult(json);
-    } catch (e) {
-      setError(e instanceof Error ? e.message : String(e));
-    } finally {
-      setBusy(false);
-    }
-  }
-
-  const switchMode = (m: Mode) => {
-    setMode(m);
-    setResult(null);
-    setError(null);
-    setPreview(null);
-  };
-
   return (
     <div className="flex flex-col gap-5">
-      <ModeTiles mode={mode} setMode={switchMode} />
-
-      {mode === "camera" ? (
-        <CameraPanel busy={busy} preview={preview} onPick={() => fileRef.current?.click()} />
-      ) : (
-        <ManualPanel catalog={catalog} onPick={manualLookup} busy={busy} />
-      )}
+      <CameraPanel busy={busy} preview={preview} onPick={() => fileRef.current?.click()} />
 
       <input
         ref={fileRef}
@@ -124,7 +66,7 @@ export default function Scanner() {
         }}
       />
 
-      {busy && <Notice>{mode === "camera" ? "Foto wird ausgewertet …" : "Wird nachgeschlagen …"}</Notice>}
+      {busy && <Notice>Foto wird ausgewertet …</Notice>}
       {error && <Notice error>{error}</Notice>}
       {result && (
         <div ref={resultRef} className="scroll-mt-4">
@@ -194,36 +136,6 @@ function ResearchPanel({
 }
 
 
-function ListIcon() {
-  return (
-    <svg width="32" height="27" viewBox="0 0 28 24" fill="none" aria-hidden>
-      <rect x="3" y="3" width="22" height="18" rx="2" fill="#fbfcf8" stroke="var(--ink)" strokeWidth="1.6" />
-      <path d="M8 9h12M8 13h12M8 17h7" stroke="var(--ink)" strokeWidth="1.6" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-function ModeTiles({ mode, setMode }: { mode: Mode; setMode: (m: Mode) => void }) {
-  const tile = (m: Mode, icon: React.ReactNode, label: string) => (
-    <button
-      onClick={() => setMode(m)}
-      aria-pressed={mode === m}
-      className={`flex items-center gap-3 rounded-2xl border bg-white p-3.5 text-left text-[15px] font-medium leading-tight shadow-[0_1px_0_#cdd4c6] active:translate-y-px ${
-        mode === m ? "border-ink ring-1 ring-ink" : "border-line text-ink/70"
-      }`}
-    >
-      {icon}
-      {label}
-    </button>
-  );
-  return (
-    <div className="grid grid-cols-2 gap-3">
-      {tile("camera", <CameraIcon size={32} />, "Foto")}
-      {tile("manual", <ListIcon />, "Aus Liste wählen")}
-    </div>
-  );
-}
-
 function CameraPanel({ busy, preview, onPick }: { busy: boolean; preview: string | null; onPick: () => void }) {
   return (
     <div className="flex flex-col gap-3">
@@ -255,75 +167,12 @@ function CameraPanel({ busy, preview, onPick }: { busy: boolean; preview: string
         </button>
       )}
       <p className="text-[12px] leading-snug text-muted">
-        Die Erkennung kann sich irren. Im Zweifel «Aus Liste wählen».
+        Die Erkennung kann sich irren. Im Zweifel in der{" "}
+        <Link href="/" className={A}>
+          Rangliste deines Ladens
+        </Link>{" "}
+        nachsehen.
       </p>
-    </div>
-  );
-}
-
-function ManualPanel({
-  catalog,
-  onPick,
-  busy,
-}: {
-  catalog: Catalog | null;
-  onPick: (productType: string, label: string) => void;
-  busy: boolean;
-}) {
-  const [productType, setProductType] = useState<string | null>(null);
-  const labels = useMemo(() => {
-    if (!catalog || !productType) return [];
-    const list = catalog.labelsByProductType[productType] ?? [];
-    // best first, like the rankings
-    return [...list].sort((a, b) => (a.points ?? 99) - (b.points ?? 99) || a.label.localeCompare(b.label, "de"));
-  }, [catalog, productType]);
-
-  if (!catalog) return <Notice>Lade …</Notice>;
-
-  return (
-    <div className="flex flex-col gap-5">
-      <section>
-        <h2 className="mb-2 text-[15px] font-medium text-muted">Produkt</h2>
-        <div className="grid grid-cols-3 gap-2.5">
-          {Object.entries(catalog.productTypes).map(([key, names]) => {
-            const cat = categoryOf(key);
-            return (
-              <button
-                key={key}
-                onClick={() => setProductType(key)}
-                aria-pressed={productType === key}
-                className={`flex flex-col items-center gap-2 rounded-2xl border bg-white px-1.5 pb-3 pt-4 shadow-[0_1px_0_#cdd4c6] ${
-                  productType === key ? "border-ink ring-1 ring-ink" : "border-line"
-                }`}
-              >
-                {cat && <CategoryGlyph animal={cat.animal} product={cat.product} size={46} />}
-                <span className="text-[13.5px] font-medium leading-tight">{cat?.name ?? names.de}</span>
-              </button>
-            );
-          })}
-        </div>
-      </section>
-
-      {productType && (
-        <section>
-          <h2 className="mb-2 text-[15px] font-medium text-muted">Label oder Marke auf der Packung</h2>
-          <ul className="space-y-2">
-            {labels.map((l) => (
-              <li key={l.label}>
-                <button
-                  disabled={busy}
-                  onClick={() => onPick(productType, l.label)}
-                  className="flex w-full items-center gap-3 rounded-2xl border border-line bg-white p-2.5 text-left shadow-[0_1px_0_#cdd4c6] disabled:opacity-50"
-                >
-                  <ScoreBox grade={asGrade(l.tier)} points={l.points} floor={l.floor} />
-                  <span className="min-w-0 flex-1 text-[15.5px] font-medium leading-snug">{l.label}</span>
-                  <LabelLogo item={l} size={32} />
-                </button>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
     </div>
   );
 }
@@ -345,7 +194,11 @@ function ResultPanel({ result }: { result: IdentifyResult }) {
           {result.productTypeDe
             ? `Erkannt als ${result.productTypeDe}, aber kein bewertetes Label.`
             : "Kein Fleisch, keine Eier und keine Milch erkannt, oder das Label ist nicht bewertet."}{" "}
-          Versuche es mit «Aus Liste wählen» oder in der Laden-Ansicht.
+          Versuche ein neues Foto oder sieh in der{" "}
+          <Link href="/" className={A}>
+            Rangliste deines Ladens
+          </Link>{" "}
+          nach.
         </p>
         {result.detectedLabels.length > 0 && (
           <p className="text-[13px] text-muted">Erkannt: {result.detectedLabels.join(", ")}</p>
