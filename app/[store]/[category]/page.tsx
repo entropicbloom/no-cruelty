@@ -200,7 +200,7 @@ function railAnimal(it: ShopItem, cat: Category): AnimalKey {
 function verdict(it: ShopItem): { text: string; color?: string } | null {
   if (it.grade) return { text: `${it.kind === "floor" ? "mindestens " : ""}${GRADE_NAMES[it.grade]}`, color: GRADE_TEXT[it.grade] };
   if (it.points != null) return { text: it.kind === "floor" ? "Mindestwert, ältere STS-Punkte" : "ältere STS-Punkte" };
-  if (it.aliScore != null) return { text: `Zertifikat ${it.ratedAs ?? ""}`.trim() };
+  if (it.aliScore != null) return { text: `${it.kind === "floor" ? "mindestens " : ""}Zertifikat ${it.ratedAs ?? ""}`.trim() };
   return null;
 }
 
@@ -324,6 +324,7 @@ function Explanation({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; 
   if (it.aliScore != null && !it.grade) {
     return (
       <p>
+        {it.kind === "floor" ? "Mindestens wie " : ""}
         {it.ratedAs ?? it.label}: {it.aliScore} von 10 Punkten im Benchmark von {link}.
       </p>
     );

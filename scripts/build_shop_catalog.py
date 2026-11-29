@@ -168,13 +168,17 @@ def corrected_entries():
     by_id = {}
     for e in mapping["entries"]:
         by_id[make_id(e)] = dict(e)
-    unknown = [i for i in list(C.SET) + list(C.REMOVE) + list(C.LABELS) + list(C.MERGE_EVIDENCE) if i not in by_id]
+    unknown = [i for i in list(C.SET) + list(C.APPEND) + list(C.REMOVE) + list(C.LABELS) + list(C.MERGE_EVIDENCE) if i not in by_id]
     if unknown:
         sys.exit(f"corrections reference unknown ids: {unknown}")
     for i, src in C.MERGE_EVIDENCE.items():
         by_id[i]["evidence"] = list(dict.fromkeys(by_id[i].get("evidence", []) + by_id[src].get("evidence", [])))
     for i, fields in C.SET.items():
         by_id[i].update(fields)
+    for i, (extra, urls) in C.APPEND.items():
+        if extra:
+            by_id[i]["noteDe"] = f"{by_id[i].get('noteDe') or ''} {extra}".strip()
+        by_id[i]["evidence"] = list(dict.fromkeys(by_id[i].get("evidence", []) + urls))
     for i in C.REMOVE:
         del by_id[i]
     out = [(i, e, C.LABELS.get(i)) for i, e in by_id.items()]
@@ -240,6 +244,13 @@ for iid, e, label_fix in corrected_entries():
     elif kind == "floor" and d.get("source") == "coop-tierwohlmatrix-2023":
         # floor from the 2023 matrix (lamb): points only, no grade
         it.update(points=e["points"], sourceId=d["source"], sourceUrl=d.get("url"), ratedAs=d.get("label"))
+    elif kind in ("mapped", "floor") and d.get("source") == "ali-benchmark-2026":
+        # farmed fish rated via the certificate a label requires (e.g. Knospe shrimp must be Naturland)
+        if e.get("aliScore") is None:
+            problems.append(f"{iid} ALI {kind} without score")
+            it["kind"] = "none"
+        else:
+            it.update(aliScore=e["aliScore"], sourceId="ali-benchmark-2026", sourceUrl=d.get("url"), ratedAs=d.get("label"))
     elif kind in ("direct", "mapped", "floor"):
         kcat = e["category"] if e["category"] in ("beef", "veal", "pork", "chicken", "eggs", "milk") else d.get("category")
         key = (kcat, e["kompassLabel"])

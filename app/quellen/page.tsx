@@ -74,7 +74,9 @@ export default function Quellen() {
             <dd className="text-muted">
               Ist ein Label gar nicht bewertet, steht das Produkt beim Wert, den die Herkunft mindestens garantiert: das
               Schweizer oder das EU-Gesetz. Für Bio ohne Knospe ist das RAUS, weil die Schweizer Bio-Verordnung regelmässigen
-              Auslauf verlangt. Die gestrichelte Linie heisst: kann besser sein. Essen mit Herz hatte einige Bio-Linien bis
+              Auslauf verlangt. Garantiert ein Händler selbst einen Mindeststandard, etwa Lidl für frisches Geflügel, steht
+              das Produkt bei diesem Wert, mit dem Hinweis, dass es eine Angabe des Händlers ist. Die gestrichelte Linie heisst:
+              kann besser sein. Essen mit Herz hatte einige Bio-Linien bis
               Mai 2026 deutlich besser bewertet, das steht beim Eintrag.
             </dd>
           </div>
@@ -82,14 +84,17 @@ export default function Quellen() {
             <dt className="font-medium">Zuchtfisch</dt>
             <dd className="text-muted">
               Zertifikate wie ASC oder GLOBALG.A.P. bewertet das Aquatic Life Institute auf einer eigenen Skala von 0 bis 10.
-              Diese Einträge stehen in einer eigenen Liste.
+              Diese Einträge stehen in einer eigenen Liste. Bio-Fisch ist dort nicht bewertet. Schreibt ein Label ein
+              bewertetes Zertifikat vor, etwa Bio Suisse für Crevetten Naturland, gilt dessen Wert als Mindestwert.
             </dd>
           </div>
           <div>
             <dt className="font-medium">Ohne Bewertung</dt>
             <dd className="text-muted">
               Für Wildfang, Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung der Labels, ebenso wenn
-              die Herkunft unklar ist. Diese Produkte stehen trotzdem in der Liste, damit du siehst, was es gibt.
+              die Herkunft unklar ist. Diese Produkte stehen trotzdem in der Liste, damit du siehst, was es gibt. Wo
+              Tierschutzorganisationen, Gesetze oder Händler etwas Belegtes dazu sagen, steht es als Hinweis beim Eintrag,
+              ohne Punkte.
             </dd>
           </div>
         </dl>
