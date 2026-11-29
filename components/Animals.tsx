@@ -1,0 +1,231 @@
+// Small hand-built animal and product glyphs. All share one style:
+// soft fill, 1.6 ink outline, dot eye. viewBox 48x36 for animals, 20x20 for products.
+
+import type { SVGProps } from "react";
+
+const INK = "var(--ink, #1e2b23)";
+const S = { stroke: INK, strokeWidth: 1.6, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
+
+type P = SVGProps<SVGSVGElement> & { size?: number };
+
+function Svg({ size = 48, children, vb = "0 0 48 36", ...rest }: P & { vb?: string }) {
+  const [, , w, h] = vb.split(" ").map(Number);
+  return (
+    <svg width={size} height={(size * h) / w} viewBox={vb} fill="none" aria-hidden {...rest}>
+      {children}
+    </svg>
+  );
+}
+
+export function Cow(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M17 31v-6M22 31v-5M35 31v-5M40 31v-6" {...S} />
+      <rect x="14" y="11" width="29" height="16" rx="8" fill="#fbfcf8" {...S} />
+      <path d="M21 13c3 0 4 2 3 4s-4 2-5 0 0-4 2-4ZM33 19c2 0 4 1 3 3s-4 2-5 1 0-4 2-4ZM38 12c2 0 3 1 2 3" fill={INK} />
+      <path d="M43 14c3 2 3 6 2 9" {...S} />
+      <path d="M45 23l1 2" {...S} strokeWidth={2.4} />
+      <path d="M7 9l-2-4M15 8l2-4" {...S} />
+      <ellipse cx="4.6" cy="11.4" rx="2.6" ry="1.6" fill="#fbfcf8" {...S} transform="rotate(-20 4.6 11.4)" />
+      <rect x="6" y="7" width="11" height="13" rx="5.5" fill="#fbfcf8" {...S} />
+      <ellipse cx="11.5" cy="19" rx="6" ry="4" fill="#f1c9bf" {...S} />
+      <circle cx="9.3" cy="19" r=".8" fill={INK} />
+      <circle cx="13.7" cy="19" r=".8" fill={INK} />
+      <circle cx="9" cy="12.5" r="1.1" fill={INK} />
+      <circle cx="14" cy="12.5" r="1.1" fill={INK} />
+    </Svg>
+  );
+}
+
+export function Calf(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M20 31v-7M24 31v-6M34 31v-6M38 31v-7" {...S} />
+      <rect x="17" y="14" width="24" height="13" rx="6.5" fill="#f3e6d6" {...S} />
+      <path d="M41 16c2 2 2 5 1 7" {...S} />
+      <ellipse cx="7" cy="12.5" rx="3" ry="1.7" fill="#f3e6d6" {...S} transform="rotate(-25 7 12.5)" />
+      <rect x="9" y="8" width="11" height="13" rx="5.5" fill="#f3e6d6" {...S} />
+      <ellipse cx="14.5" cy="19.5" rx="5" ry="3.4" fill="#f1c9bf" {...S} />
+      <circle cx="12.6" cy="19.6" r=".7" fill={INK} />
+      <circle cx="16.4" cy="19.6" r=".7" fill={INK} />
+      <circle cx="12" cy="13.5" r="1.1" fill={INK} />
+      <circle cx="17" cy="13.5" r="1.1" fill={INK} />
+    </Svg>
+  );
+}
+
+export function Pig(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M17 31v-4M23 31v-3M33 31v-3M38 31v-4" {...S} />
+      <path d="M42 17c3-1 4 1 3 2s-2 0-1-1 2-1 3 0" {...S} />
+      <ellipse cx="27" cy="20" rx="16" ry="10" fill="#f2c4ba" {...S} />
+      <path d="M14 12l1-6 5 4" fill="#f2c4ba" {...S} />
+      <ellipse cx="9.5" cy="21" rx="3.4" ry="4" fill="#eaa99c" {...S} />
+      <circle cx="8.6" cy="21" r=".7" fill={INK} />
+      <circle cx="10.6" cy="21" r=".7" fill={INK} />
+      <circle cx="15.5" cy="16" r="1.1" fill={INK} />
+      <path d="M17 24c1 1 2 1 3 0" {...S} />
+    </Svg>
+  );
+}
+
+export function Hen(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M22 28v4l-2 1M27 28v4l2 1" {...S} />
+      <path d="M33 10c4-3 8-2 9 1-2 0-3 1-3 3 2 0 3 1 3 3l-3 1" fill="#fbfcf8" {...S} />
+      <path d="M14 16c0-5 3-8 7-8s6 3 6 6c0 2 3 3 6 1 4-2 8 0 8 5 0 6-6 10-13 10-8 0-14-5-14-14Z" fill="#fbfcf8" {...S} />
+      <path d="M17 8c0-2 2-3 3-1 1-2 3-2 3 0 2-1 3 1 2 2" fill="#c9433a" {...S} />
+      <path d="M14 13l-4 2 4 1" fill="#e8b04a" {...S} />
+      <path d="M15 17c0 2 1 3 2 3s1-2 0-3" fill="#c9433a" {...S} />
+      <path d="M23 21c3 3 8 3 11 0" {...S} />
+      <circle cx="18.5" cy="12.5" r="1.1" fill={INK} />
+    </Svg>
+  );
+}
+
+export function Turkey(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M22 28v4l-2 1M27 28v4l2 1" {...S} />
+      <path d="M30 25c-6-4-6-16 2-20 4-2 8-1 10 2 3 4 2 12-2 16" fill="#c99a6b" {...S} />
+      <path d="M33 22c-2-4-1-10 2-12M38 21c1-4 1-8-1-11" {...S} />
+      <ellipse cx="26" cy="21" rx="11" ry="8" fill="#8f6446" {...S} />
+      <path d="M17 18c-1-3-1-7 0-9" {...S} strokeWidth={3.4} stroke="#d9c7b2" />
+      <path d="M17 18c-1-3-1-7 0-9" {...S} />
+      <circle cx="17" cy="8" r="3" fill="#d9c7b2" {...S} />
+      <path d="M14 8l-3 1 3 1" fill="#e8b04a" {...S} />
+      <path d="M14.5 10c-1 2-1 4 0 5" stroke="#c9433a" strokeWidth={1.8} strokeLinecap="round" />
+      <circle cx="17" cy="7.4" r=".9" fill={INK} />
+    </Svg>
+  );
+}
+
+export function Sheep(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M19 31v-5M24 31v-5M33 31v-5M38 31v-5" {...S} strokeWidth={2} />
+      <path
+        d="M16 18c-2-4 2-8 6-6 1-4 7-5 9-1 3-3 8-1 8 3 4 0 6 5 3 8 2 3-1 7-5 6-2 3-7 3-9 1-3 2-8 1-9-2-4 0-6-6-3-9Z"
+        fill="#f4efe2"
+        {...S}
+      />
+      <ellipse cx="11" cy="17" rx="5" ry="6.5" fill="#3a3a34" {...S} />
+      <ellipse cx="6.5" cy="13.5" rx="2.6" ry="1.4" fill="#3a3a34" {...S} transform="rotate(-25 6.5 13.5)" />
+      <ellipse cx="15.5" cy="13.5" rx="2.6" ry="1.4" fill="#3a3a34" {...S} transform="rotate(25 15.5 13.5)" />
+      <path d="M9 12c1-2 3-2 4 0" stroke="#f4efe2" strokeWidth={2.4} strokeLinecap="round" />
+      <circle cx="9.3" cy="16" r="1" fill="#fbfcf8" />
+      <circle cx="12.7" cy="16" r="1" fill="#fbfcf8" />
+    </Svg>
+  );
+}
+
+export function Rabbit(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M17 13c-3-5-3-10-1-11 2 0 4 5 4 10M21 12c0-5 2-10 4-9s1 6-2 10" fill="#d8c8b3" {...S} />
+      <circle cx="40" cy="22" r="3" fill="#fbfcf8" {...S} />
+      <path d="M22 31c-6 0-9-3-9-7 0-6 7-11 15-11s12 5 12 11c0 4-3 7-7 7Z" fill="#d8c8b3" {...S} />
+      <circle cx="17" cy="19" r="6" fill="#d8c8b3" {...S} />
+      <circle cx="15.5" cy="18" r="1.1" fill={INK} />
+      <path d="M11.5 20.5l.6.6" {...S} strokeWidth={2} stroke="#d47f7f" />
+      <path d="M27 31c0-3 2-4 4-4" {...S} />
+    </Svg>
+  );
+}
+
+export function Fish(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M36 18l9-7v14Z" fill="#9fbac6" {...S} />
+      <path d="M5 18c5-8 14-11 22-9 5 1 9 5 10 9-1 4-5 8-10 9-8 2-17-1-22-9Z" fill="#b9cfd8" {...S} />
+      <path d="M20 9c2-3 6-4 8-3l-1 4" fill="#9fbac6" {...S} />
+      <path d="M16 12c2 3 2 9 0 12" {...S} />
+      <path d="M24 16c2 1 2 3 0 4M28 15c2 1 2 4 0 6" {...S} strokeWidth={1.1} />
+      <circle cx="11" cy="16.5" r="1.2" fill={INK} />
+      <path d="M6 20c1 .6 2 .6 3 0" {...S} />
+    </Svg>
+  );
+}
+
+// ---------- tiny product glyphs (shown next to the animal for derived categories) ----------
+
+function Mini({ children, size = 20 }: { children: React.ReactNode; size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 20 20" fill="none" aria-hidden>
+      {children}
+    </svg>
+  );
+}
+
+export const MilkCarton = ({ size }: { size?: number }) => (
+  <Mini size={size}>
+    <path d="M6 7l2-4h4l2 4v10H6Z" fill="#fbfcf8" {...S} />
+    <path d="M6 7h8M8 3l2 4" {...S} />
+    <path d="M6 11h8v3H6Z" fill="#8fb3c9" />
+  </Mini>
+);
+export const CheeseWedge = ({ size }: { size?: number }) => (
+  <Mini size={size}>
+    <path d="M3 14V9l13-5v10Z" fill="#f0cf6a" {...S} />
+    <path d="M3 9h13" {...S} />
+    <circle cx="7" cy="11.8" r="1" fill={INK} />
+    <circle cx="12" cy="11" r="1.3" fill={INK} />
+  </Mini>
+);
+export const ButterBlock = ({ size }: { size?: number }) => (
+  <Mini size={size}>
+    <path d="M3 10l4-3h10l-4 3Z" fill="#f6e3a1" {...S} />
+    <path d="M3 10h10v5H3ZM13 10l4-3v5l-4 3" fill="#f2d679" {...S} />
+  </Mini>
+);
+export const YogurtCup = ({ size }: { size?: number }) => (
+  <Mini size={size}>
+    <path d="M4 6h12l-1.5 10h-9Z" fill="#fbfcf8" {...S} />
+    <path d="M3.5 4h13v2h-13Z" fill="#c9a3c4" {...S} />
+  </Mini>
+);
+export const EggShape = ({ size }: { size?: number }) => (
+  <Mini size={size}>
+    <path d="M10 3c3 0 5.5 5 5.5 8.5S13 17 10 17s-5.5-2-5.5-5.5S7 3 10 3Z" fill="#f3e2c8" {...S} />
+  </Mini>
+);
+export const Sausage = ({ size }: { size?: number }) => (
+  <Mini size={size}>
+    <path d="M4 13c0-5 5-9 11-8 2 .5 2 3 0 3-4 0-7 3-7 6 0 2-4 2-4-1Z" fill="#c9776a" {...S} />
+    <path d="M3 15l-1 1M17 5l1-1" {...S} />
+  </Mini>
+);
+export const Noodle = ({ size }: { size?: number }) => (
+  <Mini size={size}>
+    <path d="M3 8c2-3 4 3 7 0s4 3 7 0M3 12c2-3 4 3 7 0s4 3 7 0" stroke="#d9a441" strokeWidth={2.4} strokeLinecap="round" />
+    <path d="M3 8c2-3 4 3 7 0s4 3 7 0M3 12c2-3 4 3 7 0s4 3 7 0" {...S} strokeWidth={0.9} />
+  </Mini>
+);
+
+// ---------- lookup by key ----------
+
+const ANIMALS = { cow: Cow, calf: Calf, pig: Pig, hen: Hen, turkey: Turkey, sheep: Sheep, rabbit: Rabbit, fish: Fish };
+const PRODUCTS = { milk: MilkCarton, cheese: CheeseWedge, butter: ButterBlock, yogurt: YogurtCup, egg: EggShape, sausage: Sausage, noodle: Noodle };
+
+export function AnimalGlyph({ animal, size = 48, className, style }: { animal: keyof typeof ANIMALS; size?: number; className?: string; style?: React.CSSProperties }) {
+  const C = ANIMALS[animal];
+  return <C size={size} className={className} style={style} />;
+}
+
+/** Animal with an optional small product sitting at its feet. */
+export function CategoryGlyph({ animal, product, size = 56 }: { animal: keyof typeof ANIMALS; product?: keyof typeof PRODUCTS; size?: number }) {
+  const A = ANIMALS[animal];
+  const Pr = product ? PRODUCTS[product] : null;
+  return (
+    <span className="relative inline-block" style={{ width: size, height: (size * 36) / 48 }}>
+      <A size={size} />
+      {Pr && (
+        <span className="absolute" style={{ right: -size * 0.12, bottom: -size * 0.06 }}>
+          <Pr size={size * 0.42} />
+        </span>
+      )}
+    </span>
+  );
+}

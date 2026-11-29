@@ -1,0 +1,392 @@
+{
+ "source": "coop-tierwohlmatrix-2023",
+ "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
+ "note": "STS points (0-54, lower is better) as published by Coop, PDF created 2023-05-25. Transcribed 2026-11-29 from the PDF table; only rows used by the app. Colour bands in the PDF are Coop's own and are not used.",
+ "columns": [
+  "pork",
+  "beef",
+  "veal",
+  "eggs",
+  "milk",
+  "chicken",
+  "turkey",
+  "lamb"
+ ],
+ "ratings": [
+  {
+   "category": "pork",
+   "label": "Bio Suisse (Knospe) / Coop Naturaplan",
+   "points": 17
+  },
+  {
+   "category": "beef",
+   "label": "Bio Suisse (Knospe) / Coop Naturaplan",
+   "points": 17
+  },
+  {
+   "category": "veal",
+   "label": "Bio Suisse (Knospe) / Coop Naturaplan",
+   "points": 23
+  },
+  {
+   "category": "eggs",
+   "label": "Bio Suisse (Knospe) / Coop Naturaplan",
+   "points": 12
+  },
+  {
+   "category": "milk",
+   "label": "Bio Suisse (Knospe) / Coop Naturaplan",
+   "points": 17
+  },
+  {
+   "category": "chicken",
+   "label": "Bio Suisse (Knospe) / Coop Naturaplan",
+   "points": 8
+  },
+  {
+   "category": "turkey",
+   "label": "Bio Suisse (Knospe) / Coop Naturaplan",
+   "points": 12
+  },
+  {
+   "category": "pork",
+   "label": "Demeter",
+   "points": 17
+  },
+  {
+   "category": "beef",
+   "label": "Demeter",
+   "points": 16
+  },
+  {
+   "category": "veal",
+   "label": "Demeter",
+   "points": 23
+  },
+  {
+   "category": "eggs",
+   "label": "Demeter",
+   "points": 10
+  },
+  {
+   "category": "milk",
+   "label": "Demeter",
+   "points": 16
+  },
+  {
+   "category": "chicken",
+   "label": "Demeter",
+   "points": 6
+  },
+  {
+   "category": "pork",
+   "label": "IP-Suisse",
+   "points": 21
+  },
+  {
+   "category": "beef",
+   "label": "IP-Suisse",
+   "points": 23
+  },
+  {
+   "category": "veal",
+   "label": "IP-Suisse",
+   "points": 23
+  },
+  {
+   "category": "eggs",
+   "label": "IP-Suisse",
+   "points": 20
+  },
+  {
+   "category": "milk",
+   "label": "IP-Suisse",
+   "points": 19
+  },
+  {
+   "category": "chicken",
+   "label": "IP-Suisse",
+   "points": 20
+  },
+  {
+   "category": "turkey",
+   "label": "IP-Suisse",
+   "points": 23
+  },
+  {
+   "category": "pork",
+   "label": "Coop Naturafarm",
+   "points": 21
+  },
+  {
+   "category": "beef",
+   "label": "Coop Naturafarm",
+   "points": 8
+  },
+  {
+   "category": "veal",
+   "label": "Coop Naturafarm",
+   "points": 9
+  },
+  {
+   "category": "eggs",
+   "label": "Coop Naturafarm",
+   "points": 13
+  },
+  {
+   "category": "chicken",
+   "label": "Coop Naturafarm",
+   "points": 4
+  },
+  {
+   "category": "pork",
+   "label": "Suisse Garantie",
+   "points": 37
+  },
+  {
+   "category": "beef",
+   "label": "Suisse Garantie",
+   "points": 35
+  },
+  {
+   "category": "veal",
+   "label": "Suisse Garantie",
+   "points": 35
+  },
+  {
+   "category": "eggs",
+   "label": "Suisse Garantie",
+   "points": 31
+  },
+  {
+   "category": "milk",
+   "label": "Suisse Garantie",
+   "points": 36
+  },
+  {
+   "category": "chicken",
+   "label": "Suisse Garantie",
+   "points": 32
+  },
+  {
+   "category": "pork",
+   "label": "Schweizer Tierschutzverordnung",
+   "points": 37
+  },
+  {
+   "category": "beef",
+   "label": "Schweizer Tierschutzverordnung",
+   "points": 35
+  },
+  {
+   "category": "veal",
+   "label": "Schweizer Tierschutzverordnung",
+   "points": 35
+  },
+  {
+   "category": "eggs",
+   "label": "Schweizer Tierschutzverordnung",
+   "points": 39
+  },
+  {
+   "category": "milk",
+   "label": "Schweizer Tierschutzverordnung",
+   "points": 37
+  },
+  {
+   "category": "chicken",
+   "label": "Schweizer Tierschutzverordnung",
+   "points": 40
+  },
+  {
+   "category": "turkey",
+   "label": "Schweizer Tierschutzverordnung",
+   "points": 42
+  },
+  {
+   "category": "lamb",
+   "label": "Schweizer Tierschutzverordnung",
+   "points": 35
+  },
+  {
+   "category": "pork",
+   "label": "BTS",
+   "points": 31
+  },
+  {
+   "category": "beef",
+   "label": "BTS",
+   "points": 30
+  },
+  {
+   "category": "eggs",
+   "label": "BTS",
+   "points": 34
+  },
+  {
+   "category": "milk",
+   "label": "BTS",
+   "points": 31
+  },
+  {
+   "category": "chicken",
+   "label": "BTS",
+   "points": 32
+  },
+  {
+   "category": "turkey",
+   "label": "BTS",
+   "points": 33
+  },
+  {
+   "category": "pork",
+   "label": "RAUS",
+   "points": 30
+  },
+  {
+   "category": "beef",
+   "label": "RAUS",
+   "points": 31
+  },
+  {
+   "category": "veal",
+   "label": "RAUS",
+   "points": 29
+  },
+  {
+   "category": "eggs",
+   "label": "RAUS",
+   "points": 25
+  },
+  {
+   "category": "milk",
+   "label": "RAUS",
+   "points": 25
+  },
+  {
+   "category": "chicken",
+   "label": "RAUS",
+   "points": 23
+  },
+  {
+   "category": "turkey",
+   "label": "RAUS",
+   "points": 28
+  },
+  {
+   "category": "milk",
+   "label": "Swiss Milk Green",
+   "points": 28
+  },
+  {
+   "category": "pork",
+   "label": "BTS & RAUS",
+   "points": 28
+  },
+  {
+   "category": "beef",
+   "label": "BTS & RAUS",
+   "points": 31
+  },
+  {
+   "category": "eggs",
+   "label": "BTS & RAUS",
+   "points": 24
+  },
+  {
+   "category": "milk",
+   "label": "BTS & RAUS",
+   "points": 23
+  },
+  {
+   "category": "chicken",
+   "label": "BTS & RAUS",
+   "points": 22
+  },
+  {
+   "category": "turkey",
+   "label": "BTS & RAUS",
+   "points": 25
+  },
+  {
+   "category": "pork",
+   "label": "EU Tierschutzverordnung",
+   "points": 45
+  },
+  {
+   "category": "beef",
+   "label": "EU Tierschutzverordnung",
+   "points": 46
+  },
+  {
+   "category": "veal",
+   "label": "EU Tierschutzverordnung",
+   "points": 46
+  },
+  {
+   "category": "eggs",
+   "label": "EU Tierschutzverordnung",
+   "points": 48
+  },
+  {
+   "category": "milk",
+   "label": "EU Tierschutzverordnung",
+   "points": 47
+  },
+  {
+   "category": "chicken",
+   "label": "EU Tierschutzverordnung",
+   "points": 52
+  },
+  {
+   "category": "pork",
+   "label": "EU-Bio",
+   "points": 29
+  },
+  {
+   "category": "beef",
+   "label": "EU-Bio",
+   "points": 31
+  },
+  {
+   "category": "veal",
+   "label": "EU-Bio",
+   "points": 31
+  },
+  {
+   "category": "eggs",
+   "label": "EU-Bio",
+   "points": 28
+  },
+  {
+   "category": "milk",
+   "label": "EU-Bio",
+   "points": 30
+  },
+  {
+   "category": "chicken",
+   "label": "EU-Bio",
+   "points": 28
+  },
+  {
+   "category": "eggs",
+   "label": "KAT Bodenhaltung",
+   "points": 35
+  },
+  {
+   "category": "eggs",
+   "label": "KAT Freilandhaltung",
+   "points": 23
+  },
+  {
+   "category": "eggs",
+   "label": "EU Bodenhaltung",
+   "points": 45
+  },
+  {
+   "category": "eggs",
+   "label": "EU Freilandhaltung",
+   "points": 38
+  }
+ ]
+}

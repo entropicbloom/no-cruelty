@@ -1,0 +1,647 @@
+{
+  "store": "aldi",
+  "accessed": "2026-11-29",
+  "entries": [
+    {
+      "category": "beef",
+      "brandLabel": "Retour aux Sources BIO (Weiderind)",
+      "emhLabel": "Retour aux Sources Aldi",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/rind-kalb/k/158816141843304207",
+        "https://www.aldi-suisse.ch/de/produkt/retour-aux-sources-bio-entrecote-vom-weiderind-000000000000333552",
+        "https://www.aldi-suisse.ch/de/produkt/retour-aux-sources-bio-hackfleisch-vom-weiderind-000000000000330510",
+        "https://www.aldi-suisse.ch/de/entdecken/retour-aux-sources-bio/faq"
+      ],
+      "notes": "9 fresh cuts online (Hackfleisch, Hackfleisch light, Ragout, Geschnetzeltes, Filet, Entrecôte, Hohrücken, Huftsteak; extra Hackfleisch promo from 19.11.2026). Product pages show the Suisse Garantie emblem; no country field. FAQ: Bio Suisse farms as basis, mandatory pasture/loose housing. EMH also lists 'Aldi Bio-Weiderind' (TOP, 11 steps); no product under that name is online now; it is probably the predecessor line of the current Retour aux Sources Weiderind. Which of the two EMH names applies to these packs is not confirmed by the store."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Saveurs Suisses (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/rind-kalb/k/158816141843304207",
+        "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-rindsentrecote-000000000000287943"
+      ],
+      "notes": "Main Swiss beef line (~15 products: Ragout, Geschnetzeltes, Entrecôte, Rib-Eye, Hackfleisch light, Burger, Siedfleisch, Plätzli etc.). Entrecôte page: 'Ursprungsland: Schweiz', 'vom Jungrind/Muni', Suisse Garantie emblem. No IP-Suisse claim on the pages checked."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Gourmet Finest Cuisine (tiefgekühlt, Suisse Garantie: Fondue Chinoise Rind, Tatar)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fleisch/k/158816141843305505"
+      ],
+      "notes": "Frozen. Listing shows Suisse Garantie emblem; product pages not opened."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Primana (tiefgekühlt, Burger Rind, Köttbullar)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fleisch/k/158816141843305505"
+      ],
+      "notes": "Frozen. Suisse Garantie emblem in listing; product pages not opened. Köttbullar species not stated."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Country's Best (Rindshackfleisch)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "DE/AT",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/rind-kalb/k/158816141843304207",
+        "https://www.aldi-suisse.ch/de/produkt/country-s-best-rindshackfleisch-000000000000288541"
+      ],
+      "notes": "Budget import line. 'Ursprungsland: Deutschland/Österreich'. 3 minced-beef SKUs (incl. light 600 g, 650 g pack); origins of the other two not opened."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Gourmet Finest Cuisine Black Angus",
+      "emhLabel": "weltweit",
+      "origin": "Uruguay",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-rindsentrecote-black-angus-000000000000622285",
+        "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-rindsfilet-medaillon-black-angus-000000000000288624"
+      ],
+      "notes": "Entrecôte and Filet-Médaillon, both 'Herkunft: Uruguay'. Not 'Swiss Black Angus' (EMH TOP): do not map to it. No label on the pages."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Saveurs Suisses Kalbs-Cipollata (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-kalbs-cipollata-000000000288426001"
+      ],
+      "notes": "Only veal item found (a sausage, so also charcuterie). Suisse Garantie emblem, no origin field, no ingredient list (veal share/pork content unknown). The 'Rind & Kalb' category (26 items) contains no fresh veal."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Saveurs Suisses (Suisse Garantie)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/k/1588161418433042",
+        "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-schweinsnierstueck-am-stueck-000000000000287855"
+      ],
+      "notes": "Only fresh pork line (~15 SKUs: Ragout, Geschnetzeltes, Koteletts, Nierstück, Filet, Steaks, Schulterbraten...). 'Ursprungsland: Schweiz', Suisse Garantie emblem, no IP-Suisse claim. EMH has no 'Suisse Garantie' entry for pork; Suisse Garantie pork sits at Swiss legal minimum, so CH-Gesetz is the closest EMH entry (mapping is ours, not EMH's)."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Gourmet Finest Cuisine Fondue Chinoise Schwein (tiefgekühlt, Suisse Garantie)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fleisch/k/158816141843305505"
+      ],
+      "notes": "Frozen, seasonal. Suisse Garantie emblem in listing. Same mapping caveat as Saveurs Suisses pork."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Saveurs Suisses (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/gefluegel/k/158816141843304202",
+        "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-pouletbrust-000000000000288375"
+      ],
+      "notes": "21 chicken SKUs (Brust, Schenkel, Flügeli, ganzes Poulet, Cordon bleu, Spiessli...). 'Ursprungsland: Schweiz', Suisse Garantie emblem, no BTS/RAUS or IP-Suisse statement."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "BIO Poulet-Brustfilet (Aldi BIO)",
+      "emhLabel": "EU-Bio",
+      "origin": "AT",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/bio-poulet-brustfilet-000000000000456728",
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/gefluegel/k/158816141843304202"
+      ],
+      "notes": "'Ursprungsland: Österreich', 'aus kontrolliert biologischer Landwirtschaft'. Only organic chicken; not Retour aux Sources and not Swiss Bio."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Country's Best",
+      "emhLabel": "EU-Gesetz",
+      "origin": "DE/NL",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/gefluegel/k/158816141843304202",
+        "https://www.aldi-suisse.ch/de/produkt/country-s-best-pouletbrust-filet-000000000000288279",
+        "https://www.aldi-suisse.ch/de/produkt/country-s-best-poulet-schenkel-000000000000590119",
+        "https://www.aldi-suisse.ch/de/produkt/country-s-best-pouletbrustfilet-000000000000514032"
+      ],
+      "notes": "Budget import line, ~7 chicken SKUs. Three pages checked, all 'Ursprungsland: Deutschland und Niederlande', no husbandry info. Aldi Suisse has not signed the European Chicken Commitment (Sentience report)."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Primana / American / Gourmet Finest Cuisine (tiefgekühlt, ohne Label)",
+      "emhLabel": null,
+      "origin": "unknown (likely import)",
+      "confidence": "low",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fleisch/k/158816141843305505",
+        "https://www.aldi-suisse.ch/de/produkt/primana-poulet-nuggets-000000000000582723",
+        "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-poulet-schnitzel-000000000000341240"
+      ],
+      "notes": "Frozen nuggets, schnitzel, cordon bleu, wings, Fondue Chinoise Poulet. No Suisse Garantie emblem, no origin on the pages checked. Probably EU-Gesetz/weltweit, but unverified."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Primana Pouletballs / Burger Poulet (tiefgekühlt, Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fleisch/k/158816141843305505"
+      ],
+      "notes": "Suisse Garantie emblem in listing; pages not opened."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Country's Best",
+      "emhLabel": null,
+      "origin": "DE",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/gefluegel/k/158816141843304202",
+        "https://www.aldi-suisse.ch/de/produkt/country-s-best-truten-ministeaks-000000000000287926",
+        "https://www.aldi-suisse.ch/de/produkt/country-s-best-trutenbrustfilet-000000000000288464",
+        "https://www.aldi-suisse.ch/de/produkt/country-s-best-truten-hackfleisch-gewuerzt-000000000000785951"
+      ],
+      "notes": "All fresh turkey (~7 SKUs) is Country's Best; three pages checked, all 'Ursprungsland: Deutschland', no label. EMH has no turkey category."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Gourmet Finest Cuisine Fondue Chinoise Truten (tiefgekühlt)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-fondue-chinoise-truten-000000000000288327"
+      ],
+      "notes": "Seasonal frozen. No origin, no label."
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "Country's Best Lammnierstück",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/lamm-wild/k/158816141843304204",
+        "https://www.aldi-suisse.ch/de/produkt/country-s-best-lammnierstueck-000000000000453474"
+      ],
+      "notes": "Only lamb product. Page says 'Aus Weidehaltung'; no country of origin stated. EMH has no lamb category."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Country's Best Hirschschnitzel",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/lamm-wild/k/158816141843304204",
+        "https://www.aldi-suisse.ch/de/produkt/country-s-best-hirschschnitzel-000000000000457457"
+      ],
+      "notes": "Seasonal. Origin and farmed/wild not stated."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Alpina Pferde-Mostbröckli",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/alpina-pferde-mostbroeckli-mostbroeckli-000000000290567001"
+      ],
+      "notes": "Horse, cured (charcuterie). No origin, no label."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Gourmet Finest Cuisine Knusperente (tiefgekühlt)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fleisch/k/158816141843305505"
+      ],
+      "notes": "Duck, frozen. No origin in listing; page not opened. No goat or rabbit found."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Saveurs Suisses (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/k/1588161418433042",
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/charcuterie-wurstwaren/k/158816141843304201"
+      ],
+      "notes": "Largest charcuterie line (Cervelas, Wienerli, Bratwurst, Schinken, Salami, Bündnerfleisch, Fleischkäse, Geflügel-Aufschnitt, Trutenbrustschinken...). Most items show Suisse Garantie; some don't (e.g. Hinterschinken 475322, Tessiner Hinterschinken, Speckwürfel light, Salamistange Tipo Milano, Tessiner Platte). Species mixed: for pork-based items the EMH equivalent is CH-Gesetz (no Suisse Garantie for pork in EMH)."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Nature Suisse (IP-Suisse)",
+      "emhLabel": "Nature Suisse",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/nature-suisse-hinterschinken-gekocht-000000000000288006",
+        "https://www.aldi-suisse.ch/de/marken/NATURE%20SUISSE"
+      ],
+      "notes": "Only one Nature Suisse product online: Hinterschinken gekocht 150 g, 'Von IP-Suisse Bauernhöfen', Suisse Garantie emblem. Pork, so EMH pork 'Nature Suisse' (OK, 21 steps). EMH names Nature Suisse without a store; it is an Aldi Suisse own label. No Nature Suisse fresh meat or eggs online."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Retour aux Sources BIO-Weiderind Bündnerfleisch",
+      "emhLabel": "Retour aux Sources Aldi",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/retour-aux-sources-bio-weiderind-buendnerfleisch-000000000000290238",
+        "https://www.aldi-suisse.ch/de/produkte/retour-aux-sources-bio-/k/1588161418433052"
+      ],
+      "notes": "Beef; only organic charcuterie item."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Alpina",
+      "emhLabel": null,
+      "origin": "CH/DE (mixed)",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/k/1588161418433042",
+        "https://www.blick.ch/wirtschaft/fehler-bei-der-kennzeichnung-aldi-verkauft-deutsches-fleisch-unter-schweizer-flagge-id18643238.html"
+      ],
+      "notes": "Aldi charcuterie brand. Some items carry Suisse Garantie (Bratspeck, Trockenfleisch, Fitness-Möckli, Cotto-Würfel, Salametti, Fleischkäse, Geflügel-Salami Truten), others not (Country Beef, Lyoner/Aufschnitt, Delikatess-Nierstückbraten, Salami-Landjäger, Wienerli Geflügel). Blick reported an Alpina product with Swiss flag containing German meat. Per-item mapping needed: SG items ~ Suisse Garantie / CH-Gesetz; non-SG items unknown origin."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Import-Spezialitäten (Gourmet Finest Cuisine IT, Tesoros del Sur ES, Bon Appetit FR, Regione che vai Prosciutto di Parma, Il Tagliere del Re, Arlberger, Genuss 100% aus Österreich)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "IT/ES/FR/AT",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/k/1588161418433042?page=3",
+        "https://www.aldi-suisse.ch/de/produkt/genuss-100-aus-oesterreich-salanettis-mild-000000000000107095",
+        "https://www.aldi-suisse.ch/de/produkt/regione-che-vai-prosciutto-di-parma-000000000000636012"
+      ],
+      "notes": "Origin inferred from product names/brands (Salanettis states '100% aus Österreich'); no labels. EU-Gesetzgebung for pork-based items; mapping is ours."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "No-name imports (Schwarzwälder Schinken, Rohschinken Anschnitte, Mostbröckli)",
+      "emhLabel": null,
+      "origin": "unknown (Schwarzwälder Schinken: DE by name)",
+      "confidence": "low",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fleisch/k/1588161418433042"
+      ],
+      "notes": "No brand, no label, origin not shown in listing; pages not opened."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Retour aux Sources BIO-Eier / BIO-Pic-Nic-Freilandeier",
+      "emhLabel": "Retour aux Sources Aldi",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/eier/k/158816141843305902",
+        "https://www.aldi-suisse.ch/de/produkt/retour-aux-sources-bio-eier-000000000000319597",
+        "https://www.aldi-suisse.ch/de/produkt/retour-aux-sources-bio-pic-nic-freilandeier-000000000000330921"
+      ],
+      "notes": "6-pack and 4-pack (picnic). Pages give no origin/husbandry text; Swiss origin from the RaS brand rules and Blick (2022, sponsored) farm example in Lucerne. Nothing found on male chicks."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Saveurs Suisses Regionale Freilandeier Ostschweiz (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie Freiland",
+      "origin": "CH (Ostschweiz)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/eier/k/158816141843305902",
+        "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-regionale-freilandeier-ostschweiz-000000000000289081"
+      ],
+      "notes": "4-pack, Suisse Garantie emblem, Freiland."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "BIO Eier 660 g (Aldi BIO, nicht Retour aux Sources)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/bio-eier-000000000000329206",
+        "https://www.aldi-suisse.ch/de/marken/BIO"
+      ],
+      "notes": "Page states no origin, no husbandry, no certification. Could be Swiss Bio (Bio Suisse) or EU-Bio; unverified."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Freilandeier, Import (ohne Marke)",
+      "emhLabel": null,
+      "origin": "Import (country not stated)",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/no-brand-freilandeier-import-000000000000657858"
+      ],
+      "notes": "10-pack CHF 4.29, cheapest per egg. No KAT or other label stated. Candidate EMH entries: 'KAT Freilandhaltung' if KAT-stamped, else 'EU-Gesetz'; needs a pack check."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Eier Bodenhaltung (ohne Marke)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/no-brand-eier-bodenhaltung-000000000000289527"
+      ],
+      "notes": "10-pack CHF 3.49. No origin, no label. Candidates: 'Suisse Garantie Bodenhaltung' / 'CH-Gesetz' if Swiss, 'KAT Bodenhaltung' if import; needs a pack check."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Retour aux Sources BIO-Milch (online brand shown as 'BIO')",
+      "emhLabel": "Retour aux Sources Aldi",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/butter-milch-rahm/k/158816141843305901",
+        "https://www.aldi-suisse.ch/de/produkt/bio-bio-vollmilch-pasteurisiert-000000000000319612",
+        "https://www.aldi-suisse.ch/de/entdecken/retour-aux-sources-bio/milch-aus-garantiert-antibiotikafreier-tierhaltung",
+        "https://www.aldi-suisse.ch/de/produkte/retour-aux-sources-bio-/k/1588161418433052"
+      ],
+      "notes": "4 SKUs: BIO-Vollmilch pasteurisiert, BIO-Vollmilch UHT, BIO-Milch-Drink UHT, BIO-Milch. Listed in the Retour aux Sources category, but the product cards name the brand 'BIO'; the pages do not say Retour aux Sources. Aldi's antibiotic-free milk page says the RaS milk comes from organic farms in Lucerne/Aargau, pasture and loose housing, kraftfutterfrei."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Fairmilk",
+      "emhLabel": "Fairmilk Aldi",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/butter-milch-rahm/k/158816141843305901",
+        "https://www.aldi-suisse.ch/de/marken/FAIRMILK"
+      ],
+      "notes": "Category page text still says Aldi offers dairy 'unter der Marke FAIRMILK' with STS, but the FAIRMILK brand page shows 0 products and no product card carries Fairmilk. Possibly the Fairmilk milk is sold under another name (e.g. Saveurs Suisses Drinkmilch) or the line is discontinued; unresolved."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Milfina Vollmilch (Von IP-Suisse-Bauernhöfen)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/milfina-vollmilch-3-5-fett-pasteurisiert-000000000000305759"
+      ],
+      "notes": "Cheapest fresh milk (CHF 1.39/l). Page: 'Von IP-Suisse-Bauernhöfen'. It does not say 'Wiesenmilch', so mapping to EMH 'IP-SUISSE Wiesenmilch' (OK, 19 steps) is not confirmed. Could also be the Fairmilk milk; unverified."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Saveurs Suisses Drinkmilch / Crane High-Protein-Milch (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/butter-milch-rahm/k/158816141843305901",
+        "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-drinkmilch-2-5-fett-000000000000492669"
+      ],
+      "notes": "Suisse Garantie emblem; no further standard stated."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Retour aux Sources / BIO (BIO-Butter, BIO-Saurer Halbrahm)",
+      "emhLabel": "Retour aux Sources Aldi",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/butter-milch-rahm/k/158816141843305901",
+        "https://www.aldi-suisse.ch/de/produkt/bio-bio-butter-000000000000319710",
+        "https://www.aldi-suisse.ch/de/produkt/retour-aux-sources-bio-saurer-halbrahm-15-fett-000000000000560486"
+      ],
+      "notes": "EMH rates the label for milk only; emhLabel here is the milk rating of the same label. Saurer Halbrahm is branded RaS; BIO-Butter card says 'BIO' (RaS category)."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Butter (ohne Marke, Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/no-brand-butter-000000000000288415"
+      ],
+      "notes": "Milk-label equivalent. 250 g."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Milfina / Milsani (Halbrahm laktosefrei, Saurer Halbrahm)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/butter-milch-rahm/k/158816141843305901"
+      ],
+      "notes": "No label, no origin on cards. No plain Vollrahm/Halbrahm found online."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Retour aux Sources BIO (Mozzarella, Mozzarella mini, Reibkäse Mauenseer)",
+      "emhLabel": "Retour aux Sources Aldi",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/retour-aux-sources-bio-/k/1588161418433052",
+        "https://www.aldi-suisse.ch/de/produkt/retour-aux-sources-bio-reibkaese-mauenseer-000000000000553217"
+      ],
+      "notes": "Milk-label equivalent."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "BIO Bio-Rahmkäse (Suisse Garantie)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/bio-bio-rahmkaese-000000000000745176"
+      ],
+      "notes": "Organic and Suisse Garantie; not shown as Retour aux Sources. Bio standard (Knospe?) not stated."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Saveurs Suisses (AOP-Käse, Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/k/1588161418433059",
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/k/1588161418433059?page=2"
+      ],
+      "notes": "Large Swiss cheese line (Emmentaler/Gruyère/Sbrinz/Raclette du Valais/Vacherin AOP, Tilsiter, Tête de Moine etc.). Some cards show Suisse Garantie, AOP cheeses usually only AOP. Milk-label equivalent."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Import-/Markenkäse (Cucina/Cucina Nobile IT, Milsani, Milfina, Meine Käsetheke IE, Roi de Trèfle FR, Lyttos, Beyaz Peynir, Babybel, Caprice des Dieux...)",
+      "emhLabel": null,
+      "origin": "EU/import",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/k/1588161418433059",
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/k/1588161418433059?page=2"
+      ],
+      "notes": "No animal-welfare label. Milsani Hüttenkäse and High-Protein-Salatkäse carry Suisse Garantie."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Retour aux Sources / BIO (Joghurts, Magerquark)",
+      "emhLabel": "Retour aux Sources Aldi",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/retour-aux-sources-bio-/k/1588161418433052",
+        "https://www.aldi-suisse.ch/de/produkt/bio-bio-magerquark-000000000000319397",
+        "https://world.openfoodfacts.org/product/4061464626843/yogourt-nature-bifidus-bio-retour-aux-sources"
+      ],
+      "notes": "~9 yogurts + Magerquark, cards say 'BIO' but listed under Retour aux Sources; Open Food Facts shows the Bifidus pack printed 'Retour aux sources', 100% CH, CH-BIO-006. Milk-label equivalent."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Saveurs Suisses (Naturejoghurt, Magerquark laktosefrei, Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/k/1588161418433059"
+      ],
+      "notes": "Milk-label equivalent."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Milsani (Joghurt Mokka, Chocolat, Caramel)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/milchprodukte-eier/k/1588161418433059?page=2"
+      ],
+      "notes": "No label, no origin."
+    },
+    {
+      "category": "fish_seafood_farmed",
+      "brandLabel": "Almare Seafood ASC (Dorade, Räucherlachs, Crevetten, Buntbarsch)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041",
+        "https://www.aldi-suisse.ch/de/produkt/almare-seafood-dorade-000000000000182075",
+        "https://www.aldi-suisse.ch/de/produkt/almare-seafood-raeucherlachs-000000000000107223"
+      ],
+      "notes": "ASC badge (Räucherlachs also GGN). No country on pages. EMH does not rate fish."
+    },
+    {
+      "category": "fish_seafood_farmed",
+      "brandLabel": "Golden Seafood Norwegisches Lachsfilet / Gourmet Norwegische Lachsfiletseite (GGN)",
+      "emhLabel": null,
+      "origin": "NO",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/golden-seafood-norwegisches-lachsfilet-frisch-000000000000276454",
+        "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041"
+      ],
+      "notes": "GGN (GlobalG.A.P.) badge on Golden Seafood fillet; Gourmet side not opened."
+    },
+    {
+      "category": "fish_seafood_farmed",
+      "brandLabel": "BIO Frisches Lachsfilet (EU-Bio)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/bio-frisches-lachsfilet-mit-haut-000000000000635479"
+      ],
+      "notes": "EU organic logo; origin not stated."
+    },
+    {
+      "category": "fish_seafood_farmed",
+      "brandLabel": "Golden Seafood ASC Riesengarnelen (tiefgekühlt)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504"
+      ],
+      "notes": "ASC in name."
+    },
+    {
+      "category": "fish_seafood_farmed",
+      "brandLabel": "Ohne Label: Almare Pangasiusfilet, Golden Seafood Pangasius/Crevetten/White Tiger Garnelen, Gourmet King Prawns",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/almare-seafood-pangasiusfilet-000000000000288743",
+        "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504"
+      ],
+      "notes": "Pangasius page shows no label; frozen items no label in listing."
+    },
+    {
+      "category": "fish_seafood_wild",
+      "brandLabel": "Golden Seafood Alaska Seelachsfilets (MSC)",
+      "emhLabel": null,
+      "origin": "unknown (Alaska by name)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkt/golden-seafood-alaska-seelachsfilets-000000000000444402"
+      ],
+      "notes": "MSC label on page."
+    },
+    {
+      "category": "fish_seafood_wild",
+      "brandLabel": "Almare MSC Weisser Thunfisch (Konserve)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041"
+      ],
+      "notes": "MSC in name."
+    },
+    {
+      "category": "fish_seafood_wild",
+      "brandLabel": "Wildlachs: Gourmet Sockeye Wildlachs, Golden Seafood Wildlachs Filets",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041",
+        "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504"
+      ],
+      "notes": "No certification shown in listing; pages not opened."
+    },
+    {
+      "category": "fish_seafood_wild",
+      "brandLabel": "Ohne Label: Almare Thunfisch, Hering, Sardellen; Gourmet Ostsee-Sardinen, Thunfisch; Golden Seafood Fischstäbchen/Schlemmerfilet; Findus",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041",
+        "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504"
+      ],
+      "notes": "No label visible in listings; individual pages not checked."
+    }
+  ]
+}

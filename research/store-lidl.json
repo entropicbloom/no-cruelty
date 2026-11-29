@@ -1,0 +1,814 @@
+{
+  "store": "lidl",
+  "accessed": "2026-11-29",
+  "entries": [
+    {
+      "category": "beef",
+      "brandLabel": "Qualité Suisse Bio Weiderind (Bio Organic Weiderind, Silvestri Bio-Weiderind)",
+      "emhLabel": "Bio Organic Weiderind",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16155/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14767/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/17803/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16165/",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-bio-weiderind-rindshuft-am-stueck/p10062499",
+        "https://gesagt-getan.lidl.ch/de/stories/unsere-bio-rinder-stehen-auf-der-weide-und-leben-besonders-naturnah"
+      ],
+      "notes": "Permanent range (Hackfleisch, Voressen, Geschnetzeltes, Rumpsteak, Entrecôte, Rib Eye, Filet etc.). Newer packs say 'Qualité Suisse Bio Weiderind'; older pack (16165) shows 'Bio Organic Weiderind', the Silvestri Bio-Weiderind logo (Bonvalle) and STS Tierwohl-Rating A. Lidl: Bio Suisse farms, >=8h/day pasture in season, BTS+RAUS, about one third of fresh beef. EMH also lists 'Silvestri Bio-Weiderind' (TOP 7) separately; the store-specific entry is 'Bio Organic Weiderind' (TOP 11)."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Qualité Suisse (conventional Swiss beef: Rindshackfleisch, Entrecôte, Rindsragout, Siedfleisch, Burger etc.)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/20543/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13460/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13476/",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-entrecote/p10060930",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-rindsentrecote-am-stueck/p10062871",
+        "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
+      ],
+      "notes": "Origin brand only (>=80% Swiss raw material). Pack fronts show no welfare label. Mapped to the legal minimum; if the pack carries Suisse Garantie, EMH 'Suisse Garantie' (same tier/steps as CH-Gesetz for beef) applies."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Deluxe Fondue Chinoise Rind (fresh and frozen XXL)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.lidl.ch/p/de-CH/deluxe-fondue-chinoise-rind/p10060937",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13424/",
+        "https://www.lidl.ch/l/de/prospekt/lidl-aktuell-kw48/ar/0"
+      ],
+      "notes": "Seasonal premium line; 'Herkunft: Schweiz'. No welfare label stated."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Carnesi Black Angus (Entrecôte, Ribeye, Rindsfilet, Rindshuftsteak)",
+      "emhLabel": "weltweit",
+      "origin": "UY (Uruguay)",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13463/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13469/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13486/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/22408/"
+      ],
+      "notes": "Lidl import-meat brand. Pack 13463 shows Uruguay flag and STS Tierwohl-Rating C. Imported beef = EMH 'weltweit' (NO GO)."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Deluxe Black Angus Bresaola (dried beef)",
+      "emhLabel": "weltweit",
+      "origin": "import (not stated)",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14747/"
+      ],
+      "notes": "Origin not visible on pack shot; Black Angus bresaola is usually South American beef processed in Italy. Also fits charcuterie."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Deluxe Fondue Chinoise Kalb (fresh and frozen)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.lidl.ch/p/de-CH/deluxe-fondue-chinoise-kalb/p10060935",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13425/"
+      ],
+      "notes": "Herkunft Schweiz. No welfare label stated. No permanent fresh veal cuts found in the Sortiment listing; veal appears mainly as sausages (see charcuterie)."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Qualité Suisse Kalbs-Cipollata / Kalbsbratwurst / Poulet-Kalbsbratwurst",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14147/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14243/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15103/"
+      ],
+      "notes": "Swiss sausages with veal; no welfare label. Also listed under charcuterie."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Cura Porc (formerly Terra Natura pork, Qualité Suisse)",
+      "emhLabel": "Terra Natura",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://gesagt-getan.lidl.ch/de/stories/cura-porc-neues-label-fuer-das-seit-2017-bestehende-schweineprogramm-von-lidl-schweiz",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15983/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16290/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/17801/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13445/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16222/",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-schweinswuerstli/p10062881"
+      ],
+      "notes": "Lidl's pork programme since 2017, renamed from TERRA NATURA to Cura Porc in Feb 2026; criteria unchanged, set with STS (outdoor access, littered lying areas, STS controls). Older pack (16222) shows 'Terra Natura' with STS rating B. EMH snapshot still uses the old name 'Terra Natura' (pork, OK 19). 21 Sortiment items labelled Cura Porc incl. fresh cuts, minced, sausages, ham, bacon."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Qualité Suisse (pork without Cura Porc mark: Schweinsfilet, Koteletts, Schweinshals, Schnitzel etc.)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14763/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13439/",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-schweinsfilet/p10060932",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-schweinskoteletts-duopack/p10062869"
+      ],
+      "notes": "Herkunft Schweiz. The Sortiment marks Cura Porc in the description field; these items have no such mark, so presumably conventional. Not verified on pack; some may also be Cura Porc."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Deluxe Fondue Chinoise Schwein / Deluxe Schweinsfilet getrocknet",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.lidl.ch/p/de-CH/deluxe-fondue-chinoise-schwein/p10060938",
+        "https://www.lidl.ch/p/de-CH/deluxe-schweinsfilet/p10062969",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14231/"
+      ],
+      "notes": "Herkunft Schweiz, no welfare label."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Bio Poulet (Bio Pouletbrust, Bio Poulet ganz, Bio Poulet Innenfilet, Bio Pouletschenkel)",
+      "emhLabel": "Bio Organic (CH)",
+      "origin": "unknown (CH or EU)",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15671/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15432/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19614/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/22077/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/22078/"
+      ],
+      "notes": "Listed in the permanent range, but no pack shot or origin found. Not tagged Qualité Suisse in the Sortiment (the Swiss Bio Weiderind is). If Swiss: Bio Organic (CH) / Bio Suisse (TOP 8); if EU import: EU-Bio (UNCOOL 28). Needs a store check."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Qualité Suisse Poulet (Pouletschlegeli, Pouletbrust XXL, Minifilet, Poulet Délice, Oberschenkel, Flügeli, Güggeli, Nuggets)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/20861/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14105/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13757/",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-pouletbrust-xxl/p10062833",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-pouletschlegeli-xxl/p10062500",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-poulet-delice/p10062497"
+      ],
+      "notes": "Herkunft Schweiz, no welfare label on pack front. If Suisse Garantie is printed: EMH 'Suisse Garantie' (UNCOOL 32) instead of CH-Gesetz (NO GO 40). Lidl CH has not signed the European Chicken Commitment (Sentience report)."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Carnesi Pouletbrust / Carnesi Maispoulet (Brustfilet, Schenkel, Innenfilet, grillfertig)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "DE (Pouletbrust), AT (Maispoulet)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.lidl.ch/p/de-CH/carnesi-pouletbrust/p10062498",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19180/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19182/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19181/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19183/",
+        "https://www.lidl.ch/l/de/prospekt/lidl-aktuell-kw48/ar/0"
+      ],
+      "notes": "Lidl import brand. Flyer KW48: Carnesi Pouletbrust 'Herkunft: Deutschland'. Maispoulet pack 19180 says Austria. EU legal standard."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Unbranded fresh Pouletbrust / Pouletschenkel / Innenfilet (non-Qualité-Suisse items)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "import (not stated)",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14707/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13000/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/12993/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/18478/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/12998/"
+      ],
+      "notes": "Not tagged Qualité Suisse in the Sortiment; article numbers follow Lidl's international numbering. Origin not confirmed; probably the Carnesi/import line."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Chef Select / Findus processed chicken (Pouletbrust Filetstücke, Poulet Schnitzel paniert, Chicken Nuggets, Crispy Chicken)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "import (not stated)",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13278/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/22169/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19111/",
+        "https://www.lidl.ch/p/de-CH/findus-crispy-chicken/p10062513"
+      ],
+      "notes": "Convenience/frozen; origin not stated on pages. Sentience notes no welfare guarantees for Lidl CH frozen/processed chicken."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Qualité Suisse Truten (Cipollata, Trutenbrust Aufschnitt, Truten Cotto)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19092/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19874/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/21831/"
+      ],
+      "notes": "Swiss processed turkey; no welfare label. EMH has no turkey category (proxy: CH-Gesetz)."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Carnesi Truten (Truten Hackfleisch, Trutenbrust Schnitzel/Filet/Ministeaks, Truten-Innenfilet)",
+      "emhLabel": null,
+      "origin": "DE (Hackfleisch); others not stated",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/20700/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15652/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15653/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15654/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19123/"
+      ],
+      "notes": "Pack 20700 says Germany. Fresh turkey cuts not tagged Qualité Suisse, origin not stated. EMH has no turkey rating (proxy: EU-Gesetz)."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Deluxe Truthahn (whole, frozen/fresh festive)",
+      "emhLabel": null,
+      "origin": "FR",
+      "confidence": "high",
+      "evidence": [
+        "https://www.lidl.ch/p/de-CH/deluxe-truthahn/p10060928",
+        "https://www.lidl.ch/l/de/prospekt/festliche-spezialitaeten-29-10-24-12/ar/0"
+      ],
+      "notes": "Seasonal; 'Herkunft: Frankreich'. EMH has no turkey rating (proxy: EU-Gesetz)."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Deluxe Fondue Chinoise Truten (frozen)",
+      "emhLabel": null,
+      "origin": "IT, PL",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13420/",
+        "https://www.lidl.ch/l/de/prospekt/festliche-spezialitaeten-29-10-24-12/ar/0"
+      ],
+      "notes": "Seasonal; 'Herkunft: Italien, Polen'. EMH has no turkey rating (proxy: EU-Gesetz)."
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "Lamm (Lammfilet, Lammnierstück, Lammnierstück mariniert)",
+      "emhLabel": null,
+      "origin": "unknown (import likely)",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13431/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13428/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13426/"
+      ],
+      "notes": "Permanent range, not tagged Qualité Suisse; no origin found. EMH has no lamb rating. Typical Swiss import origins are NZ/AU/IE, not verified for Lidl. If the app needs a proxy: weltweit."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Deluxe Hafermastgans (goose, frozen)",
+      "emhLabel": null,
+      "origin": "HU",
+      "confidence": "high",
+      "evidence": [
+        "https://www.lidl.ch/l/de/prospekt/festliche-spezialitaeten-29-10-24-12/ar/0"
+      ],
+      "notes": "Seasonal; 'Herkunft: Ungarn'. EMH has no goose/duck rating."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Feyel Entenbrust/Gänsebrust geräuchert, Enten-/Gänsemousse",
+      "emhLabel": null,
+      "origin": "FR (Feyel, Alsace; origin not stated)",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.lidl.ch/p/de-CH/feyel-entenbrust-geraeuchert-aktion-nur-in-der-deutsch-und-westschweiz-gueltig/p10062650"
+      ],
+      "notes": "Weekly offer; 'von ungestopften Tieren' (not force-fed). No game, rabbit, horse or goat meat found in the Sortiment or current flyers."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Cura Porc charcuterie (Cervelas, Cotto, Hinterschinken, Vorderschinken, Rollschinkli, Kochspeck, Bratspeck, Bauernbratwurst, Schweinswürstli, Fleischkäse)",
+      "emhLabel": "Terra Natura",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13981/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15402/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13288/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15937/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14252/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13273/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/20211/",
+        "https://gesagt-getan.lidl.ch/de/stories/cura-porc-neues-label-fuer-das-seit-2017-bestehende-schweineprogramm-von-lidl-schweiz"
+      ],
+      "notes": "Same programme as fresh Cura Porc pork; EMH label name is the old 'Terra Natura'."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Qualité Suisse charcuterie (Bündner Rohschinken, Salsiz, Mostbröckli, Landjäger, Lyoner, Bratwurst, Salami etc.)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14368/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14367/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14371/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16971/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15219/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16369/",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-buendner-rohschinken/p10060905"
+      ],
+      "notes": "Swiss origin brand; no welfare label. Note: Bündner/air-dried beef products may use imported meat under Swiss rules (not checked)."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Qualité Suisse Bio Aufschnitte",
+      "emhLabel": "Bio Organic CH",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14370/"
+      ],
+      "notes": "Tagged Qualité Suisse and Bio; pack not seen. EMH has no charcuterie category; mapping uses the pork/beef Bio Organic CH label."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Dulano / Dulano Selection (Lidl charcuterie brand: Salami, Cabanossi, Krustenschinken, Leberpastete)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "EU (DE/IT, not stated per item)",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14102/",
+        "https://www.lidl.ch/p/de-CH/dulano-selection-salami-spianata-rossa/p10061036",
+        "https://www.lidl.ch/p/de-CH/dulano-selection-schweineleberpastete/p10061807"
+      ],
+      "notes": "Lidl import charcuterie brand; origin per item not stated."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Italiamo / Dal Salumiere / Deluxe Italian (Prosciutto di Parma, San Daniele, Culatello, Coppa, Guanciale, Salame, Mortadella)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "IT",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13233/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/20005/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16838/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14816/",
+        "https://www.lidl.ch/p/de-CH/deluxe-prosciutto-di-parma-dop/p10062835"
+      ],
+      "notes": "Italian products, Italian meat (Guanciale pack: 'Hergestellt in Italien mit Fleisch aus Italien')."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Spanish (Jamón Ibérico, Fuet, Ibérico Spezialitäten)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "ES",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14775/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15867/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15498/"
+      ],
+      "notes": "Import; origin inferred from product type."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Third-party Swiss brands (Malbuner, Grischuna Minipic, Bündner Salami)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH / LI",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14128/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15935/",
+        "https://www.lidl.ch/p/de-CH/buendner-salami-chili/p10062639"
+      ],
+      "notes": "'Schweizer Fleisch' on Malbuner packs; no welfare label."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Deluxe Delikatess-Nussschinkli",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.lidl.ch/p/de-CH/deluxe-delikatess-nussschinkli/p10060929"
+      ],
+      "notes": "Herkunft Schweiz."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Qualité Suisse Bio / Bio Organic Schweizer Eier (Henne & Hahn), Bio Pic-Nic Eier",
+      "emhLabel": "Lidl Bio organic (CH)",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14741/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16489/",
+        "https://gesagt-getan.lidl.ch/de/stories/unsere-bio-produkte-erfuellen-hohe-standards"
+      ],
+      "notes": "Bio Suisse rules; pack shows 'henne-hahn.ch' (brother roosters raised) and STS rating A (Pic-Nic)."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Terra Natura Schweizer Freilandeier (incl. regional: Bernbiet, Romandie, Wallis, Züribiet, Ostschweiz, Nordwestschweiz, Zentralschweiz; Pic-Nic)",
+      "emhLabel": "IP-SUISSE",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14755/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16324/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/17872/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16396/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16256/",
+        "https://gesagt-getan.lidl.ch/de/stories/terra-natura-schweizer-produkte-mit-gutem-gewissen-geniessen"
+      ],
+      "notes": "Pack: 'Diese Eier stammen von einem IP-SUISSE Bauernhof' (BTS+RAUS, pasture). STS rating B."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Qualité Suisse Schweizer Eier Bodenhaltung (incl. Picknickeier Bodenhaltung)",
+      "emhLabel": "Suisse Garantie Bodenhaltung",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/11316/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/22172/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19227/"
+      ],
+      "notes": "Swiss barn eggs; Suisse Garantie logo not confirmed on pack (else CH-Gesetz, NO GO)."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Import Eier Freilandhaltung ('ohne Kükentöten')",
+      "emhLabel": "KAT Freilandhaltung",
+      "origin": "import (country not stated)",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14085/"
+      ],
+      "notes": "Pack: '10 Import Eier Freilandhaltung', 'Ohne Kükentöten', STS rating B. KAT mark not visible on pack shot; KAT is the usual standard for imported shell eggs in CH."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Bio Eier Freilandhaltung Import",
+      "emhLabel": "KAT Bio Lidl",
+      "origin": "import (country not stated)",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/20443/"
+      ],
+      "notes": "Sortiment description 'Import'. EMH lists 'KAT Bio Lidl' (OK 21) for exactly this store."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Eier Bodenhaltung (non-Swiss)",
+      "emhLabel": "KAT Bodenhaltung",
+      "origin": "import (not stated)",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/21460/"
+      ],
+      "notes": "Separate item from 'Schweizer Eier Bodenhaltung'; origin not stated."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Bschüssig Teigwaren (3-Eier)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/12432/"
+      ],
+      "notes": "Pack badge: '100% Voll-Ei aus Schweizer Freilandhaltung'. No EMH entry for egg products; nearest egg rating would be CH free range (not a label)."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Combino Maccronelli / Fusilli mit Ei, Spätzli/Fideli 4-Eier",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19460/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/22493/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19461/"
+      ],
+      "notes": "Egg standard not stated on pages/pack shot."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Terra Natura Milch (Vollmilch, Milchdrink pasteurisiert/UHT, Bifidus)",
+      "emhLabel": "IP-SUISSE Wiesenmilch",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15222/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16988/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16501/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15237/",
+        "https://gesagt-getan.lidl.ch/de/stories/terra-natura-schweizer-produkte-mit-gutem-gewissen-geniessen"
+      ],
+      "notes": "Terra Natura = IP-SUISSE (pack ingredient line on Terra Natura cream: 'IP-SUISSE mit Mengenausgleich'). EMH's IP-Suisse milk entry is 'IP-SUISSE Wiesenmilch'; assumed equivalent, not confirmed."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Qualité Suisse Milch (Vollmilch, Milchdrink, Magermilch UHT, laktosefrei)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/11222/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/11221/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/11225/",
+        "https://gesagt-getan.lidl.ch/de/stories/schweizer-milchprodukte-feiern-und-bei-lidl-schweiz-bleiben-sie-im-trend"
+      ],
+      "notes": "Pack side shows Suisse Garantie logo. Lidl: 100% of drinking milk is Swiss."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Qualité Suisse Bio / Milbona Bio Organic (CH) Milch",
+      "emhLabel": "Bio Organic",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13706/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13705/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14373/",
+        "https://gesagt-getan.lidl.ch/de/stories/unsere-bio-produkte-erfuellen-hohe-standards"
+      ],
+      "notes": "Swiss Bio (Bio Suisse rules)."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Terra Natura Rahm (Vollrahm, Halbrahm UHT, Crème fraîche)",
+      "emhLabel": "IP-SUISSE Wiesenmilch",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16397/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16358/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15783/"
+      ],
+      "notes": "Pack text: 'IP-SUISSE mit Mengenausgleich' (mass balance). Same mapping caveat as Terra Natura milk."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Qualité Suisse Rahm / Butter (Vollrahm, Halbrahm, Kaffeerahm, Vorzugsbutter, Kochbutter)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/11234/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/11235/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15663/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/11315/"
+      ],
+      "notes": "Suisse Garantie seen on cream pack; not checked on butter."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Qualité Suisse Bio Butter / Bio Crème fraîche",
+      "emhLabel": "Bio Organic",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/11313/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14363/",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-bio-butter/p10062712"
+      ],
+      "notes": "Swiss Bio."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Die Butter (swissmilk green) and other Swiss branded butter (Floralp, Züger, Cremo)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13681/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/11309/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/11312/"
+      ],
+      "notes": "'swissmilk green' (industry sustainability standard) is not in EMH; nearest EMH entry Suisse Garantie/CH-Gesetz."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Qualité Suisse Joghurt/Quark (Nature, Fruchtjoghurt, Magerquark, Skyr etc.)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13059/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16247/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14867/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/21282/"
+      ],
+      "notes": "Swiss origin brand; Suisse Garantie not checked on yogurt packs."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Qualité Suisse Bio Joghurt/Quark",
+      "emhLabel": "Bio Organic",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13061/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14365/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13042/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14760/"
+      ],
+      "notes": "Swiss Bio."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Terra Natura Bifidus Drink",
+      "emhLabel": "IP-SUISSE Wiesenmilch",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19850/"
+      ],
+      "notes": "Only Terra Natura item found in this category."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Milbona (Lidl dairy brand, non-Swiss: Creamy Yogurt, Quark-Traum, Greek Style, Fruchtjoghurt 0.1%)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "EU (not stated)",
+      "confidence": "low",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13050/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13047/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13021/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15906/"
+      ],
+      "notes": "Not tagged Qualité Suisse; origin not stated. Milbona is also printed on some Swiss Bio products."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Qualité Suisse Käse (Gruyère AOP, Emmentaler AOP, Raclette, Appenzeller, Tilsiter, Mozzarella etc.)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/12347/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15766/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/12303/",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-raclette-1-4-laib/p10060945"
+      ],
+      "notes": "Swiss origin brand; welfare label not checked on packs."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Qualité Suisse Bio / Bio Organic CH Käse (Fromani Bio Emmentaler, Bio Gruyère, Bio Mozzarella, Bio Raclette)",
+      "emhLabel": "Bio Organic",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/18322/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/12362/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15607/",
+        "https://www.lidl.ch/p/de-CH/qualite-suisse-bio-raclette-scheiben/p10062713"
+      ],
+      "notes": "Swiss Bio."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Terra Natura Käse (Salatkäse, Le Maréchal)",
+      "emhLabel": "IP-SUISSE Wiesenmilch",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19610/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/19425/"
+      ],
+      "notes": "Terra Natura logo on pack."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Milbona import cheese (Parmigiano, Camembert, Cheddar, Salad cheese, Gouda, Edamer)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "IT/FR/UK/GR-style/NL",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14287/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/12329/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/12359/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/12321/"
+      ],
+      "notes": "Origin flags on packs (UK Cheddar, French Camembert, Italian Parmigiano)."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Milbona Bio Organic import cheese (Bio Parmigiano, Bio Grana, Bio Feta, Bio Büffelmozzarella)",
+      "emhLabel": "EU-Bio",
+      "origin": "IT/GR",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14874/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15954/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15044/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/21066/"
+      ],
+      "notes": "EU organic logo on pack 14874."
+    },
+    {
+      "category": "fish_farmed",
+      "brandLabel": "ASC (Lachs, Pangasius, Dorade, Crevetten, Garnelen) – Fisher's Choice / Deluxe / Ocean Sea",
+      "emhLabel": null,
+      "origin": "NO/VN/GR/Asia etc.",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16171/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13777/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13216/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13227/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16465/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14234/"
+      ],
+      "notes": "EMH does not rate fish. ASC = farmed-fish certification."
+    },
+    {
+      "category": "fish_farmed",
+      "brandLabel": "Fisher's Choice Bio Organic Lachsfilet (EU-Bio)",
+      "emhLabel": null,
+      "origin": "Nicht-EU (origin line under EU organic logo on pack)",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16102/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15150/"
+      ],
+      "notes": "EU organic logo on pack."
+    },
+    {
+      "category": "fish_farmed",
+      "brandLabel": "Blueyou Bio Black Tiger Garnelen",
+      "emhLabel": null,
+      "origin": "import (not stated)",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.lidl.ch/p/de-CH/blueyou-bio-black-tiger-garnelen/p10062709"
+      ],
+      "notes": "Weekly offer; organic farmed shrimp."
+    },
+    {
+      "category": "fish_farmed",
+      "brandLabel": "Fisher's Choice XXL Lachsfilet (no ASC in name)",
+      "emhLabel": null,
+      "origin": "NO",
+      "confidence": "medium",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/20185/",
+        "https://www.lidl.ch/p/de-CH/fisher-s-choice-xxl-lachsfilet/p10062618"
+      ],
+      "notes": "'Herkunft: Norwegen'; certification not stated."
+    },
+    {
+      "category": "fish_wild",
+      "brandLabel": "MSC (Thunfisch, Alaska-Seelachs, Kabeljau, Hering, Kliesche, Calamari, Wildlachs) – Nixe / Ocean Sea / Fisher's Choice / Findus / Rio Mare",
+      "emhLabel": null,
+      "origin": "wild catch (various)",
+      "confidence": "high",
+      "evidence": [
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/14455/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/15978/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13397/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/11283/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/13626/",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/21295/"
+      ],
+      "notes": "EMH does not rate fish. Lidl CH won an MSC award (2026)."
+    },
+    {
+      "category": "fish_wild",
+      "brandLabel": "Non-certified wild fish/seafood (Deluxe Pulpotentakel, Sardellenfilets, Felchen Knusperli)",
+      "emhLabel": null,
+      "origin": "Mittlerer Ostatlantik / DE, IT",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.lidl.ch/p/de-CH/deluxe-pulpotentakel/p10062493",
+        "https://sortiment.lidl.ch/de/catalog/product/view/id/16406/"
+      ],
+      "notes": "No MSC in name. Felchen Knusperli (Fisher's Choice, 'Herkunft: Deutschland, Italien') from flyer."
+    }
+  ]
+}

@@ -1,0 +1,813 @@
+{
+  "store": "denner",
+  "accessed": "2026-11-29",
+  "entries": [
+    {
+      "category": "beef",
+      "brandLabel": "Finest Beef ANGUS / Swiss Black Angus (IP-SUISSE)",
+      "emhLabel": "Swiss Black Angus",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/angus-rindsentrecote-ip-suisse~p1101188",
+        "https://www.denner.ch/de/aktionen/angus-rindsgeschnetzeltes-ip-suisse~p1101186",
+        "https://www.denner.ch/de/aktionen/angus-rindssteak-ip-suisse~p1101187",
+        "https://www.denner.ch/de/aktionen/angus-rindshamburger-ip-suisse~p1101190",
+        "https://www.denner.ch/de/aktionen/swiss-black-angus-rinds-steak~p1103791",
+        "https://www.denner.ch/de/aktionen/ip-suisse-angus-hackfleisch~p1103832",
+        "https://www.denner.ch/data/dl/4404",
+        "https://www.denner.ch/de/entdecken/ip-suisse-produkte"
+      ],
+      "notes": "Pack shows \"Finest Beef ANGUS\" with IP-SUISSE logo and claims Mutterkuh-Haltung, Freilauf-Stallhaltung, sojafreie Fütterung. Denner Nachhaltigkeitsbericht 2024 says Denner added four products of the label \"Swiss Black Angus\" in Nov 2024, made under IP-SUISSE standards. Products: Rindsentrecôte, Rindsgeschnetzeltes, Rindssteak, Rindshamburger, Hackfleisch, \"Swiss Black Angus Rinds-Steak\". Mapping to EMH \"Swiss Black Angus\" (TOP) rather than plain \"IP-SUISSE\" (OK) rests on the report wording; the pack itself does not print the Swiss Black Angus logo. Teilsortiment (permanent range, publication \"2026 Teilsortiment IP-SUISSE Fleisch\"). Not in all stores necessarily."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Suisse Garantie (Suter Viande, \"Teilsortiment Viande Romande\")",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/suter-rinds-entrecote~p1103446",
+        "https://www.denner.ch/de/aktionen/suter-rindsbraten~p1103445",
+        "https://www.denner.ch/de/aktionen/suter-rindsgeschnetzelte-minute~p1103443",
+        "https://www.denner.ch/de/aktionen/suter-rindsplaetzli-a-la-minute~p1103444"
+      ],
+      "notes": "Suter Rinds-Entrecôte, Rindsbraten, Rindsgeschnetzeltes, Rindsplätzli; eco label Suisse Garantie on product page. Regional range (publication \"Teilsortiment Viande Romande\"), likely Romandie stores only."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Denner Fondue Chinoise Rindfleisch (Suisse Garantie, TK)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/fondue-chinoise-rindfleisch~p1100951"
+      ],
+      "notes": "Frozen fondue chinoise beef, Suisse Garantie eco label on product page. Listed in \"Festtagsangebote_Fleisch_Fisch 25\" publication (seasonal, Dec)."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Denner Rindshackfleisch / Hackbällchen (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/7610029149418",
+        "https://world.openfoodfacts.org/product/7610029189322",
+        "https://world.openfoodfacts.org/product/7611058703510"
+      ],
+      "notes": "Only Open Food Facts (crowd data, scanned at Denner) - not on denner.ch currently. Current listing not confirmed."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Cevapcici aus Rindfleisch (TK, no label)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/cevapcici~p1002349"
+      ],
+      "notes": "Frozen, \"aus Rindfleisch, Schweiz\", no eco label. Mapped to CH-Gesetz (Swiss legal minimum) as no label is shown. Weekly promotion KW48/2026."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Black Angus Rindsfilet (import, no label)",
+      "emhLabel": "weltweit",
+      "origin": "Uruguay/Argentinien",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/black-angus-rindsfilet~p1002965"
+      ],
+      "notes": "No eco label, \"Uruguay/Argentinien\". Weekly promotion KW48/2026; also listed in earlier promotions. Not to be confused with the Swiss Angus IP-SUISSE line."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Argentine Premium Beef Entrecôte (import, no label)",
+      "emhLabel": "weltweit",
+      "origin": "Argentinien",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/argentine-premium-beef-entrecote~p1003952"
+      ],
+      "notes": "No eco label. Listed in festive-offer publication \"Festtagsangebote_Fleisch_Fisch 25\" (Dec 2025 season), so availability now is seasonal/uncertain."
+    },
+    {
+      "category": "beef",
+      "brandLabel": "Rindsfiletmedaillon (import Irland, no label)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "IE",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/rindsfiletmedaillon~p1009246"
+      ],
+      "notes": "No eco label, origin Irland. Festive-offer publication \"Festtagsangebote_Fleisch_Fisch 25\" (seasonal)."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Denner Kalbsmedaillons (import, no label)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "Belgien/Italien",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-kalbsmedaillons~p1101148"
+      ],
+      "notes": "No eco label, origin Belgien/Italien. Weekly promotion KW48/2026."
+    },
+    {
+      "category": "veal",
+      "brandLabel": "Denner Kalbscipollata (Suisse Garantie, Kalb+Schwein)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-kalbscipollata~p1002833"
+      ],
+      "notes": "Sausage of veal and pork with Suisse Garantie; strictly a charcuterie item, listed here because it is the only Swiss veal product found. Also listed under charcuterie. No fresh Swiss veal cuts (no IP-SUISSE veal) found on denner.ch."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "IP-SUISSE Kräuterschwein (Denner)",
+      "emhLabel": "IP-SUISSE",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/ip-suisse-kraeuterschwein-schweinsgeschnetzteltes~p1104087",
+        "https://www.denner.ch/de/aktionen/ip-suisse-kraeuterschwein-schweins-nierstueck-plaetzli~p1104088",
+        "https://www.denner.ch/de/aktionen/ip-suisse-kraeuterschwein-schweinshalssteaks~p1101725",
+        "https://www.denner.ch/de/aktionen/ip-suisse-kraeuterschwein-schweins-halskoteletts~p1104089",
+        "https://www.denner.ch/de/aktionen/ip-suisse-kraeuterschwein-schweins-koteletten-mager~p1100973",
+        "https://www.denner.ch/de/aktionen/ip-suisse-kraeuterschwein-hackfleisch~p1003083",
+        "https://www.denner.ch/de/entdecken/ip-suisse-produkte"
+      ],
+      "notes": "Fresh pork: Schweinsgeschnetzeltes, Nierstück-Plätzli, Halssteaks, Halskoteletts, Koteletten, Hackfleisch gemischt (Schwein+Rind). IP-SUISSE eco label. EMH lists both \"IP-SUISSE\" and \"Kräuterschwein\" for pork with identical score (OK, 21 steps); \"Kräuterschwein\" may be the more exact name if EMH means the IP-SUISSE Kräuterschwein programme. Permanent range \"2026 Teilsortiment IP-SUISSE Fleisch\"."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "IP-SUISSE Schweinsbraten (Denner)",
+      "emhLabel": "IP-SUISSE",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/ip-suisse-schweinsbraten~p1002937"
+      ],
+      "notes": "Pack shows IP-SUISSE logo and the name says IP-SUISSE, but the denner.ch product data tags the item with Suisse Garantie. Seasonal publication \"2026 Herbst Fleisch\"."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Denner Schweinsfleisch Suisse Garantie (Filet, Hackfleisch)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-schweinsfilet~p1003131",
+        "https://www.denner.ch/de/aktionen/denner-schweinshackfleisch~p1009253"
+      ],
+      "notes": "Denner own-brand fresh pork with Suisse Garantie (pack image shows the logo). EMH pork list has no Suisse Garantie entry; Suisse Garantie for pork means Swiss legal minimum, so mapped to \"CH-Gesetz\" (inferred). Doubt: Denner Schweinshackfleisch product data says \"Deutschland\" while the pack shows Suisse Garantie - likely a data error on denner.ch."
+    },
+    {
+      "category": "pork",
+      "brandLabel": "Bigler Cordon bleu Schwein (Suisse Garantie)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/bigler-cordon-bleu~p1003840"
+      ],
+      "notes": "Brand Bigler, Suisse Garantie, \"Schwein, Schweiz\". Mapped to CH-Gesetz as EMH has no Suisse Garantie pork entry. Seasonal publication \"2026 Herbst Fleisch\"."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "IP-SUISSE Poulet (Denner)",
+      "emhLabel": "IP-SUISSE BTS und Weidegang",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/ip-suisse-poulet~p1100710",
+        "https://www.denner.ch/data/dl/4404"
+      ],
+      "notes": "Whole chicken with IP-SUISSE label, permanent range. Nachhaltigkeitsbericht 2024: IP-SUISSE Poulet at Denner since May 2024, semi-extensive breed with Weidegang. Matches EMH \"IP-SUISSE BTS und Weidegang\"."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Carna Gallo Poulet Cordon bleu (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/carna-gallo-poulet-cordon-bleu~p1101197"
+      ],
+      "notes": "Brand Carna Gallo, Suisse Garantie eco label. Weekly promotion KW48/2026."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Denner Poulet Suisse Garantie (Brust, Minifilets, Schenkel, Flügel, Geschnetzeltes)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/2222847009802",
+        "https://world.openfoodfacts.org/product/7610029201154",
+        "https://world.openfoodfacts.org/product/2225099002904",
+        "https://world.openfoodfacts.org/product/2242254005204",
+        "https://world.openfoodfacts.org/product/7610029179729",
+        "https://world.openfoodfacts.org/product/7640109368644"
+      ],
+      "notes": "Only Open Food Facts records (crowd-sourced, Denner-scanned, edited 2026). Not on denner.ch currently; regular own-brand fresh Swiss chicken very likely exists but not confirmed by an official page."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Denner Pouletbrustgeschnetzeltes (import Ungarn, no label)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "HU",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-pouletbrustgeschnetzeltes~p1003558"
+      ],
+      "notes": "Denner own brand, no eco label, origin Ungarn; pack has no Swiss label. Weekly promotion KW48/2026."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Fondue Chinoise Pouletfleisch (TK, no label, origin not stated)",
+      "emhLabel": "EU-Gesetz",
+      "origin": "unknown (likely import)",
+      "confidence": "low",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/fondue-chinoise-pouletfleisch~p1103169"
+      ],
+      "notes": "No eco label and no origin on product page or pack front. Mapping to an import tier is a guess; could be \"weltweit\". Festive publication \"Festtagsangebote_Fleisch_Fisch 25\"."
+    },
+    {
+      "category": "chicken",
+      "brandLabel": "Denner Chicken Nuggets / Pouletsnacks (no label)",
+      "emhLabel": null,
+      "origin": "unknown / DE",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/7610745216012",
+        "https://world.openfoodfacts.org/product/7610029209846",
+        "https://world.openfoodfacts.org/product/7610029208610"
+      ],
+      "notes": "Open Food Facts only; Mmmh Pouletsnacks \"Made in Germany\". No origin of meat confirmed. Processed products."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Denner Trutenbrust / Truten-Produkte (import Ungarn, no label)",
+      "emhLabel": null,
+      "origin": "HU",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/7617100266170",
+        "https://world.openfoodfacts.org/product/7610029216196",
+        "https://world.openfoodfacts.org/product/7610271658089"
+      ],
+      "notes": "Open Food Facts only (Trutenbrust origin Hungary). EMH has no turkey ratings. Not on denner.ch currently."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Denner Truten IP-SUISSE (Brust, Burger, Schinken)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/7640109368897",
+        "https://world.openfoodfacts.org/product/7640109366824",
+        "https://world.openfoodfacts.org/product/7640193667876"
+      ],
+      "notes": "Open Food Facts only; IP-SUISSE label. EMH has no turkey ratings."
+    },
+    {
+      "category": "turkey",
+      "brandLabel": "Denner Geflügel-Cipollata (Poulet+Trute, Suisse Garantie)",
+      "emhLabel": null,
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-gefluegel-cipollata~p1102296"
+      ],
+      "notes": "Suisse Garantie, poultry sausage. EMH has no turkey ratings; chicken part would map to \"Suisse Garantie\". Also counts as charcuterie."
+    },
+    {
+      "category": "lamb",
+      "brandLabel": "Denner Lammnierstück / Lammracks (import, no label)",
+      "emhLabel": null,
+      "origin": "AU/NZ/UK/UY",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-lammnierstueck~p1003137",
+        "https://www.denner.ch/de/aktionen/denner-lammracks-ca.350~p1101689"
+      ],
+      "notes": "No eco label; Lammnierstück \"Australien/Neuseeland/Vereinigtes Königreich/Uruguay\". EMH has no lamb ratings. Festive publication \"Festtagsangebote_Fleisch_Fisch 25\" (seasonal). No Swiss lamb found."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Denner Wild: Hirsch, Reh, Wildschwein (import, no label)",
+      "emhLabel": null,
+      "origin": "PL / DE / AT",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-hirschgeschnetzeltes~p1003802",
+        "https://www.denner.ch/de/aktionen/denner-hirschschnitzel~p1003829",
+        "https://www.denner.ch/de/aktionen/denner-rehmedaillons~p1004128",
+        "https://www.denner.ch/de/aktionen/denner-wildschweinschnitzel~p1100979"
+      ],
+      "notes": "Hirschgeschnetzeltes (Polen), Hirschschnitzel (Deutschland/Österreich), Rehmedaillons (Österreich/Deutschland), Wildschweinschnitzel (Deutschland). No eco label. Seasonal autumn range (\"2026 Herbst Fleisch\") and KW48 promotion. EMH has no game ratings."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Hirschpfeffer / Rehpfeffer (no label, origin not stated)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/hirschpfeffer~p1100864",
+        "https://www.denner.ch/de/aktionen/rehpfeffer~p1100861"
+      ],
+      "notes": "Ready game stews, no eco label, no origin on product page. Seasonal."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Pierre Guéraçade Feine Entenbrust (geräuchert, no label)",
+      "emhLabel": null,
+      "origin": "unknown (likely FR)",
+      "confidence": "low",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/pierre-gueracade-feine-entenbrust~p1008483"
+      ],
+      "notes": "Smoked duck breast, no label, no origin on page. Weekly promotion KW48/2026."
+    },
+    {
+      "category": "other_meat",
+      "brandLabel": "Denner Pferdesteak (no label)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/2271765008305"
+      ],
+      "notes": "Only an Open Food Facts record last edited 2023; no current Denner evidence. Horse meat in CH retail is mostly imported (Canada/Argentina etc.), not verified for Denner."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "IP-SUISSE Wurst- und Schinkenwaren (Denner)",
+      "emhLabel": "IP-SUISSE",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/ip-suisse-speck-surchoix~p1101154",
+        "https://www.denner.ch/de/aktionen/ip-suisse-kraeuterschwein-rohess-speck~p1104141",
+        "https://www.denner.ch/de/aktionen/ip-suisse-speckwuerfeli~p1002921",
+        "https://www.denner.ch/de/aktionen/ip-suisse-fleischkaese~p1003369",
+        "https://www.denner.ch/de/aktionen/ip-suisse-riesencervelas~p1003664",
+        "https://www.denner.ch/de/aktionen/ip-suisse-bratspeck~p1002984",
+        "https://www.denner.ch/de/aktionen/ip-suisse-edelschinken~p1002920",
+        "https://www.denner.ch/de/aktionen/ip-suisse-knoblauchwurst~p1008587",
+        "https://www.denner.ch/de/aktionen/del-maitre-ip-suisse-edelschinken-essentiel~p1009102",
+        "https://www.denner.ch/de/aktionen/del-maitre-essentiel-edelschinken~p1009103",
+        "https://www.denner.ch/de/aktionen/krs-ip-suisse-bratspeck~p1127301",
+        "https://www.denner.ch/de/entdecken/ip-suisse-produkte"
+      ],
+      "notes": "Speck surchoix, Kräuterschwein Rohess-Speck, Speckwürfeli, Fleischkäse, Riesencervelas (Schwein+Rind), Bratspeck, Edelschinken, Knoblauchwurst, Del Maître IP-SUISSE Edelschinken, KRS IP-Suisse Bratspeck. Mapped via the pork IP-SUISSE rating (EMH has no charcuterie category)."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Finest Beef ANGUS Trockenfleisch / Salami / Platte (IP-SUISSE)",
+      "emhLabel": "Swiss Black Angus",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/ip-suisse-angus-salami-mit-pfeffer~p1101199",
+        "https://www.denner.ch/de/aktionen/ip-suisse-angus-trockenfleisch~p1101200",
+        "https://www.denner.ch/de/aktionen/ip-suisse-angus-gemischte-platte~p1100516",
+        "https://www.denner.ch/de/aktionen/swiss-black-angus-salami-am-stueck-ip-suisse~p1140015"
+      ],
+      "notes": "IP-SUISSE Angus Salami, Trockenfleisch, gemischte Platte and \"Swiss Black Angus Salami am Stück IP-SUISSE\" (the last one has no eco label tag on denner.ch but pack shows IP-SUISSE). Mapped via beef rating; same doubt as for the beef line."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Denner Wurstwaren Suisse Garantie",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-bauernbratwurst~p1003643",
+        "https://www.denner.ch/de/aktionen/denner-buendner-rohschinken~p1002850",
+        "https://www.denner.ch/de/aktionen/denner-fruehstuecksspeck~p1003391",
+        "https://www.denner.ch/de/aktionen/denner-kalbscipollata~p1002833",
+        "https://www.denner.ch/de/aktionen/denner-olma-schueblig~p1101225",
+        "https://www.denner.ch/de/aktionen/denner-rippli-nierstueck~p1003805",
+        "https://www.denner.ch/de/aktionen/schweinsbrustspitz~p1009038",
+        "https://www.denner.ch/de/aktionen/buendnerfleisch~p1002851",
+        "https://www.denner.ch/de/aktionen/denner-gefluegel-cipollata~p1102296"
+      ],
+      "notes": "Bauernbratwurst, Bündner Rohschinken, Frühstücksspeck, Kalbscipollata, Olma-Schüblig, Rippli Nierstück, Schweinsbrustspitz, Bündnerfleisch, Geflügel-Cipollata. Mostly pork: EMH has no Suisse Garantie pork entry (CH-Gesetz equivalent); \"Suisse Garantie\" here is the beef/veal/chicken EMH name. App should map per species."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Hero Delikatess-Fleischkäse (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/hero-delikatess-fleischkaese~p1023250"
+      ],
+      "notes": "Canned, Suisse Garantie eco label. Brand Hero. Species not stated on page (Fleischkäse usually pork+beef)."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Schweizer Wurstwaren ohne Label (Fürstenländer, Boucherie Rolli, Grischuna Raclette-Platte, Rapelli, Spécialités de Gruyères)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/fuerstenlaender-nuss-schinkli~p1003609",
+        "https://www.denner.ch/de/aktionen/boucherie-rolli-rahmblutwurst~p1100997",
+        "https://www.denner.ch/de/aktionen/grischuna-fleischplatte-fuer-raclette~p1102397",
+        "https://www.denner.ch/de/aktionen/rapelli-kalbfleischpastete~p1009258",
+        "https://www.denner.ch/de/aktionen/specialites-de-gruyeres-apero-plaettli~p1101706"
+      ],
+      "notes": "Fürstenländer Nuss-Schinkli (Schwein, Schweiz), Boucherie Rolli Rahmblutwurst (Schweiz), Grischuna Fleischplatte für Raclette (Schweiz), Rapelli Kalbfleischpastete (Schweiz), Spécialités de Gruyères Apéro-Plättli (origin not stated). No eco label; mapped to CH-Gesetz."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Grischuna Bündnerfleisch (import Uruguay/Paraguay, no label)",
+      "emhLabel": "weltweit",
+      "origin": "Uruguay/Paraguay",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/grischuna-buendnerfleisch~p1008833"
+      ],
+      "notes": "Bündnerfleisch made from South-American beef, no eco label. Weekly promotion KW48/2026."
+    },
+    {
+      "category": "charcuterie",
+      "brandLabel": "Denner Trockenfleisch / Salami ohne Label (Import-Rohstoff möglich)",
+      "emhLabel": null,
+      "origin": "AT / unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/7610271626231",
+        "https://world.openfoodfacts.org/product/7610029157475",
+        "https://world.openfoodfacts.org/product/7610271630061",
+        "https://world.openfoodfacts.org/product/92691384"
+      ],
+      "notes": "Open Food Facts only: Viande séchée de boeuf (origin Austria), Salami Tipo Milano, Salami italien, Bresaola Alpina (IT, PDO). No animal-welfare label."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "IP-SUISSE Freilandeier (Denner)",
+      "emhLabel": "IP-SUISSE",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/ip-suisse-eier-aus-freilandhaltung~p1105182",
+        "https://www.denner.ch/de/aktionen/ip-suisse-freilandeier~p1105181",
+        "https://www.denner.ch/de/aktionen/ip-suisse-westschweizer-freilandeier-6x53~p1105183",
+        "https://www.denner.ch/de/entdecken/ip-suisse-produkte",
+        "https://www.denner.ch/data/dl/2155"
+      ],
+      "notes": "10er and 6er packs, plus \"Westschweizer Freilandeier\" (regional IP-SUISSE eggs in Romandie since 2022). Pack shows IP-SUISSE logo, Freilandhaltung."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Schweizer Bio-Eier (Bio Suisse Knospe)",
+      "emhLabel": "Bio Suisse",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/schweizer-bio-eier~p1003346"
+      ],
+      "notes": "Pack shows Bio Suisse (Knospe) logo, Freilandhaltung. denner.ch tags it with generic \"Bio\". Publication \"Teilsortiment Bio-Produkte\"."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Schweizer Picknick-Eier (gefärbt, Suisse Garantie Freiland)",
+      "emhLabel": "Suisse Garantie Freiland",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/schweizer-picknick-eier-weihnachten~p1003899"
+      ],
+      "notes": "Cooked coloured eggs, \"aus Freilandhaltung\", Suisse Garantie. Weekly promotion KW48/2026; picnic eggs are a year-round product type."
+    },
+    {
+      "category": "eggs",
+      "brandLabel": "Denner Eier aus Bodenhaltung (CH)",
+      "emhLabel": "Suisse Garantie Bodenhaltung",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://www.beobachter.ch/konsum/kauf-leasing/tierhaltung-etikettenschwindel-im-eiermarkt",
+        "https://world.openfoodfacts.org/product/7610029206050"
+      ],
+      "notes": "Beobachter (date unclear, older) mentions a Denner 15-egg box \"aus Bodenhaltung\"; not found on denner.ch now. Label (Suisse Garantie or none) not confirmed; if no label, EMH \"CH-Gesetz\". Denner states 100 % no cage eggs (Nachhaltigkeitsbericht 2022)."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "IP-SUISSE Wiesenmilch (Denner)",
+      "emhLabel": "IP-SUISSE Wiesenmilch",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/ip-suisse-wiesenmilch-vollmilch~p1002942",
+        "https://www.denner.ch/de/aktionen/ip-suisse-wiesenmilch-milchdrink~p1002943",
+        "https://www.denner.ch/de/aktionen/ip-suisse-vollmilch-uht-1l-3.5~p1104538",
+        "https://www.denner.ch/de/aktionen/denner-vollmilch-ip-suisse-past-3.5-fett~p1003914",
+        "https://www.denner.ch/de/entdecken/ip-suisse-produkte"
+      ],
+      "notes": "IP-SUISSE Wiesenmilch Vollmilch/Milchdrink UHT 500 ml, IP-Suisse Vollmilch UHT 1 l, Denner Vollmilch IP-Suisse Past 1 l. Permanent range \"2026 Teilsortiment IP-SUISSE Frische-Molke\"."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Denner Milch Suisse Garantie (Vollmilch UHT, Milchdrink UHT, hochpasteurisiert)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-milchdrink~p1003533",
+        "https://www.denner.ch/de/aktionen/denner-vollmilch-uht~p1004069",
+        "https://www.denner.ch/de/aktionen/denner-vollmilch~p1003153",
+        "https://www.denner.ch/de/aktionen/denner-milchdrink~p1003154"
+      ],
+      "notes": "Denner Milchdrink UHT 6x1 l and Vollmilch UHT 1.5 l tagged Suisse Garantie. Doubt: Denner Vollmilch / Milchdrink hochpasteurisiert (1003153/1003154) are tagged IP-Suisse on denner.ch, but the pack image of 1003153 shows only Suisse Garantie; they may have been switched to IP-SUISSE or the tag is wrong."
+    },
+    {
+      "category": "milk",
+      "brandLabel": "Emmi Bio Vollmilch / Bio Milchdrink (Bio Suisse Knospe)",
+      "emhLabel": "Bio Suisse",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/emmi-bio-vollmilch~p1003789",
+        "https://www.denner.ch/de/aktionen/emmi-bio-milchdrink~p1003788",
+        "https://www.denner.ch/data/dl/2155"
+      ],
+      "notes": "Pack shows BIO SUISSE logo. Listed since 2022 (Nachhaltigkeitsbericht 2022). Brand Emmi."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "IP-SUISSE Vorzugsbutter (Wiesenmilch)",
+      "emhLabel": "IP-SUISSE Wiesenmilch",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/ip-suisse-vorzugsbutter~p1003517"
+      ],
+      "notes": "Butter from IP-SUISSE Wiesenmilch. Mapped via the milk rating (EMH has no butter category)."
+    },
+    {
+      "category": "cream_butter",
+      "brandLabel": "Die Butter (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/die-butter~p1008029"
+      ],
+      "notes": "Suisse Garantie eco label. Mapped via the milk rating."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "IP-SUISSE Käse aus Wiesenmilch (Denner)",
+      "emhLabel": "IP-SUISSE Wiesenmilch",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/ip-suisse-bergkaese~p1003506",
+        "https://www.denner.ch/de/aktionen/ip-suisse-le-marechal-halbhartkaese~p1003504",
+        "https://www.denner.ch/de/aktionen/ip-suisse-le-marechal-vieille-cuvee~p1009291",
+        "https://www.denner.ch/de/aktionen/ip-suisse-mozzarella~p1003515",
+        "https://www.denner.ch/de/aktionen/ip-suisse-mozzarella-stange~p1101115",
+        "https://www.denner.ch/de/aktionen/ip-suisse-mozzarelline~p1003493",
+        "https://www.denner.ch/de/aktionen/ip-suisse-soerenberger-hartkaese~p1101114",
+        "https://www.denner.ch/de/aktionen/ip-suisse-tomme~p1008304",
+        "https://www.denner.ch/de/aktionen/fondue-du-marechal~p1008747"
+      ],
+      "notes": "Bergkäse, Le Maréchal Halbhartkäse and Vieille Cuvée, Mozzarella (Kugel, Stange, Mozzarelline), Sörenberger Hartkäse, Tomme, Fondue du Maréchal. Mapped via milk rating."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Denner Raclette / Original Swiss Raclette (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-raclette-kaese-scheiben~p1102281",
+        "https://www.denner.ch/de/aktionen/denner-raclette-nature~p1003123",
+        "https://www.denner.ch/de/aktionen/original-swiss-raclette~p1008219",
+        "https://www.denner.ch/de/aktionen/original-swiss-raclette~p1008224",
+        "https://www.denner.ch/de/aktionen/original-swiss-raclette~p1103056",
+        "https://www.denner.ch/de/aktionen/original-swiss-raclette~p1008582",
+        "https://www.denner.ch/de/aktionen/original-swiss-raclette-festival~p1008307"
+      ],
+      "notes": "Raclette blocks and slices with Suisse Garantie. Mapped via milk rating."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Denner Cottage Cheese (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/7610029210538",
+        "https://world.openfoodfacts.org/product/7610029173482"
+      ],
+      "notes": "Open Food Facts only. Mapped via milk rating."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "AOP/regional Swiss cheese without animal-welfare label (Emmentaler AOP, Le Gruyère AOP, Vacherin Mont d'Or AOC, Wildberger, Fondue Moitié-Moitié)",
+      "emhLabel": "CH-Gesetz",
+      "origin": "CH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/emmentaler-aop-hartkaese~p1003654",
+        "https://www.denner.ch/de/aktionen/fromagerie-moleson-le-gruyere-aop-vieux-fribourg~p1008827",
+        "https://www.denner.ch/de/aktionen/hauser-vacherin-mont-d-or-aoc~p1008171",
+        "https://www.denner.ch/de/aktionen/wildberger-halbhartkaese~p1008329",
+        "https://www.denner.ch/de/aktionen/fondue-moitie-moitie~p1003920",
+        "https://www.denner.ch/de/aktionen/frischfondue-moitie-moitie~p1002886"
+      ],
+      "notes": "AOP is a designation of origin, not an animal-welfare label. Mapped to CH-Gesetz via milk rating. Promotions and fondue/raclette season."
+    },
+    {
+      "category": "cheese",
+      "brandLabel": "Denner Mozzarella / Camembert zum Backen (import, no label)",
+      "emhLabel": null,
+      "origin": "DE / unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-camembert-zum-backen~p1009039",
+        "https://world.openfoodfacts.org/product/7610029163223"
+      ],
+      "notes": "Denner Camembert zum Backen: no origin on page. Open Food Facts: a Denner Mozzarella \"Made in Germany\". If EU origin, EMH milk \"EU-Gesetz\"."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "IP-SUISSE Joghurt aus Wiesenmilch (Denner)",
+      "emhLabel": "IP-SUISSE Wiesenmilch",
+      "origin": "CH",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/ip-suisse-joghurt-nature-bifidus~p1003518",
+        "https://www.denner.ch/de/aktionen/ip-suisse-joghurt-nature-bifidus~p1003497",
+        "https://www.denner.ch/de/aktionen/ip-suisse-joghurt-nuss~p1003494",
+        "https://www.denner.ch/de/aktionen/ip-suisse-joghurt-waldbeeren~p1003505",
+        "https://www.denner.ch/de/aktionen/ip-suisse-joghurt-mango~p1104011",
+        "https://www.denner.ch/de/aktionen/ip-suisse-joghurt-honig-baumnuss~p1104012",
+        "https://www.denner.ch/de/aktionen/ip-suisse-joghurt-feige~p1104013"
+      ],
+      "notes": "Nature Bifidus, Nuss, Waldbeeren, griechische Art Mango/Honig-Baumnuss/Feige. Mapped via milk rating."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Denner Joghurt (Suisse Garantie)",
+      "emhLabel": "Suisse Garantie",
+      "origin": "CH",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/7610029209150",
+        "https://world.openfoodfacts.org/product/7610029117585",
+        "https://world.openfoodfacts.org/product/7610029151763",
+        "https://world.openfoodfacts.org/product/7610029117646"
+      ],
+      "notes": "Open Food Facts only: many Denner fruit yogurts with Suisse Garantie. Not on denner.ch currently. Mapped via milk rating."
+    },
+    {
+      "category": "yogurt_quark",
+      "brandLabel": "Danone Oikos / Actimel (no label)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/danone-oikos-joghurt-erdbeere~p1143821",
+        "https://www.denner.ch/de/aktionen/danone-oikos-joghurt-passionsfrucht~p1143822",
+        "https://www.denner.ch/de/aktionen/danone-actimel-joghurtdrink-erdbeere~p1008141",
+        "https://www.denner.ch/de/aktionen/danone-actimel-joghurtdrink-multifrucht~p1008142",
+        "https://www.denner.ch/de/aktionen/danone-actimel-joghurtdrink-erdbeer-banane~p1103617"
+      ],
+      "notes": "Brand products, no animal-welfare label, milk origin not stated. Weekly promotion KW48/2026."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Denner Lachsfilets ASC (farmed)",
+      "emhLabel": null,
+      "origin": "NO",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-lachsfilets~p1002967",
+        "https://world.openfoodfacts.org/product/7610029175745",
+        "https://world.openfoodfacts.org/product/7617100300799"
+      ],
+      "notes": "Farmed Atlantic salmon, ASC. EMH has no fish ratings. Denner reports 82 % of fish/seafood sold MSC or ASC (2024)."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Laschinger Lachs / Seafood 4 You Forelle ASC (farmed)",
+      "emhLabel": null,
+      "origin": "NO",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/laschinger-lachs-mariniert-dill-lemon~p1101179",
+        "https://www.denner.ch/de/aktionen/seafood-4-you-forellenfilets-geraeuchert~p1009350"
+      ],
+      "notes": "Laschinger Lachs mariniert Dill & Lemon (ASC, Norwegen), Seafood 4 You Forellenfilets geräuchert (ASC, Norwegen). Festive publications (seasonal)."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Seafood 4 You Bio Räucherlachs (EU-Bio, farmed)",
+      "emhLabel": null,
+      "origin": "NO",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/seafood-4-you-bio-raeucherlachs~p1009059",
+        "https://www.denner.ch/de/aktionen/seafood-4-you-bio-raeucherlachs~p1004038"
+      ],
+      "notes": "Organic farmed salmon, EU organic logo. Weekly promotion KW48/2026."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Denner Pangasius / Dorade / Crevetten ASC (farmed)",
+      "emhLabel": null,
+      "origin": "unknown (import)",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/7610029209716",
+        "https://world.openfoodfacts.org/product/7617100311252",
+        "https://world.openfoodfacts.org/product/8710319514748"
+      ],
+      "notes": "Open Food Facts only."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Asia Gourmet Crispy Shrimps (no label)",
+      "emhLabel": null,
+      "origin": "TH",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/asia-gourmet-crispy-shrimps~p1003949"
+      ],
+      "notes": "Breaded shrimps from Thailand, no MSC/ASC tag on denner.ch; farmed or wild not stated. Weekly promotion KW48/2026."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Ancora Alaska Wildlachs MSC (wild)",
+      "emhLabel": null,
+      "origin": "Nordostpazifik",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/ancora-alaska-wildlachs~p1003584"
+      ],
+      "notes": "MSC. Festive publication \"Festtagsangebote Fisch 25\" (seasonal)."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Denner Thon rosa MSC (wild, canned)",
+      "emhLabel": null,
+      "origin": "unknown (wild catch)",
+      "confidence": "high",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/denner-thon-rosa~p1002689",
+        "https://www.denner.ch/de/aktionen/denner-thon-rosa~p1002690"
+      ],
+      "notes": "Canned skipjack-type tuna, MSC. Publication \"Notvorrat\" (permanent)."
+    },
+    {
+      "category": "fish_seafood",
+      "brandLabel": "Denner Kabeljau / Alaska-Seelachs / Seehecht MSC (wild, TK)",
+      "emhLabel": null,
+      "origin": "unknown (wild catch)",
+      "confidence": "low",
+      "evidence": [
+        "https://world.openfoodfacts.org/product/7617100309785",
+        "https://world.openfoodfacts.org/product/4014760001548",
+        "https://world.openfoodfacts.org/product/7617100298188",
+        "https://world.openfoodfacts.org/product/4260630710830"
+      ],
+      "notes": "Open Food Facts only."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Hero Eier-Ravioli (Freilandeier, Schweizer Fleisch)",
+      "emhLabel": null,
+      "origin": "CH (eggs: Freiland, label not stated)",
+      "confidence": "medium",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/hero-eier-ravioli~p1023582"
+      ],
+      "notes": "Pack states \"Eier aus Freilandhaltung\" and \"Schweizer Fleisch\"; no label. Origin of eggs not stated explicitly. EMH rates shell eggs only."
+    },
+    {
+      "category": "egg_products",
+      "brandLabel": "Denner Eigenmarken Eierteigwaren/Eierspätzli (keine Käfigeier)",
+      "emhLabel": null,
+      "origin": "unknown",
+      "confidence": "low",
+      "evidence": [
+        "https://www.denner.ch/de/aktionen/mmmh-eierspaetzli~p1003036",
+        "https://www.denner.ch/de/aktionen/frisch-fertig-eierspaetzle~p1008433",
+        "https://www.denner.ch/data/dl/2155"
+      ],
+      "notes": "Denner states that cage eggs are banned in its own brands, including composite products such as Eierteigwaren (Nachhaltigkeitsbericht 2022). No housing system (Boden/Freiland) or origin stated on Mmmh Eierspätzli or Frisch & Fertig Eierspätzle pages."
+    }
+  ]
+}

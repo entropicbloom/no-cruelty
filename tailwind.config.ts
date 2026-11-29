@@ -5,13 +5,18 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["-apple-system", "BlinkMacSystemFont", "Inter", "system-ui", "sans-serif"],
+        sans: ["var(--font-familjen)", "-apple-system", "system-ui", "sans-serif"],
       },
       colors: {
-        ink: "#0a0a0a",
-        paper: "#fafaf7",
-        muted: "#6b6b66",
-        line: "#e6e6e0",
+        ink: "#1e2b23",
+        paper: "#edf0e8",
+        sheet: "#f6f8f2",
+        muted: "#5d6a61",
+        line: "#cdd4c6",
+        g1: "#3b7a3a",
+        g2: "#86861c",
+        g3: "#b5682b",
+        g4: "#9b2c26",
         top: "#1f7a3a",
         ok: "#c79a1f",
         uncool: "#cf6a1a",

@@ -1,0 +1,313 @@
+"""Build data/shop-catalog.json from the research files.
+
+Inputs (research/):
+  mapping.json               store entries mapped to a rating (one per store+category+label)
+  label-kompass-2026-11.json current STS-Label-Kompass ratings (verified 2026-11-29)
+  label-overrides.json       {id: [displayLabel, examples]}: short German names for the app
+
+Grades and points for anything rated via the Label-Kompass are always taken from
+label-kompass-2026-11.json, never from mapping.json, so a typo in the mapping
+cannot change a rating. Mismatches are printed.
+
+Run: python3 scripts/build_shop_catalog.py
+"""
+
+import hashlib
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+R = ROOT / "research"
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ast  # noqa: E402
+
+# A duplicated id in a dict literal silently drops the earlier correction; refuse to build.
+for _n in ast.walk(ast.parse((Path(__file__).resolve().parent / "corrections.py").read_text())):
+    if isinstance(_n, ast.Dict):
+        _ks = [k.value for k in _n.keys if isinstance(k, ast.Constant)]
+        _d = sorted({k for k in _ks if _ks.count(k) > 1})
+        if _d:
+            sys.exit(f"duplicate keys in corrections.py: {_d}")
+
+import corrections as C  # noqa: E402
+
+mapping = json.loads((R / "mapping.json").read_text())
+matrix = json.loads((R / "coop-tierwohlmatrix-2023.json").read_text())
+M = {(r["category"], r["label"]): r["points"] for r in matrix["ratings"]}
+# Labels used in mapping.json for matrix rows -> row names in coop-tierwohlmatrix-2023.json
+MX_ALIAS = {
+    "CH-Gesetz (Schweizer Tierschutzverordnung)": "Schweizer Tierschutzverordnung",
+    "IP-SUISSE": "IP-Suisse",
+    "Coop Naturaplan / Bio Suisse": "Bio Suisse (Knospe) / Coop Naturaplan",
+}
+# Short names shown in the app
+MX_DISPLAY = {
+    "Schweizer Tierschutzverordnung": "Schweizer Gesetz",
+    "EU Tierschutzverordnung": "EU-Gesetz",
+    "Bio Suisse (Knospe) / Coop Naturaplan": "Knospe",
+}
+kompass = json.loads((R / "label-kompass-2026-11.json").read_text())
+overrides_path = R / "label-overrides.json"
+overrides = json.loads(overrides_path.read_text()) if overrides_path.exists() else {}
+
+GRADE_KEY = {"Sehr gut": "SEHR_GUT", "Gut": "GUT", "Ausreichend": "AUSREICHEND", "Unbefriedigend": "UNBEFRIEDIGEND"}
+CAT_DE = {"beef": "Rind", "veal": "Kalb", "pork": "Schwein", "chicken": "Poulet", "eggs": "Eier", "milk": "Milch",
+          "turkey": "Truthahn", "lamb": "Lamm", "fish_seafood": "Fisch"}
+
+K = {(r["category"], r["label"]): r for r in kompass["ratings"]}
+
+SOURCES = [
+    {
+        "id": "sts-label-kompass",
+        "name": "STS-Label-Kompass",
+        "publisher": "Schweizer Tierschutz STS",
+        "url": "https://sts-label-kompass.ch/label-produkt-suchen/",
+        "year": "abgerufen am 29.11.2026",
+        "scale": "Vier Stufen von Sehr gut bis Unbefriedigend, dazu Punkte bis zur Bestwertung (0 ist am besten). Rind, Kalb, Schwein, Poulet, Eier, Milch.",
+    },
+    {
+        "id": "coop-tierwohlmatrix-2023",
+        "name": "Coop Tierwohlmatrix",
+        "publisher": "Coop, Punkte vom Schweizer Tierschutz STS",
+        "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
+        "year": "2023",
+        "scale": "STS-Punkte bis zum Optimum, 0 bis 54, weniger ist besser, nach der Methode von Essen mit Herz. Verwendet für Truthahn und Lamm sowie für Standards, die der Label-Kompass nicht bewertet: Bio ohne Knospe (RAUS), EU-Bio, BTS- und Suisse-Garantie-Poulet, EU-Freilandeier. Ohne Stufe, weil die Farbskala der Matrix von Coop stammt.",
+    },
+    {
+        "id": "ali-benchmark-2026",
+        "name": "Aquaculture Certification Schemes Benchmark",
+        "publisher": "Aquatic Life Institute",
+        "url": "https://www.ali.fish/resource-library/benchmark-2026",
+        "year": "2026",
+        "scale": "0 bis 10 Punkte für die Tierwohl-Vorgaben von Zertifikaten für Zuchtfisch, mehr ist besser. Bewertet die Richtlinien, nicht die Farmen.",
+    },
+]
+
+CATEGORY_NOTES = {
+    "turkey": "Der STS-Label-Kompass bewertet Truthahn nicht. Für Schweizer Truthahn zeigen wir ältere STS-Punkte von 2023, ohne Stufe.",
+    "lamb": "Für Lamm gibt es keine aktuelle Label-Bewertung. Bekannt ist nur der STS-Wert für die Schweizer Gesetzgebung.",
+    "other_meat": "Für Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung von Labels.",
+    "fish_seafood": "Für Wildfang gibt es keine Tierwohl-Bewertung, MSC bewertet Bestände, nicht das Tierwohl. Zuchtfisch-Zertifikate wie ASC bewertet das Aquatic Life Institute, Bio Suisse und EU-Bio sind dort nicht enthalten.",
+    "cheese": "Käse, Butter und Joghurt übernehmen die Milch-Bewertung des Labels. Das gilt nur für Kuhmilch.",
+    "cream_butter": "Butter und Rahm übernehmen die Milch-Bewertung des Labels.",
+    "yogurt_quark": "Joghurt und Quark übernehmen die Milch-Bewertung des Labels.",
+    "charcuterie": "Wurst und Aufschnitt übernehmen die Fleisch-Bewertung der enthaltenen Tierart, bei Mischungen die schlechteste.",
+    "egg_products": "Eierteigwaren übernehmen die Bewertung der verwendeten Eier, wenn der Hersteller sie angibt.",
+}
+
+# English helper text the research agents put in brackets; not part of the pack name.
+EN_PAREN = re.compile(
+    r"\s*\((?=[^)]*\b(no|incl|import|likely|variants|label|only|per|unclear|via|mixed|origin|brand|e\.g|various|several|whole|range|own|not|without|from|with|and|or)\b)[^)]*\)",
+    re.I,
+)
+
+
+def clean_label(s: str) -> str:
+    s = EN_PAREN.sub("", s).strip()
+    s = re.sub(r"\s+", " ", s)
+    return s
+
+
+COUNTRY = {"CH": "Schweiz", "HU": "Ungarn", "NO": "Norwegen", "IE": "Irland", "DE": "Deutschland", "FR": "Frankreich",
+           "UY": "Uruguay", "BR": "Brasilien", "IT": "Italien", "GR": "Griechenland", "ES": "Spanien", "AT": "Österreich",
+           "NZ": "Neuseeland", "AU": "Australien", "NL": "Niederlande", "SI": "Slowenien", "PL": "Polen", "AR": "Argentinien",
+           "EU": "EU", "VN": "Vietnam", "EC": "Ecuador", "CL": "Chile", "GB": "Grossbritannien", "UK": "Grossbritannien",
+           "DK": "Dänemark", "BE": "Belgien", "US": "USA", "CA": "Kanada", "TR": "Türkei", "IS": "Island", "IN": "Indien"}
+
+
+ORIGIN_FIX = {
+    "mostly NZ": "meist Neuseeland, nicht belegt", "mostly CH": "meist Schweiz", "CH for Geflügel-Cervelas": "teils Schweiz",
+    "made in CH": "verarbeitet in der Schweiz", "Norway": "Norwegen", "USA, Alaska": "USA (Alaska)",
+    "NW Pacific FAO 61, Russia per user forum post": "Nordwestpazifik", "Atlantic, country not verified": "Atlantik",
+    "Western Indian Ocean catch, processed in Thailand": "Indischer Ozean, verarbeitet in Thailand",
+    "mostly import per user forum post": "meist Import, nicht belegt", "CH presumed": "vermutlich Schweiz",
+    "made in Basel": "verarbeitet in der Schweiz", "NO u.a.": "Norwegen und andere", "diverse": "verschiedene",
+    "Eier aus CH, Deutschland, Österreich, Italien": "Schweiz, Deutschland, Österreich, Italien",
+    "EU, import": "EU", "Schweiz, LI": "Schweiz, Liechtenstein", "Niederlande, Italien, FR u.a.": "Niederlande, Italien, Frankreich und andere",
+    "Italien, Frankreich, Grossbritannien, GR-style, Niederlande": "Italien, Frankreich, Grossbritannien, Niederlande",
+    "Norwegen, Vietnam, Griechenland, Asia etc.": "Norwegen, Vietnam, Griechenland und andere", "wild catch": "Wildfang",
+    "TH": "Thailand", "Nordostpazifik": "Nordostpazifik",
+}
+
+
+def origin_de(o):
+    out = _origin_de(o)
+    return ORIGIN_FIX.get(out, out)
+
+
+def _origin_de(o):
+    """Short German origin for display. Uncertain origins say so instead of guessing."""
+    if not o:
+        return None
+    low = o.lower()
+    head = re.split(r"\s*[(;]", o)[0].strip()
+    if re.search(r"unknown|unbekannt|not stated|unclear|unverified|nicht angegeben", head.lower()) or not head:
+        return "Herkunft unklar"
+    if re.match(r"^(import|imported)\b", head, re.I):
+        return "Import"
+    parts = re.split(r"\s*[/,]\s*|\s+and\s+", head)
+    names = [COUNTRY.get(p.upper(), p) for p in parts if p]
+    out = ", ".join(dict.fromkeys(names))
+    if out == "Schweiz" and re.search(r"assumed|partly|swissness|unclear|mostly", low):
+        return "Schweiz, nicht für alle Produkte belegt"
+    return out
+
+
+def make_id(e) -> str:
+    raw = f"{e['store']}|{e['category']}|{e['brandLabel']}|{e.get('fishType')}"
+    return e["store"][:2] + hashlib.sha1(raw.encode()).hexdigest()[:8]
+
+
+def corrected_entries():
+    """mapping.json entries with the audit corrections applied. Ids are computed from the original entry."""
+    by_id = {}
+    for e in mapping["entries"]:
+        by_id[make_id(e)] = dict(e)
+    unknown = [i for i in list(C.SET) + list(C.REMOVE) + list(C.LABELS) + list(C.MERGE_EVIDENCE) if i not in by_id]
+    if unknown:
+        sys.exit(f"corrections reference unknown ids: {unknown}")
+    for i, src in C.MERGE_EVIDENCE.items():
+        by_id[i]["evidence"] = list(dict.fromkeys(by_id[i].get("evidence", []) + by_id[src].get("evidence", [])))
+    for i, fields in C.SET.items():
+        by_id[i].update(fields)
+    for i in C.REMOVE:
+        del by_id[i]
+    out = [(i, e, C.LABELS.get(i)) for i, e in by_id.items()]
+    for a in C.ADD:
+        a = dict(a)
+        label = a.pop("_label", None)
+        if isinstance(a.get("evidence"), str) and a["evidence"].startswith("@"):
+            a["evidence"] = list(by_id[a["evidence"][1:]].get("evidence", []))
+        out.append((make_id(a), a, label))
+    return out
+
+
+problems = []
+items = []
+for iid, e, label_fix in corrected_entries():
+    kind = e["ratingKind"]
+    ov = label_fix or overrides.get(iid)
+    it = {
+        "id": iid,
+        "store": e["store"],
+        "category": e["category"],
+        "fishType": e.get("fishType"),
+        "label": (ov or [None])[0] or clean_label(e["brandLabel"]),
+        "examples": (ov or [None, None])[1],
+        "packName": e["brandLabel"],
+        "origin": origin_de(e.get("origin")),
+        "kind": kind,
+        "grade": None,
+        "points": None,
+        "aliScore": None,
+        "ratedAs": None,
+        "sourceId": None,
+        "sourceUrl": None,
+        "basis": None,
+        "basisUrl": None,
+        "note": e.get("noteDe"),
+        "evidence": [u for u in e.get("evidence", []) if "sts-label-kompass.ch" not in u],
+        "confidence": e.get("confidence", "low"),
+    }
+    mb = e.get("mappingBasis")
+    if isinstance(mb, dict):
+        it["basis"], it["basisUrl"] = mb.get("text"), mb.get("url")
+    elif isinstance(mb, str):
+        it["basis"] = mb
+
+    d = e.get("derivedFrom") or {}
+    mx = e.get("matrix")
+    if not mx and d.get("source") == "coop-tierwohlmatrix-2023":
+        # one code path for all matrix rows, so points are checked against the transcribed matrix
+        mx = {"category": d.get("category"), "label": MX_ALIAS.get(d.get("label"), d.get("label"))}
+    if mx and kind != "none":
+        # older STS points from the Coop matrix 2023: points only, never a grade
+        pts = M.get((mx["category"], mx["label"]))
+        if pts is None:
+            problems.append(f"{iid} matrix value missing for {mx}")
+            it["kind"] = "none"
+        else:
+            suffix = "" if mx["category"] == e["category"] else f", {CAT_DE[mx['category']]}"
+            if e.get("points") is not None and e["points"] != pts and iid not in C.SET:
+                problems.append(f"{iid} points in mapping {e['points']} != matrix {pts} ({mx})")
+            name = MX_DISPLAY.get(mx["label"], mx["label"])
+            it.update(points=pts, sourceId="coop-tierwohlmatrix-2023", sourceUrl=matrix["url"], ratedAs=f"{name}{suffix}, STS 2023")
+    elif kind == "floor" and d.get("source") == "coop-tierwohlmatrix-2023":
+        # floor from the 2023 matrix (lamb): points only, no grade
+        it.update(points=e["points"], sourceId=d["source"], sourceUrl=d.get("url"), ratedAs=d.get("label"))
+    elif kind in ("direct", "mapped", "floor"):
+        kcat = e["category"] if e["category"] in ("beef", "veal", "pork", "chicken", "eggs", "milk") else d.get("category")
+        key = (kcat, e["kompassLabel"])
+        r = K.get(key)
+        if not r:
+            problems.append(f"{it['id']} {e['store']}/{e['category']} {kind}: kompassLabel {e['kompassLabel']!r} not in Kompass for this category")
+            it["kind"] = "none"
+        else:
+            rated_as = r["label"] if kcat == e["category"] else f"{r['label']}, {CAT_DE[kcat]}"
+            it.update(grade=GRADE_KEY[r["grade"]], points=r["points"], ratedAs=rated_as, sourceId="sts-label-kompass", sourceUrl=r["url"])
+            if e.get("points") is not None and e["points"] != r["points"] and iid not in C.SET:
+                problems.append(f"{it['id']} points in mapping {e['points']} != Kompass {r['points']} ({r['label']})")
+
+    elif kind == "derived":
+        src = d.get("source")
+        if src == "sts-label-kompass":
+            r = K.get((d.get("category"), d.get("label")))
+            if not r:
+                problems.append(f"{it['id']} derived: {d} not in Kompass")
+                it["kind"] = "none"
+            else:
+                it.update(grade=GRADE_KEY[r["grade"]], points=r["points"], sourceId="sts-label-kompass", sourceUrl=r["url"],
+                          ratedAs=f"{r['label']}, {CAT_DE[r['category']]}")
+                if e.get("points") is not None and e["points"] != r["points"] and iid not in C.SET:
+                    problems.append(f"{it['id']} derived points {e['points']} != Kompass {r['points']}")
+        elif src == "coop-tierwohlmatrix-2023":
+            if e.get("points") is None:
+                problems.append(f"{it['id']} matrix derived without points")
+                it["kind"] = "none"
+            else:
+                it.update(points=e["points"], sourceId=src, sourceUrl=d.get("url"), ratedAs=d.get("label"))
+        elif src == "ali-benchmark-2026":
+            if e.get("aliScore") is None:
+                problems.append(f"{it['id']} ALI derived without score")
+                it["kind"] = "none"
+            else:
+                it.update(aliScore=e["aliScore"], sourceId=src, sourceUrl=d.get("url"), ratedAs=d.get("label"))
+        else:
+            problems.append(f"{it['id']} derived with unknown source {src}")
+            it["kind"] = "none"
+    items.append(it)
+
+ids = Counter(i["id"] for i in items)
+dupes = [k for k, v in ids.items() if v > 1]
+if dupes:
+    sys.exit(f"duplicate ids: {dupes}")
+
+catalog = {
+    "generated": "2026-11-29",
+    "pointsMax": 54,
+    # Observed ranges in the Label-Kompass data; STS does not publish thresholds.
+    # Used only to draw the colour bands on the rail, never to assign a grade.
+    "gradeThresholds": [
+        {"grade": "SEHR_GUT", "maxPoints": 14.5},
+        {"grade": "GUT", "maxPoints": 24.5},
+        {"grade": "AUSREICHEND", "maxPoints": 38.5},
+        {"grade": "UNBEFRIEDIGEND", "maxPoints": 54},
+    ],
+    "gradeThresholdsSource": "inferred from the 66 Label-Kompass ratings (Sehr gut 5-13, Gut 16-23, Ausreichend 26-38, Unbefriedigend 39-54)",
+    "sources": SOURCES,
+    "categoryNotes": CATEGORY_NOTES,
+    "items": items,
+}
+(ROOT / "data" / "shop-catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")
+
+print(f"{len(items)} items")
+print(Counter(i["kind"] for i in items))
+print(Counter(i["store"] for i in items))
+if problems:
+    print(f"\n{len(problems)} problems:")
+    for p in problems:
+        print("  " + p)

@@ -1,0 +1,602 @@
+{
+ "source": "sts-label-kompass",
+ "url": "https://sts-label-kompass.ch/label-produkt-suchen/",
+ "accessed": "2026-11-29",
+ "note": "Extracted from ratings-beyond-emh.json emhChanges (types changed/unchanged/added).",
+ "ratings": [
+  {
+   "category": "beef",
+   "label": "Silvestri Weiderind",
+   "grade": "Sehr gut",
+   "points": 11,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-silvestri-weiderind/",
+   "oldEmhLabel": "Silvestri Weiderind",
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "Silvestri Alpschwein",
+   "grade": "Sehr gut",
+   "points": 12,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-silvestri-alpschwein/",
+   "oldEmhLabel": "Alpschwein Silvestri IP-SUISSE",
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "Coop Naturafarm",
+   "grade": "Gut",
+   "points": 23,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-coop-naturafarm/",
+   "oldEmhLabel": "Coop Naturafarm",
+   "matchUncertain": false
+  },
+  {
+   "category": "milk",
+   "label": "Weltweit ohne geprüfte Standards",
+   "grade": "Unbefriedigend",
+   "points": 51,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-weltweit-ohne-gepruefte-standards/",
+   "oldEmhLabel": "weltweit",
+   "matchUncertain": false
+  },
+  {
+   "category": "eggs",
+   "label": "Weltweit ohne geprüfte Standards",
+   "grade": "Unbefriedigend",
+   "points": 54,
+   "url": "https://sts-label-kompass.ch/label-produkt/huehnereier-weltweit-ohne-gepruefte-standards/",
+   "oldEmhLabel": "weltweit",
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "Weltweit ohne geprüfte Standards",
+   "grade": "Unbefriedigend",
+   "points": 51,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-weltweit-ohne-gepruefte-standards/",
+   "oldEmhLabel": "weltweit",
+   "matchUncertain": false
+  },
+  {
+   "category": "veal",
+   "label": "Weltweit ohne geprüfte Standards",
+   "grade": "Unbefriedigend",
+   "points": 51,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-weltweit-ohne-gepruefte-standards/",
+   "oldEmhLabel": "weltweit",
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "Silvestri Weiderind Bio",
+   "grade": "Sehr gut",
+   "points": 11,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-silvestri-weiderind-bio/",
+   "oldEmhLabel": "Silvestri Bio-Weiderind",
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "Weltweit ohne geprüfte Standards",
+   "grade": "Unbefriedigend",
+   "points": 51,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/",
+   "oldEmhLabel": "weltweit",
+   "matchUncertain": false
+  },
+  {
+   "category": "chicken",
+   "label": "Weltweit ohne geprüfte Standards",
+   "grade": "Unbefriedigend",
+   "points": 54,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-weltweit-ohne-gepruefte-standards/",
+   "oldEmhLabel": "weltweit",
+   "matchUncertain": false
+  },
+  {
+   "category": "milk",
+   "label": "Demeter",
+   "grade": "Gut",
+   "points": 16,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-demeter/",
+   "oldEmhLabel": "Demeter",
+   "matchUncertain": false
+  },
+  {
+   "category": "milk",
+   "label": "KAGfreiland",
+   "grade": "Sehr gut",
+   "points": 13,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-kag-freiland/",
+   "oldEmhLabel": "KAG Freiland",
+   "matchUncertain": false
+  },
+  {
+   "category": "milk",
+   "label": "Knospe (Bio-Suisse)",
+   "grade": "Gut",
+   "points": 19,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "oldEmhLabel": "Bio Suisse",
+   "matchUncertain": false
+  },
+  {
+   "category": "milk",
+   "label": "IP-Suisse Wiesenmilch",
+   "grade": "Gut",
+   "points": 18,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/",
+   "oldEmhLabel": "IP-SUISSE Wiesenmilch",
+   "matchUncertain": false
+  },
+  {
+   "category": "milk",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "grade": "Gut",
+   "points": 23,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-bts-raus-ch-tierwohlprogramm/",
+   "oldEmhLabel": null,
+   "matchUncertain": false
+  },
+  {
+   "category": "milk",
+   "label": "Suisse Garantie",
+   "grade": "Ausreichend",
+   "points": 38,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/",
+   "oldEmhLabel": "Suisse Garantie",
+   "matchUncertain": false
+  },
+  {
+   "category": "milk",
+   "label": "CH-Gesetzgebung",
+   "grade": "Unbefriedigend",
+   "points": 39,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "oldEmhLabel": "CH-Gesetz",
+   "matchUncertain": false
+  },
+  {
+   "category": "milk",
+   "label": "EU Gesetzgebung",
+   "grade": "Unbefriedigend",
+   "points": 47,
+   "url": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
+   "oldEmhLabel": "EU-Gesetz",
+   "matchUncertain": false
+  },
+  {
+   "category": "chicken",
+   "label": "Coop Naturafarm",
+   "grade": "Sehr gut",
+   "points": 8,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-coop-naturafarm/",
+   "oldEmhLabel": "Coop Naturafarm",
+   "matchUncertain": false
+  },
+  {
+   "category": "chicken",
+   "label": "Demeter",
+   "grade": "Sehr gut",
+   "points": 6,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-demeter/",
+   "oldEmhLabel": "Demeter",
+   "matchUncertain": false
+  },
+  {
+   "category": "chicken",
+   "label": "KAGfreiland",
+   "grade": "Sehr gut",
+   "points": 7,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-kag-freiland/",
+   "oldEmhLabel": "KAGfreiland",
+   "matchUncertain": false
+  },
+  {
+   "category": "chicken",
+   "label": "Knospe (Bio-Suisse)",
+   "grade": "Sehr gut",
+   "points": 8,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-knospe-bio-suisse/",
+   "oldEmhLabel": "Bio Knospe",
+   "matchUncertain": false
+  },
+  {
+   "category": "chicken",
+   "label": "IP-Suisse Freilandpoulet",
+   "grade": "Gut",
+   "points": 19,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ip-suisse-freilandpoulet/",
+   "oldEmhLabel": "IP-SUISSE BTS und Weidegang",
+   "matchUncertain": true
+  },
+  {
+   "category": "chicken",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "grade": "Ausreichend",
+   "points": 26,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-bts-raus-ch-tierwohlprogramm/",
+   "oldEmhLabel": null,
+   "matchUncertain": false
+  },
+  {
+   "category": "chicken",
+   "label": "CH-Gesetzgebung",
+   "grade": "Unbefriedigend",
+   "points": 42,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
+   "oldEmhLabel": "CH-Gesetz",
+   "matchUncertain": false
+  },
+  {
+   "category": "chicken",
+   "label": "EU Gesetzgebung",
+   "grade": "Unbefriedigend",
+   "points": 51,
+   "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
+   "oldEmhLabel": "EU-Gesetz",
+   "matchUncertain": false
+  },
+  {
+   "category": "veal",
+   "label": "Silvestri Milchkalb",
+   "grade": "Gut",
+   "points": 18,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-silvestri-milchkalb/",
+   "oldEmhLabel": "Silvestri Milchkalb",
+   "matchUncertain": false
+  },
+  {
+   "category": "veal",
+   "label": "Natura-Veal",
+   "grade": "Sehr gut",
+   "points": 11,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-natura-veal/",
+   "oldEmhLabel": "Natura-Veal",
+   "matchUncertain": false
+  },
+  {
+   "category": "veal",
+   "label": "KAGfreiland",
+   "grade": "Sehr gut",
+   "points": 11,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-kag-freiland/",
+   "oldEmhLabel": "KAGfreiland",
+   "matchUncertain": false
+  },
+  {
+   "category": "veal",
+   "label": "Demeter",
+   "grade": "Gut",
+   "points": 20,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-demeter/",
+   "oldEmhLabel": "Demeter",
+   "matchUncertain": false
+  },
+  {
+   "category": "veal",
+   "label": "Knospe (Bio-Suisse)",
+   "grade": "Gut",
+   "points": 22,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-knospe-bio-suisse/",
+   "oldEmhLabel": "Bio Knospe",
+   "matchUncertain": false
+  },
+  {
+   "category": "veal",
+   "label": "IP-Suisse",
+   "grade": "Gut",
+   "points": 23,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ip-suisse/",
+   "oldEmhLabel": "IP-SUISSE",
+   "matchUncertain": false
+  },
+  {
+   "category": "veal",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "grade": "Ausreichend",
+   "points": 32,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-bts-raus-ch-tierwohlprogramm/",
+   "oldEmhLabel": null,
+   "matchUncertain": false
+  },
+  {
+   "category": "veal",
+   "label": "Suisse Garantie",
+   "grade": "Ausreichend",
+   "points": 36,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-suisse-garantie/",
+   "oldEmhLabel": "Suisse Garantie",
+   "matchUncertain": false
+  },
+  {
+   "category": "veal",
+   "label": "CH-Gesetzgebung",
+   "grade": "Ausreichend",
+   "points": 36,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/",
+   "oldEmhLabel": "CH-Gesetz",
+   "matchUncertain": false
+  },
+  {
+   "category": "veal",
+   "label": "EU Gesetzgebung",
+   "grade": "Unbefriedigend",
+   "points": 45,
+   "url": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-eu-gesetzgebung/",
+   "oldEmhLabel": "EU-Gesetz",
+   "matchUncertain": false
+  },
+  {
+   "category": "eggs",
+   "label": "Coop Naturafarm",
+   "grade": "Sehr gut",
+   "points": 13,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-coop-naturafarm/",
+   "oldEmhLabel": "Coop Naturafarm",
+   "matchUncertain": false
+  },
+  {
+   "category": "eggs",
+   "label": "Demeter (Hahn im Glück)",
+   "grade": "Sehr gut",
+   "points": 8,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-demeter/",
+   "oldEmhLabel": "Demeter Hahn im Glück",
+   "matchUncertain": false
+  },
+  {
+   "category": "eggs",
+   "label": "KAGfreiland",
+   "grade": "Sehr gut",
+   "points": 5,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-kag-freiland/",
+   "oldEmhLabel": "KAGfreiland",
+   "matchUncertain": false
+  },
+  {
+   "category": "eggs",
+   "label": "Knospe (Bio-Suisse)",
+   "grade": "Sehr gut",
+   "points": 6,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/",
+   "oldEmhLabel": "Bio Suisse",
+   "matchUncertain": false
+  },
+  {
+   "category": "eggs",
+   "label": "IP-Suisse",
+   "grade": "Gut",
+   "points": 21,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ip-suisse/",
+   "oldEmhLabel": "IP-SUISSE",
+   "matchUncertain": false
+  },
+  {
+   "category": "eggs",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "grade": "Ausreichend",
+   "points": 29,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-bts-raus-ch-tierwohlprogramm/",
+   "oldEmhLabel": null,
+   "matchUncertain": false
+  },
+  {
+   "category": "eggs",
+   "label": "Suisse Garantie Freilandhaltung",
+   "grade": "Ausreichend",
+   "points": 26,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-suisse-garantie-freilandhaltung/",
+   "oldEmhLabel": "Suisse Garantie Freiland",
+   "matchUncertain": false
+  },
+  {
+   "category": "eggs",
+   "label": "Suisse Garantie Bodenhaltung",
+   "grade": "Ausreichend",
+   "points": 34,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-suisse-garantie-bodenhaltung/",
+   "oldEmhLabel": "Suisse Garantie Bodenhaltung",
+   "matchUncertain": false
+  },
+  {
+   "category": "eggs",
+   "label": "CH-Gesetzgebung",
+   "grade": "Unbefriedigend",
+   "points": 40,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/",
+   "oldEmhLabel": "CH-Gesetz",
+   "matchUncertain": false
+  },
+  {
+   "category": "eggs",
+   "label": "EU Gesetzgebung",
+   "grade": "Unbefriedigend",
+   "points": 48,
+   "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-eu-gesetzgebung/",
+   "oldEmhLabel": "EU-Gesetz",
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "Lidl Cura Porc",
+   "grade": "Gut",
+   "points": 21,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-lidl-terra-natura/",
+   "oldEmhLabel": "Terra Natura",
+   "matchUncertain": true
+  },
+  {
+   "category": "pork",
+   "label": "Silvestri Freilandschwein",
+   "grade": "Sehr gut",
+   "points": 12,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-silvestri-freilandschwein/",
+   "oldEmhLabel": "Silvestri Freilandschwein",
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "Demeter",
+   "grade": "Gut",
+   "points": 16,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-demeter-schweiz/",
+   "oldEmhLabel": "Demeter",
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "KAGfreiland",
+   "grade": "Sehr gut",
+   "points": 9,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-kag-freiland/",
+   "oldEmhLabel": "KAGfreiland",
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "Knospe (Bio-Suisse)",
+   "grade": "Gut",
+   "points": 17,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/",
+   "oldEmhLabel": "Bio Knospe",
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "IP-Suisse",
+   "grade": "Gut",
+   "points": 23,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/",
+   "oldEmhLabel": "IP-SUISSE",
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "BTS + RAUS (CH- Tierwohlprogramm)",
+   "grade": "Ausreichend",
+   "points": 32,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-bts-raus-ch-tierwohlprogramm/",
+   "oldEmhLabel": null,
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "Suisse Garantie",
+   "grade": "Ausreichend",
+   "points": 34,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-suisse-garantie/",
+   "oldEmhLabel": null,
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "CH-Gesetzgebung",
+   "grade": "Ausreichend",
+   "points": 35,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
+   "oldEmhLabel": "CH-Gesetz",
+   "matchUncertain": false
+  },
+  {
+   "category": "pork",
+   "label": "EU Gesetzgebung",
+   "grade": "Unbefriedigend",
+   "points": 46,
+   "url": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
+   "oldEmhLabel": "EU-Gesetzgebung",
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "Natura-Beef-Bio",
+   "grade": "Sehr gut",
+   "points": 13,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-natura-beef-bio/",
+   "oldEmhLabel": "Natura-Beef Bio",
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "Natura-Beef",
+   "grade": "Sehr gut",
+   "points": 13,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-natura-beef/",
+   "oldEmhLabel": "Natura-Beef",
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "Demeter",
+   "grade": "Gut",
+   "points": 20,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-demeter/",
+   "oldEmhLabel": "Demeter",
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "KAGfreiland",
+   "grade": "Sehr gut",
+   "points": 8,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-kag-freiland/",
+   "oldEmhLabel": "KAGfreiland",
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "Knospe (Bio-Suisse)",
+   "grade": "Gut",
+   "points": 22,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/",
+   "oldEmhLabel": "Bio Knospe",
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "IP-Suisse",
+   "grade": "Gut",
+   "points": 22,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ip-suisse/",
+   "oldEmhLabel": "IP-SUISSE",
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "BTS + RAUS (CH-Tierwohlprogramm)",
+   "grade": "Ausreichend",
+   "points": 29,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-bts-raus-ch-tierwohlprogramm/",
+   "oldEmhLabel": null,
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "Suisse Garantie",
+   "grade": "Ausreichend",
+   "points": 36,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-suisse-garantie/",
+   "oldEmhLabel": "Suisse Garantie",
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "CH-Gesetzgebung",
+   "grade": "Ausreichend",
+   "points": 36,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
+   "oldEmhLabel": "CH-Gesetz",
+   "matchUncertain": false
+  },
+  {
+   "category": "beef",
+   "label": "EU Gesetzgebung",
+   "grade": "Unbefriedigend",
+   "points": 47,
+   "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/",
+   "oldEmhLabel": "EU-Gesetz",
+   "matchUncertain": false
+  }
+ ]
+}
