@@ -178,9 +178,29 @@
         "mozzarella",
         "raclette",
         "fondue",
-        "hüttenkäse",
         "appenzeller",
         "tilsiter"
+      ]
+    },
+    {
+      "id": "cream_cheese",
+      "name": "Frischkäse",
+      "group": "Milch und Eier",
+      "animal": "cow",
+      "product": "creamcheese",
+      "keywords": [
+        "frischkäse",
+        "doppelrahmfrischkäse",
+        "streichkäse",
+        "philadelphia",
+        "cantadou",
+        "boursin",
+        "st môret",
+        "hüttenkäse",
+        "cottage cheese",
+        "mascarpone",
+        "ricotta",
+        "kräuterfrischkäse"
       ]
     },
     {

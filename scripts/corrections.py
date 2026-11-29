@@ -327,3 +327,56 @@ APPEND = {
                    ["https://www.lidl.ch/p/de-CH/feyel-entenbrust-geraeuchert-aktion-nur-in-der-deutsch-und-westschweiz-gueltig/p10062650",
                     "https://www.fedlex.admin.ch/eli/cc/2008/416/de", _AGRIDEA]),
 }
+
+
+# ---------------------------------------------------------------------------
+# Frischkäse (research/store-cream-cheese.json). Rated by the milk the
+# manufacturer or retailer states, like the other dairy products.
+# ---------------------------------------------------------------------------
+_CC_PATH = _Path(__file__).resolve().parent.parent / "research" / "store-cream-cheese.json"
+_CC_KOMPASS = {"Knospe": "Knospe (Bio-Suisse)", "Demeter": "Demeter", "KAGfreiland": "KAGfreiland",
+               "IP-Suisse": "IP-Suisse Wiesenmilch", "Suisse Garantie": "Suisse Garantie"}
+
+
+def _cc_entry(r):
+    std = r["milkStandard"]
+    origin = (r.get("milkOrigin") or "").lower()
+    # only the production site is known, not the milk: no rating
+    if std in ("EU ohne Label", "CH ohne Label") and origin.startswith("nicht angegeben"):
+        std = "unbekannt"
+    # M-Infoline says only that the product now comes from Switzerland, not the milk
+    if r["brandLabel"].startswith("M-Budget / Migros Frischkäse Kräuter"):
+        std = "unbekannt"
+    e = {"store": r["store"], "category": "cream_cheese", "fishType": None, "brandLabel": r["brandLabel"],
+         "origin": r.get("milkOrigin"), "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
+         "evidence": r["evidence"]}
+    if std == "Suisse Garantie" and r["store"] == "aldi" and "bio" in r["brandLabel"].lower():
+        # Swiss organic without Knospe: same rule as the other Aldi Bio dairy (floor at RAUS)
+        e.update(ratingKind="floor", matrix={"category": "milk", "label": "RAUS"}, noteDe=f"{BIO_RAUS} Übernommen von der Milch.")
+    elif std in _CC_KOMPASS:
+        e.update(ratingKind="derived", derivedFrom=kompass("milk", _CC_KOMPASS[std]),
+                 noteDe=f"{std} laut Produktangaben. Übernommen von der Milch.")
+    elif std == "CH ohne Label":
+        e.update(ratingKind="derived", derivedFrom=kompass("milk", "CH-Gesetzgebung"),
+                 noteDe="Schweizer Milch ohne Tierwohl-Label laut Produktangaben, gezeigt ist das Schweizer Gesetz.")
+    elif std == "EU-Bio":
+        e.update(ratingKind="derived", matrix={"category": "milk", "label": "EU-Bio"},
+                 noteDe=f"Bio ohne Knospe, Milch aus der EU laut Produktangaben. Übernommen von der Milch. {EU_BIO}")
+    elif std == "EU ohne Label":
+        e.update(ratingKind="derived", derivedFrom=kompass("milk", "EU Gesetzgebung"),
+                 noteDe="Milch aus der EU ohne Tierwohl-Label laut Produktangaben, gezeigt ist das EU-Gesetz.")
+    elif std == "andere Milch":
+        e.update(ratingKind="none", noteDe="Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.")
+    else:
+        made = r.get("milkOrigin") or ""
+        e.update(ratingKind="none", noteDe="Herkunft der Milch nicht angegeben, daher keine Bewertung."
+                 + (" Hergestellt in der Schweiz." if "schweiz" in made.lower() and "hergestellt" in made.lower() else ""))
+    name = r["brandLabel"].split(" (")[0].replace(" / De la région", "")
+    name = re.sub(r"\s+\d+\s?g\b", "", name).strip()
+    ex = ", ".join(x.split(" (")[0] for x in (r.get("examples") or [])[:3])
+    e["_label"] = [name, ex or None]
+    return e
+
+
+if _CC_PATH.exists():
+    ADD += [_cc_entry(r) for r in _json.loads(_CC_PATH.read_text())]

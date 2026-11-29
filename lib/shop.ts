@@ -4,7 +4,7 @@ import taxonomy from "./taxonomy.json";
 export type StoreId = "migros" | "coop" | "aldi" | "lidl" | "denner";
 export type Grade = "SEHR_GUT" | "GUT" | "AUSREICHEND" | "UNBEFRIEDIGEND";
 export type AnimalKey = "cow" | "calf" | "pig" | "hen" | "turkey" | "sheep" | "rabbit" | "fish";
-export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "sausage" | "noodle" | "mayo";
+export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "sausage" | "noodle" | "mayo" | "creamcheese";
 
 /**
  * direct  : the pack carries a label the source rates for this product type
@@ -142,7 +142,7 @@ export function norm(s: string) {
  */
 export const CH_LAW_POINTS: Record<string, number> = {
   beef: 36, veal: 36, pork: 35, chicken: 42, turkey: 42, lamb: 35, charcuterie: 35,
-  milk: 39, cream_butter: 39, cheese: 39, yogurt_quark: 39, eggs: 40, egg_products: 40, mayonnaise: 40,
+  milk: 39, cream_butter: 39, cheese: 39, cream_cheese: 39, yogurt_quark: 39, eggs: 40, egg_products: 40, mayonnaise: 40,
 };
 
 /**
