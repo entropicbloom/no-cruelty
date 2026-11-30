@@ -1,0 +1,1658 @@
+[
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Joghurt (nature, Frucht, stichfest)",
+    "examples": [
+      "M-Classic Joghurt Nature 180 g / 200 g",
+      "M-Classic Joghurt Himbeer, Haselnuss, Mokka, Vanille, Pfirsich-Maracuja 1 kg"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Yogourt (lait (CH))», «lait écrémé [CH]»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404162583",
+      "https://world.openfoodfacts.org/product/7613404162453",
+      "https://world.openfoodfacts.org/product/7613404537411",
+      "https://migipedia.migros.ch/en/m-classic-yoghurt-plain"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Haselnuss «Yogourt (_lait_ [Suisse])», Himbeer «yogourt (lait (CH))», Pfirsich-Maracuja 1 kg «lait écrémé [CH]», hergestellt von Estavayer Lait (Elsa, CH-2434). Migipedia nennt für M-Classic Joghurt Nature nur das Label «Swissness». Ein Suchsnippet zu einer Migipedia-Seite von M-Classic Joghurt Nature sagt, das Nachhaltigkeitsrating sei «anhand von Branchenstandard-Milch» gemacht worden; das ist der Branchenstandard der Schweizer Milchwirtschaft, kein Tierwohl-Label auf der Packung. IP-SUISSE-Joghurts der Migros sind eigene Einträge (Aus der Region, Elsa)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Léger Joghurt und Joghurtdrink (Migros)",
+    "examples": [
+      "Léger Joghurt Nature, Haselnuss, Heidelbeer, Erdbeer 180 g",
+      "Léger Joghurt Drink Himbeer 500 ml"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («yogourt maigre (lait écrémé (CH))»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613269779476",
+      "https://world.openfoodfacts.org/product/22138705",
+      "https://world.openfoodfacts.org/product/22138767"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts: ein Léger-Joghurt mit «yogourt maigre (lait écrémé (CH))»; Léger Nature mit Herkunft Schweiz im Herkunftsfeld (Eintrag von 2016, Zutaten ohne Länderangabe); hergestellt in Estavayer-le-Lac (CH-2434). Die Einträge sind teils alt. Kein Label."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Magerquark IP-SUISSE",
+    "examples": [
+      "M-Classic Magerquark IP-SUISSE 250 g"
+    ],
+    "milkStandard": "IP-Suisse",
+    "milkOrigin": "Schweiz (IP-SUISSE)",
+    "evidence": [
+      "https://migipedia.migros.ch/en/m-classic-magerquark-ip-suisse",
+      "https://migipedia.migros.ch/en/m-classic-low-fat-quark"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia (Suchsnippets): «M-Classic Magerquark IP-SUISSE», 250 g, Labels Swissness und IP-SUISSE; die Seite «M-Classic Low-Fat Quark» zeigt ebenfalls IP-SUISSE. Ältere Open-Food-Facts-Einträge zum Magerquark (2016) zeigen noch kein Label. Bewertet wie die anderen IP-SUISSE-Milchprodukte nach IP-SUISSE Wiesenmilch."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Halbfettquark / Rahmquark",
+    "examples": [
+      "M-Classic Halbfettquark 250 g",
+      "M-Classic Rahmquark 150 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in der Schweiz, CH-2434)",
+    "evidence": [
+      "https://migipedia.migros.ch/en/m-classic-half-fat-quark",
+      "https://world.openfoodfacts.org/product/7610200048899"
+    ],
+    "confidence": "low",
+    "note": "Migipedia nennt für den Halbfettquark nur das Label «Swissness», kein IP-SUISSE. Open Food Facts (Eintrag von 2016): «Séré maigre, crème», ohne Länderangabe, CH-2434. Eine Milchherkunft nennt keine Quelle."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Fruchtquark",
+    "examples": [
+      "M-Classic Quark Erdbeere, Himbeere, Aprikose, Banane, Stracciatella 125 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Séré quart-gras (CH)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610200371041",
+      "https://world.openfoodfacts.org/product/7623186177743",
+      "https://world.openfoodfacts.org/product/7623186178047"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Banane «_Séré_ quart-gras (CH)», Aprikose «Séré quart-gras (CH)», Himbeere «Séré (CH)»; CH-2434. Kein Label."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Crème Dessert, Coupe, Griess",
+    "examples": [
+      "M-Classic Crème Dessert Vanille, Schokolade, Caramel 4 x 125 g",
+      "M-Classic Coupe Chantilly Schoko",
+      "M-Classic Crème de semoule 175 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Lait écrémé (CH)», «Magermilch (CH)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404122648",
+      "https://world.openfoodfacts.org/product/7613269902348",
+      "https://world.openfoodfacts.org/product/7613404362631",
+      "https://world.openfoodfacts.org/product/7616600708616"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Crème Dessert Vanille «Lait écrémé (CH)», Coupe Chantilly «Magermilch (CH)», Crème de semoule «_Lait_ (CH)»; hergestellt von Estavayer Lait (CH-2434). Kein Label."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Excellence Rahmjoghurt",
+    "examples": [
+      "Excellence Vanille extra cremig 150 g",
+      "Excellence Joghurt Mille-Feuille 150 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («lait écrémé [CH], crème 21% [CH]»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404555958",
+      "https://produkte.migros.ch/excellence-joghurt-mille-feuille"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (Vanille, erfasst 2021): «Yogourt à la crème (lait écrémé [CH], crème 21% [CH] …)», CH-2434. Suchsnippet produkte.migros.ch zu Mille-Feuille: «Magermilch (CH), Rahm (CH) 21%». Für andere Excellence-Sorten (z. B. Walderdbeere) zeigt das Snippet von produkte.migros.ch keine Länderangabe; sie sind hier nicht erfasst. Kein Label."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Oh! High Protein und Whey Protein (Joghurt, Quark, Pudding, Flan)",
+    "examples": [
+      "Oh! Whey Protein Yogurt Mango, Vanille 180 g",
+      "Oh! High Protein Quark Banane, Limette, Mokka 150 g",
+      "Oh! High Protein Flan Caramel"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Magermilch (CH)», «Magerquark 93% (CH)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404655818",
+      "https://world.openfoodfacts.org/product/7613404655757",
+      "https://world.openfoodfacts.org/product/7613404573471",
+      "https://world.openfoodfacts.org/product/7613404414828"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Whey Protein Yogurt Mango und Vanille «_Magermilch_ (CH)», High Protein Banana Quark «Magerquark 93% (CH)», Flan Caramel «lait écrémé(CH)». Kein Label. Oh! Greek Style ist ein eigener Eintrag."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Oh! Yogurt Greek Style",
+    "examples": [
+      "Oh! Yogurt Greek Style nature, Pfirsich-Maracuja, Erdbeere 170 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in der Schweiz, CH-2410)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404292051",
+      "https://world.openfoodfacts.org/product/7613269624103"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts: «Yogourt maigre concentré (de _lait_ pasteurisé)», ohne Länderangabe; Betriebsnummer CH-2410 (Emmi), hergestellt in der Schweiz. Die Milchherkunft nennt keine Quelle."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "YOU Skyr Icelandic Style",
+    "examples": [
+      "YOU Skyr Nature 170 g",
+      "YOU Skyr Heidelbeere, Mango-Passion, Stracciatella"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Séré maigre (CH)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7623186752339",
+      "https://world.openfoodfacts.org/product/7613269879060",
+      "https://world.openfoodfacts.org/product/7613269878919"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts 7623186752339 (erfasst März 2026): «Séré maigre (CH)», Herkunft «Séré maigre suisse», M-Check Tierwohl 3/5. Ältere YOU-Skyr-Einträge (2018) mit Herkunft Schweiz, CH-2434. Kein Label."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "aha! Joghurt, Quark und Joghurtdrink (laktosefrei)",
+    "examples": [
+      "aha! Joghurt Vanille, Mokka 150 g",
+      "aha! Magerquark laktosefrei 250 g",
+      "aha! Joghurtdrink Mango 500 ml"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («lait (CH)», «Magermilch (CH)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404381519",
+      "https://world.openfoodfacts.org/product/7613404892411",
+      "https://world.openfoodfacts.org/product/7616600708067"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Joghurt Vanille «Yogourt exempt de lactose (lait (CH)», Magerquark «Magermilch (CH)»; hergestellt in der Schweiz (CH-2434). Für den Joghurtdrink Mango ist nur CH-2434 erfasst. Kein Tierwohl-Label (aha! ist ein Allergie-Gütesiegel)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Bifidus Joghurt (Migros)",
+    "examples": [
+      "Bifidus Nature 500 g",
+      "Bifidus Mango, Heidelbeere 150 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («lait écrémé (CH)», «_lait_ (CH)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7623186682711",
+      "https://world.openfoodfacts.org/product/7613404065044",
+      "https://world.openfoodfacts.org/product/7623186682704"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Bifidus Mango «_lait_ écrémé (CH)», Heidelbeere «_Yogourt_ doux (_lait_ (CH)», Nature mit Herkunft Schweiz (erfasst 2025). CH-2434. Kein Label."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Yogos Joghurt",
+    "examples": [
+      "Yogos Natur 500 g",
+      "Yogos Feige, Kokos 180 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Lait écrémé (CH), crème (CH)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404555972",
+      "https://world.openfoodfacts.org/product/7623186002038",
+      "https://world.openfoodfacts.org/product/7623186581052"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: «Lait écrémé (CH), crème (CH), protéine du lait»; hergestellt von Elsa (CH-2434). Yogos ist eine Migros-Marke. Kein Label."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Passion Joghurt (Elsa)",
+    "examples": [
+      "Passion Joghurt Mango, Blutorange, Apfel-Caramel, Stracciatella 180 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («_Yogourt_ (lait [CH] …)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404394731",
+      "https://world.openfoodfacts.org/product/7613404394823",
+      "https://world.openfoodfacts.org/product/7616600710831"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Passion Mango «_Yogourt_ (lait [CH], protéine du _lait_)», Herkunft Schweiz, Elsa Estavayer (CH-2434). Kein Label."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Elsa Joghurt IP-SUISSE",
+    "examples": [
+      "Elsa Joghurt Waldbeeren, Apfel, Rhabarber, Mokka, Blutorange, Mango IP-SUISSE 180 g"
+    ],
+    "milkStandard": "IP-Suisse",
+    "milkOrigin": "Schweiz (IP-SUISSE)",
+    "evidence": [
+      "https://migipedia.migros.ch/en/elsa-ip-suisse-yoghurt-wild-berries",
+      "https://migipedia.migros.ch/en/elsa-ip-suisse-yoghurt-apple",
+      "https://migipedia.migros.ch/de/elsa-joghurt-mango-ip-suisse",
+      "https://migipedia.migros.ch/de/forum/produkte/sortimentsbereinigung"
+    ],
+    "confidence": "low",
+    "note": "Migipedia (Suchsnippets): Elsa-Joghurts mit den Labels IP-SUISSE und Swissness, 180 g. Im Migipedia-Forum melden Kundinnen, einzelne Elsa-Joghurts (z. B. Mokka IP-SUISSE) seien aus dem Sortiment genommen worden; welche Sorten heute erhältlich sind, ist nicht geprüft. Bewertet nach IP-SUISSE Wiesenmilch."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Aus der Region Joghurt ohne IP-SUISSE (Schwyzer Milchhuus, Züribieter, De la région)",
+    "examples": [
+      "Aus der Region Schwyzer Milchhuus Jogurt Nature, Apfel, Himbeere-Vanille 150 g",
+      "Züribieter Joghurt 180 g",
+      "De la région Yogourt vache Nature (Moléson)"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Regionalprogramm; wörtlich belegt nur bei Moléson: «* de la région (CH)»)",
+    "evidence": [
+      "https://migipedia.migros.ch/en/aus-der-region-schwyzer-milchhuus-jogurt-nature",
+      "https://world.openfoodfacts.org/product/7613269522980",
+      "https://world.openfoodfacts.org/product/7613269540625",
+      "https://world.openfoodfacts.org/product/7613269216575"
+    ],
+    "confidence": "low",
+    "note": "«Aus der Region» ist ein Migros-Regionalprogramm, kein Tierwohl-Label. Migipedia nennt für den Schwyzer Milchhuus Jogurt Nature nur das Label Swissness. Open Food Facts: Schwyzer Jogurt «pasteurisierte Milch» ohne Land (CH-5699), Züribieter «Vollmilch» ohne Land (CH-5678); nur der Moléson-Joghurt (Eintrag von 2017) nennt «lait entier*, lait écrémé en poudre* (* de la région (CH))». Die Schweizer Milch der übrigen Packungen folgt aus dem Programm, nicht aus der Packung. IP-SUISSE- und Bio-Varianten von Aus der Region sind eigene Einträge."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Demeter Joghurt",
+    "examples": [
+      "Demeter Joghurt nature",
+      "Demeter Joghurt Erdbeer-Himbeer, Sanddorn"
+    ],
+    "milkStandard": "Demeter",
+    "milkOrigin": "Schweiz («Aus Schweizer Demeter-Bio-Produktion», produkte.migros.ch)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404222966",
+      "https://world.openfoodfacts.org/product/7613404017531",
+      "https://world.openfoodfacts.org/product/7613404017609",
+      "https://produkte.migros.ch/sortiment/supermarkt/lebensmittel/milchprodukte-eier/joghurt-joghurtdrinks?facets=label~demeter",
+      "https://produkte.migros.ch/demeter-joghurt-erdbeere-himbeere"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts: drei Migros-Joghurts mit dem Label Demeter (erfasst 2019 und 2023), ohne Länder- und Herstellerangabe. Ein Suchsnippet der Migros-Kategorie Joghurt zeigt den Filter «2 Produkte mit dem Label Demeter» (Datum unbekannt). Welche Sorten heute erhältlich sind, ist nicht geprüft. produkte.migros.ch: «Aus Schweizer Demeter-Bio-Produktion». Nachgeprüft am 2026-11-30."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Bio Schaf- und Büffelmilch-Joghurt",
+    "examples": [
+      "Migros Bio Joghurt Schafmilch Nature, Himbeere, Mango, Mokka",
+      "Migros Bio Büffelmilch Joghurt Vanille"
+    ],
+    "milkStandard": "andere Milch",
+    "milkOrigin": "Schaf: Schweiz (CH-5893); Büffel: Schweiz (CH-3677)",
+    "evidence": [
+      "https://migipedia.migros.ch/en/migros-bio-joghurt-schafmilch-himbeere",
+      "https://world.openfoodfacts.org/product/7617027140744",
+      "https://world.openfoodfacts.org/product/7613269971344"
+    ],
+    "confidence": "high",
+    "note": "Keine Kuhmilch. Nur der Vollständigkeit halber erfasst."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Sélection Desserts (Crème brûlée, Mousse au chocolat, Tiramisù)",
+    "examples": [
+      "Migros Sélection Crème brûlée 2 x 100 g",
+      "Migros Sélection Mousse au chocolat 2 x 75 g",
+      "Migros Sélection Tiramisù"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (Mousse au chocolat: hergestellt in Belgien laut Open Food Facts 2017)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404786093",
+      "https://world.openfoodfacts.org/product/7613269549307"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts: Crème brûlée «Rahm 36%, Magermilch 33%» ohne Länderangabe; Mousse au chocolat «Crème» mit Herkunftsfeld Belgien (Eintrag 2017). Keine Quelle nennt das Milchland. Tiramisù enthält Mascarpone; nicht geprüft."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Emmi Kefir und Jogurtpur (Migros)",
+    "examples": [
+      "Emmi Kefir Joghurt Nature 450 g",
+      "Emmi Kefir Erdbeere 150 g",
+      "Emmi Jogurtpur Himbeer"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Kefir teilentrahmt aus pasteurisierter Schweizer Milch»)",
+    "evidence": [
+      "https://migipedia.migros.ch/en/emmi-kefir-yogurt-nature",
+      "https://migipedia.migros.ch/en/emmi-kefir-yogurt-strawberry",
+      "https://world.openfoodfacts.org/product/7610900888344",
+      "https://world.openfoodfacts.org/product/7610900085309",
+      "https://group.emmi.com/che/en/brands/faq/dairy-products"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (Migros, erfasst Mai 2026): «Kefir teilentrahmt aus pasteurisierter Schweizer Milch». Emmi-FAQ: «Only raw milk from Switzerland is used to make the milk and dairy products sold under the Emmi brand»; die Lieferanten verpflichten sich auf die Anforderungen von SUISSE GARANTIE oder Bio, ein Logo auf der Packung ist damit nicht belegt. Jogurtpur bei Migros nur über einen Open-Food-Facts-Eintrag und eine etwa 1000 Tage alte Migipedia-Antwort belegt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "LC1 Joghurt (Lactalis Nestlé, Migros)",
+    "examples": [
+      "LC1 Joghurt nature ungezuckert, leicht gezuckert 150 g",
+      "LC1 Vanille, Mocca"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in der Schweiz, CH-2406)",
+    "evidence": [
+      "https://migipedia.migros.ch/en/lc1-probiotic-yoghurt-plain-with-no-added-sugar",
+      "https://migipedia.migros.ch/en/lc1-joghurt-mocca",
+      "https://world.openfoodfacts.org/product/7610100529436"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts LC1 Vanilla (erfasst 2017): «Vollmilch, … Magermilch» ohne Land, «Made in Swiss», CH-2406. Hersteller ist die Lactalis Nestlé Chilled Dairy Schweiz AG. Keine Quelle nennt das Milchland."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Naturaplan Demeter Bio Jogurt",
+    "examples": [
+      "Naturaplan Demeter Bio Jogurt nature 2x150 g",
+      "Naturaplan Bio Jogurt Erdbeer-Himbeer (Demeter)"
+    ],
+    "milkStandard": "Demeter",
+    "milkOrigin": "Schweiz (Vollmilch von Demeter- und Knospe-Höfen)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/naturaplan-demeter-organic-natural-yogurt/p/6077387",
+      "https://www.coop.ch/content/taten-statt-worte/de/unsere-taten/tat-nr-332.html",
+      "https://world.openfoodfacts.org/product/7627534458249"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippet: Vollmilchjogurt 3,8 % aus Milch von Demeter-Höfen, nicht homogenisiert; laut Snippet zurzeit online nicht verfügbar. Coop führt seit November 2016 Naturaplan-Produkte mit Demeter-Siegel und Knospe. Open Food Facts 7627534458249 (erfasst 2022): Label Demeter, ohne Zutatenliste. Ob das Erdbeer-Himbeer-Jogurt noch verkauft wird, ist nicht geprüft."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Free From Bio Jogurt nature laktosefrei",
+    "examples": [
+      "Free From Bio Jogurt nature laktosefrei 2x150 g"
+    ],
+    "milkStandard": "Knospe",
+    "milkOrigin": "Schweiz (nur über Bio-Suisse-Label und Betriebscode CH-5893 belegt)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/free-from-organic-lactose-free-natural-yogurts/p/5876834",
+      "https://world.openfoodfacts.org/product/7613356826069"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippet: Zertifizierungsstelle CH-BIO-006, alle landwirtschaftlichen Zutaten aus biologischer Landwirtschaft, Vollmilchjogurt mit Lactase; das Milchland nennt der Snippet nicht. Open Food Facts 7613356826069 (erfasst 2017, altes Packungsfoto): Labels Bio Suisse und CH-BIO-006, Zutat «Lait entier». Die Knospe ist nur für die Packung von 2017 belegt. Die übrigen Free-From-Jogurts und -Quarks sind im bestehenden Eintrag «Coop Joghurt und Quark ohne Label» enthalten."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Magerquark und Rahmquark IP-SUISSE (Qualité & Prix)",
+    "examples": [
+      "Magerquark nature IP-SUISSE 250 g",
+      "Rahmquark nature IP-SUISSE 150 g",
+      "Qualité & Prix Magerquark 250 g"
+    ],
+    "milkStandard": "IP-Suisse",
+    "milkOrigin": "Schweiz («IP-SUISSE Magermilch (Schweiz)», Massenbilanz)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/quark/natural-quark/plain-low-fat-quark-ip-suisse/p/6979595",
+      "https://www.coop.ch/en/food/dairy-products-eggs/quark/natural-quark/ips-plain-full-fat-quark/p/6979598",
+      "https://world.openfoodfacts.org/product/7627534995591",
+      "https://world.openfoodfacts.org/product/0540293001105"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippets: Magerquark mit IP-SUISSE-Magermilch aus der Schweiz, Rahmquark mit Magermilch und Rahm aus der Schweiz; bei beiden steht der Hinweis, dass der IP-SUISSE-Anteil über Massenbilanz bezogen wird. Massenbilanz heisst: Coop kauft die entsprechende Menge IP-SUISSE-Milch ein, die Milch in der einzelnen Packung muss aber nicht von IP-SUISSE-Höfen stammen. Open Food Facts 7627534995591 (Qualité & Prix Magerquark, erfasst 2022) und 0540293001105 (erfasst 2023): Label IP-SUISSE, «lait écrémé (Suisse)»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Skyr / Qualité & Prix Skyr (laktosefrei)",
+    "examples": [
+      "Coop Skyr nature 400 g",
+      "Skyr Schoko 150 g",
+      "Skyr Himbeer 150 g",
+      "Skyr Mango-Pfirsich 150 g",
+      "Qualité & Prix Skyr nature laktosefrei 400 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Magermilch (pasteurisiert [Schweiz])»)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/plain-skyr/p/6622281",
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/chocolate-stracciatella/chocolate-skyr/p/6297861",
+      "https://world.openfoodfacts.org/product/7624841842280",
+      "https://world.openfoodfacts.org/product/7624841842242"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippet zum Skyr nature 400 g: Magermilch (pasteurisiert, Schweiz) und Lactase. Open Food Facts: Qualité & Prix Skyr nature (erfasst 2020) und Skyr Choco (erfasst 2020) mit «Lait écrémé (pasteurisé [Suisse])», Betrieb CH-2410, kein Tierwohl-Label. Für die aromatisierten 150-g-Becher ist die Herkunft auf coop.ch nicht im Snippet, nur über Open Food Facts belegt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Bifidus Drinks / Qualité & Prix Bifidus",
+    "examples": [
+      "Fairtrade Bifidus Drink Mokka 500 ml",
+      "Fairtrade Bifidus Drink Vanille",
+      "Bifidus Drink Erdbeer 500 ml",
+      "Fairtrade Bifidus Drink Mango 500 ml",
+      "Bifidus Drink Tropical 500 ml",
+      "Bifidus Jogurt nature 4x125 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («teilentrahmte Milch (Schweiz)»)",
+    "evidence": [
+      "https://www.coop.ch/en/food/drinks/frozen-milk-drinks/yogurt-drinks-buttermilk/fairtrade-mocha-bifidus-drink/p/4407313",
+      "https://www.coop.ch/en/food/drinks/frozen-milk-drinks/yogurt-drinks-buttermilk/bifidus-drink-tropical/p/6706096",
+      "https://world.openfoodfacts.org/product/7610848588153",
+      "https://world.openfoodfacts.org/product/7613356494350"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippets: Mokka, Erdbeer und Mango mit teilentrahmter Milch aus der Schweiz, Tropical mit Milch «homogenisiert, pasteurisiert [Schweiz]». Fairtrade betrifft nur Zucker, Kaffee und Früchte. Open Food Facts: Qualité & Prix Bifidus Drink Moka (erfasst 2017) mit «lait partiellement écrémé ([…] [Suisse])». Für das Bifidus Jogurt nature 4x125 g ist die Herkunft nicht im Snippet."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop High Protein Desserts",
+    "examples": [
+      "High Protein Pudding Schoko 400 g",
+      "High Protein Crème Vanille 200 g",
+      "High Protein Crème Chocolat 200 g",
+      "High Protein Mousse au Chocolat 2x100 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Pudding: teilentrahmte Schweizer Milch; Crème Chocolat: «Lait écrémé (Suisse), lait (Suisse)»)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/pudding-flan/high-protein-pudding-choco/p/6856075",
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/cream-mousse/high-protein-vanilla-creme/p/6660452",
+      "https://world.openfoodfacts.org/product/7624841907651",
+      "https://world.openfoodfacts.org/product/7627535655869"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippet zum High Protein Pudding Schoko: aus Schweizer teilentrahmter Milch, laktosefrei. Open Food Facts: Crème Chocolat (7624841907651) und Mousse Choco (7627535655869) mit Milch aus der Schweiz, Betrieb CH-2410. Für Crème Vanille und High Protein Griess ist die Herkunft nicht belegt. Kein Tierwohl-Label."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop / Qualité & Prix High Protein Jogurt und Drink",
+    "examples": [
+      "Qualité & Prix High Protein Jogurt nature 400 g",
+      "High Protein Jogurt Heidelbeer / Erdbeer / Mocca",
+      "High Protein Drink nature 500 ml"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in der Schweiz, Betrieb CH-2461 bzw. unbekannt)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/milk/milk-specialities/high-protein-drink-nature/p/7364450",
+      "https://world.openfoodfacts.org/product/7627534868406",
+      "https://world.openfoodfacts.org/product/7624841912235",
+      "https://world.openfoodfacts.org/product/7627534916824"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippet zum High Protein Drink: Magermilch, Milchprotein, Rahm, Lactase, ohne Herkunft. Open Food Facts: High Protein Jogurt (2020 bis 2023 erfasst) ohne Herkunftsangabe zur Milch, nur «Fabriqué en Suisse» und Betrieb CH-2461. Mit Schweizer Milch wäre es «CH ohne Label»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Desserts mit Schweizer Milch (Crème, Coupe Chantilly, Flan, Milchreis, Griess)",
+    "examples": [
+      "Fairtrade Crème Vanille 4x125 g",
+      "Fairtrade Coupe Chantilly Vanille 2x125 g",
+      "Coupe Chantilly Caramel 2x125 g",
+      "Milchreis Vanille 200 g",
+      "Flan Caramel",
+      "Griessbrei ohne Zuckerzusatz"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Milch (Schweiz)», «Rahm (Schweiz)»)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/cream-mousse/fairtrade-vanilla-cream-dessert-4x125g/p/5626427",
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/spezielle-desserts/fairtrade-coupe-chantilly-vanille/p/6305376",
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/milchreis-griess/milchreis-vanille/p/3666561",
+      "https://world.openfoodfacts.org/product/7610827462917",
+      "https://world.openfoodfacts.org/product/7627535669767",
+      "https://world.openfoodfacts.org/product/7627536572783"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippets: Crème Vanille mit «MILCH (Schweiz)», Produktionsland Schweiz; Coupe Chantilly Vanille mit Milch und Rahm aus der Schweiz (zurzeit online nicht verfügbar); Milchreis Vanille mit Milch aus der Schweiz (zurzeit online nicht verfügbar). Open Food Facts: Coupe Chantilly Caramel «Lait écrémé 65% (Suisse), crème 16% (Suisse)», Flan Caramel «LAIT partiellement écrémé 81% (Suisse)», Griessbrei (erfasst 2024) «Teilentrahmte Milch (Schweiz)». Fairtrade betrifft Zucker, Vanille und Kakao. Kein Tierwohl-Label."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Qualité & Prix Desserts",
+    "examples": [
+      "Qualité & Prix Mousse au Chocolat 150 g",
+      "Qualité & Prix Crème Dessert Chocolat 500 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Lait demi-écrémé (Suisse), crème (Suisse)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613331583048",
+      "https://world.openfoodfacts.org/product/7610800021001"
+    ],
+    "confidence": "low",
+    "note": "Nur Open Food Facts, Einträge von 2014 bis 2020; ob diese Packungen noch unter Qualité & Prix verkauft werden, ist nicht geprüft. Tiramisù und Coupe Chantilly Vanille sind ein eigener Eintrag ohne Bewertung. Nachgeprüft am 2026-11-30."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Qualité & Prix Tiramisù und Coupe Chantilly Vanille",
+    "examples": [
+      "Qualité & Prix Tiramisù 150 g",
+      "Qualité & Prix Coupe Chantilly Vanille"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (Tiramisù: nur der Rahm im Mascarpone aus der Schweiz)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7624841783705",
+      "https://world.openfoodfacts.org/product/7613413508723"
+    ],
+    "confidence": "low",
+    "note": "Tiramisù: für Magermilch und Vollmilchpulver keine Herkunft, nur «crème [Suisse]» im Mascarpone. Coupe Chantilly Vanille: keine Zutatenliste erfasst. Nachgeprüft am 2026-11-30."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Desserts mit Schweizer Milch",
+    "examples": [
+      "Prix Garantie Crème mit Vanillegeschmack 750 g",
+      "Prix Garantie Flan Vanille-Caramel 6x100 g",
+      "Prix Garantie Milchreis 200 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Crème: Rohstoffherkunft teilentrahmte Milch Schweiz; Flan: teilentrahmte Milch 76 % aus der Schweiz)",
+    "evidence": [
+      "https://www.coop.ch/it/prodotti-alimentari/latticini-uova/dessert-creme/creme-mousse/prix-garantie-creme-mit-vanillegeschmack/p/3726341",
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/pudding-flan/prix-garantie-vanilla-caramel-flan-6x100g/p/7272281",
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/rice-pudding-semolina/prix-garantie-rice-pudding/p/6987373",
+      "https://world.openfoodfacts.org/product/7624841271141"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippets: Crème Vanille 750 g Produktionsland Schweiz, Rohstoffherkunft teilentrahmte Milch Schweiz (zurzeit online nicht verfügbar); Flan Produktionsland Schweiz, teilentrahmte Milch 76 % aus der Schweiz; Milchreis Produktionsland Schweiz mit Schweizer Milch. Open Food Facts 7624841271141 (erfasst 2020): «Lait 87% (Suisse)». Getrennt von den Prix-Garantie-Desserts aus Frankreich und Deutschland."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Coupe Chantilly Chocolat",
+    "examples": [
+      "Prix Garantie Coupe Chantilly Chocolat 6x100 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich und EU («lait écrémé (France)», «lait (Europe)»)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/cream-mousse/prix-garantie-chocolate-chantilly-6x100g/p/4396976",
+      "https://world.openfoodfacts.org/product/7610848505181"
+    ],
+    "confidence": "high",
+    "note": "coop.ch-Snippet: Produktionsland Frankreich. Open Food Facts 7610848505181: Magermilch aus Frankreich, Milch aus Europa, Betrieb FR-62-853-030-EC. Anders als die übrigen Prix-Garantie-Milchprodukte nicht aus Schweizer Milch."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Griess 150 g",
+    "examples": [
+      "Prix Garantie Griess 150 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Deutschland)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/rice-pudding-semolina/prix-garantie-semolina-pudding/p/7075930"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippet: Produktionsland Deutschland, Zutaten Milch, Rahm 16 %, Hartweizengriess 8 %, Zucker, ohne Herkunft der Milch. Der Herstellungsort allein belegt kein Milchland."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Jogurt mit swissmilk green",
+    "examples": [
+      "Prix Garantie Jogurt nature",
+      "Prix Garantie Jogurt Kaffeearoma 200 g",
+      "Prix Garantie Jogurt Popcornaroma 200 g",
+      "Prix Garantie Jogurt Eistee Pfirsich 200 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Lait partiellement écrémé (Suisse)», swissmilk green)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627537451834",
+      "https://world.openfoodfacts.org/product/0618630114365",
+      "https://world.openfoodfacts.org/product/7627535700804",
+      "https://world.openfoodfacts.org/product/7627535700842",
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/prix-garantie-jogurt-nature-15/p/7341117"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (erfasst 2023 bis 2025, Betrieb CH-2410): Label swissmilk green und Milch aus der Schweiz. swissmilk green ist der Branchenstandard der Schweizer Milchproduzenten und steht nicht in der Liste der Milchstandards, darum «CH ohne Label». coop.ch nennt für Prix Garantie Jogurt nature 1,5 % Milch aus der Schweiz, das Logo ist im Snippet nicht sichtbar. Ob alle Prix-Garantie-Jogurts das Logo tragen, ist nicht geprüft; ältere Packungen (Open Food Facts 2017 bis 2021, Betriebe CH-2406 und CH-2434) zeigen es nicht."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Fine Food Crèmes (Vanille, Mocca)",
+    "examples": [
+      "Fine Food Crème Vanille 2x120 g",
+      "Fine Food Crème Mocca 2x120 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Frankreich (Milch und Rahm aus Frankreich)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/cream-mousse/fine-food-creme-vanille-2x120g/p/6433311",
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/fine-food-creme-mocca-2x120g/p/6433070",
+      "https://world.openfoodfacts.org/product/7624841036566"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippet zur Crème Vanille: Milch aus Frankreich, Rahm aus Frankreich, Eier aus Freilandhaltung. Für die Crème Mocca sagt die Suchzusammenfassung, sie habe dieselbe Milch- und Rahmbasis; das ist nicht wörtlich gelesen. Fine Food Dark Chocolate Crème, Pistazien Crème und Salted Caramel Cream 2x120 g sind wahrscheinlich gleich hergestellt, aber nicht geprüft und nicht in diesem Eintrag."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Fine Food Crème double de la Gruyère au caramel salé",
+    "examples": [
+      "Fine Food Crème double de la Gruyère au caramel salé 140 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Double-crème (Suisse)»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613379878953"
+    ],
+    "confidence": "low",
+    "note": "Nur Open Food Facts, erfasst 2018, Betrieb CH-2443. Nicht auf coop.ch gefunden; möglicherweise nicht mehr im Sortiment."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Birchermüesli 330 g",
+    "examples": [
+      "Betty Bossi Birchermüesli 330 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz und Liechtenstein (Milch aus der Schweiz und Liechtenstein)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/special-yogurt-muesli/betty-bossi-bircher-muesli/p/6636342",
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/special-yogurt-muesli/betty-bossi-bircher-muesli/p/3361861"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippet: Milch aus der Schweiz und Liechtenstein, Produktionsland Liechtenstein. Die ältere 320-g-Packung (online nicht verfügbar) nennt ebenfalls Milch aus der Schweiz und Liechtenstein. Ein Teil der Milch kann aus Liechtenstein stammen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Protein-Müesli und Jogurt mit Früchten",
+    "examples": [
+      "Betty Bossi Protein-Müesli Berry 185 g",
+      "Betty Bossi Birchermüesli ohne Zuckerzusatz 180 g",
+      "Betty Bossi Brombeer-Jogurt 200 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Milch Schweiz)",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/betty-bossi-protein-mueesli-berry/p/6636344",
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/special-yogurt-muesli/betty-bossi-bircher-muesli-no-added-sugar/p/6350729",
+      "https://world.openfoodfacts.org/product/7613356834972"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippets laut Suchzusammenfassung: Protein-Müesli Berry mit Milch Schweizer Herkunft und Frischkäse nach Skyr-Art; Birchermüesli ohne Zuckerzusatz mit Schweizer Milchzutaten (online nicht verfügbar). Open Food Facts 7613356834972 (Protein Yogurt Berries, erfasst 2017) mit Magermilch und Milch aus der Schweiz. Für den Brombeer-Jogurt 200 g ist die Herkunft nicht belegt. Karma Betty Bossi Power Müesli ist vegan und nicht erfasst."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Sapori d'Italia Tiramisu",
+    "examples": [
+      "Sapori d'Italia Tiramisu 2x90 g",
+      "Sapori d'Italia Tiramisu Himbeer 2x90 g",
+      "Sapori d'Italia Tiramisu 500 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Italien)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/special-desserts/sapori-d-italia-tiramisu-2x90g/p/6539580",
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/special-desserts/sapori-tiramisu-raspberry-2x90g/p/7377165",
+      "https://world.openfoodfacts.org/product/7610849371037"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippets: Produktionsland Italien, Zutaten Magermilch, Mascarpone, Frischkäse ohne Herkunft. Ein älterer Coop Tiramisù 500 g (Open Food Facts, erfasst 2017, Betrieb IT 03-200) nannte «lait écrémé (Allemagne, Autriche)» und Mascarpone aus Italien; das ist eine alte Packung und belegt die heutige Herkunft nicht."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Sapori d'Italia Panna Cotta",
+    "examples": [
+      "Sapori d'Italia Panna Cotta Himbeer 2x110 g",
+      "Panna cotta con coulis esotica"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/pudding-flan/sapori-d-italia-raspberry-panna-cotta-2x110g/p/7233855",
+      "https://world.openfoodfacts.org/product/7624841038362",
+      "https://world.openfoodfacts.org/product/7624841039352"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippet: Rahm 35 %, Wasser, Glukosesirup, Magermilchpulver, ohne Herkunft. Open Food Facts (erfasst 2020, Marke Coop, Betrieb CH-3041): Panna cotta con coulis di lamponi / esotica mit «crème 36 % (Suisse), lait (Suisse)». Ob das dieselbe Linie wie die heutige Sapori-Panna-Cotta ist, ist nicht belegt; deshalb «unbekannt». Wenn ja, wäre es «CH ohne Label»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "JaMaDu Petit Suisse, Fruchtquark und Jogurt",
+    "examples": [
+      "JaMaDu Petit Suisse Früchtequark 6x50 g",
+      "JaMaDu Fruchtquark 2x125 g",
+      "JaMaDu Fruchtjogurt 750 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («lait écrémé (pasteurisé [Suisse])», «crème (Suisse)»)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/forest-garden-berries/jamadu-assorted-fruit-quark-petit-suisse-6x50g/p/4925267",
+      "https://world.openfoodfacts.org/product/7613331246950"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippet: Petit Suisse hergestellt in der Schweiz aus Magermilch und Rahm, zurzeit online nicht verfügbar; das Milchland steht nicht im Snippet. Open Food Facts 7613331246950 (JaMaDu petit séré): Magermilch und Rahm aus der Schweiz. Für JaMaDu-Jogurts ist die Herkunft nicht belegt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Miini Region Jogurts (Natürli Zürioberland, Engiadina Pura)",
+    "examples": [
+      "Natürli Schokoladen-Jogurt 180 g",
+      "Engiadina Pura Jogurt Erdbeer / Himbeer-Minze / Zitronenverbene 180 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Natürli: Milch aus dem Zürcher Oberland; Engiadina Pura: Vollmilch aus Graubünden)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/chocolate-stracciatella/natuerli-chocolate-yoghurt/p/4937146",
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/raspberry/engiadina-pura-yoghurt-raspberry-mint/p/6716348",
+      "https://www.coop.ch/en/brands-inspiration/own-brands/my-region/producers.html"
+    ],
+    "confidence": "medium",
+    "note": "Regionalprodukte von Natürli Zürioberland AG (Saland) und Engiadina Pura, die Coop unter dem Regionalsiegel Miini Region verkauft; Miini Region ist kein Tierwohl-Label. coop.ch-Snippets: Natürli mit Milch aus dem Zürcher Oberland, Engiadina Pura mit Vollmilch aus Graubünden; beide zurzeit online nicht verfügbar. Dass jede Packung das Miini-Region-Siegel trägt, ist nicht geprüft."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Baselbiet Jogurt",
+    "examples": [
+      "Baselbiet Jogurt nature 2x150 g",
+      "Baselbiet Mandarinen-Jogurt 150 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in der Schweiz)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/baselbiet-natural-yogurt/p/4102282",
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/exotic-citrus-fruit/baselbiet-mandarin-yogurt/p/4102639"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippet: Produktionsland Schweiz, Zutat pasteurisierte Milch ohne Herkunftsangabe. Ein Miini-Region-Siegel ist im Snippet nicht erwähnt. Wahrscheinlich regionale Schweizer Milch, aber nicht belegt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Emmi Joghurt, Drinks und Desserts (Jogurtpur, Toni, YoQua, Aktifit, Benecol, Energy Milk, Kefir, Milchreis)",
+    "examples": [
+      "Emmi Jogurtpur Mango-Passion-Dattel 2 x 150 g",
+      "Toni Stracciatella Joghurt 180 g",
+      "Emmi YoQua High Protein Waldbeere",
+      "Emmi Aktifit Waldbeere 6 x 65 ml",
+      "Benecol Erdbeere 6 x 65 ml",
+      "Emmi Energy Milk High Protein Pudding Schokolade",
+      "Emmi Milchreis Vanille"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Jogurt teilentrahmt aus pasteurisierter Schweizer Milch»; Emmi: «Only raw milk from Switzerland»)",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/jogurt/jogurt-mit-geschmack/exoten-zitrusfruechte/emmi-jogurtpur-mango-passion-dattel-2x150g/p/6687304",
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/chocolate-stracciatella/toni-stracciatella-yogurt/p/3081498",
+      "https://www.coop.ch/en/food/drinks/frozen-milk-drinks/probiotic-drinks/benecol-special-strawberry-yogurt-drinks-6x65ml/p/3845535",
+      "https://world.openfoodfacts.org/product/7610900117451",
+      "https://group.emmi.com/che/en/brands/faq/dairy-products"
+    ],
+    "confidence": "medium",
+    "note": "Emmi-FAQ: «Only raw milk from Switzerland is used to make the milk and dairy products sold under the Emmi brand.» Die Lieferanten verpflichten sich schriftlich auf die Anforderungen von SUISSE GARANTIE oder Bio; ein Suisse-Garantie-Logo auf diesen Packungen ist damit nicht belegt und auf Open Food Facts bei keinem dieser Emmi-Produkte erfasst. Suchsnippets coop.ch: Jogurtpur «made from Swiss milk», Benecol mit Joghurt aus Schweizer Magermilch, Emmi Milchreis Produktionsland Schweiz. Open Food Facts Aktifit: «Jogurt teilentrahmt aus pasteurisierter Schweizer Milch». Toni Joghurt bei Coop: Open Food Facts zeigt hergestellt von Emmi in Ostermundigen (CH-2406)."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Danone Activia (hergestellt in Deutschland) und Oikos",
+    "examples": [
+      "Activia Classic 4 x 115 g",
+      "Activia Pfirsich & Maracuja 4 x 115 g",
+      "Activia Fruchtmix 8 x 115 g",
+      "Danone Oikos Himbeere 4 x 125 g"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Deutschland (Werk Ochsenfurt; Milch laut Presse 2020 von Höfen im Umkreis von etwa 70 km; Werk schliesst im 4. Quartal 2026)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/activia-probiotic-classic-yoghurt-4x115g/p/6080733",
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/activia-probiotischer-joghurt-fruchtmix-8x115g/p/6333943",
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/raspberry/danone-oikos-raspberrygreek-style-yogurt-4x125g/p/6345473",
+      "https://world.openfoodfacts.org/product/4009700036988",
+      "https://world.openfoodfacts.org/product/5410146412561",
+      "https://www.infranken.de/ratgeber/gesundheit/von-der-milchkanne-zum-plastikbecher-wie-wird-eigentlich-joghurt-hergestellt-art-5008113,PRINT",
+      "https://www.danone.com/de/de/newsroom/pressemeldungen/danone-richtet-seine-produktionsstrukturen-in-deutschland-neu-aus.html"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippets coop.ch: Activia Classic, Pfirsich & Maracuja und Fruchtmix mit Produktionsland Deutschland. Open Food Facts: Activia und Oikos mit Betriebsnummer DE-BY-601-EC. Oikos ist bei Coop zurzeit online nicht verfügbar. Kein Land der Milch auf Packung oder Händlerseite. Die Packungen kommen aus dem Danone-Werk Ochsenfurt (DE-BY-601). Laut infranken.de (Mai 2020) bezieht das Werk die Milch von «mehr als 100 regionalen Höfen» mit «knapp 7000 Kühen» «im Umkreis von circa 70 Kilometern». Danone hat am 2. April 2025 angekündigt, das Werk Ochsenfurt im 4. Quartal 2026 zu schliessen; neue Packungen können deshalb aus einem anderen Werk kommen. Deutsche Milch ist damit nur für Packungen aus Ochsenfurt belegt, und nur über die Presse, nicht über die Packung. Kein Label."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Danone Activia (hergestellt in Spanien oder Polen), Actimel, Danette, Danonino",
+    "examples": [
+      "Activia Erdbeere-Himbeere-Dattel ohne Zuckerzusatz 4 x 115 g (Spanien)",
+      "Activia Mix&Go Vanilla Granola (Polen)",
+      "Actimel Classic, Erdbeere, Granatapfel, Kids",
+      "Danette Schokolade 4 x 125 g",
+      "Danonino"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Spanien, Polen, Belgien, Frankreich oder «Europäische Union»)",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/jogurt/jogurt-mit-geschmack/wald-gartenbeeren/activia-probiotischer-joghurt-erdbeere-himbeere-dattel-4x115g-ohne-zuckerzusatz/p/6543198",
+      "https://www.coop.ch/en/food/drinks/frozen-milk-drinks/probiotic-drinks/danone-actimel-classic-0-10x100g/p/6859951",
+      "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/probiotische-drinks/danone-actimel-erdbeer-banane-8x100g/p/3860550",
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/chocolate-stracciatella/danette-chocolate-pudding-4x125g/p/6369761"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippets coop.ch: Activia ohne Zuckerzusatz Produktionsland Spanien, Activia Mix&Go Polen, Actimel Classic 0% Belgien (BE M.319 EC), andere Actimel «Europäische Union», Danette Frankreich. Keine Quelle nennt das Milchland. Danonino ist nur als Filtereintrag belegt. Kein Label."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Hirz, LC1 und Yaos (Lactalis Nestlé)",
+    "examples": [
+      "Hirz Joghurt Erdbeere, Pêche Melba, Griotte-Vanille 180 g",
+      "LC1 Joghurt nature",
+      "Yaos Joghurt nach griechischer Art nature"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in der Schweiz, CH-2406)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/strawberry/hirz-strawberry-yogurts/p/5737020",
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/lc1-natural-yogurts/p/3080799",
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/yaos-natural-greek-style-yogurt/p/4959990",
+      "https://world.openfoodfacts.org/product/7610100725098",
+      "https://world.openfoodfacts.org/product/7613196008595"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts: Hirz Pêche Melba «Made in Swiss», CH-2406, Zutaten Vollmilch und Magermilch ohne Land; Yaos Nature hergestellt in der Schweiz, CH-2406. Hersteller ist die Lactalis Nestlé Chilled Dairy Schweiz AG. Keine Quelle nennt das Milchland. Der LC1 Kefir Drink hat laut coop.ch Produktionsland Kroatien und ist nicht Teil dieses Eintrags."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Isey Skyr",
+    "examples": [
+      "Isey Skyr Nature laktosefrei",
+      "Isey Skyr Vanille, Kokos, Sea Salt Caramel, Skyr Air"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "Island (hergestellt in Island, IS-A017-EFTA)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/quark/natural-quark/isey-natural-skyr-lactose-free/p/4846718",
+      "https://world.openfoodfacts.org/product/5690527915007",
+      "https://world.openfoodfacts.org/product/5690845002304"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch-Snippet: Produktionsland Island. Open Food Facts: Herkunft Island, Betrieb IS-A017-EFTA. Island ist kein EU-Land; für Milch aus Island gibt es in der Liste der Milchstandards keinen passenden Wert, deshalb «unbekannt». Kein Label."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Fage Total griechischer Joghurt",
+    "examples": [
+      "Fage Total 0% 500 g",
+      "Fage Total 5%"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Griechenland (Open Food Facts: Herkunft Griechenland bzw. EU, Betrieb GR-02-105)",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/fage-total-griechischer-joghurt-0-fett/p/6973913",
+      "https://world.openfoodfacts.org/product/5201054017111",
+      "https://world.openfoodfacts.org/product/5201054016503"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippet: Produktionsland Griechenland. Open Food Facts: Fage Total 0% mit Herkunft der Zutaten Griechenland (5201054017111) bzw. «European Union» (5201054016503), Betrieb GR-02-105-EC. Die Open-Food-Facts-Angaben sind nutzererfasst und stammen nicht von Schweizer Packungen. Kein Label."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Yoplait Perle de lait (Schweizer Produktion)",
+    "examples": [
+      "Perle de lait Himbeer-Litschi, Erdbeere, Nature, Vanille 4 x 125 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («lait et crème (Suisse) pasteurisés»)",
+    "evidence": [
+      "https://www.coop.ch/en/brands/yoplait/c/BRAND_yoplait",
+      "https://world.openfoodfacts.org/product/7612464731128",
+      "https://world.openfoodfacts.org/product/7612464731104",
+      "https://world.openfoodfacts.org/product/7612464732262"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (Coop-Packungen, erfasst 2019): «lait et crème (Suisse) pasteurisés», hergestellt in der Schweiz (CH-2430). Coop führt laut Markenseite 11 Yoplait-Produkte; Petit Yoplait und Yoplait Skyr sind hier nicht enthalten, weil keine Herkunft gefunden wurde. Kein Label."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Milco Desserts mit Gruyère-Doppelrahm",
+    "examples": [
+      "Milco Crème Dunkle Schokolade 2 x 80 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (Vollmilch ohne Herkunft, nur der Doppelrahm aus der Gruyère)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/cream-mousse/milco-dark-chocolate-cream-2x80g/p/6484922"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippet: Vollmilch als erste Zutat ohne Herkunft, Doppelrahm (19 %) aus der Gruyère. Kein Label. Nachgeprüft am 2026-11-30."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Fuchs Joghurt",
+    "examples": [
+      "Fuchs Joghurt nature, Waldbeer, Erdbeer 180 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Rorschach, CH-2437)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/fuchs-plain-yogurt/p/5866079",
+      "https://world.openfoodfacts.org/product/76412363"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts: hergestellt in Rorschach (CH-2437), Herkunftsfeld «EU, Schweiz» ohne Angabe, welche Zutat woher kommt. Keine Quelle nennt das Milchland."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Chiefs Protein-Desserts und Protein-Joghurt",
+    "examples": [
+      "Chiefs High Protein Coupe Chantilly",
+      "Chiefs Protein Pudding Caramel",
+      "Chiefs Protein Yogurt Erdbeere"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (Pudding hergestellt in Deutschland, DE-SN-10683)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/pudding-flan/chiefs-high-protein-coupe-chantilly/p/7500167",
+      "https://world.openfoodfacts.org/product/7640151714765",
+      "https://world.openfoodfacts.org/product/7640151711351"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts: Chiefs Pudding Caramel «Made in Germany» (DE-SN-10683-EC); Protein Yogurt Erdbeere ohne Herkunftsangabe. Keine Quelle nennt das Milchland."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Französische Markendesserts (La Laitière, Bonne Maman, Michel et Augustin)",
+    "examples": [
+      "La Laitière Crème Chantilly Chocolat 8 x 100 g",
+      "Bonne Maman Milchreis 2 x 100 g",
+      "Michel et Augustin Mousse au chocolat"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Frankreich)",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/la-laitiere-creme-chantilly-chocolat-8x100g/p/3891081",
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/rice-pudding-semolina/bonne-maman-rice-pudding-2x100g/p/6277230",
+      "https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/cream-mousse/michel-augustin-chocolate-mousse/p/4830555"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippets coop.ch: Bonne Maman Produktionsland Frankreich, Michel et Augustin hergestellt in Frankreich; La Laitière ist eine Marke von Lactalis Nestlé Frankreich. Keine Quelle nennt für diese Schweizer Packungen das Milchland. Kein Label."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Siggi's Skyr und I love Kefir",
+    "examples": [
+      "Siggi's Skyr 2% Vanille",
+      "I love Kefir Drink Nature"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (I love Kefir: hergestellt in Kroatien)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/flavoured-yogurt/vanilla-caramel-honey/siggi-s-skyr-2-vanilla-yoghurt/p/6596965",
+      "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/joghurtdrink-buttermilch/i-love-kefir-drink-nature/p/7508149"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippets: I love Kefir Produktionsland Kroatien; Siggi's zurzeit nicht lieferbar, Produktionsland im Snippet nicht genannt. Keine Quelle nennt das Milchland."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Le petit chevrier Ziegenmilchjoghurt",
+    "examples": [
+      "Le petit chevrier Ziegenmilch-Joghurt"
+    ],
+    "milkStandard": "andere Milch",
+    "milkOrigin": "Ziege, Schweiz (CH-5893)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/le-petit-chevrier-goat-milk-yoghurt/p/4487037",
+      "https://world.openfoodfacts.org/product/7611613002416"
+    ],
+    "confidence": "high",
+    "note": "Keine Kuhmilch. Nur der Vollständigkeit halber erfasst."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Milsani Joghurt stichfest (Mokka, Schokolade, Caramel)",
+    "examples": [
+      "Milsani Mokkajoghurt stichfest 180 g",
+      "Milsani Joghurt Chocolat 180 g",
+      "Milsani Joghurt Caramel 180 g"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz (Suisse-Garantie-Logo auf allen drei Packungen)",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/milsani-mokkajoghurt-stichfest-000000000000733683",
+      "https://www.aldi-suisse.ch/de/produkt/milsani-joghurt-chocolat-000000000733991001",
+      "https://www.aldi-suisse.ch/de/produkt/milsani-joghurt-caramel-000000000733991002"
+    ],
+    "confidence": "high",
+    "note": "Packungsfotos auf aldi-suisse.ch selbst angesehen (abgerufen 2026-11-30): alle drei Becher tragen das Suisse-Garantie-Logo und zusätzlich das Logo swissmilk green. Die Produktseiten selbst nennen weder Label noch Herkunft, sie zeigen «Aus unserem dauerhaften Sortiment». Ersetzt den bisherigen Eintrag mit Herkunft unbekannt. Open Food Facts zeigt eine ältere Mokka-Packung (4099200406725) ohne erfasstes Label und eine Milfina-Mokka-Packung (28006688) mit Suisse Garantie."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Saveurs Suisses Magerquark laktosefrei (Gärn Lozärn)",
+    "examples": [
+      "Saveurs Suisses Magerquark laktosefrei 250 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Zentralschweiz (Packung: «Aus der Zentralschweiz», Regionalmarke «Gärn Lozärn», regio.garantie)",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-magerquark-laktosefrei-000000000000544617"
+    ],
+    "confidence": "medium",
+    "note": "Packungsfoto auf aldi-suisse.ch: Herz-Logo «Gärn Lozärn», Schriftzug «regio.garantie» und «Aus der Zentralschweiz» mit Karte. Kein Suisse-Garantie-Logo sichtbar, auch die Produktseite zeigt nur das Gärn-Lozärn-Emblem. regio.garantie ist ein Regionalprogramm, kein Tierwohl-Label. Aus dem bestehenden Eintrag «Saveurs Suisses Naturejoghurt» (Suisse Garantie) wurde dieser Quark entfernt. Die Saveurs-Suisses-Naturejoghurts 1.5 % und griechischer Art zeigen auf aldi-suisse.ch das Suisse-Garantie-Emblem."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Milsani Skyr (Import)",
+    "examples": [
+      "Milsani Skyr Natur 500 g",
+      "Milsani Skyr Frucht Erdbeere 500 g",
+      "Milsani Skyr Vanille"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Deutschland)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4061462615504",
+      "https://world.openfoodfacts.org/product/4061462616648",
+      "https://world.openfoodfacts.org/product/4061462615481"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (erfasst 2022, Land Schweiz): Zutatenliste mit «CH:»-Deklaration und Ländertext «Deutschland / Allemagne / Germania»; das ist die Schweizer Textvariante einer deutschen Packung, keine Milchherkunft. Skyr Natur 500 g von Hofer mit Betrieb DE BY 77706 EG. Die Aldi-Suisse-Seite «Skyr alla frutta, fragole» (Suchtreffer) antwortet mit 410; im aktuellen Onlinesortiment kein Skyr."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Lyttos Joghurt griechischer Art",
+    "examples": [
+      "Lyttos Fruchtjoghurt griechischer Art Kirsche 4 x 150 g",
+      "Lyttos Fruchtjoghurt griechischer Art Heidelbeere",
+      "Lyttos Fruchtjoghurt griechischer Art Himbeer-Feige"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "EU (Packung: «Pochodzenie mleka i wsadu wiśniowego: z UE», Herkunft von Milch und Kirschen: EU)",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/lyttos-fruchtjoghurt-griechischer-art-kirsche-000000000202927007",
+      "https://www.aldi-suisse.ch/de/produkt/lyttos-fruchtjoghurt-griechischer-art-heidelbeere-000000000202927009",
+      "https://world.openfoodfacts.org/product/4061459737783"
+    ],
+    "confidence": "medium",
+    "note": "Packungsfoto der Sorte Kirsche auf aldi-suisse.ch: polnische Herkunftszeile für Milch und Kirschen «z UE». Gilt sicher nur für Kirsche; die anderen Sorten sind gleich aufgemacht. Produktseite als «Tiefpreis», derzeit «nicht verfügbar», also kein Dauersortiment. Open Food Facts 4061459737783 (Lyttos Honig, erfasst 2024, mit Schweizer Textvariante): Betrieb DE NI 53053 EG (Hochwald), keine Milchherkunft in der Zutatenliste."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Milsani High Protein Mousse",
+    "examples": [
+      "Milsani High Protein Mousse Schokolade 200 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.aldi-suisse.ch/fr/produit/milsani-mousse-chocolat-000000000453180002"
+    ],
+    "confidence": "low",
+    "note": "aldi-suisse.ch: «De notre assortiment standard», Prix cassé. Packungsfoto ohne Herkunftsangabe und ohne Suisse-Garantie-Logo; auf der Seite steht ein «AT»-Kürzel vor dem Zutatentext. Eine Vanille-Variante bei Aldi Nord/Süd ist laut Open Food Facts (4061463915016) in Deutschland hergestellt (DE SN 006 EG); ob die Schweizer Packung aus demselben Werk kommt, ist nicht belegt."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Milsani Trinkjoghurt",
+    "examples": [
+      "Milsani Yogourt à boire fraise",
+      "Milsani Yogourt à boire vanille",
+      "Milsani Yogourt à boire pêche-fruit de la passion"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben",
+    "evidence": [
+      "https://www.aldi-suisse.ch/fr/produit/milsani-yogourt-a-boire-vanille-000000000722800002",
+      "https://world.openfoodfacts.org/product/4061462395574"
+    ],
+    "confidence": "low",
+    "note": "Nur Suchtreffer auf aldi-suisse.ch; die Produktseite antwortet heute mit 410 (vermutlich Aktionsartikel). Open Food Facts 4061462395574 (erfasst 2022, Schweiz) ohne Zutaten, Label oder Betriebscode."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Danone Actimel",
+    "examples": [
+      "Danone Actimel Drink"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Belgien oder Spanien laut Open Food Facts und coop.ch)",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/danone-actimel-drink-000000000288058003",
+      "https://world.openfoodfacts.org/product/4009700074867"
+    ],
+    "confidence": "low",
+    "note": "aldi-suisse.ch: Actimel im Dauersortiment, ohne Herkunftsangabe. Für Actimel nennen Open Food Facts Werke in Belgien und Spanien (BE-M319-EC, ES-15-00181-V-EC). Keine Quelle nennt das Milchland. Kein Label."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Danone Activia Frucht-Mix",
+    "examples": [
+      "Danone Activia Joghurt Frucht-Mix 8er-Pack"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Deutschland (Werk Ochsenfurt; Milch laut Presse 2020 von Höfen im Umkreis von etwa 70 km; Werk schliesst im 4. Quartal 2026)",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/p.danone-activia-joghurt-frucht-mix.000000000288981001.html",
+      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/activia-probiotischer-joghurt-fruchtmix-8x115g/p/6333943",
+      "https://www.infranken.de/ratgeber/gesundheit/von-der-milchkanne-zum-plastikbecher-wie-wird-eigentlich-joghurt-hergestellt-art-5008113,PRINT",
+      "https://www.danone.com/de/de/newsroom/pressemeldungen/danone-richtet-seine-produktionsstrukturen-in-deutschland-neu-aus.html"
+    ],
+    "confidence": "low",
+    "note": "aldi-suisse.ch: nur online erhältlich, keine Herkunftsangabe. coop.ch nennt für den Activia Fruchtmix 8 x 115 g Produktionsland Deutschland; dass Aldi dieselbe Packung führt, ist angenommen. Kein Land der Milch auf Packung oder Händlerseite. Die Packungen kommen aus dem Danone-Werk Ochsenfurt (DE-BY-601). Laut infranken.de (Mai 2020) bezieht das Werk die Milch von «mehr als 100 regionalen Höfen» mit «knapp 7000 Kühen» «im Umkreis von circa 70 Kilometern». Danone hat am 2. April 2025 angekündigt, das Werk Ochsenfurt im 4. Quartal 2026 zu schliessen; neue Packungen können deshalb aus einem anderen Werk kommen. Deutsche Milch ist damit nur für Packungen aus Ochsenfurt belegt, und nur über die Presse, nicht über die Packung. Kein Label."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Emmi Jogurt Pur und Toni (Aktionen)",
+    "examples": [
+      "Emmi Jogurt Pur XG Himbeere",
+      "Emmi Toni Jogurt im Glas"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Emmi: «Only raw milk from Switzerland»)",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/p.emmi-jogurt-pur-xg-himbeere.000000000608284002.html",
+      "https://www.aldi-suisse.ch/de/p.emmi-emmi-toni-jogurt-im-glas.000000000000288788.html",
+      "https://group.emmi.com/che/en/brands/faq/dairy-products"
+    ],
+    "confidence": "low",
+    "note": "Nur als Aktionen belegt (Jogurt Pur 10.10.2024, Toni 09.10.2025), nicht im Dauersortiment. Emmi-FAQ: «Only raw milk from Switzerland is used to make the milk and dairy products sold under the Emmi brand.» Die Lieferanten verpflichten sich auf die Anforderungen von SUISSE GARANTIE oder Bio; ein Logo auf der Packung ist damit nicht belegt. Open Food Facts: Aktifit «Jogurt teilentrahmt aus pasteurisierter Schweizer Milch», Kefir «Kefir teilentrahmt aus pasteurisierter Schweizer Milch»."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Skyr (Import)",
+    "examples": [
+      "Milbona Skyr fruchtunterlegt 150 g",
+      "Milbona Skyr Natur 500 g",
+      "Milbona Skyr Frucht Erdbeere 500 g",
+      "Milbona Skyr Natur 0.2 % XXL 1 kg"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Deutschland, Privatmolkerei Bechtel, DE BY 303 EG)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13053/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/20684/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18033/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21932/",
+      "https://world.openfoodfacts.org/product/4056489021445"
+    ],
+    "confidence": "medium",
+    "note": "Packungsfoto Skyr fruchtunterlegt auf sortiment.lidl.ch: Identitätskennzeichen DE BY 303 EG, Zutatenliste ohne Milchherkunft. Open Food Facts 4056489021445 (Skyr Natural 500 g, erfasst 2019, auch Schweiz): Hersteller Privatmolkerei Bechtel, Schwarzenfeld; das Feld «origins» sagt «European Union», die Zutatenfotos zeigen aber keine Herkunftsangabe. Betriebscode allein ist keine Milchherkunft."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Bio Skyr Natur",
+    "examples": [
+      "Milbona Bio Skyr Natur 400 g"
+    ],
+    "milkStandard": "EU-Bio",
+    "milkOrigin": "Deutschland (EU-Bio-Logo mit «DE-ÖKO-001, Deutschland Landwirtschaft»)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/22584/"
+    ],
+    "confidence": "high",
+    "note": "Packungsfoto auf sortiment.lidl.ch selbst gelesen: EU-Bio-Logo, Kontrollstelle DE-ÖKO-001, Herkunftsangabe «Deutschland Landwirtschaft / Agriculture Allemagne». Seite zeigt «Angebot solange Vorrat», also eher Aktionsartikel."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Quark-Traum und Fruchtquark",
+    "examples": [
+      "Milbona Quark-Traum 0.2 % nature 500 g",
+      "Milbona Quark-Traum Erdbeer 500 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Deutschland, DE BY 303 EG bzw. DE BY 706 EG)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13021/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13024/",
+      "https://world.openfoodfacts.org/product/4056489515982",
+      "https://world.openfoodfacts.org/product/20397241"
+    ],
+    "confidence": "medium",
+    "note": "Packungsfotos auf sortiment.lidl.ch zeigen keine Herkunft und kein Label. Open Food Facts: Quark-Traum 4056489515982 (erfasst 2021, Lidl Schweiz) mit DE BY 303 EG (Bechtel), 20397241 mit Hersteller Huber, Buchloe (DE BY 706 EG). Keine Milchherkunft in den Zutaten."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Joghurt (Import: Fruchtjoghurt 0.1 %, Rahmjoghurt, Cremiges Joghurt, Greek Style, Crunchy)",
+    "examples": [
+      "Milbona Fruchtjoghurt 0.1 % 150 g",
+      "Milbona Rahmjoghurt mild (Creamy Yogurt Dessert) 150 g",
+      "Milbona Cremiges Joghurt 5 % 1 kg",
+      "Milbona Greek Style Yogurt 500 g",
+      "Milbona Crunchy Split Pot 175 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Deutschland)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13048/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13050/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13047/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15906/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16090/",
+      "https://world.openfoodfacts.org/product/20155650"
+    ],
+    "confidence": "medium",
+    "note": "sortiment.lidl.ch nennt keine Herkunft. Packungsfoto Crunchy Split Pot: «Hergestellt in Deutschland», Privatmolkerei Bechtel, Schwarzenfeld; keine Milchherkunft. Open Food Facts: Creamy Yogurt 20155650 von Bechtel (DE BY 303 EG), Milbona-Fruchtjoghurt 150 g mit DE SN 016 EG. Für Cremiges Joghurt 5 % zeigt die Seite kein brauchbares Bild. Ersetzt zusammen mit den anderen Milbona-Einträgen den bisherigen Sammeleintrag."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Bio Crunchy Joghurt",
+    "examples": [
+      "Milbona Bio Crunchy Joghurt Erdbeere mit Früchtemüesli 225 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14788/"
+    ],
+    "confidence": "low",
+    "note": "Packungsfoto zeigt «Bio Organic», aber weder EU-Bio-Logo noch Herkunftszeile lesbar. Als Bio-Produkt eigener Eintrag, weil sich das Label vom übrigen Milbona-Joghurt unterscheiden kann."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona High Protein (Joghurt, Quark, Drinks, Pudding, Milchreis, Griess)",
+    "examples": [
+      "Milbona High Protein Joghurt 200 g",
+      "Milbona High Protein Fruchtquark 200 g",
+      "Milbona High Protein Quarkjoghurt Creme 400 g",
+      "Milbona High Protein Drink 350 g",
+      "Milbona High Protein Pudding 200 g",
+      "Milbona High Protein Milchreis",
+      "Milbona High Protein Griesspudding"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Deutschland)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14095/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14264/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18628/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14375/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13983/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16250/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14268/",
+      "https://world.openfoodfacts.org/product/4056489258346",
+      "https://world.openfoodfacts.org/product/4056489406563"
+    ],
+    "confidence": "low",
+    "note": "Packungsfotos auf sortiment.lidl.ch ohne Herkunft. Open Food Facts: High Protein Blueberry 4056489258346 hergestellt in Deutschland (DE BY 77721 EG); High Protein Griesspudding 4056489406563 (erfasst 2021, auch Schweiz) mit DE TH 601 EG und Feld «origins: Poland», dessen Quelle unklar ist. Keine Milchherkunft in den Zutaten."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Trinkjoghurt, L. Casei Drink und Ayran",
+    "examples": [
+      "Milbona Joghurt Drink Erdbeere-Banane 850 g",
+      "Milbona L. Casei Drink 10 x 100 g",
+      "Milbona Ayran 250 ml"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18890/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16072/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16370/",
+      "https://world.openfoodfacts.org/product/4056489861935",
+      "https://world.openfoodfacts.org/product/20085391"
+    ],
+    "confidence": "low",
+    "note": "Packungsfotos auf sortiment.lidl.ch ohne Herkunft. Open Food Facts: Milbona Active Drink 4056489861935 aus Österreich (AT 30960 EG), Yogo Drink 20085391 von Molkerei Gropper (DE BY 77723 EG). Ob die Schweizer Packungen aus denselben Werken kommen, ist nicht geprüft."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Fruit King (Kinder-Quark und -Joghurt)",
+    "examples": [
+      "Milbona Fruit King Safari 12 x 60 g",
+      "Milbona Fruit King 2 in 1 4 x 100 g",
+      "Milbona Fruit King Safari Squeezers 4 x 90 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13020/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13023/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/19606/"
+    ],
+    "confidence": "low",
+    "note": "Packungsfotos auf sortiment.lidl.ch ohne Herkunft und ohne Label. Kein passender Open-Food-Facts-Eintrag gefunden."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Milbona Desserts (Pudding mit Rahm, Crème Dessert, Grandioso)",
+    "examples": [
+      "Milbona Schoko Pudding mit Sahne 200 g",
+      "Milbona Creme Dessert Vanille 4 x 125 g",
+      "Milbona Grandioso Double Choc"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Deutschland bzw. Frankreich)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13100/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13105/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15633/"
+    ],
+    "confidence": "medium",
+    "note": "Packungsfotos auf sortiment.lidl.ch selbst gelesen: Pudding mit Sahne von Neuburger Milchwerke, Neuburg (DE); Creme Dessert «Hergestellt in Frankreich»; Grandioso mit Identitätskennzeichen DE BY 77727 EG. Keine Milchherkunft."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Emmi Joghurt, Kefir und Desserts (Jogurt Pur, Toni, Aktifit, Kefir, Mix it, Griess Töpfli, Energy Milk)",
+    "examples": [
+      "Emmi Duo Jogurt Pur",
+      "Toni Jogurt im Glas",
+      "Emmi Aktifit",
+      "Emmi Kefir Joghurt und Kefir Drink",
+      "Emmi Mix it",
+      "Emmi Griess Töpfli",
+      "Emmi Energy Milk"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Emmi: «Only raw milk from Switzerland»; Kefir «aus pasteurisierter Schweizer Milch»)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13055/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/17960/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18389/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21761/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13099/",
+      "https://world.openfoodfacts.org/product/7610900117451",
+      "https://world.openfoodfacts.org/product/7610900888344",
+      "https://group.emmi.com/che/en/brands/faq/dairy-products"
+    ],
+    "confidence": "medium",
+    "note": "sortiment.lidl.ch führt diese Emmi-Produkte ohne Herkunftsangabe. Emmi-FAQ: «Only raw milk from Switzerland is used to make the milk and dairy products sold under the Emmi brand.» Die Lieferanten verpflichten sich auf die Anforderungen von SUISSE GARANTIE oder Bio; ein Logo auf der Packung ist damit nicht belegt. Open Food Facts: Aktifit «Jogurt teilentrahmt aus pasteurisierter Schweizer Milch», Kefir «Kefir teilentrahmt aus pasteurisierter Schweizer Milch»."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Danone Activia, Actimel, Fruchtzwerge",
+    "examples": [
+      "Danone Activia",
+      "Danone Actimel",
+      "Danone Fruchtzwerge"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (je nach Produkt hergestellt in Deutschland, Belgien, Spanien, Polen oder Frankreich)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13035/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13074/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13019/",
+      "https://world.openfoodfacts.org/product/4009700074867",
+      "https://world.openfoodfacts.org/product/4009700035707"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch nennt keine Herkunft und zeigt nicht, welche Activia-Sorte und aus welchem Werk. Open Food Facts: Actimel aus Belgien und Spanien, Fruchtzwerge aus Polen (PL-24141601-EC), Activia aus Deutschland (DE-BY-601) oder Spanien. Keine Quelle nennt das Milchland. Kein Label."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Müller Milchreis",
+    "examples": [
+      "Müller Milchreis"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (Müller-Werke in Deutschland)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13102/"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch ohne Herkunft. Müller produziert Milchreis in Deutschland (Aretsried, Leppersdorf); das Milchland der Schweizer Packung nennt keine Quelle. Müllermilch (Id 13704) ist ein Milchgetränk und nicht erfasst."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Hirz und Yaos (Lactalis Nestlé)",
+    "examples": [
+      "Hirz DUO Joghurt",
+      "Yaos DUO griechischer Joghurt",
+      "Yaos High Protein"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in der Schweiz, CH-2406 / CH-2410)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18895/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18893/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/22319/",
+      "https://world.openfoodfacts.org/product/7613196008595"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch ohne Herkunft. Open Food Facts zeigt Hirz und Yaos hergestellt in der Schweiz (CH-2406, CH-2410, CH-5893), ohne Milchland. Hersteller ist die Lactalis Nestlé Chilled Dairy Schweiz AG."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Molkerei Lanz und Molkerei Forster Naturjoghurt",
+    "examples": [
+      "Molkerei Lanz Naturjoghurt",
+      "Molkerei Forster Naturejoghurt"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (Schweizer Molkereien Lanz, Obergerlafingen, und Forster, Herisau)",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/17866/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13065/"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch nennt weder Herkunft noch Label. Andere Produkte dieser Molkereien tragen auf Open Food Facts Suisse Garantie (Lanz Süzme CH-2461, Lidl-Joghurts von Forster CH-5765), für diese beiden Packungen ist nichts belegt."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Dr. Oetker Dessert und Italiamo Panna Cotta",
+    "examples": [
+      "Dr. Oetker Dessert",
+      "Italiamo Panna Cotta",
+      "Italiamo Ricotta & Lemon Dessert"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15992/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16919/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21478/",
+      "https://world.openfoodfacts.org/product/7610089004931"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch ohne Herkunft. Open Food Facts: ein Dr.-Oetker-Flan für die Schweiz ist «Fabriqué en France pour Dr. Oetker AG CH 4653 Obergösgen»; ob es dasselbe Produkt ist, ist offen. Italiamo ist eine Lidl-Eigenmarke für italienische Spezialitäten; Herkunft nicht angegeben."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Skyr",
+    "examples": [
+      "Denner Skyr Vanille 150 g",
+      "Denner Skyr Himbeere 150 g",
+      "Denner Skyr Mango-Passionsfrucht 150 g",
+      "Denner Skyr Nature"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Packung: «Hergestellt in der Schweiz aus Schweizer Milch»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029204049",
+      "https://world.openfoodfacts.org/product/7610029194562",
+      "https://world.openfoodfacts.org/product/7610029194548",
+      "https://world.openfoodfacts.org/product/7610029233032"
+    ],
+    "confidence": "medium",
+    "note": "Open-Food-Facts-Foto der Skyr-Vanille-Packung (erfasst 2020) selbst gelesen: «Hergestellt in der Schweiz aus Schweizer Milch / Produit en Suisse avec du lait suisse», Betrieb CH 2434, kein Suisse-Garantie-Logo, Deckel mit Siegel «Schweiz Suisse Svizzera». Die Mango-Passionsfrucht-Packung (2019) hat denselben Aufbau, der Text ist dort angeschnitten. Skyr Nature (7610029233032, erfasst 2026) zeigt nur die Nährwerte. Keine aktuelle denner.ch-Seite gefunden."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Greek Style Nature",
+    "examples": [
+      "Denner Joghurt Greek Style Nature 500 g"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz (Suisse-Garantie-Logo auf der Packung)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029223330"
+    ],
+    "confidence": "medium",
+    "note": "Open-Food-Facts-Foto (erfasst 2024) zeigt das Suisse-Garantie-Logo auf dem Becher. Nicht auf denner.ch belegt."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Joghurt laktosefrei",
+    "examples": [
+      "Denner Joghurt laktosefrei Erdbeere 180 g",
+      "Denner Joghurt laktosefrei Mokka"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz (Suisse Garantie laut Open Food Facts)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029214680",
+      "https://world.openfoodfacts.org/product/7610029214628"
+    ],
+    "confidence": "low",
+    "note": "Nur Open Food Facts (erfasst 2022): Erdbeere und Mokka mit Labels «No lactose» und Suisse Garantie. Für die laktosefreie Sorte Nature (7610029214703) ist kein Label erfasst, sie ist deshalb nicht enthalten."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Flan",
+    "examples": [
+      "Denner Flan Caramel 6 x 100 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Packung: «Hergestellt in der Schweiz mit Schweizer Milch»)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029159219"
+    ],
+    "confidence": "low",
+    "note": "Open-Food-Facts-Foto (erfasst 2019, ältere Packung) selbst gelesen: «Hergestellt in der Schweiz mit Schweizer Milch / Produit en Suisse avec du lait suisse», Betrieb CH 2430, kein Tierwohl-Label. Aktuelle Verfügbarkeit nicht belegt."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Milchdesserts (Coupe Chantilly, Dessert lacté au chocolat)",
+    "examples": [
+      "Denner Coupe Chantilly Chocolat 4 x 100 g",
+      "Denner Coupe Chantilly Caramel 4 x 100 g",
+      "Denner Dessert lacté au chocolat 4 x 100 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029163063",
+      "https://world.openfoodfacts.org/product/7610029163087"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (erfasst 2018 und 2019): Zutatenfoto «Vollmilch, Zucker, Halbrahm 10 %…» ohne Herkunft, ohne Label. Aktuelle Verfügbarkeit nicht belegt."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Crème brûlée",
+    "examples": [
+      "Denner Crème brûlée 2 x 100 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Frankreich, FR 46.029.001 CE)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029141610"
+    ],
+    "confidence": "low",
+    "note": "Nur Open Food Facts: Betriebscode FR 46.029.001 CE, Zutaten ohne Milchherkunft. Aktuelle Verfügbarkeit nicht belegt."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Joghurt cremig (Pfirsich-Granatapfel, Mango-Papaya)",
+    "examples": [
+      "Denner Joghurt Pfirsich-Granatapfel 150 g",
+      "Denner Joghurt Mango-Papaya 150 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in der Schweiz, CH 2410)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029196788",
+      "https://world.openfoodfacts.org/product/7610029196726"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (erfasst 2019): andere Aufmachung als die Suisse-Garantie-Joghurts, Betrieb CH 2410, kein Label erfasst, Zutaten ohne Milchherkunft. Möglicherweise nicht mehr im Sortiment."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Danone Oikos",
+    "examples": [
+      "Danone Oikos Joghurt Erdbeere",
+      "Danone Oikos Joghurt Passionsfrucht"
+    ],
+    "milkStandard": "EU ohne Label",
+    "milkOrigin": "Deutschland (Werk Ochsenfurt; Milch laut Presse 2020 von Höfen im Umkreis von etwa 70 km; Werk schliesst im 4. Quartal 2026)",
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/danone-oikos-joghurt-erdbeere~p1143821",
+      "https://www.denner.ch/de/aktionen/danone-oikos-joghurt-passionsfrucht~p1143822",
+      "https://world.openfoodfacts.org/product/5410146412561",
+      "https://www.infranken.de/ratgeber/gesundheit/von-der-milchkanne-zum-plastikbecher-wie-wird-eigentlich-joghurt-hergestellt-art-5008113,PRINT",
+      "https://www.danone.com/de/de/newsroom/pressemeldungen/danone-richtet-seine-produktionsstrukturen-in-deutschland-neu-aus.html"
+    ],
+    "confidence": "low",
+    "note": "denner.ch: Oikos als Aktion KW48/2026 ohne Herkunftsangabe. Open Food Facts: Oikos «auf einer Erdbeer-Schicht» mit «Made in Germany», DE-BY-601-EC (Ochsenfurt). Kein Land der Milch auf Packung oder Händlerseite. Die Packungen kommen aus dem Danone-Werk Ochsenfurt (DE-BY-601). Laut infranken.de (Mai 2020) bezieht das Werk die Milch von «mehr als 100 regionalen Höfen» mit «knapp 7000 Kühen» «im Umkreis von circa 70 Kilometern». Danone hat am 2. April 2025 angekündigt, das Werk Ochsenfurt im 4. Quartal 2026 zu schliessen; neue Packungen können deshalb aus einem anderen Werk kommen. Deutsche Milch ist damit nur für Packungen aus Ochsenfurt belegt, und nur über die Presse, nicht über die Packung. Kein Label. Ersetzt zusammen mit dem Actimel-Eintrag den bisherigen Eintrag «Danone Oikos / Actimel»."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Danone Actimel",
+    "examples": [
+      "Actimel Joghurtdrink Erdbeere",
+      "Actimel Multifrucht",
+      "Actimel Erdbeer-Banane"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Belgien oder Spanien, BE M319 bzw. ES 15.00181)",
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/danone-actimel-joghurtdrink-erdbeere~p1008141",
+      "https://www.denner.ch/de/aktionen/danone-actimel-joghurtdrink-multifrucht~p1008142",
+      "https://www.denner.ch/de/aktionen/danone-actimel-joghurtdrink-erdbeer-banane~p1103617",
+      "https://world.openfoodfacts.org/product/4009700074867",
+      "https://www.coop.ch/en/food/drinks/frozen-milk-drinks/probiotic-drinks/danone-actimel-classic-0-10x100g/p/6859951"
+    ],
+    "confidence": "low",
+    "note": "denner.ch: Aktion ohne Herkunftsangabe. Open Food Facts: Actimel Multifrucht hergestellt in Belgien und Spanien (BE-M319-EC, ES-15-00181-V-EC); coop.ch nennt für Actimel Produktionsland Belgien oder «Europäische Union». Keine Quelle nennt das Milchland. Kein Label."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Danone Activia und Danette",
+    "examples": [
+      "Danone Activia Joghurt",
+      "Danone Activia Multibiotics",
+      "Danette 8 x 125 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (Activia je nach Sorte hergestellt in Deutschland oder Spanien, Danette in Frankreich)",
+    "evidence": [
+      "https://www.denner.ch/fr/actions/yogourt-activia-danone~p1008367",
+      "https://www.denner.ch/de/aktionen-und-sortiment/danone-activia-joghurt-multibiotics~p1008508"
+    ],
+    "confidence": "low",
+    "note": "denner.ch: Activia als Aktion (03.09. bis 09.09.2026) und Activia Multibiotics, ohne Herkunft; welche Sorte aus welchem Werk kommt, zeigt die Seite nicht. Danette nur über ein Suchsnippet ohne Datum. Keine Quelle nennt das Milchland. Kein Label."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Hirz, LC1 und La Laitière (Lactalis Nestlé)",
+    "examples": [
+      "Hirz Joghurt",
+      "LC1 Drink",
+      "La Laitière Secret de Mousse"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (Hirz und LC1 hergestellt in der Schweiz, La Laitière in Frankreich)",
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/article/hirz-joghurt-2/",
+      "https://www.denner.ch/fr/actions/article/la-laitiere-secret-de-mousse-nestle-2/",
+      "https://world.openfoodfacts.org/product/7610100725098",
+      "https://world.openfoodfacts.org/product/3023290009055"
+    ],
+    "confidence": "low",
+    "note": "denner.ch: Hirz als Aktion (März 2025), La Laitière und LC1 als Aktionen. Open Food Facts: Hirz «Made in Swiss» (CH-2406), La Laitière Secret de Mousse aus Frankreich (FR-44-212-001). Keine Quelle nennt das Milchland."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Exquisa Skyr",
+    "examples": [
+      "Exquisa Milder Skyr Natur 400 g"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in Deutschland, DE-BY-77706)",
+    "evidence": [
+      "https://www.denner.ch/de/aktionen-und-sortiment/milch/kaese/eier~c1144365",
+      "https://world.openfoodfacts.org/product/4019300168095"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (Laden Denner): Betrieb DE-BY-77706-EC (Karwendel-Werke, Buchloe). Weder Packung noch Hersteller nennen das Milchland. Kein Label."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "yaz Süzme Joghurt (Molkerei Lanz)",
+    "examples": [
+      "yaz Süzme Yoğurt Nature"
+    ],
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz (Suisse Garantie laut Open Food Facts)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610707001052"
+    ],
+    "confidence": "low",
+    "note": "Nur Open Food Facts: Packung der Marke yaz, hergestellt von der Molkerei Lanz (CH-2461), Laden Denner, Label Suisse Garantie (Packungsfoto 2021). Auf denner.ch nicht gefunden; aktuelle Verfügbarkeit offen. Nachgeprüft am 2026-11-30."
+  }
+]

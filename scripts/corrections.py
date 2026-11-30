@@ -181,11 +181,14 @@ SET = {
                    "origin": "Deutschland, Niederlande", "confidence": "medium",
                    "noteDe": "Flüssiges Eiweiss aus Freilandeiern aus Deutschland und den Niederlanden laut Migros (2022). Freilandhaltung nach EU-Recht, gezeigt sind die STS-Punkte von 2023."},
     "al53a26c42": {"noteDe": "Herkunftsland nicht angegeben. Aus der EU wären es 38 STS-Punkte (EU-Freilandhaltung, 2023)."},
+    "al4c9f727e": {"brandLabel": "Saveurs Suisses (Naturejoghurt, Suisse Garantie)",
+                   "noteDe": "Abgeleitet aus der Milchbewertung von Suisse Garantie. Der Magerquark laktosefrei trägt regio.garantie statt Suisse Garantie und hat einen eigenen Eintrag."},
     "co4ab8ac50": {"noteDe": "Ohne Tierwohl-Label gilt das Schweizer Gesetz, übernommen von der Milch. swissmilk green ist im Label-Kompass nicht bewertet (STS 2023: 28 Punkte), auf diesen Packungen aber nicht belegt."},
 }
 
 # Display-label fixes that belong to the overrides
 LABELS = {
+    "al4c9f727e": ["Saveurs Suisses Naturejoghurt", None],
     "mia63ffddb": ["Migros High Protein Eiweiss, Import", None],
     "mi24096f95": ["Migros Bio Rind", "Knospe, Schweiz"],
     "mi505ce9c7": ["Valflora Kaffeerahm", None],
@@ -200,7 +203,9 @@ LABELS = {
 # Not sold by the store (audit: Migros sells only free-range Swiss eggs since 2020, IP-Suisse milk minimum since 2022,
 # no fresh Migros Bio pork from the EU), Aldi Fairmilk (brand page lists no products), duplicate Pro Montagna entry.
 # Not added: Migros Bio Knospe cheese. The audit gave no product page as evidence (2026-11-29).
-REMOVE = {"mie5d2df89", "mic45fbe70", "mia6c8dae2", "alc12b81a0", "codba6ec0e",
+REMOVE = {"de1cb96dc2",  # Denner Cottage Cheese: now in research/store-cream-cheese.json
+          "al6afd0886", "libeef2c58", "de927a7a7e",  # Milsani, Milbona, Danone yoghurt: now in research/store-yogurt.json
+          "mie5d2df89", "mic45fbe70", "mia6c8dae2", "alc12b81a0", "codba6ec0e",
           # 2026-11-29: egg products split into Teigwaren and Mayonnaise. Thomy (Migros) is now in the
           # mayonnaise research; egg white and bakery goods are neither and carry no rating.
           "mi9c346474", "mi59c06b52", "mi7e0de697"}
@@ -338,7 +343,14 @@ _CC_KOMPASS = {"Knospe": "Knospe (Bio-Suisse)", "Demeter": "Demeter", "KAGfreila
                "IP-Suisse": "IP-Suisse Wiesenmilch", "Suisse Garantie": "Suisse Garantie"}
 
 
-def _cc_entry(r):
+# display names where the default (text before the first bracket) would collide
+_NAME = {
+    "Danone Activia (hergestellt in Deutschland) und Oikos": "Danone Activia aus Deutschland, Oikos",
+    "Danone Activia (hergestellt in Spanien oder Polen), Actimel, Danette, Danonino": "Danone Activia aus Spanien oder Polen, Actimel, Danette",
+}
+
+
+def _cc_entry(r, category="cream_cheese"):
     std = r["milkStandard"]
     origin = (r.get("milkOrigin") or "").lower()
     # only the production site is known, not the milk: no rating
@@ -347,7 +359,7 @@ def _cc_entry(r):
     # M-Infoline says only that the product now comes from Switzerland, not the milk
     if r["brandLabel"].startswith("M-Budget / Migros Frischkäse Kräuter"):
         std = "unbekannt"
-    e = {"store": r["store"], "category": "cream_cheese", "fishType": None, "brandLabel": r["brandLabel"],
+    e = {"store": r["store"], "category": category, "fishType": None, "brandLabel": r["brandLabel"],
          "origin": r.get("milkOrigin"), "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
          "evidence": r["evidence"]}
     if std == "CH-Bio ohne Knospe" or (std == "Suisse Garantie" and r["store"] == "aldi" and "bio" in r["brandLabel"].lower()):
@@ -371,7 +383,7 @@ def _cc_entry(r):
         made = r.get("milkOrigin") or ""
         e.update(ratingKind="none", noteDe="Herkunft der Milch nicht angegeben, daher keine Bewertung."
                  + (" Hergestellt in der Schweiz." if "schweiz" in made.lower() and "hergestellt" in made.lower() else ""))
-    name = r["brandLabel"].split(" (")[0].replace(" / De la région", "")
+    name = _NAME.get(r["brandLabel"]) or r["brandLabel"].split(" (")[0].replace(" / De la région", "")
     name = re.sub(r"\s+\d+\s?g\b", "", name).strip()
     ex = ", ".join(x.split(" (")[0] for x in (r.get("examples") or [])[:3])
     e["_label"] = [name, ex or None]
@@ -380,3 +392,9 @@ def _cc_entry(r):
 
 if _CC_PATH.exists():
     ADD += [_cc_entry(r) for r in _json.loads(_CC_PATH.read_text())]
+
+# Joghurt und Quark (research/store-yogurt.json): manufacturer brands and missing own lines, same rules.
+# It replaces the three old entries without origin (Aldi Milsani, Lidl Milbona, Denner Danone), see REMOVE.
+_YO_PATH = _Path(__file__).resolve().parent.parent / "research" / "store-yogurt.json"
+if _YO_PATH.exists():
+    ADD += [_cc_entry(r, "yogurt_quark") for r in _json.loads(_YO_PATH.read_text())]
