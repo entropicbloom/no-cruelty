@@ -10759,13 +10759,13 @@
    "confidence": "low"
   },
   {
-   "id": "mi4b80c5ae",
+   "id": "mi2c7df811",
    "store": "migros",
    "category": "cream_cheese",
    "fishType": null,
-   "label": "Migros Bio Frischkäse / Cottage Cheese / Mascarpone",
-   "examples": "Migros Bio Frischkäse nature 120 g, Migros Bio Streichfrischkäse, Migros Bio Cottage Cheese nature / Kräuter 200 g und 450 g",
-   "packName": "Migros Bio Frischkäse / Cottage Cheese / Mascarpone",
+   "label": "Migros Bio Cottage Cheese / Streichfrischkäse / Mascarpone",
+   "examples": "Migros Bio Streichfrischkäse, Migros Bio Cottage Cheese nature / Kräuter 200 g und 450 g, Migros Bio Mascarpone 250 g",
+   "packName": "Migros Bio Cottage Cheese / Streichfrischkäse / Mascarpone",
    "origin": "Schweiz",
    "kind": "derived",
    "grade": "GUT",
@@ -10778,11 +10778,34 @@
    "basisUrl": null,
    "note": "Knospe laut Produktangaben. Übernommen von der Milch.",
    "evidence": [
-    "https://world.openfoodfacts.org/product/7613269741398",
     "https://world.openfoodfacts.org/product/7623186312847",
     "https://world.openfoodfacts.org/product/7613404166321",
     "https://world.openfoodfacts.org/product/7623186745966",
     "https://world.openfoodfacts.org/product/7613404831175"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "mibda4f268",
+   "store": "migros",
+   "category": "cream_cheese",
+   "fishType": null,
+   "label": "Migros Bio Frischkäse nature",
+   "examples": "Migros Bio Frischkäse nature 120 g",
+   "packName": "Migros Bio Frischkäse nature",
+   "origin": "Schweiz",
+   "kind": "floor",
+   "grade": null,
+   "points": 25,
+   "aliScore": null,
+   "ratedAs": "RAUS, Milch, STS 2023",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Übernommen von der Milch.",
+   "evidence": [
+    "https://world.openfoodfacts.org/product/7613269741398"
    ],
    "confidence": "medium"
   },
@@ -10812,14 +10835,14 @@
    "confidence": "high"
   },
   {
-   "id": "mic74abc28",
+   "id": "mie8caf03b",
    "store": "migros",
    "category": "cream_cheese",
    "fishType": null,
-   "label": "M-Classic Cottage Cheese / Mascarpone / Ricotta",
-   "examples": "M-Classic Cottage Cheese nature 200 g, M-Classic Cottage Cheese Schnittlauch, Piment d'Espelette, Meerrettich, Ratatouille, M-Classic Mascarpone 100 g / 250 g",
-   "packName": "M-Classic Cottage Cheese / Mascarpone / Ricotta",
-   "origin": "Cottage: «Magermilch",
+   "label": "M-Classic Cottage Cheese",
+   "examples": "M-Classic Cottage Cheese nature 200 g, M-Classic Cottage Cheese Schnittlauch, Piment d'Espelette, Meerrettich, Ratatouille",
+   "packName": "M-Classic Cottage Cheese",
+   "origin": "Schweiz",
    "kind": "derived",
    "grade": "UNBEFRIEDIGEND",
    "points": 39,
@@ -10833,11 +10856,34 @@
    "evidence": [
     "https://www.migros.ch/de/product/200604800000",
     "https://migipedia.migros.ch/en/m-classic-cottage-cheese-nature-200604800000",
-    "https://world.openfoodfacts.org/product/7613404412978",
+    "https://world.openfoodfacts.org/product/7613404412978"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "mi3160b12f",
+   "store": "migros",
+   "category": "cream_cheese",
+   "fishType": null,
+   "label": "M-Classic Mascarpone / Ricotta",
+   "examples": "M-Classic Mascarpone 100 g / 250 g, M-Classic Ricotta",
+   "packName": "M-Classic Mascarpone / Ricotta",
+   "origin": "Herkunft unklar",
+   "kind": "none",
+   "grade": null,
+   "points": null,
+   "aliScore": null,
+   "ratedAs": null,
+   "sourceId": null,
+   "sourceUrl": null,
+   "basis": null,
+   "basisUrl": null,
+   "note": "Herkunft der Milch nicht angegeben, daher keine Bewertung. Hergestellt in der Schweiz.",
+   "evidence": [
     "https://m-classic.migros.ch/de/produkte/m-classic-mascarpone.html",
     "https://world.openfoodfacts.org/product/76166741"
    ],
-   "confidence": "medium"
+   "confidence": "low"
   },
   {
    "id": "mi3af3f6b4",
@@ -10918,13 +10964,13 @@
    "confidence": "medium"
   },
   {
-   "id": "mif171e938",
+   "id": "mia34a61e8",
    "store": "migros",
    "category": "cream_cheese",
    "fishType": null,
-   "label": "Aus der Region Frischkäse, Cottage, Mascarpone",
-   "examples": "Aus der Region Doppelrahmfrischkäse mit Bergkräutern 125 g, Aus der Region Cottage Cheese nature, Aus der Region Mascarpone",
-   "packName": "Aus der Region / De la région Frischkäse, Cottage, Mascarpone",
+   "label": "Aus der Region Frischkäse, Cottage",
+   "examples": "Aus der Region Doppelrahmfrischkäse mit Bergkräutern 125 g, Aus der Region Cottage Cheese nature, De la région Fromage frais au lait de vache",
+   "packName": "Aus der Region / De la région Frischkäse, Cottage",
    "origin": "Schweiz",
    "kind": "derived",
    "grade": "UNBEFRIEDIGEND",
@@ -10939,8 +10985,31 @@
    "evidence": [
     "https://migipedia.migros.ch/en/aus-der-region-cream-cheese-with-herbs",
     "https://migipedia.migros.ch/en/aus-der-region-cottage-cheese-au-naturel",
-    "https://migipedia.migros.ch/en/aus-der-region-mascarpone",
     "https://world.openfoodfacts.org/product/7613269885221"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "mi2aff35a3",
+   "store": "migros",
+   "category": "cream_cheese",
+   "fishType": null,
+   "label": "Aus der Region Mascarpone IP-SUISSE",
+   "examples": "Aus der Region Mascarpone IP-SUISSE 250 g",
+   "packName": "Aus der Region Mascarpone IP-SUISSE",
+   "origin": "Schweiz",
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 18,
+   "aliScore": null,
+   "ratedAs": "IP-Suisse Wiesenmilch, Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/",
+   "basis": null,
+   "basisUrl": null,
+   "note": "IP-Suisse laut Produktangaben. Übernommen von der Milch.",
+   "evidence": [
+    "https://migipedia.migros.ch/en/mascarpone-ip-suisse-200625700100"
    ],
    "confidence": "medium"
   },
@@ -10972,14 +11041,14 @@
    "confidence": "low"
   },
   {
-   "id": "mi624805cd",
+   "id": "mi5acb3af6",
    "store": "migros",
    "category": "cream_cheese",
    "fishType": null,
-   "label": "Oh! / YOU Cottage Cheese",
-   "examples": "Oh! High Protein Cottage Cheese nature, Pfirsich, Ananas, YOU Cottage Cheese",
-   "packName": "Oh! / YOU Cottage Cheese",
-   "origin": "Oh!: «lait écrémé",
+   "label": "Oh! Cottage Cheese",
+   "examples": "Oh! High Protein Cottage Cheese nature, Pfirsich, Ananas",
+   "packName": "Oh! Cottage Cheese",
+   "origin": "Schweiz",
    "kind": "derived",
    "grade": "UNBEFRIEDIGEND",
    "points": 39,
@@ -10992,8 +11061,7 @@
    "note": "Schweizer Milch ohne Tierwohl-Label laut Produktangaben, gezeigt ist das Schweizer Gesetz.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613404292280",
-    "https://world.openfoodfacts.org/product/7613404621721",
-    "https://world.openfoodfacts.org/product/7613404068090"
+    "https://world.openfoodfacts.org/product/7613404621721"
    ],
    "confidence": "medium"
   },
@@ -11310,13 +11378,13 @@
    "confidence": "high"
   },
   {
-   "id": "cocf1b610f",
+   "id": "co72f8bfc2",
    "store": "coop",
    "category": "cream_cheese",
    "fishType": null,
-   "label": "Qualité & Prix Cottage Cheese",
-   "examples": "Qualité & Prix Cottage Cheese nature 200 g, Qualité & Prix High Protein Cottage Cheese 200 g, Coop Hüttenkäse Nature 200 g",
-   "packName": "Qualité & Prix Cottage Cheese",
+   "label": "Qualité & Prix High Protein Cottage Cheese",
+   "examples": "Qualité & Prix High Protein Cottage Cheese 200 g",
+   "packName": "Qualité & Prix High Protein Cottage Cheese",
    "origin": "Schweiz",
    "kind": "derived",
    "grade": "AUSREICHEND",
@@ -11329,8 +11397,31 @@
    "basisUrl": null,
    "note": "Suisse Garantie laut Produktangaben. Übernommen von der Milch.",
    "evidence": [
+    "https://world.openfoodfacts.org/product/7624841313070"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "co1df191e6",
+   "store": "coop",
+   "category": "cream_cheese",
+   "fishType": null,
+   "label": "Qualité & Prix Cottage Cheese nature",
+   "examples": "Qualité & Prix Cottage Cheese nature 200 g, Coop Hüttenkäse Nature 200 g",
+   "packName": "Qualité & Prix Cottage Cheese nature",
+   "origin": "Schweiz",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 39,
+   "aliScore": null,
+   "ratedAs": "CH-Gesetzgebung, Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Schweizer Milch ohne Tierwohl-Label laut Produktangaben, gezeigt ist das Schweizer Gesetz.",
+   "evidence": [
     "https://world.openfoodfacts.org/product/7613356329775",
-    "https://world.openfoodfacts.org/product/7624841313070",
     "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cottage-cheese/plain-cottage-cheese/p/3519078"
    ],
    "confidence": "medium"
@@ -11460,13 +11551,13 @@
    "confidence": "medium"
   },
   {
-   "id": "cof9dd245a",
+   "id": "coaf6b22ff",
    "store": "coop",
    "category": "cream_cheese",
    "fishType": null,
-   "label": "Prix Garantie Hüttenkäse / Ricotta",
-   "examples": "Prix Garantie Hüttenkäse Nature 250 g / 750 g, Prix Garantie Ricotta 250 g",
-   "packName": "Prix Garantie Hüttenkäse / Ricotta",
+   "label": "Prix Garantie Hüttenkäse",
+   "examples": "Prix Garantie Hüttenkäse Nature 250 g / 750 g",
+   "packName": "Prix Garantie Hüttenkäse",
    "origin": "Schweiz",
    "kind": "derived",
    "grade": "AUSREICHEND",
@@ -11480,11 +11571,34 @@
    "note": "Suisse Garantie laut Produktangaben. Übernommen von der Milch.",
    "evidence": [
     "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cottage-cheese/prix-garantie-plain-cottage-cheese/p/6407679",
-    "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/mozzarella-ricotta/prix-garantie-ricotta/p/7501406",
     "https://world.openfoodfacts.org/product/7627534915698",
     "https://world.openfoodfacts.org/product/7613413935352"
    ],
    "confidence": "medium"
+  },
+  {
+   "id": "co1338d016",
+   "store": "coop",
+   "category": "cream_cheese",
+   "fishType": null,
+   "label": "Prix Garantie Ricotta",
+   "examples": "Prix Garantie Ricotta 250 g",
+   "packName": "Prix Garantie Ricotta",
+   "origin": "Schweiz",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 39,
+   "aliScore": null,
+   "ratedAs": "CH-Gesetzgebung, Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Schweizer Milch ohne Tierwohl-Label laut Produktangaben, gezeigt ist das Schweizer Gesetz.",
+   "evidence": [
+    "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/mozzarella-ricotta/prix-garantie-ricotta/p/7501406"
+   ],
+   "confidence": "low"
   },
   {
    "id": "codae33abd",
@@ -11560,7 +11674,7 @@
     "https://world.openfoodfacts.org/product/7624841752893",
     "https://organisator.ch/en/?p=19328"
    ],
-   "confidence": "medium"
+   "confidence": "low"
   },
   {
    "id": "co1d67590e",
@@ -12009,7 +12123,7 @@
    "category": "cream_cheese",
    "fishType": null,
    "label": "Qualité Suisse Cottage Cheese",
-   "examples": "Qualité Suisse Cottage Cheese Nature 250 g, Qualité Suisse High Protein Cottage Cheese 250 g, Cottage Cheese XXL nature 500 g",
+   "examples": "Qualité Suisse Cottage Cheese Nature 250 g, Qualité Suisse High Protein Cottage Cheese 250 g",
    "packName": "Qualité Suisse Cottage Cheese",
    "origin": "Schweiz",
    "kind": "derived",
@@ -12025,7 +12139,6 @@
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15999/s/cottage-cheese-5100168/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16000/s/high-protein-cottage-cheese-5107538/",
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/18380/s/cottage-cheese-xxl-5112814/",
     "https://world.openfoodfacts.org/product/4056489078050",
     "https://world.openfoodfacts.org/product/20631338"
    ],

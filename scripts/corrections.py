@@ -350,7 +350,7 @@ def _cc_entry(r):
     e = {"store": r["store"], "category": "cream_cheese", "fishType": None, "brandLabel": r["brandLabel"],
          "origin": r.get("milkOrigin"), "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
          "evidence": r["evidence"]}
-    if std == "Suisse Garantie" and r["store"] == "aldi" and "bio" in r["brandLabel"].lower():
+    if std == "CH-Bio ohne Knospe" or (std == "Suisse Garantie" and r["store"] == "aldi" and "bio" in r["brandLabel"].lower()):
         # Swiss organic without Knospe: same rule as the other Aldi Bio dairy (floor at RAUS)
         e.update(ratingKind="floor", matrix={"category": "milk", "label": "RAUS"}, noteDe=f"{BIO_RAUS} Übernommen von der Milch.")
     elif std in _CC_KOMPASS:
