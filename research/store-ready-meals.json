@@ -1,0 +1,4658 @@
+[
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Menüs mit Schweizer Poulet",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Anna's Best Chicken Teriyaki mit Reis 400 g",
+      "Anna's Best Chicken Tikka Masala mit Basmati Reis 400 g",
+      "Anna's Best Poulet & Kürbisstock 400 g",
+      "Anna's Best Riz Casimir mit Poulet & Früchten 400 g",
+      "Anna's Best Tandoori Chicken mit würzigem Reis 400 g",
+      "Anna's Best Pouletgeschnetzeltes an Rahmsauce mit Nudeln 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch (in Pouletfleischerzeugnis 18 bis 20 %)",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletfleisch (Schweiz)», «Pouletfleisch [ Schweiz ]»)"
+      },
+      {
+        "ingredient": "Eier (Eierteigwaren, nur Pouletgeschnetzeltes)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier aus Freilandhaltung»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-chicken-teriyaki-mit-reis-130510700000",
+      "https://migipedia.migros.ch/de/annas-best-chicken-tikka-masala-mit-basmati-reis",
+      "https://migipedia.migros.ch/de/annas-best-poulet-und-kuerbisstock",
+      "https://migipedia.migros.ch/de/annas-best-riz-casimir-mit-poulet-und-fruechten",
+      "https://migipedia.migros.ch/de/annas-best-tandoori-chicken-mit-wuerzigem-reis",
+      "https://migipedia.migros.ch/de/annas-best-pouletgeschnetzeltes-an-rahmsauce-mit-nudeln"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten) zeigt bei allen sechs Menüs «Pouletfleischerzeugnis 18% (Pouletfleisch (Schweiz) …)» bzw. «Pouletfleisch [ Schweiz ]», kein Label. Milchprodukte (Rahm, Joghurt, Butter) ohne Herkunft. Migros M-Check Tierwohl beim Chicken Teriyaki: 3/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Menüs mit Schweizer Rind- und Schweinefleisch",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Anna's Best Rindsgulasch mit Stock 400 g",
+      "Anna's Best Schweinsgeschnetzeltes mit Spinat & Tagliatelle 350 g",
+      "Anna's Best Älplermagronen 430 g",
+      "Anna's Best Fleischvogel & Spätzli 420 g",
+      "Anna's Best Hacktätschli mit Stock & Karotten 450 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch (Gulasch 16 %, Fleischvogel, Hacktätschli 8 % im Fleischerzeugnis)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch (Schweiz) 16%», «Rindfleisch 8 % [Schweiz]»)"
+      },
+      {
+        "ingredient": "Schweinefleisch, Speck (Geschnetzeltes 19 %, Älplermagronen, Fleischvogel, Hacktätschli)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch 19% (Schweiz)», «Speck geräuchert 4.5% (Schweinefleisch 97% (Schweiz)»)"
+      },
+      {
+        "ingredient": "Eier (Spinat-Eierteigwaren, Eierspätzli)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Schweinsgeschnetzeltes «Vollei aus Freilandhaltung», Fleischvogel «Volleipulver (aus Bodenhaltung)»)"
+      },
+      {
+        "ingredient": "Käse (Älplermagronen 8 %)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-rindsgulasch-mit-stock",
+      "https://migipedia.migros.ch/de/annas-best-schweinsgeschnetzeltes-mit-spinat-und-tagliatelle",
+      "https://migipedia.migros.ch/de/annas-best-aelplermagronen",
+      "https://migipedia.migros.ch/de/annas-best-fleischvogel-und-spaetzli",
+      "https://migipedia.migros.ch/de/annas-best-hacktaetschli-mit-stock-und-karotten"
+    ],
+    "confidence": "high",
+    "note": "Alle Fleischanteile mit «(Schweiz)» deklariert, kein Label. Beim Fleischvogel ist «Speck geräuchert» in der Sauce ohne Land angegeben, die Füllung nennt «Rindfleisch (Schweiz), Schweinefleisch (Schweiz), … Speck (Schweiz)». Eierherkunft und Käseherkunft fehlen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Kalbsgeschnetzeltes an Pilzsauce mit Nudeln",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Anna's Best Kalbsgeschnetzeltes an Pilzsauce mit Nudeln 390 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Kalbfleisch (Kalbfleischerzeugnis 18 %, davon Kalbfleisch 97 %)",
+        "species": "veal",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Kalbfleisch 97% [Schweiz]»)"
+      },
+      {
+        "ingredient": "Eier (Teigwaren)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei und Hühnereieiweisspulver [von Eiern aus Freilandhaltung]»)"
+      },
+      {
+        "ingredient": "Rahm 14 %, Milch",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-kalbsgeschnetzeltes-an-pilzsauce-mit-nudeln"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Kalbfleischerzeugnis 18% (Kalbfleisch 97% [Schweiz], …)», hergestellt in der Schweiz, kein Label. M-Check Tierwohl 3/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Piccata Milanese mit Poulet",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Anna's Best Piccata Milanese mit Poulet"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 50 % im Pouletfleischerzeugnis 15 % (Piccata)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in der Schweiz)"
+      },
+      {
+        "ingredient": "Eier (im Pouletfleischerzeugnis)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier [aus Freilandhaltung]»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-piccata-milanese-mit-poulet"
+    ],
+    "confidence": "low",
+    "note": "Herkunft des Pouletfleisches nicht angegeben, nur «Hergestellt in der Schweiz». Die Seite zeigt kein Angebot; ob das Produkt noch verkauft wird, ist offen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Köttbullar und Hörnli Gratin (Schweizer Fleisch)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Anna's Best Köttbullar Schwedische Art & Kartoffelstock 460 g",
+      "Anna's Best Hörnli Gratin 300 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 49 % und Schweinefleisch 22 % (im Fleischerzeugnis 22 %, Köttbullar)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweizer Fleisch (Migipedia, Feld «Produktionsverfahren»)"
+      },
+      {
+        "ingredient": "Schweinefleisch (Köttbullar; Fleischerzeugnis 12 % im Hörnli Gratin)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweizer Fleisch (Migipedia, Feld «Produktionsverfahren»)"
+      },
+      {
+        "ingredient": "Vollei, Eiweisspulver (Hörnli Gratin)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («von Eiern aus Freilandhaltung»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-koettbullar-schwedische-art-und-kartoffelstock",
+      "https://migipedia.migros.ch/de/annas-best-hoernli-gratin"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia nennt bei beiden Produkten im Feld «Produktionsverfahren»: «Schweizer Fleisch». Die Zutatenliste selbst nennt kein Land."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Lasagne Bolognese (hergestellt in Belgien)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Anna's Best Lasagne Bolognese 400 g",
+      "Anna's Best Lasagne Bolognese 900 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 15 %",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Belgien)"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier (aus Bodenhaltung)»)"
+      },
+      {
+        "ingredient": "Milch teilentrahmt, Käse 6 bis 7 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-lasagne-bolognese-130500700000",
+      "https://migipedia.migros.ch/de/annas-best-lasagne-bolognese-130500800000",
+      "https://world.openfoodfacts.org/product/7613269476443"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Rindfleisch 15%» ohne Land, Herkunft «Hergestellt in Belgien», M-Check Tierwohl 2/5. Eine ältere Packung (Open Food Facts, erfasst 2017, CH-312) war in der Schweiz hergestellt mit «Rindfleisch 8% (Schweiz), Schweinefleisch 7% (Schweiz)»; das gilt für die heutige Packung nicht mehr."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Lasagne Bolognese 1 kg (hergestellt in Belgien)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "M-Budget Lasagne Bolognese 1 kg"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 18 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Belgien)"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier (aus Bodenhaltung)»)"
+      },
+      {
+        "ingredient": "Milch teilentrahmt, Käse 5 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-lasagne-bolognese-130507900000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Schweinefleisch 18%» ohne Land, «Hergestellt in Belgien». Unter 20 % Fleisch, darum keine Herkunftspflicht nach LIV Art. 16 Abs. 3."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Lasagne Bolognese 600 g (hergestellt in Frankreich)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "M-Budget Lasagne Bolognese 600 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 11 %",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunft Frankreich laut Produktdaten)"
+      },
+      {
+        "ingredient": "Volleipulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («von Eiern aus Freilandhaltung»)"
+      },
+      {
+        "ingredient": "Vollmilchpulver, Mozzarella, Hartkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-lasagne-bolognese-166063100000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Rindfleisch 11%» ohne Land, Herkunftsfeld «Frankreich» (Produktionsland). M-Check Tierwohl 2/5. Andere Rezeptur als die 1-kg-Packung aus Belgien (dort Schweinefleisch)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "La Trattoria Lasagne Bolognese und Verdi Bolognese (Frankreich, Bio-Rindfleisch)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "La Trattoria Lasagne Bolognese 360 g",
+      "La Trattoria Lasagne Bolognese 600 g",
+      "La Trattoria Lasagne Verdi Bolognese 600 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch * 11 % (* aus biologischer Landwirtschaft)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunft Frankreich laut Produktdaten)"
+      },
+      {
+        "ingredient": "Volleipulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («von Eiern aus Freilandhaltung»)"
+      },
+      {
+        "ingredient": "Vollmilchpulver, Hartkäse, Mozzarella",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/la-trattoria-lasagne-bolognese-166062400000",
+      "https://migipedia.migros.ch/de/la-trattoria-lasagne-bolognese-166062700000",
+      "https://migipedia.migros.ch/de/la-trattoria-lasagne-verdi-bolognese-166062500000"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: «Rindfleisch * 11%» mit Fussnote «* aus biologischer Landwirtschaft»; nur das Rindfleisch ist bio. Kein Bio-Logo, keine Kontrollstelle und kein Land des Fleisches angegeben, darum Standard unbekannt (ein EU-Bio-Standard ist naheliegend, aber nicht belegt). M-Check Tierwohl 3/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "La Trattoria Lasagne Bolognese 2 x 600 g (Schweiz)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "La Trattoria Lasagne Bolognese 2 x 600 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 10 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch 10% (Schweiz)»)"
+      },
+      {
+        "ingredient": "Vollei und Hühnereieiweisspulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («[ aus Freilandhaltung ]»)"
+      },
+      {
+        "ingredient": "Magermilchpulver, Käse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/la-trattoria-lasagne-bolognese-162542700000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Rindfleisch 10% (Schweiz)», «Hergestellt in der Schweiz», kein Label. Andere Packung als die französischen La-Trattoria-Lasagnen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Bio Lasagne Bolognese (Knospe)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Migros Bio Lasagne Bolognese 350 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch * 6 %",
+        "species": "beef",
+        "standard": "Knospe",
+        "origin": "Schweiz («Rindfleisch * 6% (CH)»)"
+      },
+      {
+        "ingredient": "Schweinefleisch * 6 %",
+        "species": "pork",
+        "standard": "Knospe",
+        "origin": "Schweiz («Schweinefleisch * 6% (CH)»)"
+      },
+      {
+        "ingredient": "Käse *, Milchpulver *, Butter *",
+        "species": "milk",
+        "standard": "Knospe",
+        "origin": "Schweiz («Käse * (CH)», «Milchpulver * (CH)», «Butter * (CH)»)"
+      },
+      {
+        "ingredient": "Eier *",
+        "species": "eggs",
+        "standard": "Knospe",
+        "origin": "nicht angegeben (bio, Land nicht angegeben)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/bio-lasagne-bolognese"
+    ],
+    "confidence": "high",
+    "note": "Migipedia zeigt das Label «Bio Knospe» für diese Packung, Zutaten «* aus biologischer Landwirtschaft», Fleisch, Käse und Butter mit «(CH)». M-Check Tierwohl 4/5. Die Eier sind bio, ihr Land fehlt; Knospe gilt für das ganze Produkt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Roberto Lasagne mit Schweizer Rindfleisch",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Roberto Lasagne Rindfleisch CH 450 g",
+      "Roberto mit Rindfleisch 950 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 10 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch 10%[Schweiz]», «Rindfleish 10% (Schweiz)»)"
+      },
+      {
+        "ingredient": "Ei, Vollei",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "450 g: nicht angegeben («EI [Bodenhaltung]»); 950 g: «VollEI (CH,Grenzzone Franckreich) … [von Eiern aus Bodenhaltung ]»"
+      },
+      {
+        "ingredient": "Milch, Grana Padano",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/roberto-lasagne-rindfleisch-ch",
+      "https://migipedia.migros.ch/de/roberto-mit-rindfleisch"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia, Schreibweise der Packung übernommen. Rindfleisch Schweiz, kein Label. Roberto Cannelloni mit Rind (130584700000) hat auf Migipedia keine Zutatenliste und ist nicht erfasst."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Menüs ohne Herkunftsangabe des Fleisches",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Migros Chicken Mah Mee 350 g",
+      "Migros Chicken Red Thai Curry 350 g",
+      "Migros Spaghetti Bolognese 400 g",
+      "Migros Spaghetti Carbonara 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletbrust (Pouletfleischerzeugnis 15 bis 17 %)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunftsfeld Schweiz = Produktionsland)"
+      },
+      {
+        "ingredient": "Rindfleisch 8 % (Spaghetti Bolognese)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Speck geräuchert 4 % (Carbonara)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Schinken 4 % (Carbonara)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schinken 4% (Schweinefleisch (Schweiz), …)»)"
+      },
+      {
+        "ingredient": "Eigelbpulver (Carbonara)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («aus Freilandhaltung»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/migros-chicken-mah-mee",
+      "https://migipedia.migros.ch/de/migros-chicken-red-thai-curry",
+      "https://migipedia.migros.ch/de/migros-spaghetti-bolognese",
+      "https://migipedia.migros.ch/de/migros-spaghetti-carbonara"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: Poulet und Rindfleisch ohne Land; Herkunftsfeld «Schweiz» ist das Produktionsland, nicht die Fleischherkunft. In der Carbonara ist nur der Schinken als Schweizer Schweinefleisch deklariert, der Speck nicht. M-Check Tierwohl 2/5 (Red Thai Curry, Bolognese, Carbonara)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Gehacktes mit Hörnli",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Migros Gehacktes mit Hörnli 350 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 6 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch 6% (Schweiz)»)"
+      },
+      {
+        "ingredient": "Rindfleisch 5 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch 5% (Schweiz)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/migros-gehacktes-mit-hoernli"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Schweinefleisch 6% (Schweiz), Rindfleisch 5% (Schweiz)», kein Label, M-Check Tierwohl 3/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily warme Menüs ohne Herkunftsangabe des Fleisches",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Migros Daily Butter Chicken 350 g",
+      "Migros Daily Pouletgeschnetzeltes mit Nudeln 400 g",
+      "Migros Daily XXL Carbonara 550 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 90 bis 96 % im Pouletfleischerzeugnis 9 %",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Speck 33 % der Sauce (Schweinefleisch), XXL Carbonara",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Halbrahm, Butter, Joghurt, Vollmilch, Hartkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/migros-daily-butter-chicken",
+      "https://migipedia.migros.ch/de/migros-daily-pouletgeschnetzeltes-mit-nudeln",
+      "https://migipedia.migros.ch/de/migros-daily-xxl-carbonara"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: «Pouletfleischerzeugnis 9% (Pouletfleisch 96%, …)», «Speck 33% [Schweinefleisch, …]», jeweils ohne Land; Herkunftsfeld «Schweiz» (Produktionsland)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Frisch zubereitet Spätzli mit Rind",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Frisch zubereitet Spätzli mit Rind 410 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch (CH)»)"
+      },
+      {
+        "ingredient": "Eier 9,3 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («EIER (aus Bodenhaltung) 9,3%»)"
+      },
+      {
+        "ingredient": "Rahm",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («RAHM (Schweiz)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/frisch-zubereitet-spaetzli-mit-rind"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: «Rindfleisch (CH)», «Kalbfleischextrakt (CH)», «RAHM (Schweiz)». Frisch zubereitet in der Filiale, Sortiment je nach Filiale."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Fleury Michon Fertiggerichte (Frankreich)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Fleury Michon Moussaka 300 g",
+      "Fleury Michon Hachis Parmentier 300 g",
+      "Fleury Michon Gratin Dauphinois 350 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 16,9 % (Moussaka), 17 % (Hachis Parmentier)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunft Frankreich laut Produktdaten)"
+      },
+      {
+        "ingredient": "Kochschinken 15 % (Gratin Dauphinois)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunft Frankreich laut Produktdaten)"
+      },
+      {
+        "ingredient": "Emmentaler, Magermilch, Rahm, Butter",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/fleury-michon-moussaka",
+      "https://migipedia.migros.ch/de/fleury-michon-hachis-parmentier",
+      "https://migipedia.migros.ch/de/fleury-michon-gratin-dauphinois"
+    ],
+    "confidence": "medium",
+    "note": "Markenartikel. Migipedia nennt nur das Produktionsland Frankreich, keine Herkunft des Fleisches. Unter 20 % Fleisch, darum nach Schweizer LIV keine Herkunftspflicht."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Tortelloni Rindfleisch",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Anna's Best Tortelloni Rindfleisch 500 g",
+      "Anna's Best Tortelloni Rindfleisch 3 x 300 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 9 %",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in der Schweiz)"
+      },
+      {
+        "ingredient": "Eier 7 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier 7% (aus Freilandhaltung)»)"
+      },
+      {
+        "ingredient": "Käse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-tortelloni-rindfleisch-130164300000",
+      "https://migipedia.migros.ch/de/annas-best-tortelloni-rindfleisch-130177300000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Rindfleisch 9%» ohne Land, «Hergestellt in der Schweiz». Nicht mit den Eringer-Ravioli (Schweizer Rindfleisch) zusammenlegen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Ravioli Walliser Eringer Rindfleisch",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Anna's Best Ravioli Walliser Eringer Rindfleisch 250 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch der Rasse Eringer 5 % und Rindfleisch 5 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch der Rasse Eringer 5% (Wallis), Rindfleisch 5% (Schweiz)»)"
+      },
+      {
+        "ingredient": "Eier pasteurisiert 8 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («aus Freilandhaltung»)"
+      },
+      {
+        "ingredient": "Mozzarella, Rahmpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-ravioli-walliser-eringer-rindfleisch-130113500000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: Rindfleisch aus dem Wallis und der Schweiz, kein Label. M-Check Tierwohl 3/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Sélection Mezzelune Black Angus",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Sélection Mezzelune Black Angus 250 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch «Black Angus» 8 % und Rindfleisch 8 %",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in der Schweiz)"
+      },
+      {
+        "ingredient": "Eier pasteurisiert 8 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («aus Freilandhaltung»)"
+      },
+      {
+        "ingredient": "Mozzarella, Rahmpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/selection-mezzelune-black-angus"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Rindfleisch \"Black Angus\" 8%, Rindfleisch 8%» ohne Land. Zusammen 16 %, unter der 20-%-Schwelle der LIV."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Tortellini Rohschinken (hergestellt in Italien)",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Anna's Best Tortellini Rohschinken 300 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 30 % und Rohschinken 13 % der Füllung (Füllung 35 %)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Italien)"
+      },
+      {
+        "ingredient": "Vollei flüssig 30 % der Eierteigwaren",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («von Eiern aus Freilandhaltung»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-tortellini-rohschinken"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: Schweinefleisch und Rohschinken ohne Land, «Hergestellt in Italien». Fleisch rund 15 % des Produkts."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Tortellini mit Rohschinken (getrocknet, Italien)",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Migros Tortellini mit Rohschinken 250 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rohschinken 10 % der Füllung (Füllung 28 %), Rindfleisch",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunft Italien laut Produktdaten)"
+      },
+      {
+        "ingredient": "Eier 16 % der Eierteigwaren",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier 16% [aus Bodenhaltung]»)"
+      },
+      {
+        "ingredient": "Grana Padano",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/migros-tortellini-mit-rohschinken"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: Trockenteigware, Rohschinken und Rindfleisch ohne Land. M-Check Tierwohl 2/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Nostrani del Ticino Ravioli mit Fleisch",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Nostrani del Ticino Ravioli Arrosto 250 g",
+      "Nostrani del Ticino Ravioli al Brasato 250 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch ^ 6 % (Arrosto), 12 % (Brasato)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Tessin, Schweiz («^ aus dem Tessin (CH)»)"
+      },
+      {
+        "ingredient": "Schweinefleisch ^ 6 % (Arrosto)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Tessin, Schweiz («^ aus dem Tessin (CH)»)"
+      },
+      {
+        "ingredient": "Eier ^",
+        "species": "eggs",
+        "standard": "CH ohne Label",
+        "origin": "Tessin, Schweiz («Eier ^ (aus Bodenhaltung)»)"
+      },
+      {
+        "ingredient": "Hartkäse",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Hartkäse (CH)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/nostrani-del-ticino-ravioli-arrosto",
+      "https://migipedia.migros.ch/de/nostrani-del-ticino-ravioli-al-brasato"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: Regionalmarke «Nostrani del Ticino», Fleisch und Eier mit «^ aus dem Tessin (CH)», Eier aus Bodenhaltung. Die Regionalmarke ist kein Tierwohl-Label."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Tortellini Fleisch (Österreich)",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "M-Budget Tortellini Fleisch 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 12 %",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunft Österreich laut Produktdaten)"
+      },
+      {
+        "ingredient": "Vollei 6 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («von Eiern aus Bodenhaltung»)"
+      },
+      {
+        "ingredient": "Ricotta",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-tortellini-fleisch"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Rindfleisch 12%» ohne Land, Herkunftsfeld «Österreich» (Produktionsland)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Garofalo Tortellini Rohschinken",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Garofalo Tortellini Rohschinken 250 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rohschinken 13 % (Schweinefleisch)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Schmorbraten (Rindfleisch)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier 12 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («EIER (aus Freilandhaltung) 12%»)"
+      },
+      {
+        "ingredient": "Parmigiano Reggiano DOP",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/garofalo-tortellini-rohschinken-130148200000"
+    ],
+    "confidence": "medium",
+    "note": "Markenartikel (Italien). Migipedia nennt weder Fleischherkunft noch Produktionsland."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best frische Ravioli und Tortelloni mit Käsefüllung",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Anna's Best Tortelloni Ricotta & Spinat 300 g, 500 g, 3 x 300 g",
+      "Anna's Best Ravioli Mozzarella & Tomate 250 g",
+      "Anna's Best Ravioli Ricotta & Spinat 250 g",
+      "Anna's Best Ravioli Zitrone & Frischkäse 250 g",
+      "Anna's Best Tortelloni Funghi 300 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Eier 7 bis 8 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier 8% (aus Freilandhaltung)»)"
+      },
+      {
+        "ingredient": "Ricotta, Mozzarella, Mascarpone, Frischkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-tortelloni-ricotta-und-spinat",
+      "https://migipedia.migros.ch/de/annas-best-tortelloni-ricotta-und-spinat-130164200000",
+      "https://migipedia.migros.ch/de/annas-best-ravioli-mozzarella-und-tomate",
+      "https://migipedia.migros.ch/de/annas-best-ravioli-ricotta-und-spinat",
+      "https://migipedia.migros.ch/de/annas-best-ravioli-zitrone-und-frischkaese",
+      "https://migipedia.migros.ch/de/annas-best-tortelloni-funghi"
+    ],
+    "confidence": "high",
+    "note": "Vegetarisch mit Käse und Ei. Migipedia: «Hergestellt in der Schweiz», Eier aus Freilandhaltung ohne Land, Käse ohne Herkunft."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Tortelloni mit Käsefüllung (Österreich)",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "M-Budget Tortelloni Käse 500 g",
+      "M-Budget Tortelloni Spinat & Ricotta 400 g",
+      "M-Budget Tortelloni Tomaten & Mozzarella 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Eier 5 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier 5% (aus Bodenhaltung)»)"
+      },
+      {
+        "ingredient": "Käse 10 %, Ricotta, Mozzarella",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-tortelloni-kaese",
+      "https://migipedia.migros.ch/de/m-budget-tortelloni-spinat-und-ricotta-130115100000",
+      "https://migipedia.migros.ch/de/m-budget-tortelloni-tomaten-und-mozzarella"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: hergestellt in Österreich, Eier aus Bodenhaltung, keine Herkunft für Eier und Käse."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Bio Tortelloni (Österreich, ausländische Bio-Produktion)",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Bio Tortelloni Käse 250 g",
+      "Bio Tortelloni Ricotta & Spinat 250 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Eier * 6 bis 8 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "«* Aus ausländischer Bio-Produktion» («aus Freilandhaltung»)"
+      },
+      {
+        "ingredient": "Quark *, Käse *, Ricotta *, Hartkäse *",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "«* Aus ausländischer Bio-Produktion»"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/bio-tortelloni-kaese",
+      "https://migipedia.migros.ch/de/bio-tortelloni-ricotta-und-spinat-130163200000"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: Label «Bio Richtlinien Migros» (nicht Knospe), «Hergestellt in Österreich», Fussnote «* Aus ausländischer Bio-Produktion». Weder Land noch Bio-Kontrollstelle genannt, darum Standard unbekannt; EU-Bio ist naheliegend, aber nicht belegt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Ravioli in Tomatensauce (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "M-Classic Ravioli alla Napoletana mit Fleischfüllung 430 g, 870 g",
+      "M-Classic Ravioli alla Bolognese mit Rindfleischfüllung 435 g, 860 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 5 %, Speck (Napoletana)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunftsfeld Schweiz = Produktionsland)"
+      },
+      {
+        "ingredient": "Rindfleisch gehackt gekocht 10 % (Bolognese)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Hergestellt in der Schweiz.»)"
+      },
+      {
+        "ingredient": "Vollei (Eierteigwaren)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei aus Freilandhaltung»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-ravioli-alla-napoletana-mit-fleischfuellung-157132700000",
+      "https://migipedia.migros.ch/de/m-classic-ravioli-alla-napoletana-mit-fleischfuellung-157133000000",
+      "https://migipedia.migros.ch/de/m-classic-ravioli-alla-bolognese-mit-rindfleischfuellung-157134100000",
+      "https://migipedia.migros.ch/de/m-classic-ravioli-alla-bolognese-mit-rindfleischfuellung-157134000000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: Fleisch ohne Land, Ravioli Bolognese «Hergestellt in der Schweiz.». M-Check Tierwohl 3/5 bei allen vier Dosen. Die vegetarische Sorte alle Verdure ist nicht erfasst."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Ravioli alla Napoletana (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "M-Budget Ravioli alla Napoletana mit Fleischfüllung 870 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 2 %, Speck",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei (Eierteigwaren 18 %)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei (aus Freilandhaltung)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-ravioli-alla-napoletana-mit-fleischfuellung"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Schweinefleisch 2%» ohne Land, Herkunftsfeld «Schweiz». M-Check Tierwohl 3/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Bio Ravioli alla Napoletana (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Bio Ravioli alla Napoletana mit Fleischfüllung 435 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch * 5 %",
+        "species": "beef",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz («Rindfleisch* 5% (Schweiz)»)"
+      },
+      {
+        "ingredient": "Volleipulver *",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (bio)"
+      }
+    ],
+    "retailerRule": "Migros (Migipedia-Forum, Antwort Daniel_Migros, rund 2015): Rohstoffe aus der Schweiz für Migros Bio stammen «alle von Betrieben, welche mit dem Knospe-Label ausgezeichnet sind»",
+    "evidence": [
+      "https://migipedia.migros.ch/de/bio-ravioli-alla-napoletana-mit-fleischfuellung",
+      "https://migipedia.migros.ch/de/forum/allgemein/migros-biolabel-schlechter-als-das-knospebiosuisse"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: Label «Bio Richtlinien Migros», kein Knospe-Logo, «Rindfleisch* 5% (Schweiz)», «* aus biologischer Landwirtschaft». Die Forumsaussage zu Knospe-Betrieben ist rund elf Jahre alt und nicht packungsbezogen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Chili con Carne (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "M-Classic Chili con Carne 430 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 10 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch (Schweiz) 10%»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-chili-con-carne"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Rindfleisch (Schweiz) 10%», kein Label, M-Check Tierwohl 3/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Pastetenfüllung und Fleischbrätkügeli (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "M-Classic Pastetenfüllung 500 g, 810 g",
+      "M-Classic Fleischbrätkügeli 390 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Fleischerzeugnis gekocht 24 % (Pouletfleisch, Speck, Schweinefleisch, Kalbfleisch)",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Fleischerzeugnis gekocht 24% (Schweiz)»)"
+      },
+      {
+        "ingredient": "Schweinefleisch 14 %, Speck 11 % (Brätkügeli), Schweinefleisch und Speck (Pastetenfüllung)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch 14% (Schweiz), Speck 11% (Schweiz)»)"
+      },
+      {
+        "ingredient": "Kalbfleisch 7 % (Brätkügeli), Kalbfleisch (Pastetenfüllung)",
+        "species": "veal",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Kalbfleisch 7% (Schweiz)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-pastetenfuellung-157216600000",
+      "https://migipedia.migros.ch/de/m-classic-pastetenfuellung-157216900000",
+      "https://migipedia.migros.ch/de/m-classic-fleischbraetkuegeli-154010200000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: Pastetenfüllung «Fleischerzeugnis gekocht 24% (Schweiz) (Pouletfleisch, Speck, Schweinefleisch, Kalbfleisch)», Brätkügeli mit «(Schweiz)» je Fleischart. M-Check Tierwohl 3/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Pastetenfüllung mit Champignons und Fleisch (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "M-Budget Pastetenfüllung mit Champignons und Fleisch 810 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch, Speck",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunftsfeld Schweiz = Produktionsland)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-pastetenfuellung-mit-champignons-und-fleisch"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: «Schweinefleisch», «Speck» ohne Land und ohne Anteil. Anders als die M-Classic-Pastetenfüllung keine Herkunftsangabe."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Malbuner Corned Beef und Hackbraten «Schweizer Fleisch» (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Malbuner Swiss Corned Beef Schweizer Fleisch 115 g",
+      "Malbuner Hackbraten Schweizer Fleisch 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 75 % (Corned Beef), 28 % (Hackbraten)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "«Schweizer Fleisch» (Produktname); Zutatenliste ohne Land"
+      },
+      {
+        "ingredient": "Schweinefleisch 20 %, Speck (Hackbraten)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "«Schweizer Fleisch» (Produktname); Zutatenliste ohne Land"
+      },
+      {
+        "ingredient": "Eier (Hackbraten)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier (aus Bodenhaltung)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/malbuner-swiss-corned-beef-schweizer-fleisch",
+      "https://migipedia.migros.ch/de/malbuner-hackbraten-schweizer-fleisch"
+    ],
+    "confidence": "medium",
+    "note": "Markenartikel aus Liechtenstein. «Schweizer Fleisch» steht im Produktnamen und in der Produktbeschreibung auf Migipedia, nicht in der Zutatenliste."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Malbuner Fleischkäse «aus Schweizer Fleisch» (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Malbuner Fleischkäse Delikatesse 115 g",
+      "Malbuner Fleischkäse mit Schinken 115 g",
+      "Malbuner Fleischkäse mit Kalbfleisch 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 28 %, Speck, Schwarten, Schinken 17 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "«aus Schweizer Fleisch» (Produktbeschreibung Migipedia)"
+      },
+      {
+        "ingredient": "Rindfleisch 13 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "«aus Schweizer Fleisch» (Produktbeschreibung Migipedia)"
+      },
+      {
+        "ingredient": "Kalbfleisch 15 % (mit Kalbfleisch)",
+        "species": "veal",
+        "standard": "CH ohne Label",
+        "origin": "«aus Schweizer Fleisch» (Produktbeschreibung Migipedia)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/malbuner-fleischkaese-delikatesse-154021200000",
+      "https://migipedia.migros.ch/de/malbuner-fleischkaese-mit-schinken-154022000000",
+      "https://migipedia.migros.ch/de/malbuner-fleischkaese-mit-kalbfleisch-154023000000"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia-Beschreibung von Delikatesse, mit Schinken und mit Kalbfleisch: «aus Schweizer Fleisch». Die Zutatenliste nennt kein Land."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Malbuner Fleischkäse Pikant (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Malbuner Fleischkäse Pikant 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 28 %, Speck, Schwarten, Schinken 17 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunft Liechtenstein = Produktionsland)"
+      },
+      {
+        "ingredient": "Rindfleisch 13 %",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/malbuner-fleischkaese-pikant"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: keine Fleischherkunft, anders als bei den übrigen Malbuner-Fleischkäsen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Schinken-Pains CH-Fleisch (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "M-Classic Schinken-Pains CH-Fleisch 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken 52 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schinken 52% (Schweinefleisch [Schweiz], …)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-schinken-pains-ch-fleisch"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: hergestellt in Liechtenstein, Schweinefleisch aus der Schweiz, kein Label, M-Check Tierwohl 3/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Cow Brand Corned Beef (Frankreich)",
+    "subcategory": "canned",
+    "examples": [
+      "Cow Brand Corned Beef 198 g",
+      "Cow Brand Corned Beef 340 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch",
+        "species": "beef",
+        "standard": "EU ohne Label",
+        "origin": "Frankreich («Rindfleisch (Frankreich)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/cow-brand-corned-beef",
+      "https://migipedia.migros.ch/de/cow-brand-corned-beef-154001200000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Rindfleisch (Frankreich), Nitritpökelsalz», hergestellt in Frankreich. M-Check Tierwohl 2/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Simmenthal Rindfleisch in Gelee",
+    "subcategory": "canned",
+    "examples": [
+      "Simmenthal Rindfleisch in Gelee 140 g",
+      "Simmenthal Rindfleisch in Gelee 3 x 90 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch gekocht 38 %",
+        "species": "beef",
+        "standard": "Import ohne Label",
+        "origin": "Brasilien oder Argentinien («Rindfleisch gekocht (Brasilien oder Argentinien) (38%)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/simmenthal-rindfleisch-in-gelee",
+      "https://migipedia.migros.ch/de/simmenthal-rindfleisch-in-gelee-154002500000"
+    ],
+    "confidence": "high",
+    "note": "Markenartikel, hergestellt in Italien. Migipedia: «Rindfleisch gekocht (Brasilien oder Argentinien) (38%)»."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Podravka Rindergulasch (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Podravka Rindergulasch 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "gekochtes Rindfleisch 30 %, Rinderfett",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunft Kroatien = Produktionsland)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/podravka-rindergulasch"
+    ],
+    "confidence": "medium",
+    "note": "Markenartikel aus Kroatien, Regal Balkan. Fleisch 30 % ohne Herkunftsangabe."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Bon Chef Suppen mit Schweizer Fleisch (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Bon Chef Gulaschsuppe 420 g, 840 g",
+      "Bon Chef Bündner Gerstensuppe ohne geschmacksverstärkende Zusatzstoffe 410 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 13 % (Gulaschsuppe), Trockenfleisch 1,5 % (Gerstensuppe)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch 13% (Schweiz)», «Trockenfleisch 1.5% (Rindfleisch (Schweiz)»)"
+      },
+      {
+        "ingredient": "Speck (Gerstensuppe)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Speck (Schweinefleisch (Schweiz)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/bon-chef-gulaschsuppe-157050000000",
+      "https://migipedia.migros.ch/de/bon-chef-gulaschsuppe",
+      "https://migipedia.migros.ch/de/bon-chef-buendner-gerstensuppe-ohne-geschmacksverstaerkende-zusatzstoffe"
+    ],
+    "confidence": "high",
+    "note": "Migipedia, kein Label. Die Bon-Chef-Trockensuppen mit Fleisch (Fleischkügeli, Nudelsuppe mit Huhn, Oxtail) nennen keine Fleischherkunft und sind nicht erfasst."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Bio Gerstensuppe",
+    "subcategory": "canned",
+    "examples": [
+      "Bio Gerstensuppe 500 ml"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Speck geräuchert * 3 %",
+        "species": "pork",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz («Speck geräuchert* 3% (Schweinefleisch (Schweiz)»)"
+      },
+      {
+        "ingredient": "Rahm *",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (bio)"
+      }
+    ],
+    "retailerRule": "Migros (Migipedia-Forum, Antwort Daniel_Migros, rund 2015): Rohstoffe aus der Schweiz für Migros Bio stammen «alle von Betrieben, welche mit dem Knospe-Label ausgezeichnet sind»",
+    "evidence": [
+      "https://migipedia.migros.ch/de/bio-gerstensuppe",
+      "https://migipedia.migros.ch/de/forum/allgemein/migros-biolabel-schlechter-als-das-knospebiosuisse"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: Label «Bio Richtlinien Migros», kein Knospe-Logo. Kühlregal (Convenience), nicht Dose; hier unter canned geführt, weil Suppe mit Fleisch."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Pizza mit Schweizer Fleisch",
+    "subcategory": "pizza",
+    "examples": [
+      "Anna's Best Pizza Schinken 400 g, 1000 g",
+      "Anna's Best Pizza Hawaii 465 g",
+      "Anna's Best Pizza Salami 420 g",
+      "Anna's Best Pizza Schinken & Mascarpone 420 g",
+      "Anna's Best Pizza Schinken, Speck & Zwiebeln 430 g",
+      "Anna's Best Pizza Mini Schinken 210 g",
+      "Anna's Best Pizza Mini Hawaii 210 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch (Schinken, Speck, Salami)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch (Schweiz)», Hawaii «Schweinefleisch 7% (Schweiz)»)"
+      },
+      {
+        "ingredient": "Rindfleisch (Salami)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch (Schweiz)»)"
+      },
+      {
+        "ingredient": "Mozzarella 17 bis 28 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-pizza-schinken-130208400000",
+      "https://migipedia.migros.ch/de/annas-best-pizza-schinken",
+      "https://migipedia.migros.ch/de/annas-best-pizza-hawaii",
+      "https://migipedia.migros.ch/de/annas-best-pizza-salami",
+      "https://migipedia.migros.ch/de/annas-best-pizza-schinken-und-mascarpone",
+      "https://migipedia.migros.ch/de/annas-best-pizza-schinken-speck-und-zwiebeln-130207300000",
+      "https://migipedia.migros.ch/de/annas-best-pizza-mini-schinken",
+      "https://migipedia.migros.ch/de/annas-best-pizza-mini-hawaii"
+    ],
+    "confidence": "high",
+    "note": "Gekühlte Pizza. Migipedia: Fleisch durchgehend «(Schweiz)», kein Label; M-Check Tierwohl 3/5 (Hawaii, Schinken & Mascarpone, Schinken Speck & Zwiebeln). Mozzarella ohne Herkunft."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Eigenmarken Pizza Margherita (Schweiz)",
+    "subcategory": "pizza",
+    "examples": [
+      "Anna's Best Pizza Margherita 390 g",
+      "Anna's Best Pizza Mini Margherita 200 g",
+      "Anna's Best Pizza Pomodorini & Mozzarella 420 g",
+      "M-Classic Pizza Margherita 275 g",
+      "M-Budget Pizza Margherita 430 g, 1.1 kg"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella (Käse) 19 bis 26 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Pizza hergestellt in der Schweiz)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-pizza-margherita-130208300000",
+      "https://migipedia.migros.ch/de/annas-best-pizza-mini-margherita",
+      "https://migipedia.migros.ch/de/annas-best-pizza-pomodorini-und-mozzarella-130207100000",
+      "https://migipedia.migros.ch/de/m-classic-pizza-margherita-160152200000",
+      "https://migipedia.migros.ch/de/m-budget-pizza-margherita",
+      "https://migipedia.migros.ch/de/m-budget-pizza-margherita-130271000000"
+    ],
+    "confidence": "medium",
+    "note": "Vegetarisch mit Käse. Migipedia: Herkunftsfeld «Schweiz», Mozzarella ohne Herkunft der Milch. M-Check Tierwohl 3/5 bei M-Classic Margherita."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Don Giovanni und M-Classic Toscana Pizza mit Truten (Ungarn)",
+    "subcategory": "pizza",
+    "examples": [
+      "M-Budget Don Giovanni Pizza mit Truten 430 g, 1 kg",
+      "M-Classic Pizza Toscana 360 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Trutenfleisch 7 %",
+        "species": "turkey",
+        "standard": "EU ohne Label",
+        "origin": "Ungarn («Trutenfleisch 7% (Ungarn)», Toscana «Trutenfleisch (Ungarn)»)"
+      },
+      {
+        "ingredient": "Mozzarella 15 bis 20 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-don-giovanni-pizza-mit-truten-130271200000",
+      "https://migipedia.migros.ch/de/m-budget-don-giovanni-pizza-mit-truten",
+      "https://migipedia.migros.ch/de/m-classic-pizza-toscana-160153800000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: Pizza hergestellt in der Schweiz, Trutenfleisch aus Ungarn. M-Check Tierwohl 3/5 (Don Giovanni 1 kg), 2/5 (Toscana)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Pizza Prosciutto 430 g (Schweiz)",
+    "subcategory": "pizza",
+    "examples": [
+      "Migros Daily Pizza Prosciutto 430 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Prosciutto",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Prosciutto [Schweinefleisch (CH), …]»)"
+      },
+      {
+        "ingredient": "Mozzarella",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Käse, Rahm",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («KÄSE (CH)», «RAHM (Schweiz)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/migros-daily-pizza-prosciutto-131460900200"
+    ],
+    "confidence": "medium",
+    "note": "Frisch gebackene Pizza aus der Filiale. Migipedia: «Prosciutto [Schweinefleisch (CH) …]». Die Mozzarella hat keine Herkunft, nur der zweite Käse und der Rahm. Andere Packung als die 450-g-Pizza ohne Fleischherkunft."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Pizza Prosciutto 450 g und Calzone ohne Herkunftsangabe",
+    "subcategory": "pizza",
+    "examples": [
+      "Migros Daily Pizza Prosciutto 450 g",
+      "Migros Daily Calzone al forno 180 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hinterschinken 14 % (Pizza), Schinken gekocht 8 % (Calzone)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Mozzarella 15 bis 19 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/migros-daily-pizza-prosciutto-131461500700",
+      "https://migipedia.migros.ch/de/migros-daily-calzone-al-forno"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: Schinken ohne Land. Pizza Herkunftsfeld «Schweiz», Calzone ohne Herkunftsfeld."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "La Trattoria Tiefkühlpizza mit Fleisch (Österreich)",
+    "subcategory": "pizza",
+    "examples": [
+      "La Trattoria Pizza Prosciutto 2 x 330 g",
+      "La Trattoria Pizza Prosciutto Funghi 2 x 330 g",
+      "La Trattoria Pizza Diavola 2 x 340 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken gekocht 12 bis 14 %, Fleischerzeugnis geräuchert 11 % (Diavola)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Hergestellt in Österreich»)"
+      },
+      {
+        "ingredient": "Mozzarella, Edamer, Hartkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/la-trattoria-pizza-prosciutto",
+      "https://migipedia.migros.ch/de/la-trattoria-pizza-prosciutto-funghi",
+      "https://migipedia.migros.ch/de/la-trattoria-pizza-diavola"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: Schweinefleisch ohne Land, hergestellt in Österreich. M-Check Tierwohl 2/5 (Diavola)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget und Migros Tiefkühlpizza mit Schinken (Deutschland)",
+    "subcategory": "pizza",
+    "examples": [
+      "M-Budget Pizza Prosciutto 2 x 332 g",
+      "Migros mini Pizzen Prosciutto 12 x 30 g",
+      "Migros Piadina Prosciutto 2 x 140 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken gekocht oder geräuchert 10 bis 13 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunft Deutschland = Produktionsland)"
+      },
+      {
+        "ingredient": "Mozzarella, Hartkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-pizza-prosciutto",
+      "https://migipedia.migros.ch/de/migros-mini-pizzen-prosciutto",
+      "https://migipedia.migros.ch/de/migros-piadina-prosciutto"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: Schinken ohne Land, hergestellt in Deutschland. M-Check Tierwohl 2/5 (mini Pizzen, Piadina)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "La Trattoria Baguette Prosciutto (Schweiz)",
+    "subcategory": "pizza",
+    "examples": [
+      "La Trattoria Baguette Prosciutto 2 x 110 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken 9 %, Speck 0,7 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schinken 9% (Schweinefleisch (Schweiz)», «Speck 0.7% (Schweinefleisch (Schweiz)»)"
+      },
+      {
+        "ingredient": "Käse 11 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/la-trattoria-baguette-prosciutto"
+    ],
+    "confidence": "high",
+    "note": "Tiefgekühltes Pizzabaguette. Migipedia: Schweinefleisch aus der Schweiz, kein Label, M-Check Tierwohl 3/5."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Buitoni Tiefkühlpizza mit Fleisch",
+    "subcategory": "pizza",
+    "examples": [
+      "Buitoni Forno di Pietra Pizza Hawaii, Prosciutto e Funghi, Diavola piccante, Prosciutto e Pesto",
+      "Buitoni Piccolinis Prosciutto Formaggio, Burger Style",
+      "Buitoni Air Fryer Pizza Burger style"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "gekochter Schinken 8 bis 12 %, Rohschinken, Schweinefleischerzeugnis",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Deutschland oder Italien)"
+      },
+      {
+        "ingredient": "Rindfleisch 3,4 % (Burger style)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Mozzarella, Edamer, Frischkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/buitoni-forno-di-pietra-pizza-hawaii",
+      "https://migipedia.migros.ch/de/buitoni-forno-di-pietra-pizza-proscuitto-e-funghi-160179300000",
+      "https://migipedia.migros.ch/de/buitoni-forno-di-pietra-pizza-diavola-piccante-160179000000",
+      "https://migipedia.migros.ch/de/buitoni-forno-di-pietra-pizza-prosciutto-e-pesto",
+      "https://migipedia.migros.ch/de/buitoni-piccolinis-mini-pizzen-prosciutto-formaggio-160179500000",
+      "https://migipedia.migros.ch/de/buitoni-air-fryer-pizza-burger-style"
+    ],
+    "confidence": "medium",
+    "note": "Markenartikel (Nestlé). Migipedia: keine Fleischherkunft; Herkunftsfeld Deutschland, bei Prosciutto e Pesto Italien."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Da Emilio Pizza und Calzone (Italien)",
+    "subcategory": "pizza",
+    "examples": [
+      "Da Emilio Pizza Quattro Stagioni 440 g",
+      "Da Emilio Pizza mit Schinken & Pilzen 440 g",
+      "Da Emilio Calzone mit Schinken 2 x 120 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hinterschinken 8 bis 11 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Hergestellt in Italien»)"
+      },
+      {
+        "ingredient": "Mozzarella, Büffelmozzarella, Hartkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/da-emilio-pizza-quattro-stagioni",
+      "https://migipedia.migros.ch/de/da-emilio-pizza-mit-schinken-und-pilzen",
+      "https://migipedia.migros.ch/de/da-emilio-calzone-mit-schinken"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: Schinken ohne Land, hergestellt in Italien. M-Check Tierwohl 2/5 (Calzone). Pizza mit Schinken & Pilzen enthält Mozzarella aus Büffelmilch."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Flammkuchen aus Frankreich (M-Classic, Tradition)",
+    "subcategory": "pizza",
+    "examples": [
+      "M-Classic Flammkuchen Elsässer Art 260 g",
+      "Tradition Flammkuchen Original Elsässer 240 g, 350 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Speck 13 bis 15 % (Schweinefleisch, Schweinebrust)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Hergestellt in Frankreich»)"
+      },
+      {
+        "ingredient": "Crème fraîche 35 %, Magerfrischkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-flammkuchen-elsaesser-art-mit-creme-fraiche-und-zwiebeln",
+      "https://migipedia.migros.ch/de/tradition-flammkuchen-original-elsaesser-130220500000",
+      "https://migipedia.migros.ch/de/tradition-flammkuchen-original-elsaesser-130220800000"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: Speck ohne Land, hergestellt in Frankreich. M-Check Tierwohl 2/5 (M-Classic)."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Lasagne Bolognese (Schweizer Fleisch)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Betty Bossi Lasagne Bolognese Rind 1000 g",
+      "Betty Bossi Bolognese Lasagna 400 g (Rind und Schwein)",
+      "Betty Bossi Lasagne Bolognese 400 g (hergestellt in Liechtenstein)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 9 bis 15 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Schweinefleisch 9 % (nur 400-g-Packung Rind und Schwein)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Käse 5 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (nur eine 400-g-Packung nennt Käse aus Italien)"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Open Food Facts, Packung 2017: aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/lasagne/betty-bossi-lasagne-bolognese-rind/p/6765574",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/lasagna/betty-bossi-bolognese-lasagna/p/4731953",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/lasagna/betty-bossi-lasagne-bolognese/p/6668476",
+      "https://world.openfoodfacts.org/product/7610849657766"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: 1000 g «Wasser, Rindfleisch 15% (Schweiz), HARTWEIZENGRIESS, Tomatenpulpe 12%, KÄSE 5%», Produktionsland Schweiz; 400 g «Rindfleisch 9% (Schweiz), Schweinefleisch 9% (Schweiz), KÄSE 5% (Italien)»; weitere 400-g-Seite Rind 12 % Schweiz, hergestellt in Liechtenstein. Open Food Facts 2017: «Eier aus Bodenhaltung». Achtung: ein Open-Food-Facts-Eintrag von 2024 «Betty Bossi Lasagne mit Rindfleisch» (7627537008106) trägt «made in Belgium» ohne Zutatenliste; ob es eine Betty-Bossi-Lasagne aus Belgien gibt, ist nicht geklärt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Lasagne Bolognese (Rind und Schwein, hergestellt in Belgien)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Lasagne Bolognese 400 g (coop.ch, ohne Submarke im Titel)",
+      "Qualité & Prix Lasagne alla Bolognese 1 kg (Open Food Facts, 2021)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 8 %",
+        "species": "beef",
+        "standard": "EU ohne Label",
+        "origin": "Belgien, Frankreich"
+      },
+      {
+        "ingredient": "Schweinefleisch 8 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "«Europa», kein Land"
+      },
+      {
+        "ingredient": "Milch (teilentrahmt), Käse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "Milch «Europa», Käse nicht angegeben"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/lasagne/lasagne-bolognese/p/6726647",
+      "https://world.openfoodfacts.org/product/7627534202118"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet coop.ch (400 g): «Rindfleisch 8% (Belgien, Frankreich)», «Schweinefleisch 8% (Europa)», Produktionsland Belgien. Open Food Facts Q&P 1 kg (2021): «Lait partiellement écrémé (Europe) … viande de boeuf 8% (Belgique, France), viande de porc 8% (Europe) … œufs d'élevage en plein air», Betrieb BE B68 EC."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Beef Lasagne Bolognese und Prix Garantie Lasagne Bolognese Rind (hergestellt in Belgien)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Beef Lasagne Bolognese 400 g und 900 g",
+      "Prix Garantie Lasagne Bolognese Rind 1000 g",
+      "Prix Garantie Lasagne Bolognese 500 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 12 bis 19 %",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Belgien)"
+      },
+      {
+        "ingredient": "Magermilch, Käse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Belgien)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/lasagna/beef-lasagne-bolognese/p/7299187",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/lasagna/beef-lasagne-bolognese/p/7299030",
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/lasagne/prix-garantie-lasagne-bolognese-rind/p/6596905",
+      "https://www.coop.ch/en/food/frozen/ready-made-products/more-frozen-meals/prix-garantie-lasagne-bolognese/p/6537750"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippets coop.ch: PG Rind 1000 g «Wasser, Rindfleisch 19%, MAGERMILCH, HARTWEIZENGRIESS», Produktionsland Belgien; Beef Lasagne 900 g Rind 15 %, Belgien; PG 500 g Rind 12 %, Belgien. In den Snippets keine Herkunft des Rindfleischs. Zwei Labels (Coop ohne Submarke, Prix Garantie) mit gleicher Angabenlage zusammengefasst; bei Bedarf trennen. Laut LIV Art. 16 Abs. 3 muss die Herkunft unter 20 Massenprozent nicht angegeben werden."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Lasagne Bolognese Schweinefleisch (hergestellt in Belgien)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Prix Garantie Lasagne Bolognese Schweinefleisch 1000 g",
+      "Coop Prix Garantie Lasagne mit Schweinefleisch (Open Food Facts, 2024)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 18 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "«Europa», kein Land"
+      },
+      {
+        "ingredient": "Teilentrahmte Milch",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Belgien)"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/lasagne/prix-garantie-lasagne-bolognese-schweinefleisch/p/7299188",
+      "https://world.openfoodfacts.org/product/7627537008113"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet coop.ch: «Teilentrahmte MILCH, Schweinefleisch 18% (Europa), Wasser, HARTWEIZENGRIESS … EIER* … * aus Freilandhaltung», Produktionsland Belgien. Open-Food-Facts-Eintrag 2024 ohne Zutaten. Die ältere Schweizer Rezeptur ist ein eigener Eintrag."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Lasagne Bolognese 1100 g (Schweizer Schweinefleisch, ältere Rezeptur)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Prix Garantie Ready-to-Eat Bolognese Lasagna 1100 g",
+      "Coop Prix Garantie Lasagne (Open Food Facts, 2017)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 10 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Vollei",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/lasagna/prix-garantie-ready-to-eat-bolognese-lasagna/p/4732067",
+      "https://world.openfoodfacts.org/product/7610849658404"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippet coop.ch: «Schweinefleisch 10% (Schweiz)», Produktionsland Schweiz, Eier aus Bodenhaltung; Open Food Facts 2017 «Schweinefleisch 10 % (Schweiz) … Vollei (aus Bodenhaltung)». Möglicherweise durch die belgische 1000-g-Lasagne ersetzt; Verfügbarkeit nicht geprüft."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Naturaplan Bio Lasagne Bolognese",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Naturaplan Bio Lasagne Bolognese 300 g",
+      "Naturaplan Bio Lasagne Bolognese 400 g",
+      "Betty Bossi Naturaplan Lasagne alla bolognese (Open Food Facts, 2020)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 6 %",
+        "species": "beef",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Schweinefleisch 6 %",
+        "species": "pork",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Käse, Milch, Butter",
+        "species": "milk",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz (Open Food Facts 2020)"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Bio)"
+      }
+    ],
+    "retailerRule": "Coop Naturaplan: Coop schreibt, praktisch alle Naturaplan-Produkte erfüllten die Knospe-Richtlinien von Bio Suisse (Suchsnippet) https://www.coop.ch/en/brands-inspiration/own-brands/naturaplan/guidelines-partners.html",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/lasagne/naturaplan-bio-lasagne-bolognese/p/6409666",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/lasagna/naturaplan-organic-lasagne-bolognese/p/7433865",
+      "https://world.openfoodfacts.org/product/7613413939121"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: Rind und Schwein je 6 % aus der Schweiz, «alle landwirtschaftlichen Zutaten» biologisch. Open Food Facts 2020: «viande de bœuf 6% (Suisse), viande de porc 6% (Suisse), fromage (Suisse) … lait (Suisse), beurre (Suisse)», Kontrollstelle CH-BIO-006. Knospe-Logo für diese Packung nicht belegt, darum CH-Bio ohne Knospe als Mindeststand."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Findus Lasagne (tiefgekühlt)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Findus Lasagne Bolognese Ofen 1000 g",
+      "Findus Lasagne Bolognese 360 g",
+      "Findus Lasagne Verdi 600 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch gebraten 7 bis 7,8 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Vollei (Teigwaren)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Open Food Facts 2012 und 2016: aus Bodenhaltung)"
+      },
+      {
+        "ingredient": "Magermilch, Käse, Butter, Rahm",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/more-frozen-meals/findus-frozen-oven-bake-bolognese-lasagna/p/3010339",
+      "https://www.coop.ch/en/food/frozen/ready-made-products/more-frozen-meals/findus-frozen-bolognese-lasagna/p/4914489",
+      "https://www.coop.ch/en/food/frozen/ready-made-products/more-frozen-meals/findus-frozen-oven-bake-lasagne-verdi/p/3010744",
+      "https://world.openfoodfacts.org/product/7613034700810",
+      "https://world.openfoodfacts.org/product/7610026007636"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: Lasagne Verdi «Rindfleisch (Switzerland)»; Bolognese 1000 g Produktionsland Schweiz, Beschreibung nennt Schweizer Rindfleisch; 360 g wirbt mit Schweizer Rindfleisch. Open Food Facts (2012/2016): «Vollei aus Bodenhaltung», «oeufs (d'élevage au sol)», ältere Packungen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Fertiggerichte mit Schweizer Poulet",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Betty Bossi Fairtrade Chicken Tikka Masala 400 g",
+      "Betty Bossi Tikka Masala 500 g",
+      "Betty Bossi Red Thai Curry Chicken 400 g",
+      "Betty Bossi Pikant-süsses Poulet 400 g",
+      "Betty Bossi Creamy Mascarpone Chicken 380 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 12 bis 35 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Joghurt, Rahm, Mascarpone",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eier (Teigwaren, nur Pasta-Gerichte)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen-food-ready-made-meals/fresh-ready-made-products/asian-indian-meals/betty-bossi-fairtrade-chicken-tikka-masala/p/5735984",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/asian-meals/betty-bossi-tikka-masala/p/7031647",
+      "https://www.coop.ch/en/food/ready-made-meals/fresh-ready-made-meals/asian-indian-meals/betty-bossi-red-thai-curry-chicken/p/5736015",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/more-fresh-ready-made-meals/betty-bossi-pikant-suesses-poulet/p/6432609",
+      "https://world.openfoodfacts.org/product/7627534564155"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: Tikka Masala 400 g Poulet 22 % Schweiz, Milchprodukte Schweiz; Tikka Masala 500 g Poulet 25 % Schweiz; Red Thai Curry «Pouletfleisch 19% [Schweiz]»; Pikant-süsses Poulet «Pouletfleisch 35% [Schweiz]»; meist hergestellt in Liechtenstein. Open Food Facts 2022: Creamy Mascarpone Chicken «Pouletfleisch 12 % [Schweiz]», «RAHM [Schweiz]», «EIER [aus Freilandhaltung]»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Fertiggerichte mit Import-Poulet",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Betty Bossi Nasi Goreng mit Poulet 400 g",
+      "Betty Bossi Tikka Masala Chicken mit Basmati-Reis 350 g",
+      "Betty Bossi Thaï Red Chicken Curry mit Basmati-Reis 350 g",
+      "Betty Bossi Riz Casimir mit Poulet 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch",
+        "species": "chicken",
+        "standard": "EU ohne Label",
+        "origin": "Ungarn, Polen, Deutschland (Nasi Goreng); Niederlande, Polen, Deutschland (Tikka Masala und Thaï Red Curry mit Basmati); EU (Riz Casimir)"
+      },
+      {
+        "ingredient": "Rahm, Joghurt",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (Tikka Masala mit Basmati)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/asian-meals/betty-bossi-chicken-nasi-goreng/p/3391200",
+      "https://www.coop.ch/en/food/ready-made-meals/fresh-ready-made-meals/asian-indian-meals/betty-bossi-tikka-masala-chicken-with-basmati-rice/p/3525410",
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/asiatische-gerichte/betty-bossi-thai-red-chicken-curry-mit-basmati-reis/p/3525411",
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/asiatische-gerichte/betty-bossi-riz-casimir-mit-poulet/p/6424930"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch, Rohstoffherkunft: Nasi Goreng «Hungary (Pouletfleisch) Poland (Pouletfleisch) Germany (Pouletfleisch)»; Riz Casimir «Pouletfleisch 12% [EU]». Coops BTS-Minimum für importiertes Poulet bezieht sich laut Tierwohl-Report 2023 auf Frischpoulet; für Poulet als Zutat wurde keine Regel gefunden."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Fertiggerichte mit Schweizer Rind, Schwein oder Kalb",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Betty Bossi Chili con Carne 500 g",
+      "Betty Bossi Spaghetti Bolognese 400 g",
+      "Betty Bossi Spaghetti Carbonara 400 g",
+      "Betty Bossi Älpler Magronen 390 g",
+      "Betty Bossi Goulasch mit Kartoffelstock"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Speck, Schinken (Schweinefleisch)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Rahm, Käse",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Rahm: Schweiz; Käse teils ohne Angabe"
+      },
+      {
+        "ingredient": "Eier (Teigwaren)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/more-fresh-ready-made-meals/betty-bossi-chili-con-carne/p/7191396",
+      "https://www.coop.ch/de/lebensmittel/tiefkuehlprodukte-fertiggerichte/frische-fertiggerichte/pasta-gerichte/lasagne-pastagerichte/betty-bossi-spaghetti-bolognese/p/4226681",
+      "https://www.coop.ch/en/food/ready-made-meals/fresh-ready-made-meals/more-fresh-ready-made-meals/betty-bossi-mountain-macaroni/p/4159692",
+      "https://world.openfoodfacts.org/product/7627535696824",
+      "https://world.openfoodfacts.org/product/7610848800408",
+      "https://world.openfoodfacts.org/product/7613379712271",
+      "https://world.openfoodfacts.org/product/7613331818317"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet coop.ch: Chili con Carne «beef 20% (Switzerland)». Open Food Facts: Carbonara (2023) «Rahm 9% (Schweiz), Speck 6% (Schweinefleisch [Schweiz] …), Schinken 3% (Schweinefleisch [Schweiz] …), Eier (aus Freilandhaltung)»; Spaghetti Bolognese (2018) «viande de bœuf 14% [suisse]»; Älpler Magronen (2019) «viande de porc [Suisse]», «fromage 11% (Suisse»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Bell Fertiggerichte (Schweizer Fleisch)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Bell Boeuf Bourguignon 500 g",
+      "Bell Kalbs-Geschnetzeltes Zürcher ca. 280 g",
+      "Bell Rindsgeschnetzeltes Stroganoff ca. 300 g",
+      "Bell Coq au vin"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Kalbfleisch (Zürcher Geschnetzeltes)",
+        "species": "veal",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Pouletfleisch (Coq au vin)",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/more-fresh-ready-made-meals/bell-boeuf-bourguignon/p/6516803",
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/bell-kalbs-geschnetzeltes-zuercher-ca/p/6709735",
+      "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/bell-beef-stroganoff-approx/p/4375405",
+      "https://world.openfoodfacts.org/product/7610162330490",
+      "https://www.coop.ch/de/p/6482496"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: Boeuf Bourguignon «Rindfleisch (Switzerland) Rindfleischextrakt (Argentina, Brazil)», hergestellt in Liechtenstein; Kalbs-Geschnetzeltes Kalb Schweiz, Rindfleischextrakt Brasilien; Stroganoff Rind Schweiz; Coq au vin Pouletfleisch Schweiz (Artikel 6482496). Fleischextrakt ist eine Würzzutat und nicht in der Bewertung."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Fertiggerichte (Schweizer Fleisch)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Prix Garantie Spaghetti Bolognese 350 g",
+      "Prix Garantie Spaghetti Carbonara 350 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 10 % (Bolognese)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Schweinefleisch, Schinken (Carbonara)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eier (Carbonara)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627535338076",
+      "https://world.openfoodfacts.org/product/7627535411069"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts 2023: Bolognese «Rindfleisch 10% (Schweiz)», hergestellt in Liechtenstein; Carbonara «Schweinefleischerzeugnis geräuchert 4,5% (Schweinefleisch [Schweiz] …), Schinken 3% (Schweinefleisch [Schweiz] …), Eier* … *aus Freilandhaltung»; Rahm ohne Herkunft. Auf coop.ch nicht gegengeprüft."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Fertiggerichte ohne Submarke (Schweizer Fleisch)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Coop High Protein Chili con Carne 400 g",
+      "Coop Pesto Pasta & Chicken 210 g",
+      "Coop Cornettes à la viande hachée (Open Food Facts, 2016)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 23 % und 7 % (Chili)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Pouletfleisch (Pesto Pasta)",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Extrahartkäse (Pesto Pasta)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627538488266",
+      "https://world.openfoodfacts.org/product/7627538438292",
+      "https://world.openfoodfacts.org/product/7613331883810"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts 2026: Chili «Rindfleisch 23% (Schweiz) … Rindfleischerzeugnis (Rindfleisch 7% [Schweiz]»; Pesto Pasta «Pouletfleisch 96% (Schweiz)» im Pouletanteil von 7 %. Cornettes 2016: «Rindfleisch 28% (Schweiz)», «Eier aus Freilandhaltung (Europa)». Nur Open Food Facts, nicht auf coop.ch gegengeprüft."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi gefüllte Teigwaren mit Fleisch",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Betty Bossi Tortelloni mit Fleischfüllung 500 g",
+      "Betty Bossi Tortellini Prosciutto & Mascarpone 250 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 10 bis 14 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Rohschinken 9 % (Prosciutto & Mascarpone)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung; Packungen 2017 teils aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/pasta-filled/betty-bossi-meat-filled-tortelloni/p/3381471",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/pasta-filled/betty-bossi-prosciutto-mascarpone-tortellini/p/6359963"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet coop.ch: Tortelloni 500 g «beef at 11% (Switzerland)», Eier «aus Freilandhaltung», hergestellt in Liechtenstein. Tortellini Prosciutto & Mascarpone: «Rohschinken 9%» ohne Land."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Tortellini Fleisch",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Prix Garantie Tortellini Fleisch 500 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 5 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Schweinefleisch 5 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/pasta-filled/prix-garantie-tortellini-fleisch/p/7402960",
+      "https://world.openfoodfacts.org/product/7613331547392"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet coop.ch: «beef 5% (Switzerland) and pork 5% (Switzerland)», Eier aus Freilandhaltung, hergestellt in Liechtenstein. Open Food Facts 2017 (ältere Rezeptur nur Rind): «Rindfleisch 7% (Schweiz)», «Eier aus Freilandhaltung»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Giovanni Rana Tortellini und Cappelletti mit Rohschinken",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Rana Tortellini Prosciutto Crudo 500 g",
+      "Rana Cappelletti Prosciutto Crudo 250 g",
+      "Rana Cappelletti Prosciutto di Parma 250 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch, Rohschinken bzw. Prosciutto di Parma 16 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Italien)"
+      },
+      {
+        "ingredient": "Eier 30 % (im Teig)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Molkenpulver, Käse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/pasta-filled/rana-cappelletti-prosciutto-crudo/p/5929060",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/pasta-filled/rana-tortellini-prosciutto-crudo/p/4979750",
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/pasta-gefuellt/rana-tortellini-mit-rohschinken/p/3698224",
+      "https://world.openfoodfacts.org/product/8001665727525"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: «Füllung 34%: Schweinefleisch, Paniermehl …, Rohschinken 16% (Schweinefleisch, Salz), MOLKENpulver», Produktionsland Italien, keine Fleischherkunft. Prosciutto di Parma ist eine geschützte Ursprungsbezeichnung; die Herkunft der Schweine steht nicht auf der Packung und wurde nicht geprüft. Coop führt auch Rana Lasagne Bolognese (350 g, 900 g); deren Angaben nicht gesehen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Pro Montagna Ravioli Bergkräuter",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Pro Montagna Ravioli Bergkräuter 200 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Ricotta",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/fr/nourriture/plats-cuisines/plats-cuisines-frais/plats-de-pates-fraiches/pasta-farcies/raviolis-aux-herbes-de-montagne-pro-montagna/p/3621493"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippet coop.ch: Ricotta und Eier aus der Schweiz, hergestellt in der Schweiz. Pro Montagna ist ein Herkunftszeichen für Berggebiete, kein Tierwohl-Label."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Pro Montagna Ravioli mit Bergkäsefüllung",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Pro Montagna Ravioli mit Bergkäsefüllung 200 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Bergkäse 8 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Ricotta 21 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/fr/nourriture/plats-cuisines/plats-cuisines-frais/plats-de-pates-fraiches/pasta-farcies/pro-montagna-ravioli-farcis-de-fromage-de-montagne/p/3874270"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippet coop.ch: «Ricotta 21 % … Bergkäse 8 % (Schweiz)», Eier aus Freilandhaltung ohne Land."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi gefüllte Teigwaren vegetarisch (Ricotta, Mozzarella)",
+    "subcategory": "filled_pasta",
+    "examples": [
+      "Betty Bossi Tortellini Spinat & Ricotta 250 g und 500 g",
+      "Betty Bossi Tortelloni Tomate & Mozzarella 500 g",
+      "Betty Bossi Tortellini tricolore tomate mozzarella"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Ricotta, Mozzarella, Rahm",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-made-meals/fresh-ready-made-meals/pasta-meals/pasta-filled/betty-bossi-spinach-ricotta-tortellini/p/3381690",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/pasta-filled/betty-bossi-tomato-mozzarella-tortelloni/p/5790159",
+      "https://world.openfoodfacts.org/product/7627536142191",
+      "https://world.openfoodfacts.org/product/7627535845840",
+      "https://world.openfoodfacts.org/product/7613331671370"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts: Tortelloni Cinque Pi (2023) «Rahm_ 16% (Schweiz)»; Tortellini tricolore (2023) «Mozzarella 7% (Milch (Schweiz)»; Ravioli mozzarella e pomodoro (2017) «Käse 12% (Mozzarella 6% [Milch [Schweiz] … Eier aus Freilandhaltung». Suchsnippet coop.ch: Spinat-Ricotta mit Freilandeiern. Ausnahme: Betty Bossi Ravioli Burrata (2024) «Burrata 7% (Milch [Italien], Rahm [Italien]» mit Magerquark aus der Schweiz."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Hero Eier-Ravioli (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Hero Eier Ravioli 430 g, 870 g, 1180 g, 3x430 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 7,3 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Schweinefleisch, Schweinespeck",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eier 1,5 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/haltbare-fertiggerichte/ravioli-pastagerichte/hero-eier-ravioli/p/3022386",
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/haltbare-fertiggerichte/ravioli-pastagerichte/hero-ravioli-3x430g/p/3413833",
+      "https://world.openfoodfacts.org/product/7614200011648"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: Fleisch ca. 7,3 % «(Schweiz)», für den Teig «nur Eier aus Freilandhaltung», für die Füllung Schweizer Rind- und Schweinefleisch. Open Food Facts 2015: «rindfleisch 7.1% (schweiz)», «schweinespeck», «eier past. 1.4%», Hinweis «Viande Suisse»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Hero Bolognese Ravioli (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Hero Bolognese Ravioli 870 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 11 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Schweinespeck",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier 1,5 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/ravioli-pasta-dishes/hero-bolognese-ravioli/p/3485278"
+    ],
+    "confidence": "medium",
+    "note": "hero.ch / coop.ch: «Rindfleisch 11% (Schweiz)», Schweinespeck ohne Land."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Ravioli alla Napoletana (Dose, Poulet)",
+    "subcategory": "canned",
+    "examples": [
+      "Coop Ravioli alla Napoletana 430 g",
+      "Ravioli alla Napoletana 1,17 kg und 3x430 g",
+      "Qualité & Prix Ravioli alla Napoletana (Open Food Facts)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 7 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-made-meals/conserved-ready-made-meals/ravioli-pastagerichte/coop-ravioli-alla-napoletana/p/3020325",
+      "https://www.coop.ch/en/ravioli-pasta-dishes/canned-neapolitan-ravioli/p/3020314",
+      "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/ravioli-pasta-dishes/napoletana-ravioli-3x430g/p/3020093",
+      "https://world.openfoodfacts.org/product/7610818164998"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: «Pouletfleisch 7% (Schweiz)» und «EIER (aus Bodenhaltung)», Füllung 36 % Poulet. Open Food Facts (Q&P): «viande de poulet 7% (Suisse)», «œufs d'élevage au sol»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Ravioli alla Bolognese (Dose, Rind)",
+    "subcategory": "canned",
+    "examples": [
+      "Ravioli alla Bolognese 430 g, 870 g, 3x430 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 10 %",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht belegt für die aktuelle Packung (Open Food Facts 2017: Schweiz, Deutschland, Österreich)"
+      },
+      {
+        "ingredient": "Eier 1,5 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-made-meals/conserved-ready-made-meals/ravioli-pasta-dishes/ravioli-alla-bolognese/p/3020316",
+      "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/ravioli-pasta-dishes/bolognese-ravioli-3x430g/p/3422295",
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/haltbare-fertiggerichte/ravioli-pastagerichte/ravioli-alla-bolognese-fixfertig/p/3020315"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts 2017: «Rindfleisch 10% (Schweiz, Deutschland, Österreich)». Für die aktuellen Packungen ist die Fleischherkunft nicht belegt. Eier aus Freilandhaltung ohne Land."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Ravioli (Dose, Poulet)",
+    "subcategory": "canned",
+    "examples": [
+      "Prix Garantie Ravioli alla Napoletana 870 g",
+      "Prix Garantie Ravioli (Open Food Facts, 2017)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 4 bis 5 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Packung 2017: aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627534182373",
+      "https://world.openfoodfacts.org/product/7610818249985"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts 2022 (Text teils unleserlich): «pollo 5% (Svizzera)», «poulet 5% (Suisse)»; 2017: «Pouletfleisch 4% (Schweiz), Eier aus Bodenhaltung». Auf coop.ch nur als Vergleichsartikel gesehen (CHF 1.95), ohne Zutaten."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Ungarische Gulaschsuppe (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Ungarische Gulaschsuppe 425 g",
+      "Ungarische Gulaschsuppe 840 g (Qualité & Prix)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 16 %",
+        "species": "beef",
+        "standard": "Import ohne Label",
+        "origin": "Brasilien"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/soups/fish-meat-soup/hungarian-goulash-soup/p/3386256",
+      "https://www.coop.ch/en/food/inventories/soups/fish-meat-soup/hungarian-goulash/p/3386257",
+      "https://world.openfoodfacts.org/product/7610807071351"
+    ],
+    "confidence": "high",
+    "note": "Suchsnippets coop.ch: «Wasser, Kartoffeln 17%, Rindfleisch 16% (Brasilien), Peperoni», hergestellt in Liechtenstein; 425 g «beef 16% (Brazil)». Open Food Facts: «Rindfleisch 16% (Brasilien)»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Ungarische Gulaschsuppe (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Prix Garantie Ungarische Gulaschsuppe 840 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleischerzeugnis gekocht 7 %",
+        "species": "beef",
+        "standard": "Import ohne Label",
+        "origin": "Brasilien"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fleisch/prix-garantie-ungarische-gulaschsuppe/p/6787395",
+      "https://world.openfoodfacts.org/product/7627534488277"
+    ],
+    "confidence": "high",
+    "note": "Suchsnippet coop.ch: «Rindfleischerzeugnis gekocht 7 % (Rindfleisch [Brasilien], Kochsalz)». Open Food Facts 2022: «viande de bœuf [Brésil]»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Chili con Carne (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Chili con Carne 430 g",
+      "Chili con Carne 3x430 g",
+      "Qualité & Prix Chili con Carne (Open Food Facts)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 9 bis 11 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/canned-chili-con-carne/p/3020941",
+      "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/canned-chili-con-carne-3x430g/p/3690868",
+      "https://world.openfoodfacts.org/product/7610800997078"
+    ],
+    "confidence": "high",
+    "note": "Suchsnippets coop.ch: 430 g «beef 11% (Switzerland)», 3x430 g «Rindfleisch 9% (Schweiz)». Open Food Facts: «Rindfleisch 9% (Schweiz)»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Pastetenfüllung (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Poulet-Pastetenfüllung 820 g",
+      "Fleisch-Champignon-Pastetenfüllung 440 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch",
+        "species": "chicken",
+        "standard": "Import ohne Label",
+        "origin": "Brasilien"
+      },
+      {
+        "ingredient": "Trutenfleisch",
+        "species": "turkey",
+        "standard": "Import ohne Label",
+        "origin": "Brasilien"
+      },
+      {
+        "ingredient": "Schweinefleisch, Speck, Schwarten",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/inventories/canned-conserved/meat/chicken-vol-au-vent-filling/p/3020104",
+      "https://www.coop.ch/en/food/inventories/canned-conserved/meat/meat-mushroom-vol-au-vent-filling/p/3386320",
+      "https://world.openfoodfacts.org/product/7610800018223"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch, Rohstoffherkunft: Poulet und Truten aus Brasilien, Schweinefleisch (und Speck, Schwarten) aus der Schweiz; Brätkügeli 25 %, Brätwürfeli 7 %. Open Food Facts 2015: «Fleisch [Poulet [Brasilien], Schwein [Schweiz]], Speck [Schweiz]». Anteile je Tierart nicht angegeben."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Bik Rindsgulasch (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Bik Rindsgulasch 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch",
+        "species": "beef",
+        "standard": "EU ohne Label",
+        "origin": "Europäische Union"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/bik-beef-goulash/p/6294141"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet coop.ch: «Rindfleisch (Europäische Union)». Anteil nicht gesehen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Podravka Rindsgulasch (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Podravka Rindsgulasch 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch gekocht 30 %",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Serbien)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/podravka-canned-beef-goulash/p/3659829"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet coop.ch: «gekochtes Rindfleisch (30%)», Produkt aus Serbien, keine Fleischherkunft. Bei 30 % Anteil verlangt LIV Art. 16 Abs. 3 die Herkunft nur, wenn die Aufmachung eine falsche Herkunft nahelegt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Knorr Ungarische Gulaschsuppe (Beutel)",
+    "subcategory": "canned",
+    "examples": [
+      "Knorr Ungarische Gulaschsuppe 390 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 6 %",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Polen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/soups/fish-meat-soup/knorr-hungarian-goulash-soup-mix/p/5644716"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippet coop.ch: Produktion in Polen, Rindfleisch 6 % ohne Herkunft. Kein Dosengericht, sondern Suppe im Beutel; als Suppe mit Fleisch aufgenommen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi frische Pizza (Schweizer Schinken oder Salami)",
+    "subcategory": "pizza",
+    "examples": [
+      "Betty Bossi Pizza Prosciutto 205 g, 400 g, 1000 g",
+      "Betty Bossi Pizza Prosciutto & Funghi 520 g",
+      "Betty Bossi Pizza mit scharfer Salami 400 g",
+      "Betty Bossi Pizza Pancetta e cipolle (Open Food Facts)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken 10 bis 14 %, Salami 6 %, Speck",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Mozzarella",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/fresh-pizza/betty-bossi-pizza-prosciutto/p/6585232",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/fresh-pizza/betty-bossi-pizza-prosciutto/p/6585244",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/fresh-pizza/betty-bossi-prosciutto-pizza/p/6585247",
+      "https://www.coop.ch/fr/nourriture/plats-cuisines/plats-cuisines-frais/pizzas-fraiches/betty-bossi-pizza-avec-salami-epice/p/4109096",
+      "https://world.openfoodfacts.org/product/7611654693666",
+      "https://world.openfoodfacts.org/product/7611654693246"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: 205 g «Schinken 14% (Schweinefleisch [Schweiz]», Mozzarella aus Schweizer Milch; Salami-Pizza Schweinefleisch aus der Schweiz (online derzeit nicht verfügbar). Open Food Facts: «Käse 20% (Mozzarella [Milch [Schweiz] … Schinken 13% (Schweinefleisch [Schweiz]»; Pancetta «speck 7% (Schweinefleisch [Schweiz]». Die ältere Prosciutto-Pizza 395 g mit Rohschinken aus Europa ist ein eigener Eintrag."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Prosciutto Pizza",
+    "subcategory": "pizza",
+    "examples": [
+      "Betty Bossi Prosciutto Pizza 395 g (Rohschinken)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rohschinken",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "«Europa», kein Land"
+      },
+      {
+        "ingredient": "Mozzarella",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-made-meals/fresh-ready-made-meals/fresh-pizza/betty-bossi-prosciutto-pizza/p/4109058"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippet coop.ch (395 g): «Mozzarella [Milch [Schweiz]]», Rohschinken «Schweinefleisch [Europa]», Produktionsland Schweiz."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Naturaplan Bio Pizza Prosciutto",
+    "subcategory": "pizza",
+    "examples": [
+      "Betty Bossi Naturaplan Bio Pizza Prosciutto 385 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken 10 %",
+        "species": "pork",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Mozzarella",
+        "species": "milk",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz"
+      }
+    ],
+    "retailerRule": "Coop Naturaplan: Coop schreibt, praktisch alle Naturaplan-Produkte erfüllten die Knospe-Richtlinien von Bio Suisse (Suchsnippet) https://www.coop.ch/en/brands-inspiration/own-brands/naturaplan/guidelines-partners.html",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/fresh-pizza/betty-bossi-naturaplan-organic-prosciutto-pizza/p/4460087",
+      "https://world.openfoodfacts.org/product/7610848743354"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet coop.ch: Schinken 10 % aus Schweizer Schweinefleisch, Mozzarella aus Schweizer Milch, «All agricultural ingredients are organically produced». Open Food Facts: Kontrollstelle CH-BIO-006. Knospe-Logo nicht belegt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Sapori d'Italia Pizza (frisch und tiefgekühlt)",
+    "subcategory": "pizza",
+    "examples": [
+      "Sapori Pizza Prosciutto e Funghi 465 g und 475 g (tiefgekühlt)",
+      "Sapori Pizza piccante 380 g",
+      "Sapori Pizza Prosciutto & Mascarpone 390 g",
+      "Sapori Pinsa Prosciutto 410 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken 8 bis 9 %, Salami 7 %, Nduja 6 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Italien)"
+      },
+      {
+        "ingredient": "Mozzarella",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Italien)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/tiefkuehlpizza/pizza/sapori-pizza-prosciutto-e-funghi/p/6882553",
+      "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/tiefkuehlpizza/pizza/sapori-pizza-prosciutto-e-funghi/p/6332162",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/fresh-pizza/sapori-pizza-piccante/p/7516338",
+      "https://world.openfoodfacts.org/product/7627538253505"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: «Schinken 9% (Schweinefleisch, Kochsalz, Glucose, Zucker, natürliches Aroma)», Produktionsland Italien; Pizza piccante Salami 7 % und «nduja» 6 % aus Schweinefleisch, Italien. Keine Fleischherkunft angegeben. Sapori-Aufschnitt nennt dagegen «Schweinefleisch (Italien)»; das gilt nicht für die Pizzen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Pizza Prosciutto (tiefgekühlt)",
+    "subcategory": "pizza",
+    "examples": [
+      "Prix Garantie Pizza Prosciutto 2x330 g",
+      "Coop Prix Garantie Pizza Prosciutto 430 g (Open Food Facts, 2022)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Italien)"
+      },
+      {
+        "ingredient": "Mozzarella",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-pizza/pizza/prix-garantie-pizza-prosciutto-2x330g/p/7363474",
+      "https://world.openfoodfacts.org/product/7627534663056"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippet coop.ch: nur Produktionsland Italien, keine Zutaten. Open-Food-Facts-Eintrag ohne Zutatenliste."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Dr. Oetker Ristorante und Casa di Mama",
+    "subcategory": "pizza",
+    "examples": [
+      "Dr. Oetker Ristorante Pizza Salame 320 g",
+      "Dr. Oetker Ristorante Pizza Prosciutto 2x340 g",
+      "Dr. Oetker Ristorante Diavola 350 g",
+      "Dr. Oetker Casa di Mama Speciale 415 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Salami, Schinken 14 %, Peperoni-Salami 8,3 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Deutschland)"
+      },
+      {
+        "ingredient": "Mozzarella, Edamer",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-pizza/pizza/dr-oetker-ristorante-pizza-salame/p/7327316",
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-pizza/pizza/dr-oetker-ristorante-pizza-prosciutto/p/6977087",
+      "https://www.coop.ch/de/lebensmittel/tiefkuehlprodukte-fertiggerichte/tiefgekuehlte-fertiggerichte/tiefkuehlpizza/pizza/dr-oetker-pizza-ristorantediavola/p/6360570",
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-pizza/pizza/dr-oetker-casa-di-mama-frozen-special-pizza/p/4900752"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: Produktionsland Deutschland, Salami «Schweinefleisch, Schweinespeck …», Schinken 14 %, keine Fleischherkunft und kein Feld Rohstoffherkunft."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Buitoni Pizza (tiefgekühlt)",
+    "subcategory": "pizza",
+    "examples": [
+      "Buitoni Pizzetta Prosciutto 2x185 g",
+      "Buitoni La Fina Diavola piccante 350 g (Open Food Facts, 2015)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken, scharfe Wurst 7,1 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Edamer, Mozzarella, Vollmilchpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-pizza/pizza/buitoni-pizzetta-prosciutto-2x185g/p/6564957",
+      "https://world.openfoodfacts.org/product/7613031442980",
+      "https://world.openfoodfacts.org/product/7613030252085"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts 2015: «saucisse piquante fumée 7,1% (viande de porc, graisse de porc …)», keine Herkunft. Pizzetta-Seite auf coop.ch nur als Treffer gesehen, ohne Zutaten."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Italpizza (tiefgekühlt)",
+    "subcategory": "pizza",
+    "examples": [
+      "Italpizza 26x38 Prosciutto Funghi 560 g",
+      "Italpizza Numero Uno Prosciutto 430 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken 11 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Italien)"
+      },
+      {
+        "ingredient": "Mozzarella",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/tiefkuehlpizza/pizza/italpizza-26x38-prosciutto-fungh/p/7332721",
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-pizza/pizza/italpizza-numero-uno-prosciutto/p/7332724"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet coop.ch: Schinken 11 % aus Schweinefleisch ohne Herkunft, Produktionsland Italien."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi und Coop Pizza Margherita frisch (Schweizer Milch)",
+    "subcategory": "pizza",
+    "examples": [
+      "Betty Bossi Pizza Margherita",
+      "Coop Pizza Margherita und Margherita grande (Gewichtsartikel)",
+      "Prix Garantie Pizza Margherita 1100 g (gekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella 15 bis 28 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Grana Padano (nur Margherita grande)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7611654693369",
+      "https://world.openfoodfacts.org/product/0581920008456",
+      "https://world.openfoodfacts.org/product/0581943009508",
+      "https://www.coop.ch/de/lebensmittel/tiefkuehlprodukte-fertiggerichte/frische-fertiggerichte/frische-pizza/prix-garantie-pizza-margherita/p/3461483"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Betty Bossi «Käse 28% (Mozzarella [Milch [Schweiz]»; Coop Margherita grande (2022) «mozzarella 15% [LAIT [Suisse]»; Coop Margherita (2023) «mozzarella (LAIT [Suisse]». Suchsnippet coop.ch: PG 1100 g «Mozzarella 22% (MILCH [Schweiz]», Produktionsland Schweiz. Drei Labels mit gleicher Milchherkunft zusammengefasst; bei Bedarf trennen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Pizza Margherita (tiefgekühlt, Italien)",
+    "subcategory": "pizza",
+    "examples": [
+      "Prix Garantie Pizza Margherita 2x300 g",
+      "Prix Garantie Mini Margherita Pizza 360 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella 13 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Italien)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627534941031",
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-pizza/pizza/prix-garantie-mini-margherita-pizza/p/6620974"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts 2024: «fromage 13% (mozzarella [lait, sel de cuisine])», made in Italy. Suchsnippet coop.ch Mini 360 g: Milch ohne Herkunft."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Primana Pasta Fertiggericht Lasagne Bolognese",
+    "examples": [
+      "Primana Pasta Fertiggericht, Lasagne Bolognese, 400 g, tiefgekühlt"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch (11,9%)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Schweinefleisch (4,6%)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "VollMILCH, Rahm (MILCH), Hartkäse (MILCH) (1,3%)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/primana-pasta-fertiggericht-lasagne-bolognese-000000000606122001"
+    ],
+    "confidence": "medium",
+    "note": "Zutatenliste auf aldi-suisse.ch: «Rindfleisch (11,9%) ... Schweinefleisch (4,6%)», Beschreibung «Lasagne mit Rind-und Schweinefleisch und Hartkäse». Keine Herkunft und kein Hersteller angegeben. Fleischanteil unter 20%, daher keine Herkunftspflicht nach LIV Art. 16 Abs. 3 (https://www.fedlex.admin.ch/eli/cc/2017/158/de#art_16)."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "ready_meal",
+    "brandLabel": "Primana Pasta Fertiggericht Tortelloni mit Sahnesauce",
+    "examples": [
+      "Primana Pasta Fertiggericht, Tortelloni mit Sahnesauce, 400 g, tiefgekühlt"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch (6%)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "gekochter Schinken (5,0%) (Schweinefleisch ...)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Räucherspeck (Schweinefleisch ...)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollmilch, Sahne (Milch) (4,9%), Hartkäse (Milch) (1,2%)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/primana-pasta-fertiggericht-tortelloni-mit-sahnesauce-000000000606122004"
+    ],
+    "confidence": "medium",
+    "note": "Zutatenliste auf aldi-suisse.ch: «6% Schweinefleisch, gekochter Schinken (5,0%) (Schweinefleisch, ...)», dazu Putenfleisch nur in der Brühe. Keine Herkunft angegeben."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Primana Pasta Fertiggericht vegetarisch (Lasagne Vegetarisch, Cannelloni 4 Käse)",
+    "examples": [
+      "Primana Lasagne Vegetarisch, 400 g",
+      "Primana Cannelloni 4 Käse, 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Vollmilch, Edamer (MILCH), Emmentaler (MILCH), Sahne, Hartkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Frischkäse (17,0%) (Frischkäse (MILCH), Salz), Blauschimmelkäse, Mozzarella (Cannelloni)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/primana-pasta-fertiggericht-lasagne-vegetarisch-000000000606122002",
+      "https://www.aldi-suisse.ch/de/produkt/primana-pasta-fertiggericht-cannelloni-4-kaese-000000000606122003"
+    ],
+    "confidence": "medium",
+    "note": "Vegetarisch mit Käse. Keine Herkunft der Milch angegeben. Eier sind keine Zutat (nur «Hergestellt in einer Fabrik, die auch ... EI verarbeitet» bei den Cannelloni)."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "pizza",
+    "brandLabel": "Pizz'ah Tiefkühlpizza, Picco Belli, Piadina und Pizza-Baguettes mit Schweinefleisch",
+    "examples": [
+      "Pizz'ah Steinofen-Pizza Salami, 1,05 kg",
+      "Pizz'ah Picco Belli Salami, 360 g",
+      "Pizz'ah Picco Belli Flammkuchen, 360 g",
+      "Pizz'ah Piadina Prosciutto, 280 g",
+      "Pizz'ah Piadina Diavolo, 280 g",
+      "Pizz'ah Baguettes Speciale, 750 g",
+      "Pizz'ah Baguettes Salami, 750 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Salami (Schweinefleisch, Schweinefett / Speck ...)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "gekochter Schinken (Schweinefleisch ...)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Speck (10%) (Schweinefleisch ...) (Picco Belli Flammkuchen)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Edamer, Mozzarella, Emmentaler, Sauerrahm",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-steinofen-pizza-salami-000000000000444550",
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-picco-belli-salami-000000000192110003",
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-picco-belli-flammkuchen-000000000192110004",
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-piadina-prosciutto-000000000452643002",
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-piadina-diavolo-000000000452643003",
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-baguettes-speciale-000000000564784001",
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-baguettes-salami-000000000564784004"
+    ],
+    "confidence": "medium",
+    "note": "Zutatenlisten auf aldi-suisse.ch nennen nur «Schweinefleisch», ohne Land. Fleischanteile 4 bis 13%, also unter der 20%-Schwelle von LIV Art. 16 Abs. 3 (https://www.fedlex.admin.ch/eli/cc/2017/158/de#art_16)."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "pizza",
+    "brandLabel": "Pizz'ah Käsepizza, Picco Belli und Piadina vegetarisch",
+    "examples": [
+      "Pizz'ah Steinofen-Pizza Margherita, 900 g",
+      "Pizz'ah Steinofen Pizza Mozzarella, 900 g",
+      "Pizz'ah Pizzeria-Pizza Mozzarella und 4-Käse, 680 g",
+      "Pizz'ah Picco Belli Margherita und Spinat",
+      "Pizz'ah Piadina 4-Käse"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Edamer Käse (MILCH), Mozzarella (MILCH), Emmentaler, Crème fraîche, Sour Cream",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-steinofen-pizza-margherita-000000000000191626",
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-steinofen-pizza-mozzarella-000000000000603193",
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-pizzeria-pizza-4-kaese-000000000445009003",
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-picco-belli-margherita-000000000192110005",
+      "https://www.aldi-suisse.ch/de/produkt/pizz-ah-piadina-4-kaese-000000000452643001"
+    ],
+    "confidence": "medium",
+    "note": "Käse ohne Herkunftsangabe in allen Zutatenlisten auf aldi-suisse.ch."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "pizza",
+    "brandLabel": "American Pizza Stuffed Crust Salami",
+    "examples": [
+      "American Pizza Stuffed Crust Salami, 455 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Salami (6,2%) (Schweinefleisch, Schweinefett ...)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Käsemischung, Gouda, Mozzarella, Hartkäse, Magerquark (MILCH)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/american-pizza-stuffed-crust-salami-000000000191671003"
+    ],
+    "confidence": "medium",
+    "note": "Zutatenliste auf aldi-suisse.ch ohne Herkunft: «Salami (6,2%) (Schweinefleisch, Schweinefett, ...)»."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "pizza",
+    "brandLabel": "American Pizza Stuffed Crust BBQ-Chicken",
+    "examples": [
+      "American Pizza Stuffed Crust BBQ-Chicken, 485 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "gebratene Hähnchenbrust (7,6%) (Hühnerbrust ...)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Käse, Mozzarella, Cheddar, fettarmer Quark (MILCH)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/american-pizza-stuffed-crust-bbq-chicken-000000000191671002"
+    ],
+    "confidence": "medium",
+    "note": "Zutatenliste auf aldi-suisse.ch ohne Herkunft: «gebratene Hähnchenbrust (7,6%) (Hühnerbrust, Stärke, Traubenzucker, Salz)»."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "pizza",
+    "brandLabel": "American Pizza Stuffed Crust 4-Käse",
+    "examples": [
+      "American Pizza Stuffed Crust 4-Käse, 465 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella, Roter Cheddar, Emmentaler, Crème Fraiche, Magerquark (MILCH); Pecorino (Schafsmilch)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/american-pizza-stuffed-crust-4-kaese-000000000191671004"
+    ],
+    "confidence": "medium",
+    "note": "Vegetarisch. Käse ohne Herkunftsangabe; enthält auch «Pecorino-Käse (Hartkäse aus Schafsmilch)»."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "pizza",
+    "brandLabel": "Frantastique! Flammkuchen Elsässer Art",
+    "examples": [
+      "Frantastique! Flammkuchen, Elsässer Art, 260 g, tiefgekühlt"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "15 % geräuchertes Schweinefleischerzeugnis (Schweinefleisch ...)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "22 % Crème fraîche",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/frantastique-flammkuchen-elsaesser-art-000000000524158001"
+    ],
+    "confidence": "medium",
+    "note": "Zutatenliste auf aldi-suisse.ch ohne Herkunft und ohne Hersteller."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "pizza",
+    "brandLabel": "Frantastique! Flammkuchen 4-Käse",
+    "examples": [
+      "Frantastique! Flammkuchen, 4-Käse, 255 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "21% Käse (Blauschimmelkäse, Hartkäse, Mozzarella, weisser Cheddar), Crème Fraîche, Vollmilchpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/frantastique-flammkuchen-4-kaese-000000000524158002"
+    ],
+    "confidence": "medium",
+    "note": "Vegetarisch. Keine Herkunft der Milch angegeben."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "ready_meal",
+    "brandLabel": "Asia Green Garden Asiatische Gerichte (gekühlt, Huhn)",
+    "examples": [
+      "Asia Green Garden Huhn Süss-Sauer, 400 g",
+      "Asia Green Garden Butter Chicken, 400 g",
+      "Asia Green Garden Teriyaki, 400 g",
+      "Asia Green Garden Red Curry, 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "gegartes Hühnerfleisch, flüssig gewürzt 14% [Hühnerfleisch 12% ...]",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Butter 3%, Sahne 3% (Butter Chicken)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/asia-green-garden-asiatische-gerichte-huhn-suess-sauer-000000000732883002",
+      "https://www.aldi-suisse.ch/de/produkt/asia-green-garden-asiatische-gerichte-butter-chicken-000000000732883003",
+      "https://www.aldi-suisse.ch/de/produkt/asia-green-garden-asiatische-gerichte-teriyaki-000000000732883004",
+      "https://www.aldi-suisse.ch/de/produkt/asia-green-garden-asiatische-gerichte-red-curry-000000000732883001",
+      "https://world.openfoodfacts.org/product/4069365855447",
+      "https://world.openfoodfacts.org/product/4069365855454"
+    ],
+    "confidence": "medium",
+    "note": "aldi-suisse.ch nennt bei allen Sorten «gegartes Hühnerfleisch» bzw. «Hühnchenfleisch» ohne Land; auf der Seite Red Curry steht die Zutatenliste von Süss-Sauer (Fehler der Seite). Open Food Facts zeigt für Huhn Süss-sauer und Butter Chicken 400 g ebenfalls keine Herkunft, beim Süss-sauer-Eintrag «Made in Belgium» und einen Verweis auf transparenz.aldi.de."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "ready_meal",
+    "brandLabel": "Asia Green Garden Pfannengerichte (tiefgekühlt)",
+    "examples": [
+      "Asia Green Garden Pfannengerichte Bami Goreng, 750 g",
+      "Asia Green Garden Pfannengerichte Nasi Goreng, 750 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "13% Hähnchenbrust flüssig gewürzt, gegart / 14% gekochte Hühnerbrust",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Hühnervolleipulver¹ ... ¹aus Bodenhaltung (Bami Goreng)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Bodenhaltung)"
+      },
+      {
+        "ingredient": "Magermilchpulver (Nasi Goreng)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/asia-green-garden-pfannengerichte-bami-goreng-000000000520205001",
+      "https://www.aldi-suisse.ch/de/produkt/asia-green-garden-pfannengerichte-nasi-goreng-000000000520205002"
+    ],
+    "confidence": "medium",
+    "note": "Huhn ohne Herkunft. Eier im Bami Goreng: «Hühnervolleipulver¹ ... ¹aus Bodenhaltung», Herkunftsland nicht genannt."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "ready_meal",
+    "brandLabel": "Speisezeit Pfannengerichte (tiefgekühlt)",
+    "examples": [
+      "Speisezeit Pfannengerichte Nasi Goreng, 750 g",
+      "Speisezeit Pfannengerichte Bami Goreng, 750 g",
+      "Speisezeit Pfannengerichte Paella, 750 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "14% gekochte Hühnerbrust / gewürzte, gekochte Hühnerbrust / 4% Hühnerbrust (Paella)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Volleipulver1 ... 1Von Hühnern aus Bodenhaltung (Bami Goreng)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Bodenhaltung)"
+      },
+      {
+        "ingredient": "8% Meeresfrüchte (Muschelfleisch, rote Kaltwassergarnelen), 7% Alaska-Seelachsfilet (Paella)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "MSC (Seelachs, Garnelen), ASC (Muscheln), Land nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/speisezeit-pfannengerichte-nasi-goreng-000000000191392001",
+      "https://www.aldi-suisse.ch/de/produkt/speisezeit-pfannengerichte-bami-goreng-000000000191392002",
+      "https://www.aldi-suisse.ch/de/produkt/speisezeit-pfannengerichte-paella-000000000191392003"
+    ],
+    "confidence": "medium",
+    "note": "Huhn ohne Herkunft. Eier: «Von Hühnern aus Bodenhaltung». Paella: «Der Alaska-Seelachs, die Garnelen ... MSC», «Die Muscheln ... ASC»."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Aldi Ravioli Luganiga und Pfeffer",
+    "examples": [
+      "Raviolis à la saucisse Luganiga et au poivre, 250 g (EAN 4061463725523)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch** (12%), Speck**",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in der Schweiz laut Open Food Facts)"
+      },
+      {
+        "ingredient": "Eier** (11%) ... Eier aus Freilandhaltung",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Freilandhaltung)"
+      },
+      {
+        "ingredient": "Ricotta**, halbfetter Hartkäse**",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4061463725523"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (erfasst 2025), Label «Made in Swiss». Die Zutaten tragen «**», die Legende dazu fehlt im erfassten Text, daher keine Herkunft. «Eier aus Freilandhaltung» ist angegeben."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "ready_meal",
+    "brandLabel": "Findus Plätzli Käse (bei Aldi)",
+    "examples": [
+      "Findus Plätzli Käse, 480 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Emmentaler GUB, Innerschweizer Extrahartkäse",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweizer Emmentaler; Innerschweiz"
+      },
+      {
+        "ingredient": "Hartkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei [Freilandhaltung]",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Freilandhaltung)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/findus-plaetzli-kaese-000000000531459003",
+      "https://www.findus.ch/de-ch/produkte/plaetzli/plaetzli-kaese"
+    ],
+    "confidence": "medium",
+    "note": "Aldi-Seite ohne Zutatenliste; Angaben von findus.ch: «Mit würzigem Emmentaler und Innerschweizer Käse», «Vollei [Freilandhaltung]», hergestellt in Rorschach. Eierherkunft nicht angegeben. Der zusätzlich deklarierte «Hartkäse» hat keine Herkunft."
+  },
+  {
+    "store": "aldi",
+    "subcategory": "canned",
+    "brandLabel": "Alpina Fleischkäse und Pouletfleischkäse (Konserve)",
+    "examples": [
+      "Alpina Fleischkäse, 345 g",
+      "Alpina Pouletfleischkäse, 345 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleischkäse (laut Produktname)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Fleischkäse (Tierart nicht angegeben)",
+        "species": "other",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/alpina-fleischkaese-000000000287842001",
+      "https://www.aldi-suisse.ch/de/produkt/alpina-pouletfleischkaese-000000000287842002"
+    ],
+    "confidence": "low",
+    "note": "Aldi führt die beiden unter «Fleisch / Konserven», die Produktseiten haben keine Zutatenliste und keine Herkunft. Tierart beim Fleischkäse nicht belegt."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Findus Lasagne / Cannelloni 600 g (Sorte nicht angegeben, bei Lidl)",
+    "examples": [
+      "Findus Lasagne / Cannelloni, 600 g (Lidl Artikel 0002856)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "gebratenes Rindfleisch 7%",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht belegt, welche Sorte (Fleischsorten: Schweiz)"
+      },
+      {
+        "ingredient": "Vollei [Freilandhaltung]",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Freilandhaltung)"
+      },
+      {
+        "ingredient": "Extrahartkäse, Molkenpulver, Magermilchpulver, Butter",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13332/s/findus-lasagne-cannelloni-0002856/",
+      "https://www.findus.ch/de-ch/produkte/gratins-gerichte/lasagne/lasagne-verdi-al-forno"
+    ],
+    "confidence": "low",
+    "note": "Lidl nennt nur «Findus Lasagne / Cannelloni, 600 g». Mit 2 × 300 g gibt es bei Findus Lasagne verdi al forno und Cannelloni al forno (beide «Schweizer Rindsfleisch» laut findus.ch), aber auch die vegetarischen Lasagne verdure und Cannelloni fiorentina. Welche Sorte Lidl führt, ist nicht belegt."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Findus Cannelloni fiorentina (bei Lidl)",
+    "examples": [
+      "Findus Cannelloni Fiorentina, 600 g (Lidl Artikel 5106385)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "RICOTTA 6.5%, EXTRAHARTKÄSE 3.5%, Molken- und Magermilchpulver, Butter",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (findus.ch nennt «Innerschweizer Käse» nur im Werbetext)"
+      },
+      {
+        "ingredient": "EIER (aus Freilandhaltung)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Freilandhaltung)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/17061/s/findus-cannelloni-fiorentina-5106385/",
+      "https://www.findus.ch/de-ch/produkte/gratins-gerichte/cannelloni-fiorentina"
+    ],
+    "confidence": "medium",
+    "note": "Vegetarisch. findus.ch: «frisch gerollten Teigwaren mit Innerschweizer Käse, frischem Spinat und cremigem Ricotta»; Herkunft gilt laut Text für den Käse, nicht ausdrücklich für Ricotta und Milchpulver. Eier «aus Freilandhaltung», Land nicht angegeben."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "ready_meal",
+    "brandLabel": "Findus Plätzli Bolognese (bei Lidl)",
+    "examples": [
+      "Findus Plätzli Bolognese, 480 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "gebratenes Rindfleisch 12%",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweizer Rindfleisch"
+      },
+      {
+        "ingredient": "Vollei [Freilandhaltung]",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Freilandhaltung)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16038/s/findus-plaetzli-bolognese-5106364/",
+      "https://www.findus.ch/de-ch/produkte/plaetzli/plaetzli-bolognese"
+    ],
+    "confidence": "medium",
+    "note": "findus.ch: «FINDUS Plätzli Bolognese: Mit feinem Schweizer Rindfleisch», «Vollei [Freilandhaltung]», hergestellt in Rorschach. Die Lidl-Seite selbst nennt keine Zutaten."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "ready_meal",
+    "brandLabel": "Findus Plätzli Käse (bei Lidl)",
+    "examples": [
+      "Findus Plätzli Käse (Lidl Artikel 0002855)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Emmentaler GUB, Innerschweizer Extrahartkäse",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweizer Emmentaler; Innerschweiz"
+      },
+      {
+        "ingredient": "Hartkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei [Freilandhaltung]",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Freilandhaltung)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13717/s/findus-plaetzli-kaese-0002855/",
+      "https://www.findus.ch/de-ch/produkte/plaetzli/plaetzli-kaese"
+    ],
+    "confidence": "medium",
+    "note": "Angaben von findus.ch: «Mit würzigem Emmentaler und Innerschweizer Käse». Eierherkunft nicht angegeben. Der zusätzlich deklarierte «Hartkäse» hat keine Herkunft."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "pizza",
+    "brandLabel": "Chef Select Elsässer Flammkuchen",
+    "examples": [
+      "Chef Select Elsässer Flammkuchen, 350 g (Lidl Artikel 0002929)",
+      "Chef Select Flammekueche 350 g (EAN 20085018)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "13% lardons fumés (9,5% poitrine de porc (origine France) ...)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht belegt für die aktuelle Packung (OFF 2016: France)"
+      },
+      {
+        "ingredient": "23% fromage blanc (lait), 10% crème fraîche (lait)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13499/s/elsaesser-flammkuchen-0002929/",
+      "https://world.openfoodfacts.org/product/20085018"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (erfasst 2016, Packung 350 g, EMB 67529): «poitrine de porc (origine France)». Keine neuere Quelle; die Lidl-Seite nennt keine Zutaten. Milch ohne Herkunft."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Chef Select Lasagne alla Bolognese und Makkaroniauflauf 400 g",
+    "examples": [
+      "Chef Select Lasagne / Makkaroniauflauf, 400 g (Lidl Artikel 0135160)",
+      "Lasagne alla bolognese 400 g (EAN 20211387)",
+      "Macaroni au jambon et fromage 400 g (EAN 20449490)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "fläskkött 24 % (Lasagne, schwedischer Text)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Belgien, BE B-245 EC)"
+      },
+      {
+        "ingredient": "12% jambon cuit (94% viande de porc ...) (Makkaroni)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Belgien, BE B245 EC)"
+      },
+      {
+        "ingredient": "Emmentaler, Käse, Milchpulver, Rahm",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "äggpulver (Lasagne)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13503/s/lasagne-makkaroniauflauf-0135160/",
+      "https://world.openfoodfacts.org/product/20211387",
+      "https://world.openfoodfacts.org/product/20449490"
+    ],
+    "confidence": "low",
+    "note": "Nur Open Food Facts (erfasst 2018/2019), Hersteller S.A. Mamma Lucia, Betriebsnummer BE B-245. Keine Herkunft und keine Haltungsform angegeben. Der Lasagne-Eintrag trägt eine schwedische Zutatenliste; ob die Schweizer Packung gleich ist, bleibt offen."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Chef Select Lasagne Bolognese 1 kg (gekühlt)",
+    "examples": [
+      "Chef Select Lasagne Bolognese, 1 kg (Lidl Artikel 0010315)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Fleisch (Tierart und Herkunft nicht angegeben)",
+        "species": "other",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13500/s/lasagne-bolognese-0010315/"
+    ],
+    "confidence": "low",
+    "note": "Lidl-Seite ohne Zutatenliste, kein passender Open-Food-Facts-Eintrag mit Zutaten gefunden. Tierart nicht belegt."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "ready_meal",
+    "brandLabel": "Chef Select Pastagerichte (gekühlt und tiefgekühlt), Spaghetti Bolognese",
+    "examples": [
+      "Chef Select Spaghetti bolognese, 350 g (EAN 20162986)",
+      "Chef Select Pastagerichte diverse Sorten, 350 g und 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "nötfärs 12 % (Rinderhackfleisch, schwedischer Text)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in der Schweiz, CH-301)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/20162986",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/20611/s/pastagerichte-0151432/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/20073/s/pastagerichte-0183613/"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (erfasst 2018): Betriebsnummer CH-301, Herstellungsland Schweiz, Zutatenliste nur auf Schwedisch erfasst: «nötfärs 12 %». Kein Herkunftsland des Fleisches. Die Lidl-Seiten nennen nur «diverse Sorten»."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Italiamo Tortellini mit Fleisch",
+    "examples": [
+      "Italiamo Tortellini mit Fleisch, 250 g (Lidl Artikel 6015694)",
+      "Italiamo Tortellini alla Bolognese 250 g (EAN 20821906)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "40% prosciutto crudo (carne di suino, sale)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Italien, IT 772-L CE)"
+      },
+      {
+        "ingredient": "40% Mortadella Bologna IGP (carne di suino ...)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "20% uova* ... *da allevamento a terra",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Bodenhaltung)"
+      },
+      {
+        "ingredient": "18,4% formaggio Parmigiano Reggiano DOP",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Parmigiano Reggiano DOP)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16850/s/tortellini-mit-fleisch-6015694/",
+      "https://world.openfoodfacts.org/product/20821906"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (erfasst 2018), italienischer Text: «uova* ... *da allevamento a terra». Herkunft des Schweinefleischs nicht angegeben. Ob der aktuelle Lidl-Artikel 6015694 diese Rezeptur hat, ist nicht belegt."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Italiamo Cappelletti mit Rohschinken",
+    "examples": [
+      "Italiamo Cappelletti mit Rohschinken, 250 g (Lidl Artikel 6000264)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rohschinken (laut Produktname)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16898/s/cappelletti-mit-rohschinken-6000264/"
+    ],
+    "confidence": "low",
+    "note": "Nur Produktname auf sortiment.lidl.ch, keine Zutatenliste online."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Deluxe Pasta tradizionale Rohschinken und Tessiner Ravioli Rindsbraten",
+    "examples": [
+      "Deluxe Pasta tradizionale Rohschinken, 250 g (Lidl Artikel 1016377)",
+      "Deluxe Tessiner Ravioli Randen, Rindsbraten, 250 g (Lidl Artikel 5110141)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rohschinken (laut Produktname)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Rindsbraten (laut Produktname)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21430/s/pasta-tradizionale-rohschinken-1016377/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15105/s/tessiner-ravioli-5110141/"
+    ],
+    "confidence": "low",
+    "note": "Nur Produktnamen auf sortiment.lidl.ch. «Tessiner» im Namen ist keine Herkunftsangabe für das Fleisch."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Chef Select Ravioli au Cerf",
+    "examples": [
+      "Chef Select Ravioli au Cerf, 250 g (EAN 4056489552024)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "23,6% Hirschfleisch (AT)",
+        "species": "other",
+        "standard": "EU ohne Label",
+        "origin": "AT"
+      },
+      {
+        "ingredient": "17% Eier* ... *Eier aus Freilandhaltung",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Freilandhaltung)"
+      },
+      {
+        "ingredient": "Hartkäse (Milch ...)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4056489552024"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (erfasst 2025): «Hirschfleisch (AT)», «Eier aus Freilandhaltung». Saisonartikel, auf sortiment.lidl.ch nicht gefunden."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Chef Select Tortelloni 400 g (Hilcona)",
+    "examples": [
+      "Chef Select Tortelloni Tomate-Mozzarella / Käse, 400 g (Lidl Artikel 1000698)",
+      "Chef Select Tortelloni 400 g (EAN 20351915)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Liechtenstein, CH-224)"
+      },
+      {
+        "ingredient": "Ei",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/20362/s/tortelloni-1000698/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/20361/s/tortelloni-1000697/",
+      "https://world.openfoodfacts.org/product/20351915"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (erfasst 2016): «... Ei, Mozzarella ...», Betriebsnummer CH-224, Liechtenstein. Für die Sorte Bolognese (Artikel 1000697) keine Zutaten gefunden."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "pizza",
+    "brandLabel": "Chef Select Pizza gekühlt mit Schinken",
+    "examples": [
+      "Chef Select Pizza Tomate-Mozzarella / Schinken, 430 g (Lidl Artikel 0028494)",
+      "Chef Select Pizza familiale jambon champignon, 1 kg (EAN 20456290)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "11% jamón cocido (carne de cerdo ...)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Deutschland laut Open Food Facts)"
+      },
+      {
+        "ingredient": "13% queso mozzarella",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13501/s/pizza-0028494/",
+      "https://world.openfoodfacts.org/product/20456290"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (erfasst 2020) mit spanischer Zutatenliste, «Made in Germany». Keine Herkunft des Schinkens."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "pizza",
+    "brandLabel": "Trattoria Alfredo Tiefkühlpizza mit Schinken oder Salami",
+    "examples": [
+      "Steinofen-Pizza Salami, 3x350 g",
+      "Steinofen-Pizza Prosciutto, 2x330 g",
+      "Steinofenpizza Speciale / Diavolo",
+      "Steinofen-Pizza Hawaii",
+      "Knusperfrische Pizza Speciale, Peperoni-Salami",
+      "Grosse Pizza Salami",
+      "Picco Pizzi 12 Stück"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Salami / Schinken (laut Produktnamen)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13370/s/steinofen-pizza-salami-0012474/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13384/s/steinofen-pizza-prosciutto-0116119/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14220/s/steinofenpizza-speciale-diavolo-0155023/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/19998/s/knusperfrische-pizza-0074805/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21082/s/grosse-pizza-1002961/",
+      "https://world.openfoodfacts.org/product/20279868"
+    ],
+    "confidence": "low",
+    "note": "Lidl-Seiten ohne Zutatenliste. Open Food Facts zu Picco Pizzi (EAN 20279868): «Made in Germany», keine Zutaten. Tierart nur aus den Produktnamen (Salami, Prosciutto); die Bio Organic Pizza Prosciutto ist nicht eingeschlossen."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "pizza",
+    "brandLabel": "Dr. Oetker Ristorante, Gustavo Gusto und Buitoni Piccolinis mit Schinken (bei Lidl)",
+    "examples": [
+      "Dr. Oetker Ristorante Pizza Prosciutto",
+      "Gustavo Gusto Pizza Prosciutto-Funghi «Schinken und Champignons», 460 g",
+      "Buitoni Piccolinis Schinken, 270 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken / Prosciutto (laut Produktnamen)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21452/s/dr-oetker-ristorante-pizza-1801593/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16738/s/gustavo-gusto-pizza-pros-funghi-1800098/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13389/s/buitoni-piccolinis-0003452/"
+    ],
+    "confidence": "low",
+    "note": "Markenpizzen; die Lidl-Seiten nennen nur Sorten. Keine Schweizer Packungsangaben zur Fleischherkunft gefunden."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "ready_meal",
+    "brandLabel": "Chef Select Asia-Teigtaschen (Xiao Long Bao Schwein, Gyoza Hähnchen)",
+    "examples": [
+      "Chef Select Ravioli Xiao Long Bao mit Schweinefleisch, 170 g",
+      "Chef Select Hähnchen / Gemüse Gyoza, 238 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch (laut Produktname)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Hähnchen (laut Produktname)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21624/s/ravioli-xiao-long-bao-6014337/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/22334/s/haehnchen-gemuese-gyoza-5530965/"
+    ],
+    "confidence": "low",
+    "note": "Nur Produktnamen auf sortiment.lidl.ch, keine Zutaten oder Herkunft online."
+  },
+  {
+    "store": "lidl",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Bürger Schwäbische Maultaschen Poulet (bei Lidl)",
+    "examples": [
+      "Bürger Schwäbische Maultaschen vegan, Poulet, Gemüse (Lidl Artikel 7701096)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Poulet (laut Sortenname)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/13528/s/buerger-schwaebische-maultaschen-7701096/"
+    ],
+    "confidence": "low",
+    "note": "Nur Sortenname auf sortiment.lidl.ch. Für die klassischen Maultaschen (Artikel 7701090) ist die Tierart online nicht angegeben."
+  },
+  {
+    "store": "denner",
+    "subcategory": "canned",
+    "brandLabel": "Hero Eier-Ravioli (Dose)",
+    "examples": [
+      "Hero Eier-Ravioli, 430 g (Denner Artikel 1023582)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Fleisch 7.3% [Schweiz] (Rindfleisch, Schweinefleisch)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Fleisch 7.3% [Schweiz] (Rindfleisch, Schweinefleisch)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "EIER 1.5%",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Freilandhaltung)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/hero-eier-ravioli~p1023582",
+      "https://www.hero.ch/home/hero-eier-ravioli"
+    ],
+    "confidence": "high",
+    "note": "denner.ch: «mit Schweizer Fleisch und Freilandeiern, 430 g». hero.ch: «Fleisch 7.3% [Schweiz] (Rindfleisch, Schweinefleisch)», «ausschliesslich Eier aus Freilandhaltung». Herkunftsland der Eier nicht angegeben."
+  },
+  {
+    "store": "denner",
+    "subcategory": "canned",
+    "brandLabel": "Hero Chili con Carne (Dose)",
+    "examples": [
+      "Hero Chili con carne, 430 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 16% (Schweiz)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://hero.ch/marken/klassiker/weitere-konserven/chili-con-carne",
+      "https://www.denner.ch/fr/actions/plats-precuisines~c1144367"
+    ],
+    "confidence": "medium",
+    "note": "hero.ch: «Rindfleisch 16% (Schweiz)». Dass Denner das Produkt führt, belegt nur ein Suchtreffer (Zusammenfassung der Suchmaschine) zur Denner-Aktionsseite «Plats précuisinés», nicht die Seite selbst."
+  },
+  {
+    "store": "denner",
+    "subcategory": "canned",
+    "brandLabel": "Hero Gulascheintopf (Dose)",
+    "examples": [
+      "Hero Gulasch-Eintopf"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 16% (Brasilien)",
+        "species": "beef",
+        "standard": "Import ohne Label",
+        "origin": "Brasilien"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.hero.ch/home/hero-gulascheintopf",
+      "https://www.denner.ch/de/aktionen-und-sortiment/sonstiges~c1144368"
+    ],
+    "confidence": "medium",
+    "note": "hero.ch: «Rindfleisch 16% (Brasilien)». Dass Denner das Produkt führt, belegt nur ein Suchtreffer (Zusammenfassung der Suchmaschine) zur Denner-Seite «Sonstiges»."
+  },
+  {
+    "store": "denner",
+    "subcategory": "canned",
+    "brandLabel": "Hero Delikatess-Fleischkäse (Becher)",
+    "examples": [
+      "Hero Delikatess-Fleischkäse, 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 27 % (CH), Speck (CH), Schwarten (CH)",
+        "species": "pork",
+        "standard": "Suisse Garantie",
+        "origin": "CH"
+      },
+      {
+        "ingredient": "Rindfleisch 19 % (CH)",
+        "species": "beef",
+        "standard": "Suisse Garantie",
+        "origin": "CH"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/hero-delikatess-fleischkaese~p1023250",
+      "https://www.denner.ch/de/aktionen/hero-eier-ravioli~p1023582",
+      "https://hero.ch/home/hero-delikatess-fleischkase"
+    ],
+    "confidence": "high",
+    "note": "hero.ch: «ausschliesslich mit Schweizer Fleisch hergestellt», «Suisse Garantie garantiert Schweizer Herkunft», Zutaten «Schweinefleisch 27 % (CH), Rindfleisch 19 % (CH)». denner.ch zeigt «Hero Delikatess-Fleischkäse, 115 g» unter «Was andere Kunden kaufen» auf der Seite der Eier-Ravioli, mit Link auf Artikel p1023250."
+  },
+  {
+    "store": "denner",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Findus Lasagne Verdi Bolognese (bei Denner)",
+    "examples": [
+      "Findus Lasagne Verdi Bolognese, 2 x 600 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "gebratenes Rindfleisch 7%",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "100% Schweizer Rindfleisch"
+      },
+      {
+        "ingredient": "Vollei [Freilandhaltung]",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Freilandhaltung)"
+      },
+      {
+        "ingredient": "Extrahartkäse, Molkenpulver, Magermilchpulver, Butter",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen-und-sortiment/tiefkuehlprodukte~c1144366",
+      "https://www.findus.ch/de-ch/produkte/gratins-gerichte/lasagne/lasagne-verdi-al-forno"
+    ],
+    "confidence": "medium",
+    "note": "Denner-Aktionstext laut Suchtreffer (Zusammenfassung der Suchmaschine, Seite selbst zeigt nur die laufende Woche): «Findus Lasagne Verdi Bolognese mit 100% Schweizer Rindfleisch, 2 x 600 g». Zutaten von findus.ch (Lasagne verdi al forno 600 g)."
+  },
+  {
+    "store": "denner",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Mmmh Lasagne Bolognese mit Schweinefleisch",
+    "examples": [
+      "Mmmh Lasagne Bolognese, Schwein, 1,15 kg"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schwein (laut Denner-Untertitel)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/papa-toni-s-pizza-la-fina~p1100834",
+      "https://world.openfoodfacts.org/product/7610029203363"
+    ],
+    "confidence": "low",
+    "note": "Untertitel «Schwein, 1,15 kg» nur aus Suchtreffern zu denner.ch-Seiten (Zusammenfassung der Suchmaschine). Open Food Facts hat keine Zutatenliste. Keine Herkunft gefunden."
+  },
+  {
+    "store": "denner",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Mmmh Lasagne Bolognese mit Rindfleisch",
+    "examples": [
+      "Mmmh Lasagne Bolognese, mit Rindfleisch, 1 kg"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch (laut Denner-Untertitel)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/papa-toni-s-pizza-la-fina~p1100834",
+      "https://world.openfoodfacts.org/product/7610029211597"
+    ],
+    "confidence": "low",
+    "note": "Untertitel «mit Rindfleisch, 1 kg» nur aus einem Suchtreffer (Zusammenfassung der Suchmaschine). Keine Zutatenliste und keine Herkunft gefunden."
+  },
+  {
+    "store": "denner",
+    "subcategory": "ready_meal",
+    "brandLabel": "Mmmh Spaghetti alla Bolognese (gekühlt)",
+    "examples": [
+      "Mmmh Spaghetti alla bolognese, 350 g (EAN 7610029221831)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch gehackt 20%",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029221831",
+      "https://www.denner.ch/de/aktionen-und-sortiment/mmmh-spaghetti-alla-bolognese~p905680"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (erfasst 2025): «Tomatensauce mit Hackfleisch 49% (... Rindfleisch gehackt 20% ...)». Die 20% beziehen sich auf die Sauce, im ganzen Produkt rund 10%; keine Herkunft angegeben. Die Denner-Produktseite leitet heute auf die Aktionsübersicht um."
+  },
+  {
+    "store": "denner",
+    "subcategory": "ready_meal",
+    "brandLabel": "Mmmh Chicken Tikka Masala",
+    "examples": [
+      "Mmmh Chicken Tikka Masala mit Basmatireis, 350 g (EAN 7610029210576), auch 2 x 350 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleischerzeugnis 17% (Pouletbrustfleisch 97% ...)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in Deutschland laut Open Food Facts)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029210576",
+      "https://www.denner.ch/de/aktionen/list/gf/fertigprodukte/"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts (erfasst 2023): «Pouletfleischerzeugnis 17% (Pouletbrustfleisch 97%, Kochsalz, Glucose)», Label «Made in Germany». Kein Herkunftsland des Pouletfleischs."
+  },
+  {
+    "store": "denner",
+    "subcategory": "ready_meal",
+    "brandLabel": "Mmmh Rindsgulasch mit Fusilli",
+    "examples": [
+      "Mmmh Rindsgulasch mit Fusilli (EAN 7610029202526)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rind (laut Produktname)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029202526"
+    ],
+    "confidence": "low",
+    "note": "Nur Produktname auf Open Food Facts, keine Zutatenliste. Weitere Mmmh-Fleischgerichte (Emincé zurichois, Fleischvogel, Chili con Carne, Riz Casimir, Boulette) sind dort ebenfalls nur mit Namen erfasst."
+  },
+  {
+    "store": "denner",
+    "subcategory": "pizza",
+    "brandLabel": "Mmmh Pizza Prosciutto",
+    "examples": [
+      "Mmmh Familienpizza Prosciutto, 1 kg",
+      "Mmmh Pizza Prosciutto (EAN 7610029194852, 7610029210941)",
+      "Denner Pizza Prosciutto (EAN 7610029177978, 7610029210989)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Prosciutto (laut Produktname)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/sortiment/zigarren/detail/article/mmmh-familienpizza-prosciutto-1/",
+      "https://world.openfoodfacts.org/product/7610029194852",
+      "https://world.openfoodfacts.org/product/7610029210989"
+    ],
+    "confidence": "low",
+    "note": "Keine Zutatenliste gefunden; Open-Food-Facts-Einträge nur mit Namen. Ältere Packungen tragen die Marke «Denner» statt «Mmmh»."
+  },
+  {
+    "store": "denner",
+    "subcategory": "ready_meal",
+    "brandLabel": "Mmmh Fiori pesto rosso",
+    "examples": [
+      "Mmmh Fiori pesto rosso, 250 g (EAN 7610029192513)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "oeuf entier 8% (d'élevage en plein air)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Freilandhaltung, hergestellt in Österreich laut Open Food Facts)"
+      },
+      {
+        "ingredient": "mascarpone, fromage fondu 2,5%, parmesan 2,5 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029192513"
+    ],
+    "confidence": "low",
+    "note": "Vegetarisch, gefüllte Pasta. Open Food Facts (erfasst 2019), Herstellungsort Österreich: «oeuf entier 8% (d'élevage en plein air)». Kein Herkunftsland."
+  },
+  {
+    "store": "denner",
+    "subcategory": "pizza",
+    "brandLabel": "Dr. Oetker Mini-Pizzas Prosciutto (bei Denner)",
+    "examples": [
+      "Dr. Oetker Mini pizzas prosciutto (EAN 4001724032168)",
+      "Dr. Oetker Ristorante Piccolissima Prosciutto, 288 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "16% jambon cuit (viande de porc ...)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "16% FROMAGE (MOZZARELLA, EMMENTAL)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4001724032168"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts (erfasst 2021, Geschäfte Denner und Franprix), französische Zutatenliste ohne Herkunft."
+  },
+  {
+    "store": "denner",
+    "subcategory": "pizza",
+    "brandLabel": "Buitoni Forno di Pietra und Papa Toni's Pizza mit Schinken (bei Denner)",
+    "examples": [
+      "Buitoni Forno di Pietra Pizza Prosciutto e Pesto, 2 x 350 g",
+      "Papa Toni's Pizza La Fina Prosciutto, 2 x 400 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Prosciutto (laut Produktname)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen-und-sortiment/tiefkuehlprodukte~c1144366",
+      "https://www.denner.ch/de/aktionen-und-sortiment/~p661442?locale=de"
+    ],
+    "confidence": "low",
+    "note": "denner.ch listet Buitoni Forno di Pietra Prosciutto e Pesto als Aktion (26.11. bis 02.12.2026) ohne Zutaten. Papa Toni's nur aus Suchtreffer. Keine Herkunft gefunden."
+  },
+  {
+    "store": "denner",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Rana Cappelletti Rohschinken (bei Denner)",
+    "examples": [
+      "Rana Cappelletti Rohschinken"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rohschinken (laut Produktname)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/article/rana-cappelletti-rohschinken-1/of/aktionen-der-folgewoche/gf/fertigprodukte/"
+    ],
+    "confidence": "low",
+    "note": "Nur Suchtreffer zu einer älteren Denner-Aktion, keine Zutaten."
+  },
+  {
+    "store": "denner",
+    "subcategory": "filled_pasta",
+    "brandLabel": "Pasta Destefano Hirsch-Ravioli (bei Denner)",
+    "examples": [
+      "Pasta Destefano Hirsch-Ravioli, 250 g (Denner Artikel 1118507)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hirsch (laut Produktname)",
+        "species": "other",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/pasta-destefano-hirsch-ravioli~p1118507"
+    ],
+    "confidence": "low",
+    "note": "Denner-Seite laut Suchtreffer nur mit Name, Preis und Gewicht."
+  }
+]

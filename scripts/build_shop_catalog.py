@@ -88,6 +88,8 @@ SOURCES = [
 ]
 
 CATEGORY_NOTES = {
+    "sandwich": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "ready_meal": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "turkey": "Die Werte für Truthahn beruhen auf STS-Punkten von 2023 (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "lamb": "Die Werte für Lamm beruhen auf dem STS-Wert von 2023 für Schweizer Lamm (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "other_meat": "Für Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung von Labels.",

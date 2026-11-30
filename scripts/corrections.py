@@ -398,3 +398,162 @@ if _CC_PATH.exists():
 _YO_PATH = _Path(__file__).resolve().parent.parent / "research" / "store-yogurt.json"
 if _YO_PATH.exists():
     ADD += [_cc_entry(r, "yogurt_quark") for r in _json.loads(_YO_PATH.read_text())]
+
+
+# ---------------------------------------------------------------------------
+# Sandwiches und Wraps (research/store-sandwich.json, 2026-11-30, checked by a second agent).
+# Each line lists its animal ingredients with the standard a source states for that pack.
+# The line is rated by its main ingredients: the meat if there is any, else the egg and
+# cheese. Every main ingredient needs a known standard, otherwise there is no rating.
+# Egg or cheese next to meat counts only when its standard is known and it is worse;
+# when its origin is not stated, the note says so.
+# ---------------------------------------------------------------------------
+_R = _Path(__file__).resolve().parent.parent / "research"
+_KP = {(r["category"], r["label"]): r["points"] for r in _json.loads((_R / "label-kompass-2026-11.json").read_text())["ratings"]}
+_MP = {(r["category"], r["label"]): r["points"] for r in _json.loads((_R / "coop-tierwohlmatrix-2023.json").read_text())["ratings"]}
+_MEAT = ("pork", "beef", "veal", "chicken", "turkey", "other")  # other: game, unclear species; never rated
+_SP_DE = {"pork": "Schweinefleisch", "beef": "Rindfleisch", "veal": "Kalbfleisch", "chicken": "Poulet", "turkey": "Trutenfleisch",
+          "eggs": "Eier", "milk": "Milchprodukte", "fish": "Fisch", "other": "anderes Fleisch"}
+_STD_K = {
+    "Knospe": {"eggs": "Knospe (Bio-Suisse)", "*": "Knospe (Bio-Suisse)"},
+    "Demeter": {"eggs": "Demeter (Hahn im Glück)", "*": "Demeter"},
+    "KAGfreiland": {"*": "KAGfreiland"},
+    "IP-Suisse": {"chicken": "IP-Suisse Freilandpoulet", "milk": "IP-Suisse Wiesenmilch", "*": "IP-Suisse"},
+    "Naturafarm": {"pork": "Coop Naturafarm", "chicken": "Coop Naturafarm", "eggs": "Coop Naturafarm"},
+    "Suisse Garantie": {"beef": "Suisse Garantie", "pork": "Suisse Garantie", "veal": "Suisse Garantie", "milk": "Suisse Garantie"},
+    "CH ohne Label": {"*": "CH-Gesetzgebung"},
+    "EU ohne Label": {"*": "EU Gesetzgebung"},
+}
+_STD_M = {"CH-Bio ohne Knospe": "RAUS", "EU-Bio": "EU-Bio"}
+_STD_TURKEY = {"CH ohne Label": "Schweizer Tierschutzverordnung", "Knospe": "Bio Suisse (Knospe) / Coop Naturaplan", "IP-Suisse": "IP-Suisse"}
+_STD_DE = {"CH ohne Label": "Schweiz, ohne Label", "EU ohne Label": "EU, ohne Label", "CH-Bio ohne Knospe": "Schweizer Bio ohne Knospe",
+           "EU-Bio": "EU-Bio", "Naturafarm": "Coop Naturafarm"}
+
+
+def _rate(sp, std):
+    """(points, rating fields) for one ingredient, or None if the source gives no rating for it."""
+    if sp == "turkey":
+        lab = _STD_TURKEY.get(std)
+        return (_MP[("turkey", lab)], {"matrix": {"category": "turkey", "label": lab}}) if lab else None
+    if std in _STD_M and (sp, _STD_M[std]) in _MP:
+        return _MP[(sp, _STD_M[std])], {"matrix": {"category": sp, "label": _STD_M[std]}, "_floor": std == "CH-Bio ohne Knospe"}
+    m = _STD_K.get(std) or {}
+    lab = m.get(sp) or m.get("*")
+    if lab and (sp, lab) in _KP:
+        return _KP[(sp, lab)], {"derivedFrom": kompass(sp, lab)}
+    return None
+
+
+def _mix_entry(r, category):
+    ings = [i for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
+    meat = [i for i in ings if i["species"] in _MEAT]
+    fish = [i for i in ings if i["species"] == "fish"]
+    # without meat or fish: the dairy (cheese), and the egg only in egg sandwiches (else it is the egg yolk in the sauce)
+    egg_line = re.search(r"\b(Ei|Eier|Egg|oeufs?)\b", r["brandLabel"], re.I)
+    main = meat or fish or [i for i in ings if i["species"] == "milk" or egg_line] or ings
+    side = [i for i in ings if i not in main and i["species"] != "fish"]
+    e = {"store": r["store"], "category": category, "fishType": None, "brandLabel": r["brandLabel"],
+         "origin": None, "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
+         "evidence": r["evidence"] + ([r["retailerRule"]["url"]] if isinstance(r.get("retailerRule"), dict) and r["retailerRule"].get("url") else [])}
+    unknown_side = sorted({_SP_DE[i["species"]] for i in side if _rate(i["species"], i["standard"]) is None})
+    side_note = f" Herkunft oder Haltung nicht angegeben für: {', '.join(unknown_side)}; nicht in der Bewertung." if unknown_side else ""
+    if not main:
+        e.update(ratingKind="none", noteDe="Keine tierische Hauptzutat mit Angaben.")
+    elif main is fish and not meat:
+        e.update(ratingKind="none", noteDe="Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, "
+                 "Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte)." + side_note)
+    else:
+        rated = [(i, _rate(i["species"], i["standard"])) for i in main]
+        missing = sorted({_SP_DE[i["species"]] for i, x in rated if x is None and i["species"] != "other" and i["standard"] in ("unbekannt", "")})
+        # origin known but outside what the sources rate (imports outside the EU, EU turkey)
+        unrated = sorted({_SP_DE[i["species"]] for i, x in rated if x is None and i["species"] != "other" and i["standard"] not in ("unbekannt", "")})
+        if any(i["species"] == "other" for i in main):
+            e.update(ratingKind="none", noteDe="Enthält Fleisch einer Tierart ohne Tierwohl-Bewertung oder ohne klare Tierart. Daher keine Bewertung." + side_note)
+        elif missing or unrated:
+            e.update(ratingKind="none", noteDe=(f"Herkunft oder Label nicht angegeben für: {', '.join(missing)}. " if missing else "")
+                     + (f"Für die angegebene Herkunft gibt es keine Bewertung: {', '.join(unrated)} "
+                        f"({'; '.join(sorted({i['origin'] for i, x in rated if x is None and i['standard'] not in ('unbekannt', '')}))})." if unrated else "")
+                     + ("Daher keine Bewertung." if missing else "").rstrip() + side_note)
+        else:
+            rated += [(i, x) for i in side if (x := _rate(i["species"], i["standard"]))]
+            worst_i, (pts, fields) = max(rated, key=lambda t: t[1][0])
+            floor = fields.pop("_floor", False)
+            parts = sorted({f"{_SP_DE[i['species']]} ({_STD_DE.get(i['standard'], i['standard'])})" for i, _ in rated})
+            what = ", ".join(parts)
+            e.update(ratingKind="floor" if floor else "derived", **fields,
+                     origin="CH" if worst_i["standard"].startswith("CH") else ("EU" if worst_i["standard"].startswith("EU") else None),
+                     noteDe=f"Laut Produktangaben: {what}. " + (f"Gezeigt ist die schlechteste dieser Zutaten ({_SP_DE[worst_i['species']]})." if len(parts) > 1 else "Übernommen von dieser Zutat.")
+                            + (f" {BIO_RAUS}" if floor else "") + side_note)
+    name = r["brandLabel"].split(" (")[0]
+    ex = ", ".join(x.split(" (")[0] for x in (r.get("examples") or [])[:3])
+    e["_label"] = [name, ex or None]
+    return e
+
+
+_SW_PATH = _R / "store-sandwich.json"
+
+
+def _mix_entries(path, category):
+    out = [_mix_entry(r, category) for r in _json.loads(path.read_text())]
+    # two lines with the same short name in one store keep their bracket (e.g. «deutsche Herstellung»)
+    seen = {}
+    for e in out:
+        seen.setdefault((e["store"], e["_label"][0]), []).append(e)
+    for group in seen.values():
+        if len(group) > 1:
+            for e in group:
+                e["_label"][0] = e["brandLabel"]
+    return out
+
+
+if _SW_PATH.exists():
+    ADD += _mix_entries(_SW_PATH, "sandwich")
+
+
+# ---------------------------------------------------------------------------
+# Fish brands, canned and chilled (research/store-fish-brands.json, 2026-11-30, checked by a
+# second agent). Wild fish get no welfare score; the entry shows species, catch area, method,
+# certificate and the brand's sourcing policy as a sourced note.
+# Three generic old entries are replaced by the more exact new ones; two Lidl entries only
+# confirm li69e5ee95 and an expired Aldi promotion is left out.
+# ---------------------------------------------------------------------------
+_FB_PATH = _R / "store-fish-brands.json"
+_FB_SKIP = ("Nixe MSC Thunfisch und Heringsfilets", "Cucina Nobile Antipasti di Mare (Aktion)",
+            "Rio Mare Insalatissime MSC (Denner)")  # Denner: one-week promotion, expired
+_WILD_BASE = "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl."
+
+
+def _known(v):
+    return v and not str(v).lower().startswith(("nicht angegeben", "unbekannt"))
+
+
+def _fish_brand_entry(r):
+    facts = [f"{k}: {r[f]}." for k, f in (("Art", "species"), ("Fanggebiet", "catchArea"), ("Fangmethode", "fishingMethod"))
+             if _known(r.get(f))]
+    certs = [c for c in r.get("certifications") or [] if c]
+    facts.append(f"Zertifikat: {', '.join(certs)}." if certs else "Kein Zertifikat belegt.")
+    pol = r.get("brandPolicy") or {}
+    urls = list(r["evidence"]) + list(pol.get("urls") or []) + list((r.get("retailerRule") or {}).get("urls") or [])
+    head = (_WILD_BASE + " " + WILD) if r["wildOrFarmed"] == "wild" else \
+        "Ob Zucht oder Wildfang, ist nicht angegeben, daher keine Bewertung."
+    e = {"store": r["store"], "category": "fish_seafood", "fishType": "wild" if r["wildOrFarmed"] == "wild" else None,
+         "brandLabel": r["brandLabel"],
+         # one short area only; per-product areas stay in the note
+         "origin": r["catchArea"] if _known(r.get("catchArea")) and ":" not in r["catchArea"] and len(r["catchArea"]) < 40 else None,
+         "kompassLabel": None, "derivedFrom": None, "ratingKind": "none", "confidence": r["confidence"],
+         "evidence": list(dict.fromkeys(urls)),
+         "noteDe": " ".join([head] + facts + ([f"Marke: {pol['text']}"] if pol.get("text") else []))}
+    ex = ", ".join(x.split(" (")[0] for x in (r.get("examples") or [])[:3])
+    e["_label"] = [r["brandLabel"].split(" (")[0], ex or None]
+    return e
+
+
+if _FB_PATH.exists():
+    ADD += [_fish_brand_entry(r) for r in _json.loads(_FB_PATH.read_text()) if r["brandLabel"] not in _FB_SKIP]
+    REMOVE |= {"mi6fe98061", "de56dc28a8", "alc8ed2afe"}
+
+# Fertiggerichte (research/store-ready-meals.json, 2026-11-30, checked by a second agent): same rule as sandwiches.
+_RM_PATH = _R / "store-ready-meals.json"
+if _RM_PATH.exists():
+    ADD += _mix_entries(_RM_PATH, "ready_meal")
+    REMOVE |= {"de94fc20de"}  # Hero Eier-Ravioli (Denner) was under Teigwaren; now a ready meal rated by its meat

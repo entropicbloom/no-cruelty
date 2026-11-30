@@ -188,12 +188,13 @@ function kindLine(it: ShopItem): string | null {
   }
 }
 
-const SPECIES_ANIMAL: Record<string, AnimalKey> = { Rind: "cow", Kalb: "calf", Schwein: "pig", Poulet: "hen", Truthahn: "turkey", Lamm: "sheep" };
+const SPECIES_ANIMAL: Record<string, AnimalKey> = { Rind: "cow", Kalb: "calf", Schwein: "pig", Poulet: "hen", Truthahn: "turkey", Lamm: "sheep", Eier: "hen", Milch: "cow" };
+const MIXED = new Set(["charcuterie", "sandwich", "ready_meal"]);
 
 /** For derived ratings the rail shows the animal the rating comes from (e.g. a beef Landjäger shows a cow). */
 function railAnimal(it: ShopItem, cat: Category): AnimalKey {
   const species = it.ratedAs?.split(", ").find((part) => part in SPECIES_ANIMAL);
-  return (cat.id === "charcuterie" && species && SPECIES_ANIMAL[species]) || cat.animal;
+  return (MIXED.has(cat.id) && species && SPECIES_ANIMAL[species]) || cat.animal;
 }
 
 /** Short verdict under the label name: the Label-Kompass grade, else what kind of value it is. */

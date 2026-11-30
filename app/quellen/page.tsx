@@ -53,7 +53,8 @@ export default function Quellen() {
             <dd className="text-muted">
               Für Käse, Butter, Rahm und Joghurt übernehmen wir die Milch-Bewertung desselben Labels, nur bei Kuhmilch. Für
               Wurst die Fleisch-Bewertung der enthaltenen Tierart, bei Mischungen die schlechteste. Für Teigwaren und Mayonnaise die
-              Bewertung der Eier, wenn der Hersteller sie angibt. Bei Truthahn und Lamm die Bewertung des Standards, den das
+              Bewertung der Eier, wenn der Hersteller sie angibt. Für Sandwiches und Fertiggerichte die Bewertung der
+              Hauptzutat (Fleisch, sonst Käse oder Ei), bei mehreren die schlechteste, wenn ihre Herkunft angegeben ist. Bei Truthahn und Lamm die Bewertung des Standards, den das
               Fleisch erfüllt, zum Beispiel das Schweizer Gesetz.
             </dd>
           </div>
