@@ -1,10 +1,10 @@
 # Frischkäse: Milch nach Shop (abgerufen 2026-11-29)
 
-Daten: `store-cream-cheese.json`, 60 Einträge (Migros 20, Coop 21, Aldi 5, Lidl 7, Denner 7).
+Daten: `store-cream-cheese.json`, 65 Einträge (Migros 23, Coop 23, Aldi 5, Lidl 7, Denner 7). Nach der zweiten Prüfung am 2026-11-30 wurden fünf Linien aufgeteilt, weil ihre Packungen unterschiedliche Labels tragen (siehe unten).
 
 Erfasst sind Doppelrahm-Frischkäse, Frischkäse nature und mit Kräutern, Cottage Cheese/Hüttenkäse, Mascarpone und Ricotta. Quark und Mozzarella sind nicht erfasst. Kiri ist dabei, weil Migros und Coop es in der Frischkäse-Kategorie führen, obwohl es eher eine Schmelzkäse-Zubereitung ist. Drei Einträge mit Ziegen- oder Schafmilch stehen auf «andere Milch». Vegane Frischkäse-Alternativen sind nicht erfasst.
 
-Verteilung `milkStandard`: EU ohne Label 28, CH ohne Label 11, Suisse Garantie 8, unbekannt 7, andere Milch 3, Knospe 2, EU-Bio 1. IP-Suisse, KAGfreiland, Demeter und swissmilk green kommen in keinem Eintrag als belegtes Label vor.
+Verteilung `milkStandard`: EU ohne Label 28, CH ohne Label 13, Suisse Garantie 8, unbekannt 8, andere Milch 3, Knospe 2, CH-Bio ohne Knospe 1, IP-Suisse 1, EU-Bio 1. «CH-Bio ohne Knospe» wird wie die anderen Schweizer Bio-Milchprodukte ohne Knospe als Mindestwert RAUS bewertet (`_cc_entry` in `scripts/corrections.py`). KAGfreiland, Demeter und swissmilk green kommen in keinem Eintrag als belegtes Label vor.
 
 ## Methode
 
@@ -83,10 +83,23 @@ Filona gibt es. Züger Frischkäse AG (Oberbüren SG) hat die Marke im Herbst 20
 ## Nicht bestätigt
 
 1. **Milchherkunft der Markenartikel für die Schweiz.** Philadelphia, Cantadou, Boursin, St Môret und Kiri stützen sich auf Herstellerangaben für andere Länder oder auf alte M-Infoline-Antworten (Cantadou: etwa 7 Jahre alt). Die Schweizer Packungen wurden nicht selbst gesehen.
-2. **Prix Garantie Frischkäse Nature:** coop.ch (Deutschland) und Open Food Facts (Schweiz, Suisse Garantie) widersprechen sich. Packung prüfen.
+2. **Prix Garantie Frischkäse Nature:** Open Food Facts (Schweiz, Suisse Garantie) zeigt die ältere Packung bis 2025, coop.ch die aktuelle mit Milch aus Deutschland.
 3. **M-Budget Frischkäse Kräuter & Knoblauch:** Schweizer Milch ist aus «Rohstoffkosten in der Schweiz» geschlossen.
 4. **Hirz, aha!:** nur Herstellung in der Schweiz belegt. Mit Schweizer Milch wäre es «CH ohne Label».
 5. **Eigenmarken von Lidl und Aldi:** Milbona Frischkäse, Goldessa, Frischkäse Spezialitäten, Mascarpone und Milsani Frischkäsering ohne jede Herkunftsangabe. Aldi Suisse zeigt online nur einen Teil des Sortiments; ein Doppelrahm-Frischkäse der Eigenmarke war nicht auffindbar.
-6. **Labels:** Kein Eintrag mit belegtem IP-Suisse-, KAGfreiland-, Demeter- oder swissmilk-green-Label. Emmi nennt swissmilk green nur allgemein für den Grossteil seiner Schweizer Milch, nicht pro Produkt. Bio-Produkte von Aldi und Lidl sind Schweizer Bio ohne belegte Knospe.
+6. **Labels:** IP-SUISSE ist nur für den Aus-der-Region-Mascarpone belegt (Migipedia). Kein Eintrag mit belegtem KAGfreiland-, Demeter- oder swissmilk-green-Label. Emmi nennt swissmilk green nur allgemein für den Grossteil seiner Schweizer Milch, nicht pro Produkt. Bio-Produkte von Aldi und Lidl sind Schweizer Bio ohne belegte Knospe.
 7. **Aktuelle Verfügbarkeit:** Snippets und Open-Food-Facts-Einträge können alte Packungen zeigen. Unsicher sind besonders Aus der Region Bergkräuter-Frischkäse, Hirz bei Migros, Alnatura Frischkäse bei Migros, Toni's bei Coop, Cantadou und Tartare bei Denner (nur Aktionen) und die Aldi-Bio-Produkte.
 8. **Nicht gefunden:** Leerdammer, Le Petit und Exquisa als Frischkäse in den fünf Shops (Exquisa bei Denner nur als Skyr erfasst). Eine Filona-Listung bei Migros, Aldi, Lidl oder Denner wurde nicht gefunden.
+
+## Zweite Prüfung (2026-11-30)
+
+Ein zweiter Agent hat die bewerteten Einträge gegen die Quellen geprüft. Korrigiert:
+
+- Migros Bio: Frischkäse nature 120 g trägt keine Knospe (Open Food Facts 7613269741398), eigener Eintrag «CH-Bio ohne Knospe». Cottage, Streichfrischkäse und Mascarpone bleiben Knospe.
+- Aus der Region: Mascarpone ist IP-SUISSE (Migipedia), eigener Eintrag.
+- Qualité & Prix Cottage: nur High Protein mit Suisse Garantie belegt; nature ohne Logo, «CH ohne Label».
+- Prix Garantie: Ricotta ohne belegtes Logo, eigener Eintrag «CH ohne Label»; Hüttenkäse bleibt Suisse Garantie.
+- M-Classic: Mascarpone und Ricotta ohne Milchherkunft, eigener Eintrag «unbekannt».
+- Filona: Suisse-Garantie-Logo nur auf der Packung von 2020 belegt, Konfidenz tief.
+- Lidl Qualité Suisse Cottage: XXL 500 g ohne Logo, nicht mehr enthalten. Oh!/YOU auf Oh! beschränkt (YOU ohne Herkunftsangabe).
+- Prix Garantie Frischkäse Nature: Open Food Facts zeigt die ältere Schweizer Version (bis 2025), coop.ch die aktuelle mit Milch aus Deutschland.

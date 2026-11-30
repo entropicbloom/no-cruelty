@@ -1,24 +1,36 @@
 [
   {
     "store": "migros",
-    "brandLabel": "Migros Bio Frischkäse / Cottage Cheese / Mascarpone",
+    "brandLabel": "Migros Bio Cottage Cheese / Streichfrischkäse / Mascarpone",
     "examples": [
-      "Migros Bio Frischkäse nature 120 g",
       "Migros Bio Streichfrischkäse (laktosefrei, Züger) 150 g",
       "Migros Bio Cottage Cheese nature / Kräuter 200 g und 450 g",
       "Migros Bio Mascarpone 250 g"
     ],
     "milkStandard": "Knospe",
-    "milkOrigin": "Schweiz («De production biologique suisse»; Cottage: «Alle landwirtschaftlichen Zutaten stammen aus der Schweiz»)",
+    "milkOrigin": "Schweiz (Cottage: «Alle landwirtschaftlichen Zutaten stammen aus der Schweiz»)",
     "evidence": [
-      "https://world.openfoodfacts.org/product/7613269741398",
       "https://world.openfoodfacts.org/product/7623186312847",
       "https://world.openfoodfacts.org/product/7613404166321",
       "https://world.openfoodfacts.org/product/7623186745966",
       "https://world.openfoodfacts.org/product/7613404831175"
     ],
     "confidence": "medium",
-    "note": "Open Food Facts (Stand 2026): Cottage Cheese 200 g mit Labels Bio Suisse und CH-BIO-006, «Alle landwirtschaftlichen Zutaten stammen aus der Schweiz»; Streichfrischkäse und Mascarpone mit Label Bio Suisse; Frischkäse nature 120 g «De production biologique suisse», dort ist nur CH-BIO-006 und Migros Bio erfasst, kein Knospe-Logo. Knospe ist damit für Cottage, Streichfrischkäse und Mascarpone belegt, für den Frischkäse nature nur Schweizer Bio. migros.ch war nicht abrufbar (403)."
+    "note": "Open Food Facts: Cottage Cheese 200 g mit Labels Bio Suisse und CH-BIO-006, «Alle landwirtschaftlichen Zutaten stammen aus der Schweiz»; Streichfrischkäse 7623186312847 und Mascarpone 7613404831175 mit Label Bio Suisse. Der Frischkäse nature 120 g ohne Knospe ist ein eigener Eintrag. migros.ch war nicht abrufbar (403). Nachgeprüft am 2026-11-30."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Bio Frischkäse nature",
+    "examples": [
+      "Migros Bio Frischkäse nature 120 g"
+    ],
+    "milkStandard": "CH-Bio ohne Knospe",
+    "milkOrigin": "Schweiz («De production biologique suisse», CH-BIO-006)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613269741398"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts: Labels «CH-BIO-006, Migros Bio», keine Knospe; Packungsfoto mit Migros-Bio-Logo ohne Knospe. Nachgeprüft am 2026-11-30."
   },
   {
     "store": "migros",
@@ -38,24 +50,36 @@
   },
   {
     "store": "migros",
-    "brandLabel": "M-Classic Cottage Cheese / Mascarpone / Ricotta",
+    "brandLabel": "M-Classic Cottage Cheese",
     "examples": [
       "M-Classic Cottage Cheese nature 200 g",
-      "M-Classic Cottage Cheese Schnittlauch, Piment d'Espelette, Meerrettich, Ratatouille",
-      "M-Classic Mascarpone 100 g / 250 g",
-      "M-Classic Ricotta nature"
+      "M-Classic Cottage Cheese Schnittlauch, Piment d'Espelette, Meerrettich, Ratatouille"
     ],
     "milkStandard": "CH ohne Label",
-    "milkOrigin": "Cottage: «Magermilch (CH)»; Mascarpone: «Elaboré en Suisse», Rahmherkunft nicht genannt; Ricotta: nicht angegeben",
+    "milkOrigin": "Schweiz («Magermilch (CH)»)",
     "evidence": [
       "https://www.migros.ch/de/product/200604800000",
       "https://migipedia.migros.ch/en/m-classic-cottage-cheese-nature-200604800000",
-      "https://world.openfoodfacts.org/product/7613404412978",
+      "https://world.openfoodfacts.org/product/7613404412978"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet migros.ch nennt «Magermilch (CH)» und das Label «Migros Swissness», Open Food Facts «Lait écrémé (CH)», hergestellt in der Schweiz (CH-2434). Kein Tierwohl-Label genannt. Mascarpone und Ricotta sind ein eigener Eintrag. Nachgeprüft am 2026-11-30."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Mascarpone / Ricotta",
+    "examples": [
+      "M-Classic Mascarpone 100 g / 250 g",
+      "M-Classic Ricotta"
+    ],
+    "milkStandard": "unbekannt",
+    "milkOrigin": "nicht angegeben (hergestellt in der Schweiz, CH-2434)",
+    "evidence": [
       "https://m-classic.migros.ch/de/produkte/m-classic-mascarpone.html",
       "https://world.openfoodfacts.org/product/76166741"
     ],
-    "confidence": "medium",
-    "note": "Cottage Cheese: Suchsnippet migros.ch nennt «Magermilch (CH)» und das Label «Migros Swissness», Open Food Facts «Lait écrémé (CH)», hergestellt in der Schweiz (CH-2434). Kein Tierwohl-Label genannt. Mascarpone: m-classic.migros.ch-Snippet «Elaboré en Suisse», Herkunft des Doppelrahms nicht genannt; nur der Herstellungsort ist belegt. Für Ricotta wurde keine Angabe gefunden. Die Einstufung CH ohne Label stützt sich auf den Cottage Cheese."
+    "confidence": "low",
+    "note": "Mascarpone: Open Food Facts nennt nur «Doppelrahm» ohne Herkunft, dazu die Schweizer Betriebsnummer CH-2434; m-classic.migros.ch-Snippet «Elaboré en Suisse». Für die Ricotta wurde keine Angabe gefunden. Nachgeprüft am 2026-11-30."
   },
   {
     "store": "migros",
@@ -110,11 +134,10 @@
   },
   {
     "store": "migros",
-    "brandLabel": "Aus der Region / De la région Frischkäse, Cottage, Mascarpone",
+    "brandLabel": "Aus der Region / De la région Frischkäse, Cottage",
     "examples": [
       "Aus der Region Doppelrahmfrischkäse mit Bergkräutern 125 g",
       "Aus der Region Cottage Cheese nature",
-      "Aus der Region Mascarpone",
       "De la région Fromage frais au lait de vache"
     ],
     "milkStandard": "CH ohne Label",
@@ -122,11 +145,24 @@
     "evidence": [
       "https://migipedia.migros.ch/en/aus-der-region-cream-cheese-with-herbs",
       "https://migipedia.migros.ch/en/aus-der-region-cottage-cheese-au-naturel",
-      "https://migipedia.migros.ch/en/aus-der-region-mascarpone",
       "https://world.openfoodfacts.org/product/7613269885221"
     ],
     "confidence": "medium",
-    "note": "Migipedia-Snippet zum Bergkräuter-Frischkäse: «Schweizer Frischkäse, aus Bergmilch und Bergrahm». «Aus der Region» ist ein Migros-Regionalprogramm, kein Tierwohl-Label. Für Cottage, Mascarpone und den Westschweizer Fromage frais gibt es nur die Produktseiten ohne Milchangabe; regionale Schweizer Herkunft ist Bedingung des Programms, wurde aber pro Produkt nicht nachgelesen. Sortiment regional unterschiedlich, ein Kommentar meldet den Bergkräuter-Frischkäse als nicht mehr erhältlich."
+    "note": "Migipedia-Snippet zum Bergkräuter-Frischkäse: «Schweizer Frischkäse, aus Bergmilch und Bergrahm». «Aus der Region» ist ein Migros-Regionalprogramm, kein Tierwohl-Label. Für Cottage und den Westschweizer Fromage frais gibt es nur die Produktseiten ohne Milchangabe; regionale Schweizer Herkunft ist Bedingung des Programms, wurde aber pro Produkt nicht nachgelesen. Der Mascarpone (IP-SUISSE) ist ein eigener Eintrag. Ein Kommentar meldet den Bergkräuter-Frischkäse als nicht mehr erhältlich."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Aus der Region Mascarpone IP-SUISSE",
+    "examples": [
+      "Aus der Region Mascarpone IP-SUISSE 250 g"
+    ],
+    "milkStandard": "IP-Suisse",
+    "milkOrigin": "Schweiz (IP-SUISSE)",
+    "evidence": [
+      "https://migipedia.migros.ch/en/mascarpone-ip-suisse-200625700100"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia nennt die Labels «Aus der Region, Swissness and IP-SUISSE». Bewertet wie die anderen IP-SUISSE-Milchprodukte nach IP-Suisse Wiesenmilch; dass die Milch-Bewertung für verarbeitete Produkte gilt, ist plausibel, aber von IP-SUISSE nicht eigens belegt. Nachgeprüft am 2026-11-30."
   },
   {
     "store": "migros",
@@ -149,20 +185,18 @@
   },
   {
     "store": "migros",
-    "brandLabel": "Oh! / YOU Cottage Cheese",
+    "brandLabel": "Oh! Cottage Cheese",
     "examples": [
-      "Oh! High Protein Cottage Cheese nature, Pfirsich, Ananas",
-      "YOU Cottage Cheese (Blueberries, Ginger Basil)"
+      "Oh! High Protein Cottage Cheese nature, Pfirsich, Ananas"
     ],
     "milkStandard": "CH ohne Label",
-    "milkOrigin": "Oh!: «lait écrémé (CH)»; YOU: nicht angegeben",
+    "milkOrigin": "Schweiz («lait écrémé (CH)»)",
     "evidence": [
       "https://world.openfoodfacts.org/product/7613404292280",
-      "https://world.openfoodfacts.org/product/7613404621721",
-      "https://world.openfoodfacts.org/product/7613404068090"
+      "https://world.openfoodfacts.org/product/7613404621721"
     ],
     "confidence": "medium",
-    "note": "Oh! Cottage Cheese laut Open Food Facts mit Schweizer Magermilch, hergestellt in der Schweiz. Für die YOU-Varianten ist die Milchherkunft nicht erfasst. Kein Label."
+    "note": "Oh! Cottage Cheese laut Open Food Facts mit Schweizer Magermilch, hergestellt in der Schweiz. Kein Label. Nachgeprüft am 2026-11-30."
   },
   {
     "store": "migros",
@@ -374,21 +408,33 @@
   },
   {
     "store": "coop",
-    "brandLabel": "Qualité & Prix Cottage Cheese",
+    "brandLabel": "Qualité & Prix High Protein Cottage Cheese",
     "examples": [
-      "Qualité & Prix Cottage Cheese nature 200 g",
-      "Qualité & Prix High Protein Cottage Cheese 200 g",
-      "Coop Hüttenkäse Nature 200 g"
+      "Qualité & Prix High Protein Cottage Cheese 200 g"
     ],
     "milkStandard": "Suisse Garantie",
-    "milkOrigin": "Schweiz («lait écrémé (pasteurisé [Suisse]), crème (pasteurisé [Suisse])»)",
+    "milkOrigin": "Schweiz (Suisse-Garantie-Logo)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7624841313070"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts 7624841313070: Label Suisse Garantie, CH-5767. Nachgeprüft am 2026-11-30."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Qualité & Prix Cottage Cheese nature",
+    "examples": [
+      "Qualité & Prix Cottage Cheese nature 200 g",
+      "Coop Hüttenkäse Nature 200 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz («Magermilch (pasteurisiert [Schweiz]), Rahm (pasteurisiert [Schweiz])»)",
     "evidence": [
       "https://world.openfoodfacts.org/product/7613356329775",
-      "https://world.openfoodfacts.org/product/7624841313070",
       "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cottage-cheese/plain-cottage-cheese/p/3519078"
     ],
     "confidence": "medium",
-    "note": "Open Food Facts: Cottage Cheese nature mit Schweizer Magermilch und Rahm, hergestellt in der Schweiz; High Protein mit Label Suisse Garantie (CH-5767). Für die Nature-Variante ist das Suisse-Garantie-Logo nicht erfasst, nur Schweizer Milch. Coop-Snippet zum Hüttenkäse 200 g: Magermilch, Rahm, Verdickungsmittel, Salz, ohne Linienname."
+    "note": "Open Food Facts 7613356329775: Schweizer Magermilch und Rahm, kein Suisse-Garantie-Logo auf dem Packungsfoto (2017). Die coop.ch-Seite des Coop Hüttenkäse nature nennt Magermilch und Rahm ohne Herkunft. Nachgeprüft am 2026-11-30."
   },
   {
     "store": "coop",
@@ -467,21 +513,33 @@
   },
   {
     "store": "coop",
-    "brandLabel": "Prix Garantie Hüttenkäse / Ricotta",
+    "brandLabel": "Prix Garantie Hüttenkäse",
     "examples": [
-      "Prix Garantie Hüttenkäse Nature 250 g / 750 g",
-      "Prix Garantie Ricotta 250 g"
+      "Prix Garantie Hüttenkäse Nature 250 g / 750 g"
     ],
     "milkStandard": "Suisse Garantie",
-    "milkOrigin": "Schweiz (Hüttenkäse: Magermilch und Rahm Schweiz; Ricotta: Molke und Milch Schweiz)",
+    "milkOrigin": "Schweiz (Magermilch und Rahm Schweiz)",
     "evidence": [
       "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/cottage-cheese/prix-garantie-plain-cottage-cheese/p/6407679",
-      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/mozzarella-ricotta/prix-garantie-ricotta/p/7501406",
       "https://world.openfoodfacts.org/product/7627534915698",
       "https://world.openfoodfacts.org/product/7613413935352"
     ],
     "confidence": "medium",
-    "note": "coop.ch-Snippets: Hüttenkäse «skimmed milk (Switzerland), cream (Switzerland)», Ricotta «whey (Switzerland), milk (Switzerland)», jeweils Produktionsland Schweiz. Suisse-Garantie-Label nur für den Hüttenkäse über Open Food Facts belegt; für die Ricotta wäre es sonst CH ohne Label."
+    "note": "coop.ch-Snippet: «skimmed milk (Switzerland), cream (Switzerland)», Produktionsland Schweiz. Open Food Facts zeigt für beide Packungen das Label Suisse Garantie. Nachgeprüft am 2026-11-30."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Ricotta",
+    "examples": [
+      "Prix Garantie Ricotta 250 g"
+    ],
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (Molke und Milch aus der Schweiz)",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/mozzarella-ricotta/prix-garantie-ricotta/p/7501406"
+    ],
+    "confidence": "low",
+    "note": "coop.ch-Snippet: «whey (Switzerland), milk (Switzerland)», Produktionsland Schweiz. Ein Suisse-Garantie-Logo ist nicht belegt. Nachgeprüft am 2026-11-30."
   },
   {
     "store": "coop",
@@ -530,8 +588,8 @@
       "https://world.openfoodfacts.org/product/7624841752893",
       "https://organisator.ch/en/?p=19328"
     ],
-    "confidence": "medium",
-    "note": "Filona existiert. Züger Frischkäse AG (Oberbüren) hat Filona 2020 mit Coop unter Qualité & Prix lanciert und führt die Marke seit April 2023 als eigene Marke weiter, Rezeptur unverändert (organisator.ch, 20.03.2023), erhältlich bei Coop, Spar, Volg. coop.ch-Snippet: Filona Nature 330 g, Doppelrahm-Frischkäsezubereitung aus Milch, Rahm, Milchprotein, Salz, Johannisbrotkernmehl, hergestellt in der Schweiz. Open Food Facts (Qualité & Prix Filona Kräuter 200 g): Label Suisse Garantie, CH-5767. Milchland wörtlich nirgends genannt, Suisse Garantie setzt Schweizer Milch voraus. Ob die aktuelle Züger-Packung das Logo noch trägt, ist nicht geprüft. Hinweis: In Deutschland heisst eine vegane Züger-Linie ebenfalls Filona, das ist ein anderes Produkt."
+    "confidence": "low",
+    "note": "Filona existiert. Züger Frischkäse AG (Oberbüren) hat Filona 2020 mit Coop unter Qualité & Prix lanciert und führt die Marke seit April 2023 als eigene Marke weiter, Rezeptur unverändert (organisator.ch, 20.03.2023), erhältlich bei Coop, Spar, Volg. coop.ch-Snippet: Filona Nature 330 g, Doppelrahm-Frischkäsezubereitung aus Milch, Rahm, Milchprotein, Salz, Johannisbrotkernmehl, hergestellt in der Schweiz. Open Food Facts (Qualité & Prix Filona Kräuter 200 g): Label Suisse Garantie, CH-5767. Milchland wörtlich nirgends genannt, Suisse Garantie setzt Schweizer Milch voraus. Hinweis: In Deutschland heisst eine vegane Züger-Linie ebenfalls Filona, das ist ein anderes Produkt. Das Suisse-Garantie-Logo ist nur auf der Packung von 2020 (Qualité & Prix Filona) belegt; die heutige Züger-Packung ist nicht geprüft. Nachgeprüft am 2026-11-30."
   },
   {
     "store": "coop",
@@ -826,20 +884,18 @@
     "brandLabel": "Qualité Suisse Cottage Cheese",
     "examples": [
       "Qualité Suisse Cottage Cheese Nature 250 g",
-      "Qualité Suisse High Protein Cottage Cheese 250 g",
-      "Cottage Cheese XXL nature 500 g"
+      "Qualité Suisse High Protein Cottage Cheese 250 g"
     ],
     "milkStandard": "Suisse Garantie",
     "milkOrigin": "Schweiz (Suisse-Garantie-Logo, CH-5767 Oberbüren)",
     "evidence": [
       "https://sortiment.lidl.ch/de/catalog/product/view/id/15999/s/cottage-cheese-5100168/",
       "https://sortiment.lidl.ch/de/catalog/product/view/id/16000/s/high-protein-cottage-cheese-5107538/",
-      "https://sortiment.lidl.ch/de/catalog/product/view/id/18380/s/cottage-cheese-xxl-5112814/",
       "https://world.openfoodfacts.org/product/4056489078050",
       "https://world.openfoodfacts.org/product/20631338"
     ],
     "confidence": "high",
-    "note": "Packungsfoto auf sortiment.lidl.ch (Cottage Cheese Nature 250 g) selbst angesehen: Marke Qualité Suisse, Suisse-Garantie-Logo, Betriebsnummer CH 5767. Open Food Facts: High Protein mit Herkunft Schweiz und Suisse Garantie. Die XXL-Variante trägt im Bildnamen ebenfalls «QS»."
+    "note": "Packungsfoto auf sortiment.lidl.ch (Cottage Cheese Nature 250 g) selbst angesehen: Marke Qualité Suisse, Suisse-Garantie-Logo, Betriebsnummer CH 5767. Open Food Facts: High Protein mit Herkunft Schweiz und Suisse Garantie. Die XXL-Packung 500 g zeigt auf sortiment.lidl.ch kein Suisse-Garantie-Logo und ist hier nicht enthalten. Nachgeprüft am 2026-11-30."
   },
   {
     "store": "lidl",
