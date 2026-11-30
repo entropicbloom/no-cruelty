@@ -5,7 +5,7 @@ import { useMemo, useState } from "react";
 import { CategoryGlyph } from "../../components/Animals";
 import { CATEGORIES, GRADE_TEXT, GRADE_NAMES, type StoreId, getCategory, itemsFor, norm, rank } from "../../lib/shop";
 
-const GROUPS = ["Fleisch", "Milch und Eier", "Fisch"] as const;
+const GROUPS = ["Fleisch", "Milch und Eier", "Fisch", "Fertigprodukte"] as const;
 
 export default function CategoryPicker({ store }: { store: StoreId }) {
   const [q, setQ] = useState("");

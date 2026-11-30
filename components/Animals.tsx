@@ -294,6 +294,27 @@ export const CreamCheeseBig = (p: P) => (
   </Svg>
 );
 
+export const SandwichBig = (p: P) => (
+  <Svg {...p}>
+    <path d="M6 30 24 12l18 18Z" fill="#ecd29a" />
+    <path d="M9 27h30" stroke="#7fa36f" strokeWidth={3} strokeLinecap="round" />
+    <path d="M10 24.5h28" stroke="#e3a59a" strokeWidth={3} strokeLinecap="round" />
+    <path d="M6 30 24 12l18 18Z" {...S} />
+    <path d="M6 34h36" {...S} />
+  </Svg>
+);
+
+export const MealBig = (p: P) => (
+  <Svg {...p}>
+    <path d="M6 17h36v13a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4Z" fill="#dfe6ec" />
+    <path d="M10 20h12v10H10Z" fill="#ecc762" />
+    <path d="M25 20h13v10H25Z" fill="#d98b6a" />
+    <path d="M6 17h36v13a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4Z" {...S} />
+    <path d="M23.5 17v17" {...S} />
+    <path d="M4 13h40" {...S} />
+  </Svg>
+);
+
 // ---------- small UI symbols in the same style ----------
 
 export const CameraIcon = ({ size = 28 }: { size?: number }) => (
@@ -313,8 +334,8 @@ export const BookIcon = ({ size = 28 }: { size?: number }) => (
 // ---------- lookup by key ----------
 
 const ANIMALS = { cow: Cow, calf: Calf, pig: Pig, hen: Hen, turkey: Turkey, sheep: Sheep, rabbit: Rabbit, fish: Fish };
-const PRODUCTS = { milk: MilkCarton, cheese: CheeseWedge, butter: ButterBlock, yogurt: YogurtCup, egg: EggShape, sausage: Sausage, noodle: Noodle, mayo: EggShape, creamcheese: YogurtCup };
-const PRODUCTS_BIG = { milk: MilkBig, cheese: CheeseBig, butter: ButterBig, yogurt: YogurtBig, egg: EggsBig, sausage: SausageBig, noodle: NoodleBig, mayo: MayoBig, creamcheese: CreamCheeseBig };
+const PRODUCTS = { milk: MilkCarton, cheese: CheeseWedge, butter: ButterBlock, yogurt: YogurtCup, egg: EggShape, sausage: Sausage, noodle: Noodle, mayo: EggShape, creamcheese: YogurtCup, sandwich: SandwichBig, meal: MealBig };
+const PRODUCTS_BIG = { milk: MilkBig, cheese: CheeseBig, butter: ButterBig, yogurt: YogurtBig, egg: EggsBig, sausage: SausageBig, noodle: NoodleBig, mayo: MayoBig, creamcheese: CreamCheeseBig, sandwich: SandwichBig, meal: MealBig };
 
 export function AnimalGlyph({ animal, size = 48, className, style }: { animal: keyof typeof ANIMALS; size?: number; className?: string; style?: React.CSSProperties }) {
   const C = ANIMALS[animal];

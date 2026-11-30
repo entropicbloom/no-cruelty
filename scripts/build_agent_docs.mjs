@@ -22,7 +22,7 @@ const KIND = {
   mapped:
     "Bewertet als: Eigenmarke, die die Quelle nicht einzeln bewertet. Gezeigt ist die Bewertung des zertifizierten Labels, das die Marke trägt (Zuordnung durch dieses Projekt, nicht durch den STS).",
   derived:
-    "Abgeleitet: Bewertung des Rohstoffs übernommen (Milch für Milchprodukte, Fleisch der enthaltenen Tierart für Wurst, bei Mischungen die schlechteste Tierart, Eier für Teigwaren und Mayonnaise). Dieselbe Art haben auch Zuchtfisch und Meeresfrüchte, bewertet über ihr Zertifikat (ALI-Benchmark), und Truthahn und Lamm, bewertet über den Standard, den sie erfüllen (STS-Punkte aus der Coop-Tierwohlmatrix 2023).",
+    "Abgeleitet: Bewertung des Rohstoffs übernommen (Milch für Milchprodukte, Fleisch der enthaltenen Tierart für Wurst, bei Mischungen die schlechteste Tierart, Eier für Teigwaren und Mayonnaise, bei Sandwiches und Fertiggerichten die schlechteste Hauptzutat mit angegebener Herkunft). Dieselbe Art haben auch Zuchtfisch und Meeresfrüchte, bewertet über ihr Zertifikat (ALI-Benchmark), und Truthahn und Lamm, bewertet über den Standard, den sie erfüllen (STS-Punkte aus der Coop-Tierwohlmatrix 2023).",
   floor:
     "Mindestwert: das eigentliche Label ist nicht bewertet. Gezeigt ist der Wert, den die Herkunft mindestens garantiert (Schweizer oder EU-Gesetz, bei Schweizer Bio ohne Knospe RAUS, oder ein Mindeststandard, den der Händler selbst angibt, z. B. Lidl für frisches Geflügel; bei Zuchtfisch der ALI-Wert eines Zertifikats, das das Label vorschreibt). Das tatsächliche Tierwohl kann besser sein, die Punkte sind eine Obergrenze.",
   none: "Ohne Bewertung: für dieses Produkt gibt es keine Tierwohl-Bewertung der Labels.",

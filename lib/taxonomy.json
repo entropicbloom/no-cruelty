@@ -254,9 +254,8 @@
         "spätzli",
         "hörnli",
         "eiernudeln",
-        "ravioli",
-        "lasagne",
-        "fideli"
+        "fideli",
+        "lasagneblätter"
       ]
     },
     {
@@ -290,6 +289,63 @@
         "muscheln",
         "dorsch",
         "pangasius"
+      ]
+    },
+    {
+      "id": "sandwich",
+      "name": "Sandwiches und Wraps",
+      "group": "Fertigprodukte",
+      "animal": "pig",
+      "product": "sandwich",
+      "keywords": [
+        "sandwich",
+        "wrap",
+        "baguette",
+        "panini",
+        "tramezzino",
+        "tramezzini",
+        "burger",
+        "weggli",
+        "bürli",
+        "bagel",
+        "dürüm",
+        "burrito",
+        "schinkensandwich",
+        "schinken-käse",
+        "fleischkäse"
+      ]
+    },
+    {
+      "id": "ready_meal",
+      "name": "Fertiggerichte",
+      "group": "Fertigprodukte",
+      "animal": "cow",
+      "product": "meal",
+      "keywords": [
+        "fertiggericht",
+        "mikrowelle",
+        "menü",
+        "lasagne",
+        "ravioli",
+        "tortellini",
+        "tortelloni",
+        "cannelloni",
+        "pizza",
+        "konserve",
+        "dose",
+        "chili con carne",
+        "gulasch",
+        "eintopf",
+        "corned beef",
+        "fleischkäse",
+        "pastetenfüllung",
+        "bolognese",
+        "curry",
+        "tiefkühl",
+        "hero",
+        "buitoni",
+        "findus",
+        "dr. oetker"
       ]
     }
   ]

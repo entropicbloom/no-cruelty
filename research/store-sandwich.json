@@ -1,0 +1,1451 @@
+[
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Baguette Schinken / Laugen Schinken",
+    "examples": [
+      "Anna's Best Baguette Schinken (200 g)",
+      "Anna's Best Laugen Schinken (150 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hinterschinken",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Eier, Eigelb (Brotaufstrich, nur Baguette Schinken)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/annas-best-baguette-schinken",
+      "https://produkte.migros.ch/annas-best-laugen-schinken",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Suchergebnis-Snippets von produkte.migros.ch (Seite selbst nicht erreichbar): Baguette Schinken «Hinterschinken 14%», «Schweinefleisch [Schweiz]», Eier und Eigelb «aus Freilandhaltung»; Laugen Schinken «Hinterschinken 29%», Schweinefleisch Schweiz. Land der Eier nicht genannt. Ein Snippet fand die Laugen-Seite in einer zweiten Suche nicht wieder, daher medium."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Schinken-Käse",
+    "examples": [
+      "Anna's Best Schinken-Käse (165 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hinterschinken 17 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Schmelzkäse 15 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eigelb (Senfmayonnaise)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/annas-best-schinken-kaese",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippet: «Toastbrot 48 %», «Hinterschinken 17 % (Schweinefleisch, Nitritpökelsalz», hergestellt in der Schweiz. Das Land des Fleischs ist im Snippet nicht zu sehen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Sandwiches mit Schweizer Fleisch",
+    "examples": [
+      "Migros Daily Weggli Schinken",
+      "Migros Daily Baguette HAM",
+      "Migros Daily Ciabatta Pastrami (240 g)",
+      "Migros Daily Wrap Poulet Caesar (160 g)",
+      "Migros Daily Chicken Kebab",
+      "Migros Daily Schraubenbrot Poulet (250 g)",
+      "Migros Daily Hot Panini Chicken (210 g)",
+      "Migros Daily Chicken Burger (215 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken / Hinterschinken",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch [Schweiz] / viande de porc [Suisse]"
+      },
+      {
+        "ingredient": "Fleischerzeugnis gekocht (Pastrami), Rindfleisch 89 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Pouletfleischerzeugnis / Pouletschnitzel",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Pouletfleisch (Schweiz)"
+      },
+      {
+        "ingredient": "Parmigiano Reggiano (Wrap Poulet Caesar)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier, Vollei, Eigelb (Brot, Saucen)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Weggli Schinken: aus Bodenhaltung; Baguette HAM, Wrap Caesar, Chicken Kebab, Schraubenbrot: aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404217450",
+      "https://world.openfoodfacts.org/product/7613404877104",
+      "https://produkte.migros.ch/migros-daily-ciabatta-pastrami",
+      "https://produkte.migros.ch/migros-daily-wrap-poulet-caesar",
+      "https://produkte.migros.ch/migros-daily-schraubenbrot-poulet",
+      "https://www.migros.ch/de/product/131411401500",
+      "https://produkte.migros.ch/migros-daily-hot-panini-chicken",
+      "https://produkte.migros.ch/migros-daily-chicken-burger",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Weggli Schinken (Open Food Facts 2026): «Schinken 27% (Schweinefleisch [Schweiz]», Eier «von Eiern aus Bodenhaltung». Baguette HAM (OFF 2023): «viande de porc [Suisse]», Eier «d'élevage en plein air». Übrige Angaben aus Suchergebnis-Snippets von produkte.migros.ch (403/nicht erreichbar): Pastrami Rindfleisch 89 % Herkunft Schweiz; Pouletfleisch jeweils «(Schweiz)», z. B. Wrap Caesar «Pouletfleisch 93%», Chicken Burger «Pouletfleisch 46%». Land der Eier nirgends genannt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Hot Panini Ham Cheese",
+    "examples": [
+      "Migros Daily Hot Panini Ham Cheese (190 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hinterschinken 27 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in der Schweiz)"
+      },
+      {
+        "ingredient": "Emmentaler (Käse) AOP 11 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Emmentaler AOP"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://produkte.migros.ch/migros-daily-hot-panini-ham-cheese",
+      "https://produits.migros.ch/migros-daily-hot-panini-ham-cheese"
+    ],
+    "confidence": "low",
+    "note": "Snippet: «jambon de derrière 27 %», «Emmentaler (fromage) AOP 11 %», «Elaboré en Suisse». Fleischland im Snippet nicht genannt; vermutlich abgeschnitten. Emmentaler AOP wird nach Pflichtenheft nur in der Schweiz hergestellt, ein Label im Sinn des Kompass ist das nicht."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Weggli Greyerzer / Anna's Best Sandwich Gruyère",
+    "examples": [
+      "Migros Daily Weggli Greyerzer",
+      "Anna's Best Sandwich Gruyère (235 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Gruyère AOP (Käse) 28 % bzw. 20 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Gruyère AOP"
+      },
+      {
+        "ingredient": "Vollei, Eigelbpulver, Eier (Brot, Senfcreme, Tartarsauce)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404217351",
+      "https://produkte.migros.ch/annas-best-sandwich-gruyere",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Weggli Greyerzer (OFF 2026): «Gruyère AOP (Käse) 28%», Vollei und Eigelbpulver «von Eiern aus Bodenhaltung». Anna's Best (Snippet): «Gruyère (Käse) AOP 20 %», Tartarsauce mit «Eigelbpulver [von Eiern aus Bodenhaltung]». Milchland nicht ausdrücklich genannt; Gruyère AOP darf nur in der Schweiz hergestellt werden."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Sandwiches und Wraps mit Schweizer Poulet (ohne Untermarke)",
+    "examples": [
+      "Sandwich Poulet curry",
+      "Wrap Poulet Curry (175 g)",
+      "Sandwich poulet oeufs (160 g)",
+      "Sandwich poulet moutarde (OFF 2022)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleischerzeugnis / produit à base de viande de poulet",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Pouletfleisch (Schweiz) / viande de poulet [Suisse]"
+      },
+      {
+        "ingredient": "Eier, Eigelb (Mayonnaise, Füllung)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Wrap Poulet Curry, Sandwich poulet moutarde: Freilandhaltung; Sandwich poulet oeufs: «d'élevage au sol»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/sandwich-poulet-curry",
+      "https://produkte.migros.ch/wrap-poulet-curry",
+      "https://produits.migros.ch/sandwich-poulet-oeufs",
+      "https://world.openfoodfacts.org/product/7613404728970",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Snippets: Wrap Poulet Curry «Pouletfleischerzeugnis gekocht 36 % [Pouletfleisch 79 % (Schweiz)»; Sandwich poulet oeufs Poulet Herkunft Schweiz, «oeufs 6 %» «d'élevage au sol»; Sandwich Poulet curry Pouletfleisch Herkunft Schweiz. OFF 2022: «viande de poulet [Suisse]», Eigelb «d'élevage en plein air». Land der Eier nicht genannt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Sandwiches mit Schweizer Fleisch",
+    "examples": [
+      "M-Budget Sandwich Chicken (205 g)",
+      "M-Budget Sandwich Chicken Curry (OFF 2025)",
+      "M-Budget Sandwich mit Salami (165 g)",
+      "M-Budget Zöpfli Vorderschinken (170 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 46 % bzw. 24 % und mechanisch getrenntes Pouletfleisch 23 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Pouletfleisch 46% [Schweiz] / [Schweiz]"
+      },
+      {
+        "ingredient": "Salami 18 % (Schweinefleisch, Speck, Rindfleisch)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch, Speck und Rindfleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Salami 18 % (Rindfleisch)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch, Speck und Rindfleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Vorderschinken gekocht 29 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Hartkäse 9 % (Salami-Sandwich)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei, Eigelb (Brot, Saucen)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Brot: aus Bodenhaltung; Saucen teils Freiland, Chicken Curry Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/m-budget-sandwich-chicken",
+      "https://world.openfoodfacts.org/product/7623186370236",
+      "https://world.openfoodfacts.org/product/08801555",
+      "https://produkte.migros.ch/m-budget-sandwich-mit-salami",
+      "https://produkte.migros.ch/m-budget-zoepfli-vorderschinken",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Snippets produkte.migros.ch: Chicken «Pouletfleisch 46% [Schweiz]»; Salami «Salami 18 % (Schweinefleisch, Speck und Rindfleisch [Schweiz]»; Zöpfli «Vorderschinken gekocht 29 % (Schweinefleisch [Schweiz]». OFF 2025 Chicken Curry: «Pouletfleisch 24% und mechanisch getrenntes Pouletfleisch 23% [Schweiz]», Vollei und Eigelbpulver «aus Bodenhaltung»."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Baguette Salami (ohne Untermarke)",
+    "examples": [
+      "Baguette salami (Open Food Facts, erfasst 2022)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Salami 19 % (Schweinefleisch, Rindfleisch, Speck, Schwarten)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Salami 19 % (Rindfleisch)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier, Eigelbpulver (Tartarsauce)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404831342",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "low",
+    "note": "OFF 2022: «Salami 19% (Schweinefleisch, Rindfleisch, Speck, Schwarten, …)» ohne Land; Salami unter 20 % des Produkts, daher keine Pflicht zur Herkunftsangabe nach LIV Art. 16 Abs. 3. Ob noch im Sortiment, unbekannt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best ASC Sandwich Lachs",
+    "examples": [
+      "Anna's Best ASC Sandwich Lachs",
+      "Anna's Best ASC Sandwich Lachs 190 g (Artikel 130431100000)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Lachs 26 % (Atlantischer Lachs, Zucht)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Norwegen, Zucht"
+      },
+      {
+        "ingredient": "Eigelbpulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (eine Seite: aus Freilandhaltung, die andere: aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/annas-best-asc-sandwich-lachs",
+      "https://produkte.migros.ch/annas-best-asc-sandwich-lachs-130431100000",
+      "https://world.openfoodfacts.org/product/7613404593448",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Snippets: Lachs aus Zucht in Norwegen, ASC im Produktnamen (Fischlabel, nicht in der Standardliste, daher unbekannt). Zwei Produktseiten widersprechen sich beim Eigelb: «Eigelbpulver (aus Freilandhaltung)» und «Eigelbpulver (aus Bodenhaltung)»."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Sandwiches mit Thon (ohne Untermarke)",
+    "examples": [
+      "Sandwich thon tomates (160 g)",
+      "Sandwich thon oeufs et olives"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Thon / Echter Bonito (Katsuwonus pelamis)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "westlicher Pazifik, Wildfang / océan Pacifique occidental, sauvage"
+      },
+      {
+        "ingredient": "Oeufs 12 % (thon oeufs et olives), Eigelbpulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (d'élevage au sol / aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/sandwich-thon-tomates",
+      "https://produits.migros.ch/sandwich-thon-oeufs-et-olives",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Snippets: «Thon 21 %», «Echter Bonito, westlicher Pazifik, Wildfang», «Eigelbpulver (aus Bodenhaltung)»; «thon 30% (Thon listao, océan Pacifique occidental, sauvage)», «oeufs 12% (d'élevage au sol)». Kein MSC genannt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Vegi Sandwich Ei",
+    "examples": [
+      "Anna's Best Vegi Sandwich Ei (175 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Eierscheiben 25 % und Eier 7 %, Eigelb",
+        "species": "eggs",
+        "standard": "CH ohne Label",
+        "origin": "Schweizer Eier (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/annas-best-vegi-sandwich-ei",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Snippet: «Weitere Zusatzangaben · Schweizer Eier», «Eier 7% (aus Freilandhaltung)», Eierscheiben aus Eiklar und Eigelb aus Freilandhaltung. Einziges Migros-Sandwich mit genanntem Eierland. Die OFF-Packung von 2020 (7613404265956) nennt Freiland, aber kein Land."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Eier-Sandwiches (ohne Untermarke)",
+    "examples": [
+      "Sandwich Eier-Tartar (170 g)",
+      "Sandwich crudités oeufs (150 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Eier 58 % der Füllung (Eier-Tartar)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung; Mayonnaise-Eigelb aus Bodenhaltung)"
+      },
+      {
+        "ingredient": "Oeufs 7 % (crudités oeufs)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (d'élevage au sol)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/sandwich-eier-tartar",
+      "https://produits.migros.ch/sandwich-crudites-oeufs",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "low",
+    "note": "Snippets: Eier-Tartar «Elaboré en Suisse», Eier aus Freilandhaltung, Mayonnaise mit Eigelb aus Bodenhaltung; crudités oeufs «oeufs 7% (d'élevage au sol)». Ein Land der Eier steht nicht im Snippet."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Sandwiches mit Käse ohne Herkunftsangabe",
+    "examples": [
+      "Migros Daily Sandwich Rauchkäse mit Tomaten & Peperoni (OFF 2026)",
+      "Migros Daily Baguette Caprese mit Pesto & Rucola (OFF 2023)",
+      "Anna's Best Vegi Brezel Frischkäse"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Halbhartkäse geräuchert 26 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Mozzarella (Käse) 20 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Frischkäsezubereitung Migros Doppelrahm 36 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei, Eigelb (Rauchkäse-Sandwich)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404163870",
+      "https://world.openfoodfacts.org/product/7623186154294",
+      "https://world.openfoodfacts.org/product/7613404265567",
+      "https://produkte.migros.ch/annas-best-vegi-brezel-frischkaese",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Keine dieser Packungen nennt das Milchland. Rauchkäse-Sandwich: «Halbhartkäse geräuchert 26%», Eier «aus Freilandhaltung». Baguette Caprese: «mozzarella (FROMAGE 20%». Brezel: «préparation de fromage frais MIGROS double-crème 36% (LAIT, CRÈME …)» (OFF 2020)."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Bio Anna's Best Vegi Bagel mit Randen",
+    "examples": [
+      "Bio Anna's Best Vegi Bagel mit Randen (155 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Doppelrahmfrischkäse 15 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben im Snippet (Bio)"
+      },
+      {
+        "ingredient": "Eigelb (Basilikumsauce)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung, Bio)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/bio-annas-best-vegi-bagel-mit-randen",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "low",
+    "note": "Snippet: Frischkäse 15 %, Eigelb aus Freilandhaltung; die Zutatenliste unterscheidet Schweizer und ausländische Bio-Zutaten, welche Zutat welche ist, zeigt das Snippet nicht. Knospe für diese Packung nicht belegt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Betty Bossi Silser Fleischkäse",
+    "examples": [
+      "Betty Bossi Silser Fleischkäse 180 g (coop.ch Art. 3407142)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Fleischkäse 32% (Schweinefleisch, Speck)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Fleischkäse 32% (Rindfleisch)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (laut Suchsnippet)"
+      },
+      {
+        "ingredient": "Eigelb",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung laut Suchsnippet)"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen)",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/sandwiches/betty-bossi-silser-cheese-spread/p/3407142",
+      "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
+    ],
+    "confidence": "low",
+    "note": "coop.ch antwortete mit 403; Angaben aus Suchsnippets (Zusammenfassung der Suchmaschine, nicht wörtlich): «Fleischkäse 32% (pork [Switzerland], bacon [Switzerland] ...)», Rindfleisch aus der Schweiz, Eigelb aus Freilandhaltung. Das Rindfleisch-Herkunftsland ist nur in einer Zusammenfassung genannt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Fleischkäse-Brötchen (Butterweggli, Bürli)",
+    "examples": [
+      "Butterweggli Fleischkäse (0580984004954, erfasst 2024, Gewichtsartikel)",
+      "Bürli Fleischkäse (7627538466325, erfasst 2026)",
+      "Bürli Salami (7627538466332, erfasst 2026)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Fleischkäse 26% (Schweinefleisch)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Fleischkäse (Speck, Rindfleisch)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier (Butterweggli, Sauce)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/0580984004954",
+      "https://world.openfoodfacts.org/product/7627538466325",
+      "https://world.openfoodfacts.org/product/7627538466332",
+      "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
+    ],
+    "confidence": "low",
+    "note": "Butterweggli Fleischkäse: «Fleischkäse 26% (Schweinefleisch [Schweiz], Speck, Eis, Rindfleisch ...)», Speck und Rindfleisch ohne Herkunft. Bürli Fleischkäse und Bürli Salami (2026): auf Open Food Facts nur das Feld Herkunft «Schweiz» ohne Zutatenliste; nicht als Beleg für das Fleisch gewertet."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Betty Bossi Nussbrot Hobelfleisch und Käse",
+    "examples": [
+      "Betty Bossi Nussbrot Hobelfleisch & Käse 160 g (coop.ch Art. 6690852)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleischerzeugnis 11% (Hobelfleisch)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Hartkäse 14%",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eigelb",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen)",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/sandwiches/betty-bossi-nut-bread-hobelfleisch-cheese/p/6690852",
+      "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
+    ],
+    "confidence": "medium",
+    "note": "coop.ch antwortete mit 403; Suchsnippet zitiert die englische Seite: «beef product 11% (beef [Switzerland] ...)», «HARD CHEESE 14% (Switzerland)». Online als nicht verfügbar gemeldet."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Betty Bossi Sandwich Rindfleisch (Triangle Boeuf, Roasted Beef)",
+    "examples": [
+      "Sandwich triangle Bœuf (7627536616395, erfasst 2024)",
+      "Roasted Beef (7610846044064, erfasst 2017)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleischerzeugnis 14% (Rindfleisch)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eigelb (Sauce)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627536616395",
+      "https://world.openfoodfacts.org/product/7610846044064",
+      "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
+    ],
+    "confidence": "medium",
+    "note": "Packung 2024: «Rindfleischerzeugnis 14% (Rindfleisch [Schweiz] ...)», «Eigelb*», «*aus Freilandhaltung». Packung 2017 (Roasted Beef): «Rindfleisch 15% [Schweiz]», Eier und Mayonnaise-Eier «aus Bodenhaltung»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Baguette Roastbeef (Gewichtsartikel)",
+    "examples": [
+      "Baguette au roastbeef nature (0581693008509, erfasst 2023)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Produit à base de viande de bœuf 24%",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Suisse"
+      },
+      {
+        "ingredient": "jaune d'œuf / Eigelb, Eier (Sauce)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/0581693008509",
+      "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
+    ],
+    "confidence": "low",
+    "note": "Packung 2023: «viande de bœuf [Suisse]». Gewichtsartikel aus der Coop-Theke."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Betty Bossi Burger (Schweizer Rindfleisch)",
+    "examples": [
+      "XXL Beef Burger (7624841016834, erfasst 2022)",
+      "XXL-Burger (0627830743930, erfasst 2024)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleischerzeugnis (Rindfleisch)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Käse (XXL Burger)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eigelb",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung, XXL Beef Burger)"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7624841016834",
+      "https://world.openfoodfacts.org/product/0627830743930",
+      "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
+    ],
+    "confidence": "medium",
+    "note": "Gekühlte, verzehrfertige Burger aus dem Sandwich-Regal. XXL Beef Burger 2022: «Rindfleisch [Schweiz]», Käse ohne Herkunft, «*aus Freilandhaltung». XXL-Burger 2024: «viande de bœuf [Suisse]», Käse ohne Herkunft."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Prix Garantie Cheese Burger",
+    "examples": [
+      "Prix Garantie Cheese Burger (7627537126701, erfasst 2025)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "produit à base de viande de boeuf 26%",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Suisse"
+      },
+      {
+        "ingredient": "fromage 15%",
+        "species": "milk",
+        "standard": "EU ohne Label",
+        "origin": "Allemagne"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627537126701"
+    ],
+    "confidence": "medium",
+    "note": "Packung 2025: «viande de boeuf [Suisse]», «fromage 15% (Allemagne)». Eine ältere Prix-Garantie-Packung mit deutscher EAN (4032943700156, 2024) deklariert «viande de boeuf [Allemagne]» und Cheddar aus deutscher Milch; sie ist hier nicht eingerechnet."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Prix Garantie Cheese Burger (deutsche Herstellung)",
+    "examples": [
+      "Prix Garantie Cheese Burger (4032943700156, erfasst 2024)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "produit à base de viande de boeuf 18%",
+        "species": "beef",
+        "standard": "EU ohne Label",
+        "origin": "Allemagne"
+      },
+      {
+        "ingredient": "fromage «cheddar» (lait)",
+        "species": "milk",
+        "standard": "EU ohne Label",
+        "origin": "Allemagne"
+      },
+      {
+        "ingredient": "jaune d'oeuf (Sauce)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4032943700156",
+      "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts: «viande de boeuf [Allemagne]», «fromage cheddar (lait [Allemagne] ...)», Herkunftsfeld Deutschland. Ob diese Version noch verkauft wird, ist offen; die Packung von 2025 (7627537126701) nennt Schweizer Rindfleisch."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Betty Bossi und Prix Garantie Sandwich und Wrap Poulet (Poulet aus Polen)",
+    "examples": [
+      "Betty Bossi Wrap Poulet BBQ (2000000161961, erfasst 2026)",
+      "Betty Bossi Sandwich Poulet Cocktail (7627534497637, erfasst 2021)",
+      "Prix Garantie Chicken Curry (7624841548922, erfasst 2020)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "chicken meat product 14% (chicken meat)",
+        "species": "chicken",
+        "standard": "EU ohne Label",
+        "origin": "Poland / Pologne / Polen"
+      },
+      {
+        "ingredient": "EGG YOLK* / jaune d'oeuf",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (free-range / élevage en plein air; bei Prix Garantie keine Angabe)"
+      },
+      {
+        "ingredient": "Jogurt (Milch, Milchprotein) (Prix Garantie Chicken Curry)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/2000000161961",
+      "https://world.openfoodfacts.org/product/7627534497637",
+      "https://world.openfoodfacts.org/product/7624841548922",
+      "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
+    ],
+    "confidence": "medium",
+    "note": "Wrap Poulet BBQ (2026): «chicken meat [Poland]», «EGG YOLK*», «*free-range». Sandwich Poulet Cocktail: «viande de poulet 13 % [Pologne]». Prix Garantie Chicken Curry: «Pouletfleisch 15% [Polen]», Eigelb ohne Angabe; «Jogurt (Milch, Milchprotein)» ohne Herkunft."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Betty Bossi Wrap Chicken Ajvar",
+    "examples": [
+      "Chicken ajvar (7627535729065, erfasst 2024)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "produit à base de viande de poulet 13%",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "crème acidulée",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627535729065"
+    ],
+    "confidence": "medium",
+    "note": "«produit à base de viande de poulet 13% (viande de poulet, eau, sel de cuisine)», ohne Herkunft. Der Anteil liegt unter 20%, die Herkunft muss nach Art. 16 LIV nicht angegeben werden."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Sodebo Mega Chicken Sandwich (bei Coop)",
+    "examples": [
+      "Sodebo Mega Chicken Sandwich 270 g (coop.ch Art. 3708677)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hühnerfleisch (eingesalzenes Brathähnchen 11%)",
+        "species": "chicken",
+        "standard": "EU ohne Label",
+        "origin": "Europäische Union"
+      },
+      {
+        "ingredient": "EI 7%, Eigelb",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen)",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/sandwiches/sodebo-mega-chicken-sandwich/p/3708677",
+      "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
+    ],
+    "confidence": "medium",
+    "note": "Markenartikel. coop.ch antwortete mit 403; Suchsnippet: «Country of production France; Raw materials origin: Hühnerfleisch (Europäische Union)». Laut Snippet online als nicht vorrätig markiert. Die Coop-Regel zu Verarbeitungseiern gilt für das ganze Sortiment, ob sie bei Markenartikeln umgesetzt ist, ist nicht belegt."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Naturaplan Bio Sandwich Ei und Le Gruyère AOP (Eier Schweiz)",
+    "examples": [
+      "Sandwich Oeuf et Le Gruyère, Naturaplan Bio 160 g (7627534203887, erfasst 2021)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Eierzeugnis 24% (Eier)",
+        "species": "eggs",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Käse 17% (Le Gruyère AOP, Milch)",
+        "species": "milk",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627534203887"
+    ],
+    "confidence": "medium",
+    "note": "Packung 2021: «Eierzeugnis 24% (Eier (Schweiz) ...)», «Le Gruyère AOP [Milch [Schweiz] ...]», «Alle landwirtschaftlichen Zutaten stammen aus biologischer Produktion». Kontrollstelle CH-BIO-006. Ein Knospe-Logo ist für diese Packung in keiner Quelle belegt; Coop gibt an, dass Naturaplan-Produkte die Knospe tragen. Bitte am Regal prüfen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Betty Bossi Sandwich Lachs (ASC)",
+    "examples": [
+      "Saumon (7624841093866, erfasst 2019)",
+      "sandwich saumon (7624841094313, 2021)",
+      "Polard Bread Salmon (7624841093859, 2020)",
+      "Sandwich al salmone (2380841093866, 2022)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Lachserzeugnis geräuchert 26% (Salmo salar)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunftsfeld Open Food Facts: Norwegen)"
+      },
+      {
+        "ingredient": "Eigelb",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen)",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7624841093866",
+      "https://world.openfoodfacts.org/product/7624841094313",
+      "https://world.openfoodfacts.org/product/7624841093859",
+      "https://world.openfoodfacts.org/product/2380841093866",
+      "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
+    ],
+    "confidence": "low",
+    "note": "Packung 7624841093866: «Lachserzeugnis geräuchert 26% (Lachs (Salmo salar), Kochsalz)», «Eigelb (aus Freilandhaltung)». Label «Aquaculture responsable ASC» auf Open Food Facts bei drei der vier Packungen; die Zutatenliste nennt kein Land."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select / Select & Go Pouletschnitzel Sandwich",
+    "examples": [
+      "Pouletschnitzel Sandwich Curry (Select & Go «Chicken Curry»)",
+      "Pouletschnitzel Sandwich Cocktail (Chef Select «Chicken Cocktail»)",
+      "Pouletschnitzel Sandwich Tartare (Select & Go «Chicken Tartare»)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletschnitzel",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («CH Fleisch Viande Carne» auf der Packung)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15751/s/pouletschnitzel-sandwich-5111329/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5111329_Curry_PSXX.jpg",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5111329_2_PSXX.jpg",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5111329_Tartare_PSXX.jpg"
+    ],
+    "confidence": "medium",
+    "note": "Alle drei Packungsfotos auf sortiment.lidl.ch tragen das Zeichen «CH Fleisch Viande Carne». Eine Zutatenliste ist online nicht vorhanden; Eier in der Sauce und deren Haltung sind deshalb nicht erfasst. Kein Label."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select XXL Sandwich (Laugenbrot Vorderschinken & Käse, Baguette Salami & Fleischkäse)",
+    "examples": [
+      "Chef Select Laugenbrot XXL Vorderschinken & Käse 265 g",
+      "Chef Select XXL Baguette Salami & Fleischkäse 245 g",
+      "Select & Go XXL Baguette Salami & Fleischkäse (Open Food Facts, erfasst 2023)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Vorderschinken",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Salami (75% Schweinefleisch, Speck, Rindfleisch)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Fleischkäse (38% Schweinefleisch, Speck, Wasser, Rindfleisch und Schwarten)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Käse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei*, Eigelb*, Eiprodukt (Eiweiss*, Eigelb*)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Fussnote zu * in Open Food Facts nicht erfasst)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/20931/s/xxl-sandwich-5114161/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5114161_SalamiFleischkease_PSXX.jpg",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5114161_VorderschinkenKaese_PSXX.jpg",
+      "https://world.openfoodfacts.org/product/4056489675006"
+    ],
+    "confidence": "medium",
+    "note": "Die Packungsfotos zeigen nur ein Schweine-Symbol, kein CH-Fleisch-Zeichen (anders als die Pouletschnitzel-Sandwiches). Zutaten nur aus Open Food Facts für die ältere Select-&-Go-Packung Salami & Fleischkäse: «15% Fleischkäse [38% Schweinefleisch, Speck, Wasser, Rindfleisch und Schwarten …]», «9% Salami [75% Schweinefleisch, Speck, Rindfleisch …]», ohne Herkunft. Das Herkunftsfeld «Schweiz» in Open Food Facts ist nicht belegt. Für die Schinken-Käse-Sorte keine Zutatenliste gefunden."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Sandwich (Schinken & Gouda Käse, Salami & Käse)",
+    "examples": [
+      "Chef Select Sandwich Schinken & Gouda Käse 185 g (Mehrkornbrot mit Schinken, Gouda Käse und Ei)",
+      "Chef Select Sandwich Salami & Käse 185 g",
+      "Select & Go Sandwich Salami-Cheese (Open Food Facts, erfasst 2023)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "salami (viande de porc, lard …)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Gouda Käse / fromage à pâte mi-dure (lait de vache pasteurisé …)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Ei",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "jaune d'œuf* (mayonnaise pour salade)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben; «*d'oeufs d'élevage au sol»"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15862/s/sandwiches-0011443/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/1/1/11443_01_PSXX.jpg",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/1/1/11443_02_PSXX.jpg",
+      "https://world.openfoodfacts.org/product/4056489763741"
+    ],
+    "confidence": "low",
+    "note": "Packungsfotos ohne Herkunftszeichen, nur Schweine-Symbol. Zutaten nur für die ältere Select-&-Go-Packung Salami-Cheese (Open Food Facts 2023): «19 % salami [viande de porc, lard …]», «jaune d'œuf*», «*d'oeufs d'élevage au sol». Das Herkunftsfeld «Polen» in Open Food Facts ist nicht durch die Zutatenliste belegt. Für Schinken & Gouda keine Zutatenliste gefunden."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Tramezzini",
+    "examples": [
+      "Tramezzini Praga e Carciofi (Schinken-Artischocke) 160 g",
+      "Tramezzini Thon-Tomate 160 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Praga (Kochschinken)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Thon",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16852/s/tramezzini-6002367/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/6/0/6002367_Carciofi_PSXX.jpg"
+    ],
+    "confidence": "low",
+    "note": "Online keine Zutatenliste; Packungsfoto «Tramezzini Praga e Carciofi» mit Schweine-Symbol, ohne Herkunftsangabe. Italienisch beschriftete Packung."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Italiamo Panino",
+    "examples": [
+      "Italiamo Panino with Ham and Cheese 200 g",
+      "Italiamo Panino Rohschinken"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Ham (Kochschinken / Rohschinken)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Cheese",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16888/s/panino-6016834/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/6/0/6016834_02_PSXX.jpg"
+    ],
+    "confidence": "low",
+    "note": "Online keine Zutatenliste; Packungsfoto «Panino with Ham and Cheese» ohne Herkunftsangabe."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Big Burrito Chicken (Curry, BBQ)",
+    "examples": [
+      "Big Burrito Curry Chicken 300 g",
+      "Big Burrito Chicken BBQ 300 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Chicken",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/19170/s/big-burrito-chicken-curry-bbq-0210016/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/2/1/210016_BigBurritoCurryChicken_KI_PSXX.jpg"
+    ],
+    "confidence": "low",
+    "note": "Online keine Zutatenliste; Packungsfoto mit Huhn-Symbol, ohne CH-Fleisch-Zeichen. «heiss & kalt ein Genuss»."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Dürüm Chicken",
+    "examples": [
+      "Dürüm Original 250 g («Yufka gefüllt mit Hähnchenfleisch und Hirtenkäse»)",
+      "Dürüm Scharf 250 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hähnchenfleisch",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Hirtenkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/20441/s/dueruem-chicken-1001943/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/1/0/1001943_Original_PSXX.jpg"
+    ],
+    "confidence": "low",
+    "note": "Online keine Zutatenliste; Packungsfoto mit Huhn-Symbol, ohne Herkunftsangabe."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Good Choice Sandwich XXL (Silser Vorderschinken Käse, Salami Fleischkäse)",
+    "examples": [
+      "GOOD CHOICE Sandwich XXL, Schinken-Käse 265 g («XXL Silser Vorderschinken Käse»)",
+      "GOOD CHOICE Sandwich XXL, Salami-Fleischkäse 245 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Vorderschinken",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («CH Fleisch» auf der Packung)"
+      },
+      {
+        "ingredient": "Salami, Fleischkäse",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («CH Fleisch» auf der Packung)"
+      },
+      {
+        "ingredient": "Käse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": {
+      "text": "Aldi Suisse: Eier-Einkaufspolitik gilt laut Aldi auch für «Eier als Zutat unserer Sortiments-, Saison- und Aktionsartikel»; «Alle Frischeier stammen bei ALDI SUISSE aus Bio-, Freiland- oder Bodenhaltung. Im Sinne des Tierschutzes lehnen wir Käfigeier ab.» Nur als Suchmaschinen-Snippet gelesen (Seite antwortet WebFetch mit 404); ob die Haltungsvorgabe wörtlich auch für Zutateneier gilt, ist im Snippet nicht belegt. Zu Fleisch in verarbeiteten Produkten keine Regel gefunden (80 % gilt nur für das Frischfleisch-Standardsortiment).",
+      "url": "https://www.aldi-suisse.ch/de/entdecken/nachhaltigkeit/lieferkette-anbau/fleisch-eier-und-milch"
+    },
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/good-choice-sandwich-xxl-schinken-kaese-000000000531261001",
+      "https://www.aldi-suisse.ch/de/produkt/good-choice-sandwich-xxl-salami-fleischkaese-000000000531261002",
+      "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/1200/f1f667de-59da-43a2-b508-be0785a2d126/Sandwich%20XXL%20SchinkenKse",
+      "https://www.aldi-suisse.ch/de/entdecken/nachhaltigkeit/lieferkette-anbau/fleisch-eier-und-milch"
+    ],
+    "confidence": "medium",
+    "note": "Beide Etiketten tragen die Häkchen «CH Fleisch», «Palmölfrei», «Ready to eat». Die Produktseiten nennen keine Zutaten (Produktdetails dort fehlerhaft). Ob Fleischkäse auch Rindfleisch enthält, ist ohne Zutatenliste offen; «CH Fleisch» gilt laut Etikett für das Fleisch insgesamt. Käse und allfällige Eier ohne Angabe."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Good Choice Tramezzino Prosciutto di Praga",
+    "examples": [
+      "Good Choice Tramezzino Prosciutto di Praga (Open Food Facts, erfasst 2023)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Kochschinken 20% (Schweinefleisch …)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4061463014276"
+    ],
+    "confidence": "low",
+    "note": "Zutaten laut Open Food Facts: «Kochschinken 20% (Schweinefleisch, Wasser, Stärke …)», ohne Herkunft. Nicht auf aldi-suisse.ch gelistet; ob noch im Sortiment, ist offen."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Urban Bites Wrap Chicken Shawarma",
+    "examples": [
+      "Urban Bites Wrap Chicken Shawarma (Open Food Facts, erfasst 2025, Land Schweiz)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Chicken",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4061463376237"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts hat nur Name und Marke, keine Zutaten und keine Fotos. Auf aldi-suisse.ch nicht gefunden."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mmmh to go Vorderschinken & Käse XXL",
+    "examples": [
+      "Mmmh to go Vorderschinken & Käse XXL 265 g (Laugensandwich)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleischerzeugnis gekocht 18% (Schweinefleisch 94% …)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («mit Schweizer Fleisch»; «Hergestellt in der Schweiz mit Schweizer Fleisch»)"
+      },
+      {
+        "ingredient": "Halbhartkäse 16%",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eigelb (aus Freilandhaltung)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Haltung: Freiland)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029230444",
+      "https://images.openfoodfacts.org/images/products/761/002/923/0444/1.jpg",
+      "https://images.openfoodfacts.org/images/products/761/002/923/0444/2.jpg",
+      "https://images.openfoodfacts.org/images/products/761/002/923/0444/4.jpg"
+    ],
+    "confidence": "high",
+    "note": "Fotos Januar 2026 (verbrauchen bis 21.01.26): Front «mit Schweizer Fleisch», Rückseite «Hergestellt in der Schweiz mit Schweizer Fleisch». Zutaten: «Schweinefleischerzeugnis gekocht 18% (Schweinefleisch 94% …)», «Halbhartkäse 16%», «Eigelb (aus Freilandhaltung)». Kein Label."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mmmh to go Schinken Käse",
+    "examples": [
+      "Mmmh to go Schinken Käse 200 g (Jambon-fromage)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleischerzeugnis gekocht 24% (Schweinefleisch 90% …)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («mit Schweizer Fleisch» auf der Front)"
+      },
+      {
+        "ingredient": "Hartkäse mit Rohmilch hergestellt 16%",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eigelbpulver [aus Bodenhaltung] (Senf-Mayonnaise)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Haltung: Boden)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029211436",
+      "https://images.openfoodfacts.org/images/products/761/002/921/1436/1.jpg"
+    ],
+    "confidence": "medium",
+    "note": "Frontfoto (verbrauchen bis 20.01.2022) mit «mit Schweizer Fleisch». Zutaten: «Schweinefleischerzeugnis gekocht 24% (Schweinefleisch 90% …)», «Hartkäse mit Rohmilch hergestellt 16%», «Eigelbpulver [aus Bodenhaltung]». Stand 2022."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mmmh to cook Chickenburger",
+    "examples": [
+      "Mmmh to cook Chickenburger 2 x 139,5 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleischerzeugnis gegart 43% (Pouletfleisch 43%, mechanisch separiertes Pouletfleisch 42% …)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (hergestellt in den Niederlanden)"
+      },
+      {
+        "ingredient": "Schmelzkäsezubereitung 9% (Halbhartkäse 36% …)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eigelb [aus Freilandhaltung] (Mayonnaise 9%)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Haltung: Freiland)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029212501",
+      "https://images.openfoodfacts.org/images/products/761/002/921/2501/3.jpg",
+      "https://images.openfoodfacts.org/images/products/761/002/921/2501/1.jpg"
+    ],
+    "confidence": "high",
+    "note": "Etikettfoto 2026 (verbrauchen bis 24.07.26): «Pouletfleischerzeugnis gegart 43% (Pouletfleisch 43%, mechanisch separiertes Pouletfleisch 42% …)», «Eigelb [aus Freilandhaltung]», «Hergestellt in den Niederlanden». Zum Aufwärmen (1 min Mikrowelle), gekühlt verkauft."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Sandwich Pisa mit Pouletfleischerzeugnis (Bertschi Bäckerei, IP-SUISSE Mehl)",
+    "examples": [
+      "Sandwich Pisa mit Pouletfleischerzeugnis 215 g mit IP-SUISSE Mehl («Vollkornbrott Pouletschinken»)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleischerzeugnis gekocht 25.5% (Pouletbrust [CH] …)",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletbrust [CH]»)"
+      },
+      {
+        "ingredient": "Schweizer EIER (aus Freilandhaltung)",
+        "species": "eggs",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweizer EIER (aus Freilandhaltung)»)"
+      },
+      {
+        "ingredient": "EIGELB (aus Freilandhaltung) (Joghurtsauce)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Haltung: Freiland)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029179149",
+      "https://images.openfoodfacts.org/images/products/761/002/917/9149/3.jpg"
+    ],
+    "confidence": "low",
+    "note": "Etikettfoto 2022 (verbrauchen bis 07/10/22): «Pouletfleischerzeugnis gekocht 25.5% (Pouletbrust [CH] …)», «Schweizer EIER (aus Freilandhaltung)», «*in IP-SUISSE Qualität. Total: 53% IP-SUISSE Mehl». IP-SUISSE gilt nur für das Mehl, nicht für Poulet und Eier. Hersteller Bertschi Bäckerei, Kloten. Ob noch im Sortiment, ist offen."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Sandwich Pouletbrust (blanc de poulet)",
+    "examples": [
+      "Chicken breast sandwich / Pouletbrust 250 g (Open Food Facts, erfasst 2023)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "produit de viande de poulet 22% (viande de poulet [CH] …)",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («viande de poulet [CH]»)"
+      },
+      {
+        "ingredient": "jaune d'OEUF [d'elevage au plein air, CH] (crème à sandwich)",
+        "species": "eggs",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («d'evelage au plein air, CH»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029211351",
+      "https://images.openfoodfacts.org/images/products/761/002/921/1351/1.jpg"
+    ],
+    "confidence": "low",
+    "note": "Zutaten laut Open Food Facts (2023): «viande de poulet [CH]», «jaune d'OEUF [d'evelage au plein air, CH]». Handbeschriftete Etikette «Pouletbrust / blanc de poulet»; Denner-EAN, Hersteller nicht erfasst."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Sandwich Poulet mariniert mit Ei",
+    "examples": [
+      "Denner Sandwich mit marinierter Pouletbrust, Eiern, Tomaten, Spinat 190 g (Open Food Facts, erfasst 2023)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Poitrine de poulet marinée 17%",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "OEUFS 12%",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029187687"
+    ],
+    "confidence": "low",
+    "note": "Zutaten laut Open Food Facts (2023): «Poitrine de poulet marinée 17%», «OEUFS 12%», ohne Herkunft und Haltung. Das Herkunftsfeld «Schweiz» in Open Food Facts ist nicht belegt."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mmmh Sandwich Jura Käse",
+    "examples": [
+      "Mmmh Jura Käse 145 g (Open Food Facts, erfasst 2022)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Fromage à pâte dure suisse 45%",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "«Fromage à pâte dure suisse»"
+      },
+      {
+        "ingredient": "oeuf / poudre d'oeuf",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029210477"
+    ],
+    "confidence": "low",
+    "note": "Stand 2022: «Fromage à pâte dure suisse 45%». «suisse» bezeichnet den Käse, die Milchherkunft ist nicht wörtlich genannt. Eier ohne Haltung."
+  }
+]

@@ -1,0 +1,1166 @@
+[
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic MSC Thon rosa (Echter Bonito)",
+    "examples": [
+      "M-Classic MSC Rosa Thon in Salzwasser",
+      "M-Classic MSC Thon rosé à l'huile (Sojaöl)",
+      "M-Classic MSC Thon in rotem Curry",
+      "M-Classic MSC Piatto di tonno"
+    ],
+    "species": "Echter Bonito (Katsuwonus pelamis)",
+    "wildOrFarmed": "wild",
+    "catchArea": "Westlicher Indischer Ozean (FAO 51); einzelne ältere Packungen «Indischer Ozean»",
+    "fishingMethod": "«avec lignes et hameçons» (Leinen und Haken); laut Migros Pole-and-Line von den Malediven",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: nur Thunfisch aus MSC-zertifizierter Fischerei oder aus Pole-and-Line-Fang; rosa Thon der Eigenmarke seit Ende 2013 auf Pole-and-Line (Malediven) umgestellt (Suchsnippets, Seiten nicht direkt lesbar).",
+      "urls": [
+        "https://migusto.migros.ch/de/tipps-und-tricks/glossar/thunfisch.html",
+        "https://migipedia.migros.ch/de/migros-rosa-thon-in-salzwasser-155133700000?community=qanda",
+        "https://www.migros.ch/de/unternehmen/medien/mitteilungen/show/news/medienmitteilungen/2013/thunfisch_nachhaltig.html"
+      ]
+    },
+    "correctsItem": "mi6fe98061",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613312094297",
+      "https://world.openfoodfacts.org/product/7613269258230",
+      "https://world.openfoodfacts.org/product/7613269272809",
+      "https://m-classic.migros.ch/de/produkte/m-classic-msc-thon-in-rotem-curry.html",
+      "https://migusto.migros.ch/de/tipps-und-tricks/glossar/thunfisch.html",
+      "https://migipedia.migros.ch/de/migros-rosa-thon-in-salzwasser-155133700000?community=qanda",
+      "https://www.migros.ch/de/unternehmen/medien/mitteilungen/show/news/medienmitteilungen/2013/thunfisch_nachhaltig.html"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts 7613312094297 (erfasst 2017): «thon listao (Katsuwonus pelamis), pêché dans l'océan Indien Ouest, avec lignes et hameçons». Curry-Variante laut Suchsnippet: «Hergestellt in Thailand mit Thon aus dem Indischem Ozean (Wildfang)». Ergänzt den bestehenden Eintrag um die Fangmethode. Einige ältere OFF-Packungen ohne MSC-Angabe."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic MSC Weisser Thon",
+    "examples": [
+      "M-Classic MSC Weisser Thon (Öl)",
+      "M-Classic MSC Tonno bianco"
+    ],
+    "species": "Weisser Thun (Thunnus alalunga)",
+    "wildOrFarmed": "wild",
+    "catchArea": "Pazifik (laut Suchsnippet)",
+    "fishingMethod": "Haken und Leinen (laut Suchsnippet)",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: nur Thunfisch aus MSC-zertifizierter Fischerei oder aus Pole-and-Line-Fang; rosa Thon der Eigenmarke seit Ende 2013 auf Pole-and-Line (Malediven) umgestellt (Suchsnippets, Seiten nicht direkt lesbar).",
+      "urls": [
+        "https://migusto.migros.ch/de/tipps-und-tricks/glossar/thunfisch.html",
+        "https://migipedia.migros.ch/de/migros-rosa-thon-in-salzwasser-155133700000?community=qanda",
+        "https://www.migros.ch/de/unternehmen/medien/mitteilungen/show/news/medienmitteilungen/2013/thunfisch_nachhaltig.html"
+      ]
+    },
+    "correctsItem": "mi6fe98061",
+    "evidence": [
+      "https://produkte.migros.ch/m-classic-msc-weisser-thon",
+      "https://world.openfoodfacts.org/product/7613269093787",
+      "https://world.openfoodfacts.org/product/7613312307502"
+    ],
+    "confidence": "medium",
+    "note": "OFF 7613269093787: «Thon blanc (Thunnus alalunga), huile de soja, eau, sel de cuisine». Fanggebiet und Fangmethode nur aus einem Suchsnippet der Produktseite (Pazifik, Haken und Leinen); produkte.migros.ch war nicht erreichbar."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Sélection MSC Thon Albacore",
+    "examples": [
+      "Sélection MSC Thunfischfilets Albacore"
+    ],
+    "species": "laut OFF «Thon blanc (Thunnus alalunga)»",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: nur Thunfisch aus MSC-zertifizierter Fischerei oder aus Pole-and-Line-Fang; rosa Thon der Eigenmarke seit Ende 2013 auf Pole-and-Line (Malediven) umgestellt (Suchsnippets, Seiten nicht direkt lesbar).",
+      "urls": [
+        "https://migusto.migros.ch/de/tipps-und-tricks/glossar/thunfisch.html",
+        "https://migipedia.migros.ch/de/migros-rosa-thon-in-salzwasser-155133700000?community=qanda",
+        "https://www.migros.ch/de/unternehmen/medien/mitteilungen/show/news/medienmitteilungen/2013/thunfisch_nachhaltig.html"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://migipedia.migros.ch/en/selection-tuna-fillets-albacore",
+      "https://world.openfoodfacts.org/product/7613269306825"
+    ],
+    "confidence": "low",
+    "note": "OFF 7613269306825 (Migros, erfasst 2017): «Thon blanc (Thunnus alalunga) 69%, huile d'olive, sel de cuisine». Ob die heutige Sélection-Packung dieselbe ist, konnte ich nicht prüfen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros / M-Classic MSC Sardinen",
+    "examples": [
+      "M-Classic MSC Sardinen in Olivenöl 90 g",
+      "M-Classic MSC Sardinen in Tomatensauce",
+      "M-Classic MSC Sardinen pikant mit Gemüse",
+      "M-Classic MSC Pilchards in Tomatensauce",
+      "MSC Sardinen 1 kg"
+    ],
+    "species": "Sardine (Sardina pilchardus)",
+    "wildOrFarmed": "wild",
+    "catchArea": "Nordostatlantik (FAO 27)",
+    "fishingMethod": "«pêchées dans l'Atlantique Nord-Est avec des sennes» (Ringwade)",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: Bewertung der Fischprodukte mit dem M-Check «Fisch aus verantwortungsvollen Quellen» zusammen mit der Sustainable Fisheries Partnership (Mitglied seit 2022). Eine Regel für Sardinen oder Makrelen fand ich nicht.",
+      "urls": [
+        "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610200026880",
+      "https://world.openfoodfacts.org/product/7610200026897",
+      "https://world.openfoodfacts.org/product/7610200094025",
+      "https://migipedia.migros.ch/en/m-classic-msc-sardinen",
+      "https://migipedia.migros.ch/en/migros-sardines-in-tomato-sauce",
+      "https://migipedia.migros.ch/en/m-classic-msc-sardines-spicy-with-vegetables"
+    ],
+    "confidence": "medium",
+    "note": "OFF 7610200026880 (erfasst 2016, Herkunft Portugal): «Sardines*, huile d'olive, sel de cuisine. *sardines (Sardina pilchardus), pêchées dans l'Atlantique Nord-Est avec des sennes». MSC-Label laut Migipedia-Snippets auch bei Tomatensauce und pikant. Fanggebiet der aktuellen Packungen nicht gesehen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Sardinen ohne Haut & Gräten in Olivenöl",
+    "examples": [
+      "Migros Sardinen ohne Haut & Gräten, in Olivenöl 85 g"
+    ],
+    "species": "Sardine",
+    "wildOrFarmed": "wild",
+    "catchArea": "laut Kundenantwort Marokko",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: Bewertung der Fischprodukte mit dem M-Check «Fisch aus verantwortungsvollen Quellen» zusammen mit der Sustainable Fisheries Partnership (Mitglied seit 2022). Eine Regel für Sardinen oder Makrelen fand ich nicht.",
+      "urls": [
+        "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://migipedia.migros.ch/en/migros-sardines-skin-boneless-in-olive-oil?community=qanda"
+    ],
+    "confidence": "low",
+    "note": "Nur eine Antwort in der Migipedia-Fragerubrik (Suchsnippet): Sardinen aus Marokko, derzeit keine MSC-Fischerei verfügbar. Packung nicht gesehen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic MSC Sardellen",
+    "examples": [
+      "M-Classic MSC Sardellen Kantabrische Sardellen in Olivenöl",
+      "M-Classic MSC Sardellen in Sojaöl",
+      "M-Classic Sardellenfilets"
+    ],
+    "species": "Sardelle",
+    "wildOrFarmed": "wild",
+    "catchArea": "Nordostatlantik (FAO 27), Spanien",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: Bewertung der Fischprodukte mit dem M-Check «Fisch aus verantwortungsvollen Quellen» zusammen mit der Sustainable Fisheries Partnership (Mitglied seit 2022). Eine Regel für Sardinen oder Makrelen fand ich nicht.",
+      "urls": [
+        "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613312033371",
+      "https://migipedia.migros.ch/en/m-classic-msc-anchovies-cantabrian-anchovies-in-olive-oil-155930900000",
+      "https://migipedia.migros.ch/en/m-classic-msc-anchovies-in-soya-oil"
+    ],
+    "confidence": "low",
+    "note": "OFF 7613312033371 (erfasst 2016): «filets d'anchois, huile d'olive, sel de cuisine», Herkunft Nordostatlantik, Spanien, MSC. Aktuelle Packungen nur über Migipedia-Titel belegt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Mimare MSC (Sardinenfilets, Thon)",
+    "examples": [
+      "Mimare MSC Filets de sardines 70 g",
+      "Mimare MSC Thon mit Chili",
+      "Mimare MSC Thon au basilic",
+      "Mimare Sardellen (OFF 7613312028254, «Anchois européens 57% (Engraulis encrasicolus)», Ringwade)"
+    ],
+    "species": "Sardine (Sardina pilchardus); Echter Bonito (Katsuwonus pelamis)",
+    "wildOrFarmed": "wild",
+    "catchArea": "Sardinen: Nordostatlantik; Thon: westlicher Indischer Ozean",
+    "fishingMethod": "Thon: Haken und Leinen (laut Suchsnippet); Sardinen: nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: nur Thunfisch aus MSC-zertifizierter Fischerei oder aus Pole-and-Line-Fang; rosa Thon der Eigenmarke seit Ende 2013 auf Pole-and-Line (Malediven) umgestellt (Suchsnippets, Seiten nicht direkt lesbar).",
+      "urls": [
+        "https://migusto.migros.ch/de/tipps-und-tricks/glossar/thunfisch.html",
+        "https://migipedia.migros.ch/de/migros-rosa-thon-in-salzwasser-155133700000?community=qanda",
+        "https://www.migros.ch/de/unternehmen/medien/mitteilungen/show/news/medienmitteilungen/2013/thunfisch_nachhaltig.html"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://produits.migros.ch/mimare-msc-filets-de-sardines",
+      "https://produkte.migros.ch/mimare-msc-thon-mit-chili",
+      "https://world.openfoodfacts.org/product/7613312058329",
+      "https://world.openfoodfacts.org/product/7613312058343",
+      "https://world.openfoodfacts.org/product/7613312028254"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippet Sardinen: «Elaboré en France avec des sardines de l'Atlantique Nord-Est (pêche)». Thon mit Chili laut Snippet im westlichen Indischen Ozean mit Haken gefangen. OFF 7613312058343: «Bonite à ventre rayé (Katsuwonus pelamis) 80 %». Ob Mimare noch geführt wird, ist offen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros / M-Classic Makrelenfilets",
+    "examples": [
+      "Migros Makrelenfilets ohne Haut und Gräten in Olivenöl 90 g",
+      "M-Classic Filets de maquereaux"
+    ],
+    "species": "Makrele (Scomber scombrus)",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: Bewertung der Fischprodukte mit dem M-Check «Fisch aus verantwortungsvollen Quellen» zusammen mit der Sustainable Fisheries Partnership (Mitglied seit 2022). Eine Regel für Sardinen oder Makrelen fand ich nicht.",
+      "urls": [
+        "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://migipedia.migros.ch/en/migros-mackerel-fillets-skinless-and-boneless-in-olive-oil",
+      "https://world.openfoodfacts.org/product/7610200027061",
+      "https://world.openfoodfacts.org/product/7613312191040",
+      "https://world.openfoodfacts.org/product/7613312249215"
+    ],
+    "confidence": "low",
+    "note": "OFF: «maquereau (Scomber scombrus) 75%, huile d'olive, sel de cuisine». Die Packungen sind uneinheitlich: 7610200027061 und 7613312249215 ohne MSC, 7613312191040 mit MSC (erfasst 2019). Für die aktuelle Packung kein Fanggebiet und kein Label gesehen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros MSC Hering (Rollmops, Bismarck)",
+    "examples": [
+      "Migros Rollmops",
+      "Migros Bismarck-Hering"
+    ],
+    "species": "Atlantischer Hering (Clupea harengus)",
+    "wildOrFarmed": "wild",
+    "catchArea": "Nordostatlantik (FAO 27)",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: Bewertung der Fischprodukte mit dem M-Check «Fisch aus verantwortungsvollen Quellen» zusammen mit der Sustainable Fisheries Partnership (Mitglied seit 2022). Eine Regel für Sardinen oder Makrelen fand ich nicht.",
+      "urls": [
+        "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7617100242310",
+      "https://world.openfoodfacts.org/product/7617100242327",
+      "https://world.openfoodfacts.org/product/7617100242303"
+    ],
+    "confidence": "low",
+    "note": "Gekühlte Fischmarinaden. OFF (erfasst 2017/2021): «Filets de harengs de l'Atlantique 50%», Herkunft «ocean-atlantique-nord-est», hergestellt in Tschechien, MSC. Aktuelle Packung nicht gesehen."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Rio Mare (Migros)",
+    "examples": [
+      "Rio Mare Thonfisch ohne Öl",
+      "Rio Mare Thon in Olivenöl 104 g",
+      "Rio Mare Thon-Paté",
+      "Rio Mare Tonno per pasta"
+    ],
+    "species": "Thunfisch, Art auf den gesehenen Seiten nicht angegeben",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "Thonfisch ohne Öl: «mit der Angel gefangen» (Suchsnippet)",
+    "farmingCountry": null,
+    "certifications": [
+      "Dolphin Safe (Thon in Olivenöl 104 g)",
+      "MSC bei 1 von 12 Artikeln laut Filter"
+    ],
+    "brandPolicy": {
+      "text": "Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+      "urls": [
+        "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
+        "https://qualitaresponsabile.riomare.it/en/fishing/wwf/"
+      ]
+    },
+    "retailerRule": {
+      "text": "Migros: nur Thunfisch aus MSC-zertifizierter Fischerei oder aus Pole-and-Line-Fang; rosa Thon der Eigenmarke seit Ende 2013 auf Pole-and-Line (Malediven) umgestellt (Suchsnippets, Seiten nicht direkt lesbar).",
+      "urls": [
+        "https://migusto.migros.ch/de/tipps-und-tricks/glossar/thunfisch.html",
+        "https://migipedia.migros.ch/de/migros-rosa-thon-in-salzwasser-155133700000?community=qanda",
+        "https://www.migros.ch/de/unternehmen/medien/mitteilungen/show/news/medienmitteilungen/2013/thunfisch_nachhaltig.html"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://produkte.migros.ch/rio-mare-thonfisch-ohne-oel-155127600000",
+      "https://migipedia.migros.ch/en/tuna-rose-rio-mare-104g",
+      "https://migipedia.migros.ch/en/rio-mare-tuna-in-brine-155127200000",
+      "https://produkte.migros.ch/sortiment/supermarkt/lebensmittel?facets=brand~rio-mare",
+      "https://world.openfoodfacts.org/product/80040460",
+      "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
+      "https://qualitaresponsabile.riomare.it/en/fishing/wwf/"
+    ],
+    "confidence": "low",
+    "note": "Migros führt laut Filterseite 12 Rio-Mare-Artikel, der MSC-Filter zeigt 1 Treffer (welcher, ist im Snippet nicht ersichtlich). OFF 80040460 (Migros, 2017): «tuna, water, salt», Herkunft Thailand. Die Migros-Thunfischregel (MSC oder Pole-and-Line) gilt laut Migros für alle Thunfisch-Produkte, ich habe sie für Rio Mare nicht separat bestätigt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Petit Navire (Migros)",
+    "examples": [
+      "Petit Navire MSC Emietté de colin basilic 110 g"
+    ],
+    "species": "Alaska-Seelachs (Colin d'Alaska)",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": {
+      "text": "Thai Union (Petit Navire): Nachhaltigkeitsbericht 2025, «99% of sourced tuna from fisheries that are Marine Stewardship Council certified, in MSC assessment, or engaged in Fishery Improvement Projects». Keine FAD-Zusage auf dieser Seite. Ältere Berichte (2016) zeigen, dass Petit Navire FAD-Fang verteidigte.",
+      "urls": [
+        "https://www.thaiunion.com/newsroom/sustainability-and-csr/thai-union-marks-10-years-of-leadership-in-tuna-sustainability-new-2025-sustainability-report-detail",
+        "https://www.actunautique.com/2016/05/surpeche-petit-navire-repond-a-greenpeace-et-justifie-le-recours-aux-dcp.html"
+      ]
+    },
+    "retailerRule": {
+      "text": "Migros: Bewertung der Fischprodukte mit dem M-Check «Fisch aus verantwortungsvollen Quellen» zusammen mit der Sustainable Fisheries Partnership (Mitglied seit 2022). Eine Regel für Sardinen oder Makrelen fand ich nicht.",
+      "urls": [
+        "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://produits.migros.ch/petit-navire-msc-emiette-colin-basil",
+      "https://www.thaiunion.com/newsroom/sustainability-and-csr/thai-union-marks-10-years-of-leadership-in-tuna-sustainability-new-2025-sustainability-report-detail",
+      "https://www.actunautique.com/2016/05/surpeche-petit-navire-repond-a-greenpeace-et-justifie-le-recours-aux-dcp.html"
+    ],
+    "confidence": "low",
+    "note": "Migros listet je nach Seite 1 bis 4 Petit-Navire-Artikel; nur der Emietté de colin ist namentlich belegt (MSC im Namen). Die Thai-Union-Zahl betrifft Thunfisch, nicht Seelachs."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Albo MSC Thon blanc (Migros)",
+    "examples": [
+      "Albo MSC Thon blanc entier in Olivenöl 210 g"
+    ],
+    "species": "Weisser Thun (Thunnus alalunga)",
+    "wildOrFarmed": "wild",
+    "catchArea": "«Atlantique ou Pacifique» (OFF, Packung ohne Laden, Zuordnung unsicher)",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: nur Thunfisch aus MSC-zertifizierter Fischerei oder aus Pole-and-Line-Fang; rosa Thon der Eigenmarke seit Ende 2013 auf Pole-and-Line (Malediven) umgestellt (Suchsnippets, Seiten nicht direkt lesbar).",
+      "urls": [
+        "https://migusto.migros.ch/de/tipps-und-tricks/glossar/thunfisch.html",
+        "https://migipedia.migros.ch/de/migros-rosa-thon-in-salzwasser-155133700000?community=qanda",
+        "https://www.migros.ch/de/unternehmen/medien/mitteilungen/show/news/medienmitteilungen/2013/thunfisch_nachhaltig.html"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://produkte.migros.ch/albo-msc-thon-blanc-entier",
+      "https://migipedia.migros.ch/en/albo-msc-white-tuna-in-olive-oil-155127000000",
+      "https://world.openfoodfacts.org/product/8410032002248",
+      "https://world.openfoodfacts.org/product/2000000090455"
+    ],
+    "confidence": "low",
+    "note": "OFF 8410032002248 (Migros, 2016): «Thon Blanc (Germon), Huile D'Olive, Sel de Cuisine», MSC."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Albo Sardinen (Migros)",
+    "examples": [
+      "Albo Sardinas picantonas 85 g",
+      "Albo Sardinen in Olivenöl",
+      "Albo Sardinen in Tomatensauce"
+    ],
+    "species": "Sardine",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: Bewertung der Fischprodukte mit dem M-Check «Fisch aus verantwortungsvollen Quellen» zusammen mit der Sustainable Fisheries Partnership (Mitglied seit 2022). Eine Regel für Sardinen oder Makrelen fand ich nicht.",
+      "urls": [
+        "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://produkte.migros.ch/albo-sardinas-picantonas",
+      "https://migipedia.migros.ch/en/albo-sardines-in-olive-oil?community=details",
+      "https://www.migros.ch/it/product/155161100000"
+    ],
+    "confidence": "low",
+    "note": "Für die Sardinen zeigt das Snippet kein MSC und kein Fanggebiet."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Marie Elisabeth MSC Sardinen (Migros)",
+    "examples": [
+      "Marie Elisabeth MSC portugiesische Sardinen in Olivenöl 95 g"
+    ],
+    "species": "Sardine",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: Bewertung der Fischprodukte mit dem M-Check «Fisch aus verantwortungsvollen Quellen» zusammen mit der Sustainable Fisheries Partnership (Mitglied seit 2022). Eine Regel für Sardinen oder Makrelen fand ich nicht.",
+      "urls": [
+        "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://migipedia.migros.ch/en/marie-elisabeth-msc-portuguese-sardines-in-olive-oil",
+      "https://migipedia.migros.ch/en/marie-elisabeth-portuguese-sardines-in-olive-oil",
+      "https://world.openfoodfacts.org/product/5600324610012"
+    ],
+    "confidence": "low",
+    "note": "Migipedia-Snippet: MSC, 95 g. Hergestellt in Portugal (laut einer Markenseite von Júdice Fialho in Portimão). Fanggebiet nicht gesehen. «Portugiesisch» bezieht sich auf die Herstellung, nicht belegt auf den Fang."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Ramirez Sardinen (Migros)",
+    "examples": [
+      "Ramirez Sardines à la sauce tomate 125 g"
+    ],
+    "species": "Sardine (Sardina pilchardus)",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben («Produit issu de la pêche»)",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Migros: Bewertung der Fischprodukte mit dem M-Check «Fisch aus verantwortungsvollen Quellen» zusammen mit der Sustainable Fisheries Partnership (Mitglied seit 2022). Eine Regel für Sardinen oder Makrelen fand ich nicht.",
+      "urls": [
+        "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://produits.migros.ch/ramirez-sardines-a-la-sauce-tomate"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippet: Sardina pilchardus 65 %, Wasser, Tomate, Sojaöl, Salz; Herkunft nur «Produit issu de la pêche». Kein Label im Snippet."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop MSC Thunfisch rosa (Eigenmarke inkl. Qualité & Prix, Fine Food)",
+    "examples": [
+      "Thunfisch rose Nature MSC 3x155 g",
+      "Thunfisch rose in Öl MSC 3x155 g",
+      "Thon rosé au naturel MSC 155 g / 80 g",
+      "Thon rose in Sonnenblumenöl MSC 155 g",
+      "Thunfisch rosa in Olivenöl 155 g"
+    ],
+    "species": "Echter Bonito / Skipjack (Katsuwonus pelamis)",
+    "wildOrFarmed": "wild",
+    "catchArea": "Westlicher Indischer Ozean (FAO 51)",
+    "fishingMethod": "«Haken und Langleinen [Handleinen und Angelleinen [handbetrieben]]»; Olivenöl-Variante «hand lines and pole lines [LHP]»",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Coop (WWF-Partnerbericht 2023): Ziel 100 % des Fischsortiments aus WWF-empfehlenswerten oder akzeptablen Quellen, 2023 erreicht; 68,4 % mit Bio, ASC oder MSC (Ziel 79,5 % bis 2024). Gilt für das ganze Sortiment, nicht nur Eigenmarken.",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-coop-2023"
+      ]
+    },
+    "correctsItem": "co9d9533eb",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-mit-oel/thunfisch-rose-in-oel-msc-3x155g/p/4940563",
+      "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-ohne-oel/thunfisch-rose-nature-msc-3x155g/p/4940566",
+      "https://coop.ch/en/food/inventories/canned-conserved/fish/tuna-in-oil/thon-rose-in-sonnenblumenoel-msc/p/4304359",
+      "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-in-oil/tuna-pink-in-olive-oil/p/4767056",
+      "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-without-oil/tuna-pink-natural/p/3950231",
+      "https://world.openfoodfacts.org/product/7613413728541",
+      "https://world.openfoodfacts.org/product/7627534302207",
+      "https://wwf.ch/en/partner/partnership-with-coop-2023",
+      "https://gesetze.legal/eu/vo_eu_2013_1379/anhang_iii"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets von coop.ch (Seiten antworten mit 403): «THUNFISCH (gefangen im westlichen indischen Ozean, Haken und Langleinen [Handleinen und Angelleinen [handbetrieben]]), Sonnenblumenöl, Wasser, Kochsalz», produziert in Thailand. OFF 7613413728541: «Listao (pêché dans l'océan indien ouest, lignes et hameçon)». «Haken und Langleinen» ist die amtliche Fanggeräte-Kategorie (VO (EU) 1379/2013, Anhang III), die Unterart «Handleinen und Angelleinen (handbetrieben)» ist Angelfang."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop MSC Weisser Thon",
+    "examples": [
+      "MSC weisser Thon au naturel 4x155 g",
+      "Thon blanc au naturel 155 g",
+      "Thon blanc in Öl 155 g"
+    ],
+    "species": "Weisser Thun (Thunnus alalunga)",
+    "wildOrFarmed": "wild",
+    "catchArea": "Südwestpazifik (FAO 81); ältere Packung auch Nordostpazifik (FAO 67)",
+    "fishingMethod": "Haken und Leinen",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Coop (WWF-Partnerbericht 2023): Ziel 100 % des Fischsortiments aus WWF-empfehlenswerten oder akzeptablen Quellen, 2023 erreicht; 68,4 % mit Bio, ASC oder MSC (Ziel 79,5 % bis 2024). Gilt für das ganze Sortiment, nicht nur Eigenmarken.",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-coop-2023"
+      ]
+    },
+    "correctsItem": "co9d9533eb",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-ohne-oel/msc-weisser-thon-au-naturel-4x155g/p/7385376",
+      "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-in-oil/tuna-white-natural/p/5797889",
+      "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-in-oil/tuna-white-in-oil/p/4045427",
+      "https://world.openfoodfacts.org/product/7624841920988",
+      "https://world.openfoodfacts.org/product/7611654242284",
+      "https://wwf.ch/en/partner/partnership-with-coop-2023"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet: weisser Thun «caught in the Southwest Pacific by hooks and lines», MSC. OFF 7624841920988 (Pole & Line, erfasst 2021): «pêché dans le Pacifique Sud-Ouest [A] ou dans le Pacifique Nord-Est [B] ... lignes et hameçons»."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop MSC Sardinen",
+    "examples": [
+      "Sardinen in Olivenöl MSC 90 g",
+      "Qualité & Prix Sardinen ohne Haut und Gräten in Olivenöl",
+      "Sardinen pikant"
+    ],
+    "species": "Sardine (Sardina pilchardus)",
+    "wildOrFarmed": "wild",
+    "catchArea": "Nordostatlantik (FAO 27); pikant: Nordost- und Mittlerer Ostatlantik (FAO 27, 34)",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Coop (WWF-Partnerbericht 2023): Ziel 100 % des Fischsortiments aus WWF-empfehlenswerten oder akzeptablen Quellen, 2023 erreicht; 68,4 % mit Bio, ASC oder MSC (Ziel 79,5 % bis 2024). Gilt für das ganze Sortiment, nicht nur Eigenmarken.",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-coop-2023"
+      ]
+    },
+    "correctsItem": "co9d9533eb",
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/fish/pickled-fish-mussels/sardines-in-olive-oil-msc/p/3947656",
+      "https://world.openfoodfacts.org/product/7610846854786",
+      "https://world.openfoodfacts.org/product/7611654457411",
+      "https://world.openfoodfacts.org/product/7611654679875",
+      "https://wwf.ch/en/partner/partnership-with-coop-2023"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippet: «Sardines in Olive Oil MSC (90g)», Sardinen, Olivenöl, Salz, MSC. OFF 7610846854786: «sardines 75 %, (Sardina pilchardus, pêchees dans l'Atlantique Nord-Est)». Fanggebiet der aktuellen 90-g-Packung nicht gesehen."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop MSC Thunfisch geräuchert (gekühlt)",
+    "examples": [
+      "MSC Thunfisch geräuchert 100 g"
+    ],
+    "species": "Gelbflossenthun (Thunnus albacares)",
+    "wildOrFarmed": "wild",
+    "catchArea": "West- und Ostpazifik, Südwestpazifik (laut Suchsnippet)",
+    "fishingMethod": "«Umschliessungsnetze und Hebenetze [Ringwaden], Haken und Langleinen [Langleine [treibend]]» (laut Suchsnippet)",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Coop (WWF-Partnerbericht 2023): Ziel 100 % des Fischsortiments aus WWF-empfehlenswerten oder akzeptablen Quellen, 2023 erreicht; 68,4 % mit Bio, ASC oder MSC (Ziel 79,5 % bis 2024). Gilt für das ganze Sortiment, nicht nur Eigenmarken.",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-coop-2023"
+      ]
+    },
+    "correctsItem": "co9d9533eb",
+    "evidence": [
+      "https://www.coop.ch/en/food/meat-fish/packaged-fish/msc-thunfisch-geraeuchert/p/6717603"
+    ],
+    "confidence": "low",
+    "note": "Nur Zusammenfassung eines Suchergebnisses, kein wörtlicher Seitentext: «GELBFLOSSENTHUNFILET (gefangen im Westlichen und Östlichen Pazifischen Ozean, Südwestpazifik, Umschliessungsnetze und Hebenetze [Ringwaden], Haken und Langleinen [Langleine [treibend]])». Ob Ringwaden an Fischsammlern (FAD) eingesetzt werden, steht nicht da."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Rio Mare (Coop)",
+    "examples": [
+      "Rio Mare Thon in Olivenöl 104 g",
+      "Rio Mare Tuna in Olive Oil 208 g",
+      "Rio Mare Thon au naturel 112 g",
+      "Rio Mare Tuna nature 168 g / 224 g",
+      "Rio Mare Insalatissime Thunfischsalat mit Gerste & Dinkel 160 g"
+    ],
+    "species": "Insalatissime: «Euthynnus (Katsuwonus) pelamis»; übrige: nicht angegeben",
+    "wildOrFarmed": "wild",
+    "catchArea": "Thon in Olivenöl 104 g: «Indian Ocean, Eastern» (FAO 57); Insalatissime: «Pazifik, West Zentral» (FAO 71)",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC unklar; Coop-MSC-Filter listet Rio Mare, einzelne Artikel nicht bestätigt"
+    ],
+    "brandPolicy": {
+      "text": "Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+      "urls": [
+        "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
+        "https://qualitaresponsabile.riomare.it/en/fishing/wwf/"
+      ]
+    },
+    "retailerRule": {
+      "text": "Coop (WWF-Partnerbericht 2023): Ziel 100 % des Fischsortiments aus WWF-empfehlenswerten oder akzeptablen Quellen, 2023 erreicht; 68,4 % mit Bio, ASC oder MSC (Ziel 79,5 % bis 2024). Gilt für das ganze Sortiment, nicht nur Eigenmarken.",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-coop-2023"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-in-oil/rio-mare-thon-in-olivenoel/p/3465974",
+      "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-without-oil/rio-mare-thon-au-naturel/p/3466299",
+      "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-without-oil/rio-mare-tuna-nature/p/3567257",
+      "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-in-oil/rio-mare-tuna-in-olive-oil/p/3493135",
+      "https://www.coop.ch/de/lebensmittel/vorraete/konserven/essig-salatkonserven/salatkonserven/rio-mare-insalatissime-thunfischsalat-mit-gerste-dinkel/p/3567150",
+      "https://world.openfoodfacts.org/product/8004030101029",
+      "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
+      "https://qualitaresponsabile.riomare.it/en/fishing/wwf/"
+    ],
+    "confidence": "low",
+    "note": "Suchsnippets von coop.ch. Thon au naturel 112 g laut Snippet in Thailand produziert. OFF 8004030101029 (Coop, erfasst 2017): Label Angelfang, «Pacifique Ouest». Bolton meldet für 2024 99,7 % aus MSC oder FIP; FIP-Ware trägt kein MSC-Logo."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Saupiquet (Coop)",
+    "examples": [
+      "Saupiquet Thunfischfilets mit Zitrone 115 g"
+    ],
+    "species": "«Euthynnus (Katsuwonus) pelamis»",
+    "wildOrFarmed": "wild",
+    "catchArea": "Südostpazifik (FAO 87) (laut Suchsnippet)",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [],
+    "brandPolicy": {
+      "text": "Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+      "urls": [
+        "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
+        "https://qualitaresponsabile.riomare.it/en/fishing/wwf/"
+      ]
+    },
+    "retailerRule": {
+      "text": "Coop (WWF-Partnerbericht 2023): Ziel 100 % des Fischsortiments aus WWF-empfehlenswerten oder akzeptablen Quellen, 2023 erreicht; 68,4 % mit Bio, ASC oder MSC (Ziel 79,5 % bis 2024). Gilt für das ganze Sortiment, nicht nur Eigenmarken.",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-coop-2023"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-without-oil/saupiquet-tuna-fillets-with-lemon/p/3870789",
+      "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
+      "https://qualitaresponsabile.riomare.it/en/fishing/wwf/"
+    ],
+    "confidence": "low",
+    "note": "Laut Snippet online derzeit nicht erhältlich. Saupiquet gehört wie Rio Mare zu Bolton; das MSC-Ziel 2030 gilt nur für Rio Mare."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Petit Navire (Coop)",
+    "examples": [
+      "4 Artikel laut Filter, nicht namentlich gesehen"
+    ],
+    "species": "unbekannt",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [],
+    "brandPolicy": {
+      "text": "Thai Union (Petit Navire): Nachhaltigkeitsbericht 2025, «99% of sourced tuna from fisheries that are Marine Stewardship Council certified, in MSC assessment, or engaged in Fishery Improvement Projects». Keine FAD-Zusage auf dieser Seite. Ältere Berichte (2016) zeigen, dass Petit Navire FAD-Fang verteidigte.",
+      "urls": [
+        "https://www.thaiunion.com/newsroom/sustainability-and-csr/thai-union-marks-10-years-of-leadership-in-tuna-sustainability-new-2025-sustainability-report-detail",
+        "https://www.actunautique.com/2016/05/surpeche-petit-navire-repond-a-greenpeace-et-justifie-le-recours-aux-dcp.html"
+      ]
+    },
+    "retailerRule": {
+      "text": "Coop (WWF-Partnerbericht 2023): Ziel 100 % des Fischsortiments aus WWF-empfehlenswerten oder akzeptablen Quellen, 2023 erreicht; 68,4 % mit Bio, ASC oder MSC (Ziel 79,5 % bis 2024). Gilt für das ganze Sortiment, nicht nur Eigenmarken.",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-coop-2023"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/conserved-fish/c/m_0156",
+      "https://www.thaiunion.com/newsroom/sustainability-and-csr/thai-union-marks-10-years-of-leadership-in-tuna-sustainability-new-2025-sustainability-report-detail",
+      "https://www.actunautique.com/2016/05/surpeche-petit-navire-repond-a-greenpeace-et-justifie-le-recours-aux-dcp.html"
+    ],
+    "confidence": "low",
+    "note": "Die Coop-Kategorieseite zeigt laut Suchsnippet 4 Petit-Navire-Artikel; welche, war nicht ersichtlich."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Serrats MSC Thon blanc (Coop)",
+    "examples": [
+      "José Serrats Thon blanc (Germon) à l'huile d'olive"
+    ],
+    "species": "Weisser Thun (Germon)",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Coop (WWF-Partnerbericht 2023): Ziel 100 % des Fischsortiments aus WWF-empfehlenswerten oder akzeptablen Quellen, 2023 erreicht; 68,4 % mit Bio, ASC oder MSC (Ziel 79,5 % bis 2024). Gilt für das ganze Sortiment, nicht nur Eigenmarken.",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-coop-2023"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/8410040111116"
+    ],
+    "confidence": "low",
+    "note": "Nur OFF 8410040111116 (Laden Coop, erfasst 2017): «Aus einer MSC-zertifizierten nachhaltigen Fischerei». Ob Coop den Artikel heute führt, habe ich nicht bestätigt."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Almare Seafood MSC Thunfisch und Heringsfilets",
+    "examples": [
+      "Thunfischfilets in Sonnenblumenöl 140 g",
+      "Mini Dosen Thunfisch in Saft & Aufguss 168 g",
+      "Mini Dosen Thunfisch in Sonnenblumenöl 168 g",
+      "Thunfischsalate Linse, Pasta, Mexikanisch, Couscous 160 g",
+      "Heringsfilet in Tomatencreme (Tomatensauce, Asia-Cock, Curry/Ananas) 200 g"
+    ],
+    "species": "Thunfisch (Art nicht angegeben); Hering",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Aldi Suisse, Fisch-Einkaufspolitik (Stand November 2024, nur über Suchsnippet gelesen): Wildfang aus MSC oder einem anderen GSSI-anerkannten Standard, aus Fischerei-Verbesserungsprojekten (FIP) mit Rating A bis C oder vom NGO-Partner als empfehlenswert eingestuft; Thunfisch aus MSC/GSSI oder von ISSF-Mitgliedern; Zucht ASC, BAP 4 Sterne, GLOBALG.A.P. oder Bio.",
+      "urls": [
+        "https://www.aldi-suisse.ch/content/dam/aldi/ch/2024/nachhaltigkeit/brosch%C3%BCren-und-downloads/2412_fisch_einkaufspolitik/2408_A4_Fisch_Einkauf_DE_V4_FINAL.pdf"
+      ]
+    },
+    "correctsItem": "alc8ed2afe",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischfilets-in-sonnenblumenoel-000000000000487506",
+      "https://www.aldi-suisse.ch/de/produkt/almare-seafood-mini-dosen-thunfisch-in-saft-aufguss-000000000639820001",
+      "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsalate-mexikanisch-000000000591612003",
+      "https://www.aldi-suisse.ch/de/produkt/almare-seafood-heringsfilet-tomatocreme-tomatensauce-000000000110697001",
+      "https://www.aldi-suisse.ch/de/produkte/fisch/konserven/k/158816141843304104"
+    ],
+    "confidence": "high",
+    "note": "Korrektur: Der bestehende Eintrag «Wildfisch ohne Label» nennt Almare Thunfisch und Hering. Auf aldi-suisse.ch zeigen diese Produktseiten das MSC-Logo (Alt-Text «MSC blue certification label with checkmark fish icon»). Thunfischsalate, Linse/Pasta/Couscous: nur die Mexikanisch-Seite geprüft. Fanggebiet steht auf keiner Seite."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Almare Seafood Thunfischfilets 150 g und Sardellenfilets (ohne Label)",
+    "examples": [
+      "Thunfischfilets 150 g",
+      "Sardellenfilets Knoblauch-Peter 50 g",
+      "Sardellenfilets Chilipfeffer 50 g",
+      "Sardellenfilets Sonnenblumenöl 50 g"
+    ],
+    "species": "Thunfisch; Sardelle",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Aldi Suisse, Fisch-Einkaufspolitik (Stand November 2024, nur über Suchsnippet gelesen): Wildfang aus MSC oder einem anderen GSSI-anerkannten Standard, aus Fischerei-Verbesserungsprojekten (FIP) mit Rating A bis C oder vom NGO-Partner als empfehlenswert eingestuft; Thunfisch aus MSC/GSSI oder von ISSF-Mitgliedern; Zucht ASC, BAP 4 Sterne, GLOBALG.A.P. oder Bio.",
+      "urls": [
+        "https://www.aldi-suisse.ch/content/dam/aldi/ch/2024/nachhaltigkeit/brosch%C3%BCren-und-downloads/2412_fisch_einkaufspolitik/2408_A4_Fisch_Einkauf_DE_V4_FINAL.pdf"
+      ]
+    },
+    "correctsItem": "alc8ed2afe",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischfilets-000000000000109585",
+      "https://www.aldi-suisse.ch/de/produkt/almare-seafood-sardellenfilets-knoblauch-peter-000000000706292001",
+      "https://www.aldi-suisse.ch/de/produkt/almare-seafood-sardellenfilets-sonnenblumenoel-000000000706292004"
+    ],
+    "confidence": "medium",
+    "note": "Auf diesen Seiten kein Label-Bild und kein Label im Namen. Das heisst nicht sicher, dass die Packung kein MSC trägt. OFF zeigt ältere Almare-Thunfischfilets teils mit MSC (4061459274950)."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Gourmet Finest Cuisine MSC Ostsee Sardinen und Thunfisch in Rapsöl",
+    "examples": [
+      "Ostsee Sardinen Olivenöl / Limone-Thymian / Trüffel 84 g",
+      "Thunfisch in Rapsöl / mit Chilli / mit schwarzem Pfeffer und Zitrone 104 g (Aktion ab 30.11.2026)"
+    ],
+    "species": "nicht angegeben («Ostsee Sardinen»)",
+    "wildOrFarmed": "wild",
+    "catchArea": "Ostsee nur im Produktnamen",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Aldi Suisse, Fisch-Einkaufspolitik (Stand November 2024, nur über Suchsnippet gelesen): Wildfang aus MSC oder einem anderen GSSI-anerkannten Standard, aus Fischerei-Verbesserungsprojekten (FIP) mit Rating A bis C oder vom NGO-Partner als empfehlenswert eingestuft; Thunfisch aus MSC/GSSI oder von ISSF-Mitgliedern; Zucht ASC, BAP 4 Sterne, GLOBALG.A.P. oder Bio.",
+      "urls": [
+        "https://www.aldi-suisse.ch/content/dam/aldi/ch/2024/nachhaltigkeit/brosch%C3%BCren-und-downloads/2412_fisch_einkaufspolitik/2408_A4_Fisch_Einkauf_DE_V4_FINAL.pdf"
+      ]
+    },
+    "correctsItem": "alc8ed2afe",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-ostsee-sardinen-olivenoel-000000000528032003",
+      "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-thunfisch-in-rapsoel-000000000265092003",
+      "https://world.openfoodfacts.org/product/4061461499938"
+    ],
+    "confidence": "high",
+    "note": "Korrektur: Der bestehende Eintrag nennt Gourmet Ostsee-Sardinen und Thunfisch als «ohne Label». Beide Produktseiten zeigen das MSC-Logo. Sardinen saisonal, Thunfisch Aktionsartikel. OFF 4061461499938 (Gourmet, 2024): «Thunfischfiletstücke (65%), Rapsöl, schwarzer Pfeffer», MSC."
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Cucina Nobile Antipasti di Mare (Aktion)",
+    "examples": [
+      "Meeresfrüchtesalat 190 g",
+      "Meeresfrüchte nach venezianischer Art 190 g",
+      "Tintenfisch-Tentakel 190 g"
+    ],
+    "species": "Meeresfrüchte, Tintenfisch",
+    "wildOrFarmed": "unbekannt",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Aldi Suisse, Fisch-Einkaufspolitik (Stand November 2024, nur über Suchsnippet gelesen): Wildfang aus MSC oder einem anderen GSSI-anerkannten Standard, aus Fischerei-Verbesserungsprojekten (FIP) mit Rating A bis C oder vom NGO-Partner als empfehlenswert eingestuft; Thunfisch aus MSC/GSSI oder von ISSF-Mitgliedern; Zucht ASC, BAP 4 Sterne, GLOBALG.A.P. oder Bio.",
+      "urls": [
+        "https://www.aldi-suisse.ch/content/dam/aldi/ch/2024/nachhaltigkeit/brosch%C3%BCren-und-downloads/2412_fisch_einkaufspolitik/2408_A4_Fisch_Einkauf_DE_V4_FINAL.pdf"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkte/fisch/konserven/k/158816141843304104"
+    ],
+    "confidence": "low",
+    "note": "Aktionsartikel ab 30.11.2026, nur aus der Kategorieliste; kein Label genannt, Produktseiten nicht geöffnet."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Nixe MSC Thunfisch und Heringsfilets",
+    "examples": [
+      "MSC Thunfisch in Sonnenblumenöl",
+      "MSC Thunfisch in eigenem Saft",
+      "MSC Thunfisch im eigenen Saft 3x80 g",
+      "MSC Thunfisch Skipjack",
+      "MSC Thunfisch XXL in Sonnenblumenöl",
+      "MSC Thunfisch 145 g",
+      "MSC Weisser Thunfisch 200 g",
+      "MSC Thunfischsalat 160 g",
+      "MSC Heringsfilets 200 g"
+    ],
+    "species": "Thunfisch (Skipjack bei einem Artikel); Hering",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben (Shopseite); OFF: Mauritius, Papua-Neuguinea bei Thunfisch im eigenen Saft",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Lidl Schweiz (WWF-Partnerbericht GJ 2025): in der Dauerlistung nur Fisch mit WWF-Score 1 bis 2 oder Bio, ASC, MSC, erreicht 100 %; 95,84 % Umsatzanteil mit Bio, ASC oder MSC im ganzen Sortiment. Aktionsartikel ausgenommen.",
+      "urls": [
+        "https://www.wwf.ch/en/partner/partnership-with-lidl-switzerland-2025"
+      ]
+    },
+    "correctsItem": "li69e5ee95",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14454/s/msc-thunfisch-in-sonnenblumenoel-0152886/category/2/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14455/s/msc-thunfisch-in-eigenem-saft-0152887/category/2/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14457/s/msc-thunfisch-skipjack-0160534/category/2/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16494/s/msc-weisser-thunfisch-0193805/category/2/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14114/s/msc-thunfischsalat-0140445/category/2/",
+      "https://world.openfoodfacts.org/product/4056489254683",
+      "https://world.openfoodfacts.org/product/4056489147107",
+      "https://www.wwf.ch/en/partner/partnership-with-lidl-switzerland-2025"
+    ],
+    "confidence": "medium",
+    "note": "sortiment.lidl.ch zeigt nur Name, Marke Nixe und Preis, MSC steht im Namen. OFF 4056489254683 (2021): «77% Thunfisch, Wasser, Speisesalz», Herkunft Mauritius, Papua-Neuguinea. Bestätigt den bestehenden MSC-Eintrag, Fanggebiet fehlt."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Rio Mare MSC (Lidl)",
+    "examples": [
+      "Rio Mare MSC Thunfisch 320 g Abtropfgewicht",
+      "Rio Mare Insalatissime MSC 2x160 g"
+    ],
+    "species": "nicht angegeben",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": {
+      "text": "Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+      "urls": [
+        "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
+        "https://qualitaresponsabile.riomare.it/en/fishing/wwf/"
+      ]
+    },
+    "retailerRule": {
+      "text": "Lidl Schweiz (WWF-Partnerbericht GJ 2025): in der Dauerlistung nur Fisch mit WWF-Score 1 bis 2 oder Bio, ASC, MSC, erreicht 100 %; 95,84 % Umsatzanteil mit Bio, ASC oder MSC im ganzen Sortiment. Aktionsartikel ausgenommen.",
+      "urls": [
+        "https://www.wwf.ch/en/partner/partnership-with-lidl-switzerland-2025"
+      ]
+    },
+    "correctsItem": "li69e5ee95",
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14824/s/rio-mare-msc-thunfisch-5109900/category/2/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/20326/s/rio-mare-insalatissime-msc-5113738/category/2/",
+      "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
+      "https://qualitaresponsabile.riomare.it/en/fishing/wwf/"
+    ],
+    "confidence": "medium",
+    "note": "MSC im Produktnamen auf sortiment.lidl.ch; die Seiten enthalten keine Zutaten oder Fanggebiete."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Italiamo Miesmuscheln in Tomatensauce",
+    "examples": [
+      "Miesmuscheln Tomatensauce 350 g"
+    ],
+    "species": "Miesmuschel",
+    "wildOrFarmed": "unbekannt",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "ASC",
+      "MSC (laut Produktseite, welches Label für diese Packung gilt, ist offen)"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Lidl Schweiz (WWF-Partnerbericht GJ 2025): in der Dauerlistung nur Fisch mit WWF-Score 1 bis 2 oder Bio, ASC, MSC, erreicht 100 %; 95,84 % Umsatzanteil mit Bio, ASC oder MSC im ganzen Sortiment. Aktionsartikel ausgenommen.",
+      "urls": [
+        "https://www.wwf.ch/en/partner/partnership-with-lidl-switzerland-2025"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16892/s/miesmuscheln-tomatensauce-6000047/category/2/"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch zeigt unter dem Namen «Miesmuscheln Tomatensauce ASC, MSC». Ob die Muscheln aus Zucht (ASC) oder Wildfang (MSC) stammen, steht nicht auf der Seite; keine Zutaten online."
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "nautica MSC Surimi Sticks",
+    "examples": [
+      "MSC Surimi Sticks 405 g"
+    ],
+    "species": "nicht angegeben",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Lidl Schweiz (WWF-Partnerbericht GJ 2025): in der Dauerlistung nur Fisch mit WWF-Score 1 bis 2 oder Bio, ASC, MSC, erreicht 100 %; 95,84 % Umsatzanteil mit Bio, ASC oder MSC im ganzen Sortiment. Aktionsartikel ausgenommen.",
+      "urls": [
+        "https://www.wwf.ch/en/partner/partnership-with-lidl-switzerland-2025"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14127/s/msc-surimi-sticks-5601454/category/2/"
+    ],
+    "confidence": "medium",
+    "note": "Gekühlt. MSC im Produktnamen, Fischart und Fanggebiet nicht auf der Seite."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner MSC Thon rosa",
+    "examples": [
+      "Denner Thon rosa in Sonnenblumenöl 6x155 g",
+      "Denner Thon rosa in Salzwasser 6x155 g",
+      "Denner Rosa Thon in Sonnenblumenöl 3x100 g",
+      "Denner Insalata di tonno western"
+    ],
+    "species": "Echter Bonito («thon listao»)",
+    "wildOrFarmed": "wild",
+    "catchArea": "Indischer Ozean (OFF, ältere Packung)",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Denner (WWF-Partnerbericht 2021): Ziel 100 % aus WWF-empfehlenswerten oder akzeptablen Quellen; Umsatzanteil Bio, ASC, MSC 2021 bei 80,3 % (Suchsnippet, neuerer Bericht nicht gefunden).",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-denner-2021"
+      ]
+    },
+    "correctsItem": "de56dc28a8",
+    "evidence": [
+      "https://www.denner.ch/de/aktionen-und-sortiment/denner-rosa-thon~p1002690",
+      "https://www.denner.ch/de/aktionen/denner-thon-rosa~p1002689",
+      "https://world.openfoodfacts.org/product/7610029185287",
+      "https://world.openfoodfacts.org/product/7610029167351",
+      "https://world.openfoodfacts.org/product/7610029206517"
+    ],
+    "confidence": "medium",
+    "note": "denner.ch nennt «Labels und Auszeichnungen: MSC» (laut Suchsnippet; im abgerufenen HTML ist das Label nur als Bild vorhanden). OFF 7610029185287 (2019): «thon listao, eau, sel de cuisine», Herkunft Indischer Ozean, Thailand. Ergänzt «Herkunft unklar» im bestehenden Eintrag, aber nur mit einer älteren Packung."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Rio Mare Insalatissime MSC (Denner)",
+    "examples": [
+      "Rio Mare Insalatissime Couscous 4x160 g"
+    ],
+    "species": "nicht angegeben",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [
+      "MSC"
+    ],
+    "brandPolicy": {
+      "text": "Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+      "urls": [
+        "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
+        "https://qualitaresponsabile.riomare.it/en/fishing/wwf/"
+      ]
+    },
+    "retailerRule": {
+      "text": "Denner (WWF-Partnerbericht 2021): Ziel 100 % aus WWF-empfehlenswerten oder akzeptablen Quellen; Umsatzanteil Bio, ASC, MSC 2021 bei 80,3 % (Suchsnippet, neuerer Bericht nicht gefunden).",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-denner-2021"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://www.denner.ch/fr/actions/salade-de-thon-couscous-insalatissime-rio-mare~p1023571",
+      "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
+      "https://qualitaresponsabile.riomare.it/en/fishing/wwf/"
+    ],
+    "confidence": "medium",
+    "note": "Aktionsseite, laut Suchsnippet «Labels et distinctions: MSC». Andere Rio-Mare-Artikel bei Denner nicht gefunden."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Marie Elisabeth Sardinen ohne Haut und Gräten (Denner)",
+    "examples": [
+      "Marie Elisabeth Sardinen ohne Haut und Gräten in Olivenöl 85 g"
+    ],
+    "species": "Sardine",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Denner (WWF-Partnerbericht 2021): Ziel 100 % aus WWF-empfehlenswerten oder akzeptablen Quellen; Umsatzanteil Bio, ASC, MSC 2021 bei 80,3 % (Suchsnippet, neuerer Bericht nicht gefunden).",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-denner-2021"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://test.denner.ch/de/aktionen/"
+    ],
+    "confidence": "low",
+    "note": "Nur ein Suchsnippet einer Aktionsseite auf der Test-Subdomain; Label und Datum unbekannt."
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Rizzoli Tonno (Denner)",
+    "examples": [
+      "Rizzoli Tonno (MSC)",
+      "Rizzoli Tonno in olio d'oliva"
+    ],
+    "species": "Thunfisch",
+    "wildOrFarmed": "wild",
+    "catchArea": "nicht angegeben",
+    "fishingMethod": "nicht angegeben",
+    "farmingCountry": null,
+    "certifications": [],
+    "brandPolicy": null,
+    "retailerRule": {
+      "text": "Denner (WWF-Partnerbericht 2021): Ziel 100 % aus WWF-empfehlenswerten oder akzeptablen Quellen; Umsatzanteil Bio, ASC, MSC 2021 bei 80,3 % (Suchsnippet, neuerer Bericht nicht gefunden).",
+      "urls": [
+        "https://wwf.ch/en/partner/partnership-with-denner-2021"
+      ]
+    },
+    "correctsItem": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/8005960511780",
+      "https://world.openfoodfacts.org/product/8005960511803"
+    ],
+    "confidence": "low",
+    "note": "Nur Open Food Facts (Laden «denner», erfasst 2021): 8005960511780 mit MSC, 8005960511803 ohne Label. Ob Denner Rizzoli heute führt, ist nicht bestätigt."
+  }
+]
