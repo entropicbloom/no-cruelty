@@ -1,7 +1,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { allLabelsByProductType, allProductTypes } from "./sources";
 
-const MODEL = process.env.VISION_MODEL ?? "claude-sonnet-4-6";
+const MODEL = process.env.VISION_MODEL ?? "claude-sonnet-5-5";
 
 const client = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY,
@@ -34,7 +34,7 @@ If the product is clearly an animal product but doesn't match any of the keys ab
 KNOWN LABELS per product type (you may emit close variants — fuzzy matching is done downstream):
 ${labelLines}
 
-For labels, list ALL plausible candidates you see — official welfare/bio labels (e.g. "Bio Knospe", "Demeter", "IP-SUISSE"), retailer welfare brands (e.g. "Coop Naturafarm", "Migros Bio"), and the bare store/price-line (e.g. "M-Budget", "Prix Garantie", "M-Classic"). Include foreign-language equivalents when visible. If you see no labels and the product looks like a generic supermarket item, emit the relevant baseline ("CH-Gesetzgebung" for Swiss origin without label, "EU Gesetzgebung" for EU origin without label, "Weltweit ohne geprüfte Standards" for non-EU import without label).
+For labels, list the labels PRINTED on the pack — official welfare/bio labels (e.g. "Bio Knospe", "Demeter", "IP-SUISSE"), retailer welfare brands (e.g. "Coop Naturafarm", "Migros Bio"), and the bare store/price-line (e.g. "M-Budget", "Prix Garantie", "M-Classic"). Include foreign-language equivalents when visible. Do not add labels the pack does not show, even if a printed label implies them (e.g. no "BTS + RAUS" for a Naturafarm pack). Only if you see no labels and the product looks like a generic supermarket item, emit the relevant baseline ("CH-Gesetzgebung" for Swiss origin without label, "EU Gesetzgebung" for EU origin without label, "Weltweit ohne geprüfte Standards" for non-EU import without label). Origin marks without a welfare standard (e.g. "Schweizer Fleisch", "CH Fleisch", "Viande Suisse", a Swiss cross) count as no label: emit the baseline for that origin as well.
 
 Confidence:
 - high: product type is unambiguous AND at least one label is clearly readable
@@ -46,6 +46,9 @@ Always call the identify_product tool. Never reply in plain text.`;
 
 const IDENTIFY_TOOL = {
   name: "identify_product",
+  // strict: the input always matches the schema. Sonnet 5.5 does not accept a forced
+  // tool_choice, so the prompt asks for the tool and the response is checked below.
+  strict: true,
   description: "Return the identified animal product type and visible welfare/brand labels.",
   input_schema: {
     type: "object" as const,
@@ -74,32 +77,41 @@ const IDENTIFY_TOOL = {
   },
 };
 
-export async function identifyFromImage(opts: {
-  base64: string;
-  mediaType: "image/jpeg" | "image/png" | "image/webp" | "image/gif";
-}): Promise<VisionIdentification> {
-  const response = await client.messages.create({
+/** Request body for one photo. Exported so a script can test it with an image URL. */
+export function visionRequest(image: Anthropic.ImageBlockParam) {
+  return {
     model: MODEL,
-    max_tokens: 512,
+    max_tokens: 1024,
+    // Sonnet 5.5: no reasoning before the tool call, keeps a scan within the worker's wall time
+    thinking: { type: "between_tools" },
     system: buildSystemPrompt(),
     tools: [IDENTIFY_TOOL],
-    tool_choice: { type: "tool", name: "identify_product" },
+    tool_choice: { type: "auto" },
     messages: [
       {
-        role: "user",
+        role: "user" as const,
         content: [
+          image,
           {
-            type: "image",
-            source: { type: "base64", media_type: opts.mediaType, data: opts.base64 },
-          },
-          {
-            type: "text",
-            text: "Identify the animal product type and any welfare-relevant labels you can see.",
+            type: "text" as const,
+            text: "Identify the animal product type and any welfare-relevant labels you can see. Answer only by calling identify_product.",
           },
         ],
       },
     ],
-  });
+  };
+}
+
+export async function identifyFromImage(opts: {
+  base64: string;
+  mediaType: "image/jpeg" | "image/png" | "image/webp" | "image/gif";
+}): Promise<VisionIdentification> {
+  const body = visionRequest({ type: "image", source: { type: "base64", media_type: opts.mediaType, data: opts.base64 } });
+  // fields newer than the installed SDK's types (strict, thinking between_tools) pass through as-is
+  const response = (await client.messages.create(body as unknown as Anthropic.MessageCreateParamsNonStreaming)) as Anthropic.Message;
+  if ((response.stop_reason as string) === "refusal") {
+    throw new Error("Das Foto konnte nicht ausgewertet werden.");
+  }
 
   const toolUse = response.content.find((c) => c.type === "tool_use");
   if (!toolUse || toolUse.type !== "tool_use") {

@@ -48,7 +48,7 @@ Cloudflare Workers free tier: 30 s wall time per request, 100 k req/day. Anthrop
 - The LLM-research source is registered dynamically by `lib/llm-db.ts` via `registerExtraSource()`.
 - Matching (`matchesIn` in `lib/sources.ts`), per detected label: (1) exact name; (2) otherwise every entry containing all its words (a word may be the start of an entry word, «Freiland» → «Freilandhaltung»), retried without a store name («Coop Naturaplan»); (3) only then fuzzy `similarity()` (threshold 0.55, substring on word boundaries). Labels of only generic words («Bio», «Eier Schweiz»; `GENERIC_WORDS`) never match, except label phrases like «Bio Suisse» and a store name plus a word («Migros Bio»); the retry without the store name needs a distinctive word too. An entry with qualifier words (bio, demeter, knospe, kagfreiland, naturafarm, natura, silvestri, qualite, ip) matches only if the pack shows all of them (Naturaplan and Knospe imply bio, «Bio Suisse» implies Knospe).
 - Current curated source: `sts-label-kompass.json`, **generated** at the end of `scripts/build_shop_catalog.py`: the 66 Kompass ratings, catalog items with a Kompass grade as aliases (e.g. «Migros Bio Rind» → Knospe) and «Naturaplan Bio» → Knospe per product type (198 entries). Tiers SEHR_GUT/GUT/AUSREICHEND/UNBEFRIEDIGEND, metric `points`, `floor` flag.
-- Sort (`sortMatches`): non-AI first, then match score, then the worse rating (grade, then points) first: among equally good matches the scanner shows the cautious one. Labels sold only as unrated `floor` items without a grade (e.g. Retour aux Sources) are not in the scanner source and give no match.
+- Sort (`sortMatches`): non-AI first, then match score, then the worse rating (grade, then points) first: among equally good matches the scanner shows the cautious one. Baselines (CH/EU-Gesetzgebung, Weltweit) are dropped when a rated label matched surely (score ≥ 0.7); the prompt asks for printed labels only, not implied ones (no «BTS + RAUS» for Naturafarm), and for the baseline when the pack shows only an origin mark. Labels sold only as unrated `floor` items without a grade (e.g. Retour aux Sources) are not in the scanner source and give no match.
 
 ## LLM-DB persistence
 
@@ -60,10 +60,10 @@ When you do swap to KV: keep the `findCached`/`persist` API signatures identical
 
 Defaults set in code:
 
-- Vision: `claude-sonnet-4-6` (override with `VISION_MODEL`)
+- Vision: `claude-sonnet-5-5` (override with `VISION_MODEL`)
 - Research: `claude-sonnet-4-6` (override with `RESEARCH_MODEL`)
 
-Both use `tool_choice` to force structured output.
+Vision (Sonnet 5.5) cannot force a tool (`tool_choice` any/tool returns 400): it uses `tool_choice: auto`, a `strict` tool, `thinking: {type: "between_tools"}` (no reasoning, about 3 s per scan) and asks for the tool in the prompt. The installed SDK (0.32) lacks types for these fields, the body is passed through with a cast. Research still uses `claude-sonnet-4-6` with a forced tool; switching it needs the same changes and `web_search_20260209`.
 
 - Vision (`lib/vision.ts`) uses the `identify_product` tool with `productType` enum and free-form `labels` array; downstream fuzzy match catches variants. System prompt embeds the full catalog (198 labels).
 - Research (`lib/research.ts`) uses Anthropic `web_search_20250305` (beta tool) plus a `report_research` tool. Multi-turn loop, default 6 turns and 8 searches. Wall-time-sensitive on Cloudflare free tier.
@@ -87,7 +87,7 @@ The "KI-Tiefenrecherche" (`ResearchPanel` in `app/Scanner.tsx`) is **not rendere
 |------|------|-------|
 | `ANTHROPIC_API_KEY` | **Secret** (not Plaintext) | Required |
 | `NODE_VERSION` | Plaintext | `20` |
-| `VISION_MODEL` | Plaintext (optional) | Defaults to `claude-sonnet-4-6` |
+| `VISION_MODEL` | Plaintext (optional) | Defaults to `claude-sonnet-5-5`; another model needs code changes (`between_tools` thinking is Sonnet 5.5 only) |
 | `RESEARCH_MODEL` | Plaintext (optional) | Defaults to `claude-sonnet-4-6` |
 | `RESEARCH_MAX_TURNS` | Plaintext (optional) | Defaults to `6` |
 | `RESEARCH_MAX_SEARCHES` | Plaintext (optional) | Defaults to `8` |

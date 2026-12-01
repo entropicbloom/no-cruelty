@@ -185,6 +185,8 @@ export function matchesIn(
   return out;
 }
 
+const BASELINES = new Set(["CH-Gesetzgebung", "EU Gesetzgebung", "Weltweit ohne geprüfte Standards"].map(normalize));
+
 export interface LookupInput {
   productType: string | null;
   candidateLabels: string[];
@@ -203,5 +205,10 @@ export function lookup({ productType, candidateLabels }: LookupInput): LookupMat
     seen.add(k);
     return true;
   });
-  return sortMatches(deduped);
+  // The baselines ("CH-Gesetzgebung" etc.) stand for packs without a label. If the pack also shows a
+  // rated label, the baseline is not a second candidate for the same pack.
+  // Only a sure match (exact name or all words, not fuzzy) replaces the baseline.
+  const labelled = deduped.filter((m) => !BASELINES.has(normalize(m.entry.label)));
+  const sure = labelled.some((m) => m.matchScore >= 0.7);
+  return sortMatches(sure ? labelled : deduped);
 }
