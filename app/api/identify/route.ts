@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { identifyFromImage } from "@/lib/vision";
-import { allProductTypes, lookup, sortMatches } from "@/lib/sources";
-import { lookupAi } from "@/lib/llm-db";
+import { allProductTypes, lookup } from "@/lib/sources";
 import type { IdentifyResult } from "@/lib/types";
 
 export const runtime = "edge";
@@ -21,14 +20,10 @@ export async function POST(req: NextRequest): Promise<NextResponse<IdentifyResul
     const base64 = m[3];
 
     const vision = await identifyFromImage({ base64, mediaType });
-    const curated = lookup({
+    const matches = lookup({
       productType: vision.productType,
       candidateLabels: vision.labels,
     });
-    const ai = vision.productType
-      ? lookupAi(vision.productType, vision.labels)
-      : [];
-    const matches = sortMatches([...curated, ...ai]);
 
     const types = allProductTypes();
     const result: IdentifyResult = {

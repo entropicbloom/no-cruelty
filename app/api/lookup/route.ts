@@ -1,6 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { allProductTypes, lookup, sortMatches } from "@/lib/sources";
-import { lookupAi } from "@/lib/llm-db";
+import { allProductTypes, lookup } from "@/lib/sources";
 import type { IdentifyResult } from "@/lib/types";
 
 export const runtime = "edge";
@@ -13,9 +12,7 @@ export async function POST(req: NextRequest): Promise<NextResponse<IdentifyResul
     if (!productType || !label) {
       return NextResponse.json({ error: "productType and label are required" }, { status: 400 });
     }
-    const curated = lookup({ productType, candidateLabels: [label] });
-    const ai = lookupAi(productType, [label]);
-    const matches = sortMatches([...curated, ...ai]);
+    const matches = lookup({ productType, candidateLabels: [label] });
     const types = allProductTypes();
     return NextResponse.json({
       productType,
