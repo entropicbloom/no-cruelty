@@ -77,65 +77,6 @@ export default function Scanner() {
   );
 }
 
-function ResearchPanel({
-  productType,
-  label,
-  onResult,
-}: {
-  productType: string;
-  label: string;
-  onResult: (r: IdentifyResult) => void;
-}) {
-  const [state, setState] = useState<"idle" | "loading" | "error">("idle");
-  const [err, setErr] = useState<string | null>(null);
-
-  async function run() {
-    setState("loading");
-    setErr(null);
-    try {
-      const res = await fetch("/api/research", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ productType, label }),
-      });
-      const json = await res.json();
-      if (!res.ok) throw new Error(json.error ?? "Recherche fehlgeschlagen");
-      onResult(json as IdentifyResult);
-      setState("idle");
-    } catch (e) {
-      setErr(e instanceof Error ? e.message : String(e));
-      setState("error");
-    }
-  }
-
-  if (state === "loading") {
-    return (
-      <div className="rounded-2xl border border-line bg-white p-4 text-[13px] text-muted">
-        Tiefenrecherche läuft… kann bis zu einer Minute dauern.
-      </div>
-    );
-  }
-  if (state === "error") {
-    return (
-      <div className="flex flex-col gap-2">
-        <Notice error>{err ?? "Recherche fehlgeschlagen."}</Notice>
-        <button onClick={run} className="rounded-2xl border border-line bg-white py-3 text-[14px] text-ink">
-          Erneut versuchen
-        </button>
-      </div>
-    );
-  }
-  return (
-    <button
-      onClick={run}
-      className="rounded-2xl border border-line bg-white py-3 text-[14px] text-ink"
-    >
-      KI-Tiefenrecherche starten · Ergebnis wird für alle gespeichert
-    </button>
-  );
-}
-
-
 function CameraPanel({ busy, preview, onPick }: { busy: boolean; preview: string | null; onPick: () => void }) {
   return (
     <div className="flex flex-col gap-3">
@@ -207,9 +148,6 @@ function ResultPanel({ result }: { result: IdentifyResult }) {
     );
   }
 
-  // KI-Tiefenrecherche temporär deaktiviert. To re-enable, render
-  // <ResearchPanel productType={result.productType} label={result.detectedLabels[0]} onResult={...} />
-  // in the empty-result branch above (it needs a setter for the result from Scanner).
   const [primary, ...others] = result.matches;
   return (
     <div className="flex flex-col gap-3">

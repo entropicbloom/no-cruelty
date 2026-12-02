@@ -1,26 +1,10 @@
 import type { Entry, LookupMatch, Source, Tier } from "./types";
 import stsKompass from "../data/sources/sts-label-kompass.json";
 
-const CURATED: Source[] = [stsKompass as unknown as Source].filter((s) => !s.aiGenerated);
-
-let extraSources: Source[] = [];
-
-export function registerExtraSource(s: Source): void {
-  extraSources = extraSources.filter((x) => x.id !== s.id);
-  extraSources.push(s);
-}
-
-export function unregisterExtraSource(id: string): void {
-  extraSources = extraSources.filter((x) => x.id !== id);
-}
+const SOURCES: Source[] = [stsKompass as unknown as Source];
 
 export function loadSources(): Source[] {
-  return [...CURATED, ...extraSources];
-}
-
-export function invalidateSourcesCache(): void {
-  // No-op: filesystem cache was removed for edge runtime compatibility.
-  // Extra-source registration is the explicit refresh mechanism.
+  return SOURCES;
 }
 
 export function allProductTypes(): Record<string, { de: string; en: string; sources: string[] }> {
@@ -84,9 +68,6 @@ export function tierOf(source: Source, key: string): Tier {
  */
 export function sortMatches(matches: LookupMatch[]): LookupMatch[] {
   return [...matches].sort((a, b) => {
-    const aiA = a.source.aiGenerated ? 1 : 0;
-    const aiB = b.source.aiGenerated ? 1 : 0;
-    if (aiA !== aiB) return aiA - aiB;
     if (Math.abs(a.matchScore - b.matchScore) > 0.001) return b.matchScore - a.matchScore;
     if (a.tier.rank !== b.tier.rank) return b.tier.rank - a.tier.rank;
     return (b.entry.metrics?.points ?? 0) - (a.entry.metrics?.points ?? 0);

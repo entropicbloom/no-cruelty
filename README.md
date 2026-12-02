@@ -12,9 +12,7 @@ The data layer supports multiple sources. Drop a JSON file into `data/sources/` 
 
 ## How it works
 
-- **Photo mode**: image is sent to Claude Sonnet 4.6 with a tool-constrained schema that emits the product type and visible labels (chosen from the embedded catalog). The server fuzzy-matches against the data sources.
-- **Manual mode**: choose product type and label by hand. No LLM call.
-- **No-match fallback**: an agentic research route (`/api/research`) calls the model with web search and persists the result. Currently hidden in the UI; the endpoint is mounted.
+- **Photo scanner** (`/scan`): image is sent to Claude Sonnet 5.5 with a strict tool schema that emits the product type and visible labels (chosen from the embedded catalog). The server matches them against the data sources. No match links to the store rankings.
 
 ## Stack
 
@@ -35,17 +33,13 @@ Open `http://localhost:3000` on the same network from a phone to test the camera
 ```
 app/
   page.tsx              landing
-  Scanner.tsx           camera + manual UI + result panels
+  Scanner.tsx           camera UI + result panels
   api/
     identify/route.ts   POST image -> vision LLM -> lookup
     lookup/route.ts     POST {productType,label} -> lookup
-    research/route.ts   POST unknown combo -> LLM + web search
-    catalog/route.ts    GET available product types + labels
 lib/
   sources.ts            loads data/sources/*.json + fuzzy lookup
   vision.ts             Anthropic SDK + structured-output tool
-  research.ts           agentic research loop
-  llm-db.ts             in-memory cache of research results
   types.ts
 data/sources/
   essenmitherz.ch.json
@@ -54,7 +48,6 @@ data/sources/
 
 ## Roadmap
 
-- Persistence for the research cache via Cloudflare KV (currently in-memory per worker instance).
 - Label logos in the manual-mode tiles.
 - At least one fish-welfare source.
 - PWA manifest, offline catalog for the manual path.

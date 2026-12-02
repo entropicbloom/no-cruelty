@@ -51,7 +51,6 @@ export interface Source {
   url: string;
   language: string;
   region: string;
-  aiGenerated?: boolean;
   scoreSystem: ScoreSystem;
   productTypes: Record<string, ProductTypeNames>;
   entries: Entry[];

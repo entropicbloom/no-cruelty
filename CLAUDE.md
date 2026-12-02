@@ -19,7 +19,7 @@ Mobile web app «Tierwohl im Laden». Entry point: choose a store (Migros, Coop,
 Static frontend + serverless edge backend:
 
 - Static (CDN): `/`, all JS/CSS bundles
-- Edge Workers (`runtime = "edge"`): `/api/identify`, `/api/lookup`, `/api/research`
+- Edge Workers (`runtime = "edge"`): `/api/identify`, `/api/lookup`
 
 No Node.js filesystem at runtime. JSON data is imported via ESM (`import x from "../data/sources/foo.json"`) so it gets bundled into the worker at build time.
 
@@ -45,30 +45,21 @@ Cloudflare Workers free tier: 30 s wall time per request, 100 k req/day. Anthrop
 - Curated sources in `data/sources/*.json`. Files starting with `_` are ignored (e.g. `_template.example.json`).
 - Each source is self-describing: tier system (rank 1 = best), optional secondary metric, product types, entries with `{productType, label, tier, metrics, ...}`.
 - `lib/sources.ts` loads curated sources at module init via explicit ESM imports.
-- The LLM-research source is registered dynamically by `lib/llm-db.ts` via `registerExtraSource()`.
 - Matching (`matchesIn` in `lib/sources.ts`), per detected label: (1) exact name; (2) otherwise every entry containing all its words (a word may be the start of an entry word, «Freiland» → «Freilandhaltung»), retried without a store name («Coop Naturaplan»); (3) only then fuzzy `similarity()` (threshold 0.55, substring on word boundaries). Labels of only generic words («Bio», «Eier Schweiz»; `GENERIC_WORDS`) never match, except label phrases like «Bio Suisse» and a store name plus a word («Migros Bio»); the retry without the store name needs a distinctive word too. An entry with qualifier words (bio, demeter, knospe, kagfreiland, naturafarm, natura, silvestri, qualite, ip) matches only if the pack shows all of them (Naturaplan and Knospe imply bio, «Bio Suisse» implies Knospe).
 - Current curated source: `sts-label-kompass.json`, **generated** at the end of `scripts/build_shop_catalog.py`: the 66 Kompass ratings, catalog items with a Kompass grade as aliases (e.g. «Migros Bio Rind» → Knospe) and «Naturaplan Bio» → Knospe per product type (198 entries). Tiers SEHR_GUT/GUT/AUSREICHEND/UNBEFRIEDIGEND, metric `points`, `floor` flag.
 - Sort (`sortMatches`): non-AI first, then match score, then the worse rating (grade, then points) first: among equally good matches the scanner shows the cautious one. Baselines (CH/EU-Gesetzgebung, Weltweit) are dropped when a rated label matched surely (score ≥ 0.7); the prompt asks for printed labels only, not implied ones (no «BTS + RAUS» for Naturafarm), and for the baseline when the pack shows only an origin mark. Labels sold only as unrated `floor` items without a grade (e.g. Retour aux Sources) are not in the scanner source and give no match.
-
-## LLM-DB persistence
-
-**Currently in-memory only**, per worker instance, via a `Map` in `lib/llm-db.ts`. Wiped on every deploy and on worker eviction. Not shared across edge instances. The user has accepted this for now; KV swap is on the roadmap.
-
-When you do swap to KV: keep the `findCached`/`persist` API signatures identical, just replace the Map ops with `await env.LLM_DB.get/put`. The lookup glue (`lookupAi`) and `registerExtraSource` plumbing should not need to change.
 
 ## Models
 
 Defaults set in code:
 
 - Vision: `claude-sonnet-5-5` (override with `VISION_MODEL`)
-- Research: `claude-sonnet-4-6` (override with `RESEARCH_MODEL`)
 
-Vision (Sonnet 5.5) cannot force a tool (`tool_choice` any/tool returns 400): it uses `tool_choice: auto`, a `strict` tool, `thinking: {type: "between_tools"}` (no reasoning, about 3 s per scan) and asks for the tool in the prompt. The installed SDK (0.32) lacks types for these fields, the body is passed through with a cast. Research still uses `claude-sonnet-4-6` with a forced tool; switching it needs the same changes and `web_search_20260209`.
+Vision (Sonnet 5.5) cannot force a tool (`tool_choice` any/tool returns 400): it uses `tool_choice: auto`, a `strict` tool, `thinking: {type: "between_tools"}` (no reasoning, about 3 s per scan) and asks for the tool in the prompt. The installed SDK (0.32) lacks types for these fields, the body is passed through with a cast.
 
 - Vision (`lib/vision.ts`) uses the `identify_product` tool with `productType` enum and free-form `labels` array; downstream fuzzy match catches variants. System prompt embeds the full catalog (198 labels).
-- Research (`lib/research.ts`) uses Anthropic `web_search_20250305` (beta tool) plus a `report_research` tool. Multi-turn loop, default 6 turns and 8 searches. Wall-time-sensitive on Cloudflare free tier.
 
-Cost ballpark: vision ~$0.01 per scan, research ~$0.02–0.05 per unknown combo (cached afterwards within the worker instance).
+Cost ballpark: vision about $0.01 per scan. The deep research feature (agentic web search for unknown labels) was removed on 2026-12-01.
 
 ## Scanner UI (`/scan`)
 
@@ -79,7 +70,6 @@ Cost ballpark: vision ~$0.01 per scan, research ~$0.02–0.05 per unknown combo 
 - No match: links to the store rankings (`/`)
 - Result: tile with 0 to 100 score («≥» for floor entries, `entry.floor`), grade, rail, notes, caveat, citations as source links; other matches below as «Könnte auch sein»
 
-The "KI-Tiefenrecherche" (`ResearchPanel` in `app/Scanner.tsx`) is **not rendered**; see the comment "Tiefenrecherche temporär deaktiviert" in `ResultPanel` for how to wire it back. The `/api/research` endpoint is still mounted.
 
 ## Env vars (Cloudflare Pages → Settings → Variables and Secrets)
 
@@ -88,9 +78,6 @@ The "KI-Tiefenrecherche" (`ResearchPanel` in `app/Scanner.tsx`) is **not rendere
 | `ANTHROPIC_API_KEY` | **Secret** (not Plaintext) | Required |
 | `NODE_VERSION` | Plaintext | `20` |
 | `VISION_MODEL` | Plaintext (optional) | Defaults to `claude-sonnet-5-5`; another model needs code changes (`between_tools` thinking is Sonnet 5.5 only) |
-| `RESEARCH_MODEL` | Plaintext (optional) | Defaults to `claude-sonnet-4-6` |
-| `RESEARCH_MAX_TURNS` | Plaintext (optional) | Defaults to `6` |
-| `RESEARCH_MAX_SEARCHES` | Plaintext (optional) | Defaults to `8` |
 
 ## Style preferences (user-stated)
 
@@ -107,13 +94,10 @@ The "KI-Tiefenrecherche" (`ResearchPanel` in `app/Scanner.tsx`) is **not rendere
 
 ## Open questions / things to revisit
 
-- Persistence for the research cache (KV)
-- Whether to re-enable the KI-Tiefenrecherche button in the UI
 - Origin-country law note (no points) for imported turkey/lamb: offered to the user, not decided
 - Logos for ASC, Naturaplan, Migros Bio are missing
 
 ## Things to NOT do without asking
 
 - Don't push a commit that changes the user-facing data semantics (tier values, scoring) without confirming with the user. The data is sourced from a real organisation; misrepresentation matters.
-- Don't enable the research feature in the UI without confirming, since it incurs per-use API cost and surfaces AI-generated tiers that look similar to curated ones.
 - Don't add tracking/analytics scripts to the frontend. This is a privacy-friendly hobby project.
