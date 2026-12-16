@@ -5,6 +5,8 @@ import BackLink from "../../../components/BackLink";
 import { LabelLogo } from "../../../components/LabelLogo";
 import { ScoreBox } from "../../../components/ScoreBox";
 import { Rail, Scale } from "../../../components/Rail";
+import { JsonLd } from "../../../components/JsonLd";
+import { SITE, SITE_NAME, pageMetadata, rankingDescription, sourcesOf, verdictText } from "../../../lib/seo";
 import {
   CATEGORIES,
   CH_LAW_POINTS,
@@ -15,7 +17,8 @@ import {
   getCategory,
   getStore,
   itemsFor,
-  rank,
+  ranking,
+  standDate,
   welfareScore,
   type AnimalKey,
   type Category,
@@ -28,35 +31,32 @@ export function generateStaticParams() {
   return STORES.flatMap((s) => CATEGORIES.map((c) => ({ store: s.id, category: c.id })));
 }
 export function generateMetadata({ params }: { params: { store: string; category: string } }) {
-  return {
-    title: `${getCategory(params.category)?.name} bei ${getStore(params.store)?.name} · Tierwohl im Laden`,
+  const store = getStore(params.store);
+  const cat = getCategory(params.category);
+  if (!store || !cat) return {};
+  const { ranked, best } = ranking(itemsFor(store.id, cat.id));
+  return pageMetadata({
+    title: `${cat.name} bei ${store.name} · ${SITE_NAME}`,
+    description: rankingDescription(store.name, cat, ranked, best),
+    path: `/${store.id}/${cat.id}`,
     // Text version with every detail, for AI agents (written by scripts/build_agent_docs.mjs)
-    alternates: { types: { "text/markdown": `/${params.store}/${params.category}.md` } },
-  };
+    markdown: `/${store.id}/${cat.id}.md`,
+    // a store without entries in this group has an empty page: keep it out of search results
+    noindex: ranked.length === 0,
+  });
 }
 
 const sourceById = new Map(catalog.sources.map((s) => [s.id, s]));
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
-
-/** Same order key as rank(): equal keys are equally good. */
-const sortKey = (i: ShopItem) => (i.points != null ? i.points - (i.kind === "floor" ? 0.5 : 0) : 1000 + (10 - (i.aliScore ?? 0)));
 
 export default function RankingPage({ params }: { params: { store: string; category: string } }) {
   const store = getStore(params.store);
   const cat = getCategory(params.category);
   if (!store || !cat) notFound();
 
-  const items = rank(itemsFor(store.id, cat.id));
-  const sts = items.filter((i) => i.kind !== "none" && i.points != null);
-  const ali = items.filter((i) => i.kind !== "none" && i.points == null && i.aliScore != null);
-  const unrated = items.filter((i) => i.kind === "none" || (i.points == null && i.aliScore == null));
+  const { ranked: items, sts, ali, unrated, best, rest } = ranking(itemsFor(store.id, cat.id));
   const note = catalog.categoryNotes[cat.id];
   const usedSources = [...new Set(items.map((i) => i.sourceId).filter(Boolean))] as string[];
-
-  // Best choice: everything tied with the first entry of the main list (max. 3)
-  const main = sts.length ? sts : ali;
-  const best = main.filter((i) => sortKey(i) === sortKey(main[0])).slice(0, 3);
-  const rest = main.slice(best.length);
   const law = CH_LAW_POINTS[cat.id];
 
   return (
@@ -142,7 +142,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
         {note && <p>{note}</p>}
         <p>
           Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Sortiment Stand{" "}
-          {new Date(catalog.generated).toLocaleDateString("de-CH")}, kann je nach Filiale abweichen.
+          {new Date(standDate(cat.id)).toLocaleDateString("de-CH")}, kann je nach Filiale abweichen.
         </p>
         {usedSources.length > 0 && (
           <p>
@@ -171,6 +171,28 @@ export default function RankingPage({ params }: { params: { store: string; categ
           mit allen Details, zum Beispiel für KI-Assistenten.
         </p>
       </footer>
+      {items.length > 0 && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            name: `${cat.name} bei ${store.name}, nach Tierwohl sortiert`,
+            url: `${SITE}/${store.id}/${cat.id}`,
+            inLanguage: "de-CH",
+            dateModified: standDate(cat.id),
+            itemListOrder: "https://schema.org/ItemListOrderDescending",
+            numberOfItems: items.length,
+            itemListElement: [...best, ...rest, ...(sts.length ? ali : []), ...unrated].map((it, i) => ({
+              "@type": "ListItem",
+              position: i + 1,
+              name: it.label,
+              description: verdictText(it),
+              url: `${SITE}/${store.id}/${cat.id}#${it.id}`,
+            })),
+            citation: sourcesOf(items).map((s) => ({ "@type": "CreativeWork", name: s.name, publisher: s.publisher, url: s.url })),
+          }}
+        />
+      )}
     </main>
   );
 }
@@ -189,7 +211,7 @@ function kindLine(it: ShopItem): string | null {
 }
 
 const SPECIES_ANIMAL: Record<string, AnimalKey> = { Rind: "cow", Kalb: "calf", Schwein: "pig", Poulet: "hen", Truthahn: "turkey", Lamm: "sheep", Eier: "hen", Milch: "cow" };
-const MIXED = new Set(["charcuterie", "sandwich", "ready_meal"]);
+const MIXED = new Set(["charcuterie", "sandwich", "salad", "snack", "ready_meal", "soup_sauce"]);
 
 /** For derived ratings the rail shows the animal the rating comes from (e.g. a beef Landjäger shows a cow). */
 function railAnimal(it: ShopItem, cat: Category): AnimalKey {

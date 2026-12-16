@@ -90,6 +90,9 @@ SOURCES = [
 CATEGORY_NOTES = {
     "sandwich": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "ready_meal": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "salad": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiersalaten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Das Ei in der Mayonnaise zählt, wenn es die einzige tierische Zutat ist. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "snack": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "soup_sauce": "Bewertet nach dem Fleisch, bei Bouillon und Bratensauce nach Fleischextrakt oder Fett, ohne Fleisch nach Rahm, Käse oder Butter; bei mehreren Zutaten zählt die schlechteste. Fleischextrakt als Würze neben Fleisch oder Rahm zählt nicht. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), bei Suppen und Saucen ist sie deshalb selten angegeben.",
     "turkey": "Die Werte für Truthahn beruhen auf STS-Punkten von 2023 (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "lamb": "Die Werte für Lamm beruhen auf dem STS-Wert von 2023 für Schweizer Lamm (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "other_meat": "Für Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung von Labels.",
@@ -315,6 +318,8 @@ catalog = {
     "gradeThresholdsSource": "inferred from the 66 Label-Kompass ratings (Sehr gut 5-13, Gut 16-23, Ausreichend 26-38, Unbefriedigend 39-54)",
     "sources": SOURCES,
     "categoryNotes": CATEGORY_NOTES,
+    # assortment checked later than `generated` (research/store-salad.md, store-snack.md, store-soup-sauce.md)
+    "categoryStand": {"salad": "2026-12-16", "snack": "2026-12-16", "soup_sauce": "2026-12-16"},
     "items": items,
 }
 (ROOT / "data" / "shop-catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")

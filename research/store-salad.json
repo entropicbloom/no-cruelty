@@ -1,0 +1,2419 @@
+[
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Pastasalat Thon",
+    "subcategory": "bowl",
+    "examples": [
+      "Anna's Best Pastasalat Thon (250 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Thunfisch 20 %",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Thunfisch Echter Bonito (Katsuwonus pelamis), Westlicher Indischer Ozean, Wildfang, «Handleinen und Angelleinen handbetrieben (LHP)», MSC (Label auf der Produktseite)"
+      },
+      {
+        "ingredient": "Vollei 7 % in den Eierteigwaren, Eigelbpulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei 7% (aus Freilandhaltung)», «Eigelbpulver (aus Freilandhaltung)»)"
+      },
+      {
+        "ingredient": "Magerquark",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/130313800000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Thunfisch (Echter Bonito) (Katsuwonus pelamis) 20% (Handleinen und Angelleinen handbetrieben (LHP)) (Wildfang) (Westlicher Indischer Ozean)», die Seite zeigt «Label: MSC». Eier nur mit Haltung, kein Land.",
+    "products": [
+      {
+        "name": "Anna's Best Pastasalat Thon 250 g",
+        "ean": "7623186781360",
+        "url": "https://migipedia.migros.ch/de/130313800000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130313800000, Preis gültig seit 2026-03-06)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Salate mit Mozzarella (Italian Style, Pastasalat Caprese)",
+    "subcategory": "bowl",
+    "examples": [
+      "Anna's Best Italian Style Salat Balsamico Dressing (300 g)",
+      "Anna's Best Pastasalat Caprese (300 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella (Käse) 16 % bzw. Mozzarellaperlen 6 %, Parmigiano Reggiano AOP (nur Pastasalat)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei 7 % in den Eierteigwaren (nur Pastasalat Caprese)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei 7% (aus Freilandhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/130327200000",
+      "https://migipedia.migros.ch/de/130310000000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): Mozzarella und Parmigiano ohne Herkunftsangabe, Eier nur mit Haltung. «Herkunft: Schweiz» ist das Herstellungsland.",
+    "products": [
+      {
+        "name": "Anna's Best Italian Style Salat Balsamico Dressing 300 g",
+        "ean": "7623186791307",
+        "url": "https://migipedia.migros.ch/de/130327200000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130327200000, Preis gültig seit 2026-03-10); weitere GTIN: 7623187042408",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Anna's Best Pastasalat Caprese 300 g",
+        "ean": "7613269310198",
+        "url": "https://migipedia.migros.ch/de/130310000000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130310000000, Preis gültig seit 2023-06-06)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Bowls mit Hüttenkäse oder Frischkäse",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Daily Bowl Gemüse & Bohnen mit Hüttenkäse & Edamame (290 g)",
+      "Migros Daily Muhammara Style Bowl mit Safran-Tabouleh & Tzatziki (300 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hüttenkäse 14 % bzw. Doppelrahmfrischkäse 15 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/131358900000",
+      "https://migipedia.migros.ch/de/130340700000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Hüttenkäse 14% (Magermilch, Rahm …)», «Doppelrahmfrischkäse 15% (Vollrahm, Magermilch, Kochsalz)», ohne Herkunft.",
+    "products": [
+      {
+        "name": "Migros Daily Bowl Gemüse & Bohnen mit Hüttenkäse & Edamame 290 g",
+        "ean": "7623186644603",
+        "url": "https://migipedia.migros.ch/de/131358900000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131358900000, Preis gültig seit 2025-01-24)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Daily Muhammara Style Bowl mit Safran-Tabouleh & Tzatziki 300 g",
+        "ean": "7623186789984",
+        "url": "https://migipedia.migros.ch/de/130340700000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130340700000, Preis gültig seit 2026-02-06)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "subcategory": "bowl",
+    "retailerRule": null,
+    "confidence": "high",
+    "brandLabel": "Migros Daily Caesar-Salate mit Schweizer Poulet und Grana Padano",
+    "examples": [
+      "Migros Daily Salatbowl Caesar Salat (290 g)",
+      "Migros Daily Salat Caesar mit Pouletbrust & Grana Padano (315 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 77 % bzw. 92 % im Pouletfleischerzeugnis 17 % bzw. 21 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletfleisch 77% [Schweiz]», «Pouletfleisch 92% [Schweiz]»)"
+      },
+      {
+        "ingredient": "Grana Padano (Käse) 7 % bzw. Grana Padano AOP (Käse) 6 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Grana Padano AOP (Käse) 6%»)"
+      }
+    ],
+    "evidence": [
+      "https://migipedia.migros.ch/de/131352700000",
+      "https://migipedia.migros.ch/de/131357700000"
+    ],
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): Pouletfleisch «[Schweiz]», kein Label. Grana Padano ohne Land (AOP ist eine italienische Ursprungsbezeichnung, ein Land steht nicht in der Liste). Lysozym aus Ei nur als Konservierungsstoff im Käse. Die Zutatenlisten enthalten kein Dressing. «Herkunft: Schweiz» auf den Seiten ist das Herstellungsland.",
+    "products": [
+      {
+        "name": "Migros Daily Salatbowl Caesar Salat 290 g",
+        "ean": "7613404874523",
+        "url": "https://migipedia.migros.ch/de/131352700000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131352700000, Preis gültig seit 2022-12-28); weitere GTIN: 7613404151495, 7613404311844, 7613404541203, 7613404571835, 7613404764541",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Daily Salat Caesar mit Pouletbrust & Grana Padano 315 g",
+        "ean": "7623186214240",
+        "url": "https://migipedia.migros.ch/de/131357700000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131357700000, Preis gültig seit 2023-09-25)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Chicken Mango Bowl (Poulet ohne Herkunftsangabe)",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Daily Chicken Mango Bowl mit Edamame & Rotkraut-Karotten-Mix (385 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 88 % im Pouletfleischerzeugnis 9 %",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eigelb (in der Mayonnaise der Sauce)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eigelb (von Eiern aus Freilandhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/131358800000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Pouletfleischerzeugnis 9% (Pouletfleisch 88%, Wasser, Kartoffelstärke …)» ohne Land, anders als die übrigen Migros-Daily-Pouletsalate. Bei 9 % Anteil ist nach LIV Art. 16 keine Herkunftsangabe vorgeschrieben. Eier: nur Haltung (Freiland) angegeben, kein Land. «Herkunft: Schweiz» auf der Seite ist das Herstellungsland.",
+    "products": [
+      {
+        "name": "Migros Daily Chicken Mango Bowl mit Edamame & Rotkraut-Karotten-Mix 385 g",
+        "ean": "7623186772276",
+        "url": "https://migipedia.migros.ch/de/131358800000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131358800000, Preis gültig seit 2026-02-06)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Salatbowl Tomaten & Mozzarella (Büffelmilch)",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Daily Salatbowl Tomaten & Mozzarella (295 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella (Käse) aus Büffelmilch 24 %",
+        "species": "milk",
+        "standard": "andere Milch",
+        "origin": "«Mozzarella (Käse) aus Büffelmilch 24% (Büffelmilch, Kochsalz)», Land nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/131352300000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): Büffelmilch ist keine Kuhmilch, daher Standard andere Milch (die STS-Milchbewertung gilt für Kuhmilch). Land der Milch nicht angegeben.",
+    "products": [
+      {
+        "name": "Migros Daily Salatbowl Tomaten & Mozzarella 295 g",
+        "ean": "7613404863886",
+        "url": "https://migipedia.migros.ch/de/131352300000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131352300000, Preis gültig seit 2022-12-28); weitere GTIN: 7613404151006, 7613404571842, 7613404764572",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Salatbowls mit Thon",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Daily Salatbowl Thon (340 g)",
+      "Migros Daily Salatbowl Tuna mit schwarzen Oliven & roten Zwiebeln (340 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Thunfisch 95 % im Thonerzeugnis bzw. in der Thonzubereitung 12 %",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Thunfisch Echter Bonito (Katsuwonus pelamis); Fanggebiet, Fangmethode und Zertifikat nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/131352500000",
+      "https://migipedia.migros.ch/de/131357600000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Thunfisch [Echter Bonito, Katsuwonus pelamis] 95%» bzw. «Thunfisch (Echter Bonito) (Katsuwonus pelamis) 95%». Die Seiten zeigen «Fischrating 5» (Salatbowl Thon) und «Fischrating 4» (Tuna), ohne Fanggebiet. Keine weiteren tierischen Zutaten.",
+    "products": [
+      {
+        "name": "Migros Daily Salatbowl Thon 340 g",
+        "ean": "7623186073366",
+        "url": "https://migipedia.migros.ch/de/131352500000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131352500000, Preis gültig seit 2022-12-28); weitere GTIN: 7613404435526, 7613404540893, 7613404764565, 7623186069932",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Daily Salatbowl Tuna mit schwarzen Oliven & roten Zwiebeln 340 g",
+        "ean": "7623186214578",
+        "url": "https://migipedia.migros.ch/de/131357600000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131357600000, Preis gültig seit 2023-09-25)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Salate und Bowls mit Feta (Schafs- und Ziegenmilch)",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Daily Salatbowl Griechisch (300 g)",
+      "Migros Daily Salatbowl Greek mit Feta & schwarzen Oliven (330 g)",
+      "Migros Daily Salatbowl Protein mit Edamame, Quinoa & Feta (190 g)",
+      "Migros Daily Bowl Lentil & Pumpkin (290 g)",
+      "Migros Daily Greek Orzo (210 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Feta 4 bis 13 %",
+        "species": "milk",
+        "standard": "andere Milch",
+        "origin": "«Feta (Schafs- und Ziegenkäse)» bzw. «Feta AOP (Schafs- und Ziegenkäse)», Land nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/131352400000",
+      "https://migipedia.migros.ch/de/131357500000",
+      "https://migipedia.migros.ch/de/131356200000",
+      "https://migipedia.migros.ch/de/131358300000",
+      "https://migipedia.migros.ch/de/131362100000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): Feta ist in allen fünf Listen als Schafs- und Ziegenkäse deklariert, die einzige tierische Zutat. Ein Land steht nicht in den Listen.",
+    "products": [
+      {
+        "name": "Migros Daily Salatbowl Griechisch 300 g",
+        "ean": "7613404863879",
+        "url": "https://migipedia.migros.ch/de/131352400000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131352400000, Preis gültig seit 2022-12-28); weitere GTIN: 7613404151709, 7613404571699, 7613404764800",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Daily Salatbowl Greek mit Feta & schwarzen Oliven 330 g",
+        "ean": "7623186214707",
+        "url": "https://migipedia.migros.ch/de/131357500000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131357500000, Preis gültig seit 2023-09-25)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Daily Salatbowl Protein mit Edamame, Quinoa & Feta 190 g",
+        "ean": "7623187006462",
+        "url": "https://migipedia.migros.ch/de/131356200000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131356200000, Preis gültig seit 2026-03-03); weitere GTIN: 7613404764329",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Daily Bowl Lentil & Pumpkin 290 g",
+        "ean": "7623186488092",
+        "url": "https://migipedia.migros.ch/de/131358300000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131358300000, Preis gültig seit 2024-08-07)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Daily Greek Orzo 210 g",
+        "ean": "7623187045317",
+        "url": "https://migipedia.migros.ch/de/131362100000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131362100000, Preis gültig seit 2026-07-31)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "subcategory": "bowl",
+    "retailerRule": null,
+    "confidence": "high",
+    "brandLabel": "Migros Daily Salate und Bowls mit Schweizer Poulet",
+    "examples": [
+      "Migros Daily Saladbowl Poulet (230 g)",
+      "Migros Daily Salat Tandoori (250 g)",
+      "Migros Daily Jerusalem Chicken mit Hummus & Tahina (300 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch bzw. Pouletbrust 90 bis 92 % im Pouletfleischerzeugnis 16 bis 28 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletfleisch (Schweiz ) 91%», «Pouletfleisch (Schweiz ) 92%», «Pouletbrust 90% (Schweiz)»)"
+      }
+    ],
+    "evidence": [
+      "https://migipedia.migros.ch/de/131352200000",
+      "https://migipedia.migros.ch/de/131352800000",
+      "https://migipedia.migros.ch/de/130340400000"
+    ],
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): alle drei Zutatenlisten nennen das Pouletfleisch mit «(Schweiz )» bzw. «(Schweiz)», kein Label, keine weiteren tierischen Zutaten. Saladbowl Poulet und Tandoori mit Preis seit 2019, beide Seiten aktiv; die Tandoori-Seite hat kein Feld «Herkunft», beim Saladbowl Poulet steht «Hergestellt in der Schweiz» (Herstellungsland).",
+    "products": [
+      {
+        "name": "Migros Daily Saladbowl Poulet 230 g",
+        "ean": "7613404150979",
+        "url": "https://migipedia.migros.ch/de/131352200000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131352200000, Preis gültig seit 2019-02-13); weitere GTIN: 7613404540886, 7613404571873",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Daily Salat Tandoori 250 g",
+        "ean": "7613404151303",
+        "url": "https://migipedia.migros.ch/de/131352800000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131352800000, Preis gültig seit 2019-02-15)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Daily Jerusalem Chicken mit Hummus & Tahina 300 g",
+        "ean": "7623186645877",
+        "url": "https://migipedia.migros.ch/de/130340400000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130340400000, Preis gültig seit 2025-01-22)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Smoked Salmon Bowl",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Daily Smoked Salmon Bowl mit Hülsenfrüchten, Hüttenkäse & Ei (300 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Lachs geräuchert 10 %",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Atlantischer Lachs (Salmo salar); Zucht oder Wildfang, Land und Zertifikat nicht angegeben"
+      },
+      {
+        "ingredient": "Eier gekocht 8 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier gekocht 8% (aus Freilandhaltung)»)"
+      },
+      {
+        "ingredient": "Hüttenkäse 9 %, Magerquark in der Sauce",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/131359000000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Lachs geräuchert 10% (Atlantischer Lachs [Salmo salar], Kochsalz)». Keine Angabe zu Zuchtland, ASC oder Bio. Eier nur mit Haltung, Milchprodukte ohne Herkunft.",
+    "products": [
+      {
+        "name": "Migros Daily Smoked Salmon Bowl mit Hülsenfrüchten, Hüttenkäse & Ei 300 g",
+        "ean": "7623186772252",
+        "url": "https://migipedia.migros.ch/de/131359000000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 131359000000, Preis gültig seit 2026-02-06)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "subcategory": "bowl",
+    "retailerRule": null,
+    "confidence": "high",
+    "brandLabel": "Migros Daily Spicy Chicken Bowl (Schweizer Poulet, Feta)",
+    "examples": [
+      "Migros Daily Spicy Chicken Bowl mit Pink Bulgur & Chili-Hummus (280 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 90 % im Pouletfleischerzeugnis gekocht 17 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletfleisch (Schweiz) 90%»)"
+      },
+      {
+        "ingredient": "Feta AOP (Käse)",
+        "species": "milk",
+        "standard": "andere Milch",
+        "origin": "nicht angegeben («Feta AOP (Käse)», Milchart und Land nicht genannt)"
+      }
+    ],
+    "evidence": [
+      "https://migipedia.migros.ch/de/130340600000"
+    ],
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Pouletfleischerzeugnis gekocht 17% (Pouletfleisch (Schweiz) 90%, …)», kein Label. Feta AOP ohne Angabe der Milchart; nach der Regel der bestehenden Daten als andere Milch gewertet. «Herkunft: Schweiz» ist das Herstellungsland.",
+    "products": [
+      {
+        "name": "Migros Daily Spicy Chicken Bowl mit Pink Bulgur & Chili-Hummus 280 g",
+        "ean": "7623186789960",
+        "url": "https://migipedia.migros.ch/de/130340600000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130340600000, Preis gültig seit 2026-02-06)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Griechischer Salat Balsamico Dressing (Salzlakenkäse)",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Griechischer Salat Balsamico Dressing (300 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Salzlakenkäse 12 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Salzlakenkäse (mit Kochsalz ) 12%», Milchart nicht genannt)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/130324800000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): Der Käse heisst nur «Salzlakenkäse», weder Feta noch Milchart noch Land sind genannt. «Herkunft: Schweiz» ist das Herstellungsland.",
+    "products": [
+      {
+        "name": "Migros Griechischer Salat Balsamico Dressing 300 g",
+        "ean": "7613404238028",
+        "url": "https://migipedia.migros.ch/de/130324800000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130324800000, Preis gültig seit 2026-11-18); weitere GTIN: 7613404094310, 7623186135132, 7623186790577",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Mexikanischer Salat Smoked Paprika Dressing (Schweizer Poulet)",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Mexikanischer Salat Smoked Paprika Dressing (280 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch im Pouletfleischerzeugnis 14 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletfleisch [Schweiz]»)"
+      },
+      {
+        "ingredient": "Cheddar (Käse) 5 %, Joghurt in der Salatsauce",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eigelb in der Salatsauce",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eigelb [von Eiern aus Freilandhaltung]»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/130327100000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Pouletfleischerzeugnis 14% (Pouletfleisch [Schweiz], Wasser, Gewürze …)», kein Label. Cheddar und Joghurt ohne Herkunft, Eier nur mit Haltung. Eigene Zeile, weil ohne Untermarke und mit anderen Nebenzutaten als die Migros-Daily-Salate.",
+    "products": [
+      {
+        "name": "Migros Mexikanischer Salat Smoked Paprika Dressing 280 g",
+        "ean": "7623187042705",
+        "url": "https://migipedia.migros.ch/de/130327100000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130327100000, Preis gültig seit 2026-03-06); weitere GTIN: 7623186791321",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Salat Schinken & Gruyère",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Salat Schinken & Gruyère (260 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken 10 % (Schweinefleisch)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Gruyère AOP (Käse) 10 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Gruyère AOP"
+      },
+      {
+        "ingredient": "Eier gekocht 19 %, Eier in der Salatsauce",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier gekocht 19% (von Eiern aus Bodenhaltung)», in der Sauce «Eier [aus Freilandhaltung]»)"
+      },
+      {
+        "ingredient": "Magermilchpulver in der Salatsauce",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/130326400000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Schinken 10% (Schweinefleisch, Wasser, Nitritpökelsalz …)» ohne Land. Gruyère AOP wie in den bestehenden Migros-Sandwich-Einträgen als Schweizer Käse gewertet (AOP-Ursprungsbezeichnung, kein Land in der Liste). Gekochte Eier aus Bodenhaltung, Land nicht angegeben. «Herkunft: Schweiz» auf der Seite ist das Herstellungsland.",
+    "products": [
+      {
+        "name": "Migros Salat Schinken & Gruyère 260 g",
+        "ean": "7623187042576",
+        "url": "https://migipedia.migros.ch/de/130326400000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130326400000, Preis gültig seit 2026-03-06); weitere GTIN: 7623186791420",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Salat mit Thunfisch French Dressing",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Salat mit Thunfisch French Dressing (240 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Thunfisch 95 % im Thonerzeugnis 17 %",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Thunfisch Echter Bonito (Katsuwonus pelamis); Fanggebiet, Fangmethode und Zertifikat nicht angegeben"
+      },
+      {
+        "ingredient": "Eier in der Salatsauce",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier [aus Freilandhaltung]»)"
+      },
+      {
+        "ingredient": "Magermilchpulver, Milchzucker in der Salatsauce",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/130324600000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Thonerzeugnis 17% (Thunfisch [Echter Bonito] [Katsuwonus pelamis] 95%, Sonnenblumenöl, Wasser, Kochsalz)». Ei und Milch nur in der Sauce, ohne Land.",
+    "products": [
+      {
+        "name": "Migros Salat mit Thunfisch French Dressing 240 g",
+        "ean": "7613404116012",
+        "url": "https://migipedia.migros.ch/de/130324600000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130324600000, Preis gültig seit 2022-12-28); weitere GTIN: 7613404094099",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Salate mit Dressing und Poulet ohne Herkunftsangabe",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Caesar Salad Caesar Dressing (250 g)",
+      "Migros Mischsalat mit Poulet (250 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch (Pouletfleischerzeugnis 15 % bzw. 14 %)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Grana Padano AOP 6 % und Käse in der Salatsauce (Caesar); Magermilchpulver in der Salatsauce (Mischsalat)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eigelb bzw. Vollei in der Salatsauce",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eigelb [von Eiern aus Freilandhaltung]», «Vollei [von Eiern aus Freilandhaltung]»)"
+      },
+      {
+        "ingredient": "Sardellenpaste in der Caesar-Sauce (Sardellen, Engraulis spp)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Sardellen (Engraulis spp)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/130325900000",
+      "https://migipedia.migros.ch/de/130337500000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): Caesar Salad «Pouletfleischerzeugnis 15% (Pouletfleisch, Wasser, Gewürze …)», Mischsalat «Pouletfleischerzeugnis 14% (Pouletfleisch 92%, …)», beide ohne Land und ohne Label. Eier nur mit Haltung (Freiland). Sardellen sind nur Würze in der Sauce. «Herkunft: Schweiz» auf der Seite ist das Herstellungsland.",
+    "products": [
+      {
+        "name": "Migros Caesar Salad Caesar Dressing 250 g",
+        "ean": "7623187042590",
+        "url": "https://migipedia.migros.ch/de/130325900000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130325900000, Preis gültig seit 2026-03-06); weitere GTIN: 7623186791222",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Mischsalat mit Poulet 250 g",
+        "ean": "7623187042552",
+        "url": "https://migipedia.migros.ch/de/130337500000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130337500000, Preis gültig seit 2024-04-09); weitere GTIN: 7613404569870, 7623186339929, 7623186790713",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Salate mit Ei (Bodenhaltung) und French Dressing",
+    "subcategory": "bowl",
+    "examples": [
+      "Migros Country Salat French Dressing (320 g)",
+      "Migros Deluxe Salad French Dressing (Nüsslisalat mit Ei, 170 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Eier gekocht 16 % (Country) bzw. 29 % (Deluxe)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eier gekocht 16% (von Eiern aus Bodenhaltung)»)"
+      },
+      {
+        "ingredient": "Eigelb bzw. Eier in der Salatsauce",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («von Eiern aus Freilandhaltung», «Eier [aus Freilandhaltung]»)"
+      },
+      {
+        "ingredient": "Magermilchpulver in der Salatsauce (nur Deluxe)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/130324300000",
+      "https://migipedia.migros.ch/de/130322700000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): gekochte Eier aus Bodenhaltung, Land nicht angegeben. Die Country-Beschreibung nennt noch den alten Namen «Anna’s Best Saladbowl Country». Der Preis des Deluxe Salad gilt seit 2018 unverändert; die Seite ist aktiv, ob er in allen Filialen geführt wird, ist offen.",
+    "products": [
+      {
+        "name": "Migros Country Salat French Dressing 320 g",
+        "ean": "7623187054586",
+        "url": "https://migipedia.migros.ch/de/130324300000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130324300000, Preis gültig seit 2023-05-16); weitere GTIN: 7613269494102, 7613404102091",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Deluxe Salad French Dressing 170 g",
+        "ean": "7623187042668",
+        "url": "https://migipedia.migros.ch/de/130322700000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130322700000, Preis gültig seit 2018-01-29); weitere GTIN: 7613404102053, 7617027979993; Preis seit 2018 unverändert, Verfügbarkeit in den Filialen nicht geprüft",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Neni Zaatar-Bulgur & Tzatziki Salat (Österreich)",
+    "subcategory": "bowl",
+    "examples": [
+      "Neni Zaatar-Bulgur & Tzatziki Salat (200 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Sahnejoghurt 13 % und Frischkäsezubereitung im Tzatziki",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/130340500000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): Milchprodukte ohne Herkunft. Die Seite nennt «Herkunft: Österreich», das ist das Herstellungsland, keine Milchherkunft.",
+    "products": [
+      {
+        "name": "Neni Zaatar-Bulgur & Tzatziki Salat 200 g",
+        "ean": "9120051675895",
+        "url": "https://migipedia.migros.ch/de/130340500000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130340500000, Preis gültig seit 2026-02-06)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Rio Mare Insalatissime (Migros)",
+    "subcategory": "canned",
+    "examples": [
+      "Rio Mare Insalatissime Messicana with red beans, corn and peppers (160 g)",
+      "Rio Mare Insalatissime Corn with peas, carrots and olives (160 g)",
+      "Rio Mare Insalatissime Tuna Salad Lentils (160 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Thunfisch 23 bis 26 %",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Thunfisch Echter Bonito («Euthynnus (Katsuwonus) pelamis»); Fanggebiet und Fangmethode nicht angegeben; MSC-Label auf der Seite bei Messicana und Corn, bei Lentils kein Label angezeigt"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/155129900000",
+      "https://migipedia.migros.ch/de/155130100000",
+      "https://migipedia.migros.ch/de/155134000000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «THUNFISCH** 26% … **Euthynnus (Katsuwonus) pelamis», «Herkunft: Italien» (Herstellungsland). Messicana und Corn mit «Label: MSC», Tuna Salad Lentils ohne Label-Angabe (Preis seit 2025). Der bestehende Eintrag Rio Mare (Migros) in store-fish-brands.json umfasst die Insalatissime nicht.",
+    "products": [
+      {
+        "name": "Rio Mare Insalatissime Messicana with red beans, corn and peppers 160 g",
+        "ean": "8004030026018",
+        "url": "https://migipedia.migros.ch/de/155129900000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 155129900000, Preis gültig seit 2023-03-07); Label MSC auf der Seite",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Rio Mare Insalatissime Corn with peas, carrots and olives 160 g",
+        "ean": "8004030022010",
+        "url": "https://migipedia.migros.ch/de/155130100000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 155130100000, Preis gültig seit 2023-03-07); Label MSC auf der Seite",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Rio Mare Insalatissime Tuna Salad Lentils 160 g",
+        "ean": "8004030475021",
+        "url": "https://migipedia.migros.ch/de/155134000000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 155134000000, Preis gültig seit 2025-06-11); kein Label auf der Seite",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Cervelat- & Käsesalat (Schweizer Fleisch)",
+    "subcategory": "deli",
+    "examples": [
+      "Anna's Best Cervelat-& Käsesalat (280 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch, Speck, Schwarten im Cervelat 44 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch (Schweiz)», «Speck (Schweiz)», «Schwarten (Schweiz)»)"
+      },
+      {
+        "ingredient": "Rindfleisch im Cervelat",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch (Schweiz)»)"
+      },
+      {
+        "ingredient": "Käse 12 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/130308400000"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Cervelat 44% (Schweinefleisch (Schweiz), Wasser, Speck (Schweiz), Rindfleisch (Schweiz), Schwarten (Schweiz) …)», Feld «Fleischsorte: Rind, Schwein». Kein Label. Käse ohne Sorte und Herkunft.",
+    "products": [
+      {
+        "name": "Anna's Best Cervelat-& Käsesalat 280 g",
+        "ean": null,
+        "url": "https://migipedia.migros.ch/de/130308400000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130308400000, Preis gültig seit 2024-01-23)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Crevettensalat",
+    "subcategory": "deli",
+    "examples": [
+      "Anna's Best Crevettensalat (190 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Crevetten gekocht 49 %",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Nördliche Garnele (Pandalus borealis), Nordwest Atlantik, Schleppnetze, Wildfang aus Kanada, MSC (Label auf der Produktseite)"
+      },
+      {
+        "ingredient": "Eigelbpulver in der Sauce",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eigelbpulver (aus Freilandhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/130309600000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Crevetten gekocht (Pandalus borealis) 49% (Schleppnetze, Nordwest Atlantik)», Beschreibung «Die gekochten Crevetten stammen aus kanadischem Wildfang», Produktionsverfahren «Nachhaltige Fischerei», «Label: MSC». Eigelb nur mit Haltung, kein Land.",
+    "products": [
+      {
+        "name": "Anna's Best Crevettensalat 190 g",
+        "ean": null,
+        "url": "https://migipedia.migros.ch/de/130309600000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130309600000, Preis gültig seit 2022-12-28)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Feinkostsalate mit Mayonnaise-, Rahm- oder Joghurtsauce",
+    "subcategory": "deli",
+    "examples": [
+      "Anna's Best Kartoffelsalat (300 g)",
+      "Anna's Best Russischer Salat (300 g)",
+      "Anna's Best Hörnlisalat (180 g)",
+      "Anna's Best Maissalat (300 g)",
+      "Anna's Best Selleriesalat (300 g)",
+      "Anna's Best Coleslawsalat (250 g)",
+      "Anna's Best Gurkensalat (300 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Eigelbpulver in der Sauce (alle ausser Hörnlisalat); Vollei 5 % und Hühnereieiweisspulver in den Eierteigwaren (Hörnlisalat)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eigelbpulver (aus Freilandhaltung)», «Vollei (aus Freilandhaltung) 5%»)"
+      },
+      {
+        "ingredient": "Joghurt (Mais-, Gurkensalat), Sauerhalbrahm (Sellerie-, Coleslawsalat)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/130308000000",
+      "https://migipedia.migros.ch/de/130308200000",
+      "https://migipedia.migros.ch/de/130311000000",
+      "https://migipedia.migros.ch/de/130308100000",
+      "https://migipedia.migros.ch/de/130309200000",
+      "https://migipedia.migros.ch/de/130309900000",
+      "https://migipedia.migros.ch/de/130309000000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): Ei und Milchprodukte sind die einzigen tierischen Zutaten, alle ohne Land; Eier nur mit Haltung (Freiland). Kartoffelsalat laut Beschreibung «an einer Mayonnaise-Sauce». «Herkunft: Schweiz» auf den Seiten ist das Herstellungsland.",
+    "products": [
+      {
+        "name": "Anna's Best Kartoffelsalat 300 g",
+        "ean": "7613404100455",
+        "url": "https://migipedia.migros.ch/de/130308000000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130308000000, Preis gültig seit 2023-06-06); weitere GTIN: 7613269287445",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Anna's Best Russischer Salat 300 g",
+        "ean": "7613269284406",
+        "url": "https://migipedia.migros.ch/de/130308200000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130308200000, Preis gültig seit 2025-02-04)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Anna's Best Hörnlisalat 180 g",
+        "ean": "7613269418788",
+        "url": "https://migipedia.migros.ch/de/130311000000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130311000000, Preis gültig seit 2023-05-16); weitere GTIN: 7613404100424",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Anna's Best Maissalat 300 g",
+        "ean": "7613269284383",
+        "url": "https://migipedia.migros.ch/de/130308100000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130308100000, Preis gültig seit 2024-01-23)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Anna's Best Selleriesalat 300 g",
+        "ean": "7613404100554",
+        "url": "https://migipedia.migros.ch/de/130309200000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130309200000, Preis gültig seit 2025-05-13); weitere GTIN: 7613269287520",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Anna's Best Coleslawsalat 250 g",
+        "ean": "7613269372097",
+        "url": "https://migipedia.migros.ch/de/130309900000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130309900000, Preis gültig seit 2023-11-07)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Anna's Best Gurkensalat 300 g",
+        "ean": "7613404100448",
+        "url": "https://migipedia.migros.ch/de/130309000000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130309000000, Preis gültig seit 2023-05-16); weitere GTIN: 7613269284420",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Pouletsalat (Schweizer Poulet)",
+    "subcategory": "deli",
+    "examples": [
+      "Anna's Best Pouletsalat (300 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 85 % im Pouletfleischerzeugnis 36 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletfleisch 85% (Schweiz)»)"
+      },
+      {
+        "ingredient": "Joghurt",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eigelbpulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Eigelbpulver (aus Freilandhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://migipedia.migros.ch/de/130308500000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «Pouletfleischerzeugnis 36% (Pouletfleisch 85% (Schweiz), …)», Pfirsiche, Currysauce mit Joghurt. Kein Label. Joghurt ohne Herkunft, Eigelb nur mit Haltung.",
+    "products": [
+      {
+        "name": "Anna's Best Pouletsalat 300 g",
+        "ean": "7613404179369",
+        "url": "https://migipedia.migros.ch/de/130308500000",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 130308500000, Preis gültig seit 2026-05-15)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Caesar Salad (Rohschinken, Hartkäse)",
+    "subcategory": "bowl",
+    "examples": [
+      "Betty Bossi Caesar Salad Bowle 230 g (EAN 7624841863063, coop.ch Art. 3391348)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rohschinken 9 % (Schweinefleisch)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Hartkäse 14 %",
+        "species": "milk",
+        "standard": "EU ohne Label",
+        "origin": "Italien («Hartkäse 14% (Italien)», Packungsfoto 2025)"
+      },
+      {
+        "ingredient": "Magerquark (Sauce)",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Käse Grana Padano DOP (Sauce)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "kein Land genannt, nur «Grana Padano DOP»"
+      },
+      {
+        "ingredient": "Eigelb (Sauce)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "«aus Freilandhaltung», kein Land"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen, übernommen aus store-sandwich.json) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7624841863063",
+      "https://images.openfoodfacts.org/images/products/762/484/186/3063/7.jpg",
+      "https://www.coop.ch/it/prodotti-alimentari/piatti-pronti/piatti-pronti-freschi/insalate-gia-pronte/betty-bossi-caesar-salad-bowle/p/3391348"
+    ],
+    "confidence": "high",
+    "note": "Packungsfoto auf Open Food Facts (hochgeladen 2025-08-05, 230 g, EAN 7624841863063): «Hartkäse 14% (Italien)», «Rohschinken 9% (Schweinefleisch [Schweiz], …)», Sauce «Magerquark (Schweiz), … Käse (Grana Padano DOP [mit Konservierungsstoff [E 1105 aus Eiklar]]), Eigelb*, … *aus Freilandhaltung», «Hergestellt in der Schweiz», Absender coop.ch. Die Marke Betty Bossi steht nicht auf dem Etikettfoto; Open Food Facts und die coop.ch-Adresse führen den Artikel als Betty Bossi. coop.ch (403, nur Suchsnippet von coop.ch) nennt den Hartkäse in der Zutatenliste mit Frankreich, im Herkunftsfeld mit Italien; beides EU, massgebend ist das Packungsfoto 2025. Der Hartkäse (14 %) liegt unter der 20-%-Schwelle der LIV, die Angabe ist freiwillig.",
+    "products": [
+      {
+        "name": "Betty Bossi Caesar Salad Bowle 230 g (coop.ch Art. 3391348)",
+        "ean": "7624841863063",
+        "url": "https://world.openfoodfacts.org/product/7624841863063",
+        "seen": "OFF-Etikettfoto 2025-08-05 (Zutatenliste mit Herkünften)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Caprese (Mozzarella aus Schweizer Milch)",
+    "subcategory": "bowl",
+    "examples": [
+      "Betty Bossi Caprese, Mischsalat mit Tomaten und Mozzarella 230 g plus Sauce 50 g (EAN 7627536682826)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella 23 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Milch [Suisse] (Etikett teilweise verdeckt, siehe Notiz)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627536682826",
+      "https://images.openfoodfacts.org/images/products/762/753/668/2826/2.jpg",
+      "https://images.openfoodfacts.org/images/products/762/753/668/2826/1.jpg"
+    ],
+    "confidence": "medium",
+    "note": "Packungsfotos auf Open Food Facts vom 2026-08-03 (Front «Betty Bossi Caprese», «Mischsalat mit Tomaten und Mozzarella»). Die Zutatenliste ist links abgeschnitten: lesbar sind «Mozzarella 23 %» und in der französischen Liste nach den Tomaten «[Suisse], sel de cuisine, acidifiant [E 330])», also die Unterzutaten des Mozzarella; das Wort vor «[Suisse]» ist abgeschnitten. Ein Foto mit der ganzen Liste fehlt, daher nur «medium». Die Sauce (50 g) enthält laut Foto keine tierischen Zutaten. Auf coop.ch (403) kein Snippet zu diesem Artikel gefunden.",
+    "products": [
+      {
+        "name": "Betty Bossi Caprese 230 g + Sauce 50 g",
+        "ean": "7627536682826",
+        "url": "https://world.openfoodfacts.org/product/7627536682826",
+        "seen": "OFF-Fotos 2026-08-03 (Front, Rückseite mit links abgeschnittener Zutatenliste)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Pasta & Pesto Salad Bowl",
+    "subcategory": "bowl",
+    "examples": [
+      "Betty Bossi Pasta & Pesto Salad Bowl 300 g (EAN 7627535713453, vegetarisch, hergestellt in Liechtenstein)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Eier in den Teigwaren, Eigelb",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "«aus Freilandhaltung», kein Land"
+      },
+      {
+        "ingredient": "saurer Halbrahm, Hartkäse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen, übernommen aus store-sandwich.json) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627535713453",
+      "https://images.openfoodfacts.org/images/products/762/753/571/3453/4.jpg",
+      "https://images.openfoodfacts.org/images/products/762/753/571/3453/1.jpg"
+    ],
+    "confidence": "high",
+    "note": "Open Food Facts mit Packungsfotos vom 2024-05-15 (verbrauchen bis 19.05.24): «Teigwaren 29% (Hartweizengriess, Wasser, Eier [aus Freilandhaltung], Rapsöl) ... saurer Halbrahm ... Hartkäse ... Eigelb [aus Freilandhaltung]», «Hergestellt in Liechtenstein». Für keine tierische Zutat ein Land; Anteile je unter 20 %.",
+    "products": [
+      {
+        "name": "Betty Bossi Pasta & Pesto Salad Bowl 300 g",
+        "ean": "7627535713453",
+        "url": "https://world.openfoodfacts.org/product/7627535713453",
+        "seen": "OFF-Fotos 2024-05-15 (Zutatenliste, Absender coop.ch)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Chicken Taboulé mit Feta (Schweizer Poulet, Feta aus Griechenland)",
+    "subcategory": "bowl",
+    "examples": [
+      "Chicken Taboulé, Gemüse, Hartweizengriess und Pouletfleischerzeugnis mit Fetacrème und Fetawürfeln (EAN 7627536591609, hergestellt in Liechtenstein)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleischerzeugnis 9 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Pouletfleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Schaf-Ziegenkäse 4,5 % (Fetacrème) und 4 % (Fetawürfel)",
+        "species": "milk",
+        "standard": "andere Milch",
+        "origin": "Feta DOP [Griechenland]"
+      },
+      {
+        "ingredient": "rahmangereicherter Jogurt (Milch, Rahm), Magermilchpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627536591609",
+      "https://images.openfoodfacts.org/images/products/762/753/659/1609/1.jpg"
+    ],
+    "confidence": "high",
+    "note": "Packungsfoto auf Open Food Facts (2024-04-23): «Pouletfleischerzeugnis 9% [Schweiz]» bzw. «viande de poulet 9% [Suisse]», «Schaf-Ziegenkäse 4,5% (Feta DOP [Griechenland])», «Schaf-Ziegenkäse gewürfelt 4% (Feta DOP [Griechenland])», «rahmangereicherter Jogurt (Milch, Rahm)», «Hergestellt in Liechtenstein». Die Marke ist auf dem Foto nicht sichtbar, Open Food Facts nennt Coop. Pouletanteil unter 20 %, Herkunftsangabe freiwillig. Das Foto ist klein; die Angaben sind lesbar, Prozentwerte der Nebenzutaten nicht alle.",
+    "products": [
+      {
+        "name": "Coop Chicken Taboulé mit Fetacrème und Fetawürfeln",
+        "ean": "7627536591609",
+        "url": "https://world.openfoodfacts.org/product/7627536591609",
+        "seen": "OFF-Foto 2024-04-23 (Zutatenliste, klein); Marke nur laut Open Food Facts",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Greek Salad (Weichkäse aus Schweizer Milch)",
+    "subcategory": "bowl",
+    "examples": [
+      "Coop Greek Salad 305 g, Mischsalat mit Gemüse, Weichkäse, Oliven und Salatsauce (EAN 7624841862042, Hersteller Eisberg AG)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Vollfett-Weichkäse 16 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Milch [Schweiz]"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7624841862042",
+      "https://images.openfoodfacts.org/images/products/762/484/186/2042/3.jpg"
+    ],
+    "confidence": "high",
+    "note": "Packungsfoto auf Open Food Facts (hochgeladen 2022-05-14; das Bild vom 2024-06-02 ist dieselbe Aufnahme in kleiner Auflösung): «Vollfett-Weichkäse 16% (Milch [Schweiz], Kochsalz)», V-Label vegetarisch, «Hersteller: Eisberg AG, CH-8108 Dällikon», Coop-Logo. Kein Feta aus Schafs- oder Ziegenmilch, sondern Kuhmilch-Weichkäse. Die Salatsauce «Olivenöl» enthält keine tierischen Zutaten.",
+    "products": [
+      {
+        "name": "Coop Greek Salad 305 g",
+        "ean": "7624841862042",
+        "url": "https://world.openfoodfacts.org/product/7624841862042",
+        "seen": "OFF-Etikettfoto 2022-05-14 (Zutatenliste, Coop-Logo)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Mischsalat & Ei (Schweizer Eier)",
+    "subcategory": "bowl",
+    "examples": [
+      "Coop Mischsalat & Ei 200 g (EAN 7627534934569, Linie «freshly made with love», 6.95 Fr.)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "eingelegte Eier gekocht 22 bis 25 %",
+        "species": "eggs",
+        "standard": "CH ohne Label",
+        "origin": "Eier [Schweiz], «aus Freilandhaltung»"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627534934569",
+      "https://images.openfoodfacts.org/images/products/762/753/493/4569/7.jpg",
+      "https://images.openfoodfacts.org/images/products/762/753/493/4569/6.jpg",
+      "https://images.openfoodfacts.org/images/products/762/753/493/4569/3.jpg"
+    ],
+    "confidence": "high",
+    "note": "Etikettfotos auf Open Food Facts: 2025-11-12 (verbrauchen bis 13.11.25) «eingelegte Eier gekocht 25% (EIER* [Schweiz], Wasser, Kochsalz) ... *aus Freilandhaltung»; 2024-08-25 «œufs cuits marinés 22% (ŒUFS* [Suisse] ...) *œufs d'élevage en plein air». Keine weiteren tierischen Zutaten; ein Dressing ist auf dem Etikett nicht aufgeführt.",
+    "products": [
+      {
+        "name": "Coop Mischsalat & Ei 200 g",
+        "ean": "7627534934569",
+        "url": "https://world.openfoodfacts.org/product/7627534934569",
+        "seen": "OFF-Fotos 2025-11-12 (Coop-Preisetikette 6.95 Fr., Zutatenliste) und 2024-08-25",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Pesto Pasta & Chicken (Schweizer Poulet)",
+    "subcategory": "bowl",
+    "examples": [
+      "Coop Pesto Pasta & Chicken 210 g, Teigwaren mit Pouletfleischerzeugnis und Pesto (EAN 7627538438292, Linie «freshly made with love», 6.60 Fr.)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Poulet gewürzt 7 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Pouletfleisch 96% (Schweiz)"
+      },
+      {
+        "ingredient": "Extrahartkäse aus Rohmilch (im Pesto und als Topping)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627538438292",
+      "https://images.openfoodfacts.org/images/products/762/753/843/8292/2.jpg",
+      "https://images.openfoodfacts.org/images/products/762/753/843/8292/1.jpg"
+    ],
+    "confidence": "high",
+    "note": "Etikettfoto auf Open Food Facts (2026-05-29, verbrauchen bis 30.05.2026): «Poulet gewürzt 7% (Pouletfleischerzeugnis gebraten 96% [Pouletfleisch 96%(Schweiz) ...])», «Extrahartkäse aus ROHMILCH (MILCH, mikrobielles Lab)», «Extrahartkäse (MILCH, Salz, mikrobielles Lab)», kein Land für den Käse. Kalt verzehrte Pasta-Bowl mit Rucola und Tomaten.",
+    "products": [
+      {
+        "name": "Coop Pesto Pasta & Chicken 210 g",
+        "ean": "7627538438292",
+        "url": "https://world.openfoodfacts.org/product/7627538438292",
+        "seen": "OFF-Fotos 2026-05-29 (Coop-Preisetikette CHF 6.60, Zutatenliste)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Protein Salad (Schweizer Eier und Hüttenkäse)",
+    "subcategory": "bowl",
+    "examples": [
+      "Coop Protein Salad, Linsen-Quinoa-Salat mit Frischkäsezubereitung und Eiern (EAN 7613413406210, Etikett 2025, 11.95 Fr.)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "eingelegte Eier gekocht 15,4 %",
+        "species": "eggs",
+        "standard": "CH ohne Label",
+        "origin": "Eier [Schweiz], «aus Freilandhaltung»"
+      },
+      {
+        "ingredient": "Frischkäsezubereitung «Hüttenkäse» 13,8 % (Magermilch, Rahm)",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Magermilch [Schweiz], Rahm [Schweiz]"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613413406210",
+      "https://images.openfoodfacts.org/images/products/761/341/340/6210/2.jpg"
+    ],
+    "confidence": "high",
+    "note": "Etikettfoto auf Open Food Facts (hochgeladen 2025-05-06, verbrauchen bis 06.05.25): «eingelegte Eier gekocht 15.4% (EIER* [Schweiz], Wasser, Kochsalz), Frischkäsezubereitung «Hüttenkäse» 13.8% (MAGERMILCH [Schweiz], RAHM [Schweiz] ...) ... * aus Freilandhaltung», «Hergestellt in der Schweiz». Frisch abgepackter Coop-Salat mit Preisetikette (Linie «freshly made with love»); Open Food Facts führt ihn unter Betty Bossi, das Etikett 2025 zeigt nur Coop; der Strichcode auf dem Etikettfoto ist abgerissen, die EAN stammt aus Open Food Facts.",
+    "products": [
+      {
+        "name": "Coop Protein Salad (Linsen-Quinoa-Salat)",
+        "ean": "7613413406210",
+        "url": "https://world.openfoodfacts.org/product/7613413406210",
+        "seen": "OFF-Etikettfoto 2025-05-06 (Coop-Preisetikette 11.95 Fr., Zutatenliste; Strichcode abgerissen)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Salade Niçoise (Schweizer Eier, Thon aus dem Indischen Ozean)",
+    "subcategory": "bowl",
+    "examples": [
+      "Coop Salade Niçoise 260 g (EAN 7627538049337, Etikett 2025, 8.95 Fr.)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "eingelegte Eier gekocht 20,8 %",
+        "species": "eggs",
+        "standard": "CH ohne Label",
+        "origin": "Eier [Schweiz], «aus Freilandhaltung»"
+      },
+      {
+        "ingredient": "Thunfischerzeugnis 35 % (Thon listao)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Thon listao (Katsuwonus pelamis), Westlicher Indischer Ozean (FAO 51), «mit Haken und [Leinen]» bzw. «pêché à la ligne et à l'hameçon», kein Zertifikat genannt"
+      }
+    ],
+    "retailerRule": "Coop (WWF-Partnerbericht 2023): Ziel 100 % des Fischsortiments aus WWF-empfehlenswerten oder akzeptablen Quellen, 2023 erreicht; 68,4 % mit Bio, ASC oder MSC. Gilt für das ganze Sortiment (übernommen aus store-fish-brands.json) https://wwf.ch/en/partner/partnership-with-coop-2023",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627538049337",
+      "https://images.openfoodfacts.org/images/products/762/753/804/9337/2.jpg",
+      "https://images.openfoodfacts.org/images/products/762/753/804/9337/1.jpg"
+    ],
+    "confidence": "high",
+    "note": "Etikettfoto auf Open Food Facts (2025-11-06, 260 g, Coop-Preisetikette 8.95 Fr., verbrauchen bis 08.11.25, zerknittert): französisch «préparation à base de THON listao 35…», «pêché à la ligne et à l'hameçon … l'océan Indien Ouest Zone FAO n°51», «œufs cuits marinés 20.8% (ŒUFS* [Suisse], eau, sel de cuisine)», «*œufs d'élevage en plein air»; deutsch «FAO Gebiet Nr. 51, mit Haken und …», «eingelegte Eier gekocht 20.8%», «* aus Freilandhaltung», «Hergestellt in der Schweiz». MSC steht nicht auf dem Etikett. Eieranteil knapp über 20 %.",
+    "products": [
+      {
+        "name": "Coop Salade Niçoise 260 g",
+        "ean": "7627538049337",
+        "url": "https://world.openfoodfacts.org/product/7627538049337",
+        "seen": "OFF-Fotos 2025-11-06 (Coop-Preisetikette, Zutatenliste zerknittert, Strichcode lesbar)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Insalata Thunfischsalate 250 g",
+    "subcategory": "canned",
+    "examples": [
+      "Mexican Tuna Insalata 250 g (coop.ch Art. 6148844)",
+      "Coop Insalata Tonno Mediterranea 250 g (Art. 6148846)",
+      "Tuna Niçoise Insalata 250 g (Art. 6148847)",
+      "Tuna Bulgur Insalata 250 g (Art. 6148843)",
+      "Coop Insalata di Tonno Pasta 250 g (Art. 6148848)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Thunfisch (Niçoise 25 % laut Snippet)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": "Coop (WWF-Partnerbericht 2023): Ziel 100 % des Fischsortiments aus WWF-empfehlenswerten oder akzeptablen Quellen, 2023 erreicht; 68,4 % mit Bio, ASC oder MSC. Gilt für das ganze Sortiment (übernommen aus store-fish-brands.json) https://wwf.ch/en/partner/partnership-with-coop-2023",
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/pickles-canned-salads/tinned-salads/mexican-tuna-insalata/p/6148844",
+      "https://www.coop.ch/it/prodotti-alimentari/dispensa/conserve/aceti-conserve-da-insalata/insalata-in-scatola/coop-insalata-tonno-mediterranea/p/6148846",
+      "https://www.coop.ch/en/food/ready-made-meals/fresh-ready-made-meals/ready-to-eat-salads/tuna-nicoise-insalata/p/6148847",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/ready-to-eat-salads/tuna-bulgur-insalata/p/6148843",
+      "https://www.coop.ch/it/prodotti-alimentari/prodotti-surgelati-piatti-pronti/piatti-pronti-freschi/insalate-gia-pronte/coop-insalata-di-tonno-pasta/p/6148848"
+    ],
+    "confidence": "low",
+    "note": "Nur Suchsnippet von coop.ch (403, Zusammenfassung, nicht wieder lesbar); Zutatenliste nicht gesehen. Coop-Eigenmarke, fünf Sorten zu 250 g, teils unter «Salatkonserven», teils unter «Fertigsalate» eingeordnet, die Verpackungsart ist daher offen. Thunfisch steht in allen Namen; das Snippet zur Mexican-Sorte nennt «skipjack tuna», das zur Niçoise 25 % Thunfisch. Ob weitere tierische Zutaten enthalten sind (z. B. Ei in der Niçoise), ist nicht geprüft. Packungsjahr nicht belegt. Für Wildfisch gibt es keine Tierwohl-Bewertung.",
+    "products": [
+      {
+        "name": "Mexican Tuna Insalata 250 g (coop.ch Art. 6148844)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/pantry/canned-conserved/pickles-canned-salads/tinned-salads/mexican-tuna-insalata/p/6148844",
+        "seen": "coop.ch-Suchsnippet (Seite 403, nicht wieder lesbar)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Coop Insalata Tonno Mediterranea 250 g (coop.ch Art. 6148846)",
+        "ean": null,
+        "url": "https://www.coop.ch/it/prodotti-alimentari/dispensa/conserve/aceti-conserve-da-insalata/insalata-in-scatola/coop-insalata-tonno-mediterranea/p/6148846",
+        "seen": "coop.ch-Suchsnippet (Seite 403, nicht wieder lesbar)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Tuna Niçoise Insalata 250 g (coop.ch Art. 6148847)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/ready-made-meals/fresh-ready-made-meals/ready-to-eat-salads/tuna-nicoise-insalata/p/6148847",
+        "seen": "coop.ch-Suchsnippet (Seite 403, nicht wieder lesbar)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Tuna Bulgur Insalata 250 g (coop.ch Art. 6148843)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/ready-to-eat-salads/tuna-bulgur-insalata/p/6148843",
+        "seen": "coop.ch-Suchsnippet (Seite 403, nicht wieder lesbar)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Coop Insalata di Tonno Pasta 250 g (coop.ch Art. 6148848)",
+        "ean": null,
+        "url": "https://www.coop.ch/it/prodotti-alimentari/prodotti-surgelati-piatti-pronti/piatti-pronti-freschi/insalate-gia-pronte/coop-insalata-di-tonno-pasta/p/6148848",
+        "seen": "coop.ch-Suchsnippet (Seite 403, nicht wieder lesbar)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Hörnlisalat (Schweizer Fleisch, Tierart nicht belegt)",
+    "subcategory": "deli",
+    "examples": [
+      "Betty Bossi Hörnlisalat 325 g, «Neue Rezeptur» (EAN 7627537678002, Packung 2026)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Fleisch (Tierart nicht belegt, Abbildung zeigt Schinken)",
+        "species": "other",
+        "standard": "CH ohne Label",
+        "origin": "Packung «CH Fleisch / Viande / Carne»"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627537678002",
+      "https://images.openfoodfacts.org/images/products/762/753/767/8002/1.jpg"
+    ],
+    "confidence": "low",
+    "note": "Packungsfoto auf Open Food Facts (2026-08-14, verbrauchen bis 17.08.26, 325 g): Front «Betty Bossi Hörnlisalat», Herkunftsbadge «CH Fleisch / Viande / Carne», Störer «Neue Rezeptur», Abbildung einer Schinkenscheibe. Zutatenliste nicht gesehen: Tierart, Anteil sowie Ei (Mayonnaise) und Milchprodukte sind offen. Fleisch ohne Tierart gilt als «other», daher keine Bewertung.",
+    "products": [
+      {
+        "name": "Betty Bossi Hörnlisalat 325 g (Neue Rezeptur)",
+        "ean": "7627537678002",
+        "url": "https://world.openfoodfacts.org/product/7627537678002",
+        "seen": "OFF-Frontfoto 2026-08-14 (Badge «CH Fleisch», keine Zutatenliste)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Kartoffelsalat (Eier ohne Herkunft)",
+    "subcategory": "deli",
+    "examples": [
+      "Betty Bossi Kartoffelsalat 190 g (EAN 7624841867986, Grösse laut Frontfoto 2021)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "«aus Freilandhaltung», kein Land"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen, übernommen aus store-sandwich.json) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7624841867986",
+      "https://images.openfoodfacts.org/images/products/762/484/186/7986/3.jpg",
+      "https://coop.ch/en/food/frozen-food-ready-made-meals/fresh-ready-made-products/ready-to-eat-salads/betty-bossi-potato-salad/p/4119474"
+    ],
+    "confidence": "high",
+    "note": "Zutatenfoto auf Open Food Facts (2022-06-19): «Kartoffeln 78%, Rapsöl, Zwiebeln 4%, Wasser, Senf … Eier (aus Freilandhaltung) …». Keine Mayonnaise, keine Milchprodukte. Das Frontfoto derselben EAN (2021) zeigt «Betty Bossi Kartoffel», 190 g, Coop-Logo. coop.ch Art. 4119474 nennt dieselbe Zutatenliste (nur Suchsnippet von coop.ch). Ob die Packung noch verkauft wird, ist offen.",
+    "products": [
+      {
+        "name": "Betty Bossi Kartoffelsalat 190 g",
+        "ean": "7624841867986",
+        "url": "https://world.openfoodfacts.org/product/7624841867986",
+        "seen": "OFF-Zutatenfoto 2022-06-19, Frontfoto 2021 (190 g); coop.ch Art. 4119474 laut Suchsnippet gleiche Liste",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Poulet-Curry Salat (Poulet aus Polen)",
+    "subcategory": "deli",
+    "examples": [
+      "Betty Bossi Poulet-Curry Salat 335 g (coop.ch Art. 6999612, hergestellt in Liechtenstein)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleischerzeugnis (Pouletfleisch 25 %)",
+        "species": "chicken",
+        "standard": "EU ohne Label",
+        "origin": "Polen"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/ready-to-eat-salads/betty-bossi-chicken-curry-salad/p/6999612"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch (403, Zusammenfassung der Suchmaschine, nicht wörtlich, nicht wieder lesbar): 335 g mit Pouletfleisch 25 % aus Polen, Früchte 35 %, Rapsöl, Curry, Senf, Stärken; laut Snippet kein Eigelb in der Liste, hergestellt in Liechtenstein. Packungsjahr nicht belegt, kein Packungsfoto gefunden (auch nicht auf Open Food Facts).",
+    "products": [
+      {
+        "name": "Betty Bossi Poulet-Curry Salat 335 g (coop.ch Art. 6999612)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/ready-to-eat-salads/betty-bossi-chicken-curry-salad/p/6999612",
+        "seen": "coop.ch-Suchsnippet (Seite 403, nicht wieder lesbar)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Wurst-Käsesalat (Schweizer Fleisch und Käse)",
+    "subcategory": "deli",
+    "examples": [
+      "Betty Bossi Wurst-Käse 330 g (EAN 7624841866132, coop.ch Art. 6638721)",
+      "Betty Bossi Wurst-Käsesalat 325 g (coop.ch Art. 4119475)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Fleischerzeugnis: Speck 14 %, Schweinefleisch 7 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Speck [Schweiz], Schweinefleisch [Schweiz]; Packung «CH Fleisch · Käse»"
+      },
+      {
+        "ingredient": "Fleischerzeugnis: Rindfleisch 5 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Rindfleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Käse 12 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "«aus Freilandhaltung» (laut Suchsnippet), kein Land"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen, übernommen aus store-sandwich.json) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7624841866132",
+      "https://images.openfoodfacts.org/images/products/762/484/186/6132/2.jpg",
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/fertigsalate/betty-bossi-wurst-kaesesalat/p/6638721",
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/ready-to-eat-salads/betty-bossi-sausage-cheese-salad/p/4119475"
+    ],
+    "confidence": "medium",
+    "note": "Packungsfoto auf Open Food Facts (2022-08-03, verbrauchen bis 06.08.22, 330 g, Coop-Logo): Herkunftsbadge «CH Fleisch · Käse / Viande · Fromage». Tierarten, Anteile und Eier: nur Suchsnippet von coop.ch (403, nicht wieder lesbar): «Fleischerzeugnis aus Schweine- und Rindfleisch (Speck 14% [Schweiz], Wasser, Schweinefleisch 7% [Schweiz], Rindfleisch 5% [Schweiz] …)», «KÄSE 12% (Schweiz)», Eier aus Freilandhaltung. Die Zutatenliste selbst ist auf keinem Foto ab 2022 zu sehen.",
+    "products": [
+      {
+        "name": "Betty Bossi Wurst-Käse 330 g (coop.ch Art. 6638721)",
+        "ean": "7624841866132",
+        "url": "https://world.openfoodfacts.org/product/7624841866132",
+        "seen": "OFF-Frontfoto 2022-08-03 (Badge «CH Fleisch · Käse»); Zutaten nur coop.ch-Suchsnippet",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Betty Bossi Wurst-Käsesalat 325 g (coop.ch Art. 4119475)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/ready-to-eat-salads/betty-bossi-sausage-cheese-salad/p/4119475",
+        "seen": "coop.ch-Suchsnippet (Seite 403, nicht wieder lesbar)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Crevettencocktail (MSC-Crevetten, Mayonnaise)",
+    "subcategory": "deli",
+    "examples": [
+      "Coop Crevettencocktail 200 g, Crevettenerzeugnis mit Sauce (EAN 7613379171368, früher Qualité & Prix)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Crevetten aufgetaut 58 %",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Crevetten («Panadalus spp.», gemeint Pandalus), Herkunft im Datierungsfeld (nicht auf dem Foto), Schleppnetze (Zweischiffgrundschleppnetze), MSC"
+      },
+      {
+        "ingredient": "Eigelb (Mayonnaise)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "«aus Freilandhaltung», kein Land"
+      },
+      {
+        "ingredient": "Magerquark",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen, übernommen aus store-sandwich.json) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf; Coop (WWF-Partnerbericht 2023): Ziel 100 % des Fischsortiments aus WWF-empfehlenswerten oder akzeptablen Quellen, 2023 erreicht; 68,4 % mit Bio, ASC oder MSC. Gilt für das ganze Sortiment (übernommen aus store-fish-brands.json) https://wwf.ch/en/partner/partnership-with-coop-2023",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613379171368",
+      "https://images.openfoodfacts.org/images/products/761/337/917/1368/2.jpg"
+    ],
+    "confidence": "high",
+    "note": "Etikettfoto auf Open Food Facts (2023-03-23, 200 g): «Crevetten* aufgetaut 58% (Crevetten [Herkunft siehe Datierungsfeld, Schleppnetze [Zweischiffgrundschleppnetze]] ...), Mayonnaise (Rapsöl, Wasser, Eigelb [aus Freilandhaltung] ...), Ketchup ..., Magerquark, Weinbrand ... *Aus einer MSC-zertifizierten nachhaltigen Fischerei», «Hergestellt in der Schweiz», CH 301. Auf dem Etikett steht «Panadalus spp.» (Schreibfehler für Pandalus). Das Fanggebiet steht im Datierungsfeld und ist auf dem Foto nicht zu sehen. Die Frontseite 2019 trug Qualité & Prix; die Marke auf der aktuellen Front ist nicht belegt.",
+    "products": [
+      {
+        "name": "Coop Crevettencocktail 200 g",
+        "ean": "7613379171368",
+        "url": "https://world.openfoodfacts.org/product/7613379171368",
+        "seen": "OFF-Etikettfoto 2023-03-23 (Zutatenliste, Coop-Logo)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Naturaplan Bio Betty Bossi Kartoffelsalat",
+    "subcategory": "deli",
+    "examples": [
+      "Naturaplan Bio Betty Bossi Kartoffelsalat 185 g (coop.ch Art. 4338696)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Eigelb (Dressing)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "Bio, kein Land, kein Knospe-Hinweis im Snippet"
+      },
+      {
+        "ingredient": "Vollmilch (Dressing)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "Bio, kein Land, kein Knospe-Hinweis im Snippet"
+      }
+    ],
+    "retailerRule": "Coop: Eier aus Käfighaltung im ganzen Sortiment ausgeschlossen; Verarbeitungseier (Flüssigei, Eipulver), die nicht aus der Schweiz stammen, brauchen einen anerkannten Tierwohl-Mehrwertstandard (Richtlinie Nachhaltige Beschaffung, Freigabe März 2026; nur über Suchsnippet gelesen, übernommen aus store-sandwich.json) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/ready-to-eat-salads/naturaplan-organic-betty-bossi-potato-salad/p/4338696"
+    ],
+    "confidence": "low",
+    "note": "Nur Suchsnippet von coop.ch (403, Zusammenfassung, nicht wörtlich, nicht wieder lesbar): Dressing mit Eigelb, Vollmilch, Senf und Sonnenblumenöl, alle landwirtschaftlichen Zutaten aus biologischer Produktion. Weder Herkunftsland noch Knospe genannt, daher unbekannt. Kein Packungsfoto gefunden, Packungsjahr nicht belegt.",
+    "products": [
+      {
+        "name": "Naturaplan Bio Betty Bossi Kartoffelsalat 185 g (coop.ch Art. 4338696)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/ready-to-eat-salads/naturaplan-organic-betty-bossi-potato-salad/p/4338696",
+        "seen": "coop.ch-Suchsnippet (Seite 403, nicht wieder lesbar)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Urban Bites / Fresh Cut Salat mit Frischkäse und Couscous",
+    "subcategory": "bowl",
+    "examples": [
+      "Urban Bites Fresh Cut Salat mit Frischkäsezubereitung und Couscous 285 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Frischkäsezubereitung aus pasteurisierter Milch 11% (Magermilch, Rahm ...)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4061463830012",
+      "https://images.openfoodfacts.org/images/products/406/146/383/0012/3.jpg",
+      "https://images.openfoodfacts.org/images/products/406/146/383/0012/4.jpg"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts 4061463830012, Fotos vom 20.6.2025 (Deckel «Urban Bites FRESH - TO GO», «fresh cut», «zu verbrauchen bis: 21.06.2025»), Laden Aldi, Schweiz, Zutatenliste DE/FR: «Frischkäsezubereitung aus pasteurisierter Milch 11% (Magermilch, Rahm, Salz ...)». Keine Herkunft der Milch. «Made in Swiss» im OFF-Feld Labels wäre ein Herstellungsort, keine Herkunft. «Kann Spuren von ... Milch, Eier, Fisch ...» sind keine Zutaten. Auf aldi-suisse.ch nicht gefunden; ob das Produkt noch verkauft wird, ist offen.",
+    "products": [
+      {
+        "name": "Urban Bites Fresh Cut Salat mit Frischkäsezubereitung und Couscous 285 g",
+        "ean": "4061463830012",
+        "url": "https://world.openfoodfacts.org/product/4061463830012",
+        "seen": "OFF-Fotos 2025 (Deckel, Zutatenliste DE/FR), Laden Aldi Schweiz; nicht auf aldi-suisse.ch gefunden",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Good Choice Wurst-Käse-Salat",
+    "subcategory": "deli",
+    "examples": [
+      "Good Choice Wurst-Käse-Salat 300 g (gekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Wurst (Tierart nicht angegeben; Zutatenliste nicht gesehen)",
+        "species": "other",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      },
+      {
+        "ingredient": "Käse (Zutatenliste nicht gesehen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/good-choice-wurst-kaese-salat-000000000289446002",
+      "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/1500/d0b0520f-9790-40d9-8c7d-5445e967348a/WurstKseSalat",
+      "https://www.aldi-suisse.ch/de/produkte/grillen/grillbeilagen"
+    ],
+    "confidence": "low",
+    "note": "aldi-suisse.ch (abgerufen 2026-12-16): «Wurst-Käse-Salat», Good Choice, 300 g, CHF 2.69, «Gekühlt», «Aus unserem dauerhaften Sortiment.», auch in der Liste Grillbeilagen. Der Satz «Bitte beachte, dass vereinzelte Filialen ein abweichendes Sortimentsangebot führen.» ist ein allgemeiner Hinweis, keine Beschränkung auf einzelne Filialen. Zutatenliste nicht gesehen: die Seite nennt weder Zutaten noch Herkunft noch Hersteller. Wurst und Käse sind nur aus der Sachbezeichnung «Wurst-Käse Salat / Salade de saucisse et fromage» auf dem Packungsbild übernommen; kein Herkunftszeichen, kein Tiersymbol. Ob die Sauce Ei enthält, ist nicht belegt.",
+    "products": [
+      {
+        "name": "Aldi Good Choice Wurst-Käse-Salat 300 g (Art. 289446002)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/good-choice-wurst-kaese-salat-000000000289446002",
+        "seen": "aldi-suisse.ch-Produktseite mit Packungsbild, «Aus unserem dauerhaften Sortiment.», CHF 2.69; in der Liste Grillbeilagen",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Salad Bowl Greek mit Salatkäse",
+    "subcategory": "bowl",
+    "examples": [
+      "Chef Select Salad Bowl Greek mit Salatkäse, Portion, 300 g (Artikel 5109620 «Nicoise / Greek Salad Bowl»)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Salatkäse (Milchart nicht angegeben; nur Sachbezeichnung; Zutatenliste nicht gesehen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14338/s/nicoise-greek-salad-bowl-5109620/category/2/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5109620_SaladBowlGreek_KI_PSXX.jpg"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 2026-12-16): Artikel 5109620 «Nicoise / Greek Salad Bowl», CHF 4.95 pro 300 g. Bild 5109620_SaladBowlGreek_KI_PSXX.jpg: «GREEK», «mit Salatkäse / avec fromage pour salade / con formaggio da insalata». Das Bild ist laut Dateiname KI-bearbeitet (Nutri-Score-Buchstaben verstümmelt); der Käse ist nur aus dieser Sachbezeichnung übernommen. Ob Kuh-, Schaf- oder Ziegenmilch, ist nicht angegeben; Herkunft fehlt. Zutatenliste nicht gesehen. Die Sorte Oriental Falafel & Couscous (Bild auf derselben Seite, «VEGAN») ist nicht erfasst.",
+    "products": [
+      {
+        "name": "Lidl Chef Select Salad Bowl Greek 300 g (Art. 5109620)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14338/s/nicoise-greek-salad-bowl-5109620/category/2/",
+        "seen": "sortiment.lidl.ch-Seite (CHF 4.95) mit KI-bearbeitetem Bild",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Salad Bowl Niçoise mit Thon & Ei",
+    "subcategory": "bowl",
+    "examples": [
+      "Chef Select Salad Bowl Niçoise mit Thon & Ei, Portion, 300 g (Artikel 5109620 «Nicoise / Greek Salad Bowl»)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Thon (nur Sachbezeichnung; Zutatenliste nicht gesehen)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Art, Fanggebiet und Zertifikat nicht angegeben (Zutatenliste nicht gesehen)"
+      },
+      {
+        "ingredient": "Ei (nur Sachbezeichnung; Zutatenliste nicht gesehen)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14338/s/nicoise-greek-salad-bowl-5109620/category/2/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5109620_SaladBowlNicoise_KI_PSXX.jpg"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 2026-12-16): Artikel 5109620 «Nicoise / Greek Salad Bowl», CHF 4.95 pro 300 g. Bild 5109620_SaladBowlNicoise_KI_PSXX.jpg: «NIÇOISE», «mit Thon & Ei / avec thon & œuf / con tonno & uova». Das Bild ist laut Dateiname KI-bearbeitet (Kleintext «Pertion» statt «Portion»); Thon und Ei sind nur aus dieser Sachbezeichnung übernommen. Zutatenliste nicht gesehen, kein MSC-Logo auf dem Bild.",
+    "products": [
+      {
+        "name": "Lidl Chef Select Salad Bowl Niçoise 300 g (Art. 5109620)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14338/s/nicoise-greek-salad-bowl-5109620/category/2/",
+        "seen": "sortiment.lidl.ch-Seite (CHF 4.95) mit KI-bearbeitetem Bild",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Salad Bowl Poulet",
+    "subcategory": "bowl",
+    "examples": [
+      "Chef Select Salad Bowl Poulet / Pollo, Portion, 300 g (Artikel 5114153 «Oriental / Poulet Salad Bowl»)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Poulet (Sachbezeichnung; Huhn-Symbol; Zutatenliste nicht gesehen)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21318/s/oriental-poulet-salad-bowl-5114153/category/2/",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/14338/s/nicoise-greek-salad-bowl-5109620/category/2/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5109620_SaladBowlPoulet_KI_PSXX.jpg"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 2026-12-16): Artikel 5114153 «Oriental / Poulet Salad Bowl», CHF 4.95 pro 300 g, ohne Bild. Das einzige Bild der Sorte hängt an Artikel 5109620 («Nicoise / Greek Salad Bowl»): 5109620_SaladBowlPoulet_KI_PSXX.jpg mit Deckeletikette «POULET POLLO», Huhn-Symbol, «Portion», kein CH-Fleisch-Zeichen. Das Bild ist laut Dateiname KI-bearbeitet. Zutatenliste nicht gesehen; Dressing und weitere tierische Zutaten unbekannt. Open Food Facts 4335619256422 «Salat Poulet» (Chef Select, erfasst April 2026) hat weder Fotos noch Laden noch Zutaten und ist nicht als Beleg verwendet.",
+    "products": [
+      {
+        "name": "Lidl Chef Select Salad Bowl Poulet 300 g (Art. 5114153)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21318/s/oriental-poulet-salad-bowl-5114153/category/2/",
+        "seen": "sortiment.lidl.ch-Seite (CHF 4.95, ohne Bild); KI-bearbeitetes Bild auf der Seite von Art. 5109620",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Salad Box Gruyère, Schinken & Ei",
+    "subcategory": "bowl",
+    "examples": [
+      "Chef Select Salad Box Gruyère-Schinken mit French Dressing, 300 g (Artikel 5114148)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken (Schweine-Symbol; Zutatenliste nicht gesehen)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "unbekannt: Zeichen «CH FLEISCH WANDE CARNE» nur auf einem digital erzeugten oder bearbeiteten Bild, nicht an einer echten Packung bestätigt"
+      },
+      {
+        "ingredient": "Gruyère (Zutatenliste nicht gesehen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "unbekannt: die Seite nennt nur «Gruyère», «AOP» steht nur auf dem bearbeiteten Bild"
+      },
+      {
+        "ingredient": "Ei (nur Sachbezeichnung auf dem Bild; Zutatenliste nicht gesehen)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21292/s/salad-box-gruyere-schinken-5114148/category/2/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5114148_FrischerSalatmitGruyereSchinkenE_PSXXi.jpg"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 2026-12-16): Artikel 5114148 «Salad Box Gruyère-Schinken», «mit French Dressing», CHF 5.69 pro 300 g. Einziges Bild 5114148_FrischerSalatmitGruyereSchinkenE_PSXXi.jpg: «SALAD BOX», «Gruyère AOP, Schinken & Ei», Schweine-Symbol, rotes Zeichen «CH FLEISCH WANDE CARNE». Das Bild ist digital erzeugt oder bearbeitet (verstümmelter Kleintext: «WANDE» statt «VIANDE», «jambon & reuf», «mlciereclzen»); nach den Prüfregeln ist es kein Herkunftsbeleg. Eine echte Packung (Open Food Facts, Händlerfoto) wurde nicht gefunden; deshalb Schinken und Gruyère ohne Herkunft. Zutatenliste nicht gesehen; Ei und French Dressing ohne Angaben.",
+    "products": [
+      {
+        "name": "Lidl Chef Select Salad Box Gruyère-Schinken 300 g (Art. 5114148)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21292/s/salad-box-gruyere-schinken-5114148/category/2/",
+        "seen": "sortiment.lidl.ch-Seite (CHF 5.69) mit digital erzeugtem oder bearbeitetem Bild",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Gurkensalat mit Joghurt",
+    "subcategory": "deli",
+    "examples": [
+      "Chef Select Gurkensalat mit Joghurt aus rahmangereicherter Milch und Äpfeln, 300 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "5% Joghurt aus rahmangereicherter Milch, rahmangereicherte Sauermilch",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eigelb*",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "«*von Eiern aus Bodenhaltung», Land nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4056489822257",
+      "https://images.openfoodfacts.org/images/products/405/648/982/2257/4.jpg",
+      "https://images.openfoodfacts.org/images/products/405/648/982/2257/5.jpg"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts 4056489822257 (Chef Select): Fotos vom 10.5.2026, Deckel «CUCUMBER SALAD with joghurt», 300 g, Datum «18.05.26», dreisprachige Etikette DE/FR/IT: «Gurkensalat mit Joghurt aus rahmangereicherter Milch und Äpfeln. Zutaten: 61% Gurken, Rapsöl, 5% Äpfel, 5% Joghurt aus rahmangereicherter Milch, rahmangereicherte Sauermilch ... Eigelb* ... *von Eiern aus Bodenhaltung.» Kein Land für Milch oder Eier; «CH» vor dem Text ist eine Sprachmarke. Das Foto vom 8.11.2025 zeigt eine deutsche Etikette (Heinrich Kühlmann, «Sahnejoghurt») und ist nicht verwendet. Auf sortiment.lidl.ch nicht gefunden (Suche «gurkensalat» am 2026-12-16 ohne Treffer); ob noch im Sortiment, ist offen.",
+    "products": [
+      {
+        "name": "Lidl Chef Select Gurkensalat mit Joghurt 300 g",
+        "ean": "4056489822257",
+        "url": "https://world.openfoodfacts.org/product/4056489822257",
+        "seen": "OFF-Fotos 2026 (Deckel, dreisprachige Zutatenliste); nicht auf sortiment.lidl.ch gefunden",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Hörnli Salat mit Trute",
+    "subcategory": "deli",
+    "examples": [
+      "Chef Select Hörnli Salat / Salade de cornettes mit Trute 410 g (Artikel «Traditionelle Traiteursalate»)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Trute (nur Sachbezeichnung «mit Trute»; Truthahn-Symbol; Zutatenliste nicht gesehen)",
+        "species": "turkey",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15845/s/traditionelle-traiteursalate-5100671/category/2/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5100671_HoernliSalat_PSXX.jpg"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 2026-12-16): Artikel 5100671 «Traditionelle Traiteursalate», «Wurst-Käsesalat / Hörnlisalat», CHF 2.69, «pro 300g, 410g». Packungsbild 5100671_HoernliSalat_PSXX.jpg: «HÖRNLI SALAT / SALADE DE CORNETTES / INSALATA DI CORNETTI», «mit Trute | avec dinde | con tacchino», Truthahn-Symbol, kein Herkunftszeichen. Das Bild ist digital bearbeitet (Kleintext verstümmelt, z. B. «consommet»); die Seite selbst nennt nur «Hörnlisalat». Zutatenliste nicht gesehen; ob Ei in Teigwaren oder Sauce ist, ist offen.",
+    "products": [
+      {
+        "name": "Lidl Chef Select Hörnli Salat mit Trute 410 g (Art. 5100671)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15845/s/traditionelle-traiteursalate-5100671/category/2/",
+        "seen": "sortiment.lidl.ch-Seite mit Preis CHF 2.69 (300 g, 410 g) und bearbeitetem Packungsbild",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Pastasalat Penne-Poulet",
+    "subcategory": "deli",
+    "examples": [
+      "Chef Select Penne-Poulet Pastasalat / Salade de pâtes 250 g (Open Food Facts, Packung 2024)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "11% flüssig gewürztes Hähnchenbrustfleisch gebraten (10% Hähnchenbrust ...)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei* (Nudeln), Eigelb*",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "«*von Eiern aus Bodenhaltung», Land nicht angegeben"
+      },
+      {
+        "ingredient": "Joghurterzeugnis (fettarme Milch, Stärke, Joghurtkulturen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4056489242130",
+      "https://images.openfoodfacts.org/images/products/405/648/924/2130/6.jpg",
+      "https://images.openfoodfacts.org/images/products/405/648/924/2130/4.jpg",
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21417/s/nudelsalat-1007782/category/2/"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts 4056489242130 (Chef Select, Laden Lidl, Schweiz): Deckeletikette «PENNE-POULET», «PASTASALAT/ SALADE DE PÂTES» mit Datum «02.05.24» (Fotos vom 20.4.2024). Die Zutatenliste stammt vom Foto vom 30.11.2023 derselben EAN, das eine deutsche Etikette zeigt («Nudelsalat mit flüssig gewürztem gebratenem Hähnchenbrustfleisch und Paprika», Heinrich Kühlmann, «Gelbe Tonne»): «11% flüssig gewürztes Hähnchenbrustfleisch gebraten (10% Hähnchenbrust ...)», «Vollei*», «Joghurterzeugnis (fettarme Milch, Stärke, Joghurtkulturen)», «Eigelb*», «*von Eiern aus Bodenhaltung». Die Zutatenliste der Schweizer Packung wurde nicht gesehen; dass sie gleich ist, ist wegen der gleichen EAN angenommen, nicht belegt. sortiment.lidl.ch führt einen Chef Select «Nudelsalat», «diverse Sorten», CHF 1.99 pro 250 g, ohne Bild und ohne Sortenangabe.",
+    "products": [
+      {
+        "name": "Lidl Chef Select Penne-Poulet Pastasalat 250 g",
+        "ean": "4056489242130",
+        "url": "https://world.openfoodfacts.org/product/4056489242130",
+        "seen": "OFF-Foto 2024 (Schweizer Deckeletikette) und OFF-Foto 2023 (deutsche Etikette mit Zutatenliste); sortiment.lidl.ch nur «Nudelsalat, diverse Sorten» (Art. 1007782)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Pastasalat Zucchini-Pesto-Käse",
+    "subcategory": "deli",
+    "examples": [
+      "Chef Select Teigwarensalat mit Käse, Zucchetti, Tomaten und Basilikumzubereitung (Open Food Facts, Packung 2024)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "10% Weichkäse; Extra-Hartkäse (in der Basilikumzubereitung)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/4056489363255",
+      "https://images.openfoodfacts.org/images/products/405/648/936/3255/4.jpg",
+      "https://images.openfoodfacts.org/images/products/405/648/936/3255/3.jpg"
+    ],
+    "confidence": "medium",
+    "note": "Open Food Facts 4056489363255 (Chef Select, Laden Lidl, Schweiz), Fotos der Etikette vom 28.11.2024: «Teigwarensalat mit Käse, Zucchetti, Tomaten und Basilikumzubereitung. Zutaten: 52% Teigwaren gegart (Wasser, Hartweizengriess), 10% Weichkäse ...», in der Basilikumzubereitung «Extra-Hartkäse»; Adresse «Lidl Schweiz, Dunantstr. 15, CH-8570 Weinfelden». Keine Herkunft der Milch; «Kann Spuren von Ei enthalten» ist keine Zutat; «CH» vor dem Text ist eine Sprachmarke. Auf sortiment.lidl.ch nicht gesondert gefunden (allenfalls unter «Nudelsalat», «diverse Sorten»); ob noch im Sortiment, ist offen.",
+    "products": [
+      {
+        "name": "Lidl Chef Select Teigwarensalat mit Käse, Zucchetti, Tomaten und Basilikumzubereitung",
+        "ean": "4056489363255",
+        "url": "https://world.openfoodfacts.org/product/4056489363255",
+        "seen": "OFF-Fotos 2024 der Schweizer Etikette (Lidl Schweiz, Weinfelden); nicht gesondert auf sortiment.lidl.ch",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Poulet Curry Salat",
+    "subcategory": "deli",
+    "examples": [
+      "Chef Select Poulet Curry Salat mit Früchten 300 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "33% Pouletfleischerzeugnis (Pouletfleisch, Wasser, Speisesalz)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/22008/s/poulet-curry-salat-5111295/category/2/",
+      "https://world.openfoodfacts.org/product/4056489778943",
+      "https://images.openfoodfacts.org/images/products/405/648/977/8943/3.jpg",
+      "https://images.openfoodfacts.org/images/products/405/648/977/8943/1.jpg"
+    ],
+    "confidence": "medium",
+    "note": "sortiment.lidl.ch (abgerufen 2026-12-16): Artikel 5111295 «Poulet Curry Salat», «mit Früchten», CHF 3.95 pro 300 g, ohne Bild. Open Food Facts 4056489778943, Fotos vom 23.5. und 14.6.2023 (Verbrauchsdatum 30.05.23 und 22.06.23): «Pouletfleischerzeugnis und Früchte in Currysauce. Zutaten: 33% Pouletfleischerzeugnis (Pouletfleisch, Wasser, Speisesalz), 31% Früchte ...». Das Kästchen «CH» vor dem Text ist eine Sprachmarke, keine Herkunft. Auf der Vorderseite kein CH-Fleisch-Zeichen. In der Liste von 2023 weder Ei noch Milch. Trotz 33% Poulet keine Herkunftsangabe (LIV Art. 16 Abs. 3 verlangt sie nur, wenn die Aufmachung täuschen könnte). Ob die heutige Packung dieselbe Rezeptur hat, ist nicht belegt.",
+    "products": [
+      {
+        "name": "Lidl Chef Select Poulet Curry Salat mit Früchten 300 g (Art. 5111295)",
+        "ean": "4056489778943",
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22008/s/poulet-curry-salat-5111295/category/2/",
+        "seen": "sortiment.lidl.ch-Seite (CHF 3.95, ohne Bild); OFF-Fotos 2023 mit Zutatenliste",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Chef Select Wurst-Käse-Salat (Schweizer Fleisch)",
+    "subcategory": "deli",
+    "examples": [
+      "Chef Select Wurst Käse Salat / Salade de cervelat & de fromage 300 g (Artikel 5100671 «Traditionelle Traiteursalate»)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Wurst (Cervelat laut französischer Bezeichnung; Schweine-Symbol; Zutatenliste nicht gesehen)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (Zeichen «CH FLEISCH VIANDE CARNE» auf dem Packungsbild)"
+      },
+      {
+        "ingredient": "Käse (Zutatenliste nicht gesehen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15845/s/traditionelle-traiteursalate-5100671/category/2/",
+      "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5100671_chefselect_Wurst_Kaesesalat_PSXX.jpg"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 2026-12-16): Artikel 5100671 «Traditionelle Traiteursalate», «Wurst-Käsesalat / Hörnlisalat», CHF 2.69, «pro 300g, 410g». Packungsbild 5100671_chefselect_Wurst_Kaesesalat_PSXX.jpg: «WURST KÄSE SALAT / SALADE DE CERVELAT & DE FROMAGE», 300 g, Schweine-Symbol, Zeichen «CH FLEISCH VIANDE CARNE». Das Bild ist eine Studioaufnahme ohne «_KI_» im Dateinamen, der Kleintext ist sauber lesbar; ein Foto einer gekauften Packung gibt es nicht. Zutatenliste nicht gesehen: ob Rindfleisch in der Wurst ist, Käseart und Herkunft des Käses sowie Ei in der Sauce sind offen. Der Open-Food-Facts-Eintrag «Cervelat Salat mit Gruyère» (20523411) hat nur ein Foto von 2019 (andere Gestaltung) und ist nicht verwendet.",
+    "products": [
+      {
+        "name": "Lidl Chef Select Wurst Käse Salat 300 g (Art. 5100671)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15845/s/traditionelle-traiteursalate-5100671/category/2/",
+        "seen": "sortiment.lidl.ch-Seite mit Preis CHF 2.69 und Packungsbild (Studioaufnahme)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mmmh to go Mischsalat mit Poulet und Ei",
+    "subcategory": "bowl",
+    "examples": [
+      "Mmmh to go Mischsalat mit Poulet und Ei + French Dressing 210 g (Packung 2022)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Poulet (Sachbezeichnung; Huhn-Symbol; Zutatenliste nicht gesehen)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      },
+      {
+        "ingredient": "Ei (Sachbezeichnung; Zutatenliste nicht gesehen)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029192308",
+      "https://images.openfoodfacts.org/images/products/761/002/919/2308/2.jpg"
+    ],
+    "confidence": "low",
+    "note": "Vorderseitenfoto in Open Food Facts 7610029192308 (hochgeladen 28.2.2022, Datum «01.03.2022» auf der Etikette): «Mmmh to go», «MISCHSALAT MIT POULET UND EI», 210 g, Huhn-Symbol, «+ French Dressing», kein Herkunftszeichen. Zutatenliste nicht gesehen; Dressing und Eierhaltung unbekannt. Ein neuerer Eintrag 7610029223446 («Salade mêlée au poulet et aux oeufs», Marke denner, 270 g, erfasst 2024) hat weder Foto noch Zutaten und ist nur als Hinweis auf eine neuere Packung genannt. Aktuelle Verfügbarkeit offen.",
+    "products": [
+      {
+        "name": "Denner Mmmh to go Mischsalat mit Poulet und Ei 210 g",
+        "ean": "7610029192308",
+        "url": "https://world.openfoodfacts.org/product/7610029192308",
+        "seen": "OFF-Vorderseitenfoto 2022; neuere 270-g-Packung 7610029223446 nur als OFF-Eintrag ohne Foto",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mmmh to go Tuna Bowl",
+    "subcategory": "bowl",
+    "examples": [
+      "Mmmh to go Tuna Bowl 300 g (Packung 2022)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Thon (Sachbezeichnung «Tuna»; Zutatenliste nicht gesehen)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Art, Fanggebiet und Zertifikat nicht angegeben (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029212365",
+      "https://images.openfoodfacts.org/images/products/761/002/921/2365/1.jpg"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts 7610029212365, Etikettenfoto vom 29.4.2022 (Datum «29.04.2022» auf der Etikette): «Mmmh to go», «TUNA BOWL», 300 g. Zutatenliste nicht gesehen, kein MSC-Logo auf dem Ausschnitt (rechter Rand abgeschnitten). Aktuelle Verfügbarkeit offen.",
+    "products": [
+      {
+        "name": "Denner Mmmh to go Tuna Bowl 300 g",
+        "ean": "7610029212365",
+        "url": "https://world.openfoodfacts.org/product/7610029212365",
+        "seen": "OFF-Etikettenfoto 2022",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Kartoffelsalat 450 g (Mmmh)",
+    "subcategory": "deli",
+    "examples": [
+      "Denner Kartoffelsalat / Salade de pommes de terre 450 g (Packung 2025)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "EIGELBpulver (aus Freilandhaltung)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "«aus Freilandhaltung», Land nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029224207",
+      "https://images.openfoodfacts.org/images/products/761/002/922/4207/1.jpg"
+    ],
+    "confidence": "medium",
+    "note": "Rückseitenfoto in Open Food Facts vom 1.4.2025 (EAN 7610029224207, 450 g, «Denner AG, 8045 Zürich», «Hergestellt in der Schweiz», «L09.04.25»): «Kartoffeln 71% [CH], Rapsöl, Zwiebeln ... EIGELBpulver (aus Freilandhaltung) ...». Einzige tierische Zutat ist das Eigelb, Land nicht angegeben. Die Marke Mmmh steht nicht auf dem Foto; sie stammt aus einem Suchsnippet von denner.ch («Mmmh Kartoffelsalat», 450 g), das nicht nachgelesen werden konnte. Die denner.ch-Seite (p1100800) leitet am 2026-12-16 auf die Aktionsübersicht um, also nicht im regulären Sortiment. Eine ältere Mmmh-Packung 300 g (7610029192131, Fotos 2020) ist nicht verwendet.",
+    "products": [
+      {
+        "name": "Denner Kartoffelsalat 450 g (Art. 1100800)",
+        "ean": "7610029224207",
+        "url": "https://www.denner.ch/de/aktionen/mmmh-kartoffelsalat~p1100800",
+        "seen": "OFF-Rückseitenfoto 2025; denner.ch-Seite leitet am 2026-12-16 auf die Aktionsübersicht um",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mmmh to go Crevettensalat MSC",
+    "subcategory": "deli",
+    "examples": [
+      "Mmmh to go Crevettensalat 200 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Crevetten (Sachbezeichnung; Zutatenliste der Packung 2023 nicht gesehen)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "MSC-Logo auf der Vorderseite (Foto 2023); Art und Fanggebiet für diese Packung nicht belegt"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029192094",
+      "https://images.openfoodfacts.org/images/products/761/002/919/2094/5.jpg"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts 7610029192094 (Marke Denner): Vorderseitenfoto vom 24.6.2023 mit «Mmmh to go», «CREVETTENSALAT», 200 g und MSC-Logo. Eine Zutatenliste gibt es nur auf Fotos von 2019 und 2020 (laut OFF-Text «MSC-Crevetten* gekocht 50% (Pandalus borealis) ... Eigelbpulver (aus Bodenhaltung)»); nach der Regel für Packungen vor 2022 nicht übernommen, auch das Eigelb nicht. Zutatenliste der Packung 2023 nicht gesehen. Keine denner.ch-Seite gefunden; ob noch im Sortiment, ist offen. Kein Denner-Fischregel-Dokument gelesen.",
+    "products": [
+      {
+        "name": "Denner Mmmh to go Crevettensalat 200 g",
+        "ean": "7610029192094",
+        "url": "https://world.openfoodfacts.org/product/7610029192094",
+        "seen": "OFF-Vorderseitenfoto 2023 mit MSC-Logo; keine denner.ch-Seite gefunden",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mmmh to go Pastasalat mit Lachs",
+    "subcategory": "deli",
+    "examples": [
+      "Mmmh to go Pastasalat mit Lachs 300 g (Packung 2022)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Lachs (Sachbezeichnung; Fisch-Symbol; Zutatenliste nicht gesehen)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Art, Zucht oder Wildfang, Land und Zertifikat nicht angegeben (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029211757",
+      "https://images.openfoodfacts.org/images/products/761/002/921/1757/1.jpg"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts 7610029211757, Vorderseitenfoto vom 9.8.2022: «Mmmh to go», «PASTASALAT mit Lachs», 300 g, Fisch-Symbol, kein ASC- oder MSC-Logo sichtbar. Zutatenliste nicht gesehen; ob Ei oder Milch in der Sauce sind, ist nicht belegt. Aktuelle Verfügbarkeit offen.",
+    "products": [
+      {
+        "name": "Denner Mmmh to go Pastasalat mit Lachs 300 g",
+        "ean": "7610029211757",
+        "url": "https://world.openfoodfacts.org/product/7610029211757",
+        "seen": "OFF-Vorderseitenfoto 2022",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mmmh to go Poulet-Curry-Salat (Schweizer Poulet)",
+    "subcategory": "deli",
+    "examples": [
+      "Mmmh to go Poulet-Curry-Salat 300 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleischerzeugnis gekocht 33% (Pouletfleisch 85% [CH] ...)",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "«Pouletfleisch 85% [CH]»; Vorderseite «mit Schweizer Fleisch»"
+      },
+      {
+        "ingredient": "JOGHURT",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "EIGELBpulver (aus Freilandhaltung)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "«aus Freilandhaltung», Land nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029224153",
+      "https://images.openfoodfacts.org/images/products/761/002/922/4153/1.jpg",
+      "https://images.openfoodfacts.org/images/products/761/002/922/4153/3.jpg",
+      "https://images.openfoodfacts.org/images/products/761/002/922/4153/5.jpg"
+    ],
+    "confidence": "high",
+    "note": "Packungsfotos in Open Food Facts vom 2.4.2025 (EAN 7610029224153, «Denner AG, 8045 Zürich», «Hergestellt in der Schweiz»): «Pouletfleischerzeugnis gekocht 33% (Pouletfleisch 85% [CH], Wasser, Kartoffelstärke ...), Pfirsiche 17%, Ananas 14%, JOGHURT ... EIGELBpulver (aus Freilandhaltung)», auf der Vorderseite der Aufkleber «mit Schweizer Fleisch / avec de la viande suisse / con carne svizzera». Auf der Rückseite ein Zeichen «IMPACT» mit Tiersymbolen und drei von fünf Sternen; es ist kein Label der Bewertungsliste und nicht als Standard übernommen. Joghurt ohne Herkunft, Eier nur mit Haltung. Keine denner.ch-Seite gefunden; ob noch im Sortiment, ist offen.",
+    "products": [
+      {
+        "name": "Denner Mmmh to go Poulet-Curry-Salat 300 g",
+        "ean": "7610029224153",
+        "url": "https://world.openfoodfacts.org/product/7610029224153",
+        "seen": "OFF-Fotos 2025 (Vorderseite, Zutatenliste, Rückseite mit Denner AG); keine denner.ch-Seite gefunden",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mmmh to go Wurst-Käse-Salat",
+    "subcategory": "deli",
+    "examples": [
+      "Mmmh to go Wurst-Käse-Salat 300 g (Packung 2024)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Wurst (Schweine-Symbol; Zutatenliste nicht gesehen)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen, Aufkleber unlesbar)"
+      },
+      {
+        "ingredient": "Wurst (Rind-Symbol; Zutatenliste nicht gesehen)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen, Aufkleber unlesbar)"
+      },
+      {
+        "ingredient": "Käse (Zutatenliste nicht gesehen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029224184",
+      "https://images.openfoodfacts.org/images/products/761/002/922/4184/1.jpg"
+    ],
+    "confidence": "low",
+    "note": "Open Food Facts 7610029224184 (Marke Denner), unscharfes Vorderseitenfoto vom 13.9.2024: «Mmmh to go», «WURST-KÄSE-SALAT», 300 g, Schweine- und Rind-Symbol. Links ein roter Aufkleber in derselben Gestaltung wie «mit Schweizer Fleisch» beim Mmmh Poulet-Curry-Salat; der Text ist auf dem Foto nicht lesbar, deshalb keine Herkunft. Zutatenliste nicht gesehen: Wurst und Käse aus der Sachbezeichnung, Tierarten aus den Symbolen. Die denner.ch-Seite (p661406) leitet am 2026-12-16 auf die Aktionsübersicht um, also nicht im regulären Sortiment.",
+    "products": [
+      {
+        "name": "Denner Mmmh to go Wurst-Käse-Salat 300 g (Art. 661406)",
+        "ean": "7610029224184",
+        "url": "https://www.denner.ch/de/aktionen-und-sortiment/mmmh-wurst-kaese-salat~p661406",
+        "seen": "OFF-Vorderseitenfoto 2024 (unscharf); denner.ch-Seite leitet am 2026-12-16 auf die Aktionsübersicht um",
+        "checked": "2026-12-16"
+      }
+    ]
+  }
+]

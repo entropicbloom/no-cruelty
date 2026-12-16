@@ -1,5 +1,12 @@
 import BackLink from "../../components/BackLink";
 import Scanner from "../Scanner";
+import { SITE_NAME, pageMetadata } from "../../lib/seo";
+
+export const metadata = pageMetadata({
+  title: `Packung scannen · ${SITE_NAME}`,
+  description: "Packung fotografieren und sehen, wie das Label darauf beim Tierwohl abschneidet. Bewertungen vom STS-Label-Kompass.",
+  path: "/scan",
+});
 
 export default function Page() {
   return (

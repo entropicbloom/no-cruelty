@@ -444,36 +444,54 @@ def _rate(sp, std):
     return None
 
 
+_OTHER_MILK = "andere Milch"  # sheep's or goat's milk (feta, pecorino): the STS milk rating is for cow's milk only
+_OTHER_MILK_NOTE = "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung."
+# an egg dish by its name; «Eiersalat» is one word, «Eierschwämmli» (chanterelles) is no egg dish
+_EGG_LINE = re.compile(r"\b(?:Ei|Eier|Egg|oeufs?)(?:\b|salat)", re.I)
+
+
+def _stated(o):
+    return bool(o) and not str(o).lower().startswith(("nicht angegeben", "unbekannt"))
+
+
 def _mix_entry(r, category):
     ings = [i for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
     meat = [i for i in ings if i["species"] in _MEAT]
     fish = [i for i in ings if i["species"] == "fish"]
     # without meat or fish: the dairy (cheese), and the egg only in egg sandwiches (else it is the egg yolk in the sauce)
-    egg_line = re.search(r"\b(Ei|Eier|Egg|oeufs?)\b", r["brandLabel"], re.I)
+    egg_line = _EGG_LINE.search(r["brandLabel"])
     main = meat or fish or [i for i in ings if i["species"] == "milk" or egg_line] or ings
     side = [i for i in ings if i not in main and i["species"] != "fish"]
     e = {"store": r["store"], "category": category, "fishType": None, "brandLabel": r["brandLabel"],
          "origin": None, "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
          "evidence": r["evidence"] + ([r["retailerRule"]["url"]] if isinstance(r.get("retailerRule"), dict) and r["retailerRule"].get("url") else [])}
-    unknown_side = sorted({_SP_DE[i["species"]] for i in side if _rate(i["species"], i["standard"]) is None})
-    side_note = f" Herkunft oder Haltung nicht angegeben für: {', '.join(unknown_side)}; nicht in der Bewertung." if unknown_side else ""
+    unknown_side = sorted({_SP_DE[i["species"]] for i in side if _rate(i["species"], i["standard"]) is None and i["standard"] != _OTHER_MILK})
+    side_note = (f" Herkunft oder Haltung nicht angegeben für: {', '.join(unknown_side)}; nicht in der Bewertung." if unknown_side else "") \
+        + (f" Enthält Schaf- oder Ziegenmilch, nicht in der Bewertung." if any(i["standard"] == _OTHER_MILK for i in side) else "")
     if not main:
         e.update(ratingKind="none", noteDe="Keine tierische Hauptzutat mit Angaben.")
     elif main is fish and not meat:
+        facts = "; ".join(f"{i['ingredient']}: {i['origin']}" for i in fish if _stated(i.get("origin")))
         e.update(ratingKind="none", noteDe="Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, "
-                 "Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte)." + side_note)
+                 "Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte)."
+                 + (f" Laut Produktangaben: {facts}." if facts else "") + side_note)
     else:
         rated = [(i, _rate(i["species"], i["standard"])) for i in main]
         missing = sorted({_SP_DE[i["species"]] for i, x in rated if x is None and i["species"] != "other" and i["standard"] in ("unbekannt", "")})
         # origin known but outside what the sources rate (imports outside the EU, EU turkey)
-        unrated = sorted({_SP_DE[i["species"]] for i, x in rated if x is None and i["species"] != "other" and i["standard"] not in ("unbekannt", "")})
+        unrated = sorted({_SP_DE[i["species"]] for i, x in rated
+                          if x is None and i["species"] != "other" and i["standard"] not in ("unbekannt", "", _OTHER_MILK)})
+        other_milk = any(i["standard"] == _OTHER_MILK for i in main)
         if any(i["species"] == "other" for i in main):
             e.update(ratingKind="none", noteDe="Enthält Fleisch einer Tierart ohne Tierwohl-Bewertung oder ohne klare Tierart. Daher keine Bewertung." + side_note)
-        elif missing or unrated:
-            e.update(ratingKind="none", noteDe=(f"Herkunft oder Label nicht angegeben für: {', '.join(missing)}. " if missing else "")
-                     + (f"Für die angegebene Herkunft gibt es keine Bewertung: {', '.join(unrated)} "
-                        f"({'; '.join(sorted({i['origin'] for i, x in rated if x is None and i['standard'] not in ('unbekannt', '')}))})." if unrated else "")
-                     + ("Daher keine Bewertung." if missing else "").rstrip() + side_note)
+        elif missing or unrated or other_milk:
+            note = ((f"Herkunft oder Label nicht angegeben für: {', '.join(missing)}. " if missing else "")
+                    + (f"Für die angegebene Herkunft gibt es keine Bewertung: {', '.join(unrated)} "
+                       f"({'; '.join(sorted({i['origin'] for i, x in rated if x is None and i['standard'] not in ('unbekannt', '', _OTHER_MILK)}))})." if unrated else "")
+                    + ("Daher keine Bewertung." if missing else "").rstrip())
+            if other_milk:
+                note = f"{note} {_OTHER_MILK_NOTE}".strip()
+            e.update(ratingKind="none", noteDe=note + side_note)
         else:
             rated += [(i, x) for i in side if (x := _rate(i["species"], i["standard"]))]
             worst_i, (pts, fields) = max(rated, key=lambda t: t[1][0])
@@ -557,3 +575,10 @@ _RM_PATH = _R / "store-ready-meals.json"
 if _RM_PATH.exists():
     ADD += _mix_entries(_RM_PATH, "ready_meal")
     REMOVE |= {"de94fc20de"}  # Hero Eier-Ravioli (Denner) was under Teigwaren; now a ready meal rated by its meat
+
+# Salate, Snacks und Apéro, Suppen und Saucen, and a top-up of canned meat and meat spreads for the
+# Fertiggerichte (research/store-*.json, 2026-12-16, checked by a second agent): same rule as sandwiches.
+for _f, _cat in (("store-salad.json", "salad"), ("store-snack.json", "snack"),
+                 ("store-soup-sauce.json", "soup_sauce"), ("store-canned.json", "ready_meal")):
+    if (_R / _f).exists():
+        ADD += _mix_entries(_R / _f, _cat)

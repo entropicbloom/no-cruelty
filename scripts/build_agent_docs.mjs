@@ -22,7 +22,7 @@ const KIND = {
   mapped:
     "Bewertet als: Eigenmarke, die die Quelle nicht einzeln bewertet. Gezeigt ist die Bewertung des zertifizierten Labels, das die Marke trägt (Zuordnung durch dieses Projekt, nicht durch den STS).",
   derived:
-    "Abgeleitet: Bewertung des Rohstoffs übernommen (Milch für Milchprodukte, Fleisch der enthaltenen Tierart für Wurst, bei Mischungen die schlechteste Tierart, Eier für Teigwaren und Mayonnaise, bei Sandwiches und Fertiggerichten die schlechteste Hauptzutat mit angegebener Herkunft). Dieselbe Art haben auch Zuchtfisch und Meeresfrüchte, bewertet über ihr Zertifikat (ALI-Benchmark), und Truthahn und Lamm, bewertet über den Standard, den sie erfüllen (STS-Punkte aus der Coop-Tierwohlmatrix 2023).",
+    "Abgeleitet: Bewertung des Rohstoffs übernommen (Milch für Milchprodukte, Fleisch der enthaltenen Tierart für Wurst, bei Mischungen die schlechteste Tierart, Eier für Teigwaren und Mayonnaise, bei Sandwiches, Salaten, Snacks, Fertiggerichten, Suppen und Saucen die schlechteste Hauptzutat mit angegebener Herkunft). Dieselbe Art haben auch Zuchtfisch und Meeresfrüchte, bewertet über ihr Zertifikat (ALI-Benchmark), und Truthahn und Lamm, bewertet über den Standard, den sie erfüllen (STS-Punkte aus der Coop-Tierwohlmatrix 2023).",
   floor:
     "Mindestwert: das eigentliche Label ist nicht bewertet. Gezeigt ist der Wert, den die Herkunft mindestens garantiert (Schweizer oder EU-Gesetz, bei Schweizer Bio ohne Knospe RAUS, oder ein Mindeststandard, den der Händler selbst angibt, z. B. Lidl für frisches Geflügel; bei Zuchtfisch der ALI-Wert eines Zertifikats, das das Label vorschreibt). Das tatsächliche Tierwohl kann besser sein, die Punkte sind eine Obergrenze.",
   none: "Ohne Bewertung: für dieses Produkt gibt es keine Tierwohl-Bewertung der Labels.",
@@ -33,7 +33,19 @@ const CONFIDENCE = {
   low: "tief (Label oder Herkunft nicht eindeutig belegt)",
 };
 const sourceById = Object.fromEntries(catalog.sources.map((s) => [s.id, s]));
-const date = new Date(catalog.generated).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
+const fmt = (d) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
+const date = fmt(catalog.generated);
+const standOf = (cat) => fmt(catalog.categoryStand?.[cat] ?? catalog.generated);
+// Groups checked later than the catalog date, as in laterStands() in lib/shop.ts: «, für A, B sowie C am <Datum>»
+const listDe = (n) => (n.length < 2 ? n.join("") : `${n.slice(0, -1).join(", ")} sowie ${n.at(-1)}`);
+const laterByDate = {};
+for (const c of categories) {
+  const d = catalog.categoryStand?.[c.id];
+  if (d && d !== catalog.generated) (laterByDate[d] ??= []).push(c.name);
+}
+const laterList = Object.entries(laterByDate).sort(([a], [b]) => a.localeCompare(b));
+const later = laterList.map(([d, n]) => `, für ${listDe(n)} am ${fmt(d)}`).join("");
+const laterParen = laterList.length ? ` (${laterList.map(([d, n]) => `${listDe(n)}: ${fmt(d)}`).join("; ")})` : "";
 
 // Same ordering as rank() in lib/shop.ts
 const key = (i) =>
@@ -116,7 +128,7 @@ for (const s of stores) {
   const storeParts = [
     `# Tierwohl-Rangliste bei ${s.name}`,
     "",
-    `Alle Produktgruppen mit tierischen Produkten bei ${s.name}, Labels und Marken nach Tierwohl sortiert. Sortiment Stand ${date}. Details pro Gruppe in der verlinkten Datei. Methode: ${SITE}/quellen.md`,
+    `Alle Produktgruppen mit tierischen Produkten bei ${s.name}, Labels und Marken nach Tierwohl sortiert. Sortiment Stand ${date}${laterParen}. Details pro Gruppe in der verlinkten Datei. Methode: ${SITE}/quellen.md`,
   ];
   for (const c of categories) {
     const items = rank(catalog.items.filter((i) => i.store === s.id && i.category === c.id));
@@ -127,7 +139,7 @@ for (const s of stores) {
     const parts = [
       `# ${c.name} bei ${s.name}: Labels nach Tierwohl`,
       "",
-      `${items.length} Labels und Marken. Sortiment Stand ${date}, kann je nach Filiale abweichen. Webseite: ${SITE}/${s.id}/${c.id}. Methode und alle Quellen: ${SITE}/quellen.md`,
+      `${items.length} Labels und Marken. Sortiment Stand ${standOf(c.id)}, kann je nach Filiale abweichen. Webseite: ${SITE}/${s.id}/${c.id}. Methode und alle Quellen: ${SITE}/quellen.md`,
     ];
     if (note) parts.push("", `Hinweis zur Produktgruppe: ${note}`);
     parts.push("", COMPARE);
@@ -180,7 +192,7 @@ ${sourcesMd}
 
 ## Sortiment
 
-Welche Labels ein Laden führt, wurde am ${date} aus Online-Shops, Produktseiten und Berichten der Händler erhoben. Jeder Eintrag nennt seine Belege. Das Angebot wechselt und unterscheidet sich zwischen Filialen.
+Welche Labels ein Laden führt, wurde am ${date} aus Online-Shops, Produktseiten und Berichten der Händler erhoben${later}. Jeder Eintrag nennt seine Belege. Das Angebot wechselt und unterscheidet sich zwischen Filialen.
 
 Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner oder dem STS. Quellcode, Build-Skripte und alle Korrekturen: ${REPO}`,
 );
@@ -195,7 +207,7 @@ write(
   "llms.txt",
   `# Tierwohl im Laden
 
-> Schweizer Web-App: Labels und Marken tierischer Produkte bei Migros, Coop, Aldi, Lidl und Denner, nach Tierwohl sortiert. Bewertungen vom Schweizer Tierschutz STS (STS-Label-Kompass, ältere STS-Punkte aus der Coop-Tierwohlmatrix 2023) und für Zuchtfisch vom Aquatic Life Institute. Alle Texte auf Deutsch. Sortiment Stand ${date}.
+> Schweizer Web-App: Labels und Marken tierischer Produkte bei Migros, Coop, Aldi, Lidl und Denner, nach Tierwohl sortiert. Bewertungen vom Schweizer Tierschutz STS (STS-Label-Kompass, ältere STS-Punkte aus der Coop-Tierwohlmatrix 2023) und für Zuchtfisch vom Aquatic Life Institute. Alle Texte auf Deutsch. Sortiment Stand ${date}${laterParen}.
 
 Diese Dateien sind für KI-Agenten und andere Programme gedacht. Jede Rangliste gibt es als Markdown mit allen Details: Punkte, Stufe, wie die Bewertung zustande kam, Zuordnung mit Beleg, Hinweise und die Quellen fürs Sortiment. Damit lässt sich beantworten, warum ein Produkt vor einem anderen steht.
 

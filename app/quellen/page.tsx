@@ -1,8 +1,20 @@
 import { AnimalGlyph } from "../../components/Animals";
 import BackLink from "../../components/BackLink";
-import { catalog } from "../../lib/shop";
+import { JsonLd } from "../../components/JsonLd";
+import { catalog, laterStands, listDe } from "../../lib/shop";
+import { SITE, SITE_NAME, pageMetadata } from "../../lib/seo";
 
-export const metadata = { title: "Quellen und Methode · Tierwohl im Laden" };
+const dateDe = (d: string) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
+
+const DESCRIPTION =
+  "Woher die Bewertungen stammen und wie Produkte zu einer Bewertung kommen: STS-Label-Kompass, Coop-Tierwohlmatrix 2023, ALI-Benchmark für Zuchtfisch, Eigenmarken, Fertigprodukte und Mindestwerte.";
+
+export const metadata = pageMetadata({
+  title: `Quellen und Methode · ${SITE_NAME}`,
+  description: DESCRIPTION,
+  path: "/quellen",
+  markdown: "/quellen.md",
+});
 
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
 
@@ -53,7 +65,7 @@ export default function Quellen() {
             <dd className="text-muted">
               Für Käse, Butter, Rahm und Joghurt übernehmen wir die Milch-Bewertung desselben Labels, nur bei Kuhmilch. Für
               Wurst die Fleisch-Bewertung der enthaltenen Tierart, bei Mischungen die schlechteste. Für Teigwaren und Mayonnaise die
-              Bewertung der Eier, wenn der Hersteller sie angibt. Für Sandwiches und Fertiggerichte die Bewertung der
+              Bewertung der Eier, wenn der Hersteller sie angibt. Für Sandwiches, Salate, Snacks, Fertiggerichte, Suppen und Saucen die Bewertung der
               Hauptzutat (Fleisch, sonst Käse oder Ei), bei mehreren die schlechteste, wenn ihre Herkunft angegeben ist. Bei Truthahn und Lamm die Bewertung des Standards, den das
               Fleisch erfüllt, zum Beispiel das Schweizer Gesetz.
             </dd>
@@ -136,8 +148,8 @@ export default function Quellen() {
         <h2 className="text-[20px] font-semibold tracking-[-0.01em]">Sortiment</h2>
         <p>
           Welche Labels ein Laden führt, haben wir am{" "}
-          {new Date(catalog.generated).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" })} aus
-          Online-Shops, Produktseiten und Berichten der Händler erhoben. Jeder Eintrag verlinkt seine Belege. Das Angebot
+          {dateDe(catalog.generated)} aus Online-Shops, Produktseiten und Berichten der Händler erhoben
+          {laterStands().map(([d, names]) => `, für ${listDe(names)} am ${dateDe(d)}`).join("")}. Jeder Eintrag verlinkt seine Belege. Das Angebot
           wechselt und unterscheidet sich zwischen Filialen. Unsichere Einträge sind beim Aufklappen markiert.
         </p>
       </section>
@@ -174,6 +186,25 @@ export default function Quellen() {
       <p className="mt-10 text-[13px] text-muted">
         Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner oder dem STS.
       </p>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Dataset",
+          name: `${SITE_NAME}: Labels und Marken im Schweizer Detailhandel nach Tierwohl`,
+          description:
+            "Labels und Marken von Fleisch, Milchprodukten, Eiern, Fisch und Fertigprodukten bei Migros, Coop, Aldi, Lidl und Denner, mit der Tierwohl-Bewertung des Schweizer Tierschutz STS (Label-Kompass), wie sie zugeordnet wurde, und der Quelle zu jedem Eintrag.",
+          url: `${SITE}/quellen`,
+          inLanguage: "de-CH",
+          spatialCoverage: "Schweiz",
+          dateModified: [catalog.generated, ...Object.values(catalog.categoryStand ?? {})].sort().at(-1),
+          isAccessibleForFree: true,
+          isBasedOn: catalog.sources.map((s) => ({ "@type": "CreativeWork", name: s.name, publisher: s.publisher, url: s.url })),
+          distribution: [
+            { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${SITE}/daten/katalog.json` },
+            { "@type": "DataDownload", encodingFormat: "text/markdown", contentUrl: `${SITE}/llms.txt` },
+          ],
+        }}
+      />
     </main>
   );
 }
