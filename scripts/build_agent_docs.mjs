@@ -36,6 +36,16 @@ const sourceById = Object.fromEntries(catalog.sources.map((s) => [s.id, s]));
 const fmt = (d) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
 const date = fmt(catalog.generated);
 const standOf = (cat) => fmt(catalog.categoryStand?.[cat] ?? catalog.generated);
+// Groups checked later than the catalog date, as in laterStands() in lib/shop.ts: «, für A, B sowie C am <Datum>»
+const listDe = (n) => (n.length < 2 ? n.join("") : `${n.slice(0, -1).join(", ")} sowie ${n.at(-1)}`);
+const laterByDate = {};
+for (const c of categories) {
+  const d = catalog.categoryStand?.[c.id];
+  if (d && d !== catalog.generated) (laterByDate[d] ??= []).push(c.name);
+}
+const laterList = Object.entries(laterByDate).sort(([a], [b]) => a.localeCompare(b));
+const later = laterList.map(([d, n]) => `, für ${listDe(n)} am ${fmt(d)}`).join("");
+const laterParen = laterList.length ? ` (${laterList.map(([d, n]) => `${listDe(n)}: ${fmt(d)}`).join("; ")})` : "";
 
 // Same ordering as rank() in lib/shop.ts
 const key = (i) =>
@@ -118,7 +128,7 @@ for (const s of stores) {
   const storeParts = [
     `# Tierwohl-Rangliste bei ${s.name}`,
     "",
-    `Alle Produktgruppen mit tierischen Produkten bei ${s.name}, Labels und Marken nach Tierwohl sortiert. Sortiment Stand ${date}. Details pro Gruppe in der verlinkten Datei. Methode: ${SITE}/quellen.md`,
+    `Alle Produktgruppen mit tierischen Produkten bei ${s.name}, Labels und Marken nach Tierwohl sortiert. Sortiment Stand ${date}${laterParen}. Details pro Gruppe in der verlinkten Datei. Methode: ${SITE}/quellen.md`,
   ];
   for (const c of categories) {
     const items = rank(catalog.items.filter((i) => i.store === s.id && i.category === c.id));
@@ -182,7 +192,7 @@ ${sourcesMd}
 
 ## Sortiment
 
-Welche Labels ein Laden führt, wurde am ${date} aus Online-Shops, Produktseiten und Berichten der Händler erhoben. Jeder Eintrag nennt seine Belege. Das Angebot wechselt und unterscheidet sich zwischen Filialen.
+Welche Labels ein Laden führt, wurde am ${date} aus Online-Shops, Produktseiten und Berichten der Händler erhoben${later}. Jeder Eintrag nennt seine Belege. Das Angebot wechselt und unterscheidet sich zwischen Filialen.
 
 Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner oder dem STS. Quellcode, Build-Skripte und alle Korrekturen: ${REPO}`,
 );
@@ -197,7 +207,7 @@ write(
   "llms.txt",
   `# Tierwohl im Laden
 
-> Schweizer Web-App: Labels und Marken tierischer Produkte bei Migros, Coop, Aldi, Lidl und Denner, nach Tierwohl sortiert. Bewertungen vom Schweizer Tierschutz STS (STS-Label-Kompass, ältere STS-Punkte aus der Coop-Tierwohlmatrix 2023) und für Zuchtfisch vom Aquatic Life Institute. Alle Texte auf Deutsch. Sortiment Stand ${date}.
+> Schweizer Web-App: Labels und Marken tierischer Produkte bei Migros, Coop, Aldi, Lidl und Denner, nach Tierwohl sortiert. Bewertungen vom Schweizer Tierschutz STS (STS-Label-Kompass, ältere STS-Punkte aus der Coop-Tierwohlmatrix 2023) und für Zuchtfisch vom Aquatic Life Institute. Alle Texte auf Deutsch. Sortiment Stand ${date}${laterParen}.
 
 Diese Dateien sind für KI-Agenten und andere Programme gedacht. Jede Rangliste gibt es als Markdown mit allen Details: Punkte, Stufe, wie die Bewertung zustande kam, Zuordnung mit Beleg, Hinweise und die Quellen fürs Sortiment. Damit lässt sich beantworten, warum ein Produkt vor einem anderen steht.
 

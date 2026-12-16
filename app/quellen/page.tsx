@@ -1,8 +1,10 @@
 import { AnimalGlyph } from "../../components/Animals";
 import BackLink from "../../components/BackLink";
 import { JsonLd } from "../../components/JsonLd";
-import { catalog } from "../../lib/shop";
+import { catalog, laterStands, listDe } from "../../lib/shop";
 import { SITE, SITE_NAME, pageMetadata } from "../../lib/seo";
+
+const dateDe = (d: string) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
 
 const DESCRIPTION =
   "Woher die Bewertungen stammen und wie Produkte zu einer Bewertung kommen: STS-Label-Kompass, Coop-Tierwohlmatrix 2023, ALI-Benchmark für Zuchtfisch, Eigenmarken, Fertigprodukte und Mindestwerte.";
@@ -146,8 +148,8 @@ export default function Quellen() {
         <h2 className="text-[20px] font-semibold tracking-[-0.01em]">Sortiment</h2>
         <p>
           Welche Labels ein Laden führt, haben wir am{" "}
-          {new Date(catalog.generated).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" })} aus
-          Online-Shops, Produktseiten und Berichten der Händler erhoben. Jeder Eintrag verlinkt seine Belege. Das Angebot
+          {dateDe(catalog.generated)} aus Online-Shops, Produktseiten und Berichten der Händler erhoben
+          {laterStands().map(([d, names]) => `, für ${listDe(names)} am ${dateDe(d)}`).join("")}. Jeder Eintrag verlinkt seine Belege. Das Angebot
           wechselt und unterscheidet sich zwischen Filialen. Unsichere Einträge sind beim Aufklappen markiert.
         </p>
       </section>

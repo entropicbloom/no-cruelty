@@ -1,0 +1,78 @@
+// Checks of the built pages and agent text, run after `npm run build`: node scripts/test_seo_output.mjs
+//
+// - every JSON-LD block parses, list positions run 1..n
+// - no doubled words like «Herkunft Herkunft unklar» in the structured data
+// - every assortment date of the catalog is named on /quellen and in quellen.md and llms.txt
+
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
+import assert from "node:assert/strict";
+
+const root = join(import.meta.dirname, "..");
+const app = join(root, ".next/server/app");
+const catalog = JSON.parse(readFileSync(join(root, "data/shop-catalog.json"), "utf8"));
+const fmt = (d) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
+
+const pages = [];
+const walk = (dir) => {
+  for (const e of readdirSync(dir, { withFileTypes: true })) {
+    if (e.isDirectory()) walk(join(dir, e.name));
+    else if (e.name.endsWith(".html")) pages.push(join(dir, e.name));
+  }
+};
+walk(app);
+assert.ok(pages.length > 100, `only ${pages.length} pages built`);
+
+let failures = 0;
+const check = (name, fn) => {
+  try {
+    fn();
+  } catch (e) {
+    failures++;
+    console.error(`FAIL ${name}: ${String(e.message).split("\n")[0]}`);
+  }
+};
+
+const LD = /<script type="application\/ld\+json">(.*?)<\/script>/gs;
+for (const p of pages) {
+  const html = readFileSync(p, "utf8");
+  for (const [, raw] of html.matchAll(LD)) {
+    const rel = p.slice(app.length + 1);
+    let data;
+    try {
+      data = JSON.parse(raw);
+    } catch (e) {
+      check(`${rel} JSON-LD parses`, () => assert.fail(e.message));
+      continue;
+    }
+    check(`${rel} no doubled word`, () => {
+      const m = JSON.stringify(data).match(/\b(\p{L}+) \1\b/u);
+      assert.ok(!m, m && `«${m[0]}»`);
+    });
+    if (data["@type"] === "ItemList") {
+      check(`${rel} positions 1..n`, () => {
+        assert.deepEqual(
+          data.itemListElement.map((x) => x.position),
+          data.itemListElement.map((_, i) => i + 1),
+        );
+        assert.equal(data.numberOfItems, data.itemListElement.length);
+      });
+    }
+  }
+}
+
+const dates = [catalog.generated, ...Object.values(catalog.categoryStand ?? {})].map(fmt);
+const quellenText = readFileSync(join(app, "quellen.html"), "utf8").replace(/<!-- -->/g, "");
+for (const [name, text] of [
+  ["/quellen", quellenText],
+  ["quellen.md", readFileSync(join(root, "public/quellen.md"), "utf8")],
+  ["llms.txt", readFileSync(join(root, "public/llms.txt"), "utf8")],
+]) {
+  for (const d of new Set(dates)) check(`${name} names the assortment date ${d}`, () => assert.ok(text.includes(d), "missing"));
+}
+
+if (failures) {
+  console.error(`${failures} failed`);
+  process.exit(1);
+}
+console.log(`ok: ${pages.length} pages, dates ${[...new Set(dates)].join(", ")}`);

@@ -140,6 +140,21 @@ export function ranking(items: ShopItem[]) {
   return { ranked, sts, ali, unrated, main, best, rest: main.slice(best.length) };
 }
 
+/** Groups whose assortment was checked later than the catalog date: [ISO date, category names], oldest first. */
+export function laterStands(): [string, string[]][] {
+  const by: Record<string, string[]> = {};
+  for (const c of CATEGORIES) {
+    const d = catalog.categoryStand?.[c.id];
+    if (d && d !== catalog.generated) (by[d] ??= []).push(c.name);
+  }
+  return Object.entries(by).sort(([a], [b]) => a.localeCompare(b));
+}
+
+/** «A, B sowie C» */
+export function listDe(names: string[]): string {
+  return names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} sowie ${names.at(-1)}`;
+}
+
 /** Date of the assortment check for a category. */
 export function standDate(categoryId: string): string {
   return catalog.categoryStand?.[categoryId] ?? catalog.generated;

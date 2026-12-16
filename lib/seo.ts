@@ -55,7 +55,7 @@ export function verdictText(it: ShopItem): string {
   if (it.points != null) parts.push(`Tierwohl ${min}${welfareScore(it.points)} von 100`);
   else if (it.aliScore != null) parts.push(`Zertifikat ${min}${it.aliScore} von 10 (ALI-Benchmark)`);
   if (it.ratedAs && it.ratedAs !== it.label) parts.push(`bewertet als ${it.ratedAs}`);
-  if (it.origin) parts.push(`Herkunft ${it.origin}`);
+  if (it.origin) parts.push(it.origin.startsWith("Herkunft") ? it.origin : `Herkunft ${it.origin}`);
   return parts.join(", ");
 }
 
