@@ -316,6 +316,56 @@
       ]
     },
     {
+      "id": "salad",
+      "name": "Salate",
+      "group": "Fertigprodukte",
+      "animal": "hen",
+      "product": "salad",
+      "keywords": [
+        "salat",
+        "caesar",
+        "bowl",
+        "eiersalat",
+        "fleischsalat",
+        "wurstsalat",
+        "thonsalat",
+        "poulet-salat",
+        "kartoffelsalat",
+        "teigwarensalat",
+        "pastasalat",
+        "feinkostsalat",
+        "couscous",
+        "insalatissime"
+      ]
+    },
+    {
+      "id": "snack",
+      "name": "Snacks und Apéro",
+      "group": "Fertigprodukte",
+      "animal": "pig",
+      "product": "snack",
+      "keywords": [
+        "snack",
+        "apéro",
+        "apero",
+        "quiche",
+        "wähe",
+        "chäschüechli",
+        "käseküchlein",
+        "schinkengipfeli",
+        "wurstweggen",
+        "blätterteig",
+        "laugengebäck",
+        "frühlingsrolle",
+        "samosa",
+        "dim sum",
+        "empanada",
+        "börek",
+        "pastetli",
+        "fingerfood"
+      ]
+    },
+    {
       "id": "ready_meal",
       "name": "Fertiggerichte",
       "group": "Fertigprodukte",
@@ -346,6 +396,33 @@
         "buitoni",
         "findus",
         "dr. oetker"
+      ]
+    },
+    {
+      "id": "soup_sauce",
+      "name": "Suppen und Saucen",
+      "group": "Fertigprodukte",
+      "animal": "cow",
+      "product": "soup",
+      "keywords": [
+        "suppe",
+        "bouillon",
+        "fond",
+        "bratensauce",
+        "jus",
+        "pastasauce",
+        "pesto",
+        "carbonara",
+        "ragù",
+        "quattro formaggi",
+        "hollandaise",
+        "béarnaise",
+        "rahmsauce",
+        "käsesauce",
+        "pfeffersauce",
+        "knorr",
+        "maggi",
+        "oswald"
       ]
     }
   ]

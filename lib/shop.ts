@@ -4,7 +4,7 @@ import taxonomy from "./taxonomy.json";
 export type StoreId = "migros" | "coop" | "aldi" | "lidl" | "denner";
 export type Grade = "SEHR_GUT" | "GUT" | "AUSREICHEND" | "UNBEFRIEDIGEND";
 export type AnimalKey = "cow" | "calf" | "pig" | "hen" | "turkey" | "sheep" | "rabbit" | "fish";
-export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "sausage" | "noodle" | "mayo" | "creamcheese" | "sandwich" | "meal";
+export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "sausage" | "noodle" | "mayo" | "creamcheese" | "sandwich" | "meal" | "salad" | "snack" | "soup";
 
 /**
  * direct  : the pack carries a label the source rates for this product type

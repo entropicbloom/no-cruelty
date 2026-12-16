@@ -189,7 +189,7 @@ function kindLine(it: ShopItem): string | null {
 }
 
 const SPECIES_ANIMAL: Record<string, AnimalKey> = { Rind: "cow", Kalb: "calf", Schwein: "pig", Poulet: "hen", Truthahn: "turkey", Lamm: "sheep", Eier: "hen", Milch: "cow" };
-const MIXED = new Set(["charcuterie", "sandwich", "ready_meal"]);
+const MIXED = new Set(["charcuterie", "sandwich", "salad", "snack", "ready_meal", "soup_sauce"]);
 
 /** For derived ratings the rail shows the animal the rating comes from (e.g. a beef Landjäger shows a cow). */
 function railAnimal(it: ShopItem, cat: Category): AnimalKey {

@@ -49,6 +49,9 @@
  "categoryNotes": {
   "sandwich": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
   "ready_meal": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+  "salad": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiersalaten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Das Ei in der Mayonnaise zählt, wenn es die einzige tierische Zutat ist. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+  "snack": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+  "soup_sauce": "Bewertet nach dem Fleisch (auch Fleischextrakt und Fett), ohne Fleisch nach Rahm, Käse oder Butter; bei mehreren Zutaten zählt die schlechteste. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), bei Suppen und Saucen ist sie deshalb selten angegeben.",
   "turkey": "Die Werte für Truthahn beruhen auf STS-Punkten von 2023 (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
   "lamb": "Die Werte für Lamm beruhen auf dem STS-Wert von 2023 für Schweizer Lamm (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
   "other_meat": "Für Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung von Labels.",
@@ -14907,7 +14910,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs 26 % (Atlantischer Lachs, Zucht): Norwegen, Zucht. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://produkte.migros.ch/annas-best-asc-sandwich-lachs",
     "https://produkte.migros.ch/annas-best-asc-sandwich-lachs-130431100000",
@@ -14934,7 +14937,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon / Echter Bonito (Katsuwonus pelamis): westlicher Pazifik, Wildfang / océan Pacifique occidental, sauvage. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://produkte.migros.ch/sandwich-thon-tomates",
     "https://produits.migros.ch/sandwich-thon-oeufs-et-olives",
