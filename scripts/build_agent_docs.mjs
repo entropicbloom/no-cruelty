@@ -33,7 +33,9 @@ const CONFIDENCE = {
   low: "tief (Label oder Herkunft nicht eindeutig belegt)",
 };
 const sourceById = Object.fromEntries(catalog.sources.map((s) => [s.id, s]));
-const date = new Date(catalog.generated).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
+const fmt = (d) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
+const date = fmt(catalog.generated);
+const standOf = (cat) => fmt(catalog.categoryStand?.[cat] ?? catalog.generated);
 
 // Same ordering as rank() in lib/shop.ts
 const key = (i) =>
@@ -127,7 +129,7 @@ for (const s of stores) {
     const parts = [
       `# ${c.name} bei ${s.name}: Labels nach Tierwohl`,
       "",
-      `${items.length} Labels und Marken. Sortiment Stand ${date}, kann je nach Filiale abweichen. Webseite: ${SITE}/${s.id}/${c.id}. Methode und alle Quellen: ${SITE}/quellen.md`,
+      `${items.length} Labels und Marken. Sortiment Stand ${standOf(c.id)}, kann je nach Filiale abweichen. Webseite: ${SITE}/${s.id}/${c.id}. Methode und alle Quellen: ${SITE}/quellen.md`,
     ];
     if (note) parts.push("", `Hinweis zur Produktgruppe: ${note}`);
     parts.push("", COMPARE);

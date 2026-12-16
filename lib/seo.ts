@@ -1,0 +1,76 @@
+import type { Metadata } from "next";
+import {
+  GRADE_NAMES,
+  catalog,
+  welfareScore,
+  type Category,
+  type ShopItem,
+} from "./shop";
+
+export const SITE = "https://tierwohl.flaessig.com";
+export const SITE_NAME = "Tierwohl im Laden";
+
+/** Link preview image (public/og-image.png). Set on every page: a page's openGraph replaces the layout's. */
+export const OG_IMAGE = {
+  url: "/og-image.png",
+  width: 1200,
+  height: 630,
+  alt: "Tierwohl im Laden: Kuh, Schwein, Huhn und Schaf als Zeichnungen, darunter der Name der Seite und die Frage, welches Label im Regal für die Tiere am besten ist.",
+};
+
+/**
+ * Metadata of one page: title, description, canonical URL and the link preview.
+ * A page's openGraph replaces the layout's as a whole, so every page sets all of it here.
+ */
+export function pageMetadata({
+  title,
+  description,
+  path,
+  noindex,
+  markdown,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  noindex?: boolean;
+  /** Text version of the page, for AI agents (written by scripts/build_agent_docs.mjs) */
+  markdown?: string;
+}): Metadata {
+  return {
+    title,
+    description,
+    alternates: { canonical: path, ...(markdown ? { types: { "text/markdown": markdown } } : {}) },
+    openGraph: { type: "website", siteName: SITE_NAME, locale: "de_CH", url: path, title, description, images: [OG_IMAGE] },
+    twitter: { card: "summary_large_image", title, description, images: [OG_IMAGE] },
+    ...(noindex ? { robots: { index: false, follow: true } } : {}),
+  };
+}
+
+/** One line on how an item is rated, as on its tile: grade or score, what it is rated as, origin. */
+export function verdictText(it: ShopItem): string {
+  if (it.kind === "none") return "Ohne Tierwohl-Bewertung";
+  const min = it.kind === "floor" ? "mindestens " : "";
+  const parts: string[] = [];
+  if (it.grade) parts.push(`${min}${GRADE_NAMES[it.grade]} im STS-Label-Kompass`);
+  if (it.points != null) parts.push(`Tierwohl ${min}${welfareScore(it.points)} von 100`);
+  else if (it.aliScore != null) parts.push(`Zertifikat ${min}${it.aliScore} von 10 (ALI-Benchmark)`);
+  if (it.ratedAs && it.ratedAs !== it.label) parts.push(`bewertet als ${it.ratedAs}`);
+  if (it.origin) parts.push(`Herkunft ${it.origin}`);
+  return parts.join(", ");
+}
+
+/** Description of a ranking page: how many entries and the best choice, so a snippet carries the answer. */
+export function rankingDescription(storeName: string, cat: Category, items: ShopItem[], best: ShopItem[]): string {
+  const head = `${cat.name} bei ${storeName}`;
+  if (!items.length) return `${head}: für diese Produktgruppe sind noch keine Labels erfasst.`;
+  const n = `${items.length} ${items.length === 1 ? "Label oder Marke" : "Labels und Marken"}`;
+  if (!best.length) return `${head}: ${n} erfasst, für keines gibt es eine Tierwohl-Bewertung der Labels.`;
+  const grade = best[0].grade ? ` (${best[0].kind === "floor" ? "mindestens " : ""}${GRADE_NAMES[best[0].grade]})` : "";
+  return `${head}: ${n} nach Tierwohl sortiert. Beste Wahl: ${best.map((i) => i.label).join(", ")}${grade}. Jede Bewertung mit Quelle.`;
+}
+
+/** The rating sources used by some items, for citation in structured data. */
+export function sourcesOf(items: ShopItem[]) {
+  const ids = new Set(items.map((i) => i.sourceId).filter(Boolean));
+  return catalog.sources.filter((s) => ids.has(s.id));
+}

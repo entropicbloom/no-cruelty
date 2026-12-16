@@ -1,6 +1,13 @@
 import Link from "next/link";
 import { AnimalGlyph, BookIcon, CameraIcon } from "../components/Animals";
+import { JsonLd } from "../components/JsonLd";
 import { STORES } from "../lib/shop";
+import { SITE, SITE_NAME, pageMetadata } from "../lib/seo";
+
+const DESCRIPTION =
+  "Welches Label im Regal ist für die Tiere am besten? Labels und Marken bei Migros, Coop, Aldi, Lidl und Denner nach Tierwohl sortiert, mit Bewertungen des Schweizer Tierschutz STS.";
+
+export const metadata = pageMetadata({ title: SITE_NAME, description: DESCRIPTION, path: "/", markdown: "/llms.txt" });
 
 const LOGO: Record<string, string> = {
   migros: "/stores/migros.svg",
@@ -60,6 +67,16 @@ export default function Start() {
         Unabhängiges Projekt ohne Verbindung zu den Detailhändlern. Bewertungen vom Schweizer Tierschutz STS und weiteren
         genannten Quellen.
       </p>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: SITE_NAME,
+          url: SITE,
+          inLanguage: "de-CH",
+          description: DESCRIPTION,
+        }}
+      />
     </main>
   );
 }

@@ -59,6 +59,8 @@ export interface ShopCatalog {
   gradeThresholdsSource: string;
   sources: RatingSource[];
   categoryNotes: Record<string, string>;
+  /** Date of the assortment check where it differs from `generated` (ISO date) */
+  categoryStand?: Record<string, string>;
   items: ShopItem[];
 }
 
@@ -121,6 +123,26 @@ export function rank(items: ShopItem[]): ShopItem[] {
     return 9_000;
   };
   return [...items].sort((a, b) => key(a) - key(b) || a.label.localeCompare(b.label, "de"));
+}
+
+/** Same order key as rank(): equal keys are equally good. */
+const sortKey = (i: ShopItem) => (i.points != null ? i.points - (i.kind === "floor" ? 0.5 : 0) : 1000 + (10 - (i.aliScore ?? 0)));
+
+/** Ranked items of one page, split as shown: STS-rated, farmed fish (ALI), unrated, and the best choice. */
+export function ranking(items: ShopItem[]) {
+  const ranked = rank(items);
+  const sts = ranked.filter((i) => i.kind !== "none" && i.points != null);
+  const ali = ranked.filter((i) => i.kind !== "none" && i.points == null && i.aliScore != null);
+  const unrated = ranked.filter((i) => i.kind === "none" || (i.points == null && i.aliScore == null));
+  // Best choice: everything tied with the first entry of the main list (max. 3)
+  const main = sts.length ? sts : ali;
+  const best = main.filter((i) => sortKey(i) === sortKey(main[0])).slice(0, 3);
+  return { ranked, sts, ali, unrated, main, best, rest: main.slice(best.length) };
+}
+
+/** Date of the assortment check for a category. */
+export function standDate(categoryId: string): string {
+  return catalog.categoryStand?.[categoryId] ?? catalog.generated;
 }
 
 export function norm(s: string) {

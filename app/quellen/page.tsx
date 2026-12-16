@@ -1,8 +1,18 @@
 import { AnimalGlyph } from "../../components/Animals";
 import BackLink from "../../components/BackLink";
+import { JsonLd } from "../../components/JsonLd";
 import { catalog } from "../../lib/shop";
+import { SITE, SITE_NAME, pageMetadata } from "../../lib/seo";
 
-export const metadata = { title: "Quellen und Methode · Tierwohl im Laden" };
+const DESCRIPTION =
+  "Woher die Bewertungen stammen und wie Produkte zu einer Bewertung kommen: STS-Label-Kompass, Coop-Tierwohlmatrix 2023, ALI-Benchmark für Zuchtfisch, Eigenmarken, Fertigprodukte und Mindestwerte.";
+
+export const metadata = pageMetadata({
+  title: `Quellen und Methode · ${SITE_NAME}`,
+  description: DESCRIPTION,
+  path: "/quellen",
+  markdown: "/quellen.md",
+});
 
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
 
@@ -174,6 +184,25 @@ export default function Quellen() {
       <p className="mt-10 text-[13px] text-muted">
         Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner oder dem STS.
       </p>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Dataset",
+          name: `${SITE_NAME}: Labels und Marken im Schweizer Detailhandel nach Tierwohl`,
+          description:
+            "Labels und Marken von Fleisch, Milchprodukten, Eiern, Fisch und Fertigprodukten bei Migros, Coop, Aldi, Lidl und Denner, mit der Tierwohl-Bewertung des Schweizer Tierschutz STS (Label-Kompass), wie sie zugeordnet wurde, und der Quelle zu jedem Eintrag.",
+          url: `${SITE}/quellen`,
+          inLanguage: "de-CH",
+          spatialCoverage: "Schweiz",
+          dateModified: [catalog.generated, ...Object.values(catalog.categoryStand ?? {})].sort().at(-1),
+          isAccessibleForFree: true,
+          isBasedOn: catalog.sources.map((s) => ({ "@type": "CreativeWork", name: s.name, publisher: s.publisher, url: s.url })),
+          distribution: [
+            { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${SITE}/daten/katalog.json` },
+            { "@type": "DataDownload", encodingFormat: "text/markdown", contentUrl: `${SITE}/llms.txt` },
+          ],
+        }}
+      />
     </main>
   );
 }

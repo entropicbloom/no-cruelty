@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import BackLink from "../../components/BackLink";
 import { STORES, getStore } from "../../lib/shop";
+import { SITE_NAME, pageMetadata } from "../../lib/seo";
 import CategoryPicker from "./CategoryPicker";
 
 export const dynamicParams = false;
@@ -8,7 +9,13 @@ export function generateStaticParams() {
   return STORES.map((s) => ({ store: s.id }));
 }
 export function generateMetadata({ params }: { params: { store: string } }) {
-  return { title: `${getStore(params.store)?.name ?? ""} · Tierwohl im Laden` };
+  const name = getStore(params.store)?.name ?? "";
+  return pageMetadata({
+    title: `${name} · ${SITE_NAME}`,
+    description: `Labels und Marken bei ${name} nach Tierwohl sortiert: Fleisch, Milch und Eier, Fisch und Fertigprodukte. Mit Bewertungen des Schweizer Tierschutz STS und der Quelle zu jedem Eintrag.`,
+    path: `/${params.store}`,
+    markdown: `/${params.store}.md`,
+  });
 }
 
 export default function StorePage({ params }: { params: { store: string } }) {
