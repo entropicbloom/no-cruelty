@@ -1,0 +1,883 @@
+[
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Linsen mit Speck (Dose, Schweizer Fleisch)",
+    "subcategory": "canned",
+    "examples": [
+      "M-Classic Linsen mit Speck 440 g (Artikel 157232000000, GTIN 7616800800165)",
+      "M-Classic Linsen mit Speck 880 g (Artikel 157230000000, GTIN 7616800800172)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Speck geräuchert 7 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Speck geräuchert 7% (Schweinefleisch [Schweiz]; …», Packungsfoto 2026; Migipedia «Linsen mit Speck (Schweizer Fleisch)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-linsen-mit-speck-157232000000",
+      "https://migipedia.migros.ch/de/m-classic-linsen-mit-speck-157230000000",
+      "https://world.openfoodfacts.org/product/7616800800165"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (beide Artikel): Beschreibung «Linsen mit Speck (Schweizer Fleisch)»; Artikel 157232000000 zusätzlich Feld «Produktionsverfahren: Schweizer Fleisch» und M-Check «Tierwohl 3/5». Zutaten auf Migipedia «Linsen gekocht 89%, Speck geräuchert 7% (Schweinefleisch, Speck, …)» ohne Land. Zutatenfoto auf Open Food Facts vom April 2026 (GTIN 7616800800165): «Speck geräuchert 7% (Schweinefleisch [Schweiz]; mit Nitritpökelsalz …». Die 880-g-Dose hat auf Open Food Facts nur ein Zutatenfoto von 2018; für sie stützt sich die Herkunft auf die Migipedia-Beschreibung. Kein Label.",
+    "products": [
+      {
+        "name": "M-Classic Linsen mit Speck 440 g (Artikel 157232000000)",
+        "ean": "7616800800165",
+        "url": "https://migipedia.migros.ch/de/m-classic-linsen-mit-speck-157232000000",
+        "seen": "Migipedia-Seite (Zutaten, «Schweizer Fleisch», CHF 2.10); OFF-Zutatenfoto 2026 mit «Schweinefleisch [Schweiz]»",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "M-Classic Linsen mit Speck 880 g (Artikel 157230000000)",
+        "ean": "7616800800172",
+        "url": "https://migipedia.migros.ch/de/m-classic-linsen-mit-speck-157230000000",
+        "seen": "Migipedia-Seite (Beschreibung «Schweizer Fleisch», CHF 3.60); Grösse laut OFF, Frontfoto 2023",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Malbuner Fleischkäse Truten (Becher)",
+    "subcategory": "canned",
+    "examples": [
+      "Malbuner Fleischkäse Truten 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Trutenfleisch 55 %",
+        "species": "turkey",
+        "standard": "unbekannt",
+        "origin": "widersprüchlich: Migipedia «Trutenfleisch(Schweiz/Brasilien, Ungarn) 55%», Frontfoto 2024 «Schweizer Fleisch / Viande Suisse / Carne Svizzera»"
+      },
+      {
+        "ingredient": "Trutenfett",
+        "species": "turkey",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Trutenfett(Schweiz)», Migipedia)"
+      },
+      {
+        "ingredient": "Pouletfett",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletfet (Schweiz)», Migipedia)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/malbuner-fleischkaese-truten-154018000000",
+      "https://world.openfoodfacts.org/product/7610475602161",
+      "https://world.openfoodfacts.org/product/22097316"
+    ],
+    "confidence": "medium",
+    "note": "Migipedia: «Trutenfleisch(Schweiz/Brasilien, Ungarn) 55%,Wasser, Pouletfet (Schweiz), Trutenfett(Schweiz), Milchprotein, …», Herkunft Liechtenstein (Produktionsland), Becher, sterilisiert. Das Frontfoto auf Open Food Facts von 2024 (GTIN 7610475602161, «Truten», 115 g) zeigt dagegen «Schweizer Fleisch / Viande Suisse / Carne Svizzera» mit Schweizerkreuz; Packungen 2017 bis 2019 (GTIN 22097316) nannten «Trutenfleisch 56% (Schweiz/Brasilien/Ungarn*)». Welche Angabe für die heute verkaufte Packung gilt, ist offen, und die Migipedia-Angabe lässt je Packung Schweiz, Ungarn oder Brasilien zu. Das Trutenfleisch ist deshalb unbekannt. Kein Label.",
+    "products": [
+      {
+        "name": "Malbuner Fleischkäse Truten 115 g (Artikel 154018000000)",
+        "ean": "7610475602161",
+        "url": "https://migipedia.migros.ch/de/malbuner-fleischkaese-truten-154018000000",
+        "seen": "Migipedia-Seite (Zutaten, CHF 1.30, InStock); OFF-Frontfoto 2024 mit «Schweizer Fleisch»",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Le Parfait Original Brotaufstrich mit Leber (bei Migros)",
+    "subcategory": "spread",
+    "examples": [
+      "Le Parfait Original, Brotaufstrich mit Leber, Tube (Migros Online, Artikel 101753)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinsleber 12 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (Markenseite: «ausschliesslich Schweizer Fleisch», Leber «ausschliesslich aus Schweizer Betrieben»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.migros.ch/en/product/mo/101753",
+      "https://www.leparfait.ch/de/le-parfait-original",
+      "https://www.leparfait.ch/blog/swissness"
+    ],
+    "confidence": "medium",
+    "note": "Dass Migros das Produkt führt, belegt nur ein Suchsnippet von migros.ch (Migros Online, Artikel 101753): «Le Parfait Original · Spread with liver», Sachbezeichnung «Brotaufstrich mit Leber», CHF 4.95, «Schweinsleber 12%». Die Seite ist von hier nicht abrufbar (403), Migipedia hat keinen Eintrag, das Web-Archiv hat die Adresse 2023 erfasst, aber ohne lesbaren Inhalt. Markenseite leparfait.ch (gelesen 2026-12-16): Original «Natürlich mit Schweizer Fleisch», Zutaten «Hefe, Wasser, Palmkernfett (aus zertifiziertem Anbau), Schweinsleber 12%, …»; Seite «Swissness»: «Für die Sorten Original, Léger und Poulet wird ausschliesslich Schweizer Fleisch verwendet» und «Die Schweine- und Hühnerleber für le Parfait®-Produkte stammt ausschliesslich aus Schweizer Betrieben». Hergestellt in Bendern (Liechtenstein). Das Schweizerkreuz auf der Tube allein wäre keine Herkunftsangabe; die Herkunft stammt aus der Markenseite, nicht aus einer Zutatenliste der Packung.",
+    "products": [
+      {
+        "name": "Le Parfait Original, Brotaufstrich mit Leber, Tube (Migros Online Artikel 101753)",
+        "ean": null,
+        "url": "https://www.migros.ch/de/product/mo/101753",
+        "seen": "nur Suchsnippet von migros.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Crème Sandwich (Tube, Schweizer Pouletleber)",
+    "subcategory": "spread",
+    "examples": [
+      "Crème Sandwich, 3 Tuben im Karton (Artikel 154304700000)",
+      "Crème Sandwich, Tube (Artikel 154321600000)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletleber 12 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletleber 12% (Schweiz)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/creme-sandwich-154304700000",
+      "https://migipedia.migros.ch/de/creme-sandwich-154321600000",
+      "https://world.openfoodfacts.org/product/7613312483183"
+    ],
+    "confidence": "high",
+    "note": "Migipedia, beide Artikel: «Wasser, Palmöl, Pouletleber 12% (Schweiz), Hefe inaktiviert, Maltodextrin, …», Sachbezeichnung «Brotaufstrich mit Pflanzenöl und gepökelter Pouletleber» (154304700000), sterilisiert. Herkunftsfeld «Hergestellt in der Schweiz.» bzw. «Schweiz» (Produktionsland). Frontfoto der Tube auf Open Food Facts von 2025 (GTIN 7613312483183). Kein Label. Milchprotein als Zutat ohne Herkunft, nicht erfasst. Füllmenge auf Migipedia nicht angegeben.",
+    "products": [
+      {
+        "name": "Crème Sandwich, 3 Tuben im Karton (Artikel 154304700000)",
+        "ean": "7613269320180",
+        "url": "https://migipedia.migros.ch/de/creme-sandwich-154304700000",
+        "seen": "Migipedia-Seite (Zutaten, CHF 3.95, InStock)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Crème Sandwich, Tube (Artikel 154321600000)",
+        "ean": "7613312483183",
+        "url": "https://migipedia.migros.ch/de/creme-sandwich-154321600000",
+        "seen": "Migipedia-Seite (Zutaten, CHF 3.40, InStock); OFF-Frontfoto 2025",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Leberpains (Leberpastete)",
+    "subcategory": "spread",
+    "examples": [
+      "Leberpains, Tube (Artikel 154322000000, GTIN 7613312426586)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweineleber 21 %, Speck, Schweineschwarte",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Herkunftsfeld Schweiz = Produktionsland)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/leberpains-154322000000",
+      "https://world.openfoodfacts.org/product/7613312426586"
+    ],
+    "confidence": "high",
+    "note": "Migipedia: «Speck, Wasser, Schweineleber 21%, Reisstärke, Schweineschwarte, Nitritpökelsalz …», kein Land bei den Zutaten, Herkunft «Schweiz» bezeichnet das Produktionsland, sterilisiert. Frontfoto der Tube auf Open Food Facts von 2025. Füllmenge auf Migipedia nicht angegeben. Eine ältere Migros-Leberpastete 200 g (GTIN 7616800650579) ist nur mit Packungsfotos bis 2018 belegt und nicht erfasst.",
+    "products": [
+      {
+        "name": "Leberpains, Tube (Artikel 154322000000)",
+        "ean": "7613312426586",
+        "url": "https://migipedia.migros.ch/de/leberpains-154322000000",
+        "seen": "Migipedia-Seite (Zutaten, CHF 3.10, InStock); OFF-Frontfoto 2025",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Bell Delikatess Pastete und Bell Fleischkäse (Dose, Schweizer Fleisch)",
+    "subcategory": "canned",
+    "examples": [
+      "Bell Delikatess Pastete 115 g (Frontfoto 2023: «Delikatess Fleischkäse»), 3 x 115 g (nur coop.ch-Snippet)",
+      "Bell Fleischkäse Pastete 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 40 %, Speck (Delikatess); Schweinefleisch 28 %, Speck (Fleischkäse)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch 40% (Schweiz)», «Speck (Schweiz)»; «viande de porc 28 % (Suisse)», «lard (Suisse)»)"
+      },
+      {
+        "ingredient": "Rindfleisch 8 % (Delikatess), 13 % (Fleischkäse)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch 8% (Schweiz)»; «viande de boeuf 13% (Suisse)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610011005883",
+      "https://world.openfoodfacts.org/product/7610011405195",
+      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/bell-delicacy-meat-pate/p/3020105",
+      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/bell-sliced-deli-meat/p/3021154"
+    ],
+    "confidence": "high",
+    "note": "Delikatess Pastete: Zutatenfoto auf Open Food Facts vom Oktober 2022 (MHD 01-2024): «Schweinefleisch 40% (Schweiz), Wasser, Speck (Schweiz), Rindfleisch 8% (Schweiz), Schwarten, Milchprotein 2.2%, …»; Frontfoto 2023 «Delikatess Fleischkäse», 115 g. Fleischkäse Pastete 115 g (GTIN 7610011405195, auf Open Food Facts mit Laden Coop): Zutatenfoto vom Dezember 2022 «viande de porc 28 % (Suisse), eau, viande de boeuf 13% (Suisse), lard (Suisse), couennes, …». Dass Coop beide führt, zeigen nur Suchsnippets von coop.ch (Artikel 3020105, 3021154; 3 x 115 g ebenfalls nur Snippet), hergestellt in Liechtenstein. Kein Label. Schwarten und Milchprotein ohne Herkunft, nicht erfasst.",
+    "products": [
+      {
+        "name": "Bell Delikatess Pastete 115 g (Coop Art. 3020105)",
+        "ean": "7610011005883",
+        "url": "https://world.openfoodfacts.org/product/7610011005883",
+        "seen": "OFF-Zutatenfoto 2022 (MHD 01-2024), Frontfoto 2023; Coop nur Suchsnippet",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Bell Fleischkäse Pastete 115 g (Coop Art. 3021154)",
+        "ean": "7610011405195",
+        "url": "https://world.openfoodfacts.org/product/7610011405195",
+        "seen": "OFF-Zutatenfoto 2022-12, Laden Coop laut OFF; coop.ch nur Suchsnippet",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Bündner Gerstensuppe (Dose, Schweizer Speck)",
+    "subcategory": "canned",
+    "examples": [
+      "Betty Bossi Bündner Gerstensuppe 415 g (Coop Art. 6644643, GTIN 7624841876964)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Speck 3,5 % (Schweinefleischerzeugnis geräuchert)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch [Schweiz]»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7624841876964",
+      "https://www.coop.ch/en/food/pantry/soups/grain-spicy-soup/betty-bossi-graubuenden-barley-soup/p/6644643"
+    ],
+    "confidence": "high",
+    "note": "Zutatenfoto auf Open Food Facts vom April 2023 (Dose mit Betty-Bossi-Front, Coop als Vertreiber, «Hergestellt in Liechtenstein», 415 g): «Wasser, Rollgerste 10%, Gemüse 10% (…), weisse Bohnen 8%, Schweinefleischerzeugnis geräuchert «Speck» 3,5% (Schweinefleisch [Schweiz], Wasser, Nitritpökelsalz …)», dazu Rindfleischextrakt ohne Herkunft (Würzzutat, nicht erfasst). Kein Label. Suppe mit Fleisch, erfasst wie die Bon-Chef-Gerstensuppe bei Migros. Die Coop-Eigenmarke 415 g hat eine andere Rezeptur (Rollgerste 6 %) und ist eine eigene Linie; die Trockensuppe 105 g (Schweinefett aus Tschechien) gehört zu den Suppen.",
+    "products": [
+      {
+        "name": "Betty Bossi Bündner Gerstensuppe 415 g (Coop Art. 6644643)",
+        "ean": "7624841876964",
+        "url": "https://world.openfoodfacts.org/product/7624841876964",
+        "seen": "OFF-Zutaten- und Frontfoto 2023; coop.ch nur Suchsnippet",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Bik Govedi Narezak, Rindfleisch-Frühstücksfleisch (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Bik Rindfleisch-Frühstücksfleisch 200 g (coop.ch: «Bik Ground Beef»)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch ca. 57 %",
+        "species": "beef",
+        "standard": "EU ohne Label",
+        "origin": "«Rindfleisch (Europäische Union)»"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/bik-ground-beef/p/6293577"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch: Rohstoffherkunft «Rindfleisch (Europäische Union)», Anteil etwa 57 %, sterilisiertes Rindfleischerzeugnis «BIK Govedi Narezak». Kein Label. Wortlaut der Zutatenliste nicht gesehen, auf Open Food Facts kein Eintrag gefunden.",
+    "products": [
+      {
+        "name": "Bik Govedi Narezak 200 g (Coop Art. 6293577)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/pantry/canned-conserved/meat/bik-ground-beef/p/6293577",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Brätkügeli an Zwiebelsauce (Dose, Schweizer Fleisch)",
+    "subcategory": "canned",
+    "examples": [
+      "Brätkügeli an Zwiebelsauce 410 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Brätkügeli 43 %: Pouletfleisch",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletfleisch [Schweiz]»)"
+      },
+      {
+        "ingredient": "Brätkügeli 43 %: Speck, Schweinefleisch",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Speck [Schweiz]», «Schweinefleisch [Schweiz]»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/vorraete/konserven/gemuese/braetkuegeli-an-zwiebelsauce/p/7386234"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch: «Fleischerzeugnis aus Poulet- und Schweinefleisch Brätkügeli 43% (Pouletfleisch [Schweiz], Speck [Schweiz], Wasser, Schweinefleisch [Schweiz] …». Anteile je Tierart nicht angegeben. Kein Label. Untermarke nicht gesehen. Die Bell Brätkügeli 410 g auf Open Food Facts (weisse Sauce, Trutenfleisch aus Deutschland) sind ein anderes Produkt.",
+    "products": [
+      {
+        "name": "Brätkügeli an Zwiebelsauce 410 g (Coop Art. 7386234)",
+        "ean": null,
+        "url": "https://www.coop.ch/de/lebensmittel/vorraete/konserven/gemuese/braetkuegeli-an-zwiebelsauce/p/7386234",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Bündner Gerstensuppe (Dose, Schweizer Speck)",
+    "subcategory": "canned",
+    "examples": [
+      "Coop Bündner Gerstensuppe 415 g (Art. 4634681)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Speck 3,5 % (Schweinefleischerzeugnis geräuchert)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (Schweinefleisch aus der Schweiz laut Suchsnippet coop.ch, Wortlaut nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/soups/grain-spicy-soup/barley-soup/p/4634681"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch, aus der Suppen-Recherche übernommen und hier nicht erneut lesbar (403): Speck 3,5 % aus Schweizer Schweinefleisch, Rollgerste 6 %, Produktionsland Liechtenstein. Auf Open Food Facts kein Eintrag gefunden. Andere Rezeptur als die Betty-Bossi-Dose (Rollgerste 10 %), deshalb eigene Linie. Rindfleischextrakt als Würzzutat nicht erfasst. Kein Label.",
+    "products": [
+      {
+        "name": "Coop Bündner Gerstensuppe 415 g (Art. 4634681)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/pantry/soups/grain-spicy-soup/barley-soup/p/4634681",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Naturaplan Bio Corned Beef (Dose)",
+    "subcategory": "canned",
+    "examples": [
+      "Naturaplan Bio Corned Beef 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch",
+        "species": "beef",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz («BIO KN Rindfleisch (Schweiz)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/naturaplan-organic-corned-beef/p/3438060"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch, Rohstoffherkunft: «BIO KN Rindfleisch (Schweiz)», Produktionsland Liechtenstein, Kontrollstelle CH-BIO-006, CHF 3.20. «KN» ist kein ausgeschriebener Hinweis auf die Knospe, und ein Packungsfoto ab 2022 mit Knospe-Logo oder «Bio Suisse» war nicht zu finden (kein Eintrag auf Open Food Facts), daher Schweizer Bio ohne Knospe. Laut Snippet Gelatine aus deutschem Schweinefleisch (kleine Menge, nicht erfasst). Anteil des Rindfleischs nicht gesehen.",
+    "products": [
+      {
+        "name": "Naturaplan Bio Corned Beef 115 g (Coop Art. 3438060)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/pantry/canned-conserved/meat/naturaplan-organic-corned-beef/p/3438060",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Hero Delikatess-Fleischkäse (bei Coop, Suisse Garantie)",
+    "subcategory": "canned",
+    "examples": [
+      "Hero Delikatess-Fleischkäse 3 x 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 27 %, Speck, Schwarten",
+        "species": "pork",
+        "standard": "Suisse Garantie",
+        "origin": "CH («Schweinefleisch 27 % (CH)»)"
+      },
+      {
+        "ingredient": "Rindfleisch 19 %",
+        "species": "beef",
+        "standard": "Suisse Garantie",
+        "origin": "CH («Rindfleisch 19 % (CH)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/inventories/canned-conserved/meat/hero-sliced-premium-head-cheese/p/3020891",
+      "https://hero.ch/marken/klassiker/weitere-konserven/delikatess-fleischkaese"
+    ],
+    "confidence": "medium",
+    "note": "hero.ch (gelesen 2026-12-16): «Delikatess-Fleischkäse, ausschliesslich mit Schweizer Fleisch hergestellt», «Suisse Garantie garantiert Schweizer Herkunft», Zutaten «Schweinefleisch 27 % (CH), Rindfleisch 19 % (CH), Wasser, Speck (CH), Schwarten (CH), …». Dass Coop den 3er-Pack führt, zeigt nur ein Suchsnippet von coop.ch (hergestellt in Liechtenstein, Rohstoffe aus der Schweiz). Das Suisse-Garantie-Logo auf der Coop-Packung ist nur über die Markenseite belegt.",
+    "products": [
+      {
+        "name": "Hero Delikatess-Fleischkäse 3 x 115 g (Coop Art. 3020891)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/inventories/canned-conserved/meat/hero-sliced-premium-head-cheese/p/3020891",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Simmenthal Rindfleisch in Gelee (bei Coop)",
+    "subcategory": "canned",
+    "examples": [
+      "Simmenthal 140 g",
+      "Simmenthal 270 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch 42 % (140 g), gekochtes Rindfleisch 38 % (270 g)",
+        "species": "beef",
+        "standard": "Import ohne Label",
+        "origin": "Südamerika («South America» laut Suchzusammenfassung, kein Land genannt)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/simmenthal/p/3020379",
+      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/simmenthal/p/4768323"
+    ],
+    "confidence": "low",
+    "note": "Nur Suchzusammenfassung der coop.ch-Seiten, Wortlaut nicht gesehen: Herkunft des Fleisches «South America», hergestellt in Italien; 140 g mit Rindfleisch 42 %, 270 g mit 38 % gekochtem Rindfleisch. Ein Land wird nicht genannt; Südamerika liegt ausserhalb der EU und der Schweiz, daher Import. Die Packungsfotos auf Open Food Facts (2023 bis 2025) zeigen nur italienische Packungen ohne Herkunftsangabe.",
+    "products": [
+      {
+        "name": "Simmenthal 140 g (Coop Art. 3020379)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/pantry/canned-conserved/meat/simmenthal/p/3020379",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Simmenthal 270 g (Coop Art. 4768323)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/pantry/canned-conserved/meat/simmenthal/p/4768323",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Bell Geflügelpastete (Dose, Schweizer Poulet)",
+    "subcategory": "spread",
+    "examples": [
+      "Bell Geflügel-Pastete 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 59 %, Poulethaut",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletfleisch 59% (Schweiz)», «Poulethaut (Schweiz)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/ham-cold-cuts/meat-loaf/bell-chicken-pate/p/6230168"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch: «Pouletfleisch 59% (Schweiz), Wasser, Poulethaut (Schweiz), MILCHPROTEIN …», Sachbezeichnung «Pouletfleischerzeugnis mit Milchprotein», Produktionsland Liechtenstein. Kein Label. Auf Open Food Facts kein Eintrag gefunden.",
+    "products": [
+      {
+        "name": "Bell Geflügel-Pastete 115 g (Coop Art. 6230168)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/ham-cold-cuts/meat-loaf/bell-chicken-pate/p/6230168",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Bell Pastete mit Kalbfleisch (Dose)",
+    "subcategory": "spread",
+    "examples": [
+      "Bell Pastete mit Kalbfleisch 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Kalbfleisch 35 %",
+        "species": "veal",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Kalbfleisch 35 % (Schweiz)»)"
+      },
+      {
+        "ingredient": "Speck, Schweinefleisch 10 %, Schwarten",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Speck (Schweiz), Schweinefleisch 10 % (Schweiz)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fleisch/bell-pastete-mit-kalbfleisch/p/3020106"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch: «Kalbfleisch 35 % (Schweiz), Wasser, Speck (Schweiz), Schweinefleisch 10 % (Schweiz), Schwarten, MILCHPROTEIN 2.9 %», Produktionsland Liechtenstein. Kein Label. Open Food Facts hat nur eine ältere Bell-Kalbfleischpastete (GTIN 7610011005890, Fotos 2017 und 2020, Kalbfleisch 38 %, ohne Land); sie stützt die Herkunft nicht.",
+    "products": [
+      {
+        "name": "Bell Pastete mit Kalbfleisch 115 g (Coop Art. 3020106)",
+        "ean": null,
+        "url": "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fleisch/bell-pastete-mit-kalbfleisch/p/3020106",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Naturaplan Bio Kalbfleisch Pastete (Dose)",
+    "subcategory": "spread",
+    "examples": [
+      "Naturaplan Bio Kalbfleisch Pastete 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Kalbfleisch 42 %",
+        "species": "veal",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz, biologisch («veal 42% (Switzerland)»)"
+      },
+      {
+        "ingredient": "Speck 26 %",
+        "species": "pork",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz, biologisch («bacon 26% (Switzerland)»)"
+      },
+      {
+        "ingredient": "Milch 9 %",
+        "species": "milk",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz, biologisch («MILK 9% (Switzerland)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/bio-kalbfleisch-pastete/p/3395939",
+      "https://world.openfoodfacts.org/product/7610807091724"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet der englischen coop.ch-Seite: «veal 42% (Switzerland), bacon 26% (Switzerland), water, MILK 9% (Switzerland)». Open Food Facts (GTIN 7610807091724, letzte Fotos Oktober 2021, deshalb nur ergänzend): «Viande de veau 42 % (Suisse), lard (Suisse), glace, lait 9 % (Suisse/Liechtenstein), viande de porc 8 % (Suisse)», alle Zutaten aus biologischer Landwirtschaft, Label «Bio Suisse» erfasst. Ein Packungsfoto ab 2022 mit Knospe-Logo oder «Bio Suisse» gibt es nicht, daher Schweizer Bio ohne Knospe.",
+    "products": [
+      {
+        "name": "Naturaplan Bio Kalbfleisch Pastete 115 g (Coop Art. 3395939)",
+        "ean": "7610807091724",
+        "url": "https://www.coop.ch/en/food/pantry/canned-conserved/meat/bio-kalbfleisch-pastete/p/3395939",
+        "seen": "nur Suchsnippet von coop.ch; OFF-Fotos bis 2021",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Picknick Pastete (Dose)",
+    "subcategory": "spread",
+    "examples": [
+      "Coop Picknick Pastete 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch 41 %, Speck, Schwarten",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (Schweinefleisch, Speck und Schwarten je mit «(Schweiz)» in der Zutatenliste)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/coop-picknick-pastete/p/3634080"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchzusammenfassung der coop.ch-Seite, Wortlaut der Zutatenliste nicht gesehen: Schweinefleisch 41 % aus der Schweiz, Speck und Schwarten aus der Schweiz, Zwiebeln, Milchprotein, Senfsaat; Produktionsland Liechtenstein. Auf Open Food Facts kein Eintrag gefunden. Kein Label.",
+    "products": [
+      {
+        "name": "Coop Picknick Pastete 115 g (Coop Art. 3634080)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/pantry/canned-conserved/meat/coop-picknick-pastete/p/3634080",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Le Parfait Brotaufstrich mit Leber (bei Coop)",
+    "subcategory": "spread",
+    "examples": [
+      "Le Parfait mit Leber (coop.ch Artikel 3022375, 4105146, 3022863; Grössen laut Suchsnippets 100 g, 200 g, 300 g)",
+      "Le Parfait Brotaufstrich mit Leber 2 x 200 g (Artikel 3434068)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinsleber 12 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (coop.ch: mit Schweizer Fleisch; Markenseite: Leber «ausschliesslich aus Schweizer Betrieben»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/pantry/spreads/salty-spreads/le-parfait-mit-leber/p/3022375",
+      "https://www.coop.ch/en/food/pantry/spreads/salty-spreads/le-parfait-mit-leber/p/4105146",
+      "https://www.coop.ch/en/food/pantry/spreads/salty-spreads/le-parfait-liver/p/3022863",
+      "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/le-parfait-brotaufstrich-mit-leber-2x200g/p/3434068",
+      "https://www.leparfait.ch/de/le-parfait-original",
+      "https://www.leparfait.ch/blog/swissness"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippets von coop.ch: 200 g mit Schweizer Fleisch hergestellt («Swiss meat»), 2 x 200 g mit «Schweinsleber 12%». Die Markenseite nennt als Grössen 200 g, 300 g und 4 x 25 g; 100 g ist nicht bestätigt. Open Food Facts führt die Tube 200 g (GTIN 7610100016684) mit den Läden Coop und Denner, aber nur mit Fotos bis 2020. Markenseite leparfait.ch (gelesen 2026-12-16): Original «Natürlich mit Schweizer Fleisch», Zutaten «Hefe, Wasser, Palmkernfett (aus zertifiziertem Anbau), Schweinsleber 12%, …»; Seite «Swissness»: «Für die Sorten Original, Léger und Poulet wird ausschliesslich Schweizer Fleisch verwendet» und «Die Schweine- und Hühnerleber für le Parfait®-Produkte stammt ausschliesslich aus Schweizer Betrieben». Hergestellt in Bendern (Liechtenstein). Das Schweizerkreuz auf der Tube allein wäre keine Herkunftsangabe; die Herkunft stammt aus der Markenseite, nicht aus einer Zutatenliste der Packung. Die Lebern stammen laut Markenseite für alle le Parfait-Produkte aus der Schweiz, die Angabe gilt also auch, wenn Coop eine andere Lebersorte führt. Die vegetarische Sorte ist nicht erfasst.",
+    "products": [
+      {
+        "name": "Le Parfait mit Leber (Coop Art. 3022375)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/pantry/spreads/salty-spreads/le-parfait-mit-leber/p/3022375",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Le Parfait mit Leber (Coop Art. 4105146)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/pantry/spreads/salty-spreads/le-parfait-mit-leber/p/4105146",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Le Parfait mit Leber (Coop Art. 3022863)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/pantry/spreads/salty-spreads/le-parfait-liver/p/3022863",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Le Parfait Brotaufstrich mit Leber 2 x 200 g (Coop Art. 3434068)",
+        "ean": null,
+        "url": "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/le-parfait-brotaufstrich-mit-leber-2x200g/p/3434068",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Geflügelaufstrich 115 g (Schweizer Poulet)",
+    "subcategory": "spread",
+    "examples": [
+      "Prix Garantie Geflügelaufstrich 115 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 38 %, Pouletfett 10 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Pouletfleisch 38% (Schweiz)», «Pouletfett 10% (Schweiz)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/prix-garantie-gefluegelaufstrich/p/7388131"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch: «Pouletfleisch 38% (Schweiz), Wasser, ERDNUSSÖL 19%, Pouletfett 10% (Schweiz), MILCHPROTEIN 3,5%», Produktionsland Liechtenstein, CHF 1.20. Auf Open Food Facts kein Eintrag gefunden. Kein Label.",
+    "products": [
+      {
+        "name": "Prix Garantie Geflügelaufstrich 115 g (Coop Art. 7388131)",
+        "ean": null,
+        "url": "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/prix-garantie-gefluegelaufstrich/p/7388131",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Geflügelaufstrich 3 x 115 g",
+    "subcategory": "spread",
+    "examples": [
+      "Prix Garantie Geflügelaufstrich 3 x 115 g (345 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht belegt (Suchzusammenfassung: «Brasilien und Schweiz», Wortlaut nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/inventories/spreads/salty-spreads/prix-garantie-poultry-spread-3x115g/p/6569100"
+    ],
+    "confidence": "low",
+    "note": "Nur Suchzusammenfassung, Wortlaut nicht gesehen: Die coop.ch-Seite des 3er-Packs nenne für das Pouletfleisch Brasilien und Schweiz, anders als das Snippet der Einzelpackung (nur Schweiz). Die Angabe ist nicht nachprüfbar und widerspricht der Einzelpackung, möglicherweise ist sie veraltet; daher unbekannt statt Import. Auf Open Food Facts kein Eintrag gefunden.",
+    "products": [
+      {
+        "name": "Prix Garantie Geflügelaufstrich 3 x 115 g (Coop Art. 6569100)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/inventories/spreads/salty-spreads/prix-garantie-poultry-spread-3x115g/p/6569100",
+        "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Le Parfait Original Brotaufstrich mit Leber (bei Aldi)",
+    "subcategory": "spread",
+    "examples": [
+      "Le Parfait Original 200 g (Tube)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinsleber 12 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (Markenseite: «ausschliesslich Schweizer Fleisch», Leber «ausschliesslich aus Schweizer Betrieben»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/le-parfait-le-parfait-000000000000288313",
+      "https://www.leparfait.ch/de/le-parfait-original",
+      "https://www.leparfait.ch/blog/swissness"
+    ],
+    "confidence": "medium",
+    "note": "aldi-suisse.ch (gelesen 2026-12-16): «Le Parfait», 200 g, CHF 3.69, unter «Fleisch / Konserven», «Aus unserem dauerhaften Sortiment», «Swiss Made»-Badge, keine Zutatenliste; das Produktbild zeigt die Tube «Original». Markenseite leparfait.ch (gelesen 2026-12-16): Original «Natürlich mit Schweizer Fleisch», Zutaten «Hefe, Wasser, Palmkernfett (aus zertifiziertem Anbau), Schweinsleber 12%, …»; Seite «Swissness»: «Für die Sorten Original, Léger und Poulet wird ausschliesslich Schweizer Fleisch verwendet» und «Die Schweine- und Hühnerleber für le Parfait®-Produkte stammt ausschliesslich aus Schweizer Betrieben». Hergestellt in Bendern (Liechtenstein). Das Schweizerkreuz auf der Tube allein wäre keine Herkunftsangabe; die Herkunft stammt aus der Markenseite, nicht aus einer Zutatenliste der Packung.",
+    "products": [
+      {
+        "name": "Le Parfait Original 200 g, Tube (Aldi Artikel 288313)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/le-parfait-le-parfait-000000000000288313",
+        "seen": "aldi-suisse.ch-Produktseite (Preis, Produktbild Original, ohne Zutaten)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Qualité Suisse Geflügelaufstrich (Becher)",
+    "subcategory": "spread",
+    "examples": [
+      "Geflügelaufstrich 115 g (Lidl Artikel 5113361)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Geflügelfleisch (Tierart und Anteil nicht angegeben)",
+        "species": "other",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/19463/s/gefluegelaufstrich-5113361/"
+    ],
+    "confidence": "low",
+    "note": "Zutatenliste nicht gesehen. sortiment.lidl.ch (gelesen 2026-12-16): «Geflügelaufstrich», Artikel 5113361, 115 g, CHF 1.19, keine Zutaten. Das Produktbild (Packungsgrafik, kein Foto) zeigt «Geflügelaufstrich / Pâte à tartiner à la volaille» mit Truten- und Huhnsymbol, einem Symbol «ohne Schweinefleisch» und dem Lidl-Logo «Qualité Suisse» mit Schweizerkreuz; das ist eine Marke, keine Herkunftsangabe des Fleisches. Auf Open Food Facts kein Eintrag gefunden.",
+    "products": [
+      {
+        "name": "Qualité Suisse Geflügelaufstrich 115 g (Lidl Artikel 5113361)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19463/s/gefluegelaufstrich-5113361/",
+        "seen": "sortiment.lidl.ch-Seite (Preis, Packungsgrafik, ohne Zutaten)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Ravioli mit Fleischfüllung (Dose 1,2 kg)",
+    "subcategory": "canned",
+    "examples": [
+      "Denner Ravioli mit Fleischfüllung 1200 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Fleischfüllung (Tierart auf der aktuellen Packung nicht gelesen)",
+        "species": "other",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029187694"
+    ],
+    "confidence": "low",
+    "note": "Zutatenliste der aktuellen Packung nicht gesehen. Open Food Facts: nur ein Zutatenfoto von 2019 «viande de poulet 4%, œufs 2,5% (d'élevage au sol)», ohne Land; deshalb ist hier nur das Fleisch aus dem Namen erfasst. Ein Frontfoto vom Oktober 2024 (Denner, «Ravioli», 1200 g) zeigt, dass die Dose 2024 verkauft wurde; denner.ch listet sie nicht (die Suche zeigt nur Aktionen und ausgewählte Artikel), der heutige Verkauf ist nicht belegt.",
+    "products": [
+      {
+        "name": "Denner Ravioli mit Fleischfüllung 1200 g",
+        "ean": "7610029187694",
+        "url": "https://world.openfoodfacts.org/product/7610029187694",
+        "seen": "OFF-Frontfoto 2024-10, Zutatenfoto 2019; nicht auf denner.ch",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Le Parfait Brotaufstrich mit Leber, Original und Léger (bei Denner)",
+    "subcategory": "spread",
+    "examples": [
+      "Le Parfait Brotaufstrich Original mit Leber 2 x 200 g (Denner Artikel 1023512)",
+      "Le Parfait Brotaufstrich Léger mit Leber 200 g (Denner Artikel 1023513)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinsleber 12 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (Markenseite: «ausschliesslich Schweizer Fleisch», Leber «ausschliesslich aus Schweizer Betrieben»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/le-parfait-brotaufstrich-original-mit-leber~p1023512",
+      "https://www.denner.ch/de/aktionen/le-parfait-brotaufstrich-leger-mit-leber~p1023513",
+      "https://www.leparfait.ch/de/klassik-leger",
+      "https://www.leparfait.ch/de/le-parfait-original",
+      "https://www.leparfait.ch/blog/swissness"
+    ],
+    "confidence": "medium",
+    "note": "denner.ch (gelesen 2026-12-16) zeigt nur Name, Grösse, Preis und Packungsbild, keine Zutaten: Original 2 x 200 g, Aktion 17.12. bis 23.12.2026, 5.90 statt 7.40 (Artikel 1023512; die Adresse des Sortimentsartikels 033430 leitet dorthin um); Léger 200 g, Aktion 3.15 statt 3.95 (Artikel 1023513). Léger laut Markenseite: «30% fettreduziert, mit Schweizer Fleisch», «Hefe, Wasser, Schweinsleber 12%, …». Markenseite leparfait.ch (gelesen 2026-12-16): Original «Natürlich mit Schweizer Fleisch», Zutaten «Hefe, Wasser, Palmkernfett (aus zertifiziertem Anbau), Schweinsleber 12%, …»; Seite «Swissness»: «Für die Sorten Original, Léger und Poulet wird ausschliesslich Schweizer Fleisch verwendet» und «Die Schweine- und Hühnerleber für le Parfait®-Produkte stammt ausschliesslich aus Schweizer Betrieben». Hergestellt in Bendern (Liechtenstein). Das Schweizerkreuz auf der Tube allein wäre keine Herkunftsangabe; die Herkunft stammt aus der Markenseite, nicht aus einer Zutatenliste der Packung.",
+    "products": [
+      {
+        "name": "Le Parfait Brotaufstrich Original mit Leber 2 x 200 g (Denner Artikel 1023512)",
+        "ean": null,
+        "url": "https://www.denner.ch/de/aktionen/le-parfait-brotaufstrich-original-mit-leber~p1023512",
+        "seen": "denner.ch-Seite (Aktion 17.12. bis 23.12.2026)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Le Parfait Brotaufstrich Léger mit Leber 200 g (Denner Artikel 1023513)",
+        "ean": null,
+        "url": "https://www.denner.ch/de/aktionen/le-parfait-brotaufstrich-leger-mit-leber~p1023513",
+        "seen": "denner.ch-Seite (Aktion 17.12. bis 23.12.2026)",
+        "checked": "2026-12-16"
+      }
+    ]
+  }
+]

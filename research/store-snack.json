@@ -1,0 +1,3032 @@
+[
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Dim Sum Sea Treasure mit Crevetten aus Vietnam (ASC)",
+    "subcategory": "apero",
+    "examples": [
+      "Anna's Best Dim Sum Sea Treasure mit Shrimps 250 g (gekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Crevetten gekocht 40 %",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-dim-sum-sea-treasure-mit-shrimps-130531000000",
+      "https://world.openfoodfacts.org/product/7613404762202"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Crevetten gekocht * 40%, Teig 40% (…)», «*Crevetten (Penaeus vannamei), in Aquakultur gewonnen, Vietnam.»; Label ASC, Produktionsverfahren «Nachhaltige Fischzucht», Herkunft «Vietnam». Open Food Facts (GTIN 7613404762202, Fotos 2022 bis 2024) nennt ebenfalls Crevetten aus Vietnam.",
+    "products": [
+      {
+        "name": "Anna's Best Dim Sum Sea Treasure mit Shrimps 250 g (Migros Art. 130531000000)",
+        "ean": "7613404762202",
+        "url": "https://migipedia.migros.ch/de/annas-best-dim-sum-sea-treasure-mit-shrimps-130531000000",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Frühlingsrollen Mini Poulet mit Schweizer Fleisch (gekühlt)",
+    "subcategory": "apero",
+    "examples": [
+      "Anna's Best Frühlingrollen Mini Poulet mit Sweet & Sour Sauce 300 g (gekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 10 % der Frühlingsrollen",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (Migipedia, Produktionsverfahren «Schweizer Fleisch», Fleischsorte «Poulet»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-fruehlingrollen-mini-poulet-mit-sweet-und-sour-sauce",
+      "https://world.openfoodfacts.org/product/7613404859193"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): Zutaten «Frühlingsrollen 80% (Gemüse 44% […], Wasser, Weizenmehl, Pouletfleisch 10%…)» ohne Land, im Feld «Produktionsverfahren» aber «Schweizer Fleisch» und «Fleischsorte: Poulet»; Poulet ist das einzige Fleisch, die Angabe steht also für die Packung (wie in store-ready-meals.md gewertet). Vorderseite auf Open Food Facts (GTIN 7613404859193, MHD 25.03.2023) mit Logo «CH Fleisch Viande Carne»; das Zutatenfoto 2025 (GTIN 7613404393918) nennt beim Poulet kein Land. Kein Label. «Hergestellt in der Schweiz» ist keine Zutatenherkunft. Die Anna's Best Frühlingsrollen Gemüse sind vegan.",
+    "products": [
+      {
+        "name": "Anna's Best Frühlingrollen Mini Poulet mit Sweet & Sour Sauce 300 g (Migros Art. 130531500000)",
+        "ean": "7613404859193",
+        "url": "https://migipedia.migros.ch/de/annas-best-fruehlingrollen-mini-poulet-mit-sweet-und-sour-sauce",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis; OFF-Frontfoto 2023 mit «CH Fleisch», OFF-Zutatenfoto 2025",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Gyoza Shrimp und Dim Sum Shrimps & Gemüse mit Crevetten aus Vietnam (ASC)",
+    "subcategory": "apero",
+    "examples": [
+      "Anna's Best Gyoza Shrimp 120 g (gekühlt)",
+      "Anna's Best Dim Sum Shrimps & Gemüse 340 g (gekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Crevetten 25 % (Gyoza), 9 bis 25 % je Sorte (Dim Sum)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC"
+      },
+      {
+        "ingredient": "Pangasius 12 % (Dim Sum Cherry blossom, nur Dim Sum Shrimps & Gemüse)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-gyoza-shrimp",
+      "https://migipedia.migros.ch/de/annas-best-dim-sum-shrimps-und-gemuese"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16) zeigt für beide Packungen die Zutatenliste: Gyoza «Teig 28% (…), Crevetten * 25%…»; Dim Sum Shrimps & Gemüse in vier Sorten mit «Crevetten * 11%», «Crevetten * 25%», «Pangasius ** 12%, Crevetten * 9%»; Fussnoten «*Crevetten (Penaeus vannamei), in Aquakultur gewonnen, Vietnam.» und «**Pangasius (Pangasianodon hypophthalmus), in Aquakultur gewonnen, Vietnam.». Label ASC, Produktionsverfahren «Nachhaltige Fischzucht», Herkunft «Vietnam». ASC gilt laut Migipedia für das Produkt, nicht einzeln je Tierart ausgewiesen. Die Sorte Shao Mai Vegi enthält keine tierischen Zutaten.",
+    "products": [
+      {
+        "name": "Anna's Best Gyoza Shrimp 120 g (Migros Art. 130534700000)",
+        "ean": "7613269508472",
+        "url": "https://migipedia.migros.ch/de/annas-best-gyoza-shrimp",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Anna's Best Dim Sum Shrimps & Gemüse 340 g (Migros Art. 130534800000)",
+        "ean": "7613269508052",
+        "url": "https://migipedia.migros.ch/de/annas-best-dim-sum-shrimps-und-gemuese",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Anna's Best Momos Rind (gekühlt)",
+    "subcategory": "apero",
+    "examples": [
+      "Anna's Best Momos Rind 240 g (gekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch gehackt gekocht 19 %",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/annas-best-momos-rind",
+      "https://world.openfoodfacts.org/product/7623186157080"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16) und Open Food Facts (Zutatenfoto 2025): «Teig 40% (…), Rindfleisch gehackt gekocht 19%, Stangensellerie…», kein Land. Fleischanteil knapp unter 20 %. «Hergestellt in der Schweiz» ist keine Zutatenherkunft. Anna's Best Momos Spinat & Cashew sind vegan.",
+    "products": [
+      {
+        "name": "Anna's Best Momos Rind 240 g (Migros Art. 130532800000)",
+        "ean": "7623186157080",
+        "url": "https://migipedia.migros.ch/de/annas-best-momos-rind",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Asia Snacks mit Crevetten und Pangasius aus Vietnam (ASC)",
+    "subcategory": "apero",
+    "examples": [
+      "Asia Snacks 640 g mit Sweet Chili Sauce (gekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Crevetten (Frühlingsrollen mit Crevetten 25 %, Samosas 10 %)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC"
+      },
+      {
+        "ingredient": "Crevetten paniert 12 % (Crevetten 38 %)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Crevetten, Zucht, Vietnam, ASC; Art laut Migipedia Penaeus vannamei, laut Packungsfoto April 2026 Riesengarnelen (Penaeus monodon)"
+      },
+      {
+        "ingredient": "Pangasius 9 % (Samosas)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/asia-snacks",
+      "https://world.openfoodfacts.org/product/7617027949835"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Crevetten paniert 12% (Panade 49% […], Crevetten * 38%…)», «Samosas Crevetten und Fisch 8% (…, Crevetten * 10%, Pangasius ** 9%…)», «*Crevetten [Penaeus vannamei], in Aquakultur gewonnen, Vietnam.», «**Pangasius (Pangasianodon hypophthalmus), in Aquakultur gewonnen, Vietnam.»; Label ASC, «Nachhaltige Fischzucht», Herkunft «Vietnam». Das Zutatenfoto auf Open Food Facts (GTIN 7617027949835, April 2026, französisch) nennt für die panierten Crevetten «crevettes géantes tigrées (Penaeus monodon), élevage, Vietnam»; Land und Zucht stimmen überein, die Art nicht. ASC gilt laut Migipedia für das Produkt, nicht einzeln je Tierart ausgewiesen.",
+    "products": [
+      {
+        "name": "Asia Snacks 640 g mit Sweet Chili Sauce (Migros Art. 130531600000)",
+        "ean": "7617027949835",
+        "url": "https://migipedia.migros.ch/de/asia-snacks",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis; OFF-Zutatenfoto April 2026",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Boule d'or Pao de queijo Appenzeller (Käsebällchen, tiefgekühlt)",
+    "subcategory": "apero",
+    "examples": [
+      "Boule d'or Pao de queijo Appenzeller 340 g (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Appenzeller Käse 17 %, teilentrahmte Milch",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Appenzeller Käse (17 %)»)"
+      },
+      {
+        "ingredient": "Ei",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (keine Haltungsform)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/boule-dor-pao-de-queijo-appenzeller",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Maniokmehl (39 %), Appenzeller Käse (17 %), Kartoffeln (17 %), teilentrahmte Milch, Sonnenblumenöl, Ei, Kochsalz». Appenzeller ist ein Käsename, keine AOP und kein ausgeschriebenes Land, daher unbekannt. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten.",
+    "products": [
+      {
+        "name": "Boule d'or Pao de queijo Appenzeller 340 g (Migros Art. 160102500000)",
+        "ean": "7640186180047",
+        "url": "https://migipedia.migros.ch/de/boule-dor-pao-de-queijo-appenzeller",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Mozzarella Sticks mit Red Pepper Dip (hergestellt in Deutschland, tiefgekühlt)",
+    "subcategory": "apero",
+    "examples": [
+      "M-Budget Mozzarella Sticks mit Red Pepper Dip 250 g, 10 Stück (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella (Käse) 41 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-mozzarella-sticks-mit-red-pepper-dip"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Mozzarellazubereitung 80% (Mozzarella (Käse) 41%, Weizenmehl, Roggenmehl…)», Herkunft (Produktionsland) «Hergestellt in Deutschland». Kein Land für den Käse. M-Check Tierwohl 2/5.",
+    "products": [
+      {
+        "name": "M-Budget Mozzarella Sticks mit Red Pepper Dip 250 g (Migros Art. 160139100000)",
+        "ean": "7613312452073",
+        "url": "https://migipedia.migros.ch/de/m-budget-mozzarella-sticks-mit-red-pepper-dip",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Apéro Rollen assortiert mit Schweizer Schweinefleisch (tiefgekühlt)",
+    "subcategory": "apero",
+    "examples": [
+      "M-Classic Apéro Rollen assortiert 420 g, 28 Stück (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleischzubereitung 12 % (Schweinefleisch, Speck), Schinken 8 %, Speck geräuchert 1,5 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch (Schweiz)», «Speck (Schweiz)»)"
+      },
+      {
+        "ingredient": "Käse 4,5 %, Schmelzkäsezubereitung 4 % (Mozzarella, Käse)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei, Eigelb",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei (aus Bodenhaltung)», «Eigelb (aus Bodenhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-apero-rollen-assortiert",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16, GTIN 7616700012774): «Schweinefleischzubereitung zum Gekochtessen 12% (Wasser, Schweinefleisch (Schweiz), …, Speck (Schweiz)…), Spinat 9%, Schinken 8% (Schweinefleisch (Schweiz)…), Rapsöl, Vollei (aus Bodenhaltung), Käse 4.5%, …, Schmelzkäsezubereitung 4% (Mozzarella (Käse), Käse…), Speck geräuchert 1.5% (Schweinefleisch (Schweiz)…)…, Eigelb (aus Bodenhaltung)». Rindfleischbouillon als Würze nicht aufgeführt. Kein Label; Label «Swissness» ist keine Zutatenherkunft. Käse ohne Land. M-Check Tierwohl 3/5.",
+    "products": [
+      {
+        "name": "M-Classic Apéro Rollen assortiert 420 g (Migros Art. 160105000000)",
+        "ean": "7616700012774",
+        "url": "https://migipedia.migros.ch/de/m-classic-apero-rollen-assortiert",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Crispy & Cheesy Mozzarella Sticks (gekühlt)",
+    "subcategory": "apero",
+    "examples": [
+      "M-Classic Crispy & Cheesy Mozzarella Sticks 170 g (gekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Frischkäse vollfett 54 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Milch pasteurisiert»)"
+      },
+      {
+        "ingredient": "Eiproteine (Panade)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («aus Eiern aus Freilandhaltung»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-crispy-und-cheesy-mozzarella-sticks",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Frischkäse vollfett 54% (Milch pasteurisiert, Kochsalz, Säuerungsmittel…), Panade 46% (…, Eiproteine [aus Eiern aus Freilandhaltung]…)». Käse über 20 %, aber ohne Land; das Feld Herkunft nennt nur «Hergestellt in den Niederlanden», «Abgepackt in der Schweiz». M-Check Tierwohl 3/5.",
+    "products": [
+      {
+        "name": "M-Classic Crispy & Cheesy Mozzarella Sticks 170 g (Migros Art. 200704500000)",
+        "ean": "7623186312335",
+        "url": "https://migipedia.migros.ch/de/m-classic-crispy-und-cheesy-mozzarella-sticks",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros und J.Bank's Frühlingsrollen mit Poulet (tiefgekühlt)",
+    "subcategory": "apero",
+    "examples": [
+      "Migros Frühlingsrollen mit Poulet 370 g (tiefgekühlt)",
+      "J.Bank's Mini Frühlingsrollen mit Poulet 310 g (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 14 % bzw. 10 % der Frühlingsrollen",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/migros-fruehlingsrollen-mit-poulet",
+      "https://migipedia.migros.ch/de/jbanks-mini-fruehlingsrollen-mit-poulet"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Frühlingsrollen 81% (Gemüse 41% […], Wasser, Pouletfleisch 14%…)» bzw. «Frühlingsrollen 77% (…, Pouletfleisch 10%…)», kein Land. Der alte Migipedia-Link «jbanks-fruehlingsrollen-mit-poulet» leitet auf «Migros Frühlingsrollen mit Poulet» um. Ein Suchsnippet zu einer nicht mehr gelisteten 570-g-Packung erwähnte Schweizer Poulet; nicht übernommen. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten. M-Check Tierwohl je 3/5. Die Gemüse-Frühlingsrollen und J.Bank's Samosa mini enthalten keine tierischen Zutaten.",
+    "products": [
+      {
+        "name": "Migros Frühlingsrollen mit Poulet 370 g (Migros Art. 166073000000)",
+        "ean": "7623186873300",
+        "url": "https://migipedia.migros.ch/de/migros-fruehlingsrollen-mit-poulet",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "J.Bank's Mini Frühlingsrollen mit Poulet 310 g (Migros Art. 166075000000)",
+        "ean": "7613312509159",
+        "url": "https://migipedia.migros.ch/de/jbanks-mini-fruehlingsrollen-mit-poulet",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Sélection mini Brioches mit Frischkäse, Comté und Sommertrüffel (hergestellt in Frankreich, tiefgekühlt)",
+    "subcategory": "apero",
+    "examples": [
+      "Sélection mini Brioches mit Frischkäse, Comté und Sommertrüffel 130 g (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Frischkäse 29 %, Milch halbentrahmt, Butterpulver, Milchprotein, Permeatpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Comté AOP (Käse) 9 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Comté AOP (Käse) 9%», kein Land)"
+      },
+      {
+        "ingredient": "Eigelbpulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («von Eiern aus Freilandhaltung»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/selection-mini-brioches-mit-frischkaese-comte-und-sommertrueffel",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Backmischung (Weizenmehl, Zucker, Butterpulver, Kochsalz, Eigelbpulver, [von Eiern aus Freilandhaltung]…), Frischkäse 29% (mit Kochsalz), Wasser, Comté AOP (Käse) 9%, Milch halbentrahmt…»; Herkunft (Produktionsland) «Hergestellt in Frankreich». Comté AOP ist eine geschützte Ursprungsbezeichnung ausserhalb der Schweiz und gilt ohne ausgeschriebenes Land als unbekannt (wie Grana Padano oder Parmigiano Reggiano). Hauptzutat Frischkäse ohne Herkunft. M-Check Tierwohl 2/5.",
+    "products": [
+      {
+        "name": "Sélection mini Brioches mit Frischkäse, Comté und Sommertrüffel 130 g (Migros Art. 160105100000)",
+        "ean": "7613312466117",
+        "url": "https://migipedia.migros.ch/de/selection-mini-brioches-mit-frischkaese-comte-und-sommertrueffel",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Tenz Momo Chicken mit Schweizer Poulet (tiefgekühlt)",
+    "subcategory": "apero",
+    "examples": [
+      "Tenz Momo Chicken, Packung «280» (Einheit auf Migipedia nicht angegeben, tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Poulethackfleisch 29 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Poulethackfleisch (Schweiz) 29%»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/tenz-momo-chicken"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Teig 51% (…), Poulethackfleisch (Schweiz) 29%, Gemüse 12%…»; kein Label. Tibetische Teigtaschen (Dim-Sum-Art) in der Migros-Kategorie Aperitifgebäck. Packungsgrösse auf Migipedia als «280» ohne Einheit angegeben.",
+    "products": [
+      {
+        "name": "Tenz Momo Chicken, Packung «280» (Migros Art. 160102400000)",
+        "ean": "7629999770386",
+        "url": "https://migipedia.migros.ch/de/tenz-momo-chicken",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Börek mit Feta (Spinat und Feta, Feta und Käse), hergestellt in Griechenland",
+    "subcategory": "pastry",
+    "examples": [
+      "Börek Spinat und Feta 200 g (Artikel 113126905200 und 113126905500)",
+      "Börek Feta und Käse 200 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Frischkäse 14 % (Spinat und Feta) bzw. 32 % (Feta und Käse)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Feta AOP (Käse) 3 % bzw. 7 %",
+        "species": "milk",
+        "standard": "andere Milch",
+        "origin": "nicht angegeben («Feta AOP (Käse)»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/boerek-spinat-und-feta-weizenmehl",
+      "https://migipedia.migros.ch/de/boerek-spinat-und-feta-weizenmehl-113126905500",
+      "https://migipedia.migros.ch/de/boerek-feta-und-kaese"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Spinat 19%, Frischkäse 14%, …, Feta AOP (Käse) 3%» bzw. «Frischkäse 32%, …, Feta AOP (Käse) 7%»; Herkunft (Produktionsland) «Griechenland». Feta AOP ist Schaf- und Ziegenmilchkäse (daher «andere Milch»); Land der Milch nicht genannt, Frischkäse ohne Herkunft und ohne Tierart.",
+    "products": [
+      {
+        "name": "Börek Spinat und Feta 200 g (Migros Art. 113126905200)",
+        "ean": "7613404088357",
+        "url": "https://migipedia.migros.ch/de/boerek-spinat-und-feta-weizenmehl",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Börek Spinat und Feta 200 g (Migros Art. 113126905500)",
+        "ean": "7613404087343",
+        "url": "https://migipedia.migros.ch/de/boerek-spinat-und-feta-weizenmehl-113126905500",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Börek Feta und Käse 200 g (Migros Art. 113128605500)",
+        "ean": "7613404088548",
+        "url": "https://migipedia.migros.ch/de/boerek-feta-und-kaese",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Schinkengipfeli mit Schweizer Schweinefleisch (tiefgekühlt)",
+    "subcategory": "pastry",
+    "examples": [
+      "M-Budget Schinkengipfeli 420 g (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch (Schinkenfüllung)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch (Schweiz)»)"
+      },
+      {
+        "ingredient": "Hühnereieiweisspulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Hühnereieiweisspulver (aus Bodenhaltung)»)"
+      },
+      {
+        "ingredient": "Magermilchpulver, Vollmilchpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-schinkengipfeli-160171800000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Wasser, Weizenmehl, Schweinefleisch (Schweiz), …, Hühnereieiweisspulver (aus Bodenhaltung), …, Magermilchpulver, …, Vollmilchpulver…»; kein Label. Ein Schinkenanteil steht auf Migipedia nicht; die 17 % aus einem früheren Suchsnippet von migros.ch sind nicht nachprüfbar und nicht übernommen. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten. M-Check Tierwohl 2/5.",
+    "products": [
+      {
+        "name": "M-Budget Schinkengipfeli 420 g (Migros Art. 160171800000)",
+        "ean": "7613312519844",
+        "url": "https://migipedia.migros.ch/de/m-budget-schinkengipfeli-160171800000",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Schinken-Strudel (tiefgekühlt)",
+    "subcategory": "pastry",
+    "examples": [
+      "M-Classic Schinken-Strudel 420 g (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken (Schweinefleisch)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch (Schweiz)»)"
+      },
+      {
+        "ingredient": "Mozzarella (Käse) 10 %, Käse 7 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei (aus Bodenhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-schinken-strudel-160175600000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Schweinefleisch (Schweiz), Mozzarella (Käse) 10%, Vollei (aus Bodenhaltung), Zwiebeln, Käse 7%»; kein Label, Käse ohne Herkunft. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten. M-Check Tierwohl 3/5.",
+    "products": [
+      {
+        "name": "M-Classic Schinken-Strudel 420 g (Migros Art. 160175600000)",
+        "ean": "7616700013061",
+        "url": "https://migipedia.migros.ch/de/m-classic-schinken-strudel-160175600000",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Spinat-Strudel mit Mascarpone (tiefgekühlt)",
+    "subcategory": "pastry",
+    "examples": [
+      "M-Classic Spinat-Strudel mit Mascarpone 420 g (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mascarpone (Käse) 11 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei (aus Bodenhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-spinat-strudel-mit-mascarpone",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Spinat 36%, Weizenmehl, Wasser, Mascarpone (Käse) 11%, …, Vollei (aus Bodenhaltung)…»; vegetarisch, kein Land für Käse oder Eier. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten. M-Check Tierwohl 3/5.",
+    "products": [
+      {
+        "name": "M-Classic Spinat-Strudel mit Mascarpone 420 g (Migros Art. 160178600000)",
+        "ean": null,
+        "url": "https://migipedia.migros.ch/de/m-classic-spinat-strudel-mit-mascarpone",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Schinkengipfeli mit Schweizer Schweinefleisch (tiefgekühlt)",
+    "subcategory": "pastry",
+    "examples": [
+      "Migros Schinkengipfeli 504 g (tiefgekühlt)",
+      "Migros Schinkengipfeli 1512 g (tiefgekühlt)",
+      "Migros Schinkengipfeli mini 240 g (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch (Schinkenfüllung)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch (Schweiz)»)"
+      },
+      {
+        "ingredient": "Vollei",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei (aus Bodenhaltung)»)"
+      },
+      {
+        "ingredient": "Buttermilchpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/migros-schinkengipfeli-160171600000",
+      "https://migipedia.migros.ch/de/migros-schinkengipfeli-160171700000",
+      "https://migipedia.migros.ch/de/migros-schinkengipfeli-mini",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16), alle drei Packungen: «Schweinefleisch (Schweiz)», «Vollei (aus Bodenhaltung)», «Buttermilchpulver»; kein Label. Ein Schinkenanteil steht auf Migipedia nicht; 27 % bzw. 24 % aus früheren Suchsnippets von migros.ch sind nicht nachprüfbar und nicht übernommen. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten. Land der Eier nicht genannt. M-Check Tierwohl 3/5 (504 g, 1512 g), 2/5 (mini).",
+    "products": [
+      {
+        "name": "Migros Schinkengipfeli 504 g (Migros Art. 160171600000)",
+        "ean": "7613312519783",
+        "url": "https://migipedia.migros.ch/de/migros-schinkengipfeli-160171600000",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Schinkengipfeli 1512 g (Migros Art. 160171700000)",
+        "ean": "7613312519806",
+        "url": "https://migipedia.migros.ch/de/migros-schinkengipfeli-160171700000",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Schinkengipfeli mini 240 g (Migros Art. 160172100000)",
+        "ean": "7613312520536",
+        "url": "https://migipedia.migros.ch/de/migros-schinkengipfeli-mini",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Wurstweggen (Bäckerei, regional) mit Schweizer Fleisch",
+    "subcategory": "pastry",
+    "examples": [
+      "Wurstweggen 105 g (Artikel 113070305500)",
+      "Wurstweggen 90 g (Artikel 113072005500)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch und Speck (Brät 35 % bzw. 54 %)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch (Schweiz)», «Speck (Schweiz)»)"
+      },
+      {
+        "ingredient": "Rindfleisch (nur 105 g)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Rindfleisch (Schweiz)»)"
+      },
+      {
+        "ingredient": "Vollei, Eigelb",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei (aus Bodenhaltung)», «Eigelb (aus Bodenhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/wurstweggen",
+      "https://migipedia.migros.ch/de/wurstweggen-113072005500",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16), zwei regionale Bäckereiartikel: 105 g «Schweine- und Rindfleischerzeugnis zum Gekochtessen 35% (Schweinefleisch (Schweiz), Rindfleisch (Schweiz), Speck (Schweiz)…)»; 90 g «Schweinefleischzubereitung zum Gekochtessen 54% (Wasser, Schweinefleisch (Schweiz), …, Speck (Schweiz)…)». Teig mit Pflanzenmargarine, keine Butter. Milchprotein im Brät (105 g) als Kleinstmenge nicht aufgeführt. Regionale Artikelnummern, nicht in allen Filialen. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten.",
+    "products": [
+      {
+        "name": "Wurstweggen 105 g (regional) (Migros Art. 113070305500)",
+        "ean": "7613404180389",
+        "url": "https://migipedia.migros.ch/de/wurstweggen",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Wurstweggen 90 g (regional) (Migros Art. 113072005500)",
+        "ean": "7616700114751",
+        "url": "https://migipedia.migros.ch/de/wurstweggen-113072005500",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros und M-Classic Pastetli (Blätterteig ohne Butter, mit Ei)",
+    "subcategory": "pastry",
+    "examples": [
+      "Migros Pastetli 66 g",
+      "Migros Pastetli 132 g",
+      "M-Classic Pastetli 198 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Vollei, Eigelb",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei (aus Bodenhaltung)», «Eigelb (aus Bodenhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/migros-pastetli-113128700000",
+      "https://migipedia.migros.ch/de/migros-pastetli-113128800000",
+      "https://migipedia.migros.ch/de/m-classic-pastetli-113128900000",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16), alle drei Packungen gleiche Zutaten: «Weizenmehl, Palmöl, Rapsöl, Kochsalz jodiert, Sonnenblumenöl, Vollei (aus Bodenhaltung), …, Eigelb (aus Bodenhaltung)». Keine Butter; Ei ist die einzige tierische Zutat und steht in der Liste nach Kochsalz und Öl. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten.",
+    "products": [
+      {
+        "name": "Migros Pastetli 66 g (Migros Art. 113128700000)",
+        "ean": "7613404827772",
+        "url": "https://migipedia.migros.ch/de/migros-pastetli-113128700000",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Migros Pastetli 132 g (Migros Art. 113128800000)",
+        "ean": "7613404827796",
+        "url": "https://migipedia.migros.ch/de/migros-pastetli-113128800000",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "M-Classic Pastetli 198 g (Migros Art. 113128900000)",
+        "ean": "7613404827666",
+        "url": "https://migipedia.migros.ch/de/m-classic-pastetli-113128900000",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Chäschüechli frisch (Migros-Bäckerei, regional)",
+    "subcategory": "quiche",
+    "examples": [
+      "Chäschüechli 100 g (Artikel 113110105500, verzehrfertig)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Käse 22 %, Magermilch, Magermilchpulver, Milchprotein",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei, Hühnereieiweisspulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei (aus Bodenhaltung)», «Hühnereieiweisspulver (aus Bodenhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/chaeschueechli-113110105500",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Weizenmehl, Käse 22%, Wasser, Magermilch, Rapsöl, Vollei (aus Bodenhaltung)…»; regionaler Artikel ohne Untermarke, kein Land für Käse oder Eier. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten.",
+    "products": [
+      {
+        "name": "Chäschüechli 100 g (regional) (Migros Art. 113110105500)",
+        "ean": "7616700104622",
+        "url": "https://migipedia.migros.ch/de/chaeschueechli-113110105500",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Chäs-Chüechli (tiefgekühlt)",
+    "subcategory": "quiche",
+    "examples": [
+      "M-Budget Chäs-Chüechli 560 g (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Käse 16 %, Magermilch, Magermilchpulver, Milchprotein",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei, Hühnereieiweisspulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei (aus Bodenhaltung)», «Hühnereieiweisspulver (aus Bodenhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-budget-chaes-chueechli",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Wasser, Weizenmehl, Käse 16%, Magermilch, Vollei (aus Bodenhaltung), Palmstearin…»; kein Land, kein Label. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten. M-Check Tierwohl 3/5.",
+    "products": [
+      {
+        "name": "M-Budget Chäs-Chüechli 560 g (Migros Art. 160123600000)",
+        "ean": null,
+        "url": "https://migipedia.migros.ch/de/m-budget-chaes-chueechli",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Chüechli ohne Fleisch: Chäs-, Spinat- und Champignons-Chüechli (tiefgekühlt)",
+    "subcategory": "quiche",
+    "examples": [
+      "M-Classic Chäs-Chüechli 4 x 70 g (tiefgekühlt)",
+      "M-Classic Chäs-Chüechli 12 x 70 g (tiefgekühlt)",
+      "M-Classic Spinat-Chüechli 4 x 70 g (tiefgekühlt)",
+      "M-Classic Champignons-Chüechli 4 x 70 g (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Käse 21 % (Chäs-Chüechli), Frischkäsezubereitung 10 % aus Mascarpone und Joghurt (Spinat), Rahm, Butter (Champignons), Magermilch, Mager- und Vollmilchpulver, Milchprotein",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei, Hühnereieiweisspulver, Volleipulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Chäs-Chüechli und Champignons «aus Bodenhaltung», Spinat «Vollei (aus Freilandhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-chaes-chueechli-160123000000",
+      "https://migipedia.migros.ch/de/m-classic-chaes-chueechli-160123100000",
+      "https://migipedia.migros.ch/de/m-classic-spinat-chueechli-160176000000",
+      "https://migipedia.migros.ch/de/m-classic-champignons-chueechli",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): Chäs-Chüechli (beide Packungen) «Wasser, Käse 21%, Weizenmehl, Magermilch, Vollei (aus Bodenhaltung)…», Käse ohne Sorte und ohne Land, obwohl über 20 %; Spinat-Chüechli «Spinat 18%, Frischkäsezubereitung 10% (Mascarpone (Käse), Joghurt, Kochsalz)…, Vollei (aus Freilandhaltung)»; Champignons-Chüechli «Champignons 17%, …, Rahm, Butter, …, Volleipulver (aus Bodenhaltung)». Kein Label. Label «Swissness» und Herkunft (Produktionsland) «Schweiz» sind keine Zutatenherkunft. M-Check Tierwohl je 3/5.",
+    "products": [
+      {
+        "name": "M-Classic Chäs-Chüechli 4 x 70 g (Migros Art. 160123000000)",
+        "ean": "7616700007633",
+        "url": "https://migipedia.migros.ch/de/m-classic-chaes-chueechli-160123000000",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "M-Classic Chäs-Chüechli 12 x 70 g (Migros Art. 160123100000)",
+        "ean": "7616700008104",
+        "url": "https://migipedia.migros.ch/de/m-classic-chaes-chueechli-160123100000",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "M-Classic Spinat-Chüechli 4 x 70 g (Migros Art. 160176000000)",
+        "ean": "7616700008777",
+        "url": "https://migipedia.migros.ch/de/m-classic-spinat-chueechli-160176000000",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "M-Classic Champignons-Chüechli 4 x 70 g (Migros Art. 160110500000)",
+        "ean": "7616700008753",
+        "url": "https://migipedia.migros.ch/de/m-classic-champignons-chueechli",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Gruyère-Chüechli (tiefgekühlt)",
+    "subcategory": "quiche",
+    "examples": [
+      "M-Classic Gruyère-Chüechli 4 x 70 g (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Gruyère AOP (Käse) 18 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Gruyère AOP (Land nicht ausgeschrieben)"
+      },
+      {
+        "ingredient": "Vollmilch, Vollrahm, Milchprotein",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei, Hühnereieiweisspulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei (aus Bodenhaltung)», «Hühnereieiweisspulver (aus Bodenhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-gruyere-chueechli",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Vollmilch, Gruyère AOP (Käse) 18%, Weizenmehl, Vollei (aus Bodenhaltung), Wasser, Pflanzenmargarine…, Vollrahm…». Gruyère AOP wie in store-sandwich.json als Schweizer Herkunft gewertet (geschützte Ursprungsbezeichnung), ein Land steht nicht in der Liste. Vollmilch (erste Zutat) und Rahm ohne Herkunft. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten. M-Check Tierwohl 3/5.",
+    "products": [
+      {
+        "name": "M-Classic Gruyère-Chüechli 4 x 70 g (Migros Art. 160188100000)",
+        "ean": "7616700109054",
+        "url": "https://migipedia.migros.ch/de/m-classic-gruyere-chueechli",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Classic Quiches Lorraines, Lauch-Speck- und Gourmet-Chüechli mit Schweizer Speck (tiefgekühlt)",
+    "subcategory": "quiche",
+    "examples": [
+      "M-Classic Quiches Lorraines 4 x 70 g (tiefgekühlt)",
+      "M-Classic Lauch-Speck-Chüechli 4 x 70 g (tiefgekühlt)",
+      "M-Classic Gourmet Chüechli assortiert 260 g (tiefgekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Speck (Schweinefleisch), Lauch-Speck-Chüechli: Speck 6 %, Gourmet Chüechli: Speck 5 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz («Schweinefleisch (Schweiz)»)"
+      },
+      {
+        "ingredient": "Käse 10 % (Quiches Lorraines) bzw. 8 % (Gourmet), Magermilch, Vollmilch, Milch, Rahm, Butter, Magermilchpulver, Milchprotein, Molkenpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei, Hühnereieiweisspulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Vollei (aus Bodenhaltung)», «Hühnereieiweisspulver (aus Bodenhaltung)»)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/m-classic-quiches-lorraines",
+      "https://migipedia.migros.ch/de/m-classic-lauch-speck-chueechli",
+      "https://migipedia.migros.ch/de/m-classic-gourmet-chueechli-assortiert",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): Quiches Lorraines «Wasser, Weizenmehl, Käse 10%, Magermilch, Schweinefleisch (Schweiz), Vollei (aus Bodenhaltung)…»; Lauch-Speck-Chüechli «Vollmilch, Lauch 21%, …, Speck 6% (Schweinefleisch (Schweiz)…), …, Butter»; Gourmet Chüechli assortiert (Käse-Speck, Spinat-Speck, Käse) «Käse 8%, …, Speck 5% (Schweinefleisch (Schweiz)…)». Kein Label; Käse und Milch ohne Herkunft. Das Feld «Herkunft» auf Migipedia nennt das Produktionsland, nicht die Herkunft der Zutaten. M-Check Tierwohl je 3/5.",
+    "products": [
+      {
+        "name": "M-Classic Quiches Lorraines 4 x 70 g (Migros Art. 160171500000)",
+        "ean": "7616700007718",
+        "url": "https://migipedia.migros.ch/de/m-classic-quiches-lorraines",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "M-Classic Lauch-Speck-Chüechli 4 x 70 g (Migros Art. 160123700000)",
+        "ean": "7613312253090",
+        "url": "https://migipedia.migros.ch/de/m-classic-lauch-speck-chueechli",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "M-Classic Gourmet Chüechli assortiert 260 g (Migros Art. 160139600000)",
+        "ean": "7616700010602",
+        "url": "https://migipedia.migros.ch/de/m-classic-gourmet-chueechli-assortiert",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Marie Quiche Lorraine (hergestellt in Frankreich)",
+    "subcategory": "quiche",
+    "examples": [
+      "Marie Quiche Lorraine 400 g (gekühlt)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Speckwürfel 6,3 % (Schweinebrust), geräucherter Schinken 5,3 %",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier 11,1 %",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («EIER (aus Freilandhaltung)»)"
+      },
+      {
+        "ingredient": "Crème fraîche 4,4 %, Emmentaler 4,2 %, Quark, Magermilchpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt (corporate.migros.ch, Tierwohl, gelesen 2026-12-16)",
+    "evidence": [
+      "https://migipedia.migros.ch/de/marie-quiche-lorraine",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "high",
+    "note": "Migipedia (abgerufen 2026-12-16): «Belag 65,5%: Wasser, EIER (aus Freilandhaltung) 11,1%, Speckwürfel gekocht und geräuchert 6,3% (Schweinebrust…), geräucherter Schinken 5,3% (Schinken vom Schwein…), CREME fraiche 4,4%, EMMENTALER 4,2%, QUARK…»; Herkunft (Produktionsland) «Frankreich». Für Fleisch, Eier und Käse kein Land und kein Label; Speck und Schinken liegen je unter der 20-%-Schwelle von LIV Art. 16.",
+    "products": [
+      {
+        "name": "Marie Quiche Lorraine 400 g (Migros Art. 130528200000)",
+        "ean": "3248830000587",
+        "url": "https://migipedia.migros.ch/de/marie-quiche-lorraine",
+        "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "BBQ Mozzarella Sticks paniert bei Coop (hergestellt in den Niederlanden)",
+    "subcategory": "apero",
+    "examples": [
+      "BBQ Mozzarella Sticks 8 Stück, 170 g (coop.ch Art. 6383359)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht belegt (siehe Notiz)"
+      },
+      {
+        "ingredient": "Eiweiss (Panade)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/cheese-snacks-appetizers/bbq-mozzarella-sticks-8-pieces/p/6383359"
+    ],
+    "confidence": "low",
+    "note": "Nur Suchsnippet von coop.ch. Eine einzelne Suchzusammenfassung coop.ch (Nebenbefund einer anderen Suche): «The BBQ Mozzarella Sticks, made in the Netherlands, use mozzarella with Swiss milk and a breading with egg white.» Kein wörtlicher Text, keine zweite Quelle, deshalb Standard unbekannt; Schweizer Milch bitte an der Packung prüfen. Gekühlt im Käseregal (Käse-Snacks).",
+    "products": [
+      {
+        "name": "BBQ Mozzarella Sticks 8 Stück, 170 g (coop.ch Art. 6383359)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/cheese-snacks-appetizers/bbq-mozzarella-sticks-8-pieces/p/6383359",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Mini Frühlingsrollen Poulet (Schweizer Poulet)",
+    "subcategory": "apero",
+    "examples": [
+      "Betty Bossi Mini Chicken Spring Rolls 300 g, Rollen 240 g und Sauce 60 g (coop.ch Art. 7068793)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 10 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Pouletfleisch 10% (Schweiz)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/asian-meals/betty-bossi-mini-chicken-spring-rolls/p/7068793"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchsnippets coop.ch (Zusammenfassungen der Suchmaschine, kein wörtlicher Seitentext; coop.ch antwortet mit 403): «Frühlingsrollen 240g: Gemüse 44% (Weisskohl, Karotten, Lauch, Mungbohnensprossen), Wasser, WEIZENMEHL, Pouletfleisch 10% (Schweiz), Sonnenblumenöl ...»; «Frühlingsrollen mit Gemüse- und Pouletfleischfüllung, vorfrittiert, aufgetaut, mit Sauce»; gekühlt im Regal für asiatische Fertiggerichte; Produktionsland Schweiz. Kein Tierwohl-Label.",
+    "products": [
+      {
+        "name": "Betty Bossi Mini Chicken Spring Rolls 300 g (coop.ch Art. 7068793)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/asian-meals/betty-bossi-mini-chicken-spring-rolls/p/7068793",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Mini Quiches tiefgekühlt (Le Gruyère AOP, Schweizer Rahm und Milch)",
+    "subcategory": "apero",
+    "examples": [
+      "Mini Quiches 16 Stück, 260 g: Käse, Tomate-Frischkäse, Zwiebel, Spinat (coop.ch Art. 5731510)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Le Gruyère AOP 16 % (Käse-Chüechli)",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Le Gruyère AOP (Schweiz)"
+      },
+      {
+        "ingredient": "Rahm, Milch (Zwiebel- und Spinat-Chüechli)",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Frischkäse (Tomaten-Chüechli)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "widersprüchlich: einmal «Doppelrahmfrischkäse (Schweiz) 7 %», einmal nur «Frischkäse»"
+      },
+      {
+        "ingredient": "Magermilchpulver, Magerquark, Molkenpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "kein Land (aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/mini-quiches-16-pieces/p/5731510"
+    ],
+    "confidence": "low",
+    "note": "Nur Suchsnippet von coop.ch. Suchsnippets coop.ch (Zusammenfassungen der Suchmaschine, kein wörtlicher Seitentext; coop.ch antwortet mit 403): Zutaten nach Sorte getrennt; Käse-Chüechli mit «Le Gruyère AOP» 16 %, Herkunft Schweiz; Zwiebel-Chüechli mit Rahm und Milch aus der Schweiz; Spinat mit Schweizer Milch; Eier mit Stern «aus Bodenhaltung». Ob der Frischkäse des Tomaten-Chüechli eine Herkunft trägt, widersprechen sich zwei Zusammenfassungen, daher unbekannt. Möglicherweise durch die Mini-Chüechli Gourmet (Art. 7311035, gleiche Grösse 260 g) ersetzt; nicht geklärt. Die Artikelnummer 5731510 ist älter als 7311035; ob die Mini Quiches noch verkauft werden, ist ohne lesbare coop.ch-Seite nicht feststellbar. Herkunft von Rahm und Milch steht nur in den Suchzusammenfassungen.",
+    "products": [
+      {
+        "name": "Mini Quiches 16 Stück, 260 g (coop.ch Art. 5731510)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/mini-quiches-16-pieces/p/5731510",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Mini-Chüechli Gourmet tiefgekühlt (Le Gruyère AOP, Speck ohne Herkunft)",
+    "subcategory": "apero",
+    "examples": [
+      "Mini-ramequins Gourmet 260 g: Käse, Zwiebel-Speck, Spinat (coop.ch Art. 7311035)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Speck geräuchert 3 % (Zwiebel-Speck-Chüechli)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («viande de porc» ohne Land)"
+      },
+      {
+        "ingredient": "Le Gruyère AOP (9 % im Käse-Chüechli)",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Le Gruyère AOP"
+      },
+      {
+        "ingredient": "Mozzarella, Rahm",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "kein Land (d'élevage en plein air)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/fr/nourriture/surgeles/plats-cuisines/plus-de-plats-surgeles/mini-ramequins-gourmet/p/7311035"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchsnippets coop.ch (Zusammenfassungen der Suchmaschine, kein wörtlicher Seitentext; coop.ch antwortet mit 403), französische Seite: «Ramequins aux oignons et au lard: ... oignons 3,5%, ... lard fumé 3% (viande de porc, sel de cuisine, épices, LACTOSE ...), ŒUFS*, ... FROMAGE \"Le Gruyère AOP\", mozzarella (LAIT ...)»; «Ramequins au fromage: FROMAGE \"Le Gruyère AOP\" 9%»; Eier «d'élevage en plein air». Die Seite nennt für keine Zutat die Schweiz. Le Gruyère AOP darf nur in der Schweiz hergestellt werden, ein Tierwohl-Label ist das nicht (gleich behandelt wie in store-sandwich.json). Speck unter 20 %, laut LIV Art. 16 Abs. 3 ohne Herkunftspflicht.",
+    "products": [
+      {
+        "name": "Mini-ramequins Gourmet 260 g (coop.ch Art. 7311035)",
+        "ean": null,
+        "url": "https://www.coop.ch/fr/nourriture/surgeles/plats-cuisines/plus-de-plats-surgeles/mini-ramequins-gourmet/p/7311035",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Qualité & Prix Apéro Mini Gourmet Snack (vegetarisch)",
+    "subcategory": "apero",
+    "examples": [
+      "Qualité & Prix Apéro Mini Gourmet Snack 32 Stück, 4 Sorten, 512 g (coop.ch Art. 6637765; Open Food Facts 7624841865104, Fotos 2022 und 2023)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Ricotta, Käse, Frischkäse, Milchprotein",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "kein Land (aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/mini-gourmet-snacks/p/6637765",
+      "https://world.openfoodfacts.org/product/7624841865104"
+    ],
+    "confidence": "low",
+    "note": "Nur Suchsnippet von coop.ch. Blätterteiggebäck in vier Sorten (Ricotta-Spinat, Tomate-Käse, Käse-Schnittlauch, Gemüse), «Vegetarisch». Suchzusammenfassung coop.ch: Ricotta, Käse, Frischkäse, Milchprotein, Eier aus Bodenhaltung, ohne Herkunft; laut Kategorieseite online derzeit nicht lieferbar. Open Food Facts 7624841865104: nur Vorderseite und Nährwerte (2022, 2023). Die einzige Zutatenliste mit Ländern stammt von der älteren Packung 7610849543915 (2017, «Made in Germany»: Ricotta aus Molke und Rahm «[europe]», Doppelrahmfrischkäse aus Magermilch und Rahm «[deutschland]»); sie gilt für die aktuelle Packung nicht, daher unbekannt.",
+    "products": [
+      {
+        "name": "Qualité & Prix Apéro Mini Gourmet Snack 32 Stück, 512 g (coop.ch Art. 6637765)",
+        "ean": "7624841865104",
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/mini-gourmet-snacks/p/6637765",
+        "seen": "coop.ch-Suchsnippet (online nicht lieferbar); OFF-Fotos 2022 und 2023 nur Vorderseite und Nährwerte",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Dr. Oetker Bistro Apéro Mini-Quiches tiefgekühlt (Schweizer Speck)",
+    "subcategory": "apero",
+    "examples": [
+      "Dr. Oetker Bistro Apéro 16 Stück, 260 g: Käse, Lauch-Speck, Broccoli, Tomate-Frischkäse (coop.ch Art. 4081571)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Speck 11 % der Lauch-Speck-Füllung",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch Schweiz"
+      },
+      {
+        "ingredient": "Schweizer Käse (Lauch-Speck-Füllung)",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "«Schweizer Käse»"
+      },
+      {
+        "ingredient": "Gruyère (31 % der Käsefüllung) und weitere Milchzutaten",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Gruyère ohne AOP-Angabe)"
+      },
+      {
+        "ingredient": "Eier, Eipulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/dr-oetker-bistro-frozen-assorted-mini-pies-16-pieces/p/4081571"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchzusammenfassungen (kein wörtlicher Seitentext; coop.ch antwortet mit 403): vier Sorten zu je 4 Stück; Lauch-Speck-Füllung rund 15 % mit 11 % Speck aus Schweizer Schweinefleisch und Schweizer Käse; Käsefüllung mit 31 % Gruyère; Eier in mehreren Füllungen. Der Snippettext ist laut Zusammenfassung lang und teilweise verstümmelt. Das Zutatenfoto auf Open Food Facts (4001724005292, April 2019, also vor 2022) zeigt «11% Speck (Schweinefleisch CH, …)», «Schweizer KÄSE», «31% GREYERZER» ohne AOP und in der Tomatenfüllung zusätzlich «Gelatine»; ob die aktuelle Packung Gelatine enthält, ist nicht belegt. Speck macht nur rund 1,7 % des Produkts aus. Auf oetker.ch ist das Produkt nicht mehr gelistet.",
+    "products": [
+      {
+        "name": "Dr. Oetker Bistro Apéro 16 Stück, 260 g (coop.ch Art. 4081571)",
+        "ean": "4001724005292",
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/dr-oetker-bistro-frozen-assorted-mini-pies-16-pieces/p/4081571",
+        "seen": "coop.ch-Suchsnippet; OFF-Zutatenfoto April 2019",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Findus Springrolls Poulet tiefgekühlt (hergestellt in den Niederlanden)",
+    "subcategory": "apero",
+    "examples": [
+      "Findus Springrolls Poulet 15 Stück, 300 g (coop.ch Art. 6562991)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleischerzeugnis 15 % (Pouletfleisch, Wasser, Kochsalz)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Produktionsland Niederlande)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/findus-springrolls-poulet-15-stueck/p/6562991",
+      "https://www.findus.ch/de-ch/produkte/fruehlingsrollen-und-snacks/mini-fruehlingsrollen-poulet"
+    ],
+    "confidence": "medium",
+    "note": "findus.ch (Mini Frühlingsrollen Poulet, 15 Stück, abgerufen 2026-12-16), wörtlich: «Gemüse 32% (Weisskohl, Karotten, Lauch, Paprika), Weizenmehl, Wasser, Pouletfleischerzeugnis 15% (Pouletfleisch, Wasser, Kochsalz), Rapsöl …», keine Herkunft. Verkauf bei Coop und Produktionsland Niederlande nur Suchsnippet von coop.ch. Herstellungsland ist keine Herkunft des Fleischs. Laut LIV Art. 16 Abs. 3 muss die Herkunft unter 20 Massenprozent nicht angegeben werden.",
+    "products": [
+      {
+        "name": "Findus Springrolls Poulet 15 Stück, 300 g (coop.ch Art. 6562991)",
+        "ean": null,
+        "url": "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/findus-springrolls-poulet-15-stueck/p/6562991",
+        "seen": "coop.ch-Suchsnippet; Zutaten auf findus.ch (Mini Frühlingsrollen Poulet)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Kadi Frühlingsrollen mit Poulet tiefgekühlt (Schweizer Poulet)",
+    "subcategory": "apero",
+    "examples": [
+      "Kadi Frühlingsrolle Poulet 370 g mit süsser Chilisauce (coop.ch Art. 7327178)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch 16 %",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "Pouletfleisch 16 % (Schweiz)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/kadi-fruehlingsrolle-poulet/p/7327178",
+      "https://www.kadi.ch/de/produkte/kadi-fruehlingsrollen-mit-poulet/",
+      "https://world.openfoodfacts.org/product/7610314760489"
+    ],
+    "confidence": "high",
+    "note": "kadi.ch (abgerufen 2026-12-16), wörtlich: «Frühlingsrolle 81 %: Gemüse 40 % (Weisskohl, Karotten, Lauch, Mungosprossen), Wasser, Pouletfleisch 16 % (Schweiz), WEIZENMEHL …», «Süsse Chilisauce 19 %», Eigenschaft «mit Schweizer Pouletfleisch», Gewicht 0.37 kg; unter «Hier erhältlich» ist Coop verlinkt. Suchsnippet coop.ch zur 370-g-Packung mit derselben Zutatenliste. Vorderseite auf Open Food Facts (7610314760489, 2026). Kein Tierwohl-Label. Sonst keine tierischen Zutaten.",
+    "products": [
+      {
+        "name": "Kadi Frühlingsrolle Poulet 370 g (coop.ch Art. 7327178)",
+        "ean": null,
+        "url": "https://www.kadi.ch/de/produkte/kadi-fruehlingsrollen-mit-poulet/",
+        "seen": "kadi.ch-Produktseite (Zutaten wörtlich, Coop als Verkaufsstelle); coop.ch-Suchsnippet; OFF 7610314760489 Frontfoto 2026 (Grösse nicht sichtbar)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Mozzarella Sticks paniert tiefgekühlt (hergestellt in Deutschland)",
+    "subcategory": "apero",
+    "examples": [
+      "Prix Garantie Mozzarella Sticks 250 g mit Peperonisauce (coop.ch Art. 6536814)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella rund 41 %",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Produktionsland Deutschland)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/more-frozen-meals/prix-garantie-mozzarella-sticks/p/6536814"
+    ],
+    "confidence": "low",
+    "note": "Nur Suchsnippet von coop.ch. Eine Suchzusammenfassung coop.ch: panierte Sticks, vegetarisch, rund 41 % Mozzarella, Weizen- und Roggenmehl, Rapsöl, Peperonisauce; Produktionsland Deutschland; Herkunft der Milch nicht genannt. Nur ein Snippet, nicht weiter geprüft (Suchkontingent erschöpft).",
+    "products": [
+      {
+        "name": "Prix Garantie Mozzarella Sticks 250 g (coop.ch Art. 6536814)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/more-frozen-meals/prix-garantie-mozzarella-sticks/p/6536814",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Betty Bossi Empanadas de Carne (Schweizer Rindshackfleisch)",
+    "subcategory": "pastry",
+    "examples": [
+      "Betty Bossi Empanadas de Carne mit Rindshackfleisch 200 g (Open Food Facts 7627535315039)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindshackfleisch 16 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "viande de bœuf hachée 16% (Suisse)"
+      },
+      {
+        "ingredient": "Eigelb",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "kein Land (œufs d'élevage en plein air)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7627535315039"
+    ],
+    "confidence": "high",
+    "note": "Packungsfoto Zutaten (Open Food Facts, Juni 2023): «viande de bœuf hachée 16% (Suisse)», «jaune d'œuf (œufs d'élevage en plein air)». Vorderseite (Foto Oktober 2025, MHD 31.10.2025): «Empanadas de Carne mit Rindshackfleisch» mit Logo «CH Fleisch Viande Carne». Betty Bossi ist eine Coop-Marke; ein Coop-Logo ist auf dem Frontfoto nicht zu sehen, eine coop.ch-Seite wurde nicht gefunden. Kein Tierwohl-Label.",
+    "products": [
+      {
+        "name": "Betty Bossi Empanadas de Carne mit Rindshackfleisch 200 g",
+        "ean": "7627535315039",
+        "url": "https://world.openfoodfacts.org/product/7627535315039",
+        "seen": "OFF-Zutatenfoto Juni 2023, Frontfoto Oktober 2025 (MHD 31.10.2025); keine coop.ch-Seite",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Qualité & Prix Schinkengipfeli tiefgekühlt (Schinken und Fleischkäsebrät aus der Schweiz)",
+    "subcategory": "pastry",
+    "examples": [
+      "Schinkengipfeli 15 x 44 g, 660 g (coop.ch Art. 6616672)",
+      "Mini Schinkengipfeli 12 x 20 g, 240 g (coop.ch Art. 6639044)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hinterschinken 17 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Fleischkäsebrät (Schweinefleisch, Speck)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch [Schweiz], Speck [Schweiz]"
+      },
+      {
+        "ingredient": "Fleischkäsebrät (Rindfleisch)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Rindfleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Eier, Eiklar",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "kein Land (laut Snippet aus Freilandhaltung)"
+      },
+      {
+        "ingredient": "Magermilchpulver, Molkenpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/frozen-ham-croissants-15x44g/p/6616672",
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/frozen-mini-ham-croissants-12x20g/p/6639044"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchsnippets coop.ch (Zusammenfassungen der Suchmaschine, kein wörtlicher Seitentext; coop.ch antwortet mit 403): 15 x 44 g «Blätterteiggebäck mit 33% Schinkenfüllung», Qualité&Prix, «Hinterschinken 17%» mit Schweinefleisch [Schweiz], «Fleischerzeugnis aus Schweine- und Rindfleisch \"Fleischkäsebrät\"» mit «Schweinefleisch [Schweiz], Speck [Schweiz], Rindfleisch [Schweiz]». Mini 12 x 20 g (Art. 6639044): Füllung 35 % aus Schinken, Schweinefleisch- und Rindfleischerzeugnis, alles Fleisch laut Snippet aus der Schweiz. Eier in einem Snippet «aus Freilandhaltung», in einem anderen nicht sichtbar; ein Land fehlt in jedem Fall. Milchbestandteile ohne Herkunft. Welche der beiden Rezepturen (Fleischkäsebrät aus der Schweiz bei Art. 6616672 und 6639044, ohne Herkunft bei Art. 4891268 und 6433760) heute verkauft wird, ist ohne lesbare coop.ch-Seite nicht feststellbar; eine 2026 fotografierte Coop-Packung Schinkengipfeli trägt die Marke «Coop», nicht Qualité & Prix (siehe Linie Coop Schinkengipfeli).",
+    "products": [
+      {
+        "name": "Qualité & Prix Schinkengipfeli 15 x 44 g, 660 g (coop.ch Art. 6616672)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/frozen-ham-croissants-15x44g/p/6616672",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Qualité & Prix Mini Schinkengipfeli 12 x 20 g, 240 g (coop.ch Art. 6639044)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/frozen-mini-ham-croissants-12x20g/p/6639044",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Qualité & Prix Schinkengipfeli tiefgekühlt (Schweizer Schinken, Fleischkäsebrät ohne Herkunft)",
+    "subcategory": "pastry",
+    "examples": [
+      "Schinkengipfeli 15 Stück, 660 g (coop.ch Art. 4891268)",
+      "Mini Schinkengipfeli 12 x 20 g, 240 g (coop.ch Art. 6433760)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hinterschinken 17 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Schweinefleischerzeugnis Fleischkäsebrät (Schweinefleisch, Speck)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier, Eiweiss",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "kein Land (aus Bodenhaltung)"
+      },
+      {
+        "ingredient": "Magermilchpulver, Molkenpulver, Milchprotein",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/frozen-ham-croissants-15-pieces/p/4891268",
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/mini-ham-croissants-12x20g/p/6433760"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchsnippets coop.ch (Zusammenfassungen der Suchmaschine, kein wörtlicher Seitentext; coop.ch antwortet mit 403): 15 Stück «Blätterteiggebäck mit 33% Schinkenfüllung», Hinterschinken 17 % mit Schweinefleisch aus der Schweiz, dazu Fleischkäsebrät aus Schweinefleisch mit Milchprotein und Laktose ohne Herkunftsangabe, Eier «aus Bodenhaltung». Mini Art. 6433760: Hinterschinken 17 % Schweiz, Magermilchpulver, Molkenpulver, Eier aus Bodenhaltung. Open Food Facts 7624841036146 (Mini Schinkengipfeli Qualité & Prix, Zutatenfoto 2020, also vor 2022) zeigt dieselbe Rezeptur: «Hinterschinken 17% (Schweinefleisch [Schweiz] ...)», «Schweinefleischerzeugnis Fleischkäsebrät (Schweinefleisch, Speck, Eis, Rindfleisch ...)» ohne Land. Von der Linie mit Schweizer Fleischkäsebrät (Art. 6616672, 6639044) getrennt, weil das Brät hier ohne Herkunft ist. Laut LIV Art. 16 Abs. 3 muss die Herkunft unter 20 Massenprozent nicht angegeben werden. Welche der beiden Rezepturen (Fleischkäsebrät aus der Schweiz bei Art. 6616672 und 6639044, ohne Herkunft bei Art. 4891268 und 6433760) heute verkauft wird, ist ohne lesbare coop.ch-Seite nicht feststellbar; eine 2026 fotografierte Coop-Packung Schinkengipfeli trägt die Marke «Coop», nicht Qualité & Prix (siehe Linie Coop Schinkengipfeli).",
+    "products": [
+      {
+        "name": "Qualité & Prix Schinkengipfeli 15 Stück, 660 g (coop.ch Art. 4891268)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/frozen-ham-croissants-15-pieces/p/4891268",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Qualité & Prix Mini Schinkengipfeli 12 x 20 g, 240 g (coop.ch Art. 6433760)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/mini-ham-croissants-12x20g/p/6433760",
+        "seen": "coop.ch-Suchsnippet; OFF 7624841036146 (Mini Schinkengipfeli Qualité & Prix) Zutatenfoto 2020, Vorderseite 2022",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Schinkengipfeli und Laugen-Schinkengipfeli tiefgekühlt (Schweizer Schinken)",
+    "subcategory": "pastry",
+    "examples": [
+      "Schinkengipfeli 24 Stück 1008 g (coop.ch Art. 7339970)",
+      "Laugen-Schinkengipfeli 12 Stück 504 g (coop.ch Art. 7567107)",
+      "Coop Schinkengipfeli 12 Stück à 42 g, 504 g (Open Food Facts 7627538407052, Fotos 2026)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hinterschinken 20 % (24 Stück) bzw. 26 % (Laugen)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch [Schweiz]"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/schinkengipfeli-24-stueck/p/7339970",
+      "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/laugen-schinkengipfeli-12-stueck/p/7567107",
+      "https://world.openfoodfacts.org/product/7627538407052"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchzusammenfassungen (kein wörtlicher Seitentext; coop.ch antwortet mit 403), mehrfach übereinstimmend: 24 Stück «Blätterteiggebäck mit 31% Schinkenfüllung», Hinterschinken 20 % mit Schweinefleisch aus der Schweiz, Margarine statt Butter, Eier und Milch nur als Spurenhinweis, Produktionsland Schweiz. Laugen 12 Stück: Hinterschinken 26 %, Schweinefleisch Schweiz, keine Eier oder Butter in der Liste. Open-Food-Facts-Fotos 2026 der 12er-Packung (Marke «Coop», 12 x 42 g) zeigen auf der Vorderseite das Logo «CH Fleisch Viande Carne»; die Zutatenliste dieser Packung ist nicht fotografiert, Zutatenliste nicht gesehen. Keine Tierwohl-Labels genannt.",
+    "products": [
+      {
+        "name": "Coop Schinkengipfeli 24 Stück, 1008 g (coop.ch Art. 7339970)",
+        "ean": null,
+        "url": "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/schinkengipfeli-24-stueck/p/7339970",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Coop Laugen-Schinkengipfeli 12 Stück, 504 g (coop.ch Art. 7567107)",
+        "ean": null,
+        "url": "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/laugen-schinkengipfeli-12-stueck/p/7567107",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Coop Schinkengipfeli 12 Stück, 504 g",
+        "ean": "7627538407052",
+        "url": "https://world.openfoodfacts.org/product/7627538407052",
+        "seen": "OFF-Fotos Oktober 2026: Vorderseite mit «CH Fleisch Viande Carne» und Nährwerte, Zutatenliste nicht fotografiert",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Mini Party Gipfeli tiefgekühlt (Schweizer Schweinefleisch, Speck ohne Herkunft)",
+    "subcategory": "pastry",
+    "examples": [
+      "Prix Garantie Mini Party Gipfeli 20 Stück, 840 g (coop.ch Art. 4880667)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch (im Schweinefleischerzeugnis 20 %)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Speck, Schwarten (im Schweinefleischerzeugnis)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "im Snippet kein Land"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/prix-garantie-frozen-mini-party-croissants-20-pieces/p/4880667"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchsnippets coop.ch (Zusammenfassungen der Suchmaschine, kein wörtlicher Seitentext; coop.ch antwortet mit 403): «Blätterteiggebäck mit 33% Schweinefleischfüllung», Schweinefleischerzeugnis 20 % mit Schweinefleisch aus der Schweiz, dazu Speck und Schwarten; Eier, Senf und Laktose in der Liste; Produktionsland Schweiz. Die Zutatenliste ist im Snippet abgeschnitten, eine Herkunft für Speck und für die Eier ist nicht zu sehen. Laktose als Spur nicht aufgeführt. Speck und Schwarten deshalb als eigene Zutat ohne Herkunft geführt.",
+    "products": [
+      {
+        "name": "Prix Garantie Mini Party Gipfeli 20 Stück, 840 g (coop.ch Art. 4880667)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/prix-garantie-frozen-mini-party-croissants-20-pieces/p/4880667",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Naturaplan Bio Käseküchlein tiefgekühlt",
+    "subcategory": "quiche",
+    "examples": [
+      "Naturaplan Bio Käseküchlein 4 x 70 g, 280 g (coop.ch Art. 4472498)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hartkäse 20 %",
+        "species": "milk",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz, Bio (CH-BIO-006)"
+      },
+      {
+        "ingredient": "Vollmilch, Vollmilchpulver",
+        "species": "milk",
+        "standard": "CH-Bio ohne Knospe",
+        "origin": "Schweiz, Bio (CH-BIO-006)"
+      },
+      {
+        "ingredient": "Eier (pasteurisiert)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Bio, ohne Land)"
+      }
+    ],
+    "retailerRule": "Coop Naturaplan: Coop schreibt, praktisch alle Naturaplan-Produkte erfüllten die Knospe-Richtlinien von Bio Suisse (Suchsnippet) https://www.coop.ch/en/brands-inspiration/own-brands/naturaplan/guidelines-partners.html",
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/naturaplan-organic-frozen-cheese-quiches-4x70g/p/4472498"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchsnippets coop.ch (Zusammenfassungen der Suchmaschine, kein wörtlicher Seitentext; coop.ch antwortet mit 403), englische Seite: «WHEAT FLOUR, HARD CHEESE 20% (Switzerland), WHOLE MILK (homogenized, pasteurized [Switzerland]), WHOLE MILK POWDER (Switzerland)», pasteurisierte Eier ohne Land; alle landwirtschaftlichen Zutaten aus biologischer Produktion, Kontrollstelle CH-BIO-006. Knospe oder «Bio Suisse» ist im Snippet nicht genannt, daher Schweizer Bio ohne Knospe. Bitte am Regal prüfen.",
+    "products": [
+      {
+        "name": "Naturaplan Bio Käseküchlein 4 x 70 g, 280 g (coop.ch Art. 4472498)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/naturaplan-organic-frozen-cheese-quiches-4x70g/p/4472498",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Qualité & Prix Champignons- und Spinat-Chüechli tiefgekühlt (Schweizer Magermilch)",
+    "subcategory": "quiche",
+    "examples": [
+      "Champignons-Chüechli 4 x 70 g, 280 g (coop.ch Art. 6538242)",
+      "Spinat-Chüechli 4 x 70 g (coop.ch Art. 7080235; Open Food Facts 7627535480201, Foto 2023)",
+      "Spinat-Chüechli 6 x 70 g, 420 g (coop.ch Art. 6561723)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Magermilch",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "MAGERMILCH (Schweiz)"
+      },
+      {
+        "ingredient": "Käse",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "kein Land (aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/champignons-chueechli-4x70g/p/6538242",
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/spinach-tarts-4x70g/p/7080235",
+      "https://www.coop.ch/fr/nourriture/surgeles/plats-cuisines/amuse-bouches-surgeles/ramequins-aux-epinards-6x70g/p/6561723",
+      "https://world.openfoodfacts.org/product/7627535480201"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchsnippets coop.ch (Zusammenfassungen der Suchmaschine, kein wörtlicher Seitentext; coop.ch antwortet mit 403): Champignons 23 %, «MAGERMILCH» aus der Schweiz, «KÄSE» ohne Sorte, Anteil und Land, «EIER (aus Bodenhaltung)». Spinat-Chüechli 4 x 70 g und 6 x 70 g: Magermilch (Schweiz), Spinat 24 %, Eier aus Bodenhaltung, Käse ohne Land. Die englische Seite Art. 7080235 nennt im Titel 420 g bei 4 x 70 g, das ist widersprüchlich. Open-Food-Facts-Foto 2023 der 4er-Packung: Qualité & Prix «Bistro», Schweizer Fahne nur beim Spinat («Spinat Épinards Spinaci»), nicht bei Milch oder Käse.",
+    "products": [
+      {
+        "name": "Qualité & Prix Champignons-Chüechli 4 x 70 g, 280 g (coop.ch Art. 6538242)",
+        "ean": null,
+        "url": "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/champignons-chueechli-4x70g/p/6538242",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Qualité & Prix Spinat-Chüechli 4 x 70 g (coop.ch Art. 7080235)",
+        "ean": "7627535480201",
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/spinach-tarts-4x70g/p/7080235",
+        "seen": "coop.ch-Suchsnippet; OFF-Frontfoto April 2023",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Qualité & Prix Spinat-Chüechli 6 x 70 g, 420 g (coop.ch Art. 6561723)",
+        "ean": null,
+        "url": "https://www.coop.ch/fr/nourriture/surgeles/plats-cuisines/amuse-bouches-surgeles/ramequins-aux-epinards-6x70g/p/6561723",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Qualité & Prix Chäs-Chüechli tiefgekühlt (Schweizer Käse und Magermilch)",
+    "subcategory": "quiche",
+    "examples": [
+      "Chäs-Chüechli 4 x 70 g, 280 g (coop.ch Art. 7080234)",
+      "Chäs-Chüechli TK 12 x 70 g, 840 g (coop.ch Art. 6554291)",
+      "Chäs-Chüechli TK 20 x 70 g, 1400 g (coop.ch Art. 6554293)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Käse 20 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "KÄSE 20% (Schweiz)"
+      },
+      {
+        "ingredient": "Magermilch",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "MAGERMILCH (Schweiz)"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "kein Land (aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/fr/nourriture/surgeles/plats-cuisines/amuse-bouches-surgeles/ramequins-au-fromage-4x70g/p/7080234",
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/chaes-chueechli-tk-12x70g/p/6554291",
+      "https://www.coop.ch/fr/nourriture/plats-cuisines-surgeles/plats-cuisines-surgeles/amuse-bouches-surgeles/ramequins-au-fromage-surgeles-20x70g/p/6554293"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchsnippets coop.ch (Zusammenfassungen der Suchmaschine, kein wörtlicher Seitentext; coop.ch antwortet mit 403): alle drei Packungen beginnen mit «MAGERMILCH (Schweiz), KÄSE 20% (Schweiz), WEIZENMEHL», dann pflanzliche Öle, Wasser, Stärken, «EIER (aus Bodenhaltung)», Sojamehl. Qualité&Prix. Für die Eier kein Land.",
+    "products": [
+      {
+        "name": "Qualité & Prix Chäs-Chüechli 4 x 70 g, 280 g (coop.ch Art. 7080234)",
+        "ean": null,
+        "url": "https://www.coop.ch/fr/nourriture/surgeles/plats-cuisines/amuse-bouches-surgeles/ramequins-au-fromage-4x70g/p/7080234",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Qualité & Prix Chäs-Chüechli 12 x 70 g, 840 g (coop.ch Art. 6554291)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/chaes-chueechli-tk-12x70g/p/6554291",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Qualité & Prix Chäs-Chüechli 20 x 70 g, 1400 g (coop.ch Art. 6554293)",
+        "ean": null,
+        "url": "https://www.coop.ch/fr/nourriture/plats-cuisines-surgeles/plats-cuisines-surgeles/amuse-bouches-surgeles/ramequins-au-fromage-surgeles-20x70g/p/6554293",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Coop Qualité & Prix Quiche Lorraine-Chüechli tiefgekühlt (Schweizer Schweinefleisch und Käse)",
+    "subcategory": "quiche",
+    "examples": [
+      "Quiche Lorraine-Chüechli 4 x 70 g, 280 g (coop.ch Art. 6537848)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Räucherschweinefleischerzeugnis 7 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch (Schweiz)"
+      },
+      {
+        "ingredient": "Käse 8 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Magermilch",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht belegt (Schweiz nur in einer von drei Suchzusammenfassungen)"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "kein Land (aus Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/quiche-lorraine-chueechli-4x70g/p/6537848"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchzusammenfassungen (kein wörtlicher Seitentext; coop.ch antwortet mit 403), englische Produktseite: «tarts with cheese, onion and smoked pork product», Magermilch, Käse 8 % (Schweiz), Räucherschweinefleischerzeugnis 7 % mit Schweinefleisch aus der Schweiz, Eier aus Bodenhaltung, Sojamehl. Die Schweizer Herkunft der Magermilch steht nur in einer der drei Zusammenfassungen und ist deshalb nicht übernommen. Qualité&Prix.",
+    "products": [
+      {
+        "name": "Qualité & Prix Quiche Lorraine-Chüechli 4 x 70 g, 280 g (coop.ch Art. 6537848)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/quiche-lorraine-chueechli-4x70g/p/6537848",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Chäs-Chüechli tiefgekühlt, Art. 6551324 (Schweizer Käse, Magermilch ohne Herkunft)",
+    "subcategory": "quiche",
+    "examples": [
+      "Prix Garantie Chäs-Chüechli 16 x 70 g, 1120 g (coop.ch Art. 6551324, englisch «Mini Quiches 16 Pieces»)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Käse 12 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "Käse 12 % (Schweiz)"
+      },
+      {
+        "ingredient": "Magermilch",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "im Snippet ohne Land"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "kein Land (d'élevage au sol)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/prix-garantie-mini-quiches-16-pieces/p/6551324"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchzusammenfassung (kein wörtlicher Seitentext; coop.ch antwortet mit 403), englische Seite: Käse 12 % (Schweiz), Magermilch ohne Land, Eier aus Bodenhaltung, Produktionsland Schweiz. Von Art. 6706831 (gleicher Name, Magermilch aus der Schweiz) getrennt; welcher Artikel aktuell im Regal steht, ist nicht geklärt.",
+    "products": [
+      {
+        "name": "Prix Garantie Chäs-Chüechli 16 x 70 g, 1120 g («Mini Quiches 16 Pieces») (coop.ch Art. 6551324)",
+        "ean": null,
+        "url": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/prix-garantie-mini-quiches-16-pieces/p/6551324",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Chäs-Chüechli tiefgekühlt, Art. 6706831 (Schweizer Käse und Magermilch)",
+    "subcategory": "quiche",
+    "examples": [
+      "Prix Garantie Chäs-Chüechli 16 x 70 g, 1120 g (coop.ch Art. 6706831)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Käse 16 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "FROMAGE 16% (Suisse)"
+      },
+      {
+        "ingredient": "Magermilch 33 %",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "LAIT ÉCRÉMÉ 33% (Suisse)"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "kein Land (d'élevage au sol)"
+      }
+    ],
+    "retailerRule": "Coop, Richtlinie Nachhaltige Beschaffung (Freigabe März 2026, gilt für Marken und Eigenmarken): «Importeier und Eier in verarbeiteten Produkten (z.B. in Form von Flüssigei, Eipulver, etc.), die nicht aus der Schweiz kommen, müssen einen anerkannten Tierwohlmehrwertstandard gemäss der Tierwohlmatrix im Anhang 4 aufweisen.» (Suchsnippet, PDF nicht geöffnet; Anhang 4 nur im Coop-Extranet) https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf",
+    "evidence": [
+      "https://www.coop.ch/fr/nourriture/plats-cuisines-surgeles/plats-cuisines-surgeles/amuse-bouches-surgeles/prix-garantie-ramequins-au-fromage-16x70g/p/6706831"
+    ],
+    "confidence": "medium",
+    "note": "Nur Suchsnippet von coop.ch. Suchzusammenfassung (kein wörtlicher Seitentext; coop.ch antwortet mit 403), französische Seite: «LAIT ÉCRÉMÉ 33% (Suisse), FARINE DE FROMENT, FROMAGE 16% (Suisse)», «ŒUFS d'élevage au sol». Von Art. 6551324 (gleicher Name und gleiche Grösse, Magermilch ohne Land) getrennt; welcher Artikel aktuell im Regal steht, ist nicht geklärt.",
+    "products": [
+      {
+        "name": "Prix Garantie Chäs-Chüechli 16 x 70 g, 1120 g (coop.ch Art. 6706831)",
+        "ean": null,
+        "url": "https://www.coop.ch/fr/nourriture/plats-cuisines-surgeles/plats-cuisines-surgeles/amuse-bouches-surgeles/prix-garantie-ramequins-au-fromage-16x70g/p/6706831",
+        "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Gourmet Finest Cuisine Blätterteig-Minis Käse & Schinken",
+    "subcategory": "apero",
+    "examples": [
+      "GOURMET FINEST CUISINE Blätterteig-Minis Käse & Schinken, tiefgekühlt (300 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Kochvorderschinken 8,4% (91% Schweinefleisch)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Käse 11,5% (Gouda, Emmentaler), Süssmolkenpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei, Hühnereieiklarpulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Aus Bodenhaltung»)"
+      }
+    ],
+    "retailerRule": "Aldi Suisse: Eier-Einkaufspolitik gilt laut Aldi auch für «Eier als Zutat unserer Sortiments-, Saison- und Aktionsartikel»; «Alle Frischeier stammen bei ALDI SUISSE aus Bio-, Freiland- oder Bodenhaltung. Im Sinne des Tierschutzes lehnen wir Käfigeier ab.» Übernommen aus research/store-sandwich.json; dort nur als Suchmaschinen-Snippet gelesen, die Seite https://www.aldi-suisse.ch/de/entdecken/nachhaltigkeit/lieferkette-anbau/fleisch-eier-und-milch antwortet auch am 16.12.2026 mit 404. Ob die Haltungsvorgabe wörtlich auch für Zutateneier gilt, ist nicht belegt. Zu Fleisch und Milch in verarbeiteten Produkten keine Regel gefunden.",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-blaetterteig-minis-kaese-schinken-000000000191295003",
+      "https://world.openfoodfacts.org/product/4061458138956",
+      "https://images.openfoodfacts.org/images/products/406/145/813/8956/7.jpg"
+    ],
+    "confidence": "low",
+    "note": "Saisonartikel bei Aldi Suisse (CHF 4.19, 300 g, «Aus unserem saisonalen Sortiment»); die Aldi-Seite nennt keine Zutaten, ihr Packungsbild ist nur deutsch beschriftet und ohne Nutri-Score. Zutaten aus dem Zutatenfoto vom 14.12.2026 auf Open Food Facts 4061458138956, einer Packung von Aldi Deutschland (Fotos 2022 bis 2026; die Front von 2026 trägt Nutri-Score D, ist also eine andere Aufmachung als das Bild der Aldi-Seite): «11,5 % Käse (Gouda, Emmentaler), 8,4 % Kochvorderschinken (91 % Schweinefleisch, ...)», «Süssmolkenpulver, Vollei¹⁾», «Hühnereieiklarpulver¹⁾», «¹⁾Aus Bodenhaltung». Die Zutatenliste der Schweizer Packung ist nicht gesehen; dass Aldi Suisse dieselbe Rezeptur verkauft, ist wahrscheinlich, aber nicht belegt. Keine Herkunft für Schinken, Käse oder Eier.",
+    "products": [
+      {
+        "name": "Gourmet Finest Cuisine Blätterteig-Minis Käse & Schinken 300 g (Aldi Suisse 191295003)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-blaetterteig-minis-kaese-schinken-000000000191295003",
+        "seen": "aldi-suisse.ch-Seite: CHF 4.19, Saisonsortiment, keine Zutaten, deutsches Packungsbild",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Gourmet Finest Cuisine Blätterteig-Minis Käse & Schinken 300 g (Aldi Deutschland)",
+        "ean": "4061458138956",
+        "url": "https://world.openfoodfacts.org/product/4061458138956",
+        "seen": "OFF-Fotos 2022 bis 2026, Zutatenfoto 14.12.2026 (deutsche Packung, Gleichheit mit der Schweizer Packung offen)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Gourmet Finest Cuisine Blätterteig-Minis Lachs & Spinat",
+    "subcategory": "apero",
+    "examples": [
+      "GOURMET FINEST CUISINE Blätterteig-Minis Lachs & Spinat, tiefgekühlt (300 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Lachs (Zutatenliste nicht gesehen)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "unbekannt: Art, Wildfang oder Zucht, Herkunft und Zertifikat nicht angegeben (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-blaetterteig-minis-lachs-spinat-000000000191295001"
+    ],
+    "confidence": "low",
+    "note": "Saisonartikel bei Aldi Suisse (CHF 4.19, 300 g), Produktseite ohne Zutaten. Das Packungsbild der Aldi-Seite zeigt eine dreisprachige Packung «Lachs & Spinat / Saumon & Épinards / Salmone & Spinaci» mit dem Zeichen «CHECK YOUR PRODUCT FISH», aber keine Zutaten. Auf Open Food Facts nicht gefunden. Zutatenliste nicht gesehen: Lachs nur aus dem Namen; weitere tierische Zutaten (Käse, Ei) möglich, nicht belegt.",
+    "products": [
+      {
+        "name": "Gourmet Finest Cuisine Blätterteig-Minis Lachs & Spinat 300 g (Aldi Suisse 191295001)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-blaetterteig-minis-lachs-spinat-000000000191295001",
+        "seen": "aldi-suisse.ch-Seite: CHF 4.19, Saisonsortiment, dreisprachiges Packungsbild, keine Zutaten",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Gourmet Finest Cuisine Blätterteig-Minis Spinat & Käse",
+    "subcategory": "apero",
+    "examples": [
+      "GOURMET FINEST CUISINE Blätterteig-Minis Spinat & Käse, tiefgekühlt (300 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Weisskäse 4,8%, Vollmilchpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («Aus Bodenhaltung»)"
+      }
+    ],
+    "retailerRule": "Aldi Suisse: Eier-Einkaufspolitik gilt laut Aldi auch für «Eier als Zutat unserer Sortiments-, Saison- und Aktionsartikel»; «Alle Frischeier stammen bei ALDI SUISSE aus Bio-, Freiland- oder Bodenhaltung. Im Sinne des Tierschutzes lehnen wir Käfigeier ab.» Übernommen aus research/store-sandwich.json; dort nur als Suchmaschinen-Snippet gelesen, die Seite https://www.aldi-suisse.ch/de/entdecken/nachhaltigkeit/lieferkette-anbau/fleisch-eier-und-milch antwortet auch am 16.12.2026 mit 404. Ob die Haltungsvorgabe wörtlich auch für Zutateneier gilt, ist nicht belegt. Zu Fleisch und Milch in verarbeiteten Produkten keine Regel gefunden.",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-blaetterteig-minis-spinat-kaese-000000000191295004",
+      "https://world.openfoodfacts.org/product/4061458138963",
+      "https://images.openfoodfacts.org/images/products/406/145/813/8963/12.jpg"
+    ],
+    "confidence": "low",
+    "note": "Saisonartikel bei Aldi Suisse (300 g), Produktseite ohne Zutaten, Packungsbild nur deutsch beschriftet. Zutaten aus dem Zutatenfoto vom 25.3.2026 auf Open Food Facts 4061458138963, einer Packung von Aldi Deutschland (Gourmet Finest Cuisine, Grossekathöfer Convenience Food): «4,8 % Weisskäse», «Vollei¹⁾», «Vollmilchpulver», «¹⁾Aus Bodenhaltung», ohne Herkunft. Die Zutatenliste der Schweizer Packung ist nicht gesehen; Gleichheit mit der Schweizer Packung nicht belegt.",
+    "products": [
+      {
+        "name": "Gourmet Finest Cuisine Blätterteig-Minis Spinat & Käse 300 g (Aldi Suisse 191295004)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-blaetterteig-minis-spinat-kaese-000000000191295004",
+        "seen": "aldi-suisse.ch-Seite: Saisonsortiment, deutsches Packungsbild, keine Zutaten",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Gourmet Finest Cuisine Blätterteig-Minis Spinat & Käse 300 g (Aldi Deutschland)",
+        "ean": "4061458138963",
+        "url": "https://world.openfoodfacts.org/product/4061458138963",
+        "seen": "OFF-Fotos 2020 bis 2026, Zutatenfoto 25.3.2026 (deutsche Packung, Gleichheit mit der Schweizer Packung offen)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Primana panierte Käse-Snacks (Snackbox, Cheese Bites)",
+    "subcategory": "apero",
+    "examples": [
+      "PRIMANA Snackbox Crispy Mozzarella Sticks (250 g)",
+      "PRIMANA Snackbox Crispy Frischkäse Jalapenos (250 g)",
+      "PRIMANA Snackbox Crispy Chilli Cheese Nuggets (250 g)",
+      "PRIMANA Cheese Bites Nachos (240 g, Packung «Nacho Queso Bites»)",
+      "PRIMANA Cheese Bites Jalapenos (280 g)",
+      "PRIMANA Cheese Bites Knoblauch-Kräuter (216 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella, Frischkäse, Käse (Zutatenliste nicht gesehen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/primana-snackbox-crispy-mozzarella-sticks-000000000397684002",
+      "https://www.aldi-suisse.ch/de/produkt/primana-cheese-bites-nachos-000000000760406001",
+      "https://www.aldi-suisse.ch/de/produkt/primana-snackbox-crispy-frischkaese-jalapenos-000000000397684001",
+      "https://www.aldi-suisse.ch/de/produkt/primana-snackbox-crispy-chilli-cheese-nuggets-000000000397684003"
+    ],
+    "confidence": "low",
+    "note": "Snackbox im Dauersortiment (CHF 2.49, 250 g, «Vegetarisch»; Sorten Mozzarella Sticks, Frischkäse Jalapenos und Chilli Cheese Nuggets je mit eigener Seite), Cheese Bites als Aktion («verfügbar seit 07.12.2026», CHF 3.99, Bild mit «Lieferverzögerung», Sorten Nachos, Jalapenos, Knoblauch-Kräuter). Die Aldi-Seiten nennen keine Zutaten. Packungsbilder: «Mozzarella, knusprig paniert, vorfrittiert, mit Red-Pepper-Dip, tiefgefroren» und V-Label «Vegetarian». Zutatenliste nicht gesehen: Käse nur aus den Namen; Ei in der Panade möglich, nicht belegt. Auf Open Food Facts nur österreichische und italienische Packungen ohne Zutaten.",
+    "products": [
+      {
+        "name": "Primana Snackbox Crispy Mozzarella Sticks 250 g (Aldi Suisse 397684002)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/primana-snackbox-crispy-mozzarella-sticks-000000000397684002",
+        "seen": "aldi-suisse.ch-Seite: CHF 2.49, Vegetarisch, keine Zutaten",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Primana Snackbox Crispy Frischkäse Jalapenos 250 g (Aldi Suisse 397684001)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/primana-snackbox-crispy-frischkaese-jalapenos-000000000397684001",
+        "seen": "aldi-suisse.ch-Seite, keine Zutaten",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Primana Snackbox Crispy Chilli Cheese Nuggets 250 g (Aldi Suisse 397684003)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/primana-snackbox-crispy-chilli-cheese-nuggets-000000000397684003",
+        "seen": "aldi-suisse.ch-Seite: CHF 2.49, Dauersortiment, Vegetarisch, keine Zutaten",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Primana Cheese Bites Nachos 240 g (Aldi Suisse 760406001)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/primana-cheese-bites-nachos-000000000760406001",
+        "seen": "aldi-suisse.ch-Seite: CHF 3.99, Aktion seit 07.12.2026, Packungsbild «Nacho Queso Bites», keine Zutaten",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Primana Cheese Bites Jalapenos 280 g",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/primana-cheese-bites-nachos-000000000760406001",
+        "seen": "nur als Sorte auf der aldi-suisse.ch-Seite 760406001",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Primana Cheese Bites Knoblauch-Kräuter 216 g",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/primana-cheese-bites-nachos-000000000760406001",
+        "seen": "nur als Sorte auf der aldi-suisse.ch-Seite 760406001",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Mini Burek Käse",
+    "subcategory": "pastry",
+    "examples": [
+      "Mini Burek, Käse (900 g, auf der Aldi-Seite ohne Marke)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Käse (Zutatenliste nicht gesehen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/no-brand-mini-burek-kaese-000000000517581001"
+    ],
+    "confidence": "low",
+    "note": "Aktion «verfügbar seit 07.12.2026», CHF 5.49, 900 g, Sorten Käse, Kartoffel, Spinat. Produktseite ohne Zutaten und ohne Marke; das Bild zeigt eine Packung der Marke Jami mit Kartoffelfüllung («krompiruša»), nicht die Käsesorte. Zutatenliste nicht gesehen: Käse nur aus dem Namen. Nur die Käsesorte ist erfasst; ob die Spinatsorte Käse enthält, ist nicht belegt. Die Open-Food-Facts-Einträge 4099200434704 («Burek au fromage») und 4099200434698 («Burek à la viande»), angelegt im Dezember 2023, haben weder Fotos noch Zutaten und sind diesem Produkt nicht sicher zuzuordnen.",
+    "products": [
+      {
+        "name": "Mini Burek Käse 900 g (Aldi Suisse 517581001)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/no-brand-mini-burek-kaese-000000000517581001",
+        "seen": "aldi-suisse.ch-Seite: CHF 5.49, Aktion seit 07.12.2026, Bild zeigt Jami-Kartoffelsorte, keine Zutaten",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Panetteria Laugenknopf mit Käse",
+    "subcategory": "pastry",
+    "examples": [
+      "PANETTERIA Laugenknopf mit Käse (100 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hartkäsemischung 5%",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/panetteria-laugenknopf-mit-kaese-000000000762155002"
+    ],
+    "confidence": "high",
+    "note": "Dauersortiment. Zutatenliste auf der Aldi-Produktseite: einzige tierische Zutat «Hartkäsemischung 5%», ohne Herkunft. Das Badge «Herkunft: Schweiz» betrifft das Produkt, nicht den Käse.",
+    "products": [
+      {
+        "name": "Panetteria Laugenknopf mit Käse 100 g (Aldi Suisse 762155002)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/panetteria-laugenknopf-mit-kaese-000000000762155002",
+        "seen": "aldi-suisse.ch-Seite: CHF 1.39, Zutatenliste, «Herkunft: Schweiz» (Produkt)",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Panetteria Plundergebäck mit Pouletwienerli und Senf",
+    "subcategory": "pastry",
+    "examples": [
+      "PANETTERIA Plundergebäck mit Pouletwienerli und Senf (110 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Poulet-Wienerli 30% (mechanisch getrenntes Pouletfleisch, Poulethaut, Pouletfett)",
+        "species": "chicken",
+        "standard": "CH ohne Label",
+        "origin": "«mechanisch getrenntes Pouletfleisch 65% [CH], Poulethaut 12% [CH]», «Pouletfett 8% [CH]»"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («*Freilandhaltung»)"
+      },
+      {
+        "ingredient": "Vollmilch, Magermilchpulver, Rahm",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": "Aldi Suisse: Eier-Einkaufspolitik gilt laut Aldi auch für «Eier als Zutat unserer Sortiments-, Saison- und Aktionsartikel»; «Alle Frischeier stammen bei ALDI SUISSE aus Bio-, Freiland- oder Bodenhaltung. Im Sinne des Tierschutzes lehnen wir Käfigeier ab.» Übernommen aus research/store-sandwich.json; dort nur als Suchmaschinen-Snippet gelesen, die Seite https://www.aldi-suisse.ch/de/entdecken/nachhaltigkeit/lieferkette-anbau/fleisch-eier-und-milch antwortet auch am 16.12.2026 mit 404. Ob die Haltungsvorgabe wörtlich auch für Zutateneier gilt, ist nicht belegt. Zu Fleisch und Milch in verarbeiteten Produkten keine Regel gefunden.",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/panetteria-plundergebaeck-mit-pouletwienerli-und-senf-000000000000288085"
+    ],
+    "confidence": "high",
+    "note": "Dauersortiment. Zutatenliste auf der Aldi-Produktseite, gelesen am 16.12.2026: «Poulet-Wienerli 30% (mechanisch getrenntes Pouletfleisch 65% [CH], Poulethaut 12% [CH], ... Pouletfett 8% [CH]», «Eier*» mit «*Freilandhaltung», «Vollmilch», «Magermilchpulver», «Rahm». Pouletfleisch mit Herkunft Schweiz pro Zutat, Eier nur mit Haltungsform ohne Land, Milchzutaten ohne Herkunft. Badge «Herkunft: Schweiz» und «Swiss Made» betreffen das Produkt. Lidl verkauft ein Gebäck mit fast gleicher Rezeptur ohne Herkunftsangabe (eigene Zeile); nichts übertragen.",
+    "products": [
+      {
+        "name": "Panetteria Plundergebäck mit Pouletwienerli und Senf 110 g (Aldi Suisse 288085)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/panetteria-plundergebaeck-mit-pouletwienerli-und-senf-000000000000288085",
+        "seen": "aldi-suisse.ch-Seite: CHF 1.99, Dauersortiment, Zutatenliste mit [CH] beim Pouletfleisch",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Panetteria Chäschüechli",
+    "subcategory": "quiche",
+    "examples": [
+      "PANETTERIA Chäschüechli (150 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Hartkäsemischung 33% (aus Rohmilch hergestellt)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollmilch, Vollrahm, Butter",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Schweizer Vollei",
+        "species": "eggs",
+        "standard": "CH ohne Label",
+        "origin": "«Schweizer Vollei*», «*aus Freilandhaltung»"
+      }
+    ],
+    "retailerRule": "Aldi Suisse: Eier-Einkaufspolitik gilt laut Aldi auch für «Eier als Zutat unserer Sortiments-, Saison- und Aktionsartikel»; «Alle Frischeier stammen bei ALDI SUISSE aus Bio-, Freiland- oder Bodenhaltung. Im Sinne des Tierschutzes lehnen wir Käfigeier ab.» Übernommen aus research/store-sandwich.json; dort nur als Suchmaschinen-Snippet gelesen, die Seite https://www.aldi-suisse.ch/de/entdecken/nachhaltigkeit/lieferkette-anbau/fleisch-eier-und-milch antwortet auch am 16.12.2026 mit 404. Ob die Haltungsvorgabe wörtlich auch für Zutateneier gilt, ist nicht belegt. Zu Fleisch und Milch in verarbeiteten Produkten keine Regel gefunden.",
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/panetteria-chaeschueechli-000000000000290142"
+    ],
+    "confidence": "high",
+    "note": "Dauersortiment (CHF 2.95). Zutatenliste auf der Aldi-Produktseite, gelesen am 16.12.2026: «Hartkäsemischung 33% (aus Rohmilch hergestellt), Vollmilch, Weizenmehl, Vollrahm, Schweizer Vollei*,» mit Fussnote «*aus Freilandhaltung», dazu Butter. Herkunft nur für die Eier angegeben, für den Käse als Hauptzutat und die übrigen Milchzutaten keine. Das Logo «Swiss Made» betrifft das Produkt, nicht die Zutaten.",
+    "products": [
+      {
+        "name": "Panetteria Chäschüechli 150 g (Aldi Suisse 290142)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/panetteria-chaeschueechli-000000000000290142",
+        "seen": "aldi-suisse.ch-Seite: CHF 2.95, Zutatenliste mit «Schweizer Vollei»",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "aldi",
+    "brandLabel": "Aldi Primana Chäs Chüechli und Mini-Chäschüechli",
+    "subcategory": "quiche",
+    "examples": [
+      "PRIMANA Chäs Chüechli, 8 Stück (656 g, CHF 5.49)",
+      "Mini Chäs Chüechli (260 g, CHF 5.49; bei Aldi unter «LA FINESSE» gelistet, Packungsbild zeigt Primana)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Käse (Zutatenliste nicht gesehen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.aldi-suisse.ch/de/produkt/primana-chaes-chueechli-000000000288617002",
+      "https://www.aldi-suisse.ch/de/produkt/la-finesse-mini-chaes-chueechli-000000000288617001",
+      "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/1200/c3fadf0d-1298-413a-9b59-91ce1250b16b/Chs%20Chechli",
+      "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/1200/51b79b51-6002-4ecc-91ac-305a382a75d6/Mini%20Chs%20Chechli"
+    ],
+    "confidence": "low",
+    "note": "Beide Aldi-Seiten (Dauersortiment, je CHF 5.49) nennen keine Zutaten. Beide Packungsbilder zeigen Primana-Packungen (8 bzw. 4 Portionen) mit «Swiss Made» (Produkt, nicht Zutatenherkunft). Zutatenliste nicht gesehen: Käse nur aus dem Namen; Eier und weitere Milchzutaten wahrscheinlich, aber nicht belegt. Beide Packungen ohne Herkunft, daher eine Linie. Ein Open-Food-Facts-Eintrag zu Aldi-Ramequins (4099200401683) stammt von 2020 und wurde nicht verwendet.",
+    "products": [
+      {
+        "name": "Primana Chäs Chüechli 8 Stück 656 g (Aldi Suisse 288617002)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/primana-chaes-chueechli-000000000288617002",
+        "seen": "aldi-suisse.ch-Seite: CHF 5.49, Dauersortiment, Primana-Packungsbild, keine Zutaten",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Mini Chäs Chüechli 260 g (Aldi Suisse 288617001, gelistet als La Finesse)",
+        "ean": null,
+        "url": "https://www.aldi-suisse.ch/de/produkt/la-finesse-mini-chaes-chueechli-000000000288617001",
+        "seen": "aldi-suisse.ch-Seite: CHF 5.49, Dauersortiment, Packungsbild Primana, keine Zutaten",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Culinea Finger Food (Mozzarella Sticks u. a.)",
+    "subcategory": "apero",
+    "examples": [
+      "Culinea Mozzarella Sticks mit Chili-Dip, tiefgekühlt (250 g, Lidl Artikel 110739, CHF 2.49)",
+      "Culinea Mozzarella «in Crispy Breadcrumb Coating» (gleicher Artikel 110739)",
+      "Culinea «Cream cheese Jalapeños» (gleicher Artikel 110739)",
+      "Culinea Paprinos «Spicy pickled chilli peppers with a fresh cheese filling, breaded» (gleicher Artikel 110739)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Mozzarella, Frischkäse (Zutatenliste nicht gesehen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15866/s/finger-food-0110739/"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 16.12.2026): «Finger Food», Culinea, CHF 2.49, 250 g, keine Zutaten. Vier Packungsbilder ohne «_KI_» im Dateinamen: Mozzarella Sticks mit V-Label und «Neu/Nouveau», Mozzarella «in Crispy Breadcrumb Coating» (Nutri-Score D), «Cream cheese Jalapeños» und Paprinos «with a fresh cheese filling, breaded». Zutatenliste nicht gesehen: Käse nur aus den Sachbezeichnungen; keine Herkunft; Ei in der Panade möglich, nicht belegt.",
+    "products": [
+      {
+        "name": "Culinea Mozzarella Sticks 250 g (Lidl 110739)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15866/s/finger-food-0110739/",
+        "seen": "Lidl-Seite CHF 2.49, Packungsbild 110739_MozzaSticks",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Culinea Mozzarella in Crispy Breadcrumb Coating (Lidl 110739)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15866/s/finger-food-0110739/",
+        "seen": "Packungsbild 110739_Mozzarella",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Culinea Cream cheese Jalapeños (Lidl 110739)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15866/s/finger-food-0110739/",
+        "seen": "Packungsbild 110739_Jalapenos",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Culinea Paprinos (Lidl 110739)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15866/s/finger-food-0110739/",
+        "seen": "Packungsbild 110739_Paprinos",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Culinea Spring Rolls with Chicken",
+    "subcategory": "apero",
+    "examples": [
+      "Culinea «4 Spring Rolls with Chicken», tiefgekühlt (400 g, Lidl Artikel 179946, CHF 3.95)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleisch (Zutatenliste nicht gesehen)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15372/s/fruehlingsrollen-0179946/"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 16.12.2026): Artikel 179946 «Frühlingsrollen», CHF 3.95, 400 g; der Text nennt Chef Select, die drei Packungsbilder zeigen Culinea: «4 Spring Rolls with Chicken» (Huhn-Symbol), «4 Spring Rolls with Vegetables» und vegane Mini-Frühlingsrollen. Nur die Pouletsorte ist erfasst. Zutatenliste nicht gesehen: Poulet nur aus dem Namen; keine Herkunft.",
+    "products": [
+      {
+        "name": "Culinea 4 Spring Rolls with Chicken 400 g (Lidl 179946)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15372/s/fruehlingsrollen-0179946/",
+        "seen": "Lidl-Seite CHF 3.95, Packungsbild 179946_Chicken, keine Zutaten",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Vitasia Dim Sum (Lachs, Garnelen)",
+    "subcategory": "apero",
+    "examples": [
+      "Vitasia Dim Sum «with Salmon and Avocado», gekühlt (200 g, Lidl Artikel 6014263, CHF 2.99)",
+      "Vitasia Dim Sum «with Shrimps and Chives», gekühlt (200 g, Lidl Artikel 6014263, CHF 2.99)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Lachs (Sorte Salmon and Avocado; Zutatenliste nicht gesehen)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "unbekannt: Art und Zuchtland nicht angegeben (Zutatenliste nicht gesehen); ASC-Logo «Farmed responsibly» auf der gerenderten Packungsansicht"
+      },
+      {
+        "ingredient": "Garnelen (Sorte Shrimps and Chives; Zutatenliste nicht gesehen)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "unbekannt: Art und Fanggebiet nicht angegeben (Zutatenliste nicht gesehen); MSC-Logo auf der gerenderten Packungsansicht"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18394/s/dim-sum-6014263/"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 16.12.2026): Artikel 6014263 «Dim Sum», CHF 2.99, 200 g, der Text nennt Chef Select; keine Zutaten. Die zwei Bilder sind gerenderte Packungsansichten (gleiche Schale, nur die Etikette wechselt), keine Fotos: Vitasia «Dim Sum with Salmon and Avocado» mit ASC-Logo «Farmed responsibly» und «with Shrimps and Chives» mit MSC-Logo. Zutatenliste nicht gesehen: Fisch nur aus den Sortennamen; Art, Fanggebiet oder Zuchtland und weitere tierische Zutaten nicht belegt.",
+    "products": [
+      {
+        "name": "Vitasia Dim Sum with Salmon and Avocado 200 g (Lidl 6014263)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18394/s/dim-sum-6014263/",
+        "seen": "Lidl-Seite CHF 2.99, gerenderte Packungsansicht 6014263_01",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Vitasia Dim Sum with Shrimps and Chives 200 g (Lidl 6014263)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18394/s/dim-sum-6014263/",
+        "seen": "Lidl-Seite CHF 2.99, gerenderte Packungsansicht 6014263_02",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Vitasia Frühlingsrollen mit Schwein",
+    "subcategory": "apero",
+    "examples": [
+      "Vitasia Frühlingsrollen «Mit Schwein / Avec porc» mit Sauce, gekühlt (280 g, Lidl Artikel 5718994)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch (Zutatenliste nicht gesehen)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18393/s/fruehlingsrollen-5718994/"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 16.12.2026): Artikel 5718994, 280 g (1.18 pro 100 g), keine Zutaten; Packungsbilder Vitasia «Frühlingsrollen / Rouleaux de printemps» «mit Schwein / avec porc» und eine Gemüsesorte. Nur die Schweinesorte ist erfasst. Zutatenliste nicht gesehen: Schweinefleisch nur aus dem Namen; keine Herkunft.",
+    "products": [
+      {
+        "name": "Vitasia Frühlingsrollen mit Schwein 280 g (Lidl 5718994)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18393/s/fruehlingsrollen-5718994/",
+        "seen": "Lidl-Seite, Packungsbild 5718994_Schwein, keine Zutaten",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Vitasia Gyoza Kimchi & Pork",
+    "subcategory": "apero",
+    "examples": [
+      "Vitasia Gyoza «with Kimchi & Pork Filling», tiefgekühlt (400 g, Lidl Artikel 145799)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch (Zutatenliste nicht gesehen)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21793/s/gyoza-0145799/"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 16.12.2026): Artikel 145799 «Gyoza», 400 g (1.00 pro 100 g), keine Zutaten; Packungsbilder Vitasia «with Kimchi & Pork Filling, pre-cooked & frozen» und «with Spicy Vegetables & Tofu». Nur die Schweinesorte ist erfasst. Zutatenliste nicht gesehen: Schweinefleisch nur aus dem Namen; keine Herkunft. Nicht identisch mit den gekühlten Chef-Select-Gyoza (Artikel 5530965) in store-ready-meals.json.",
+    "products": [
+      {
+        "name": "Vitasia Gyoza with Kimchi & Pork Filling 400 g (Lidl 145799)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21793/s/gyoza-0145799/",
+        "seen": "Lidl-Seite, Packungsbild Gyoza2, keine Zutaten",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Backshop Börekstange Spinat und Käse",
+    "subcategory": "pastry",
+    "examples": [
+      "Börekstange Spinat und Käse (90 g, Backshop, PLU 20995, Artikel 6205048)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Feta Käse 4,5% der Füllung",
+        "species": "milk",
+        "standard": "andere Milch",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Molkenkäse Mizithra 17% der Füllung",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Tierart nicht genannt)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/19231/s/boerekstange-spinat-und-kaese-6205048/"
+    ],
+    "confidence": "high",
+    "note": "Zutatenliste auf der Lidl-Sortimentsseite: «35% Füllung (48% Spinat, 17% Molkenkäse Mizithra, ... 4,5% Feta Käse ...)». Feta als Schaf- oder Ziegenmilchkäse als «andere Milch» erfasst; für Mizithra nennt die Liste keine Tierart. Keine Herkunft. «Hergestellt in Griechenland» betrifft das Produkt.",
+    "products": [
+      {
+        "name": "Lidl Backshop Börekstange Spinat und Käse 90 g (PLU 20995, Artikel 6205048)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19231/s/boerekstange-spinat-und-kaese-6205048/",
+        "seen": "Lidl-Seite CHF 0.89, Zutatenliste, «Hergestellt in Griechenland»",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Backshop Cheese Twist",
+    "subcategory": "pastry",
+    "examples": [
+      "Cheese Twist (95 g, Backshop, PLU 20924, Artikel 207369)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Butter, Cheddar 16%, Béchamel Sauce 14% (Süssmolkenpulver, Halbrahmpulver, Magermilchpulver, Milcheiweiss)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («*von Eiern aus Bodenhaltung»)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18385/s/cheese-twist-0207369/"
+    ],
+    "confidence": "high",
+    "note": "Zutatenliste auf der Lidl-Sortimentsseite: «Butter», «16% Cheddar (Milch, ...)», «14% Béchamel Sauce (... Süssmolkenpulver ... Halbrahmpulver, Magermilchpulver, Milcheiweiss ...)», «Vollei*» mit «*von Eiern aus Bodenhaltung». Keine Herkunft. «Hergestellt in Frankreich» betrifft das Produkt.",
+    "products": [
+      {
+        "name": "Lidl Backshop Cheese Twist 95 g (PLU 20924, Artikel 207369)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18385/s/cheese-twist-0207369/",
+        "seen": "Lidl-Seite CHF 1.59, Zutatenliste, «Hergestellt in Frankreich»",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Backshop Käse-Laugenstange",
+    "subcategory": "pastry",
+    "examples": [
+      "Käse-Laugenstange (100 g, Backshop, PLU 20927, Artikel 72938)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "geriebener Käse 11% (pasteurisierte Milch)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/11550/s/kaese-laugenstange-0072938/"
+    ],
+    "confidence": "high",
+    "note": "Zutatenliste auf der Lidl-Sortimentsseite: «11% geriebener Käse (pasteurisierte Milch, ...)», ohne Herkunft. «Hergestellt in Deutschland» betrifft das Produkt.",
+    "products": [
+      {
+        "name": "Lidl Backshop Käse-Laugenstange 100 g (PLU 20927, Artikel 72938)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11550/s/kaese-laugenstange-0072938/",
+        "seen": "Lidl-Seite mit Zutatenliste, «Hergestellt in Deutschland»",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Backshop Poulet Wienerli im Teig mit Senf",
+    "subcategory": "pastry",
+    "examples": [
+      "Poulet Wienerli im Teig mit Senf (110 g, Backshop, PLU 20099, Artikel 1017843)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pouletfleischerzeugnis 36% (mechanisch separiertes Pouletfleisch, Poulethaut, Pouletfett)",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («*aus Freilandhaltung»)"
+      },
+      {
+        "ingredient": "Vollmilch, Rahm, Magermilchpulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/21424/s/poulet-wienerli-im-teig-mit-senf-1017843/"
+    ],
+    "confidence": "high",
+    "note": "Zutatenliste auf der Lidl-Sortimentsseite, gelesen am 16.12.2026: «36% Pouletfleischerzeugnis [65% mechanisch separiertes Pouletfleisch, 12% Poulethaut, Wasser, 8% Pouletfett, ...]», «Vollmilch», «Rahm», «Eier*», «Magermilchpulver», «*aus Freilandhaltung». Keine Herkunft für das Pouletfleisch. «Hergestellt in der Schweiz» betrifft das Produkt, nicht das Fleisch.",
+    "products": [
+      {
+        "name": "Lidl Backshop Poulet Wienerli im Teig mit Senf 110 g (PLU 20099, Artikel 1017843)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21424/s/poulet-wienerli-im-teig-mit-senf-1017843/",
+        "seen": "Lidl-Seite (18.09 pro kg), Zutatenliste ohne Herkunft, «Hergestellt in der Schweiz»",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Backshop Schinken-Käse-Croissant",
+    "subcategory": "pastry",
+    "examples": [
+      "Schinken-Käse-Croissant (95 g, Backshop, PLU 20903, Artikel 227544)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Fleischerzeugnis 10% (Schweinefleisch)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Gouda Käse 8,8%, Milcheiweisspulver",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/18793/s/schinken-kaese-croissant-0227544/"
+    ],
+    "confidence": "high",
+    "note": "Zutatenliste auf der Lidl-Sortimentsseite, gelesen am 16.12.2026: «10% Fleischerzeugnis [Schweinefleisch, ...]», «8,8% Gouda Käse», «Milcheiweisspulver». Keine Herkunft für Fleisch oder Käse. «Hergestellt in Deutschland» betrifft das Produkt.",
+    "products": [
+      {
+        "name": "Lidl Backshop Schinken-Käse-Croissant 95 g (PLU 20903, Artikel 227544)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18793/s/schinken-kaese-croissant-0227544/",
+        "seen": "Lidl-Seite CHF 1.49, Zutatenliste, «Hergestellt in Deutschland»",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Culinea Burek mit Frischkäsefüllung",
+    "subcategory": "pastry",
+    "examples": [
+      "Culinea Burek, «Blätterteig mit Frischkäsefüllung», tiefgekühlt (750 g, Lidl Artikel 7306429, CHF 5.99)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Frischkäse (Zutatenliste nicht gesehen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/15810/s/burek-7306429/"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 16.12.2026): Artikel 7306429 «Burek», Culinea, CHF 5.99, 750 g, keine Zutaten; Packungsbild Culinea «Burek, Blätterteig mit Frischkäsefüllung», V-Label, Nutri-Score B. Open Food Facts 4056489606741 («burek», Lidl, Schweiz) hat nur zwei Fotos vom 13.5.2023 (Ausschnitt der Front mit Los «L17 03 2023», Nährwerte) ohne Zutaten; die Sorte ist auf dem Ausschnitt nicht lesbar, daher nicht als Beleg geführt. Zutatenliste nicht gesehen: Frischkäse nur aus der Sachbezeichnung; Ei im Teig möglich, nicht belegt.",
+    "products": [
+      {
+        "name": "Culinea Burek mit Frischkäsefüllung 750 g (Lidl 7306429)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15810/s/burek-7306429/",
+        "seen": "Lidl-Seite CHF 5.99, Packungsbild, keine Zutaten",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "Lidl Burek (Open Food Facts, Sorte nicht lesbar)",
+        "ean": "4056489606741",
+        "url": "https://world.openfoodfacts.org/product/4056489606741",
+        "seen": "OFF-Fotos 13.5.2023: Frontausschnitt und Nährwerte, keine Zutaten; Zuordnung zur Frischkäsesorte offen",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "lidl",
+    "brandLabel": "Lidl Schinkengipfeli tiefgekühlt",
+    "subcategory": "pastry",
+    "examples": [
+      "Schinkengipfeli, 12 × 42 g, tiefgekühlt (Lidl Artikel 5111922, CHF 5.89)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken (Zutatenliste nicht gesehen)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://sortiment.lidl.ch/de/catalog/product/view/id/16211/s/schinkengipfeli-5111922/"
+    ],
+    "confidence": "low",
+    "note": "sortiment.lidl.ch (abgerufen 16.12.2026): Artikel 5111922 «Schinkengipfeli», CHF 5.89, 12 × 42 g, ohne Beschreibung und ohne Zutaten; das Bild zeigt nur die Gipfeli, keine Packung. Zutatenliste nicht gesehen: Schinken nur aus dem Namen; Marke, Teig (Butter, Ei) und Füllung nicht belegt.",
+    "products": [
+      {
+        "name": "Lidl Schinkengipfeli tiefgekühlt 12 × 42 g (Lidl 5111922)",
+        "ean": null,
+        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16211/s/schinkengipfeli-5111922/",
+        "seen": "Lidl-Seite CHF 5.89, nur Produktbild, keine Zutaten",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Bigler Canapés Lachs und Thon",
+    "subcategory": "apero",
+    "examples": [
+      "Bigler Canapés Lachs und Thon (165 g, Denner Artikel 1008695)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Lachs, Thunfisch (Zutatenliste nicht gesehen)",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "«Norwegen/Thailand» (Denner-Produktseite, ohne Zuordnung zur Fischart; Art, Wildfang oder Zucht und Zertifikat nicht angegeben)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/bigler-canapes-lachs-und-thon~p1008695",
+      "https://denner.imgix.net/assets/df73a38f-9de9-45b2-aedf-6e70c908d698/web/903961_20_12_03.png"
+    ],
+    "confidence": "low",
+    "note": "denner.ch (abgerufen 16.12.2026): «Bigler Canapés Lachs und Thon», «Norwegen/Thailand, 165 g», Aktion 17.12. bis 23.12.2026 zu 5.95 (3.61/100 g), Artikelnummer 1008695, keine Zutaten. Das Produktbild zeigt eine Schale mit Lachs- und Thon-Canapés. Welche Fischart aus welchem Land stammt, steht nicht da. Zutatenliste nicht gesehen: Fisch nur aus dem Namen; weitere tierische Zutaten (z. B. Frischkäse, Mayonnaise, Ei) nicht belegt. Ein älterer Open-Food-Facts-Eintrag «Mini canapé Saumon Thon» der Marke Denner (7610339094651, Fotos vom 11.11.2021) wurde nicht verwendet.",
+    "products": [
+      {
+        "name": "Bigler Canapés Lachs und Thon 165 g (Denner 1008695)",
+        "ean": null,
+        "url": "https://www.denner.ch/de/aktionen/bigler-canapes-lachs-und-thon~p1008695",
+        "seen": "denner.ch-Seite: Aktion 17.12. bis 23.12.2026, 5.95, «Norwegen/Thailand», keine Zutaten",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner take & taste Chili Cheese Nuggets",
+    "subcategory": "apero",
+    "examples": [
+      "take & taste Chili Cheese Nuggets (250 g, Denner Artikel 1002245)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schmelzkäse mit grünem Chili (Zutatenliste nicht gesehen)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/take-taste-chili-cheese-nuggets~p1002245",
+      "https://denner.imgix.net/assets/22d34a35-9848-48ea-b16b-9fc4346464ed/web/802052_1_c_K.png",
+      "https://world.openfoodfacts.org/product/4260191280957",
+      "https://images.openfoodfacts.org/images/products/426/019/128/0957/3.jpg"
+    ],
+    "confidence": "low",
+    "note": "denner.ch (abgerufen 16.12.2026): «Take & Taste Chili Cheese Nuggets», Tiefkühlprodukte, 250 g, SPECIAL 3.50 (1.40/100 g), Artikelnummer 1002245, keine Zutaten. Packungsbild der Seite: «processed cheese with green chili in crispy batter», «nuggets au fromage et au chili», «POWERED BY RODAG FOOD GMBH». Open Food Facts 4260191280957 (Laden Denner): Frontfoto vom 6.1.2026 mit Denner-Preisetikette «Special» 3.50 («POWERED BY PFG Future Food GmbH») und Nährwertfoto, keine Zutaten. Gefüllt mit Käse, nicht Fleisch, also im Umfang. Zutatenliste nicht gesehen: Käse nur aus der Sachbezeichnung; keine Herkunft.",
+    "products": [
+      {
+        "name": "take & taste Chili Cheese Nuggets 250 g (Denner 1002245)",
+        "ean": "4260191280957",
+        "url": "https://www.denner.ch/de/aktionen/take-taste-chili-cheese-nuggets~p1002245",
+        "seen": "denner.ch-Seite SPECIAL 3.50; OFF-Frontfoto 6.1.2026 mit Denner-Preisetikette; keine Zutaten",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Mlinar Burek mit Rindfleischfüllung",
+    "subcategory": "pastry",
+    "examples": [
+      "Mlinar Burek mit Rindfleischfüllung, 6 Stück (600 g; Denner-Etikette 2022 «Burek mit Fleischfüllung», 5.95)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch (Zutatenliste nicht gesehen)",
+        "species": "beef",
+        "standard": "unbekannt",
+        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/3859892310530",
+      "https://images.openfoodfacts.org/images/products/385/989/231/0530/3.jpg"
+    ],
+    "confidence": "low",
+    "note": "Nur Open Food Facts 3859892310530 (Laden Denner): Frontfoto vom 30.11.2022 mit Denner-Preisetikette «Burek mit Fleischfüllung», «600g (100g = 0.99)», 5.95; auf der Packung «BUREK MIT RINDFLEISCHFÜLLUNG» und Halal-Zeichen. Das zweite Foto zeigt nur Nährwerte. Zutatenliste nicht gesehen: Rindfleisch nur aus dem Namen; keine Herkunft. Auf denner.ch nicht gefunden (Suche «burek» am 16.12.2026 ohne Treffer; die Suche umfasst laut Seite nur Aktionen und ausgewählte Artikel). Ob Denner das Produkt noch führt, ist nicht belegt; jüngster Beleg ist die Etikette von 2022.",
+    "products": [
+      {
+        "name": "Mlinar Burek mit Rindfleischfüllung 600 g",
+        "ean": "3859892310530",
+        "url": "https://world.openfoodfacts.org/product/3859892310530",
+        "seen": "OFF-Frontfoto 30.11.2022 mit Denner-Preisetikette 5.95; denner.ch-Suche 16.12.2026 ohne Treffer",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Suter Waadtländer Pastetli",
+    "subcategory": "pastry",
+    "examples": [
+      "Suter Waadtländer Pastetli (Pâté vaudois), 4 × 110 g (Denner Artikel 1139505, nur französische Schweiz)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schweinefleisch und Speck (Füllung 27%)",
+        "species": "pork",
+        "standard": "Suisse Garantie",
+        "origin": "Zeichen «SUISSE GARANTIE» (ProCert) auf der Packung im Denner-Produktbild; keine Herkunft pro Zutat"
+      },
+      {
+        "ingredient": "Schweineschmalz (Teig), Schweinegelatine (Sulze)",
+        "species": "pork",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben; das Suisse-Garantie-Zeichen deckt sie nicht sicher, siehe Notiz"
+      },
+      {
+        "ingredient": "Eier",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («d'élevage au sol»); das Suisse-Garantie-Zeichen deckt sie nicht sicher, siehe Notiz"
+      },
+      {
+        "ingredient": "Butter",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben; das Suisse-Garantie-Zeichen deckt sie nicht sicher, siehe Notiz"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.denner.ch/de/aktionen/suter-waadtlaender-pastetli~p1139505",
+      "https://denner.imgix.net/assets/8398ee3a-ec4f-4bab-b81c-929cfa55af60/web/1139505_700535_26_10_07.png",
+      "https://cdn.api.groupe-pomona.fr/public/products/0255109/branch/ch/medias/pate-vaudois-environ-110g-suter-viandes_0255109_ch_technical.pdf",
+      "https://www.suissegarantie.ch/admin/data/files/asset/file_de/221/dr-2024-in-kraft-01.06.2024_d.pdf?lm=1748931640"
+    ],
+    "confidence": "low",
+    "note": "denner.ch (abgerufen 16.12.2026): Aktion 17.12. bis 23.12.2026, 9.95 statt 15.80, «4 x 110 g», «Nur in der französischen Schweiz erhältlich», im Text ohne Zutaten und ohne Herkunft. Das Packungsbild der Seite (Datei 1139505_700535_26_10_07.png) zeigt «SUTER VIANDES 1844 VILLENEUVE», «PÂTÉ VAUDOIS 4 x 110g» und das Zeichen «SUISSE GARANTIE» mit «ProCert». Nach dem Suisse-Garantie-Dachreglement (2024, Ziff. 3.1.2) muss bei zusammengesetzten Produkten «die Hauptzutat landwirtschaftlichen Ursprungs zu 100%» und müssen «Gesamthaft ... mindestens 90% der Zutaten landwirtschaftlichen Ursprungs» die Anforderungen erfüllen. Welche Zutat die Hauptzutat ist, steht nicht da. Das Fleisch der Füllung (27% des Produkts) ist weit mehr als 10% der landwirtschaftlichen Zutaten, also muss mindestens der grössere Teil davon die Anforderungen erfüllen, daher Suisse Garantie; ein Rest unter der 10-%-Ausnahme ist nicht ausgeschlossen. Bei Schweineschmalz, Gelatine, Eiern und Butter ist offen, ob sie unter die Ausnahme fallen, daher «unbekannt». Zutaten nur aus dem Datenblatt des Grosshändlers Pomona Suisse für «Pâté vaudois environ 110G Suter Viandes» (Stand 17.11.2023), nicht von der Denner-Packung: «Pâte brisée 64% (farine de blé, saindoux, beurre, eau, vin blanc, œufs [d'élevage au sol] ...), farce 27% (viande de porc, lard, ...), gelée 9% (... gélatine de porc ...)», «Pays de transformation : Suisse» (Verarbeitungsland, keine Fleischherkunft). Vertrauen low, weil die Zutatenliste der Denner-Packung nicht gesehen ist.",
+    "products": [
+      {
+        "name": "Suter Waadtländer Pastetli 4 × 110 g (Denner 1139505)",
+        "ean": null,
+        "url": "https://www.denner.ch/de/aktionen/suter-waadtlaender-pastetli~p1139505",
+        "seen": "denner.ch-Seite: Aktion 17.12. bis 23.12.2026, 9.95 statt 15.80, nur Westschweiz; Packungsbild mit Suisse-Garantie-Zeichen",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "store": "denner",
+    "brandLabel": "Denner Chäs-Chüechli (Ramequins)",
+    "subcategory": "quiche",
+    "examples": [
+      "Denner Chäs-Chüechli / Ramequins, 8 Stück (1 Stück ca. 70 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Käse 15%",
+        "species": "milk",
+        "standard": "CH ohne Label",
+        "origin": "«mit Schweizer Käse / au fromage suisse / con formaggio svizzero» (Packungsfront)"
+      },
+      {
+        "ingredient": "Vollei, Eiweisspulver",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben («aus Bodenhaltung»)"
+      },
+      {
+        "ingredient": "Magermilch, Magermilchpulver, Milchprotein",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7610029137903",
+      "https://images.openfoodfacts.org/images/products/761/002/913/7903/6.jpg",
+      "https://images.openfoodfacts.org/images/products/761/002/913/7903/8.jpg"
+    ],
+    "confidence": "medium",
+    "note": "Nur Open Food Facts 7610029137903 (Marke und Laden Denner): Frontfoto vom 10.5.2022 «CHÄS-CHÜECHLI RAMEQUINS TORTINE AL FORMAGGIO» mit rundem Zeichen «mit Schweizer Käse / au fromage suisse / con formaggio svizzero», Zutatenfoto vom 29.4.2023: «Wasser, Weizenmehl, Käse 15%, Magermilch, Pflanzenmargarine (...), Vollei (aus Bodenhaltung), ... Eiweisspulver (aus Bodenhaltung), ... Magermilchpulver, Milchprotein». Die Zutatenliste selbst nennt für den Käse keine Herkunft, die Front schon. denner.ch zeigt das Produkt nicht (Suche «ramequins» und «chäs-chüechli» am 16.12.2026 ohne Treffer; die Suche umfasst laut Seite nur Aktionen und ausgewählte Artikel); ob es noch geführt wird, ist nicht belegt.",
+    "products": [
+      {
+        "name": "Denner Chäs-Chüechli / Ramequins 8 Stück",
+        "ean": "7610029137903",
+        "url": "https://world.openfoodfacts.org/product/7610029137903",
+        "seen": "OFF-Fotos: Front und Nährwerte 10.5.2022, Zutaten 29.4.2023; denner.ch-Suche 16.12.2026 ohne Treffer",
+        "checked": "2026-12-16"
+      }
+    ]
+  }
+]
