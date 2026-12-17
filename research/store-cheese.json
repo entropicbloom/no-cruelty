@@ -1498,7 +1498,8 @@
   ],
   "replaces": [],
   "confidence": "high",
-  "note": "Schichtkäse aus Saint André, Gruyère AOP, Ziegenkäse, Morbier AOP, Fourme d'Ambert AOP und Reblochon. In der Schweiz hergestellt, die meisten Sorten sind französisch. Nicht für alle ist die Herkunft der Milch belegt."
+  "note": "Schichtkäse aus Saint André, Gruyère AOP, Ziegenkäse, Morbier AOP, Fourme d'Ambert AOP und Reblochon. In der Schweiz hergestellt, die meisten Sorten sind französisch. Nicht für alle ist die Herkunft der Milch belegt.",
+  "importPossible": true
  },
  {
   "store": "migros",
@@ -5931,7 +5932,8 @@
   ],
   "replaces": [],
   "confidence": "high",
-  "note": "Mischung aus Mozzarella und Cheddar, «hergestellt in der Schweiz». Auf der Packung ist kein Schweizerkreuz, und die Herkunft der Milch ist nicht angegeben."
+  "note": "Mischung aus Mozzarella und Cheddar, «hergestellt in der Schweiz». Auf der Packung ist kein Schweizerkreuz, und die Herkunft der Milch ist nicht angegeben.",
+  "importPossible": true
  },
  {
   "store": "migros",
@@ -7722,7 +7724,8 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Packungsfotos 2026: «fromage 54%, eau, protéines lactiques, lait écrémé en poudre» ohne Herkunft, «Hergestellt in der Schweiz»."
+  "note": "Packungsfotos 2026: «fromage 54%, eau, protéines lactiques, lait écrémé en poudre» ohne Herkunft, «Hergestellt in der Schweiz».",
+  "importPossible": true
  },
  {
   "store": "coop",
@@ -10179,9 +10182,11 @@
     "checked": "2026-12-17"
    }
   ],
-  "replaces": [],
+  "replaces": [
+   "co8d95ad4b"
+  ],
   "confidence": "medium",
-  "note": "Packungsfotos 2022 (Bündner extra) und 2024 (Gomser) mit Bio-Suisse-Knospe. Der bestehende Sammeleintrag deckt weitere Bio-Bergkäse ab. Bei Coop gelistet (Suchsnippet coop.ch)."
+  "note": "Packungsfotos 2022 (Bündner extra) und 2024 (Gomser) mit Bio-Suisse-Knospe. Bei Coop gelistet (Suchsnippet coop.ch)."
  },
  {
   "store": "coop",

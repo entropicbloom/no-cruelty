@@ -2285,7 +2285,6 @@
     "subcategory": "ready_meal",
     "examples": [
       "Coop High Protein Chili con Carne 400 g",
-      "Coop Pesto Pasta & Chicken 210 g",
       "Coop Cornettes à la viande hachée (Open Food Facts, 2016)"
     ],
     "ingredients": [
@@ -2294,18 +2293,6 @@
         "species": "beef",
         "standard": "CH ohne Label",
         "origin": "Schweiz"
-      },
-      {
-        "ingredient": "Pouletfleisch (Pesto Pasta)",
-        "species": "chicken",
-        "standard": "CH ohne Label",
-        "origin": "Schweiz"
-      },
-      {
-        "ingredient": "Extrahartkäse (Pesto Pasta)",
-        "species": "milk",
-        "standard": "unbekannt",
-        "origin": "nicht angegeben"
       }
     ],
     "retailerRule": null,
@@ -2315,7 +2302,7 @@
       "https://world.openfoodfacts.org/product/7613331883810"
     ],
     "confidence": "low",
-    "note": "Open Food Facts 2026: Chili «Rindfleisch 23% (Schweiz) … Rindfleischerzeugnis (Rindfleisch 7% [Schweiz]»; Pesto Pasta «Pouletfleisch 96% (Schweiz)» im Pouletanteil von 7 %. Cornettes 2016: «Rindfleisch 28% (Schweiz)», «Eier aus Freilandhaltung (Europa)». Nur Open Food Facts, nicht auf coop.ch gegengeprüft."
+    "note": "Open Food Facts 2026: Chili «Rindfleisch 23% (Schweiz) … Rindfleischerzeugnis (Rindfleisch 7% [Schweiz]». Cornettes 2016: «Rindfleisch 28% (Schweiz)», «Eier aus Freilandhaltung (Europa)». Nur Open Food Facts, nicht auf coop.ch gegengeprüft."
   },
   {
     "store": "coop",

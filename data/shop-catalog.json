@@ -5957,7 +5957,7 @@
    "category": "charcuterie",
    "fishType": null,
    "label": "Charcuterie Import",
-   "examples": null,
+   "examples": "Gourmet Finest Cuisine, Il Tagliere del Re, Arlberger",
    "packName": "Import-Spezialitäten (Gourmet Finest Cuisine IT, Tesoros del Sur ES, Bon Appetit FR, Regione che vai Prosciutto di Parma, Il Tagliere del Re, Arlberger, Genuss 100% aus Österreich)",
    "origin": "Italien, Spanien, Frankreich, Österreich",
    "kind": "derived",
@@ -7249,62 +7249,6 @@
     "https://www.lidl.ch/p/de-CH/feyel-entenbrust-geraeuchert-aktion-nur-in-der-deutsch-und-westschweiz-gueltig/p10062650",
     "https://www.fedlex.admin.ch/eli/cc/2008/416/de",
     "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
-   ],
-   "confidence": "medium",
-   "sorts": [],
-   "search": null
-  },
-  {
-   "id": "li5d969173",
-   "store": "lidl",
-   "category": "charcuterie",
-   "fishType": null,
-   "label": "Dulano",
-   "examples": null,
-   "packName": "Dulano / Dulano Selection (Lidl charcuterie brand: Salami, Cabanossi, Krustenschinken, Leberpastete)",
-   "origin": "EU",
-   "kind": "derived",
-   "grade": "UNBEFRIEDIGEND",
-   "points": 46,
-   "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Schwein",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Abgeleitet aus der Fleischbewertung der Tierart. Bei mehreren Tierarten gilt der schlechteste Wert.",
-   "evidence": [
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/14102/",
-    "https://www.lidl.ch/p/de-CH/dulano-selection-salami-spianata-rossa/p10061036",
-    "https://www.lidl.ch/p/de-CH/dulano-selection-schweineleberpastete/p10061807"
-   ],
-   "confidence": "low",
-   "sorts": [],
-   "search": null
-  },
-  {
-   "id": "lia4b837b8",
-   "store": "lidl",
-   "category": "charcuterie",
-   "fishType": null,
-   "label": "Schweizer Markenwurst",
-   "examples": "Malbuner, Grischuna",
-   "packName": "Third-party Swiss brands (Malbuner, Grischuna Minipic, Bündner Salami)",
-   "origin": "Schweiz, Liechtenstein",
-   "kind": "derived",
-   "grade": "AUSREICHEND",
-   "points": 36,
-   "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Rind",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Abgeleitet aus der Fleischbewertung der Tierart. Bei mehreren Tierarten gilt der schlechteste Wert. Liechtensteiner Herkunft als Schweizer Standard behandelt.",
-   "evidence": [
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/14128/",
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/15935/",
-    "https://www.lidl.ch/p/de-CH/buendner-salami-chili/p10062639"
    ],
    "confidence": "medium",
    "sorts": [],
@@ -8795,40 +8739,12 @@
    "search": null
   },
   {
-   "id": "de58d6fb0e",
-   "store": "denner",
-   "category": "charcuterie",
-   "fishType": null,
-   "label": "Hero Fleischkäse",
-   "examples": null,
-   "packName": "Hero Delikatess-Fleischkäse (Suisse Garantie)",
-   "origin": "Schweiz",
-   "kind": "derived",
-   "grade": "AUSREICHEND",
-   "points": 36,
-   "aliScore": null,
-   "ratedAs": "Suisse Garantie, Rind",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-suisse-garantie/",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Abgeleitet aus der Fleischbewertung der Tierart. Bei mehreren Tierarten gilt der schlechteste Wert. Tierart nicht angegeben, meist Schwein und Rind.",
-   "evidence": [
-    "https://www.denner.ch/de/aktionen/hero-delikatess-fleischkaese~p1023250"
-   ],
-   "confidence": "medium",
-   "sorts": [
-    "fleischkaese"
-   ],
-   "search": null
-  },
-  {
    "id": "de014f6b0c",
    "store": "denner",
    "category": "charcuterie",
    "fishType": null,
-   "label": "Schweizer Wurstwaren ohne Label",
-   "examples": "Rapelli, Grischuna, Rolli",
+   "label": "Boucherie Rolli Wurstwaren",
+   "examples": "Rahmblutwurst",
    "packName": "Schweizer Wurstwaren ohne Label (Fürstenländer, Boucherie Rolli, Grischuna Raclette-Platte, Rapelli, Spécialités de Gruyères)",
    "origin": "Schweiz",
    "kind": "derived",
@@ -9533,7 +9449,9 @@
     "https://migipedia.migros.ch/en/le-marechal-ip-suisse"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "halbhartkaese"
+   ],
    "search": null
   },
   {
@@ -9561,34 +9479,6 @@
    "confidence": "low",
    "sorts": [
     "butter"
-   ],
-   "search": null
-  },
-  {
-   "id": "co8d95ad4b",
-   "store": "coop",
-   "category": "cheese",
-   "fishType": null,
-   "label": "Pro Montagna Bio Bergkäse",
-   "examples": "Knospe",
-   "packName": "Pro Montagna Bio Bergkäse (Knospe)",
-   "origin": "Schweiz",
-   "kind": "derived",
-   "grade": "GUT",
-   "points": 19,
-   "aliScore": null,
-   "ratedAs": "Knospe (Bio-Suisse), Milch",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Trägt die Knospe. Übernommen von der Milch.",
-   "evidence": [
-    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/hartkaese-halbhartkaese/bergkaese/pro-montagna-bio-buendner-bergkaese-extra-reif-ca/p/3615782"
-   ],
-   "confidence": "medium",
-   "sorts": [
-    "bergkaese"
    ],
    "search": null
   },
@@ -12792,7 +12682,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf-, Ziegen- oder Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/en/migros-bio-joghurt-schafmilch-himbeere",
     "https://world.openfoodfacts.org/product/7617027140744",
@@ -13789,14 +13679,14 @@
    "origin": "Herkunft unklar",
    "kind": "estimate",
    "grade": null,
-   "points": 39,
+   "points": 47,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Milch",
+   "ratedAs": "EU Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft der Milch nicht angegeben. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
+   "note": "Herkunft der Milch nicht angegeben. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/fuchs-plain-yogurt/p/5866079",
     "https://world.openfoodfacts.org/product/76412363"
@@ -14640,7 +14530,7 @@
    "category": "yogurt_quark",
    "fishType": null,
    "label": "Dr. Oetker Dessert und Italiamo Panna Cotta",
-   "examples": "Dr. Oetker Dessert, Italiamo Panna Cotta, Italiamo Ricotta & Lemon Dessert",
+   "examples": "Dr. Oetker Dessert, Italiamo Ricotta & Lemon Dessert",
    "packName": "Dr. Oetker Dessert und Italiamo Panna Cotta",
    "origin": "Herkunft unklar",
    "kind": "estimate",
@@ -14661,8 +14551,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pudding",
-    "panna-cotta"
+    "pudding"
    ],
    "search": null
   },
@@ -15407,7 +15296,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/huhnereier-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Eier. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig die EU-Vorgabe für Bodenhaltung. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Eier. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig die EU-Vorgabe für Bodenhaltung. Angenommen ist vorsichtig das EU-Gesetz. Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://produkte.migros.ch/sandwich-eier-tartar",
     "https://produits.migros.ch/sandwich-crudites-oeufs",
@@ -16251,7 +16140,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Eier (Schweiz, ohne Label), Poulet (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Poulet). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Eier (Schweiz, ohne Label), Poulet (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Poulet). Herkunft oder Haltung nicht angegeben für: Eier (teilweise); nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029179149",
     "https://images.openfoodfacts.org/images/products/761/002/917/9149/3.jpg"
@@ -17682,7 +17571,7 @@
    "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Rindfleisch. Bio-Produkte erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Rindfleisch. Bio-Zutaten erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/la-trattoria-lasagne-bolognese-166062400000",
     "https://migipedia.migros.ch/de/la-trattoria-lasagne-bolognese-166062700000",
@@ -17797,7 +17686,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Poulet, Rindfleisch, Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Poulet, Rindfleisch, Schweinefleisch (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/migros-chicken-mah-mee",
     "https://migipedia.migros.ch/de/migros-chicken-red-thai-curry",
@@ -18198,7 +18087,7 @@
    "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Bio-Produkte erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht genau angegeben für: Milchprodukte. Bio-Produkte erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/bio-tortelloni-kaese",
     "https://migipedia.migros.ch/de/bio-tortelloni-ricotta-und-spinat-130163200000"
@@ -18741,7 +18630,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Milchprodukte (teilweise); nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/migros-daily-pizza-prosciutto-131460900200"
    ],
@@ -19009,7 +18898,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in Belgien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Rindfleisch (EU, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht genau angegeben für: Schweinefleisch. Hergestellt in Belgien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Rindfleisch (EU, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/lasagne/lasagne-bolognese/p/6726647",
     "https://world.openfoodfacts.org/product/7627534202118"
@@ -19069,7 +18958,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in Belgien. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht genau angegeben für: Schweinefleisch. Hergestellt in Belgien. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/lasagne/prix-garantie-lasagne-bolognese-schweinefleisch/p/7299188",
     "https://world.openfoodfacts.org/product/7627537008113"
@@ -19331,19 +19220,19 @@
    "category": "ready_meal",
    "fishType": null,
    "label": "Coop Fertiggerichte ohne Submarke",
-   "examples": "Coop High Protein Chili con Carne 400 g, Coop Pesto Pasta & Chicken 210 g, Coop Cornettes à la viande hachée",
+   "examples": "Coop High Protein Chili con Carne 400 g, Coop Cornettes à la viande hachée",
    "packName": "Coop Fertiggerichte ohne Submarke (Schweizer Fleisch)",
    "origin": "Schweiz",
    "kind": "derived",
-   "grade": "UNBEFRIEDIGEND",
-   "points": 42,
+   "grade": "AUSREICHEND",
+   "points": 36,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Poulet",
+   "ratedAs": "CH-Gesetzgebung, Rind",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label), Rindfleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Poulet). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627538488266",
     "https://world.openfoodfacts.org/product/7627538438292",
@@ -19611,7 +19500,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Rindfleisch. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht genau angegeben für: Rindfleisch. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/en/food/ready-made-meals/conserved-ready-made-meals/ravioli-pasta-dishes/ravioli-alla-bolognese/p/3020316",
     "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/ravioli-pasta-dishes/bolognese-ravioli-3x430g/p/3422295",
@@ -19904,7 +19793,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht genau angegeben für: Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://www.coop.ch/en/food/ready-made-meals/fresh-ready-made-meals/fresh-pizza/betty-bossi-prosciutto-pizza/p/4109058"
    ],
@@ -20526,7 +20415,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/findus-plaetzli-kaese-000000000531459003",
     "https://www.findus.ch/de-ch/produkte/plaetzli/plaetzli-kaese"
@@ -20553,7 +20442,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Fleischkäse (Tierart nicht angegeben), Poulet. Angenommen ist das EU-Gesetz. Angenommen ist das EU-Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Fleischkäse (Tierart nicht angegeben), Poulet. Angenommen ist das EU-Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/alpina-fleischkaese-000000000287842001",
     "https://www.aldi-suisse.ch/de/produkt/alpina-pouletfleischkaese-000000000287842002"
@@ -20580,7 +20469,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Rindfleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht genau angegeben für: Rindfleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13332/s/findus-lasagne-cannelloni-0002856/",
     "https://www.findus.ch/de-ch/produkte/gratins-gerichte/lasagne/lasagne-verdi-al-forno"
@@ -20663,7 +20552,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13717/s/findus-plaetzli-kaese-0002855/",
     "https://www.findus.ch/de-ch/produkte/plaetzli/plaetzli-kaese"
@@ -20690,7 +20579,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in Frankreich. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht genau angegeben für: Schweinefleisch. Hergestellt in Frankreich. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13499/s/elsaesser-flammkuchen-0002929/",
     "https://world.openfoodfacts.org/product/20085018"
@@ -21162,7 +21051,9 @@
     "https://hero.ch/home/hero-delikatess-fleischkase"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fleischkaese"
+   ],
    "search": null
   },
   {
@@ -21669,7 +21560,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/131352300000"
    ],
@@ -21892,7 +21783,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte (teilweise); nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130326400000",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -21979,7 +21870,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Eier, Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig die EU-Vorgabe für Bodenhaltung. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig die EU-Vorgabe für Freilandhaltung. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Eier, Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig die EU-Vorgabe für Bodenhaltung. Angenommen ist vorsichtig die EU-Vorgabe für Freilandhaltung. Angenommen ist vorsichtig das EU-Gesetz. Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://migipedia.migros.ch/de/130324300000",
     "https://migipedia.migros.ch/de/130322700000",
@@ -22474,7 +22365,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft laut Produktangaben: Packung «CH Fleisch / Viande / Carne». Angenommen ist das Schweizer Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind.",
+   "note": "Herkunft laut Produktangaben: Schweiz (Packung: «CH Fleisch»). Angenommen ist das Schweizer Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627537678002",
     "https://images.openfoodfacts.org/images/products/762/753/767/8002/1.jpg"
@@ -22503,7 +22394,7 @@
    "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Eier. Hergestellt in Liechtenstein, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig die EU-Vorgabe für Freilandhaltung.",
+   "note": "Herkunft nicht genau angegeben für: Eier. Hergestellt in Liechtenstein, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig die EU-Vorgabe für Freilandhaltung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841867986",
     "https://images.openfoodfacts.org/images/products/762/484/186/7986/3.jpg",
@@ -22619,7 +22510,7 @@
    "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Bio-Produkte erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht genau angegeben für: Milchprodukte. Bio-Produkte erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/ready-to-eat-salads/naturaplan-organic-betty-bossi-potato-salad/p/4338696"
    ],
@@ -23055,7 +22946,7 @@
    "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Eier. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig die EU-Vorgabe für Freilandhaltung.",
+   "note": "Herkunft nicht genau angegeben für: Eier. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig die EU-Vorgabe für Freilandhaltung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029224207",
     "https://images.openfoodfacts.org/images/products/761/002/922/4207/1.jpg"
@@ -23481,7 +23372,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Frankreich. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in Frankreich. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/selection-mini-brioches-mit-frischkaese-comte-und-sommertrueffel",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -23825,7 +23716,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/m-classic-gruyere-chueechli",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -23912,7 +23803,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in den Niederlanden. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht genau angegeben für: Milchprodukte. Hergestellt in den Niederlanden. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/cheese-snacks-appetizers/bbq-mozzarella-sticks-8-pieces/p/6383359"
    ],
@@ -23966,7 +23857,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Herkunft nicht genau angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/mini-quiches-16-pieces/p/5731510"
    ],
@@ -23994,7 +23885,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Schweinefleisch. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte (teilweise); nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/fr/nourriture/surgeles/plats-cuisines/plus-de-plats-surgeles/mini-ramequins-gourmet/p/7311035"
    ],
@@ -24047,7 +23938,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte (teilweise); nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/dr-oetker-bistro-frozen-assorted-mini-pies-16-pieces/p/4081571"
    ],
@@ -24215,7 +24106,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Schweinefleisch (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/frozen-ham-croissants-15-pieces/p/4891268",
     "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/mini-ham-croissants-12x20g/p/6433760"
@@ -24274,7 +24165,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht genau angegeben für: Schweinefleisch (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/prix-garantie-frozen-mini-party-croissants-20-pieces/p/4880667"
    ],
@@ -24330,7 +24221,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/champignons-chueechli-4x70g/p/6538242",
     "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/spinach-tarts-4x70g/p/7080235",
@@ -24387,7 +24278,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte (teilweise); nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/quiche-lorraine-chueechli-4x70g/p/6537848"
    ],
@@ -24415,7 +24306,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht genau angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/prix-garantie-mini-quiches-16-pieces/p/6551324"
    ],
@@ -25019,7 +24910,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16211/s/schinkengipfeli-5111922/"
    ],
@@ -25163,7 +25054,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029137903",
     "https://images.openfoodfacts.org/images/products/761/002/913/7903/6.jpg",
@@ -25229,7 +25120,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Geflügelfett 1 %, Geflügelfleisch 0,7 % (Migros Würfel), Poulet. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Geflügel ist gerechnet wie Poulet. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Geflügelfett 1 %, Geflügelfleisch 0,7 % (Migros Würfel), Poulet. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Geflügel ist gerechnet wie Poulet. Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://migipedia.migros.ch/de/bon-chef-bouillon-huhn-granulat-fettfrei",
     "https://migipedia.migros.ch/de/migros-huehnerbouillon-wuerfel"
@@ -25711,7 +25602,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Eier, Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig die EU-Vorgabe für Freilandhaltung. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Eier, Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Angenommen ist vorsichtig die EU-Vorgabe für Freilandhaltung. Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://migipedia.migros.ch/de/bon-chef-champignoncremesuppe",
     "https://migipedia.migros.ch/de/bon-chef-lauchremesuppe",
@@ -25722,8 +25613,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "suppen",
-    "carbonara"
+    "suppen"
    ],
    "search": "Bon Chef Easy soup Goldcrème 96 g | Bon Chef Easy soup Flädli 60 g | Bon Chef Champignoncrèmesuppe 80 g (Art. 106022100000) | Bon Chef Lauchrèmesuppe 75 g (Art. 106022000000) | Bon Chef Spargelcrèmesuppe 80 g (Art. 106065000000) | Bon Chef Easy soup Goldcrème 96 g (Art. 106004700000) | Bon Chef Easy soup Flädli 60 g (Art. 106004500000)"
   },
@@ -25921,7 +25811,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Eier, Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig die EU-Vorgabe für Bodenhaltung. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Eier, Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Angenommen ist vorsichtig die EU-Vorgabe für Bodenhaltung. Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://migipedia.migros.ch/de/bon-chef-rahmsauce-106507500000",
     "https://migipedia.migros.ch/de/bon-chef-rahmsauce",
@@ -25989,16 +25879,16 @@
    "examples": "Coop Bratensauce 150 g",
    "packName": "Coop Bratensauce 150 g (Herkunft des Rindfleischextrakts unklar)",
    "origin": null,
-   "kind": "estimate",
-   "grade": null,
-   "points": 47,
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 51,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Rind",
+   "ratedAs": "Weltweit ohne geprüfte Standards, Rind",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Rindfleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
+   "note": "Laut Produktangaben: Rindfleisch (Import, auch von ausserhalb der EU möglich, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://www.coop.ch/en/food/pantry/pasta-warm-sauces/gravy/pays-de-production-suisse/p/3665064",
     "https://world.openfoodfacts.org/product/7610845803402"
@@ -26274,7 +26164,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Liechtenstein, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in Liechtenstein, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://www.coop.ch/en/food/pantry/pasta-warm-sauces/pesto-pasta-sauces/vegetable-tomato-sauce/betty-bossi-cinque-p-tomato-cream-sauce/p/4888732",
     "https://world.openfoodfacts.org/product/7613331009364"
@@ -26461,7 +26351,7 @@
    "label": "Naturaplan Bio Pesto Rosso",
    "examples": "Naturaplan Bio Pesto Rosso 140 g",
    "packName": "Naturaplan Bio Pesto Rosso (Parmigiano Reggiano aus Italien)",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -26740,8 +26630,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "suppen",
-    "carbonara"
+    "suppen"
    ],
    "search": "Betty Bossi Trockensuppe Pilzcrème 4 Portionen 73 g (Art. 6376883) | Betty Bossi Gemüse-Instantsuppe Portionen 68 g (Art. 6376916)"
   },
@@ -26763,7 +26652,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Liechtenstein, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in Liechtenstein, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/suppen/gemuese-pilzsuppen/betty-bossi-rieslingsuppe/p/6630138",
     "https://www.coop.ch/de/lebensmittel/vorraete/suppen/gemuese-pilzsuppen/fine-food-rieslingsuppe/p/7044105",
@@ -26803,8 +26692,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "suppen",
-    "carbonara"
+    "suppen"
    ],
    "search": "Knorr Waldpilz-Crèmesuppe 1 l (Art. 4584004) | Knorr Waldpilz-Crèmesuppe Beutel 57 g (Art. 6010940) | Knorr Suprême Quick Soup Pilz, Speck und Mascarpone 48 g (Art. 4055291) | Knorr Bündner Gerstensuppe 108 g (Art. 3022484) | Knorr Hühnersuppe mit Nudeln 4 Portionen 100 g (Art. 7347218)"
   },
@@ -27060,16 +26948,16 @@
    "examples": "Le Gusto Suppenwürfel, Rind 120 g",
    "packName": "Le Gusto Klare Rindsuppe, Suppenwürfel (Rindfleisch aus EU/Nicht-EU)",
    "origin": null,
-   "kind": "estimate",
-   "grade": null,
-   "points": 47,
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 51,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Rind",
+   "ratedAs": "Weltweit ohne geprüfte Standards, Rind",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Rindfleisch. Hergestellt in Österreich. Angenommen ist das EU-Gesetz.",
+   "note": "Laut Produktangaben: Rindfleisch (Import, auch von ausserhalb der EU möglich, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/le-gusto-suppenwuerfel-rind-000000000726620001",
     "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/800/4657cc4b-2f15-4f43-9199-e0b6e9bcec3d/Suppenwrfel%20Rind"
@@ -27279,7 +27167,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
+   "note": "Herkunft nicht genau angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/knorr-saucen-trio-rahm-000000000513108002",
     "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/800/c53de8a1-9f98-476b-95b4-9e255f314bc7/Saucen%20Trio%20Rahm",
@@ -27366,7 +27254,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Fleisch (Fleisch Suppe Paste; laut Produktname, Tierart nicht angegeben, Zutatenliste nicht gesehen), Poulet, Rindfleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Fleisch (Fleisch Suppe Paste; laut Produktname, Tierart nicht angegeben, Zutatenliste nicht gesehen), Poulet, Rindfleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/11298/s/knorr-bouillon-paste-granulat-0003427/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/11304/s/knorr-bouillon-wuerfel-0003426/",
@@ -27400,7 +27288,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Fleischextrakt (Granulat 230 g; Tierart nicht angegeben), Rindfleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Fleischextrakt (Granulat 230 g; Tierart nicht angegeben), Rindfleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/11288/s/knorr-bratensauce-0003429/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/11285/s/knorr-bratensauce-0001447/",
@@ -27718,7 +27606,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Trutenfleisch. Hergestellt in Liechtenstein, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Trutenfleisch ist gerechnet wie Poulet. Laut Produktangaben: Poulet (Schweiz, ohne Label), Trutenfleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht genau angegeben für: Trutenfleisch (teilweise). Hergestellt in Liechtenstein, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Trutenfleisch ist gerechnet wie Poulet. Laut Produktangaben: Poulet (Schweiz, ohne Label), Trutenfleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://migipedia.migros.ch/de/malbuner-fleischkaese-truten-154018000000",
     "https://world.openfoodfacts.org/product/7610475602161",
@@ -28205,7 +28093,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Poulet. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht genau angegeben für: Poulet. Angenommen ist das EU-Gesetz.",
    "evidence": [
     "https://www.coop.ch/en/food/inventories/spreads/salty-spreads/prix-garantie-poultry-spread-3x115g/p/6569100"
    ],
@@ -28259,7 +28147,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft laut Produktangaben: Schweiz (Lidl-Linie Qualité Suisse). Angenommen ist das Schweizer Gesetz. Geflügel ist gerechnet wie Poulet.",
+   "note": "Herkunft laut Produktangaben: Schweiz (Lidl-Linie Qualité Suisse). Angenommen ist das Schweizer Gesetz. Geflügel ist gerechnet wie Poulet. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19463/s/gefluegelaufstrich-5113361/"
    ],
@@ -29180,7 +29068,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186339790"
    ],
@@ -29208,7 +29096,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/212622300000",
     "https://migipedia.migros.ch/de/212682600000",
@@ -29345,14 +29233,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 39,
+   "points": 47,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Milch",
+   "ratedAs": "EU Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz. Nicht bewertet: Schaf- oder Ziegenmilch.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Nicht bewertet: Schaf- oder Ziegenmilch.",
    "evidence": [
     "https://migipedia.migros.ch/de/212518300000"
    ],
@@ -29810,7 +29698,7 @@
    "label": "Migros Bio Parmigiano Reggiano",
    "examples": "Migros Bio Parmigiano Reggiano, Migros Bio Parmigiano Reggiano Reibkäse 75 g",
    "packName": "Migros Bio Parmigiano Reggiano (Stück und gerieben)",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -29869,7 +29757,7 @@
    "label": "Migros Bio Burrata",
    "examples": "Migros Bio Burrata 125 g",
    "packName": "Migros Bio Burrata",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -29907,7 +29795,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613269974093"
    ],
@@ -30048,7 +29936,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/200681800000"
    ],
@@ -31312,7 +31200,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Italien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label).",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in Italien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label).",
    "evidence": [
     "https://migipedia.migros.ch/de/212582902500",
     "https://migipedia.migros.ch/de/212589800000"
@@ -32141,14 +32029,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 39,
+   "points": 47,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Milch",
+   "ratedAs": "EU Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://migipedia.migros.ch/de/200703300000"
    ],
@@ -32338,7 +32226,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Prix Garantie Coeur des Anges",
-   "examples": "Prix Garantie Coeur des Anges 300 g, Prix Garantie Coeur des Anges 300 g",
+   "examples": "Prix Garantie Coeur des Anges 300 g",
    "packName": "Prix Garantie Coeur des Anges",
    "origin": "EU",
    "kind": "derived",
@@ -32983,7 +32871,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Coop Tilsiter mild",
-   "examples": "Coop Tilsiter mild, Coop Tilsiter mild, Mild Tilsiter ca. 250 g",
+   "examples": "Coop Tilsiter mild, Mild Tilsiter ca. 250 g",
    "packName": "Coop Tilsiter mild",
    "origin": "Schweiz",
    "kind": "derived",
@@ -33284,14 +33172,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 39,
+   "points": 47,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Milch",
+   "ratedAs": "EU Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627538452946"
    ],
@@ -33485,7 +33373,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Qualité & Prix Queso Manchego DOP mittelreif",
-   "examples": "Qualité & Prix Queso Manchego DOP mittelreif, Qualité & Prix Queso Manchego DOP mittelreif, Manchego DOP medium 200 g",
+   "examples": "Qualité & Prix Queso Manchego DOP mittelreif, Manchego DOP medium 200 g",
    "packName": "Qualité & Prix Queso Manchego DOP mittelreif",
    "origin": null,
    "kind": "none",
@@ -33630,7 +33518,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Coop Grana Padano DOP",
-   "examples": "Coop Grana Padano DOP, Coop Grana Padano DOP, Qualité & Prix Grana Padano DOP gerieben",
+   "examples": "Coop Grana Padano DOP, Qualité & Prix Grana Padano DOP gerieben",
    "packName": "Coop Grana Padano DOP (Stück, gerieben)",
    "origin": "EU",
    "kind": "derived",
@@ -33701,7 +33589,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Import von ausserhalb der EU, ohne Label), Milchprodukte (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte).",
+   "note": "Laut Produktangaben: Milchprodukte (Import, auch von ausserhalb der EU möglich, ohne Label), Milchprodukte (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627534135355"
    ],
@@ -33746,7 +33634,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Sapori d'Italia Gorgonzola DOP",
-   "examples": "Sapori d'Italia Gorgonzola DOP 220 g, Sapori d'Italia Gorgonzola DOP 220 g",
+   "examples": "Sapori d'Italia Gorgonzola DOP 220 g",
    "packName": "Sapori d'Italia Gorgonzola DOP",
    "origin": "EU",
    "kind": "derived",
@@ -33775,7 +33663,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Sapori d'Italia Parmigiano Reggiano DOP",
-   "examples": "Sapori d'Italia Parmigiano Reggiano DOP 24 Monate, Sapori d'Italia Parmigiano Reggiano DOP 24 Monate",
+   "examples": "Sapori d'Italia Parmigiano Reggiano DOP 24 Monate",
    "packName": "Sapori d'Italia Parmigiano Reggiano DOP",
    "origin": "EU",
    "kind": "derived",
@@ -33965,7 +33853,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613331606082"
    ],
@@ -34227,7 +34115,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627535303265",
     "https://world.openfoodfacts.org/product/7627534778781",
@@ -34715,7 +34603,7 @@
    "label": "Naturaplan Bio Parmigiano Reggiano DOP",
    "examples": "Naturaplan Bio Parmigiano Reggiano DOP",
    "packName": "Naturaplan Bio Parmigiano Reggiano DOP",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -34857,7 +34745,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Galbani Mozzarella",
-   "examples": "Galbani Mozzarella 150 g, Galbani Mozzarella Cucina 400 g, Galbani Mozzarella 150 g",
+   "examples": "Galbani Mozzarella 150 g, Galbani Mozzarella Cucina 400 g, Galbani Mozzarella Mini 150 g",
    "packName": "Galbani Mozzarella (Kugel, Mini, Cucina)",
    "origin": "EU",
    "kind": "derived",
@@ -34882,7 +34770,7 @@
    "sorts": [
     "mozzarella"
    ],
-   "search": "Galbani Mozzarella Mini 150 g"
+   "search": null
   },
   {
    "id": "co29a8a206",
@@ -34930,7 +34818,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/8000430133172",
     "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/fresh-cheese-mozzarella/mozzarella-ricotta/galbani-mini-buffalo-mozzarella-balls/p/4913149"
@@ -35546,7 +35434,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Baer Hohle Gasse",
-   "examples": "Baer Hohle Gasse 150 g, Baer Hohle Gasse 150 g",
+   "examples": "Baer Hohle Gasse 150 g",
    "packName": "Baer Hohle Gasse",
    "origin": "Schweiz",
    "kind": "derived",
@@ -35575,7 +35463,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Jean-Louis Tomme à la Crème",
-   "examples": "Jean-Louis Tomme à la Crème 100 g, Jean-Louis Tomme à la Crème 200 g, Jean-Louis Tomme à la Crème 100 g",
+   "examples": "Jean-Louis Tomme à la Crème 100 g, Jean-Louis Tomme à la Crème 200 g",
    "packName": "Jean-Louis Tomme à la Crème",
    "origin": null,
    "kind": "derived",
@@ -36764,7 +36652,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Gerber Fondue Moitié-Moitié",
-   "examples": "Gerber Fondue Moitié-Moitié, Gerber Fondue Moitié-Moitié",
+   "examples": "Gerber Fondue Moitié-Moitié",
    "packName": "Gerber Fondue Moitié-Moitié",
    "origin": "Schweiz",
    "kind": "derived",
@@ -37157,7 +37045,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht genau angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061459182835",
     "https://world.openfoodfacts.org/product/4061459801491",
@@ -37218,7 +37106,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht genau angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061459453553",
     "https://world.openfoodfacts.org/product/4099200177519"
@@ -37804,7 +37692,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21066/",
     "https://world.openfoodfacts.org/product/4335619027756"
@@ -37881,7 +37769,7 @@
    "label": "Milbona Bio Burrata",
    "examples": "Milbona Bio Burrata",
    "packName": "Milbona Bio Burrata",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -38035,7 +37923,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/22533/"
    ],
@@ -38119,7 +38007,7 @@
    "label": "Milbona Bio Parmigiano Reggiano und Grana Padano",
    "examples": "Milbona Bio Parmigiano Reggiano DOP 200 g, Milbona Bio Parmigiano Reggiano DOP 125 g, Milbona Bio Grana Padano DOP",
    "packName": "Milbona Bio Parmigiano Reggiano und Grana Padano",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -38147,7 +38035,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Milbona Italienischer Extra-Hartkäse",
-   "examples": "Milbona Italienischer Extra-Hartkäse 250 g, Milbona Italienischer Extra-Hartkäse Mix, Milbona Italienischer Extra-Hartkäse 250 g",
+   "examples": "Milbona Italienischer Extra-Hartkäse 250 g, Milbona Italienischer Extra-Hartkäse Mix",
    "packName": "Milbona Italienischer Extra-Hartkäse",
    "origin": null,
    "kind": "estimate",
@@ -39122,7 +39010,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Caprice des Dieux",
-   "examples": "Caprice des Dieux 300 g, Caprice des Dieux 330 g, Caprice des Dieux 300 g",
+   "examples": "Caprice des Dieux 300 g, Caprice des Dieux 330 g",
    "packName": "Caprice des Dieux",
    "origin": "EU",
    "kind": "derived",
@@ -40514,7 +40402,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://www.denner.ch/de/aktionen/ponte-reale-bueffelmozzarella-campana-dop~p1103766"
    ],
@@ -41339,7 +41227,7 @@
    "label": "Alnatura Salami Snack",
    "examples": "Alnatura Salami Snack",
    "packName": "Alnatura Salami Snack",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -42095,7 +41983,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Import von ausserhalb der EU, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Rindfleisch (Import, auch von ausserhalb der EU möglich, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/233000581302",
     "https://migipedia.migros.ch/de/233070076002"
@@ -42153,7 +42041,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Import von ausserhalb der EU, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Rindfleisch (Import, auch von ausserhalb der EU möglich, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186340062"
    ],
@@ -42315,14 +42203,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 51,
+   "points": 54,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Poulet",
+   "ratedAs": "Weltweit ohne geprüfte Standards, Poulet",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Poulet, Trutenfleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Trutenfleisch ist gerechnet wie Poulet. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft laut Produktangaben: Ungarn oder Brasilien (Packung von 2022). Angenommen ist der STS-Wert für Länder ohne geprüfte Standards. Trutenfleisch ist gerechnet wie Poulet. Laut Produktangaben: Poulet (Import, auch von ausserhalb der EU möglich, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://migipedia.migros.ch/de/230501600000",
     "https://world.openfoodfacts.org/product/7610200243898"
@@ -42868,7 +42756,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ip-suisse/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Kalbfleisch (IP-Suisse), Schweinefleisch (IP-Suisse). Gezeigt ist die schlechteste dieser Zutaten (Kalbfleisch).",
+   "note": "Laut Produktangaben: Kalbfleisch (IP-Suisse), Schweinefleisch (IP-Suisse). Gezeigt ist die schlechteste dieser Zutaten (Kalbfleisch). Dass das Label auch für das Schweinefleisch gilt, ist angenommen.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7617027611787"
    ],
@@ -44331,7 +44219,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Import von ausserhalb der EU, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Poulet (Import, auch von ausserhalb der EU möglich, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613404178867"
    ],
@@ -44930,7 +44818,7 @@
    "label": "Citterio Bio Mortadella",
    "examples": "Citterio Bio Mortadella 100 g",
    "packName": "Citterio Bio Mortadella",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 29,
@@ -45018,7 +44906,7 @@
    "label": "Citterio Bio Bresaola",
    "examples": "Citterio Bio Bresaola 80 g, Citterio Bio Bresaola della Valtellina IGP 80 g",
    "packName": "Citterio Bio Bresaola",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -45465,7 +45353,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch, Trutenfleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Trutenfleisch ist gerechnet wie Poulet. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Schweinefleisch, Trutenfleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Trutenfleisch ist gerechnet wie Poulet. Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/trockenfleisch-salami/salami-ganz-salsiz/ticinella-truten-salametti-2-stueck/p/3066835"
    ],
@@ -47182,7 +47070,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Poulet, Trutenfleisch. Angenommen ist das EU-Gesetz. Angenommen ist das EU-Gesetz. Trutenfleisch ist gerechnet wie Poulet. Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Poulet, Trutenfleisch. Angenommen ist das EU-Gesetz. Trutenfleisch ist gerechnet wie Poulet. Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613331946232"
    ],
@@ -49047,7 +48935,7 @@
    "category": "charcuterie",
    "fishType": null,
    "label": "Saveurs Suisses und Alpina Cervelas",
-   "examples": "Alpina Cervelas, Alpina Cervelas",
+   "examples": "Alpina Cervelas",
    "packName": "Saveurs Suisses und Alpina Cervelas",
    "origin": null,
    "kind": "derived",
@@ -49367,7 +49255,7 @@
    "category": "charcuterie",
    "fishType": null,
    "label": "Regione che vai und Cucina Nobile Prosciutto di Parma DOP",
-   "examples": "Prosciutto di Parma DOP, Prosciutto di Parma DOP, Prosciutto di Parma DOP, 90 g",
+   "examples": "Prosciutto di Parma DOP, Prosciutto di Parma DOP, 90 g",
    "packName": "Regione che vai und Cucina Nobile Prosciutto di Parma DOP",
    "origin": "EU",
    "kind": "derived",
@@ -50043,7 +49931,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch).",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13234/s/hot-dog-0002056/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -50249,7 +50137,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label), Trutenfleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Poulet).",
+   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label), Trutenfleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Poulet). «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14242/s/gefluegel-aufschnitt-5109224/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -50279,7 +50167,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Kalbfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Kalbfleisch).",
+   "note": "Laut Produktangaben: Kalbfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Kalbfleisch). «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13253/s/fleischkaese-hauchduenn-0002943/category/58/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13252/s/fleischkaese-0029936/category/58/",
@@ -50309,7 +50197,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16012/s/fleischkaese-zum-selberbacken-5100924/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -50338,7 +50226,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Kalbfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Kalbfleisch).",
+   "note": "Laut Produktangaben: Kalbfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Kalbfleisch). «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14243/s/grillbratwurst-kalbsbratwurst-5109196/category/58/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16037/s/braetkuegeli-5109602/category/58/",
@@ -50368,7 +50256,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Kalbfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Kalbfleisch).",
+   "note": "Laut Produktangaben: Kalbfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Kalbfleisch). «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14147/s/kalbs-cipollata-5107898/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -50397,7 +50285,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label), Trutenfleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Poulet).",
+   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label), Trutenfleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Poulet). «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15301/s/poulet-bratwurst-5110621/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -50426,7 +50314,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14243/s/grillbratwurst-kalbsbratwurst-5109196/category/58/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13434/s/bauernbratwurst-0001370/category/58/",
@@ -50460,7 +50348,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16293/s/grill-rindsbratwurst-5112314/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -50489,7 +50377,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13245/s/original-berner-wuerstchen-0001906/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -50518,7 +50406,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label), Trutenfleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Poulet).",
+   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label), Trutenfleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Poulet). «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16148/s/gefluegel-wienerli-5111984/category/58/",
     "https://world.openfoodfacts.org/product/4056489672982",
@@ -50548,7 +50436,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch).",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16971/s/landjaeger-5107902/category/58/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14367/s/buendner-salsiz-5109202/category/58/",
@@ -50581,7 +50469,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch).",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13268/s/salami-0001505/category/58/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13262/s/salami-tipo-milano-5103319/category/58/",
@@ -50614,7 +50502,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/11345/s/salametti-0001508/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -50631,7 +50519,7 @@
    "category": "charcuterie",
    "fishType": null,
    "label": "Qualité Suisse Rindssalami",
-   "examples": "Qualité Suisse Rindssalami, Qualité Suisse Rindssalami",
+   "examples": "Qualité Suisse Rindssalami",
    "packName": "Qualité Suisse Rindssalami",
    "origin": "Schweiz",
    "kind": "derived",
@@ -50643,7 +50531,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13272/s/rindssalami-5103327/category/58/",
     "https://world.openfoodfacts.org/product/20695972",
@@ -50673,7 +50561,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13269/s/chorizo-0002501/category/58/",
     "https://world.openfoodfacts.org/product/20431501",
@@ -50703,7 +50591,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19232/s/poulet-chorizo-5113182/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -50792,7 +50680,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14180/s/fitness-moeckli-high-protein-5108369/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -50850,7 +50738,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13311/s/buendner-rohschinken-5105614/category/58/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16216/s/landrauchschinken-5112076/category/58/",
@@ -50871,7 +50759,7 @@
    "category": "charcuterie",
    "fishType": null,
    "label": "Qualité Suisse Hinterschinken",
-   "examples": "Qualité Suisse Hinterschinken, 200 g, Qualité Suisse Hinterschinken, 200 g, Qualité Suisse Hinterschinken",
+   "examples": "Qualité Suisse Hinterschinken, 200 g, Qualité Suisse Hinterschinken",
    "packName": "Qualité Suisse Hinterschinken",
    "origin": null,
    "kind": "derived",
@@ -50913,7 +50801,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13281/s/cotto-0001368/category/58/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15436/s/ofenschinken-5103294/category/58/",
@@ -50954,7 +50842,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13298/s/bratspeck-0001365/category/58/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13299/s/speckwuerfeli-0002055/category/58/",
@@ -51048,7 +50936,7 @@
    "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Trutenfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Trutenfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19874/s/trutenbrust-geschnitten-5113365/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -51077,7 +50965,7 @@
    "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Trutenfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Trutenfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19092/s/truten-cipollata-5113370/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -51106,7 +50994,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15853/s/high-protein-chicken-chips-5111414/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -51135,7 +51023,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15852/s/high-protein-beef-chips-5111413/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -51154,17 +51042,17 @@
    "label": "Qualité Suisse Bio Hobelfleisch",
    "examples": "Qualité Suisse Bio Hobelfleisch, 70 g",
    "packName": "Qualité Suisse Bio Hobelfleisch",
-   "origin": "Schweiz",
-   "kind": "floor",
+   "origin": null,
+   "kind": "estimate",
    "grade": null,
    "points": 31,
    "aliScore": null,
-   "ratedAs": "RAUS, Rind, STS 2023",
+   "ratedAs": "EU-Bio, Rind, STS 2023",
    "sourceId": "coop-tierwohlmatrix-2023",
    "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "note": "Herkunft nicht angegeben für: Rindfleisch. Bio-Produkte erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14370/s/bio-aufschnitte-5109254/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -51183,17 +51071,17 @@
    "label": "Qualité Suisse Bio Rohschinken",
    "examples": "Qualité Suisse Bio Rohschinken, 70 g",
    "packName": "Qualité Suisse Bio Rohschinken",
-   "origin": "Schweiz",
-   "kind": "floor",
+   "origin": null,
+   "kind": "estimate",
    "grade": null,
-   "points": 30,
+   "points": 29,
    "aliScore": null,
-   "ratedAs": "RAUS, Schwein, STS 2023",
+   "ratedAs": "EU-Bio, Schwein, STS 2023",
    "sourceId": "coop-tierwohlmatrix-2023",
    "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "note": "Herkunft nicht angegeben für: Schweinefleisch. Bio-Produkte erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14370/s/bio-aufschnitte-5109254/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -51222,7 +51110,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch).",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14369/s/tessiner-platte-5109215/category/58/",
     "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483"
@@ -51572,7 +51460,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Import von ausserhalb der EU, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Rindfleisch (Import, auch von ausserhalb der EU möglich, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13306/s/bresaola-della-valtellina-0058089/category/58/",
     "https://world.openfoodfacts.org/product/20414245",
@@ -51709,7 +51597,7 @@
    "category": "charcuterie",
    "fishType": null,
    "label": "Dulano Selection Jamón Serrano",
-   "examples": "Dulano Selection Jamón Serrano, Dulano Selection Jamón Serrano",
+   "examples": "Dulano Selection Jamón Serrano",
    "packName": "Dulano Selection Jamón Serrano",
    "origin": null,
    "kind": "estimate",
@@ -51766,7 +51654,7 @@
    "category": "charcuterie",
    "fishType": null,
    "label": "Deluxe Chorizo Ibérico de Cebo",
-   "examples": "Deluxe Chorizo Ibérico de Cebo, 70 g, Deluxe Chorizo Ibérico de Cebo, 70 g",
+   "examples": "Deluxe Chorizo Ibérico de Cebo, 70 g",
    "packName": "Deluxe Chorizo Ibérico de Cebo",
    "origin": "EU",
    "kind": "derived",
@@ -52157,7 +52045,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Poulet, Trutenfleisch. Angenommen ist das EU-Gesetz. Trutenfleisch ist gerechnet wie Poulet. Angenommen ist das EU-Gesetz. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Poulet, Trutenfleisch. Angenommen ist das EU-Gesetz. Trutenfleisch ist gerechnet wie Poulet. Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13261/s/gefluegel-salami-0130915/category/58/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13992/s/trutensalami-hauchduenn-0011399/category/58/",
@@ -52188,7 +52076,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Poulet, Trutenfleisch. Angenommen ist das EU-Gesetz. Angenommen ist das EU-Gesetz. Trutenfleisch ist gerechnet wie Poulet. Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Poulet, Trutenfleisch. Angenommen ist das EU-Gesetz. Trutenfleisch ist gerechnet wie Poulet. Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13254/s/gefluegel-aufschnitt-0011799/category/58/",
     "https://world.openfoodfacts.org/product/20439125"
@@ -52269,7 +52157,7 @@
    "category": "charcuterie",
    "fishType": null,
    "label": "Dulano Geflügel Bacon",
-   "examples": "Dulano Geflügel Bacon, 150 g, Dulano Geflügel Bacon, 150 g",
+   "examples": "Dulano Geflügel Bacon, 150 g",
    "packName": "Dulano Geflügel Bacon",
    "origin": null,
    "kind": "estimate",
@@ -52564,7 +52452,7 @@
    "category": "charcuterie",
    "fishType": null,
    "label": "Denner IP-Suisse Fleischkäse",
-   "examples": "Denner IP-Suisse Fleischkäse, Denner IP-Suisse Fleischkäse",
+   "examples": "Denner IP-Suisse Fleischkäse",
    "packName": "Denner IP-Suisse Fleischkäse",
    "origin": null,
    "kind": "derived",
@@ -52593,7 +52481,7 @@
    "category": "charcuterie",
    "fishType": null,
    "label": "Denner IP-Suisse Riesencervelas",
-   "examples": "Denner IP-Suisse Riesencervelas, Denner IP-Suisse Riesencervelas",
+   "examples": "Denner IP-Suisse Riesencervelas",
    "packName": "Denner IP-Suisse Riesencervelas",
    "origin": null,
    "kind": "derived",
@@ -52634,7 +52522,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (IP-Suisse). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (IP-Suisse). Übernommen von dieser Zutat. Die Zutatenliste haben wir nicht gesehen, Schwein ist angenommen.",
    "evidence": [
     "https://www.denner.ch/de/aktionen/ip-suisse-knoblauchwurst~p1008587",
     "https://world.openfoodfacts.org/product/7610311384923"
@@ -52748,7 +52636,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ip-suisse/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (IP-Suisse). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Rindfleisch (IP-Suisse). Übernommen von dieser Zutat. Die Zutatenliste haben wir nicht gesehen. Salami aus Rindfleisch enthält oft auch Schweinespeck.",
    "evidence": [
     "https://www.denner.ch/de/aktionen/ip-suisse-angus-salami-mit-pfeffer~p1101199",
     "https://www.denner.ch/de/aktionen/swiss-black-angus-salami-am-stueck-ip-suisse~p1140015"
@@ -53397,7 +53285,7 @@
    "category": "charcuterie",
    "fishType": null,
    "label": "Denner Trockenfleisch Anschnitte",
-   "examples": "Denner Trockenfleisch Anschnitte, Denner Trockenfleisch Anschnitte",
+   "examples": "Denner Trockenfleisch Anschnitte",
    "packName": "Denner Trockenfleisch Anschnitte",
    "origin": null,
    "kind": "estimate",
@@ -57987,7 +57875,7 @@
    "label": "Migros Bio Säuglingsmilch 1, 2 und 3",
    "examples": "Bio Anfangsmilch 1 von Geburt an 500g, Bio Folgemilch 2 ab 6 Monaten 500g, Bio Folgemilch 3 ab 10 Monaten 500g",
    "packName": "Migros Bio Säuglingsmilch 1, 2 und 3",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58083,7 +57971,7 @@
    "label": "Aptamil Bio",
    "examples": "Aptamil Bio 1 Anfangsmilch von Geburt an 800g, Aptamil Bio Folgemilch 3 ab 6 Monaten 800g, Aptamil AR 1 Bio Anfangsmilch von Geburt an 800g",
    "packName": "Aptamil Bio",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58114,7 +58002,7 @@
    "label": "HiPP Bio Combiotik",
    "examples": "Hipp Bio Combiotik PRE Anfangsmilch von Geburt an 600g, Hipp Bio Combiotik 1 Anfangsmilch von Geburt an 600g, Hipp Bio Combiotik 2 Folgemilch nach 6 Monaten 600g",
    "packName": "HiPP Bio Combiotik",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58147,7 +58035,7 @@
    "label": "Holle Bio Demeter Säuglingsmilch aus Kuhmilch",
    "examples": "Holle Bio Demeter Anfangsmilch PRE Kuhmilch, von Geburt an 400g, Holle Bio Demeter Anfangsmilch 1 Kuhmilch, von Geburt an 400g, Holle Bio Demeter Folgemilch 2 Kuhmilch, ab 6. Monat 600g",
    "packName": "Holle Bio Demeter Säuglingsmilch aus Kuhmilch (PRE, 1, 2, 3)",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58181,7 +58069,7 @@
    "label": "Holle Bio Folgemilch 4",
    "examples": "Holle Bio Folgemilch 4 Kuhmilch, ab 12. Monat 600g",
    "packName": "Holle Bio Folgemilch 4 (Kuhmilch)",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58243,7 +58131,7 @@
    "label": "Nestlé Bio BEBA 1 Anfangsmilch",
    "examples": "Nestlé Bio BEBA Anfangsmilch ab Geburt 800g",
    "packName": "Nestlé Bio BEBA 1 Anfangsmilch",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58271,7 +58159,7 @@
    "label": "babybio Optima",
    "examples": "babybio Bio Optima 1 Anfangsmilch von 0 bis 6 Monate 800g, babybio Bio Optima 2 Folgemilch von 6 bis 12 Monate 800g, babybio Bio Optima 3 Folgemilch von 10 Monaten bis 3 Jahren 800g",
    "packName": "babybio Optima",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58303,7 +58191,7 @@
    "label": "Migros Bio Babybrei mit Rindfleisch",
    "examples": "Bio Karotten Süsskartoffel Rindfleisch Brei ab 6 Monaten 190g, Bio Spaghetti Bolognese Brei ab 7 Monaten 220g, Bio Linseneintopfbrei mit Rindfleisch ab 12 Monaten 250g",
    "packName": "Migros Bio Babybrei mit Rindfleisch",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -58334,7 +58222,7 @@
    "label": "Migros Bio Brei Karotte, Kartoffel & Poulet",
    "examples": "Bio Karotte, Kartoffel & Pouletfleisch Brei ab 6 Monaten 190g",
    "packName": "Migros Bio Brei Karotte, Kartoffel & Poulet",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 28,
@@ -58390,7 +58278,7 @@
    "label": "HiPP Bio Babymenüs mit Rindfleisch",
    "examples": "Hipp Bio Rindfleisch Zubereitung nach 4 Monaten 125g, Hipp Bio Kartoffel Gemüse mit Bio Rind nach 8 Monaten 220g, Hipp Bio Spaghetti Bolognese Brei nach 4 Monaten 190g",
    "packName": "HiPP Bio Babymenüs mit Rindfleisch",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -58424,7 +58312,7 @@
    "label": "HiPP Bio Babymenüs mit Kalbfleisch",
    "examples": "Hipp Bio Kalbfleisch Zubereitung mit Gemüse nach 4 Monaten 125g, Hipp Bio Karotten mit Mais & Bio Kalb nach 6 Monaten 190g, Hipp Bio Gemüse und Reis mit Bio Kalb ab 8. Monat 220g",
    "packName": "HiPP Bio Babymenüs mit Kalbfleisch",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -58455,7 +58343,7 @@
    "label": "HiPP Bio Babymenüs mit Poulet",
    "examples": "Hipp Bio Pouletfleisch Zubereitung nach 4 Monaten 125g, Hipp Bio Gemüsebrei mit Bio Poulet nach 6 Monaten 190g, Hipp Bio Menü Paella mit Bio Hühnchen mit Gemüse ab 1 Jahr 250g",
    "packName": "HiPP Bio Babymenüs mit Poulet",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 28,
@@ -58515,7 +58403,7 @@
    "label": "Alnatura Demeter Babybrei mit Rind",
    "examples": "Alnatura Bio Demeter Karotten mit Kartoffeln & Rind Brei nach 4 Monaten 190g, Alnatura Bio Demeter Karotte-Zucchini Brei mit Süsskartoffeln & Rind ab 8. Monat 220g",
    "packName": "Alnatura Demeter Babybrei mit Rind",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -58544,7 +58432,7 @@
    "label": "Alnatura Demeter Babybrei mit Huhn",
    "examples": "Alnatura Bio Demeter Gemüsebrei mit Süsskartoffeln & Huhn ab 6. Monat 190g",
    "packName": "Alnatura Demeter Babybrei mit Huhn",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 28,
@@ -58572,7 +58460,7 @@
    "label": "Holle Demeter Babybrei mit Rind",
    "examples": "Holle Bio Demeter Rindfleisch Brei ab 5. Monat 125g, Holle Bio Demeter Karotte, Kartoffel mit Rind Brei ab 5. Monat 190g",
    "packName": "Holle Demeter Babybrei mit Rind",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -58603,7 +58491,7 @@
    "label": "Holle Bio Babybrei mit Huhn",
    "examples": "Holle Bio Hühnchenfleischbrei ab 5. Monat 125g, Holle Bio Kürbisbrei mit Huhn ab 5. Monat 190g",
    "packName": "Holle Bio Babybrei mit Huhn",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 28,
@@ -58633,7 +58521,7 @@
    "label": "babybio Brei mit Kalb",
    "examples": "babybio Bio Pastinaken, Erbsen & Kalb Brei ab 6 Monaten 2 Stk.",
    "packName": "babybio Brei mit Kalb",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -58662,7 +58550,7 @@
    "label": "babybio Brei mit Poulet",
    "examples": "babybio Bio Karotte, Butternuss & Poulet Brei ab 6 Monaten 2 Stk., babybio Bio Gemüse & Huhn ab 12 Monaten 260g",
    "packName": "babybio Brei mit Poulet",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 28,
@@ -58693,7 +58581,7 @@
    "label": "babybio Gemüse & Pasta mit Bolognese",
    "examples": "babybio Bio Gemüse & Pasta mit Bolognese ab 6 Monaten 2x200g",
    "packName": "babybio Gemüse & Pasta mit Bolognese",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -58722,7 +58610,7 @@
    "label": "babybio Brei mit Schinken oder Schweinefleisch",
    "examples": "babybio Bio Kartoffel, Erbsen & Schinken Brei ab 8 Monaten 2 Stk., babybio Bio Karotten, Linsen & Schweinefleisch ab 12 Monaten 260g",
    "packName": "babybio Brei mit Schinken oder Schweinefleisch",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 29,
@@ -58753,7 +58641,7 @@
    "label": "Migros Bio Abendbrei und Griessbrei mit Milch",
    "examples": "Bio Abend Griessbrei pur ab 5 Monaten 190g, Bio 3-Korn Abendbrei ab 6 Monaten 190g, Bio Abendbrei Süsskartoffel-Birne ab 5 Monaten 190g",
    "packName": "Migros Bio Abendbrei und Griessbrei mit Milch",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58811,7 +58699,7 @@
    "label": "HiPP Bio Gute-Nacht-Brei und Milchbrei",
    "examples": "Hipp Bio Gute Nacht Brei 7-Korn ab 6. Monat 190g, Hipp Bio Gute Nacht Griessbrei pur nach 4 Monaten 190g, Hipp Bio Gute Nacht Milchreis-Brei pur ab 8. Monat 190g",
    "packName": "HiPP Bio Gute-Nacht-Brei und Milchbrei",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58843,7 +58731,7 @@
    "label": "Alnatura Bio Milchbrei und Griessbrei",
    "examples": "Alnatura Bio Griess Milchbrei ab 6. Monat 250g, Alnatura Bio Demeter Griessbrei pur ab 6. Monat 190g",
    "packName": "Alnatura Bio Milchbrei und Griessbrei",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58872,7 +58760,7 @@
    "label": "Holle Bio Milchbrei Banane",
    "examples": "Holle Bio Milchbrei Banane ab 6. Monat 250g",
    "packName": "Holle Bio Milchbrei Banane",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58965,7 +58853,7 @@
    "label": "Nestlé Yogolino Bio",
    "examples": "Nestlé Yogolino Bio Joghurt Nature nach 6 Monaten 4 Stk., Nestlé Yogolino Bio Joghurt Erdbeere nach 6 Monaten 4 Stk., Nestlé Yogolino Bio Joghurt Mango nach 6 Monaten 360g",
    "packName": "Nestlé Yogolino Bio",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -58995,7 +58883,7 @@
    "label": "Milupa Le Petit Dessert Bio",
    "examples": "Milupa Le Petit Dessert Bio Pfirsich & Mango nach 6 Monaten 6 Stk., Milupa Le Petit Dessert Bio Rote Früchte nach 6 Monaten 6 x 55g",
    "packName": "Milupa Le Petit Dessert Bio",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -59096,7 +58984,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Import von ausserhalb der EU, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Poulet (Import, auch von ausserhalb der EU möglich, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/166002100000",
     "https://migipedia.migros.ch/de/166002101000",
@@ -59158,7 +59046,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Import von ausserhalb der EU, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Poulet (Import, auch von ausserhalb der EU möglich, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/166010000000",
     "https://migipedia.migros.ch/de/243413500000"
@@ -59517,7 +59405,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Import von ausserhalb der EU, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Poulet (Import, auch von ausserhalb der EU möglich, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/243996315000",
     "https://migipedia.migros.ch/de/243996540000"
@@ -60801,7 +60689,7 @@
    "label": "Migros Bio Pizza Margherita mit Dinkelteig",
    "examples": "Bio Pizza Margherita mit Dinkelteig 390g",
    "packName": "Migros Bio Pizza Margherita mit Dinkelteig",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -61010,7 +60898,7 @@
    "label": "Alnatura Bio Steinofenpizza",
    "examples": "Alnatura Bio Steinofenpizza Margherita 300g, Alnatura Bio Steinofenpizza vegetale 340g",
    "packName": "Alnatura Bio Steinofenpizza",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -61155,7 +61043,7 @@
    "label": "Alnatura Bio Flammkuchen Käse-Lauch",
    "examples": "Alnatura Bio Flammkuchen Käse-Lauch 275g",
    "packName": "Alnatura Bio Flammkuchen Käse-Lauch",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -61305,7 +61193,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label), Rindfleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label), Rindfleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Milchprodukte (teilweise); nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/131424000000",
     "https://world.openfoodfacts.org/product/7610352101008"
@@ -61450,7 +61338,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130104600000",
     "https://migipedia.migros.ch/de/130512900000",
@@ -61480,7 +61368,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Italien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in Italien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130148300000",
     "https://migipedia.migros.ch/de/130149000000",
@@ -61703,7 +61591,7 @@
    "label": "Migros Bio Gnocchi",
    "examples": "Bio Gnocchi Kartoffeln 300g, Bio Gnocchi Kürbis 500g, Bio Gnocchi Rigati 500g",
    "packName": "Migros Bio Gnocchi (Kartoffeln, Kürbis, Rigati)",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 28,
@@ -61771,7 +61659,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130523100000",
     "https://migipedia.migros.ch/de/130522900000"
@@ -61800,7 +61688,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Rindfleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Rindfleisch (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130162700000"
    ],
@@ -61818,7 +61706,7 @@
    "label": "HiPP Bio Babymenüs mit Rindfleisch",
    "examples": "HiPP Bio Rindfleisch ab 4 Monaten 125 g",
    "packName": "HiPP Bio Babymenüs mit Rindfleisch",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -61846,7 +61734,7 @@
    "label": "HiPP Bio Babymenüs mit Poulet",
    "examples": "HiPP Bio Menü Gemüse, Nudeln & Poulet 2x220 g, HiPP Bio Gemüsereis Poulet 190 g",
    "packName": "HiPP Bio Babymenüs mit Poulet",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 28,
@@ -61906,7 +61794,7 @@
    "label": "Holle Demeter Babybrei mit Rind",
    "examples": "Holle Demeter Rindfleisch 125 g, Holle Demeter Rindfleisch",
    "packName": "Holle Demeter Babybrei mit Rind",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -61936,7 +61824,7 @@
    "label": "Holle Demeter Babybrei mit Kalb",
    "examples": "Holle Demeter Kalbfleisch",
    "packName": "Holle Demeter Babybrei mit Kalb",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -62051,7 +61939,7 @@
    "label": "HiPP Bio Combiotik",
    "examples": "HiPP 1 Bio Combiotik, HiPP Pre Bio Combiotik",
    "packName": "HiPP Bio Combiotik",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -62082,7 +61970,7 @@
    "label": "Holle Demeter Säuglingsmilch",
    "examples": "Holle Demeter Pre, Holle Bio Anfangsmilch 1, Holle Demeter Folgemilch 2",
    "packName": "Holle Demeter Säuglingsmilch",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -62342,7 +62230,7 @@
    "category": "breaded",
    "fishType": null,
    "label": "Betty Bossi Crispy Chicken und Poulet Délice",
-   "examples": "Betty Bossi Crispy Chicken 2x110 g, Betty Bossi Poulet Délice, Betty Bossi Poulet Délice",
+   "examples": "Betty Bossi Crispy Chicken 2x110 g, Betty Bossi Poulet Délice",
    "packName": "Betty Bossi Crispy Chicken und Poulet Délice",
    "origin": "Schweiz",
    "kind": "derived",
@@ -62433,7 +62321,7 @@
    "category": "breaded",
    "fishType": null,
    "label": "Naturaplan Bio Schweins-Cordon-bleu",
-   "examples": "Naturaplan Bio Schweins-Cordon-bleu Huft, Naturaplan Bio Schweins-Cordon-bleu Huft, Naturaplan Bio Cordon bleu Schweinsfilet",
+   "examples": "Naturaplan Bio Schweins-Cordon-bleu Huft, Naturaplan Bio Cordon bleu Schweinsfilet",
    "packName": "Naturaplan Bio Schweins-Cordon-bleu",
    "origin": null,
    "kind": "derived",
@@ -62786,7 +62674,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung. Enthält auch Milchprodukte, nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Herkunft oder Haltung nicht angegeben für: Milchprodukte (teilweise); nicht in der Bewertung. Enthält auch Milchprodukte, nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613356113237"
    ],
@@ -62899,7 +62787,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in Frankreich. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in Frankreich. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Milchprodukte (teilweise); nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841884853"
    ],
@@ -63039,7 +62927,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/0581927012357"
    ],
@@ -63067,7 +62955,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://world.openfoodfacts.org/product/0581920010602"
    ],
@@ -63152,7 +63040,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Deutschland. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht genau angegeben für: Milchprodukte. Hergestellt in Deutschland. Angenommen ist das EU-Gesetz.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841827225"
    ],
@@ -63237,7 +63125,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Nicht bewertet: Schaf- oder Ziegenmilch.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Nicht bewertet: Büffelmilch.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613379901576",
     "https://world.openfoodfacts.org/product/7627534916572"
@@ -63256,17 +63144,17 @@
    "label": "Qualité & Prix Mini Calzone Mozzarella e Prosciutto",
    "examples": "Qualité & Prix Mini Calzone Mozzarella e Prosciutto 1200 g",
    "packName": "Qualité & Prix Mini Calzone Mozzarella e Prosciutto",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": "UNBEFRIEDIGEND",
-   "points": 46,
+   "points": 51,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Schwein",
+   "ratedAs": "Weltweit ohne geprüfte Standards, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (EU, ohne Label). Übernommen von dieser Zutat. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Milchprodukte (Import, auch von ausserhalb der EU möglich, ohne Label), Schweinefleisch (EU, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610848157465"
    ],
@@ -63285,16 +63173,16 @@
    "examples": "Qualité & Prix Mini Calzone Mozzarella e Pomodoro",
    "packName": "Qualité & Prix Mini Calzone Mozzarella e Pomodoro",
    "origin": null,
-   "kind": "estimate",
-   "grade": null,
-   "points": 47,
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 51,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Milch",
+   "ratedAs": "Weltweit ohne geprüfte Standards, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Italien. Angenommen ist das EU-Gesetz.",
+   "note": "Laut Produktangaben: Milchprodukte (Import, auch von ausserhalb der EU möglich, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610848157458"
    ],
@@ -63561,7 +63449,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627534984861",
     "https://world.openfoodfacts.org/product/7613331548801"
@@ -63580,7 +63468,7 @@
    "label": "Bio 365 Tortelloni Tomate-Mozzarella",
    "examples": "Bio 365 Tortelloni Tomate-Mozzarella 400 g",
    "packName": "Bio 365 Tortelloni Tomate-Mozzarella",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -63618,7 +63506,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Milchprodukte (teilweise); nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610829195035"
    ],
@@ -63730,7 +63618,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Italien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label).",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in Italien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label).",
    "evidence": [
     "https://world.openfoodfacts.org/product/2114756006907"
    ],
@@ -63758,7 +63646,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Italien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label).",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in Italien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label).",
    "evidence": [
     "https://world.openfoodfacts.org/product/2415067008704"
    ],
@@ -64385,7 +64273,7 @@
    "label": "Bio Natura Tortelloni und Mezzelune",
    "examples": "Bio Natura Tortelloni Ricotta-Spinat 250 g, Bio Natura Mezzelune Käse 250 g",
    "packName": "Bio Natura Tortelloni und Mezzelune",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -64415,7 +64303,7 @@
    "label": "Aldi Bio Ravioli Tomate-Mozzarella",
    "examples": "Aldi Bio Ravioli Tomate-Mozzarella 250 g",
    "packName": "Aldi Bio Ravioli Tomate-Mozzarella",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -64600,7 +64488,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label).",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label).",
    "evidence": [
     "https://world.openfoodfacts.org/product/4099200163697",
     "https://world.openfoodfacts.org/product/4099200053929"
@@ -64787,7 +64675,7 @@
    "label": "HiPP Bio Gute-Nacht-Brei und Milchbrei",
    "examples": "HiPP Bio Milchreis pur 190 g, HiPP Bio Gute Nacht Brei 7-Korn 190 g, HiPP Bio Griessbrei pur 190 g",
    "packName": "HiPP Bio Gute-Nacht-Brei und Milchbrei",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -64821,7 +64709,7 @@
    "label": "HiPP Bio Babymenüs mit Poulet",
    "examples": "HiPP Bio Gemüsereis mit Poulet 190 g",
    "packName": "HiPP Bio Babymenüs mit Poulet",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 28,
@@ -64879,7 +64767,7 @@
    "label": "HiPP Bio Schinkennudeln mit Gemüse",
    "examples": "HiPP Bio Schinkennudeln mit Gemüse 220 g",
    "packName": "HiPP Bio Schinkennudeln mit Gemüse",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 29,
@@ -64907,7 +64795,7 @@
    "label": "HiPP Bio Babymenüs mit Kalbfleisch",
    "examples": "HiPP Bio Tomatennudeln mit Bio-Kalb 250 g",
    "packName": "HiPP Bio Babymenüs mit Kalbfleisch",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -64936,7 +64824,7 @@
    "label": "HiPP Bio Babymenüs mit Rindfleisch",
    "examples": "HiPP Bio Spaghetti Bolognese 190 g, HiPP Bio Spaghetti Bolognese 250 g",
    "packName": "HiPP Bio Babymenüs mit Rindfleisch",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 31,
@@ -64967,7 +64855,7 @@
    "label": "HiPP Bio Combiotik",
    "examples": "HiPP Pre Bio Combiotik 600 g, HiPP 1 Bio Combiotik 600 g, HiPP 2 Bio Combiotik 600 g",
    "packName": "HiPP Bio Combiotik",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -65193,7 +65081,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19668/s/poulet-paniert-5113315/category/58/"
    ],
@@ -65278,7 +65166,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch).",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21493/s/bacon-burger-5114039/category/58/"
    ],
@@ -65563,7 +65451,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15811/s/cevapcici-vom-rind-5111100/category/67/"
    ],
@@ -65607,7 +65495,7 @@
    "category": "ready_meal",
    "fishType": null,
    "label": "Chef Select Tortelloni Spinat-Ricotta 400 g",
-   "examples": "Chef Select Tortelloni Spinat-Ricotta 400 g, Chef Select Tortelloni Spinat-Ricotta 400 g, Chef Select Tortelloni Spinat-Ricotta",
+   "examples": "Chef Select Tortelloni Spinat-Ricotta 400 g, Chef Select Tortelloni Spinat-Ricotta",
    "packName": "Chef Select Tortelloni Spinat-Ricotta 400 g",
    "origin": null,
    "kind": "estimate",
@@ -65639,7 +65527,7 @@
    "label": "Chef Select Bio Tortelloni, Ravioli und Tortellini",
    "examples": "Chef Select Bio Tortelloni Ricotta-Spinat, Tomate-Mozzarella 250 g, Chef Select Bio Tortelloni Ricotta & Spinat 250 g, Chef Select Bio Ravioli 250 g",
    "packName": "Chef Select Bio Tortelloni, Ravioli und Tortellini",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -65985,7 +65873,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Nicht bewertet: Schaf- oder Ziegenmilch.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Nicht bewertet: Büffelmilch.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/20682/s/pizza-margherita-6011832/category/67/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21614/s/pizza-0204675/category/67/"
@@ -66919,7 +66807,7 @@
    "category": "ice_cream",
    "fishType": null,
    "label": "Fun Cornets",
-   "examples": "Fun Cornet Vanille, Fun Cornet Vanille, Fun Cornet Erdbeer",
+   "examples": "Fun Cornet Vanille, Fun Cornet Erdbeer, Fun Petit Coloretto Mini-Cornets",
    "packName": "Fun Cornets",
    "origin": null,
    "kind": "estimate",
@@ -66931,7 +66819,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label).",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312436998",
     "https://world.openfoodfacts.org/product/7613312265598",
@@ -66942,7 +66830,7 @@
    "sorts": [
     "glace-cornet"
    ],
-   "search": "Fun Cornet Vanille (frühere Packung) | Fun Petit Coloretto Mini-Cornets"
+   "search": "Fun Cornet Vanille (frühere Packung)"
   },
   {
    "id": "mi105991a0",
@@ -68037,19 +67925,19 @@
    "category": "milk_drinks",
    "fishType": null,
    "label": "M-Budget Whey Proteinpulver Vanille",
-   "examples": "M-Budget Whey Proteinpulver Vanille, M-Budget Whey Proteinpulver Vanille",
+   "examples": "M-Budget Whey Proteinpulver Vanille",
    "packName": "M-Budget Whey Proteinpulver Vanille",
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 39,
+   "points": 47,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Milch",
+   "ratedAs": "EU Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186827013",
     "https://world.openfoodfacts.org/product/7613312320747"
@@ -68097,7 +67985,7 @@
    "label": "Alnatura Caffè Latte Macchiato",
    "examples": "Alnatura Caffè Latte Macchiato",
    "packName": "Alnatura Caffè Latte Macchiato",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -68621,7 +68509,7 @@
    "category": "yogurt_quark",
    "fishType": null,
    "label": "Migros Griessköpfli",
-   "examples": "Dessert Tradition Griessköpfli Himbeere, Dessert Tradition Griessköpfli Himbeere, Migros Griessköpfli grand mère",
+   "examples": "Dessert Tradition Griessköpfli Himbeere, Migros Griessköpfli grand mère",
    "packName": "Migros Griessköpfli (früher Dessert Tradition)",
    "origin": null,
    "kind": "estimate",
@@ -68714,7 +68602,7 @@
    "label": "Alnatura Milchreis",
    "examples": "Alnatura Milchreis Natur",
    "packName": "Alnatura Milchreis",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -69341,7 +69229,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841854634",
     "https://world.openfoodfacts.org/product/7624841632607",
@@ -69832,7 +69720,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht genau angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841988940"
    ],
@@ -69943,14 +69831,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 39,
+   "points": 47,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Milch",
+   "ratedAs": "EU Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613036153577",
     "https://www.coop.ch/en/food/frozen-products/ice-cream-desserts/ice-cream-in-tubs/c/m_0220",
@@ -70446,7 +70334,7 @@
    "category": "milk_drinks",
    "fishType": null,
    "label": "Prix Garantie Cold Coffee Macchiato",
-   "examples": "Prix Garantie Cold Coffee Macchiato 330 ml, Prix Garantie Cold Coffee Macchiato 330 ml",
+   "examples": "Prix Garantie Cold Coffee Macchiato 330 ml",
    "packName": "Prix Garantie Cold Coffee Macchiato",
    "origin": "Schweiz",
    "kind": "derived",
@@ -70475,7 +70363,7 @@
    "category": "yogurt_quark",
    "fishType": null,
    "label": "Fine Food Mousse au Chocolat",
-   "examples": "Fine Food Mousse au Chocolat 2x80 g, Fine Food Mousse au Chocolat 2x80 g",
+   "examples": "Fine Food Mousse au Chocolat 2x80 g",
    "packName": "Fine Food Mousse au Chocolat",
    "origin": "EU",
    "kind": "derived",
@@ -71177,7 +71065,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Italien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label).",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in Italien. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label).",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061458030533"
    ],
@@ -71663,7 +71551,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label).",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21613/s/vanille-doppelrahmglace-5114267/category/67/",
     "https://www.organisator.ch/en/marketing/2025-04-23/lidl-schweiz-buendelt-schweizer-produkte-unter-neuer-eigenmarke/",
@@ -72045,7 +71933,7 @@
    "label": "Gelatelli Bio Organic Hazelnut",
    "examples": "Gelatelli Bio Organic Hazelnut 200 g",
    "packName": "Gelatelli Bio Organic Hazelnut",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -72076,14 +71964,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 39,
+   "points": 47,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Milch",
+   "ratedAs": "EU Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16560/s/moevenpick-vanilla-dream-0003750/category/67/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/18711/s/moevenpick-swiss-chocolate-0003751/category/67/",
@@ -72116,7 +72004,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label).",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13348/s/frisco-extreme-cornets-0002947/category/67/",
     "https://world.openfoodfacts.org/product/7610026426536"
@@ -72292,14 +72180,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 39,
+   "points": 47,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Milch",
+   "ratedAs": "EU Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/11229/s/choco-drink-0005350/category/62/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/17696/s/choco-drink-multipack-5109789/category/62/",
@@ -72706,7 +72594,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label).",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029194005",
     "https://world.openfoodfacts.org/product/7610029209679"
@@ -72736,7 +72624,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://www.denner.ch/fr/actions/creme-glacee-vanille-bourbon~p1002238"
    ],
@@ -73071,14 +72959,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 39,
+   "points": 47,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Milch",
+   "ratedAs": "EU Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://www.aktionis.ch/deals/movenpick-glace-vanilla-dream-54",
     "https://www.aktionis.ch/deals/movenpick-glace-caramelita-28",
@@ -73110,7 +72998,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label).",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label).",
    "evidence": [
     "https://www.denner.ch/de/aktionen-und-sortiment/frisco-extreme-cornets-erdbeer-und-vanille~p661354",
     "https://www.denner.ch/de/aktionen-und-sortiment/frisco-extreme-cornets-schokolade-stracciatella~p661397",
@@ -73708,7 +73596,7 @@
    "label": "Alnatura Dinkel Butterkeks",
    "examples": "Alnatura Dinkel Butterkeks 150 g",
    "packName": "Alnatura Dinkel Butterkeks",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -74437,7 +74325,7 @@
    "label": "Migros Bio Gummibärli",
    "examples": "Migros Bio Gummibärli 150 g",
    "packName": "Migros Bio Gummibärli",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 29,
@@ -74465,7 +74353,7 @@
    "label": "Alnatura Fruchtgummi Himbeer",
    "examples": "Alnatura Fruchtgummi Himbeer 100 g",
    "packName": "Alnatura Fruchtgummi Himbeer",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 29,
@@ -74622,7 +74510,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-weltweit-ohne-gepruefte-standards/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Grossbritannien. Angenommen ist der STS-Wert für Länder ohne geprüfte Standards. Laut Produktangaben: Milchprodukte (EU, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in Grossbritannien. Angenommen ist der STS-Wert für Länder ohne geprüfte Standards. Laut Produktangaben: Milchprodukte (EU, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613269332688"
    ],
@@ -74933,7 +74821,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610849763610"
    ],
@@ -74961,7 +74849,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht genau angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627534008116",
     "https://world.openfoodfacts.org/product/7624841350464"
@@ -75046,7 +74934,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/huhnereier-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Eier. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
+   "note": "Herkunft nicht genau angegeben für: Eier. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610827619595"
    ],
@@ -75862,7 +75750,7 @@
    "label": "Aldi Bio Butter-Haferkekse",
    "examples": "Nature Active Bio Butter-Haferkekse 200 g",
    "packName": "Aldi Bio Butter-Haferkekse",
-   "origin": "EU",
+   "origin": null,
    "kind": "derived",
    "grade": null,
    "points": 30,
@@ -76315,7 +76203,7 @@
    "category": "bakery",
    "fishType": null,
    "label": "Wernli Guetzli",
-   "examples": "Wernli Guetzli, Wernli Guetzli, Wernli Popcorn Style 80 g",
+   "examples": "Wernli Guetzli, Wernli Popcorn Style 80 g",
    "packName": "Wernli Guetzli",
    "origin": null,
    "kind": "estimate",
@@ -76327,7 +76215,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte (teilweise). Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/22385/s/wernli-guetzli-5114868/category/66/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/12651/s/wernli-guetzli-5106083/category/66/",
@@ -76686,7 +76574,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht genau angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/12572/s/milka-schokoladentafeln-0005207/category/66/",
     "https://world.openfoodfacts.org/product/7622202040429",
@@ -77001,7 +76889,7 @@
    "category": "bakery",
    "fishType": null,
    "label": "Denner Petit Beurre mit Milchschokolade",
-   "examples": "Denner Petit Beurre Milchschokolade 150 g, Denner Petit Beurre Milchschokolade 150 g",
+   "examples": "Denner Petit Beurre Milchschokolade 150 g",
    "packName": "Denner Petit Beurre mit Milchschokolade",
    "origin": null,
    "kind": "estimate",

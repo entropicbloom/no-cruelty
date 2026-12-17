@@ -124,7 +124,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
         <section className="mt-7">
           <h2 className="text-[15px] font-medium text-muted">Geschätzt</h2>
           <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">
-            Die Herkunft oder Haltung ist nicht angegeben oder nicht bewertet. Gerechnet ist mit dem Gesetz des Herstellungslandes, bei möglichem Import oder ohne Angabe mit dem der EU.
+            Die Herkunft oder Haltung ist nicht angegeben oder nicht bewertet. Gerechnet ist meist mit dem EU-Gesetz, bei Milchprodukten aus der Schweiz mit dem Schweizer Gesetz. Die Annahme steht bei jedem Produkt.
           </p>
           <Items items={estimated} />
         </section>
@@ -155,8 +155,8 @@ export default function RankingPage({ params }: { params: { store: string; categ
             <>
               <p className="mt-1 text-[14px] leading-snug text-muted">
                 Tierwohl-Wert von 0 bis 100, mehr ist besser. 100 ist die Bestwertung des Schweizer Tierschutz STS. Ein «≥» heisst:
-                das Label selbst ist nicht bewertet, das Produkt erreicht mindestens diesen Wert. Ein «≈» heisst: geschätzt nach dem
-                Gesetz des Herstellungslandes oder der EU.
+                das Label selbst ist nicht bewertet, das Produkt erreicht mindestens diesen Wert. Ein «≈» heisst: geschätzt, die
+                Annahme steht beim Produkt.
               </p>
               <div className="mt-3">
                 <Scale animal={view.animal} law={law} />

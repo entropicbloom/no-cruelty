@@ -250,6 +250,75 @@ class MixEntry(unittest.TestCase):
         self.assertEqual(e["ratingKind"], "estimate")
         self.assertIn("Siegel Citterio Animal Welfare", e["noteDe"])
 
+    def test_organic_logo_is_no_eu_origin(self):
+        # the EU organic logo also stands on meat from Uruguay
+        e = C._mix_entry(line("Bio Bresaola", ("Rindfleisch", "beef", "EU-Bio", "Uruguay")), "charcuterie")
+        self.assertIsNone(e["origin"])
+        e = C._mix_entry(line("Bresaola", ("Rindfleisch", "beef", "EU ohne Label", "Italien")), "charcuterie")
+        self.assertEqual(e["origin"], "EU")
+
+    def test_dairy_with_possible_import_gets_eu_law(self):
+        r = line("Glace", ("Rahm", "milk", "unbekannt", "nicht angegeben"), made="Schweiz")
+        self.assertEqual(C._mix_entry(r, "ice_cream")["derivedFrom"]["label"], "CH-Gesetzgebung")
+        e = C._mix_entry({**r, "importPossible": True}, "ice_cream")
+        self.assertEqual(e["derivedFrom"]["label"], "EU Gesetzgebung")
+        self.assertIn("kann aber importiert sein", e["noteDe"])
+
+    def test_possible_import_also_holds_for_the_older_lines(self):
+        e = {"store": "coop", "category": "yogurt_quark", "brandLabel": "Fuchs Joghurt", "ratingKind": "none", "noteDe": "Herkunft der Milch nicht angegeben, daher keine Bewertung.", "origin": None}
+        C._PRODUCED["xx2"], C._IMPORT_POSSIBLE["xx2"] = "Schweiz", True
+        C.estimate_entry("xx2", e)
+        del C._PRODUCED["xx2"], C._IMPORT_POSSIBLE["xx2"]
+        self.assertEqual(e["derivedFrom"]["label"], "EU Gesetzgebung")
+
+    def test_buffalo_milk_is_named(self):
+        e = C._mix_entry(line("Mozzarella di Bufala", ("Büffelmilch", "milk", "andere Milch", "Italien")), "cheese")
+        self.assertIn("Büffelmilch", e["noteDe"])
+        self.assertNotIn("Ziegenmilch", e["noteDe"])
+        e = C._mix_entry(line("Feta", ("Schafmilch", "milk", "andere Milch", "Griechenland")), "cheese")
+        self.assertIn("Für Schaf- oder Ziegenmilch", e["noteDe"])
+        self.assertNotIn("Büffel", e["noteDe"])
+
+    def test_the_same_ingredient_is_not_both_stated_and_not_stated(self):
+        e = C._mix_entry(line("Käsekuchen", ("Rahm", "milk", "unbekannt", "nicht angegeben"), ("Gruyère", "milk", "CH ohne Label", "Schweiz"), made="Schweiz"), "snack")
+        self.assertIn("nicht angegeben für: Milchprodukte (teilweise).", e["noteDe"])
+        e = C._mix_entry(line("Schinkenpizza", ("Schinken", "pork", "CH ohne Label", "Schweiz"), ("Käse", "milk", "unbekannt", "nicht angegeben"), ("Mozzarella", "milk", "EU ohne Label", "Italien")), "ready_meal")
+        self.assertIn("Milchprodukte (teilweise)", e["noteDe"])
+
+    def test_a_vague_origin_is_not_called_missing(self):
+        e = C._mix_entry(line("Guetzli", ("Butter", "milk", "unbekannt", "«Europa», kein Land")), "bakery")
+        self.assertIn("Herkunft nicht genau angegeben für: Milchprodukte.", e["noteDe"])
+        self.assertNotIn("Herkunft nicht angegeben", e["noteDe"])
+
+    def test_a_mixed_origin_is_not_called_outside_the_eu(self):
+        for origin, text in (("EU oder Nicht-EU, kein Land", "Import, auch von ausserhalb der EU möglich, ohne Label"), ("Brasilien oder Ungarn", "auch von ausserhalb der EU möglich"),
+                             ("Schweiz, teils Brasilien", "auch von ausserhalb der EU möglich"), ("Brasilien", "Import von ausserhalb der EU, ohne Label"),
+                             ("Import von ausserhalb der EU", "Import von ausserhalb der EU, ohne Label"), ("Nicht-EU", "Import von ausserhalb der EU, ohne Label")):
+            e = C._mix_entry(line("Suppe", ("Rindfleisch", "beef", "Import ohne Label", origin)), "soup_sauce")
+            self.assertIn(text, e["noteDe"], origin)
+
+    def test_note_says_every_sentence_once(self):
+        e = C._mix_entry(line("Poulet Hot Dog", ("Poulet", "chicken", "unbekannt", "nicht angegeben"), ("Truten", "turkey", "unbekannt", "nicht angegeben"), made="Schweiz"), "charcuterie")
+        self.assertEqual(e["noteDe"].count("Hergestellt in der Schweiz"), 1)
+        self.assertEqual(e["noteDe"].count("Angenommen ist vorsichtig das EU-Gesetz."), 1)
+        self.assertIn("wie Poulet", e["noteDe"])
+
+    def test_only_one_organic_ingredient(self):
+        e = C._mix_entry(line("Lasagne Bolognese", ("Rindfleisch (aus biologischer Landwirtschaft)", "beef", "unbekannt", "nicht angegeben")), "ready_meal")
+        self.assertEqual(e["matrix"]["label"], "EU-Bio")
+        self.assertIn("Bio-Zutaten erfüllen", e["noteDe"])
+        self.assertNotIn("Bio-Produkte", e["noteDe"])
+
+    def test_brand_promise_and_assumptions_are_named(self):
+        e = C._mix_entry(line("Qualité Suisse Salami", ("Schweinefleisch", "pork", "CH ohne Label", "Schweiz (Lidl-Marke Qualité Suisse)")), "charcuterie")
+        self.assertIn("80 Prozent", e["noteDe"])
+        e = C._mix_entry({**line("Knoblauchwurst", ("Schweinefleisch", "pork", "IP-Suisse", "Schweiz")), "caveat": "Die Tierart ist angenommen."}, "charcuterie")
+        self.assertTrue(e["noteDe"].endswith("Die Tierart ist angenommen."))
+
+    def test_examples_are_listed_once(self):
+        e = C._mix_entry({**line("Cervelas", ("Schweinefleisch", "pork", "CH ohne Label", "Schweiz")), "examples": ["Alpina Cervelas (200 g)", "Alpina Cervelas (400 g)", "Bell Cervelas"]}, "charcuterie")
+        self.assertEqual(e["_label"][1], "Alpina Cervelas, Bell Cervelas")
+
     def test_zone(self):
         self.assertEqual([C._zone(x) for x in ("Schweiz", "Italien", "Deutschland oder Polen", "EU", "Südkorea", "Grossbritannien", None, "Schweiz oder Deutschland")],
                          ["CH", "EU", "EU", "EU", "WORLD", "WORLD", None, "EU"])

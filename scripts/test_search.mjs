@@ -57,6 +57,10 @@ try {
       const near = (r.corrected ?? "").split(" ").every((w) => !w || distance(shop.norm(q), w.slice(0, q.length), 2) <= 2);
       ok(near, `${st.id}: «${q}» is not corrected to an unrelated word (${r.corrected ?? "no correction"}, ${r.items.length} products)`);
     }
+  // short words: one edit away from the start of a longer word is another word, not a typo
+  for (const [st, q, wrong] of [["denner", "brie", "brioche"], ["aldi", "babybrei", "babybel"], ["coop", "tofu", "toffee"], ["denner", "feta", "fettarm"],
+    ["migros", "kägi", "kaninchen"], ["coop", "sugo", "sugus"], ["denner", "coop", "coppa"]])
+    ok(!(find(st, q).corrected ?? "").includes(wrong), `${st}: «${q}» is not corrected to «${wrong}»`);
   ok(find("coop", "xqzwv").items.length === 0 && !find("coop", "xqzwv").corrected, "nonsense finds nothing and is not corrected");
   ok(find("coop", "Mozarella").corrected === undefined ? sort(find("coop", "Mozarella"), "mozzarella") : /mozzarella/.test(find("coop", "Mozarella").corrected), "Mozarella finds Mozzarella");
   ok(!find("coop", "Reh").items.some((i) => /\breh/.test(i.t) === false), "a short word only matches word starts");

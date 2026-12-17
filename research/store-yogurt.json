@@ -461,8 +461,7 @@
     "examples": [
       "High Protein Pudding Schoko 400 g",
       "High Protein Crème Vanille 200 g",
-      "High Protein Crème Chocolat 200 g",
-      "High Protein Mousse au Chocolat 2x100 g"
+      "High Protein Crème Chocolat 200 g"
     ],
     "milkStandard": "CH ohne Label",
     "milkOrigin": "Schweiz (Pudding: teilentrahmte Schweizer Milch; Crème Chocolat: «Lait écrémé (Suisse), lait (Suisse)»)",
@@ -1426,7 +1425,6 @@
     "brandLabel": "Dr. Oetker Dessert und Italiamo Panna Cotta",
     "examples": [
       "Dr. Oetker Dessert",
-      "Italiamo Panna Cotta",
       "Italiamo Ricotta & Lemon Dessert"
     ],
     "milkStandard": "unbekannt",

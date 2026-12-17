@@ -8589,8 +8589,8 @@
    {
     "ingredient": "Mozzarella",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "Belgien, Grossbritannien, Niederlande"
+    "standard": "Import ohne Label",
+    "origin": "Belgien, Niederlande oder Grossbritannien"
    }
   ],
   "producedIn": "Italien",
@@ -8609,7 +8609,7 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Packungsfoto 2022. Milch aus EU-Ländern und Grossbritannien gemischt, darum kein EU-Standard."
+  "note": "Packungsfoto 2022: Mozzarella aus Belgien, Grossbritannien und den Niederlanden. Wegen Grossbritannien gilt der Wert für Länder ausserhalb der EU."
  },
  {
   "store": "coop",
@@ -8625,8 +8625,8 @@
    {
     "ingredient": "Mozzarella",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "Belgien, Grossbritannien, Niederlande"
+    "standard": "Import ohne Label",
+    "origin": "Belgien, Niederlande oder Grossbritannien"
    }
   ],
   "producedIn": "Italien",
@@ -8645,7 +8645,7 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Packungsfoto 2022. Milch aus EU-Ländern und Grossbritannien gemischt, darum kein EU-Standard."
+  "note": "Packungsfoto 2022: Mozzarella aus Belgien, Grossbritannien und den Niederlanden. Wegen Grossbritannien gilt der Wert für Länder ausserhalb der EU."
  },
  {
   "store": "coop",

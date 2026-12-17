@@ -65,7 +65,8 @@
  },
  "co188f88cb": {
   "producedIn": "Schweiz",
-  "source": "research/store-yogurt.json: Open Food Facts: hergestellt in Rorschach (CH-2437), Herkunftsfeld «EU, Schweiz» (https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/fuchs-plain-yogurt/p/5866079)"
+  "source": "research/store-yogurt.json: Open Food Facts: hergestellt in Rorschach (CH-2437), Herkunftsfeld «EU, Schweiz» (https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/fuchs-plain-yogurt/p/5866079)",
+  "importPossible": true
  },
  "co1bb0d374": {
   "producedIn": "Italien",

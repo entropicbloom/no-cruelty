@@ -65,8 +65,9 @@ export default function Quellen() {
             <dd className="text-muted">
               Für Käse, Butter, Rahm und Joghurt übernehmen wir die Milch-Bewertung desselben Labels, nur bei Kuhmilch. Für
               Wurst die Fleisch-Bewertung der enthaltenen Tierart, bei Mischungen die schlechteste. Für Teigwaren und Mayonnaise die
-              Bewertung der Eier, wenn der Hersteller sie angibt. Für Sandwiches, Salate, Snacks, Fertiggerichte, Suppen und Saucen die Bewertung der
-              Hauptzutat (Fleisch, sonst Käse oder Ei), bei mehreren die schlechteste, wenn ihre Herkunft angegeben ist. Bei Truthahn und Lamm die Bewertung des Standards, den das
+              Bewertung der Eier, wenn der Hersteller sie angibt. Für Fertigprodukte, Asia-Gerichte, Babynahrung, Glace, Milchgetränke, Süsses und Gebäck die Bewertung der
+              Hauptzutat (Fleisch, sonst Milch oder Ei), bei mehreren die schlechteste, wenn ihre Herkunft angegeben ist. Bei Wurst und Paniertem
+              zählt nur das Fleisch. Bei Truthahn und Lamm die Bewertung des Standards, den das
               Fleisch erfüllt, zum Beispiel das Schweizer Gesetz.
             </dd>
           </div>
@@ -104,8 +105,10 @@ export default function Quellen() {
               Bei vielen Fertigprodukten, Käsen und Süsswaren steht nicht auf der Packung, woher Fleisch, Milch oder Eier stammen.
               Dann rechnen wir mit dem, was im Herstellungsland mindestens gilt: in der EU das EU-Gesetz, ausserhalb der EU der
               STS-Wert für Länder ohne geprüfte Standards. In der Schweiz hergestellte Milchprodukte erhalten den Wert des Schweizer
-              Gesetzes. Bei anderen Schweizer Produkten kann der Rohstoff importiert sein, deshalb gilt dort vorsichtig das EU-Gesetz,
-              ebenso wenn das Herstellungsland fehlt. Bio-Produkte erhalten den Wert von EU-Bio, Trutenfleisch aus der EU den von
+              Gesetzes, ausser etwas deutet auf importierte Milch hin. Das Schweizer Gesetz gilt auch für Schweizer Fleisch, dessen Tierart
+              nicht angegeben ist, mit dem schlechteren Wert von Schwein und Rind. Bei anderen Schweizer Produkten kann der Rohstoff importiert sein, deshalb gilt dort vorsichtig das EU-Gesetz,
+              ebenso wenn das Herstellungsland fehlt. Eier mit angegebener Haltung, aber ohne Land, erhalten den Wert der EU-Vorgabe für
+              Freiland- oder Bodenhaltung. Bio-Produkte erhalten den Wert von EU-Bio, Trutenfleisch aus der EU den von
               Poulet. Das ist unsere Annahme, keine Bewertung des STS. Geschätzte Werte stehen in einer eigenen Liste, ohne Stufe,
               und sind nie die beste Wahl.
             </dd>

@@ -2188,7 +2188,8 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Packung (Foto 2026): Molkenproteinkonzentrat 97% ohne Herkunft, «Élaboré en Suisse». Auf der früheren Packung stand «protéines de lactosérum (Suisse)», auf der neuen fehlt das."
+  "note": "Packung (Foto 2026): Molkenproteinkonzentrat 97% ohne Herkunft, «Élaboré en Suisse». Auf der früheren Packung stand «protéines de lactosérum (Suisse)», auf der neuen fehlt das.",
+  "importPossible": true
  },
  {
   "store": "migros",
@@ -5217,7 +5218,8 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Der Hersteller sagt Schweizer Milch und Rahm nur für Sorten mit Schweizerkreuz zu, und auf den gesehenen Packungen ist keines. Auf dem Becher steht «Full of Alpine Cream», ohne Land. Hergestellt wird laut Hersteller in Goldach SG, ausser Passion Fruit & Mango am Stiel. Coop-Seite nur im Suchindex gefunden."
+  "note": "Der Hersteller sagt Schweizer Milch und Rahm nur für Sorten mit Schweizerkreuz zu, und auf den gesehenen Packungen ist keines. Auf dem Becher steht «Full of Alpine Cream», ohne Land. Hergestellt wird laut Hersteller in Goldach SG, ausser Passion Fruit & Mango am Stiel. Coop-Seite nur im Suchindex gefunden.",
+  "importPossible": true
  },
  {
   "store": "coop",
@@ -8574,7 +8576,8 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Der Hersteller sagt Schweizer Milch und Rahm nur für Sorten mit Schweizerkreuz zu, und auf den gesehenen Packungen ist keines. Auf dem Becher steht «Full of Alpine Cream», ohne Land. Hergestellt wird laut Hersteller in Goldach SG, ausser Passion Fruit & Mango am Stiel."
+  "note": "Der Hersteller sagt Schweizer Milch und Rahm nur für Sorten mit Schweizerkreuz zu, und auf den gesehenen Packungen ist keines. Auf dem Becher steht «Full of Alpine Cream», ohne Land. Hergestellt wird laut Hersteller in Goldach SG, ausser Passion Fruit & Mango am Stiel.",
+  "importPossible": true
  },
  {
   "store": "lidl",
@@ -8969,7 +8972,8 @@
   ],
   "replaces": [],
   "confidence": "high",
-  "note": "Hergestellt in der Schweiz (Mopro Luzern, CH 2406). Frühere Packungen trugen das Logo Suisse Garantie, auf den neueren ist es nicht mehr zu sehen; auch eine Herkunft der Milch fehlt."
+  "note": "Hergestellt in der Schweiz (Mopro Luzern, CH 2406). Frühere Packungen trugen das Logo Suisse Garantie, auf den neueren ist es nicht mehr zu sehen; auch eine Herkunft der Milch fehlt.",
+  "importPossible": true
  },
  {
   "store": "lidl",
@@ -10105,7 +10109,8 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Der Hersteller sagt Schweizer Milch und Rahm nur für Sorten mit Schweizerkreuz zu, und auf den gesehenen Packungen ist keines. Auf dem Becher steht «Full of Alpine Cream», ohne Land. Hergestellt wird laut Hersteller in Goldach SG, ausser Passion Fruit & Mango am Stiel."
+  "note": "Der Hersteller sagt Schweizer Milch und Rahm nur für Sorten mit Schweizerkreuz zu, und auf den gesehenen Packungen ist keines. Auf dem Becher steht «Full of Alpine Cream», ohne Land. Hergestellt wird laut Hersteller in Goldach SG, ausser Passion Fruit & Mango am Stiel.",
+  "importPossible": true
  },
  {
   "store": "denner",

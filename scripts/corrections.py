@@ -289,7 +289,7 @@ def _mayo_entry(r):
                  noteDe=(f"{what} laut Produktangaben, Herkunft nicht angegeben, daher keine Bewertung." if what
                          else "Haltung oder Herkunft der Eier nicht für die ganze Linie angegeben, daher keine Bewertung."))
     name = r["brandLabel"].split(" (")[0]
-    ex = ", ".join(x.split(" (")[0] for x in (r.get("examples") or [])[:3])
+    ex = ", ".join(list(dict.fromkeys(x.split(" (")[0] for x in r.get("examples") or []))[:3])
     e["_label"] = [name, ex or None]
     return e
 
@@ -345,6 +345,18 @@ _CC_KOMPASS = {"Knospe": "Knospe (Bio-Suisse)", "Demeter": "Demeter", "KAGfreila
                "IP-Suisse": "IP-Suisse Wiesenmilch", "Suisse Garantie": "Suisse Garantie"}
 
 
+_OTHER_MILK = "andere Milch"  # sheep's, goat's or buffalo milk (feta, pecorino): the STS milk rating is for cow's milk only
+
+
+def _other_milk(ings, label):
+    """Name of the milk no source rates, for the notes."""
+    text = " ".join(i["ingredient"] for i in ings if i["standard"] == _OTHER_MILK)
+    if not re.search(r"büffel|bufala|schaf|ziege|geiss|chèvre|brebis", text, re.I):
+        text = label
+    buffalo, other = re.search(r"büffel|bufala", text, re.I), re.search(r"schaf|ziege|geiss|chèvre|brebis|feta|pecorino", text, re.I)
+    return "Schaf-, Ziegen- oder Büffelmilch" if buffalo and other else "Büffelmilch" if buffalo else "Schaf- oder Ziegenmilch"
+
+
 # display names where the default (text before the first bracket) would collide
 _NAME = {
     "Danone Activia (hergestellt in Deutschland) und Oikos": "Danone Activia aus Deutschland, Oikos",
@@ -384,14 +396,14 @@ def _cc_entry(r, category="cream_cheese"):
         e.update(ratingKind="derived", derivedFrom=kompass("milk", "EU Gesetzgebung"),
                  noteDe="Milch aus der EU ohne Tierwohl-Label laut Produktangaben, gezeigt ist das EU-Gesetz.")
     elif std == "andere Milch":
-        e.update(ratingKind="none", noteDe="Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.")
+        e.update(ratingKind="none", noteDe=f"Die STS-Milchbewertung gilt nur für Kuhmilch. Für {_other_milk([], r['brandLabel'])} gibt es keine Bewertung.")
     else:
         made = r.get("milkOrigin") or ""
         e.update(ratingKind="none", noteDe="Herkunft der Milch nicht angegeben, daher keine Bewertung."
                  + (" Hergestellt in der Schweiz." if "schweiz" in made.lower() and "hergestellt" in made.lower() else ""))
     name = _NAME.get(r["brandLabel"]) or r["brandLabel"].split(" (")[0].replace(" / De la région", "")
     name = re.sub(r"\s+\d+\s?g\b", "", name).strip()
-    ex = ", ".join(x.split(" (")[0] for x in (r.get("examples") or [])[:3])
+    ex = ", ".join(list(dict.fromkeys(x.split(" (")[0] for x in r.get("examples") or []))[:3])
     e["_label"] = [name, ex or None]
     return e
 
@@ -493,7 +505,7 @@ def _made_in(made):
     return "in " + "".join(art.get(w.lower(), w) for w in re.split(r"(\s+|,)", made.strip()))
 
 
-def _estimate(ing, made, category):
+def _estimate(ing, made, category, import_possible=False):
     """(points, rating fields, assumption) for an ingredient without a rating of its own, None if there is nothing to go by."""
     sp, std = ing["species"], ing["standard"]
     if std == _OTHER_MILK or sp == "fish":
@@ -512,12 +524,12 @@ def _estimate(ing, made, category):
     if std in _STD_M and _STD_M[std] == "EU-Bio":
         pts, sp2 = max((_MP[(x, "EU-Bio")], x) for x in species)
         return pts, {"matrix": {"category": sp2, "label": "EU-Bio"}}, \
-            "Bio-Produkte erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023." + extra
+            f"{'Bio-Zutaten' if ing.get('onlyIngredient') else 'Bio-Produkte'} erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023." + extra
     if std in ("EU ohne Label", "Import ohne Label") or std in _SWISS:
         zone, why = ("CH" if std in _SWISS else "EU" if std.startswith("EU") else "WORLD"), f"Herkunft laut Produktangaben: {ing['origin']}. Angenommen ist"
     else:
         zone = _zone(made)
-        if zone == "CH" and not (sp == "milk" and category in _DAIRY):
+        if zone == "CH" and (import_possible or not (sp == "milk" and category in _DAIRY)):
             zone, why = "EU", f"Hergestellt {_made_in(made)}, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig"
         elif zone:
             why = f"Hergestellt {_made_in(made)}. Angenommen ist"
@@ -540,11 +552,17 @@ def entry_id(e):
 
 
 # catalog id -> country of production for lines researched before the field existed (research/produced-in.json)
-_PRODUCED = {k: v["producedIn"] for k, v in _json.loads((_R / "produced-in.json").read_text()).items()} if (_R / "produced-in.json").exists() else {}
+_PRODUCED_RAW = _json.loads((_R / "produced-in.json").read_text()) if (_R / "produced-in.json").exists() else {}
+_PRODUCED = {k: v["producedIn"] for k, v in _PRODUCED_RAW.items()}
+# dairy made in Switzerland whose source points to imported milk (no cross, Swiss claim dropped): EU law instead of Swiss law
+_IMPORT_POSSIBLE = {k: True for k, v in _PRODUCED_RAW.items() if v.get("importPossible")}
 
 
-_OTHER_MILK = "andere Milch"  # sheep's or goat's milk (feta, pecorino): the STS milk rating is for cow's milk only
-_OTHER_MILK_NOTE = "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung."
+def _once(text):
+    """The text with every sentence once."""
+    return " ".join(dict.fromkeys(re.split(r"(?<=\.)\s+(?=[A-ZÄÖÜ])", text)))
+
+
 # an egg dish by its name; «Eiersalat» is one word, «Eierschwämmli» (chanterelles) is no egg dish
 _EGG_LINE = re.compile(r"\b(?:Ei|Eier|Egg|oeufs?)(?:\b|salat)", re.I)
 
@@ -558,6 +576,14 @@ def _what(i):
     if i["species"] in ("pork", "beef") and re.search(r"gelatine", i["ingredient"], re.I) and not re.search(r"fleisch|schinken|speck|wurst|salami|brät", i["ingredient"], re.I):
         return "Gelatine vom Schwein" if i["species"] == "pork" else "Gelatine vom Rind"
     return _SP_DE[i["species"]]
+
+
+def _std_de(i):
+    """Standard of an ingredient for the notes; an import that may also be from the EU or Switzerland is not «outside the EU»."""
+    places = re.findall(r"[\w-]+", re.split(r" \(|«", i.get("origin") or "")[0].lower())
+    if i["standard"] == "Import ohne Label" and "ausserhalb" not in places and any(p in _EU or p in ("eu", "schweiz") for p in places):
+        return "Import, auch von ausserhalb der EU möglich, ohne Label"
+    return _STD_DE.get(i["standard"], i["standard"])
 
 
 def _mix_entry(r, category):
@@ -574,11 +600,17 @@ def _mix_entry(r, category):
     e = {"store": r["store"], "category": category, "fishType": None, "brandLabel": r["brandLabel"],
          "origin": None, "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
          "evidence": r["evidence"] + ([r["retailerRule"]["url"]] if isinstance(r.get("retailerRule"), dict) and r["retailerRule"].get("url") else [])}
-    unknown_side = sorted({_what(i) for i in side if _rate(i["species"], i["standard"]) is None and i["standard"] != _OTHER_MILK})
+    # dairy can be listed twice, with and without an origin (e.g. Gruyère AOP and cream)
+    stated_names = {_what(i) for i in ings if _rate(i["species"], i["standard"])}
+    named = lambda i: _what(i) + (" (teilweise)" if _what(i) in stated_names else "")
+    other_milk = _other_milk(ings, r["brandLabel"])
+    unknown_side = sorted({named(i) for i in side if _rate(i["species"], i["standard"]) is None and i["standard"] != _OTHER_MILK})
     side_note = (f" Herkunft oder Haltung nicht angegeben für: {', '.join(unknown_side)}; nicht in der Bewertung." if unknown_side else "") \
-        + (f" Enthält Schaf- oder Ziegenmilch, nicht in der Bewertung." if any(i["standard"] == _OTHER_MILK for i in side) else "") \
+        + (f" Enthält {other_milk}, nicht in der Bewertung." if any(i["standard"] == _OTHER_MILK for i in side) else "") \
         + (f" Enthält auch {' und '.join(sorted({_what(i) for i in minor}))}, nicht in der Bewertung." if minor else "") \
-        + (" Enthält auch Fisch oder Meeresfrüchte, nicht in der Bewertung." if fish and meat else "")
+        + (" Enthält auch Fisch oder Meeresfrüchte, nicht in der Bewertung." if fish and meat else "") \
+        + (" «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe."
+           if any(i["standard"] == "CH ohne Label" and "Qualité Suisse" in (i.get("origin") or "") for i in ings) else "")
     if r.get("noAnimal"):
         e.update(ratingKind="plant", noteDe="Die Zutatenliste nennt keine tierische Zutat. Ob ein Aroma tierischen Ursprungs ist, steht meist nicht dabei.")
     elif not main:
@@ -597,43 +629,48 @@ def _mix_entry(r, category):
                  + (f" Laut Produktangaben: {facts}." if facts else "") + side_note)
     else:
         made = r.get("producedIn") or _PRODUCED.get(entry_id(e))
+        import_possible = r.get("importPossible") or _IMPORT_POSSIBLE.get(entry_id(e), False)
         known = [(i, x) for i in main if (x := _rate(i["species"], i["standard"]))]
         # an organic product without a stated origin meets at least the EU organic rules
         bio = re.search(r"\bbio\b", r["brandLabel"].split(" (")[0], re.I)
-        as_bio = lambda i: {**i, "standard": "EU-Bio"} if i["standard"] == "unbekannt" and (
+        as_bio = lambda i: {**i, "standard": "EU-Bio", "onlyIngredient": not bio} if i["standard"] == "unbekannt" and (
             bio or re.search(r"\bbio\b|biologisch", i["ingredient"], re.I)) else i
-        guess = [(i, x) for i in main if not _rate(i["species"], i["standard"]) and (x := _estimate(as_bio(i), made, category))]
+        guess = [(i, x) for i in main if not _rate(i["species"], i["standard"]) and (x := _estimate(as_bio(i), made, category, import_possible))]
         # sheep's or goat's milk, game, duck, horse: no source rates them
         never = [i for i in main if not any(i is k for k, _ in known + guess)]
-        never_note = (f" Nicht bewertet: {', '.join(sorted({'Schaf- oder Ziegenmilch' if i['standard'] == _OTHER_MILK else i['ingredient'] for i in never}))}."
+        never_note = (f" Nicht bewertet: {', '.join(sorted({other_milk if i['standard'] == _OTHER_MILK else i['ingredient'] for i in never}))}."
                       if never and (known or guess) else "")
         known_side = [(i, x) for i in side if (x := _rate(i["species"], i["standard"]))]
-        facts = sorted({f"{_what(i)} ({_STD_DE.get(i['standard'], i['standard'])})" for i, _ in known + known_side})
+        facts = sorted({f"{_what(i)} ({_std_de(i)})" for i, _ in known + known_side})
         if not known and not guess:
-            e.update(ratingKind="none", noteDe=(_OTHER_MILK_NOTE if any(i["standard"] == _OTHER_MILK for i in never)
+            e.update(ratingKind="none", noteDe=(f"Die STS-Milchbewertung gilt nur für Kuhmilch. Für {other_milk} gibt es keine Bewertung." if any(i["standard"] == _OTHER_MILK for i in never)
                      else "Enthält Fleisch einer Tierart ohne Tierwohl-Bewertung. Daher keine Bewertung.") + side_note)
         elif guess or never:
             # at least one main ingredient without a stated origin (or without any rating): an estimate, never a grade
-            open_ = sorted({_what(i) if i["species"] != "other" else i["ingredient"] for i, _ in guess if i["standard"] == "unbekannt"})
+            open_names = lambda vague: ", ".join(sorted({named(i) if i["species"] != "other" else i["ingredient"] for i, _ in guess
+                                                         if i["standard"] == "unbekannt" and _stated(i.get("origin")) == vague}))
+            missing, vague = open_names(False), open_names(True)
             _, fields = max([(x[0], x[1]) for _, x in known + known_side + guess], key=lambda t: t[0])
             fields = {k: v for k, v in fields.items() if k != "_floor"}
             many = len({(i["species"], x[0]) for i, x in known + known_side + guess}) > 1
             e.update(ratingKind="estimate", **fields,
                      noteDe=" ".join(filter(None, [
-                         f"Herkunft nicht angegeben für: {', '.join(open_)}." if open_ else "",
-                         " ".join(dict.fromkeys(x[2] for _, x in guess)),
+                         f"Herkunft nicht angegeben für: {missing}." if missing else "",
+                         f"Herkunft nicht genau angegeben für: {vague}." if vague else "",
+                         _once(" ".join(x[2] for _, x in guess)),
                          f"Laut Produktangaben: {', '.join(facts)}." if facts else "",
                          "Gezeigt ist der schlechteste dieser Werte." if many else ""])) + never_note + side_note)
         else:
             rated = known + known_side
             worst_i, (pts, fields) = max(rated, key=lambda t: t[1][0])
             floor = fields.pop("_floor", False)
-            parts = sorted({f"{_what(i)} ({_STD_DE.get(i['standard'], i['standard'])})" for i, _ in rated})
+            parts = sorted({f"{_what(i)} ({_std_de(i)})" for i, _ in rated})
             what = ", ".join(parts)
             why = "" if not floor else f" {BIO_RAUS}" if worst_i["standard"] == "CH-Bio ohne Knospe" else \
                 " Das Label ist für diese Tierart nicht bewertet, gezeigt ist der Mindestwert."
             e.update(ratingKind="floor" if floor else "derived", **fields,
-                     origin="CH" if worst_i["standard"].startswith("CH") else ("EU" if worst_i["standard"].startswith("EU") else None),
+                     # not for EU-Bio: its logo also stands on imports from outside the EU
+                     origin="CH" if worst_i["standard"].startswith("CH") else ("EU" if worst_i["standard"] == "EU ohne Label" else None),
                      noteDe=f"Laut Produktangaben: {what}. " + (f"Gezeigt ist die schlechteste dieser Zutaten ({_what(worst_i)})." if len(parts) > 1 else "Übernommen von dieser Zutat.")
                             + why + side_note)
     # a brand's own welfare seal that STS has not rated: named in the note; the law of a stated origin becomes a minimum
@@ -643,10 +680,12 @@ def _mix_entry(r, category):
             e["noteDe"] = "Gezeigt ist deshalb, was das Gesetz am Herkunftsort mindestens verlangt. " + e["noteDe"].replace("ohne Label", "ohne bewertetes Label")
         e["noteDe"] = f"{r['seal']['text']} {e['noteDe']}"
         e["evidence"] = [*e["evidence"], r["seal"]["url"]]
+    if r.get("caveat"):  # what the line assumes, in words for the reader
+        e["noteDe"] += " " + r["caveat"]
     if e["ratingKind"] == "floor" and e.get("derivedFrom"):  # the build looks a minimum up by this field
         e["kompassLabel"] = e["derivedFrom"]["label"]
     name = r["brandLabel"].split(" (")[0]
-    ex = ", ".join(x.split(" (")[0] for x in (r.get("examples") or [])[:3])
+    ex = ", ".join(list(dict.fromkeys(x.split(" (")[0] for x in r.get("examples") or []))[:3])
     e["_label"] = [name, ex or None]
     for k in ("sorts", "products"):
         if r.get(k):
@@ -710,7 +749,7 @@ def _fish_brand_entry(r):
          "kompassLabel": None, "derivedFrom": None, "ratingKind": "none", "confidence": r["confidence"],
          "evidence": list(dict.fromkeys(urls)),
          "noteDe": " ".join([head] + facts + ([f"Marke: {pol['text']}"] if pol.get("text") else []))}
-    ex = ", ".join(x.split(" (")[0] for x in (r.get("examples") or [])[:3])
+    ex = ", ".join(list(dict.fromkeys(x.split(" (")[0] for x in r.get("examples") or []))[:3])
     e["_label"] = [r["brandLabel"].split(" (")[0], ex or None]
     return e
 
@@ -723,7 +762,8 @@ if _FB_PATH.exists():
 _RM_PATH = _R / "store-ready-meals.json"
 if _RM_PATH.exists():
     ADD += _mix_entries(_RM_PATH, "ready_meal")
-    REMOVE |= {"de94fc20de"}  # Hero Eier-Ravioli (Denner) was under Teigwaren; now a ready meal rated by its meat
+    # Hero Eier-Ravioli (Denner) was under Teigwaren, Hero Fleischkäse twice; both are ready meals rated by their meat
+    REMOVE |= {"de94fc20de", "de58d6fb0e"}
 
 # Salate, Snacks und Apéro, Suppen und Saucen, and a top-up of canned meat and meat spreads for the
 # Fertiggerichte (research/store-*.json, 2026-12-16, checked by a second agent): same rule as sandwiches.
@@ -779,7 +819,7 @@ def estimate_entry(iid, e):
     if re.search(r"\bbio\b", e["brandLabel"], re.I):
         std = "EU-Bio"
     made = _PRODUCED.get(iid) or ("Schweiz" if "Hergestellt in der Schweiz" in (e.get("noteDe") or "") else None)
-    x = _estimate({"ingredient": name, "species": sp, "standard": std, "origin": origin}, made, e["category"])
+    x = _estimate({"ingredient": name, "species": sp, "standard": std, "origin": origin}, made, e["category"], _IMPORT_POSSIBLE.get(iid, False))
     if not x:
         return
     _, fields, why = x

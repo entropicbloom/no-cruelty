@@ -749,7 +749,7 @@ null
 ],
 "al55e1605b": [
 "Charcuterie Import",
-null
+"Gourmet Finest Cuisine, Il Tagliere del Re, Arlberger"
 ],
 "al4996ce39": [
 "Charcuterie ohne Marke, Import",
@@ -955,10 +955,6 @@ null
 "Qualité Suisse Charcuterie",
 "Rohschinken, Salsiz, Landjäger"
 ],
-"li5d969173": [
-"Dulano",
-null
-],
 "li62f5c044": [
 "Italiamo / Deluxe Charcuterie Italien",
 "Parma, San Daniele, Salame"
@@ -966,10 +962,6 @@ null
 "li33ed434f": [
 "Charcuterie Spanien",
 "Jamón Ibérico, Fuet"
-],
-"lia4b837b8": [
-"Schweizer Markenwurst",
-"Malbuner, Grischuna"
 ],
 "lia1e26589": [
 "Lidl Bio Eier Schweiz",
@@ -1155,13 +1147,9 @@ null
 "Denner Wurstwaren",
 null
 ],
-"de58d6fb0e": [
-"Hero Fleischkäse",
-null
-],
 "de014f6b0c": [
-"Schweizer Wurstwaren ohne Label",
-"Rapelli, Grischuna, Rolli"
+"Boucherie Rolli Wurstwaren",
+"Rahmblutwurst"
 ],
 "deb6591abc": [
 "Denner Trockenfleisch und Salami",
@@ -1262,5 +1250,9 @@ null
 "de68eb7faa": [
 "Denner Eierteigwaren",
 "keine Käfigeier"
+],
+"li3c6eb8ae": [
+"Dr. Oetker und Italiamo Dessert",
+"Italiamo Ricotta & Lemon Dessert"
 ]
 }

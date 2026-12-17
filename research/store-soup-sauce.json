@@ -1516,8 +1516,8 @@
       {
         "ingredient": "Rindfleischextrakt 3,5 %",
         "species": "beef",
-        "standard": "unbekannt",
-        "origin": "nicht gesichert (coop.ch-Suchsnippet: Brasilien; Packung bis 2021: «Rindfleischextrakt 3.5% (Italien)»)"
+        "standard": "Import ohne Label",
+        "origin": "Brasilien oder Italien, je nach Packung"
       }
     ],
     "retailerRule": null,
@@ -3248,8 +3248,8 @@
       {
         "ingredient": "Rindfleisch (Anteil nicht angegeben)",
         "species": "beef",
-        "standard": "unbekannt",
-        "origin": "EU oder Nicht-EU, kein Land («*Mit Rindfleisch aus EU/nicht-EU / avec viande de bœuf UE/non UE / con carne bovina proveniente da UE/non UE»)"
+        "standard": "Import ohne Label",
+        "origin": "EU oder Nicht-EU, kein Land"
       }
     ],
     "retailerRule": null,
@@ -3258,7 +3258,7 @@
       "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/800/4657cc4b-2f15-4f43-9199-e0b6e9bcec3d/Suppenwrfel%20Rind"
     ],
     "confidence": "high",
-    "note": "Packungsbild auf aldi-suisse.ch (dreisprachige Schweizer Packung «Klare Rindsuppe»): Fussnote zu «Hergestellt in Österreich*»: «*Mit Rindfleisch aus EU/nicht-EU». «Hergestellt in Österreich» ist der Produktionsort, keine Herkunft des Fleisches. Weil auch Nicht-EU möglich ist und kein Land genannt wird, ist der Standard unbekannt. Keine Zutatenliste auf der Produktseite.",
+    "note": "Packungsbild auf aldi-suisse.ch (dreisprachige Schweizer Packung «Klare Rindsuppe»): Fussnote zu «Hergestellt in Österreich*»: «*Mit Rindfleisch aus EU/nicht-EU». «Hergestellt in Österreich» ist der Produktionsort, keine Herkunft des Fleisches. Weil auch Nicht-EU möglich ist und kein Land genannt wird, gilt der Wert für Länder ohne geprüfte Standards. Keine Zutatenliste auf der Produktseite.",
     "products": [
       {
         "name": "Le Gusto Suppenwürfel, Rind 120 g (Aldi-Artikel 726620001)",

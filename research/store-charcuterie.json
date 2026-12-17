@@ -2321,14 +2321,14 @@
    {
     "ingredient": "Pouletfleisch",
     "species": "chicken",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben (steht nur auf der Packung)"
+    "standard": "Import ohne Label",
+    "origin": "Schweiz, teils Ungarn oder Brasilien (Packung von 2022)"
    },
    {
     "ingredient": "Trutenfleisch",
     "species": "turkey",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben (steht nur auf der Packung)"
+    "standard": "Import ohne Label",
+    "origin": "Ungarn oder Brasilien (Packung von 2022)"
    }
   ],
   "producedIn": "Schweiz",
@@ -3157,7 +3157,8 @@
   ],
   "replaces": [],
   "confidence": "low",
-  "note": "Packung von 2024 mit dem Marienkäfer von IP-SUISSE. Die Zutatenliste ist auf den Fotos nicht lesbar: Dass das Label auch für das Schweinefleisch gilt, ist von anderen IP-SUISSE Bratwürsten der Migros abgeleitet. Im aktuellen Online-Sortiment nicht gefunden."
+  "note": "Packung von 2024 mit dem Marienkäfer von IP-SUISSE. Die Zutatenliste ist auf den Fotos nicht lesbar: Dass das Label auch für das Schweinefleisch gilt, ist von anderen IP-SUISSE Bratwürsten der Migros abgeleitet. Im aktuellen Online-Sortiment nicht gefunden.",
+  "caveat": "Dass das Label auch für das Schweinefleisch gilt, ist angenommen."
  },
  {
   "store": "migros",
@@ -16309,8 +16310,8 @@
    {
     "ingredient": "Rindfleisch",
     "species": "beef",
-    "standard": "CH-Bio ohne Knospe",
-    "origin": "Schweiz (Lidl-Marke Qualité Suisse)"
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Rückseite nicht gesehen)"
    }
   ],
   "producedIn": "Schweiz",
@@ -16347,8 +16348,8 @@
    {
     "ingredient": "Schweinefleisch",
     "species": "pork",
-    "standard": "CH-Bio ohne Knospe",
-    "origin": "Schweiz (Lidl-Marke Qualité Suisse)"
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Rückseite nicht gesehen)"
    }
   ],
   "producedIn": "Schweiz",
@@ -17102,7 +17103,9 @@
     "checked": "2026-12-17"
    }
   ],
-  "replaces": [],
+  "replaces": [
+   "li5d969173"
+  ],
   "confidence": "medium",
   "note": "Frontfoto auf sortiment.lidl.ch ohne Angabe zur Fleischherkunft; Rückseite nicht gesehen. Auch die Tierart steht nicht auf der Vorderseite."
  },
@@ -18132,7 +18135,9 @@
     "checked": "2026-12-17"
    }
   ],
-  "replaces": [],
+  "replaces": [
+   "lia4b837b8"
+  ],
   "confidence": "medium",
   "note": "«Schweizer Fleisch» auf der Packungsvorderseite. Zutaten auf einer Packung von 2019: 34 % Rindfleisch, Speck, 28 % Schweinefleisch. Hersteller Ospelt, Bendern (Liechtenstein)."
  },
@@ -18644,7 +18649,8 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "IP-Suisse-Logo auf der Packung und auf denner.ch. Die Zutatenliste wurde nicht gesehen, als Tierart ist Schwein angenommen."
+  "note": "IP-Suisse-Logo auf der Packung und auf denner.ch. Die Zutatenliste wurde nicht gesehen, als Tierart ist Schwein angenommen.",
+  "caveat": "Die Zutatenliste haben wir nicht gesehen, Schwein ist angenommen."
  },
  {
   "store": "denner",
@@ -18804,7 +18810,8 @@
    "de27989eee"
   ],
   "confidence": "medium",
-  "note": "IP-Suisse auf denner.ch im Produktnamen und als Logo auf der Packung, vorne «Finest Beef». Die Zutatenliste wurde nicht gesehen; Salami aus Rindfleisch enthält oft auch Schweinespeck."
+  "note": "IP-Suisse auf denner.ch im Produktnamen und als Logo auf der Packung, vorne «Finest Beef». Die Zutatenliste wurde nicht gesehen; Salami aus Rindfleisch enthält oft auch Schweinespeck.",
+  "caveat": "Die Zutatenliste haben wir nicht gesehen. Salami aus Rindfleisch enthält oft auch Schweinespeck."
  },
  {
   "store": "denner",

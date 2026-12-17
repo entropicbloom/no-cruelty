@@ -52,7 +52,7 @@ RX = {
     "chips": r"\bchips|cracker|stängeli|flips|snips",
     "wrap": r"wrap|burrito|dürüm|tortilla|fajita|piadina", "schinkensandwich": r"schinken|jambon|prosciutto|\bham\b", "pouletsandwich": r"poulet|chicken", "thonsandwich": r"thon|thunfisch|tuna", "eiersandwich": r"\bei(?:er)?\b|\begg|oeuf",
     "bouillon": r"bouillon|brühe|\bfond\b", "bratensauce": r"bratensauce|\bjus\b|sauce brune|demi.?glace", "suppen": r"suppe|soup", "bolognese": r"bolognese|rag[uù]",
-    "pesto": r"pesto", "carbonara": r"carbonara|rahmsauce|formaggi|cream ?sauce|crème", "kaesesauce": r"käsesauce|cheddar|cheese|nacho",
+    "pesto": r"pesto", "carbonara": r"carbonara|rahmsauce|formaggi|cream ?sauce|sauce[^,]*cr[eè]me", "kaesesauce": r"käsesauce|cheddar|cheese|nacho",
     # Milchprodukte
     "joghurt": r"joghurt|jogurt|yog[h]?urt|activia|\blc1\b|hirz", "skyr": r"skyr", "quark": r"quark", "joghurtdrink": r"actimel|kefir|trinkjog|jog[h]?urt ?drink|drink|yakult",
     "tiramisu": r"tiramis", "panna-cotta": r"panna ?cotta", "pudding": r"pudding|crème|creme|flan|danette|köpfli|dessert", "mousse": r"mousse", "creme-brulee": r"cr[eè]me br[uû]l[eé]e", "milchreis": r"milchreis|griess|reisdessert",

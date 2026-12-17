@@ -88,12 +88,13 @@ export function distance(a: string, b: string, max: number): number {
 function correct(tok: string, vocab: Map<string, number>): string {
   if (tok.length < 4) return tok;
   for (const w of vocab.keys()) if (fits(w, tok)) return tok;
-  const max = tok.length >= 8 ? 2 : 1;
+  const max = tok.length >= 9 ? 2 : 1;
   let best = tok, bestD = max + 1, bestN = 0;
   for (const [w, n] of vocab) {
     if (w.length < 4 || w[0] !== tok[0]) continue;
     // also compare with the start of a longer word: the query may still be unfinished
-    const d = Math.min(distance(tok, w, max), w.length > tok.length ? distance(tok, w.slice(0, tok.length), max) : max + 1);
+    // (not for short queries, there one letter makes another word: brie, brio|che)
+    const d = Math.min(distance(tok, w, max), tok.length >= 6 && w.length > tok.length ? distance(tok, w.slice(0, tok.length), max) : max + 1);
     if (d <= max && (d < bestD || (d === bestD && n > bestN))) [best, bestD, bestN] = [w, d, n];
   }
   return best;
