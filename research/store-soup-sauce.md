@@ -94,3 +94,5 @@ Nicht geprüft:
 - Das Alter des Packungsfotos der Le-Gusto-Suppenwürfel (das Bild liegt seit 2026-09 auf dem Aldi-Bildserver, das Fotodatum ist unbekannt).
 - Ob die Knorr-Stangen-Trios dieselben Würfel wie die 10er-Packungen enthalten.
 - Weitere Knorr-Artikel, die Aldi ab 21.12.2026 anbietet (Bratensauce «s'Wunder», Beutelsuppen-Trios, übrige Saucen-Trios), wurden nicht neu aufgenommen.
+
+Nachtrag 2026-12-17: Geschützte EU-Käse (Grana Padano, Parmigiano Reggiano, Comté) gelten jetzt als «EU ohne Label», auch wenn die Packung kein Land nennt. Das Pflichtenheft verlangt Milch aus dem Ursprungsgebiet. Vorher galten sie als unbekannt; betroffen sind Linien, deren Käse nur aus solchen Sorten besteht.

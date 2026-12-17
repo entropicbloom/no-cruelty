@@ -543,6 +543,13 @@ def _stated(o):
     return bool(o) and not str(o).lower().startswith(("nicht angegeben", "unbekannt"))
 
 
+def _what(i):
+    """Ingredient name for the notes: gelatine from pigs is not «Schweinefleisch»."""
+    if i["species"] in ("pork", "beef") and re.search(r"gelatine", i["ingredient"], re.I) and not re.search(r"fleisch|schinken|speck|wurst|salami|brät", i["ingredient"], re.I):
+        return "Gelatine vom Schwein" if i["species"] == "pork" else "Gelatine vom Rind"
+    return _SP_DE[i["species"]]
+
+
 def _mix_entry(r, category):
     ings = [i for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
     meat = [i for i in ings if i["species"] in _MEAT]
@@ -554,7 +561,7 @@ def _mix_entry(r, category):
     e = {"store": r["store"], "category": category, "fishType": None, "brandLabel": r["brandLabel"],
          "origin": None, "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
          "evidence": r["evidence"] + ([r["retailerRule"]["url"]] if isinstance(r.get("retailerRule"), dict) and r["retailerRule"].get("url") else [])}
-    unknown_side = sorted({_SP_DE[i["species"]] for i in side if _rate(i["species"], i["standard"]) is None and i["standard"] != _OTHER_MILK})
+    unknown_side = sorted({_what(i) for i in side if _rate(i["species"], i["standard"]) is None and i["standard"] != _OTHER_MILK})
     side_note = (f" Herkunft oder Haltung nicht angegeben für: {', '.join(unknown_side)}; nicht in der Bewertung." if unknown_side else "") \
         + (f" Enthält Schaf- oder Ziegenmilch, nicht in der Bewertung." if any(i["standard"] == _OTHER_MILK for i in side) else "")
     if not main:
@@ -576,13 +583,13 @@ def _mix_entry(r, category):
         never = [i for i in main if not any(i is k for k, _ in known + guess)]
         never_note = (f" Nicht bewertet: {', '.join(sorted({'Schaf- oder Ziegenmilch' if i['standard'] == _OTHER_MILK else i['ingredient'] for i in never}))}."
                       if never and (known or guess) else "")
-        facts = sorted({f"{_SP_DE[i['species']]} ({_STD_DE.get(i['standard'], i['standard'])})" for i, _ in known})
+        facts = sorted({f"{_what(i)} ({_STD_DE.get(i['standard'], i['standard'])})" for i, _ in known})
         if not known and not guess:
             e.update(ratingKind="none", noteDe=(_OTHER_MILK_NOTE if any(i["standard"] == _OTHER_MILK for i in never)
                      else "Enthält Fleisch einer Tierart ohne Tierwohl-Bewertung. Daher keine Bewertung.") + side_note)
         elif guess or never:
             # at least one main ingredient without a stated origin (or without any rating): an estimate, never a grade
-            open_ = sorted({_SP_DE[i["species"]] if i["species"] != "other" else i["ingredient"] for i, _ in guess if i["standard"] == "unbekannt"})
+            open_ = sorted({_what(i) if i["species"] != "other" else i["ingredient"] for i, _ in guess if i["standard"] == "unbekannt"})
             _, fields = max([(x[0], x[1]) for _, x in known + guess], key=lambda t: t[0])
             fields = {k: v for k, v in fields.items() if k != "_floor"}
             many = len({(i["species"], x[0]) for i, x in known + guess}) > 1
@@ -596,13 +603,13 @@ def _mix_entry(r, category):
             rated = known + [(i, x) for i in side if (x := _rate(i["species"], i["standard"]))]
             worst_i, (pts, fields) = max(rated, key=lambda t: t[1][0])
             floor = fields.pop("_floor", False)
-            parts = sorted({f"{_SP_DE[i['species']]} ({_STD_DE.get(i['standard'], i['standard'])})" for i, _ in rated})
+            parts = sorted({f"{_what(i)} ({_STD_DE.get(i['standard'], i['standard'])})" for i, _ in rated})
             what = ", ".join(parts)
             why = "" if not floor else f" {BIO_RAUS}" if worst_i["standard"] == "CH-Bio ohne Knospe" else \
                 " Das Label ist für diese Tierart nicht bewertet, gezeigt ist der Mindestwert."
             e.update(ratingKind="floor" if floor else "derived", **fields,
                      origin="CH" if worst_i["standard"].startswith("CH") else ("EU" if worst_i["standard"].startswith("EU") else None),
-                     noteDe=f"Laut Produktangaben: {what}. " + (f"Gezeigt ist die schlechteste dieser Zutaten ({_SP_DE[worst_i['species']]})." if len(parts) > 1 else "Übernommen von dieser Zutat.")
+                     noteDe=f"Laut Produktangaben: {what}. " + (f"Gezeigt ist die schlechteste dieser Zutaten ({_what(worst_i)})." if len(parts) > 1 else "Übernommen von dieser Zutat.")
                             + why + side_note)
     # a brand's own welfare seal that STS has not rated: named in the note; the law of a stated origin becomes a minimum
     if r.get("seal"):

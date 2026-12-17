@@ -1724,6 +1724,15 @@
           ]
         },
         {
+          "id": "meringues",
+          "name": "Meringues",
+          "keywords": [
+            "baiser",
+            "merengue"
+          ],
+          "product": "egg"
+        },
+        {
           "id": "waffeln",
           "name": "Waffeln"
         },

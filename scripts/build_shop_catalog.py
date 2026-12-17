@@ -95,12 +95,25 @@ SOURCES = [
     },
 ]
 
+# Assortment date of the groups researched later than the rest (`meta.date`)
+CATEGORY_STAND = {**dict.fromkeys(("salad", "snack", "soup_sauce"), "2026-12-16"),
+                  **dict.fromkeys(("cheese", "charcuterie", "asia", "ready_meal", "breaded", "baby", "milk_drinks", "yogurt_quark", "ice_cream",
+                                   "chocolate", "sweets", "bakery"), "2026-12-17")}
+
 CATEGORY_NOTES = {
     "sandwich": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "ready_meal": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "salad": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiersalaten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Das Ei in der Mayonnaise zählt, wenn es die einzige tierische Zutat ist. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "snack": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "soup_sauce": "Bewertet nach dem Fleisch, bei Bouillon und Bratensauce nach Fleischextrakt oder Fett, ohne Fleisch nach Rahm, Käse oder Butter; bei mehreren Zutaten zählt die schlechteste. Fleischextrakt als Würze neben Fleisch oder Rahm zählt nicht. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), bei Suppen und Saucen ist sie deshalb selten angegeben.",
+    "asia": "Bewertet nach dem Fleisch, ohne Fleisch nach Ei oder Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Fisch und Crevetten sind hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "breaded": "Bewertet nach dem Fleisch; enthält das Produkt auch Käse, zählt die schlechteste Zutat. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "baby": "Bewertet nach dem Fleisch, ohne Fleisch nach der Milch; bei mehreren Zutaten zählt die schlechteste.",
+    "milk_drinks": "Milchgetränke übernehmen die Milch-Bewertung des Labels, ohne Label gilt das Gesetz des Landes, aus dem die Milch kommt.",
+    "ice_cream": "Bewertet nach Milch und Rahm. Ei zählt nur, wenn seine Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "chocolate": "Bewertet nach der Milch. Dunkle Schokolade ohne Milch ist nicht aufgeführt. «Hergestellt in der Schweiz» sagt nichts über die Herkunft der Milch. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "sweets": "Bewertet nach der Gelatine (meist vom Schwein) oder der Milch. Sorten ohne Gelatine sind nicht aufgeführt. Die Herkunft der Gelatine steht fast nie auf der Packung.",
+    "bakery": "Bewertet nach Butter, Milch oder Rahm, ohne Milchprodukte nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei neben Butter zählt nur, wenn seine Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "turkey": "Die Werte für Truthahn beruhen auf STS-Punkten von 2023 (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "lamb": "Die Werte für Lamm beruhen auf dem STS-Wert von 2023 für Schweizer Lamm (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "other_meat": "Für Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung von Labels.",
@@ -358,7 +371,7 @@ catalog = {
     "sources": SOURCES,
     "categoryNotes": CATEGORY_NOTES,
     # assortment checked later than `generated` (research/store-salad.md, store-snack.md, store-soup-sauce.md)
-    "categoryStand": {"salad": "2026-12-16", "snack": "2026-12-16", "soup_sauce": "2026-12-16"},
+    "categoryStand": CATEGORY_STAND,
     "items": items,
 }
 (ROOT / "data" / "shop-catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")

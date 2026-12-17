@@ -26,3 +26,5 @@ Zwei Agenten haben die Einträge gegen die Quellen geprüft. Korrigiert:
 - Entfernt (alte oder nicht belegte Packungen, falscher Laden): Roberto Ravioli, Naturaplan Bio Tortelloni di carne, Naturaplan Bio Ravioli alla Napoletana (Dose), Coop Pizza Prosciutto Naturafarm, Qualité & Prix Pizza Prosciutto; aldi: Good Choice Fertiggerichte gekühlt (Rind, Wildschwein, Poulet); aldi: Cucina Nobile Spaghetti Carbonara; lidl: Chef Select Ravioli ricotta & spinaci (La pasta del castello, Ticino); lidl: Combino Ravioli Napoli (Dose); lidl: Chef Select Bio Tortelloni; denner: Forster Rindsgulasch mit Teigwaren.
 
 Nicht geprüft: Packungen im Laden, wörtliche coop.ch-Seiten, Packungsfotos bei Lidl, Verfügbarkeit in den Filialen.
+
+Nachtrag 2026-12-17: Geschützte EU-Käse (Grana Padano, Parmigiano Reggiano, Comté) gelten jetzt als «EU ohne Label», auch wenn die Packung kein Land nennt. Das Pflichtenheft verlangt Milch aus dem Ursprungsgebiet. Vorher galten sie als unbekannt; betroffen sind Linien, deren Käse nur aus solchen Sorten besteht.

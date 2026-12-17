@@ -80,3 +80,5 @@ Entfernt:
 - denner: Fusilli-Poulet-Curry-Salat: ebenso nur ein OFF-Eintrag ohne Foto und ohne Laden (Regel 3).
 
 Nicht geprüft: Packungen im Laden; Zutatenlisten aller Lidl-Salate ausser Poulet Curry, Zucchini-Pesto-Käse und Gurkensalat (sortiment.lidl.ch zeigt keine Zutaten); die Schweizer Zutatenliste des Penne-Poulet; ob die Denner-Linien und Aldi Urban Bites noch verkauft werden (denner.ch zeigt nur Aktionen, Suchsnippets wegen aufgebrauchter Websuche nicht nachlesbar); Lidl «Caesar Salatbox» (Artikel 7716232, 280 g, «mit Dressing», ohne Bild) und Aldi Wonnemeyer «Orientalischer Salat» sind in der Recherche nicht erfasst und hier nicht geprüft.
+
+Nachtrag 2026-12-17: Geschützte EU-Käse (Grana Padano, Parmigiano Reggiano, Comté) gelten jetzt als «EU ohne Label», auch wenn die Packung kein Land nennt. Das Pflichtenheft verlangt Milch aus dem Ursprungsgebiet. Vorher galten sie als unbekannt; betroffen sind Linien, deren Käse nur aus solchen Sorten besteht.

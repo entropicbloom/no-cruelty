@@ -106,6 +106,14 @@ class MixEntry(unittest.TestCase):
         goat = C._mix_entry(line("Chèvre", ("Ziegenmilch", "milk", "andere Milch", "Frankreich"), made="Frankreich"), "cheese")
         self.assertEqual(goat["ratingKind"], "none")
 
+    def test_gelatine_is_not_called_meat(self):
+        e = C._mix_entry(line("Goldbären", ("Schweinegelatine", "pork", "unbekannt", "nicht angegeben")), "sweets")
+        self.assertIn("Herkunft nicht angegeben für: Gelatine vom Schwein.", e["noteDe"])
+        e = C._mix_entry(line("Bio Gummibärli", ("Gelatine (Schwein)", "pork", "EU-Bio", "nicht angegeben")), "sweets")
+        self.assertIn("Gelatine vom Schwein (EU-Bio)", e["noteDe"])
+        e = C._mix_entry(line("Sülze", ("Schweinefleisch, Gelatine", "pork", "CH ohne Label", "Schweiz")), "snack")
+        self.assertIn("Schweinefleisch (Schweiz, ohne Label)", e["noteDe"])
+
     def test_gelatine_of_unstated_species(self):
         e = C._mix_entry(line("Gummibärli", ("Gelatine", "other", "unbekannt", "nicht angegeben"), made="Deutschland"), "sweets")
         self.assertEqual(self.law(e), ("beef", "EU Gesetzgebung"))
