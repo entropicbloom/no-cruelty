@@ -432,13 +432,13 @@ _STD_K = {
     "EU ohne Label": {"*": "EU Gesetzgebung"},
     "Import ohne Label": {"*": "Weltweit ohne geprüfte Standards"},
 }
-_STD_M = {"CH-Bio ohne Knospe": "RAUS", "EU-Bio": "EU-Bio", "swissmilk green": "Swiss Milk Green"}
-_SWISS = ("Knospe", "Demeter", "KAGfreiland", "IP-Suisse", "Naturafarm", "Suisse Garantie", "CH-Bio ohne Knospe", "CH ohne Label", "swissmilk green", "Lidl Cura Porc")
+_STD_M = {"CH-Bio ohne Knospe": "RAUS", "EU-Bio": "EU-Bio", "swissmilk green": "Swiss Milk Green", "BTS": "BTS"}
+_SWISS = ("Knospe", "Demeter", "KAGfreiland", "IP-Suisse", "Naturafarm", "Suisse Garantie", "CH-Bio ohne Knospe", "CH ohne Label", "swissmilk green", "Lidl Cura Porc", "BTS")
 _CH_MX = "Schweizer Tierschutzverordnung"
 # farmed fish: score of the certificate in the ALI benchmark (0 to 10, more is better)
 _STD_FISH = {"ASC": 7.95, "Naturland": 7.15, "GLOBALG.A.P.": 6.9}
 _STD_TURKEY = {"CH ohne Label": "Schweizer Tierschutzverordnung", "Knospe": "Bio Suisse (Knospe) / Coop Naturaplan", "IP-Suisse": "IP-Suisse"}
-_STD_DE = {"CH ohne Label": "Schweiz, ohne Label", "EU ohne Label": "EU, ohne Label", "CH-Bio ohne Knospe": "Schweizer Bio ohne Knospe",
+_STD_DE = {"CH ohne Label": "Schweiz, ohne Label", "BTS": "Schweizer Programm BTS", "EU ohne Label": "EU, ohne Label", "CH-Bio ohne Knospe": "Schweizer Bio ohne Knospe",
            "EU-Bio": "EU-Bio", "Naturafarm": "Coop Naturafarm", "Import ohne Label": "Import von ausserhalb der EU, ohne Label"}
 
 

@@ -170,6 +170,12 @@ class MixEntry(unittest.TestCase):
                          "evidence": [], "confidence": "medium"}, "yogurt_quark")
         self.assertEqual((e["ratingKind"], e["matrix"]), ("derived", {"category": "milk", "label": "Swiss Milk Green"}))
 
+    def test_bts_poultry_uses_the_sts_value_of_2023(self):
+        # Optigal: same rating in nuggets and cold cuts as for the fresh poultry
+        e = C._mix_entry(line("Optigal Poulet Nuggets", ("Pouletfleisch", "chicken", "BTS", "Schweiz")), "breaded")
+        self.assertEqual((e["ratingKind"], e["matrix"]), ("derived", {"category": "chicken", "label": "BTS"}))
+        self.assertIn("BTS", e["noteDe"])
+
     def test_brand_seal_makes_the_law_a_minimum(self):
         # a brand's own welfare seal that STS does not rate: the law stays the value, shown as a minimum with the seal named
         seal = {"name": "Citterio Animal Welfare", "text": "Trägt das Siegel Citterio Animal Welfare.", "url": "https://example.org/seal"}

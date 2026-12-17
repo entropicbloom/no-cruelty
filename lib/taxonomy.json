@@ -1542,11 +1542,13 @@
       "sorts": [
         {
           "id": "babybrei",
-          "name": "Babybrei mit Fleisch",
+          "name": "Babybrei und Gläschen",
           "keywords": [
             "hipp",
             "holle",
-            "gläschen"
+            "gläschen",
+            "milchbrei",
+            "griessbrei"
           ]
         },
         {
