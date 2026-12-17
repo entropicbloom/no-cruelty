@@ -2,6 +2,7 @@
 //
 // - every JSON-LD block parses, list positions run 1..n
 // - no doubled words like «Herkunft Herkunft unklar» in the structured data
+// - the heading of the best products fits their value
 // - every assortment date of the catalog is named on /quellen and in quellen.md and llms.txt
 
 import { readFileSync, readdirSync } from "node:fs";
@@ -32,6 +33,23 @@ const check = (name, fn) => {
     console.error(`FAIL ${name}: ${String(e.message).split("\n")[0]}`);
   }
 };
+
+// «Beste Wahl» reads as advice: not above a value in the lowest band (28 of 100 is the Swiss law for milk)
+let bestPages = 0;
+for (const p of pages) {
+  const html = readFileSync(p, "utf8");
+  const rel = p.slice(app.length + 1);
+  const text = (h) => h.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+  const m = html.match(/(Beste Wahl|Höchster Wert)(?:, gleich gut)?<\/h2>(.{0,4000})/s);
+  if (!m) continue;
+  bestPages++;
+  const score = text(m[2]).match(/(\d+) von 100/);
+  const low = score && Number(score[1]) <= 28;
+  const title = low ? "Höchster Wert" : "Beste Wahl";
+  check(`${rel} heading`, () => assert.equal(m[1], title));
+  check(`${rel} description`, () => assert.ok(html.match(/<meta name="description" content="([^"]*)"/)[1].includes(`${title}: `)));
+}
+check("pages with a best choice", () => assert.ok(bestPages > 100, `only ${bestPages}`));
 
 const LD = /<script type="application\/ld\+json">(.*?)<\/script>/gs;
 for (const p of pages) {

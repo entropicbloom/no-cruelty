@@ -8,6 +8,7 @@ import { Rail, Scale } from "../../../components/Rail";
 import { JsonLd } from "../../../components/JsonLd";
 import { SITE, SITE_NAME, pageMetadata, rankingDescription, sourcesOf, verdictText } from "../../../lib/seo";
 import {
+  bestTitle,
   CATEGORIES,
   CH_LAW_POINTS,
   GRADE_TEXT,
@@ -90,7 +91,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
 
       {best.length > 0 && (
         <section className="mt-5">
-          <h2 className="mb-2 text-[15px] font-medium text-muted">{best.length > 1 ? "Beste Wahl, gleich gut" : "Beste Wahl"}</h2>
+          <h2 className="mb-2 text-[15px] font-medium text-muted">{bestTitle(best[0].points)}{best.length > 1 ? ", gleich gut" : ""}</h2>
           <Items items={best} big />
         </section>
       )}

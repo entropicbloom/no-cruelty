@@ -154,6 +154,11 @@ export function bandOf(points: number): Grade {
   return GRADE_THRESHOLDS.find((t) => points <= t.maxPoints)?.grade ?? "UNBEFRIEDIGEND";
 }
 
+/** Heading above the best products of a ranking; «Beste Wahl» reads as advice, so not for the lowest band. */
+export function bestTitle(points: number | null | undefined): string {
+  return points != null && bandOf(points) === "UNBEFRIEDIGEND" ? "Höchster Wert" : "Beste Wahl";
+}
+
 /**
  * STS points of the Swiss legal minimum per category, used as a reference tick on the scale.
  * Label-Kompass "CH-Gesetzgebung" for the six rated species; dairy uses milk, egg products use eggs,
