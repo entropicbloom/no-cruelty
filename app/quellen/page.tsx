@@ -94,6 +94,23 @@ export default function Quellen() {
             </dd>
           </div>
           <div>
+            <dt className="flex items-center gap-2 font-medium">
+              Geschätzt
+              <span className="rounded-md border-2 border-dashed border-ink/40 px-1.5 text-[13px] leading-snug" aria-hidden>
+                ≈
+              </span>
+            </dt>
+            <dd className="text-muted">
+              Bei vielen Fertigprodukten, Käsen und Süsswaren steht nicht auf der Packung, woher Fleisch, Milch oder Eier stammen.
+              Dann rechnen wir mit dem, was im Herstellungsland mindestens gilt: in der EU das EU-Gesetz, ausserhalb der EU der
+              STS-Wert für Länder ohne geprüfte Standards. In der Schweiz hergestellte Milchprodukte erhalten den Wert des Schweizer
+              Gesetzes. Bei anderen Schweizer Produkten kann der Rohstoff importiert sein, deshalb gilt dort vorsichtig das EU-Gesetz,
+              ebenso wenn das Herstellungsland fehlt. Bio-Produkte erhalten den Wert von EU-Bio, Trutenfleisch aus der EU den von
+              Poulet. Das ist unsere Annahme, keine Bewertung des STS. Geschätzte Werte stehen in einer eigenen Liste, ohne Stufe,
+              und sind nie die beste Wahl.
+            </dd>
+          </div>
+          <div>
             <dt className="font-medium">Zuchtfisch</dt>
             <dd className="text-muted">
               Zertifikate wie ASC oder GLOBALG.A.P. bewertet das Aquatic Life Institute auf einer eigenen Skala von 0 bis 10.
@@ -104,8 +121,8 @@ export default function Quellen() {
           <div>
             <dt className="font-medium">Ohne Bewertung</dt>
             <dd className="text-muted">
-              Für Wildfang, Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung der Labels, ebenso wenn
-              die Herkunft unklar ist. Diese Produkte stehen trotzdem in der Liste, damit du siehst, was es gibt. Wo
+              Für Wildfang, Kaninchen, Wild, Ziege, Pferd, Ente, importiertes Lamm sowie Schaf-, Ziegen- und Büffelmilch gibt es
+              keine Tierwohl-Bewertung. Diese Produkte stehen trotzdem in der Liste, damit du siehst, was es gibt. Wo
               Tierschutzorganisationen, Gesetze oder Händler etwas Belegtes dazu sagen, steht es als Hinweis beim Eintrag,
               ohne Punkte.
             </dd>

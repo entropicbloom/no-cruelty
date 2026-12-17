@@ -136,6 +136,145 @@
         "trockenfleisch",
         "bündnerfleisch",
         "wienerli"
+      ],
+      "sorts": [
+        {
+          "id": "salami",
+          "name": "Salami",
+          "keywords": [
+            "salame",
+            "salamino",
+            "citterio",
+            "fuet",
+            "saucisson sec"
+          ]
+        },
+        {
+          "id": "rohschinken",
+          "name": "Rohschinken",
+          "keywords": [
+            "prosciutto crudo",
+            "parmaschinken",
+            "san daniele",
+            "serrano",
+            "jamón",
+            "jambon cru",
+            "iberico"
+          ]
+        },
+        {
+          "id": "schinken",
+          "name": "Kochschinken",
+          "keywords": [
+            "prosciutto cotto",
+            "hinterschinken",
+            "vorderschinken",
+            "jambon",
+            "kochschinken",
+            "beinschinken"
+          ]
+        },
+        {
+          "id": "mortadella",
+          "name": "Mortadella"
+        },
+        {
+          "id": "trockenfleisch",
+          "name": "Bündnerfleisch und Trockenfleisch",
+          "keywords": [
+            "bündnerfleisch",
+            "bresaola",
+            "mostbröckli",
+            "viande séchée"
+          ]
+        },
+        {
+          "id": "speck",
+          "name": "Speck und Pancetta",
+          "keywords": [
+            "pancetta",
+            "bratspeck",
+            "rohessspeck",
+            "lardons",
+            "speckwürfeli",
+            "bacon"
+          ]
+        },
+        {
+          "id": "coppa",
+          "name": "Coppa"
+        },
+        {
+          "id": "chorizo",
+          "name": "Chorizo"
+        },
+        {
+          "id": "cervelat",
+          "name": "Cervelat"
+        },
+        {
+          "id": "bratwurst",
+          "name": "Bratwurst"
+        },
+        {
+          "id": "cipollata",
+          "name": "Cipollata und Grillwürste",
+          "keywords": [
+            "chipolata",
+            "grillwurst",
+            "merguez"
+          ]
+        },
+        {
+          "id": "wienerli",
+          "name": "Wienerli und Hot-Dog-Würste",
+          "keywords": [
+            "frankfurterli",
+            "hot dog",
+            "würstli"
+          ]
+        },
+        {
+          "id": "landjaeger",
+          "name": "Landjäger und Salsiz",
+          "keywords": [
+            "salsiz",
+            "pantli"
+          ]
+        },
+        {
+          "id": "lyoner",
+          "name": "Lyoner und Aufschnitt",
+          "keywords": [
+            "aufschnitt",
+            "fleischwurst"
+          ]
+        },
+        {
+          "id": "fleischkaese",
+          "name": "Fleischkäse",
+          "keywords": [
+            "leberkäse"
+          ]
+        },
+        {
+          "id": "saucisson",
+          "name": "Saucisson und Saucisse",
+          "keywords": [
+            "saucisse",
+            "waadtländer",
+            "neuenburger"
+          ]
+        },
+        {
+          "id": "poulet-aufschnitt",
+          "name": "Poulet- und Trutenaufschnitt",
+          "keywords": [
+            "pouletbrust aufschnitt",
+            "trutenbrust",
+            "trutenaufschnitt"
+          ]
+        }
       ]
     },
     {
@@ -164,6 +303,30 @@
         "vollrahm",
         "kaffeerahm",
         "doppelrahm"
+      ],
+      "sorts": [
+        {
+          "id": "butter",
+          "name": "Butter",
+          "keywords": [
+            "kochbutter",
+            "die butter",
+            "vorzugsbutter",
+            "bratbutter"
+          ]
+        },
+        {
+          "id": "rahm",
+          "name": "Rahm",
+          "keywords": [
+            "sahne",
+            "vollrahm",
+            "halbrahm",
+            "kaffeerahm",
+            "crème fraîche",
+            "sauerrahm"
+          ]
+        }
       ]
     },
     {
@@ -180,6 +343,192 @@
         "fondue",
         "appenzeller",
         "tilsiter"
+      ],
+      "sorts": [
+        {
+          "id": "brie",
+          "name": "Brie",
+          "keywords": [
+            "brie suisse",
+            "brie de meaux"
+          ]
+        },
+        {
+          "id": "camembert",
+          "name": "Camembert"
+        },
+        {
+          "id": "gorgonzola",
+          "name": "Gorgonzola",
+          "keywords": [
+            "dolcelatte"
+          ]
+        },
+        {
+          "id": "blauschimmel",
+          "name": "Blauschimmelkäse",
+          "keywords": [
+            "roquefort",
+            "stilton",
+            "bleu",
+            "blauschimmelkäse",
+            "blue cheese"
+          ]
+        },
+        {
+          "id": "mozzarella",
+          "name": "Mozzarella"
+        },
+        {
+          "id": "burrata",
+          "name": "Burrata"
+        },
+        {
+          "id": "feta",
+          "name": "Feta",
+          "keywords": [
+            "hirtenkäse",
+            "salatkäse",
+            "griechischer käse"
+          ]
+        },
+        {
+          "id": "parmesan",
+          "name": "Parmesan und Grana Padano",
+          "keywords": [
+            "parmigiano reggiano",
+            "grana padano",
+            "hartkäse italien"
+          ]
+        },
+        {
+          "id": "gruyere",
+          "name": "Gruyère",
+          "keywords": [
+            "greyerzer"
+          ]
+        },
+        {
+          "id": "emmentaler",
+          "name": "Emmentaler"
+        },
+        {
+          "id": "appenzeller",
+          "name": "Appenzeller"
+        },
+        {
+          "id": "tilsiter",
+          "name": "Tilsiter"
+        },
+        {
+          "id": "raclette",
+          "name": "Raclette"
+        },
+        {
+          "id": "fondue",
+          "name": "Fondue"
+        },
+        {
+          "id": "gouda",
+          "name": "Gouda und Edamer",
+          "keywords": [
+            "edamer",
+            "holländer"
+          ]
+        },
+        {
+          "id": "cheddar",
+          "name": "Cheddar"
+        },
+        {
+          "id": "manchego",
+          "name": "Manchego"
+        },
+        {
+          "id": "halloumi",
+          "name": "Halloumi und Grillkäse",
+          "keywords": [
+            "grillkäse",
+            "bratkäse"
+          ]
+        },
+        {
+          "id": "ziegenkaese",
+          "name": "Ziegenkäse",
+          "keywords": [
+            "chèvre",
+            "geisskäse",
+            "ziege"
+          ]
+        },
+        {
+          "id": "pecorino",
+          "name": "Pecorino und Schafkäse",
+          "keywords": [
+            "schafkäse",
+            "schafskäse"
+          ]
+        },
+        {
+          "id": "bergkaese",
+          "name": "Bergkäse und Alpkäse",
+          "keywords": [
+            "alpkäse",
+            "alpenkäse",
+            "mutschli"
+          ]
+        },
+        {
+          "id": "sbrinz",
+          "name": "Sbrinz und Hobelkäse",
+          "keywords": [
+            "hobelkäse"
+          ]
+        },
+        {
+          "id": "tete-de-moine",
+          "name": "Tête de Moine"
+        },
+        {
+          "id": "vacherin",
+          "name": "Vacherin",
+          "keywords": [
+            "mont-d'or",
+            "fribourgeois"
+          ]
+        },
+        {
+          "id": "tomme",
+          "name": "Tomme"
+        },
+        {
+          "id": "reibkaese",
+          "name": "Reibkäse",
+          "keywords": [
+            "geriebener käse",
+            "reibkäse"
+          ]
+        },
+        {
+          "id": "schmelzkaese",
+          "name": "Schmelzkäse und Toastscheiben",
+          "keywords": [
+            "toastkäse",
+            "scheibletten",
+            "kiri",
+            "vache qui rit",
+            "streichkäse"
+          ]
+        },
+        {
+          "id": "snackkaese",
+          "name": "Snackkäse",
+          "keywords": [
+            "babybel",
+            "cheestrings",
+            "käsesticks"
+          ]
+        }
       ]
     },
     {
@@ -201,11 +550,27 @@
         "mascarpone",
         "ricotta",
         "kräuterfrischkäse"
+      ],
+      "sorts": [
+        {
+          "id": "mascarpone",
+          "name": "Mascarpone und Ricotta",
+          "keywords": [
+            "ricotta"
+          ]
+        },
+        {
+          "id": "huettenkaese",
+          "name": "Hüttenkäse",
+          "keywords": [
+            "cottage cheese"
+          ]
+        }
       ]
     },
     {
       "id": "yogurt_quark",
-      "name": "Joghurt und Quark",
+      "name": "Joghurt, Quark, Desserts",
       "group": "Milch und Eier",
       "animal": "cow",
       "product": "yogurt",
@@ -226,6 +591,139 @@
         "joghurtdrink",
         "fruchtquark",
         "magerquark"
+      ],
+      "sorts": [
+        {
+          "id": "tiramisu",
+          "name": "Tiramisu"
+        },
+        {
+          "id": "panna-cotta",
+          "name": "Panna cotta"
+        },
+        {
+          "id": "pudding",
+          "name": "Pudding und Crème",
+          "keywords": [
+            "crème",
+            "flan",
+            "vanillepudding",
+            "crème brûlée",
+            "caramelköpfli"
+          ]
+        },
+        {
+          "id": "mousse",
+          "name": "Mousse",
+          "keywords": [
+            "mousse au chocolat",
+            "schokomousse"
+          ]
+        },
+        {
+          "id": "milchreis",
+          "name": "Milchreis",
+          "keywords": [
+            "reisdessert",
+            "griess"
+          ]
+        },
+        {
+          "id": "joghurt",
+          "name": "Joghurt",
+          "keywords": [
+            "jogurt",
+            "yoghurt",
+            "naturjoghurt"
+          ]
+        },
+        {
+          "id": "skyr",
+          "name": "Skyr",
+          "keywords": [
+            "protein joghurt"
+          ]
+        },
+        {
+          "id": "quark",
+          "name": "Quark",
+          "keywords": [
+            "magerquark",
+            "fruchtquark"
+          ]
+        },
+        {
+          "id": "joghurtdrink",
+          "name": "Joghurtdrinks und Kefir",
+          "keywords": [
+            "actimel",
+            "kefir",
+            "trinkjoghurt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milk_drinks",
+      "name": "Milchgetränke",
+      "group": "Milch und Eier",
+      "animal": "cow",
+      "product": "drink",
+      "keywords": [
+        "milchgetränk",
+        "milchdrink",
+        "kaffeedrink",
+        "milchkaffee",
+        "shake"
+      ],
+      "sorts": [
+        {
+          "id": "caffe-latte",
+          "name": "Caffè Latte und Eiskaffee",
+          "keywords": [
+            "emmi caffè latte",
+            "eiskaffee",
+            "macchiato",
+            "cappuccino"
+          ]
+        },
+        {
+          "id": "schokodrink",
+          "name": "Schokodrinks",
+          "keywords": [
+            "kakao",
+            "ovomaltine",
+            "comella",
+            "schokomilch"
+          ]
+        },
+        {
+          "id": "protein-drink",
+          "name": "Proteindrinks",
+          "keywords": [
+            "protein shake",
+            "energy milk",
+            "high protein"
+          ]
+        },
+        {
+          "id": "lassi",
+          "name": "Lassi und Molkedrinks",
+          "keywords": [
+            "ayran",
+            "molke",
+            "lattella"
+          ]
+        },
+        {
+          "id": "kondensmilch",
+          "name": "Kondensmilch und Milchpulver",
+          "keywords": [
+            "kaffeerahm pulver",
+            "milchpulver",
+            "kondensmilch gezuckert"
+          ]
+        }
       ]
     },
     {
@@ -239,6 +737,22 @@
         "freiland",
         "bodenhaltung",
         "freilandeier"
+      ],
+      "sorts": [
+        {
+          "id": "freilandeier",
+          "name": "Freilandeier",
+          "keywords": [
+            "freiland"
+          ]
+        },
+        {
+          "id": "bodenhaltung",
+          "name": "Eier aus Bodenhaltung",
+          "keywords": [
+            "bodenhaltung"
+          ]
+        }
       ]
     },
     {
@@ -256,6 +770,24 @@
         "eiernudeln",
         "fideli",
         "lasagneblätter"
+      ],
+      "sorts": [
+        {
+          "id": "spaetzli",
+          "name": "Spätzli",
+          "keywords": [
+            "chnöpfli",
+            "spätzle"
+          ]
+        },
+        {
+          "id": "eierteigwaren",
+          "name": "Eierteigwaren",
+          "keywords": [
+            "nudeln",
+            "hörnli"
+          ]
+        }
       ]
     },
     {
@@ -289,6 +821,101 @@
         "muscheln",
         "dorsch",
         "pangasius"
+      ],
+      "sorts": [
+        {
+          "id": "lachs",
+          "name": "Lachs",
+          "keywords": [
+            "rauchlachs",
+            "räucherlachs",
+            "salmon",
+            "wildlachs"
+          ]
+        },
+        {
+          "id": "thunfisch",
+          "name": "Thunfisch",
+          "keywords": [
+            "thon",
+            "tonno",
+            "tuna",
+            "rio mare"
+          ]
+        },
+        {
+          "id": "crevetten",
+          "name": "Crevetten",
+          "keywords": [
+            "garnelen",
+            "shrimps",
+            "riesencrevetten"
+          ]
+        },
+        {
+          "id": "forelle",
+          "name": "Forelle",
+          "keywords": [
+            "truite"
+          ]
+        },
+        {
+          "id": "fischstaebchen",
+          "name": "Fischstäbchen und panierter Fisch",
+          "keywords": [
+            "fish sticks",
+            "knusperli",
+            "schlemmerfilet"
+          ]
+        },
+        {
+          "id": "kabeljau",
+          "name": "Kabeljau, Dorsch und Seelachs",
+          "keywords": [
+            "cod",
+            "pollock",
+            "alaska seelachs",
+            "dorsch"
+          ]
+        },
+        {
+          "id": "sardinen",
+          "name": "Sardinen, Sardellen und Makrele",
+          "keywords": [
+            "anchovis",
+            "sardine",
+            "makrele"
+          ]
+        },
+        {
+          "id": "hering",
+          "name": "Hering",
+          "keywords": [
+            "rollmops",
+            "matjes"
+          ]
+        },
+        {
+          "id": "muscheln",
+          "name": "Muscheln und Tintenfisch",
+          "keywords": [
+            "calamares",
+            "miesmuscheln",
+            "tintenfisch",
+            "jakobsmuscheln",
+            "pulpo"
+          ]
+        },
+        {
+          "id": "suesswasserfisch",
+          "name": "Egli, Zander und Felchen",
+          "keywords": [
+            "egli",
+            "zander",
+            "felchen",
+            "saibling"
+          ]
+        }
       ]
     },
     {
@@ -313,6 +940,46 @@
         "schinkensandwich",
         "schinken-käse",
         "fleischkäse"
+      ],
+      "sorts": [
+        {
+          "id": "wrap",
+          "name": "Wraps",
+          "keywords": [
+            "wraps",
+            "burrito",
+            "dürüm",
+            "tortilla"
+          ]
+        },
+        {
+          "id": "schinkensandwich",
+          "name": "Schinkensandwich",
+          "keywords": [
+            "schinken sandwich"
+          ]
+        },
+        {
+          "id": "pouletsandwich",
+          "name": "Pouletsandwich",
+          "keywords": [
+            "chicken sandwich"
+          ]
+        },
+        {
+          "id": "thonsandwich",
+          "name": "Thonsandwich",
+          "keywords": [
+            "tuna sandwich"
+          ]
+        },
+        {
+          "id": "eiersandwich",
+          "name": "Eiersandwich",
+          "keywords": [
+            "egg sandwich"
+          ]
+        }
       ]
     },
     {
@@ -336,6 +1003,58 @@
         "feinkostsalat",
         "couscous",
         "insalatissime"
+      ],
+      "sorts": [
+        {
+          "id": "eiersalat",
+          "name": "Eiersalat"
+        },
+        {
+          "id": "caesar-salat",
+          "name": "Caesar Salad",
+          "keywords": [
+            "cesar"
+          ]
+        },
+        {
+          "id": "thonsalat",
+          "name": "Thonsalat",
+          "keywords": [
+            "thunfischsalat"
+          ]
+        },
+        {
+          "id": "wurstsalat",
+          "name": "Wurst- und Fleischsalat",
+          "keywords": [
+            "wurst-käse-salat",
+            "fleischsalat",
+            "cervelatsalat"
+          ]
+        },
+        {
+          "id": "pouletsalat",
+          "name": "Pouletsalat",
+          "keywords": [
+            "chicken salad"
+          ]
+        },
+        {
+          "id": "kartoffelsalat",
+          "name": "Kartoffelsalat",
+          "keywords": [
+            "härdöpfelsalat"
+          ]
+        },
+        {
+          "id": "pastasalat",
+          "name": "Teigwarensalat",
+          "keywords": [
+            "hörnlisalat",
+            "pasta salat",
+            "nudelsalat"
+          ]
+        }
       ]
     },
     {
@@ -363,6 +1082,133 @@
         "börek",
         "pastetli",
         "fingerfood"
+      ],
+      "sorts": [
+        {
+          "id": "quiche",
+          "name": "Quiche, Wähe und Chäschüechli",
+          "keywords": [
+            "käseküchlein",
+            "käsewähe",
+            "lauchquiche",
+            "chäschüechli"
+          ]
+        },
+        {
+          "id": "schinkengipfeli",
+          "name": "Schinkengipfeli und Pastetli",
+          "keywords": [
+            "schinkengipfel",
+            "pastetli",
+            "wurstweggen",
+            "fleischpastetli"
+          ]
+        },
+        {
+          "id": "chips",
+          "name": "Chips und Apérogebäck",
+          "keywords": [
+            "chips",
+            "cracker",
+            "käsestängeli",
+            "flips"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia",
+      "name": "Sushi, Ramen und Asia",
+      "group": "Fertigprodukte",
+      "animal": "fish",
+      "product": "sushi",
+      "keywords": [
+        "asia",
+        "asiatisch",
+        "japanisch",
+        "koreanisch",
+        "thai",
+        "chinesisch",
+        "nudelsuppe"
+      ],
+      "sorts": [
+        {
+          "id": "sushi",
+          "name": "Sushi",
+          "keywords": [
+            "maki",
+            "nigiri",
+            "california roll",
+            "sashimi"
+          ]
+        },
+        {
+          "id": "onigiri",
+          "name": "Onigiri",
+          "keywords": [
+            "reisdreieck"
+          ]
+        },
+        {
+          "id": "ramen",
+          "name": "Ramen und Instantnudeln",
+          "keywords": [
+            "ramyun",
+            "ramyeon",
+            "instantnudeln",
+            "instant noodles",
+            "nudelsuppe",
+            "cup noodles",
+            "udon",
+            "yum yum",
+            "nissin",
+            "nongshim",
+            "samyang",
+            "buldak"
+          ],
+          "product": "ramen"
+        },
+        {
+          "id": "gyoza",
+          "name": "Gyoza und Dumplings",
+          "keywords": [
+            "dumplings",
+            "mandu",
+            "dim sum",
+            "wan tan",
+            "teigtaschen"
+          ]
+        },
+        {
+          "id": "poke",
+          "name": "Poké",
+          "keywords": [
+            "poké bowl",
+            "poke bowl"
+          ]
+        },
+        {
+          "id": "asia-gerichte",
+          "name": "Asiatische Gerichte",
+          "keywords": [
+            "thai curry",
+            "bami goreng",
+            "nasi goreng",
+            "chop suey",
+            "pad thai",
+            "curry",
+            "bibimbap"
+          ]
+        },
+        {
+          "id": "fruehlingsrollen",
+          "name": "Frühlingsrollen",
+          "keywords": [
+            "spring rolls",
+            "frühlingsrolle",
+            "samosa"
+          ]
+        }
       ]
     },
     {
@@ -396,6 +1242,145 @@
         "buitoni",
         "findus",
         "dr. oetker"
+      ],
+      "sorts": [
+        {
+          "id": "pizza",
+          "name": "Pizza",
+          "keywords": [
+            "margherita",
+            "prosciutto",
+            "tiefkühlpizza",
+            "pinsa",
+            "calzone",
+            "focaccia"
+          ],
+          "product": "pizza"
+        },
+        {
+          "id": "flammkuchen",
+          "name": "Flammkuchen",
+          "keywords": [
+            "flammenkuchen",
+            "tarte flambée"
+          ]
+        },
+        {
+          "id": "lasagne",
+          "name": "Lasagne"
+        },
+        {
+          "id": "tortellini",
+          "name": "Tortellini und Tortelloni",
+          "keywords": [
+            "tortelloni",
+            "cappelletti",
+            "girasoli",
+            "rana"
+          ]
+        },
+        {
+          "id": "ravioli",
+          "name": "Ravioli"
+        },
+        {
+          "id": "gnocchi",
+          "name": "Gnocchi",
+          "keywords": [
+            "gnocchi gefüllt"
+          ]
+        },
+        {
+          "id": "gulasch",
+          "name": "Gulasch und Eintopf",
+          "keywords": [
+            "chili con carne",
+            "eintopf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breaded",
+      "name": "Paniertes und Burger",
+      "group": "Fertigprodukte",
+      "animal": "hen",
+      "product": "burger",
+      "keywords": [
+        "paniert",
+        "tiefkühl",
+        "panade",
+        "grill"
+      ],
+      "sorts": [
+        {
+          "id": "nuggets",
+          "name": "Nuggets",
+          "keywords": [
+            "chicken nuggets",
+            "pouletnuggets"
+          ]
+        },
+        {
+          "id": "cordon-bleu",
+          "name": "Cordon bleu",
+          "keywords": [
+            "cordon bleu"
+          ]
+        },
+        {
+          "id": "schnitzel",
+          "name": "Schnitzel",
+          "keywords": [
+            "paniertes schnitzel",
+            "crispy chicken"
+          ]
+        },
+        {
+          "id": "burger",
+          "name": "Burger",
+          "keywords": [
+            "hamburger",
+            "chickenburger",
+            "beefburger"
+          ]
+        },
+        {
+          "id": "hackbaellchen",
+          "name": "Hackbällchen",
+          "keywords": [
+            "köttbullar",
+            "meatballs",
+            "fleischbällchen",
+            "frikadellen",
+            "adrio"
+          ]
+        },
+        {
+          "id": "chicken-wings",
+          "name": "Chicken Wings",
+          "keywords": [
+            "pouletflügeli",
+            "wings"
+          ]
+        },
+        {
+          "id": "kebab",
+          "name": "Kebab",
+          "keywords": [
+            "döner",
+            "gyros",
+            "kebap"
+          ]
+        },
+        {
+          "id": "fondue-chinoise",
+          "name": "Fondue chinoise",
+          "keywords": [
+            "chinoise",
+            "fondue bourguignonne"
+          ]
+        }
       ]
     },
     {
@@ -423,6 +1408,344 @@
         "knorr",
         "maggi",
         "oswald"
+      ],
+      "sorts": [
+        {
+          "id": "bouillon",
+          "name": "Bouillon",
+          "keywords": [
+            "brühe",
+            "fond",
+            "bouillonwürfel"
+          ]
+        },
+        {
+          "id": "bratensauce",
+          "name": "Bratensauce und Jus",
+          "keywords": [
+            "sauce brune"
+          ]
+        },
+        {
+          "id": "suppen",
+          "name": "Suppen",
+          "keywords": [
+            "suppe",
+            "beutelsuppe"
+          ]
+        },
+        {
+          "id": "bolognese",
+          "name": "Bolognese und Ragù",
+          "keywords": [
+            "ragu",
+            "hackfleischsauce"
+          ]
+        },
+        {
+          "id": "pesto",
+          "name": "Pesto",
+          "keywords": [
+            "genovese"
+          ]
+        },
+        {
+          "id": "carbonara",
+          "name": "Carbonara und Rahmsaucen",
+          "keywords": [
+            "rahmsauce",
+            "quattro formaggi"
+          ]
+        },
+        {
+          "id": "kaesesauce",
+          "name": "Käsesauce",
+          "keywords": [
+            "cheddar sauce",
+            "cheese dip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baby",
+      "name": "Babynahrung",
+      "group": "Fertigprodukte",
+      "animal": "cow",
+      "product": "baby",
+      "keywords": [
+        "baby",
+        "kleinkinder",
+        "brei",
+        "säugling"
+      ],
+      "sorts": [
+        {
+          "id": "babybrei",
+          "name": "Babybrei mit Fleisch",
+          "keywords": [
+            "hipp",
+            "holle",
+            "gläschen"
+          ]
+        },
+        {
+          "id": "babymilch",
+          "name": "Babymilch",
+          "keywords": [
+            "aptamil",
+            "bimbosan",
+            "anfangsmilch",
+            "folgemilch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ice_cream",
+      "name": "Glace",
+      "group": "Süsses",
+      "animal": "cow",
+      "product": "ice",
+      "keywords": [
+        "eis",
+        "eiscreme",
+        "glacé",
+        "rahmglace",
+        "ice cream",
+        "sorbet"
+      ],
+      "sorts": [
+        {
+          "id": "glace-vanille",
+          "name": "Vanilleglace",
+          "keywords": [
+            "vanille glace"
+          ]
+        },
+        {
+          "id": "glace-cornet",
+          "name": "Cornets",
+          "keywords": [
+            "cornetto",
+            "cornet"
+          ]
+        },
+        {
+          "id": "glace-stengel",
+          "name": "Stengelglace",
+          "keywords": [
+            "magnum",
+            "stängelglace",
+            "glacestengel"
+          ]
+        },
+        {
+          "id": "glace-becher",
+          "name": "Glace im Becher",
+          "keywords": [
+            "ben & jerry's",
+            "häagen-dazs",
+            "coupe"
+          ]
+        },
+        {
+          "id": "glace-torte",
+          "name": "Glacetorten",
+          "keywords": [
+            "vacherin glacé",
+            "glacetorte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chocolate",
+      "name": "Schokolade",
+      "group": "Süsses",
+      "animal": "cow",
+      "product": "chocolate",
+      "keywords": [
+        "schoggi",
+        "schokolade",
+        "chocolat",
+        "kakao"
+      ],
+      "sorts": [
+        {
+          "id": "milchschokolade",
+          "name": "Milchschokolade",
+          "keywords": [
+            "milka",
+            "lindt",
+            "cailler",
+            "frey",
+            "ragusa",
+            "schoggi",
+            "schokolade"
+          ]
+        },
+        {
+          "id": "weisse-schokolade",
+          "name": "Weisse Schokolade",
+          "keywords": [
+            "galak"
+          ]
+        },
+        {
+          "id": "pralinen",
+          "name": "Pralinen",
+          "keywords": [
+            "truffes",
+            "branches",
+            "lindor"
+          ]
+        },
+        {
+          "id": "schokoriegel",
+          "name": "Schokoriegel",
+          "keywords": [
+            "kitkat",
+            "snickers",
+            "mars",
+            "twix",
+            "kinder riegel"
+          ]
+        },
+        {
+          "id": "nussaufstrich",
+          "name": "Haselnussaufstrich",
+          "keywords": [
+            "nutella",
+            "haselnusscreme",
+            "schokoaufstrich"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweets",
+      "name": "Gummibärli und Bonbons",
+      "group": "Süsses",
+      "animal": "pig",
+      "product": "gummy",
+      "keywords": [
+        "gelatine",
+        "süssigkeiten",
+        "bonbon",
+        "zeltli",
+        "fruchtgummi",
+        "kaugummi"
+      ],
+      "sorts": [
+        {
+          "id": "gummibaerli",
+          "name": "Gummibärli",
+          "keywords": [
+            "haribo",
+            "gelatine",
+            "fruchtgummi",
+            "weingummi"
+          ]
+        },
+        {
+          "id": "marshmallows",
+          "name": "Marshmallows"
+        },
+        {
+          "id": "caramel",
+          "name": "Caramel und Toffee",
+          "keywords": [
+            "toffee",
+            "rahmtäfeli",
+            "bonbon",
+            "sugus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "name": "Gebäck",
+      "group": "Süsses",
+      "animal": "cow",
+      "product": "croissant",
+      "keywords": [
+        "backwaren",
+        "kuchen",
+        "brot",
+        "bäckerei",
+        "patisserie"
+      ],
+      "sorts": [
+        {
+          "id": "gipfeli",
+          "name": "Gipfeli und Croissants",
+          "keywords": [
+            "croissant",
+            "buttergipfel"
+          ]
+        },
+        {
+          "id": "zopf",
+          "name": "Zopf",
+          "keywords": [
+            "butterzopf"
+          ]
+        },
+        {
+          "id": "guetzli",
+          "name": "Guetzli",
+          "keywords": [
+            "kekse",
+            "biskuits",
+            "cookies",
+            "petit beurre",
+            "kambly"
+          ]
+        },
+        {
+          "id": "kuchen",
+          "name": "Kuchen und Torten",
+          "keywords": [
+            "torte",
+            "cake",
+            "gugelhopf",
+            "muffin",
+            "schwarzwälder"
+          ]
+        },
+        {
+          "id": "brioche",
+          "name": "Brioche und Milchbrötli",
+          "keywords": [
+            "milchbrötli",
+            "buns"
+          ]
+        },
+        {
+          "id": "waffeln",
+          "name": "Waffeln"
+        },
+        {
+          "id": "pancakes",
+          "name": "Pancakes und Crêpes",
+          "keywords": [
+            "crêpes"
+          ]
+        },
+        {
+          "id": "lebkuchen",
+          "name": "Lebkuchen und Biber",
+          "keywords": [
+            "biber",
+            "magenbrot"
+          ]
+        },
+        {
+          "id": "panettone",
+          "name": "Panettone"
+        }
       ]
     }
   ]

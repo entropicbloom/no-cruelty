@@ -1,5 +1,5 @@
 import { AnimalGlyph } from "./Animals";
-import { GRADE_COLOR, catalog, welfareScore, type AnimalKey } from "../lib/shop";
+import { GRADE_COLOR, GRADE_THRESHOLDS, POINTS_MAX, welfareScore, type AnimalKey } from "../lib/base";
 
 /**
  * The welfare rail, worse on the left, better on the right (welfare score 0 to 100).
@@ -12,6 +12,7 @@ export function Rail({
   animal,
   frac,
   floor = false,
+  estimate = false,
   kind = "sts",
   size = 34,
 }: {
@@ -19,6 +20,7 @@ export function Rail({
   /** 0 = worst, 1 = best */
   frac: number;
   floor?: boolean;
+  estimate?: boolean;
   kind?: "sts" | "ali";
   size?: number;
 }) {
@@ -32,7 +34,7 @@ export function Rail({
           style={{ left: `calc((100% - ${size}px) * ${f} + ${size - 4}px)`, bottom: Math.round(size * 0.26) }}
         />
       )}
-      <div className="absolute bottom-[3px]" style={{ left: `calc((100% - ${size}px) * ${f})`, opacity: floor ? 0.55 : 1 }}>
+      <div className="absolute bottom-[3px]" style={{ left: `calc((100% - ${size}px) * ${f})`, opacity: floor || estimate ? 0.55 : 1 }}>
         <AnimalGlyph animal={animal} size={size} />
       </div>
     </div>
@@ -44,8 +46,8 @@ function Bands({ kind }: { kind: "sts" | "ali" }) {
     return <div className="absolute bottom-0 h-[3px] w-full rounded-full bg-ink/20" />;
   }
   let prev = 0;
-  const bands = catalog.gradeThresholds.map((t) => {
-    const w = (t.maxPoints - prev) / catalog.pointsMax;
+  const bands = GRADE_THRESHOLDS.map((t) => {
+    const w = (t.maxPoints - prev) / POINTS_MAX;
     prev = t.maxPoints;
     return { grade: t.grade, w };
   });

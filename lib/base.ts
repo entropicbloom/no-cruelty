@@ -1,0 +1,167 @@
+// Types, taxonomy, scale and text helpers without the catalog (over 1 MB), so client components can import them.
+import taxonomy from "./taxonomy.json";
+
+export type StoreId = "migros" | "coop" | "aldi" | "lidl" | "denner";
+export type Grade = "SEHR_GUT" | "GUT" | "AUSREICHEND" | "UNBEFRIEDIGEND";
+export type AnimalKey = "cow" | "calf" | "pig" | "hen" | "turkey" | "sheep" | "rabbit" | "fish";
+export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "sausage" | "noodle" | "mayo" | "creamcheese" | "sandwich" | "meal" | "salad" | "snack" | "soup" | "sushi" | "ramen" | "pizza" | "burger" | "ice" | "drink" | "chocolate" | "gummy" | "croissant" | "baby";
+
+/**
+ * direct  : the pack carries a label the source rates for this product type
+ * mapped  : retailer brand, rated via the certified label it carries (basis given)
+ * derived : rating of the same label for the raw material (milk for cheese, meat for sausage)
+ * floor   : actual label is unrated; shown at the level the origin guarantees at minimum
+ * estimate: origin of the raw material not stated; the legal standard of the producing country (or the EU) is assumed
+ * none    : no welfare rating exists
+ */
+export type RatingKind = "direct" | "mapped" | "derived" | "floor" | "estimate" | "none";
+
+export interface ShopItem {
+  id: string;
+  store: StoreId;
+  category: string;
+  fishType?: "farmed" | "wild" | null;
+  label: string;
+  /** Example products, shown under the label */
+  examples?: string | null;
+  /** Name as recorded by the research, for reference */
+  packName?: string;
+  origin?: string | null;
+  kind: RatingKind;
+  grade?: Grade | null;
+  /** STS points to best score, 0 = best */
+  points?: number | null;
+  /** ALI benchmark 0-10, higher = better (farmed fish only) */
+  aliScore?: number | null;
+  /** Name of the label as the source rates it */
+  ratedAs?: string | null;
+  sourceId?: string | null;
+  sourceUrl?: string | null;
+  basis?: string | null;
+  basisUrl?: string | null;
+  note?: string | null;
+  evidence: string[];
+  confidence: "high" | "medium" | "low";
+  /** Ids of the sorts it belongs to (Brie, Pizza ...), may include sorts of other categories */
+  sorts?: string[];
+  /** Names of all recorded products, for the search */
+  search?: string | null;
+}
+
+export const STORES = taxonomy.stores as { id: StoreId; name: string }[];
+
+export interface Category {
+  id: string;
+  name: string;
+  group: "Fleisch" | "Milch und Eier" | "Fisch" | "Fertigprodukte" | "Süsses";
+  animal: AnimalKey;
+  product?: ProductKey;
+  keywords: string[];
+  sorts?: Sort[];
+}
+
+/** A kind of product within a category with its own ranking page, e.g. Brie in cheese at /coop/brie. */
+export interface Sort {
+  id: string;
+  name: string;
+  keywords?: string[];
+  product?: ProductKey;
+}
+
+export const CATEGORIES = taxonomy.categories as Category[];
+
+export const GRADE_NAMES: Record<Grade, string> = {
+  SEHR_GUT: "Sehr gut",
+  GUT: "Gut",
+  AUSREICHEND: "Ausreichend",
+  UNBEFRIEDIGEND: "Unbefriedigend",
+};
+
+export const GRADE_ORDER: Grade[] = ["SEHR_GUT", "GUT", "AUSREICHEND", "UNBEFRIEDIGEND"];
+
+export const GRADE_COLOR: Record<Grade, string> = {
+  SEHR_GUT: "#3b7a3a",
+  GUT: "#86861c",
+  AUSREICHEND: "#b5682b",
+  UNBEFRIEDIGEND: "#9b2c26",
+};
+
+/** Darker variants for grade words in running text (WCAG AA on the page background). */
+export const GRADE_TEXT: Record<Grade, string> = {
+  SEHR_GUT: "#2e6630",
+  GUT: "#5f5f12",
+  AUSREICHEND: "#8a4b1c",
+  UNBEFRIEDIGEND: "#8c2722",
+};
+
+export function getStore(id: string) {
+  return STORES.find((s) => s.id === id);
+}
+export function getCategory(id: string) {
+  return CATEGORIES.find((c) => c.id === id);
+}
+
+/** What a ranking page shows: a category, or one of its sorts. Both live under /<store>/<id>. */
+export interface View {
+  id: string;
+  name: string;
+  cat: Category;
+  sort?: Sort;
+  animal: AnimalKey;
+  product?: ProductKey;
+}
+export function getView(id: string): View | undefined {
+  for (const cat of CATEGORIES) {
+    if (cat.id === id) return { id, name: cat.name, cat, animal: cat.animal, product: cat.product };
+    const sort = cat.sorts?.find((s) => s.id === id);
+    if (sort) return { id, name: sort.name, cat, sort, animal: cat.animal, product: sort.product ?? cat.product };
+  }
+}
+
+export function norm(s: string) {
+  return s
+    .toLowerCase()
+    .replace(/['’`´]/g, "")
+    .replace(/ß/g, "ss")
+    .replace(/œ/g, "oe")
+    .replace(/ä/g, "a")
+    .replace(/ö/g, "o")
+    .replace(/ü/g, "u")
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+/** STS points of the worst rating (54), the zero of the welfare score. Same as pointsMax in the catalog (checked in scripts/test_search.mjs). */
+export const POINTS_MAX = 54;
+/** Colour bands of the rail, as gradeThresholds in the catalog. */
+export const GRADE_THRESHOLDS: { grade: Grade; maxPoints: number }[] = [
+  { grade: "SEHR_GUT", maxPoints: 14.5 },
+  { grade: "GUT", maxPoints: 24.5 },
+  { grade: "AUSREICHEND", maxPoints: 38.5 },
+  { grade: "UNBEFRIEDIGEND", maxPoints: 54 },
+];
+/** Band a number of STS points falls into: a colour for estimates, never a grade. */
+export function bandOf(points: number): Grade {
+  return GRADE_THRESHOLDS.find((t) => points <= t.maxPoints)?.grade ?? "UNBEFRIEDIGEND";
+}
+
+/**
+ * STS points of the Swiss legal minimum per category, used as a reference tick on the scale.
+ * Label-Kompass "CH-Gesetzgebung" for the six rated species; dairy uses milk, egg products use eggs,
+ * charcuterie uses pork; turkey and lamb from the Coop Tierwohlmatrix 2023.
+ */
+export const CH_LAW_POINTS: Record<string, number> = {
+  beef: 36, veal: 36, pork: 35, chicken: 42, turkey: 42, lamb: 35, charcuterie: 35,
+  milk: 39, cream_butter: 39, cheese: 39, cream_cheese: 39, yogurt_quark: 39, eggs: 40, egg_products: 40, mayonnaise: 40,
+  milk_drinks: 39, ice_cream: 39, chocolate: 39,
+};
+
+/**
+ * Welfare score 0-100, more is better, for display only (ranking uses the STS points).
+ * 100 = STS best score (0 points missing), 0 = pointsMax (54) points missing.
+ */
+export function welfareScore(points: number): number {
+  return Math.round(100 * (1 - points / POINTS_MAX));
+}

@@ -12,7 +12,6 @@ cannot change a rating. Mismatches are printed.
 Run: python3 scripts/build_shop_catalog.py
 """
 
-import hashlib
 import json
 import re
 import sys
@@ -34,6 +33,7 @@ for _n in ast.walk(ast.parse((Path(__file__).resolve().parent / "corrections.py"
             sys.exit(f"duplicate keys in corrections.py: {_d}")
 
 import corrections as C  # noqa: E402
+import sorts as SORTS  # noqa: E402
 
 mapping = json.loads((R / "mapping.json").read_text())
 matrix = json.loads((R / "coop-tierwohlmatrix-2023.json").read_text())
@@ -164,9 +164,7 @@ def _origin_de(o):
     return out
 
 
-def make_id(e) -> str:
-    raw = f"{e['store']}|{e['category']}|{e['brandLabel']}|{e.get('fishType')}"
-    return e["store"][:2] + hashlib.sha1(raw.encode()).hexdigest()[:8]
+make_id = C.entry_id
 
 
 def corrected_entries():
@@ -194,6 +192,8 @@ def corrected_entries():
         if isinstance(a.get("evidence"), str) and a["evidence"].startswith("@"):
             a["evidence"] = list(by_id[a["evidence"][1:]].get("evidence", []))
         out.append((make_id(a), a, label))
+    for i, e, _ in out:
+        C.estimate_entry(i, e)
     return out
 
 
@@ -224,6 +224,11 @@ for iid, e, label_fix in corrected_entries():
         "evidence": [u for u in e.get("evidence", []) if "sts-label-kompass.ch" not in u],
         "confidence": e.get("confidence", "low"),
     }
+    it["sorts"] = SORTS.sorts_of(it, e.get("sorts"))
+    # every recorded product name, for the search; label and examples are searched anyway
+    shown = f"{it['label']} {it['examples'] or ''}".lower()
+    names = dict.fromkeys(str(n).strip() for n in [*(e.get("names") or []), *(p.get("name") for p in e.get("products") or [])] if n)
+    it["search"] = " | ".join(n for n in names if n.lower() not in shown) or None
     mb = e.get("mappingBasis")
     if isinstance(mb, dict):
         it["basis"], it["basisUrl"] = mb.get("text"), mb.get("url")
@@ -270,7 +275,7 @@ for iid, e, label_fix in corrected_entries():
             if e.get("points") is not None and e["points"] != r["points"] and iid not in C.SET:
                 problems.append(f"{it['id']} points in mapping {e['points']} != Kompass {r['points']} ({r['label']})")
 
-    elif kind == "derived":
+    elif kind in ("derived", "estimate"):
         src = d.get("source")
         if src == "sts-label-kompass":
             r = K.get((d.get("category"), d.get("label")))
@@ -297,6 +302,8 @@ for iid, e, label_fix in corrected_entries():
         else:
             problems.append(f"{it['id']} derived with unknown source {src}")
             it["kind"] = "none"
+    if it["kind"] == "estimate":
+        it["grade"] = None  # an assumption, not a rating of this product
     items.append(it)
 
 ids = Counter(i["id"] for i in items)

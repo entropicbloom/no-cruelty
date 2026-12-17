@@ -7,7 +7,7 @@ import { CameraIcon } from "../components/Animals";
 import { LabelLogo } from "../components/LabelLogo";
 import { Rail } from "../components/Rail";
 import { ScoreBox } from "../components/ScoreBox";
-import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, welfareScore, type Grade } from "../lib/shop";
+import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, welfareScore, type Grade } from "../lib/base";
 
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
 const asGrade = (tier: string): Grade | null => (tier in GRADE_NAMES ? (tier as Grade) : null);

@@ -3,6 +3,7 @@
 //   /quellen.md               method and sources in full
 //   /<store>.md               all categories of a store with their rankings in short
 //   /<store>/<category>.md    one ranking with every detail behind each entry
+//   /<store>/<sort>.md        the same for one sort of a category (Brie, Pizza, Ramen ...)
 //   /daten/katalog.json       the complete generated catalog
 //   /recherche/*              raw research files
 // Runs before `next build` and `next dev` (package.json pre-scripts). Output is gitignored.
@@ -25,6 +26,8 @@ const KIND = {
     "Abgeleitet: Bewertung des Rohstoffs übernommen (Milch für Milchprodukte, Fleisch der enthaltenen Tierart für Wurst, bei Mischungen die schlechteste Tierart, Eier für Teigwaren und Mayonnaise, bei Sandwiches, Salaten, Snacks, Fertiggerichten, Suppen und Saucen die schlechteste Hauptzutat mit angegebener Herkunft). Dieselbe Art haben auch Zuchtfisch und Meeresfrüchte, bewertet über ihr Zertifikat (ALI-Benchmark), und Truthahn und Lamm, bewertet über den Standard, den sie erfüllen (STS-Punkte aus der Coop-Tierwohlmatrix 2023).",
   floor:
     "Mindestwert: das eigentliche Label ist nicht bewertet. Gezeigt ist der Wert, den die Herkunft mindestens garantiert (Schweizer oder EU-Gesetz, bei Schweizer Bio ohne Knospe RAUS, oder ein Mindeststandard, den der Händler selbst angibt, z. B. Lidl für frisches Geflügel; bei Zuchtfisch der ALI-Wert eines Zertifikats, das das Label vorschreibt). Das tatsächliche Tierwohl kann besser sein, die Punkte sind eine Obergrenze.",
+  estimate:
+    "Geschätzt: die Herkunft oder Haltung des tierischen Rohstoffs ist nicht angegeben oder nicht bewertet. Angenommen ist die Vorgabe, die im Herstellungsland mindestens gilt (Schweizer Gesetz nur bei Schweizer Milchprodukten, EU-Gesetz für die EU, bei Schweizer Produkten mit möglicherweise importiertem Rohstoff und ohne Angabe, STS-Wert für Länder ohne geprüfte Standards ausserhalb der EU, EU-Bio bei Bio-Produkten). Trutenfleisch ist gerechnet wie Poulet. Der STS hat das Produkt nicht bewertet, eine Schätzung hat deshalb keine Stufe und ist nie die beste Wahl.",
   none: "Ohne Bewertung: für dieses Produkt gibt es keine Tierwohl-Bewertung der Labels.",
 };
 const CONFIDENCE = {
@@ -49,9 +52,10 @@ const laterParen = laterList.length ? ` (${laterList.map(([d, n]) => `${listDe(n
 
 // Same ordering as rank() in lib/shop.ts
 const key = (i) =>
-  i.kind === "none" ? 10_000 : i.points != null ? i.points - (i.kind === "floor" ? 0.5 : 0) : i.aliScore != null ? 1000 + (10 - i.aliScore) : 9_000;
+  i.kind === "none" ? 10_000 : i.kind === "estimate" ? 5_000 + i.points : i.points != null ? i.points - (i.kind === "floor" ? 0.5 : 0) : i.aliScore != null ? 1000 + (10 - i.aliScore) : 9_000;
 const rank = (items) => [...items].sort((a, b) => key(a) - key(b) || a.label.localeCompare(b.label, "de"));
-const isSts = (i) => i.kind !== "none" && i.points != null;
+const isEst = (i) => i.kind === "estimate";
+const isSts = (i) => i.kind !== "none" && !isEst(i) && i.points != null;
 const isAli = (i) => i.kind !== "none" && i.points == null && i.aliScore != null;
 
 /** "derived" also covers farmed fish (certificate) and turkey/lamb (standard from the Matrix 2023). */
@@ -64,6 +68,7 @@ function kindText(i) {
 }
 
 function score(i) {
+  if (isEst(i)) return `Tierwohl-Wert geschätzt ${Math.round(100 * (1 - i.points / catalog.pointsMax))} von 100 (${i.points} fehlende STS-Punkte, angenommen: ${i.ratedAs})`;
   if (isSts(i)) {
     const g = i.grade ? `, Stufe ${i.kind === "floor" ? "mindestens " : ""}${GRADE[i.grade]}` : ", ohne Stufe (ältere STS-Punkte)";
     const ws = Math.round(100 * (1 - i.points / catalog.pointsMax));
@@ -84,6 +89,7 @@ function itemMd(i, place) {
   add("Zuordnung", i.basis && `${i.basis}${i.basisUrl ? ` Beleg: ${i.basisUrl}` : ""}`);
   add("Herkunft", i.origin);
   add("Beispielprodukte", i.examples);
+  add("Weitere Produktnamen", i.search?.replaceAll(" | ", ", "));
   add("Hinweis", i.note);
   add("Sicherheit der Sortimentsangabe", CONFIDENCE[i.confidence]);
   if (i.evidence?.length) lines.push(`- Im Sortiment laut: ${i.evidence.join(", ")}`);
@@ -110,6 +116,7 @@ const COMPARE = `So vergleichst du zwei Einträge:
 - Die App zeigt einen Tierwohl-Wert von 0 bis 100, mehr ist besser: 100 × (1 − STS-Punkte / ${catalog.pointsMax}). Er ist nur eine Umrechnung der STS-Punkte und ändert die Reihenfolge nicht.
 - STS-Punkte zählen, was einem Label bis zur Bestwertung des Schweizer Tierschutz STS fehlt. Weniger Punkte sind besser, 0 ist die Bestwertung, 54 der höchste vergebene Wert. Zum Einordnen: das Schweizer Gesetz liegt je nach Tierart bei 35 bis 42 Punkten, das EU-Gesetz bei 45 bis 51, Produkte ohne geprüfte Standards weltweit bei 51 bis 54.
 - Bei der Art «floor» (Mindestwert) sind die STS-Punkte eine Obergrenze und der Tierwohl-Wert eine Untergrenze: das Produkt ist mindestens so gut, vielleicht besser. Bei gleichen Punkten steht ein Mindestwert deshalb vor einer festen Bewertung.
+- Bei der Art «estimate» (geschätzt) ist die Herkunft nicht bekannt und die Mindestregel des Herstellungslandes angenommen. Solche Werte stehen in einer eigenen Liste und taugen nur für einen groben Vergleich.
 - Einträge «ohne Stufe» stammen aus der Coop-Tierwohlmatrix 2023 (ältere STS-Punkte). Der STS hat seine Methode seither teils angepasst, der Vergleich mit aktuellen Label-Kompass-Punkten ist nur ungefähr.
 - ALI-Punkte (Zuchtfisch, 0 bis 10, mehr ist besser) sind eine andere Skala und nicht mit STS-Punkten vergleichbar.
 - Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Die Gründe für einen Punktunterschied (Auslauf, Platz, Transport, Schlachtung usw.) stehen auf der Seite des Labels im STS-Label-Kompass, verlinkt bei «Quelle der Bewertung».`;
@@ -124,6 +131,38 @@ const write = (rel, text) => {
 };
 
 const index = [];
+const split = (items) => ({ sts: items.filter(isSts), ali: items.filter(isAli), est: items.filter(isEst), rest: items.filter((i) => !isSts(i) && !isAli(i) && !isEst(i)) });
+
+/** One ranking file: a category, or one of its sorts (x). Returns the ranked items. */
+function writeRanking(s, c, x, list, sorts) {
+  const items = rank(list);
+  const { sts, ali, est, rest } = split(items);
+  const rel = `${s.id}/${x.id}.md`;
+  index.push({ s, c, x, rel, n: items.length });
+  const note = catalog.categoryNotes[c.id];
+  const parts = [
+    `# ${x.name} bei ${s.name}: Labels nach Tierwohl`,
+    "",
+    `${items.length} Labels und Marken. Sortiment Stand ${standOf(c.id)}, kann je nach Filiale abweichen. Webseite: ${SITE}/${s.id}/${x.id}. Methode und alle Quellen: ${SITE}/quellen.md`,
+  ];
+  if (x !== c) parts.push("", `Teil der Produktgruppe ${c.name}: ${SITE}/${s.id}/${c.id}.md`);
+  if (sorts.length) parts.push("", `Eigene Ranglisten für: ${sorts.map(([y]) => `[${y.name}](${SITE}/${s.id}/${y.id}.md)`).join(", ")}`);
+  if (note) parts.push("", `Hinweis zur Produktgruppe: ${note}`);
+  parts.push("", COMPARE);
+  if (!items.length) parts.push("", `Für diese Produktgruppe sind bei ${s.name} keine Labels erfasst.`);
+  const section = (title, xs, ranked) => {
+    if (!xs.length) return;
+    parts.push("", `## ${title}`, "", table(xs, ranked), "");
+    for (const [i, p] of places(xs)) parts.push(itemMd(i, ranked ? p : null), "");
+  };
+  section("Rangliste nach STS-Punkten", sts, true);
+  section("Zuchtfisch nach Zertifikat (ALI-Benchmark)", ali, true);
+  section("Geschätzt, Herkunft nicht angegeben", est, true);
+  section("Ohne Tierwohl-Bewertung", rest, false);
+  write(rel, parts.join("\n"));
+  return items;
+}
+
 for (const s of stores) {
   const storeParts = [
     `# Tierwohl-Rangliste bei ${s.name}`,
@@ -131,32 +170,17 @@ for (const s of stores) {
     `Alle Produktgruppen mit tierischen Produkten bei ${s.name}, Labels und Marken nach Tierwohl sortiert. Sortiment Stand ${date}${laterParen}. Details pro Gruppe in der verlinkten Datei. Methode: ${SITE}/quellen.md`,
   ];
   for (const c of categories) {
-    const items = rank(catalog.items.filter((i) => i.store === s.id && i.category === c.id));
-    const sts = items.filter(isSts), ali = items.filter(isAli), rest = items.filter((i) => !isSts(i) && !isAli(i));
-    const rel = `${s.id}/${c.id}.md`;
-    index.push({ s, c, rel, n: items.length });
-    const note = catalog.categoryNotes[c.id];
-    const parts = [
-      `# ${c.name} bei ${s.name}: Labels nach Tierwohl`,
-      "",
-      `${items.length} Labels und Marken. Sortiment Stand ${standOf(c.id)}, kann je nach Filiale abweichen. Webseite: ${SITE}/${s.id}/${c.id}. Methode und alle Quellen: ${SITE}/quellen.md`,
-    ];
-    if (note) parts.push("", `Hinweis zur Produktgruppe: ${note}`);
-    parts.push("", COMPARE);
-    if (!items.length) parts.push("", `Für diese Produktgruppe sind bei ${s.name} keine Labels erfasst.`);
-    const section = (title, list, ranked) => {
-      if (!list.length) return;
-      parts.push("", `## ${title}`, "", table(list, ranked), "");
-      for (const [i, p] of places(list)) parts.push(itemMd(i, ranked ? p : null), "");
-    };
-    section("Rangliste nach STS-Punkten", sts, true);
-    section("Zuchtfisch nach Zertifikat (ALI-Benchmark)", ali, true);
-    section("Ohne Tierwohl-Bewertung", rest, false);
-    write(rel, parts.join("\n"));
+    const ofStore = catalog.items.filter((i) => i.store === s.id);
+    const sorts = (c.sorts ?? []).map((x) => [x, ofStore.filter((i) => i.sorts?.includes(x.id))]).filter(([, list]) => list.length);
+    const items = writeRanking(s, c, c, ofStore.filter((i) => i.category === c.id), sorts);
+    for (const [x, list] of sorts) writeRanking(s, c, x, list, []);
     if (items.length) {
-      storeParts.push("", `## ${c.name}`, "", `Details: ${SITE}/${rel}`);
+      const { sts, ali, est, rest } = split(items);
+      storeParts.push("", `## ${c.name}`, "", `Details: ${SITE}/${s.id}/${c.id}.md`);
+      if (sorts.length) storeParts.push("", `Einzelne Sorten: ${sorts.map(([x, l]) => `[${x.name}](${SITE}/${s.id}/${x.id}.md) (${l.length})`).join(", ")}`);
       if (sts.length) storeParts.push("", "Nach STS-Punkten:", "", table(sts));
       if (ali.length) storeParts.push("", "Zuchtfisch nach ALI-Benchmark (eigene Skala):", "", table(ali));
+      if (est.length) storeParts.push("", "Geschätzt, Herkunft nicht angegeben:", "", table(est));
       if (rest.length) storeParts.push("", "Ohne Tierwohl-Bewertung:", "", table(rest, false));
     }
   }
@@ -226,9 +250,13 @@ ${stores.map((s) => `- [${s.name}](${SITE}/${s.id}.md): alle Produktgruppen in K
 ## Ranglisten pro Laden und Produktgruppe
 
 ${index
-  .filter((x) => x.n)
+  .filter((x) => x.n && x.x === x.c)
   .map((x) => `- [${x.c.name} bei ${x.s.name}](${SITE}/${x.rel}): ${x.n} Labels und Marken`)
   .join("\n")}
+
+## Ranglisten pro Sorte
+
+Für einzelne Sorten wie Brie, Salami, Pizza oder Ramen gibt es eigene Dateien unter ${SITE}/<Laden>/<Sorte>.md. Sie sind in der Datei des Ladens und der Produktgruppe verlinkt. Alle Sorten: ${[...new Map(index.filter((x) => x.x !== x.c).map((x) => [x.x.id, x.x.name]))].map(([id, name]) => `${name} (${id})`).join(", ")}.
 
 ## Optional
 

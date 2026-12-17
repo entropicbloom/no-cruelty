@@ -11,19 +11,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corrections as C  # noqa: E402
 
 
-def line(label, *ingredients):
+def line(label, *ingredients, made=None):
     return {"store": "migros", "brandLabel": label, "examples": [], "evidence": ["https://example.org/p"],
-            "confidence": "medium", "retailerRule": None,
+            "confidence": "medium", "retailerRule": None, "producedIn": made,
             "ingredients": [{"ingredient": n, "species": sp, "standard": std, "origin": o} for n, sp, std, o in ingredients]}
 
 
 class MixEntry(unittest.TestCase):
     def test_egg_salad_needs_the_egg_origin(self):
         # «Eiersalat» is one word: it is an egg dish, so a yogurt dressing of known origin must not
-        # rate it while the origin of the eggs is unknown
+        # rate it while the origin of the eggs is unknown; it is estimated by the eggs
         e = C._mix_entry(line("Anna's Best Eiersalat", ("Eier 60%", "eggs", "unbekannt", "nicht angegeben"),
                               ("Joghurt", "milk", "CH ohne Label", "Milch [Schweiz]")), "salad")
-        self.assertEqual(e["ratingKind"], "none")
+        self.assertEqual(e["ratingKind"], "estimate")
+        self.assertEqual((e["derivedFrom"]["category"], e["derivedFrom"]["label"]), ("eggs", "EU Gesetzgebung"))
         self.assertIn("Eier", e["noteDe"])
 
     def test_egg_salad_with_known_eggs_is_rated(self):
@@ -58,6 +59,76 @@ class MixEntry(unittest.TestCase):
                               ("Eigelb", "eggs", "unbekannt", "nicht angegeben")), "sandwich")
         self.assertEqual(e["ratingKind"], "derived")
         self.assertEqual(e["derivedFrom"]["category"], "pork")
+
+    # ---- estimates: origin of the raw material not stated ----
+
+    def law(self, e):
+        self.assertEqual(e["ratingKind"], "estimate", e["noteDe"])
+        return e["derivedFrom"]["category"], e["derivedFrom"]["label"]
+
+    def test_estimate_follows_the_producing_country(self):
+        unknown = lambda sp: ("Zutat", sp, "unbekannt", "nicht angegeben")
+        e = C._mix_entry(line("Rana Tortellini", unknown("pork"), made="Italien"), "ready_meal")
+        self.assertEqual(self.law(e), ("pork", "EU Gesetzgebung"))
+        self.assertIn("Italien", e["noteDe"])
+        e = C._mix_entry(line("Samyang Buldak", unknown("chicken"), made="Südkorea"), "asia")
+        self.assertEqual(self.law(e), ("chicken", "Weltweit ohne geprüfte Standards"))
+        e = C._mix_entry(line("Pizza ohne Angabe", unknown("milk")), "ready_meal")
+        self.assertEqual(self.law(e), ("milk", "EU Gesetzgebung"))
+
+    def test_swiss_made_is_swiss_milk_only_for_dairy(self):
+        milk = ("Milch", "milk", "unbekannt", "nicht angegeben")
+        self.assertEqual(self.law(C._mix_entry(line("Glace", milk, made="Schweiz"), "ice_cream")), ("milk", "CH-Gesetzgebung"))
+        # cheese on a Swiss-made pizza and meat in a Swiss-made sausage may well be imported
+        self.assertEqual(self.law(C._mix_entry(line("Pizza", milk, made="Schweiz"), "ready_meal")), ("milk", "EU Gesetzgebung"))
+        pork = ("Schweinefleisch", "pork", "unbekannt", "nicht angegeben")
+        self.assertEqual(self.law(C._mix_entry(line("Cervelat", pork, made="Schweiz"), "charcuterie")), ("pork", "EU Gesetzgebung"))
+
+    def test_estimate_takes_the_worst_main_ingredient(self):
+        e = C._mix_entry(line("Pizza Prosciutto", ("Schinken", "pork", "CH ohne Label", "Schweiz"),
+                              ("Poulet", "chicken", "unbekannt", "nicht angegeben"), made="Deutschland"), "ready_meal")
+        self.assertEqual(self.law(e), ("chicken", "EU Gesetzgebung"))
+        self.assertIn("Schweinefleisch (Schweiz, ohne Label)", e["noteDe"])
+
+    def test_stated_import_is_rated_not_estimated(self):
+        e = C._mix_entry(line("Gulaschsuppe", ("Rindfleisch", "beef", "Import ohne Label", "Brasilien")), "soup_sauce")
+        self.assertEqual(e["ratingKind"], "derived")
+        self.assertEqual(e["derivedFrom"]["label"], "Weltweit ohne geprüfte Standards")
+
+    def test_turkey_is_estimated_like_chicken(self):
+        e = C._mix_entry(line("Trutenaufschnitt", ("Trutenfleisch", "turkey", "EU ohne Label", "Ungarn")), "charcuterie")
+        self.assertEqual(self.law(e), ("chicken", "EU Gesetzgebung"))
+        self.assertIn("wie Poulet", e["noteDe"])
+
+    def test_no_number_for_animals_without_any_rating(self):
+        for name, std in (("Hirschfleisch", "unbekannt"), ("Entenfleisch", "unbekannt"), ("Pferdefleisch", "EU ohne Label")):
+            self.assertEqual(C._mix_entry(line(name, (name, "other", std, "nicht angegeben")), "ready_meal")["ratingKind"], "none", name)
+        goat = C._mix_entry(line("Chèvre", ("Ziegenmilch", "milk", "andere Milch", "Frankreich"), made="Frankreich"), "cheese")
+        self.assertEqual(goat["ratingKind"], "none")
+
+    def test_gelatine_of_unstated_species(self):
+        e = C._mix_entry(line("Gummibärli", ("Gelatine", "other", "unbekannt", "nicht angegeben"), made="Deutschland"), "sweets")
+        self.assertEqual(self.law(e), ("beef", "EU Gesetzgebung"))
+        self.assertIn("Tierart", e["noteDe"])
+
+    def test_swiss_label_without_a_row_for_the_species_is_a_floor(self):
+        e = C._mix_entry(line("Eier-Nudeln", ("Eier", "eggs", "Suisse Garantie", "Schweiz")), "egg_products")
+        self.assertEqual(e["ratingKind"], "floor")
+        e = C._mix_entry(line("Truten", ("Trutenfleisch", "turkey", "Suisse Garantie", "Schweiz")), "charcuterie")
+        self.assertEqual((e["ratingKind"], e["matrix"]["label"]), ("floor", "Schweizer Tierschutzverordnung"))
+
+    def test_organic_product_is_at_least_eu_organic(self):
+        e = C._mix_entry(line("Migros Bio Kürbissuppe", ("Rahm", "milk", "unbekannt", "nicht angegeben")), "soup_sauce")
+        self.assertEqual((e["ratingKind"], e["matrix"]), ("estimate", {"category": "milk", "label": "EU-Bio"}))
+        self.assertIn("EU-Bio", e["noteDe"])
+
+    def test_worst_value_is_only_named_when_there_are_several(self):
+        e = C._mix_entry(line("Käseküchlein", ("Käse", "milk", "unbekannt", "nicht angegeben"), ("Rahm", "milk", "unbekannt", "nicht angegeben")), "snack")
+        self.assertNotIn("schlechteste", e["noteDe"])
+
+    def test_zone(self):
+        self.assertEqual([C._zone(x) for x in ("Schweiz", "Italien", "Deutschland oder Polen", "EU", "Südkorea", "Grossbritannien", None, "Schweiz oder Deutschland")],
+                         ["CH", "EU", "EU", "EU", "WORLD", "WORLD", None, "EU"])
 
 
 if __name__ == "__main__":

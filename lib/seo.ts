@@ -3,7 +3,6 @@ import {
   GRADE_NAMES,
   catalog,
   welfareScore,
-  type Category,
   type ShopItem,
 } from "./shop";
 
@@ -49,6 +48,7 @@ export function pageMetadata({
 /** One line on how an item is rated, as on its tile: grade or score, what it is rated as, origin. */
 export function verdictText(it: ShopItem): string {
   if (it.kind === "none") return "Ohne Tierwohl-Bewertung";
+  if (it.kind === "estimate") return `Tierwohl geschätzt, etwa ${welfareScore(it.points!)} von 100 (${it.ratedAs})`;
   const min = it.kind === "floor" ? "mindestens " : "";
   const parts: string[] = [];
   if (it.grade) parts.push(`${min}${GRADE_NAMES[it.grade]} im STS-Label-Kompass`);
@@ -60,10 +60,11 @@ export function verdictText(it: ShopItem): string {
 }
 
 /** Description of a ranking page: how many entries and the best choice, so a snippet carries the answer. */
-export function rankingDescription(storeName: string, cat: Category, items: ShopItem[], best: ShopItem[]): string {
-  const head = `${cat.name} bei ${storeName}`;
+export function rankingDescription(storeName: string, name: string, items: ShopItem[], best: ShopItem[], estimated: number): string {
+  const head = `${name} bei ${storeName}`;
   if (!items.length) return `${head}: für diese Produktgruppe sind noch keine Labels erfasst.`;
   const n = `${items.length} ${items.length === 1 ? "Label oder Marke" : "Labels und Marken"}`;
+  if (!best.length && estimated) return `${head}: ${n}, Tierwohl geschätzt nach den Regeln des Herstellungslandes, weil die Herkunft nicht angegeben ist.`;
   if (!best.length) return `${head}: ${n} erfasst, für keines gibt es eine Tierwohl-Bewertung der Labels.`;
   const grade = best[0].grade ? ` (${best[0].kind === "floor" ? "mindestens " : ""}${GRADE_NAMES[best[0].grade]})` : "";
   return `${head}: ${n} nach Tierwohl sortiert. Beste Wahl: ${best.map((i) => i.label).join(", ")}${grade}. Jede Bewertung mit Quelle.`;
