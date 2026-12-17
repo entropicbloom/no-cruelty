@@ -51,6 +51,12 @@ try {
   // behaviour
   ok(cat(find("coop", "käse"), "cheese") && cat(find("coop", "Kaese"), "cheese"), "Käse and Kaese find the group");
   ok(find("coop", "").cats.length > 20 && find("coop", "").items.length === 0, "empty search shows the groups only");
+  for (const q of ["vegan", "Seitan", "Kellogg", "Hafermilch"])
+    for (const st of shop.STORES) {
+      const r = find(st.id, q);
+      const near = (r.corrected ?? "").split(" ").every((w) => !w || distance(shop.norm(q), w.slice(0, q.length), 2) <= 2);
+      ok(near, `${st.id}: «${q}» is not corrected to an unrelated word (${r.corrected ?? "no correction"}, ${r.items.length} products)`);
+    }
   ok(find("coop", "xqzwv").items.length === 0 && !find("coop", "xqzwv").corrected, "nonsense finds nothing and is not corrected");
   ok(find("coop", "Mozarella").corrected === undefined ? sort(find("coop", "Mozarella"), "mozzarella") : /mozzarella/.test(find("coop", "Mozarella").corrected), "Mozarella finds Mozzarella");
   ok(!find("coop", "Reh").items.some((i) => /\breh/.test(i.t) === false), "a short word only matches word starts");

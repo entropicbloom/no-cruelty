@@ -121,7 +121,7 @@ const COMPARE = `So vergleichst du zwei Einträge:
 - Die App zeigt einen Tierwohl-Wert von 0 bis 100, mehr ist besser: 100 × (1 − STS-Punkte / ${catalog.pointsMax}). Er ist nur eine Umrechnung der STS-Punkte und ändert die Reihenfolge nicht.
 - STS-Punkte zählen, was einem Label bis zur Bestwertung des Schweizer Tierschutz STS fehlt. Weniger Punkte sind besser, 0 ist die Bestwertung, 54 der höchste vergebene Wert. Zum Einordnen: das Schweizer Gesetz liegt je nach Tierart bei 35 bis 42 Punkten, das EU-Gesetz bei 45 bis 51, Produkte ohne geprüfte Standards weltweit bei 51 bis 54.
 - Bei der Art «floor» (Mindestwert) sind die STS-Punkte eine Obergrenze und der Tierwohl-Wert eine Untergrenze: das Produkt ist mindestens so gut, vielleicht besser. Bei gleichen Punkten steht ein Mindestwert deshalb vor einer festen Bewertung.
-- Bei der Art «estimate» (geschätzt) ist die Herkunft nicht bekannt und die Mindestregel des Herstellungslandes angenommen. Solche Werte stehen in einer eigenen Liste und taugen nur für einen groben Vergleich.
+- Bei der Art «estimate» (geschätzt) ist die Herkunft oder Haltung nicht angegeben oder nicht bewertet. Angenommen ist das Gesetz des Herstellungslandes, bei möglichem Import oder ohne Angabe das der EU. Solche Werte stehen in einer eigenen Liste und taugen nur für einen groben Vergleich.
 - Einträge «ohne Stufe» stammen aus der Coop-Tierwohlmatrix 2023 (ältere STS-Punkte). Der STS hat seine Methode seither teils angepasst, der Vergleich mit aktuellen Label-Kompass-Punkten ist nur ungefähr.
 - ALI-Punkte (Zuchtfisch, 0 bis 10, mehr ist besser) sind eine andere Skala und nicht mit STS-Punkten vergleichbar.
 - Wildfang hat keinen Tierwohl-Wert. Wo fair-fish die Fischart mit der angegebenen Fangmethode geprüft hat, steht dessen Punktzahl (0 bis 10) beim Eintrag, sie ist mit den anderen Skalen nicht vergleichbar. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.
@@ -164,7 +164,7 @@ function writeRanking(s, c, x, list, sorts) {
   section("Rangliste nach STS-Punkten", sts, true);
   section("Zuchtfisch nach Zertifikat (ALI-Benchmark)", ali, true);
   section("Laut Zutatenliste ohne tierische Zutat", plant, false);
-  section("Geschätzt, Herkunft nicht angegeben", est, true);
+  section("Geschätzt, Herkunft oder Haltung nicht angegeben oder nicht bewertet", est, true);
   section("Ohne Tierwohl-Bewertung", rest, false);
   write(rel, parts.join("\n"));
   return items;
@@ -188,7 +188,7 @@ for (const s of stores) {
       if (sts.length) storeParts.push("", "Nach STS-Punkten:", "", table(sts));
       if (ali.length) storeParts.push("", "Zuchtfisch nach ALI-Benchmark (eigene Skala):", "", table(ali));
       if (plant.length) storeParts.push("", "Laut Zutatenliste ohne tierische Zutat:", "", table(plant, false));
-      if (est.length) storeParts.push("", "Geschätzt, Herkunft nicht angegeben:", "", table(est));
+      if (est.length) storeParts.push("", "Geschätzt, Herkunft oder Haltung nicht angegeben oder nicht bewertet:", "", table(est));
       if (rest.length) storeParts.push("", "Ohne Tierwohl-Bewertung:", "", table(rest, false));
     }
   }

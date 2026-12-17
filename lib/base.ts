@@ -156,7 +156,7 @@ export function bandOf(points: number): Grade {
 
 /** Heading above the best products of a ranking; «Beste Wahl» reads as advice, so not for the lowest band. */
 export function bestTitle(points: number | null | undefined): string {
-  return points != null && bandOf(points) === "UNBEFRIEDIGEND" ? "Höchster Wert" : "Beste Wahl";
+  return points != null && bandOf(points) === "UNBEFRIEDIGEND" ? "Höchster belegter Wert" : "Beste Wahl";
 }
 
 /**

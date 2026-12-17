@@ -60,7 +60,7 @@ export default function CategoryPicker({ store, index }: { store: StoreId; index
 
       {typed && r.corrected && (
         <p className="mt-7 text-[15px] text-muted" aria-live="polite">
-          Nichts zu «{q.trim()}». Gezeigt wird «{r.corrected}».
+          Nichts zu «{q.trim()}». Ähnlich geschrieben:
         </p>
       )}
 
@@ -129,7 +129,7 @@ function Tile({ href, name, animal, product }: { href: string; name: string; ani
 function Score({ it }: { it: SearchItem }) {
   if (it.k === "plant") return <span className="w-24 shrink-0 text-right text-[13px] leading-tight text-muted">ohne tierische Zutat</span>;
   if (it.k === "none" || (it.p == null && it.a == null)) return <span className="shrink-0 text-[15px] text-ink/40">?</span>;
-  if (it.p == null) return <span className="shrink-0 text-[15px] tabular-nums">{it.a} von 10</span>;
+  if (it.p == null) return <span className="shrink-0 text-[15px] tabular-nums">{it.k === "floor" ? "≥" : ""}{it.a} von 10</span>;
   return (
     <span className="shrink-0 text-[19px] font-semibold tabular-nums" style={{ color: GRADE_TEXT[it.g ?? bandOf(it.p)] }}>
       {it.k === "floor" ? "≥" : it.k === "estimate" ? "≈" : ""}

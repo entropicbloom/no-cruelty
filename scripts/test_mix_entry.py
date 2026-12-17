@@ -188,6 +188,43 @@ class MixEntry(unittest.TestCase):
         e = C._mix_entry(r, "ready_meal")
         self.assertEqual(e["derivedFrom"]["category"], "milk")
 
+    def test_build_step_leaves_decided_lines_alone(self):
+        # horse meat has no rating: the build must not turn the «none» of _mix_entry into a number afterwards
+        e = C._mix_entry(line("Pferdetrockenfleisch", ("Pferdefleisch", "other", "unbekannt", "nicht angegeben")), "charcuterie")
+        C.estimate_entry("xx1", e)
+        self.assertEqual(e["ratingKind"], "none")
+        self.assertNotIn("derivedFrom", {k for k, v in e.items() if v})
+
+    def test_swiss_meat_of_unstated_species_gets_the_swiss_law(self):
+        for std in ("CH ohne Label", "Suisse Garantie"):
+            e = C._mix_entry(line("Cipollata", ("Fleisch", "other", std, "Schweiz"), made="Schweiz"), "charcuterie")
+            self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"]), ("estimate", "CH-Gesetzgebung"))
+            self.assertNotIn("importiert", e["noteDe"])
+            self.assertIn("Schweizer Gesetz", e["noteDe"])
+
+    def test_estimate_counts_a_known_worse_side_ingredient(self):
+        e = C._mix_entry(line("Tortellini mit Rohschinken", ("Rohschinken", "pork", "unbekannt", "nicht angegeben"), ("Grana Padano", "milk", "EU ohne Label", "Italien"), made="Italien"), "ready_meal")
+        self.assertEqual((e["ratingKind"], e["derivedFrom"]["category"]), ("estimate", "milk"))
+        self.assertIn("Milchprodukte (EU, ohne Label)", e["noteDe"])
+
+    def test_country_names_read_well_in_the_note(self):
+        for made, text in (("Liechtenstein", "Hergestellt in Liechtenstein"), ("Niederlande", "Hergestellt in den Niederlanden"),
+                           ("Schweiz", "Hergestellt in der Schweiz"), ("Frankreich oder Schweiz", "Hergestellt in Frankreich oder der Schweiz"), ("USA", "Hergestellt in den USA")):
+            e = C._mix_entry(line("Ravioli", ("Fleisch", "pork", "unbekannt", "nicht angegeben"), made=made), "ready_meal")
+            self.assertIn(text, e["noteDe"])
+
+    def test_egg_housing_is_read_from_name_and_origin(self):
+        a = C._mix_entry(line("Kartoffelsalat mit Ei", ("Eier aus Freilandhaltung", "eggs", "unbekannt", "nicht angegeben")), "salad")
+        b = C._mix_entry(line("Kartoffelsalat mit Ei", ("Eier", "eggs", "unbekannt", "nicht angegeben (aus Freilandhaltung)")), "salad")
+        self.assertEqual(a["matrix"], {"category": "eggs", "label": "EU Freilandhaltung"})
+        self.assertEqual(a["matrix"], b["matrix"])
+        both = C._mix_entry(line("Eiersalat", ("Eier", "eggs", "unbekannt", "nicht angegeben (aus Freiland- oder Bodenhaltung)")), "salad")
+        self.assertEqual(both["matrix"]["label"], "EU Bodenhaltung")
+
+    def test_bts_turkey_uses_the_matrix(self):
+        e = C._mix_entry(line("Trutenschnitzel", ("Trutenfleisch", "turkey", "BTS", "Schweiz")), "breaded")
+        self.assertEqual((e["ratingKind"], e["matrix"]), ("derived", {"category": "turkey", "label": "BTS"}))
+
     def test_retag_adds_and_removes_sorts(self):
         import sorts as S
         item = {"id": "xx1", "category": "ready_meal", "label": "Warme Menüs", "examples": "Butter Chicken, Carbonara"}

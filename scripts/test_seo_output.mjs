@@ -40,12 +40,12 @@ for (const p of pages) {
   const html = readFileSync(p, "utf8");
   const rel = p.slice(app.length + 1);
   const text = (h) => h.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
-  const m = html.match(/(Beste Wahl|Höchster Wert)(?:, gleich gut)?<\/h2>(.{0,4000})/s);
+  const m = html.match(/(Beste Wahl|Höchster belegter Wert)(?:, gleich gut)?<\/h2>(.{0,4000})/s);
   if (!m) continue;
   bestPages++;
   const score = text(m[2]).match(/(\d+) von 100/);
   const low = score && Number(score[1]) <= 28;
-  const title = low ? "Höchster Wert" : "Beste Wahl";
+  const title = low ? "Höchster belegter Wert" : "Beste Wahl";
   check(`${rel} heading`, () => assert.equal(m[1], title));
   check(`${rel} description`, () => assert.ok(html.match(/<meta name="description" content="([^"]*)"/)[1].includes(`${title}: `)));
 }
@@ -67,6 +67,7 @@ for (const p of pages) {
       const m = JSON.stringify(data).match(/\b(\p{L}+) \1\b/u);
       assert.ok(!m, m && `«${m[0]}»`);
     });
+    check(`${rel} no empty text`, () => assert.ok(!/"description":""/.test(JSON.stringify(data))));
     if (data["@type"] === "ItemList") {
       check(`${rel} positions 1..n`, () => {
         assert.deepEqual(

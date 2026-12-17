@@ -94,7 +94,7 @@ function correct(tok: string, vocab: Map<string, number>): string {
     if (w.length < 4 || w[0] !== tok[0]) continue;
     // also compare with the start of a longer word: the query may still be unfinished
     const d = Math.min(distance(tok, w, max), w.length > tok.length ? distance(tok, w.slice(0, tok.length), max) : max + 1);
-    if (d < bestD || (d === bestD && n > bestN)) [best, bestD, bestN] = [w, d, n];
+    if (d <= max && (d < bestD || (d === bestD && n > bestN))) [best, bestD, bestN] = [w, d, n];
   }
   return best;
 }

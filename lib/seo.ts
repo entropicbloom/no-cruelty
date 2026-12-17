@@ -49,6 +49,7 @@ export function pageMetadata({
 /** One line on how an item is rated, as on its tile: grade or score, what it is rated as, origin. */
 export function verdictText(it: ShopItem): string {
   if (it.fairFish) return `Wildfang, fair-fish: ${it.fairFish.score} von 10 Punkten für Fischart und Fangmethode`;
+  if (it.kind === "plant") return "Laut Zutatenliste ohne tierische Zutat, kein Tierwohl-Wert";
   if (it.kind === "none") return "Ohne Tierwohl-Bewertung";
   if (it.kind === "estimate") return `Tierwohl geschätzt, etwa ${welfareScore(it.points!)} von 100 (${it.ratedAs})`;
   const min = it.kind === "floor" ? "mindestens " : "";
@@ -66,7 +67,7 @@ export function rankingDescription(storeName: string, name: string, items: ShopI
   const head = `${name} bei ${storeName}`;
   if (!items.length) return `${head}: für diese Produktgruppe sind noch keine Labels erfasst.`;
   const n = `${items.length} ${items.length === 1 ? "Label oder Marke" : "Labels und Marken"}`;
-  if (!best.length && estimated) return `${head}: ${n}, Tierwohl geschätzt nach den Regeln des Herstellungslandes, weil die Herkunft nicht angegeben ist.`;
+  if (!best.length && estimated) return `${head}: ${n}. ${estimated === items.length ? "" : `Bei ${estimated} davon ist `}${estimated === items.length ? "Der Tierwohl-Wert ist" : "der Tierwohl-Wert"} geschätzt, weil die Herkunft oder Haltung nicht angegeben oder nicht bewertet ist.`;
   if (!best.length) return `${head}: ${n} erfasst, für keines gibt es eine Tierwohl-Bewertung der Labels.`;
   const grade = best[0].grade ? ` (${best[0].kind === "floor" ? "mindestens " : ""}${GRADE_NAMES[best[0].grade]})` : "";
   return `${head}: ${n} nach Tierwohl sortiert. ${bestTitle(best[0].points)}: ${best.slice(0, 3).map((i) => i.label).join(", ")}${best.length > 3 ? ` und ${best.length - 3} weitere` : ""}${grade}. Jede Bewertung mit Quelle.`;
