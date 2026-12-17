@@ -188,6 +188,14 @@ class MixEntry(unittest.TestCase):
         e = C._mix_entry(r, "ready_meal")
         self.assertEqual(e["derivedFrom"]["category"], "milk")
 
+    def test_retag_adds_and_removes_sorts(self):
+        import sorts as S
+        item = {"id": "xx1", "category": "ready_meal", "label": "Warme Menüs", "examples": "Butter Chicken, Carbonara"}
+        self.assertEqual(S.sorts_of(item), ["asia-gerichte"])
+        S._RETAG["xx1"] = ["-asia-gerichte", "pizza"]
+        self.assertEqual(S.sorts_of(item), ["pizza"])
+        del S._RETAG["xx1"]
+
     def test_brand_seal_makes_the_law_a_minimum(self):
         # a brand's own welfare seal that STS does not rate: the law stays the value, shown as a minimum with the seal named
         seal = {"name": "Citterio Animal Welfare", "text": "Trägt das Siegel Citterio Animal Welfare.", "url": "https://example.org/seal"}

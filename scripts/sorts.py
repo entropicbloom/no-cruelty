@@ -86,11 +86,13 @@ if _p.exists():
 def sorts_of(item, given=None):
     """Sort ids of one item, in the order of the taxonomy."""
     text = f"{item['label']} | {item.get('examples') or ''}"
-    out = set(given or []) | set(_RETAG.get(item["id"], []))
+    out = set(given or [])
     if not given:
         for sid, rx in _rx.items():
             if item["category"] in (CATEGORY_OF[sid], *ALSO.get(sid, ())) and rx.search(text):
                 out.add(sid)
+    for sid in _RETAG.get(item["id"], []):  # «-sort» takes one away that the name suggests wrongly
+        out.discard(sid[1:]) if sid.startswith("-") else out.add(sid)
     bad = out - set(CATEGORY_OF)
     if bad:
         raise SystemExit(f"{item['id']} {item['label']}: unknown sorts {bad}")
