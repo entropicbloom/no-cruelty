@@ -241,6 +241,8 @@ class MixEntry(unittest.TestCase):
         self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"]), ("floor", "EU Gesetzgebung"))
         self.assertEqual(e["kompassLabel"], "EU Gesetzgebung")  # the build looks a minimum up by this field
         self.assertIn("Siegel Citterio Animal Welfare", e["noteDe"])
+        self.assertIn("was das Gesetz am Herkunftsort mindestens verlangt", e["noteDe"])
+        self.assertNotIn("ohne Label", e["noteDe"])
         self.assertIn("https://example.org/seal", e["evidence"])
         # origin not stated: still an estimate, but the seal is named
         r = line("Citterio Salami Milano", ("Schweinefleisch", "pork", "unbekannt", "nicht angegeben"), made="Italien")
