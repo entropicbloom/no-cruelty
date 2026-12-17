@@ -150,8 +150,8 @@
       {
         "ingredient": "Grana Padano (Käse) 7 % bzw. Grana Padano AOP (Käse) 6 %",
         "species": "milk",
-        "standard": "unbekannt",
-        "origin": "nicht angegeben («Grana Padano AOP (Käse) 6%»)"
+        "standard": "EU ohne Label",
+        "origin": "Italien (geschützte Ursprungsbezeichnung, Milch aus dem Ursprungsgebiet)"
       }
     ],
     "evidence": [
@@ -1089,8 +1089,8 @@
       {
         "ingredient": "Käse Grana Padano DOP (Sauce)",
         "species": "milk",
-        "standard": "unbekannt",
-        "origin": "kein Land genannt, nur «Grana Padano DOP»"
+        "standard": "EU ohne Label",
+        "origin": "Italien (geschützte Ursprungsbezeichnung, Milch aus dem Ursprungsgebiet)"
       },
       {
         "ingredient": "Eigelb (Sauce)",

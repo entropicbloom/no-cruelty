@@ -19542,7 +19542,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Schweinefleisch. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/migros-tortellini-mit-rohschinken"
    ],
@@ -19627,7 +19627,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Rindfleisch, Schweinefleisch. Angenommen ist das EU-Gesetz. Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Rindfleisch, Schweinefleisch. Angenommen ist das EU-Gesetz. Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/garofalo-tortellini-rohschinken-130148200000"
    ],
@@ -21649,9 +21649,9 @@
    "label": "Betty Bossi und Coop Pizza Margherita frisch",
    "examples": "Betty Bossi Pizza Margherita, Coop Pizza Margherita und Margherita grande, Prix Garantie Pizza Margherita 1100 g",
    "packName": "Betty Bossi und Coop Pizza Margherita frisch (Schweizer Milch)",
-   "origin": null,
-   "kind": "estimate",
-   "grade": null,
+   "origin": "EU",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
    "points": 47,
    "aliScore": null,
    "ratedAs": "EU Gesetzgebung, Milch",
@@ -21659,7 +21659,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Gezeigt ist der schlechteste dieser Werte.",
+   "note": "Laut Produktangaben: Milchprodukte (EU, ohne Label), Milchprodukte (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7611654693369",
     "https://world.openfoodfacts.org/product/0581920008456",
@@ -22410,7 +22410,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Schweinefleisch. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16850/s/tortellini-mit-fleisch-6015694/",
     "https://world.openfoodfacts.org/product/20821906"
@@ -23234,17 +23234,17 @@
    "label": "Migros Daily Caesar-Salate mit Schweizer Poulet und Grana Padano",
    "examples": "Migros Daily Salatbowl Caesar Salat, Migros Daily Salat Caesar mit Pouletbrust & Grana Padano",
    "packName": "Migros Daily Caesar-Salate mit Schweizer Poulet und Grana Padano",
-   "origin": "Schweiz",
+   "origin": "EU",
    "kind": "derived",
    "grade": "UNBEFRIEDIGEND",
-   "points": 42,
+   "points": 47,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Poulet",
+   "ratedAs": "EU Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Schweiz, ohne Label). Übernommen von dieser Zutat. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Milchprodukte (EU, ohne Label), Poulet (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte).",
    "evidence": [
     "https://migipedia.migros.ch/de/131352700000",
     "https://migipedia.migros.ch/de/131357700000"
@@ -23817,7 +23817,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (EU, ohne Label), Milchprodukte (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Milchprodukte (EU, ohne Label), Milchprodukte (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841863063",
     "https://images.openfoodfacts.org/images/products/762/484/186/3063/7.jpg",
@@ -25111,7 +25111,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Laut Produktangaben: Milchprodukte (EU, ohne Label). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/selection-mini-brioches-mit-frischkaese-comte-und-sommertrueffel",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -27059,9 +27059,9 @@
    "label": "Anna's Best Pesto Basilikum und Pesto Rosso",
    "examples": "Anna's Best Sauce Pesto Basilikum 150 ml, Anna's Best Sauce Pesto Rosso 150 ml",
    "packName": "Anna's Best Pesto Basilikum und Pesto Rosso (gekühlt)",
-   "origin": null,
-   "kind": "estimate",
-   "grade": null,
+   "origin": "EU",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
    "points": 47,
    "aliScore": null,
    "ratedAs": "EU Gesetzgebung, Milch",
@@ -27069,7 +27069,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Laut Produktangaben: Milchprodukte (EU, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/annas-best-sauce-pesto-basilikum",
     "https://migipedia.migros.ch/de/annas-best-sauce-pesto-rosso"

@@ -781,8 +781,8 @@
       {
         "ingredient": "Grana Padano",
         "species": "milk",
-        "standard": "unbekannt",
-        "origin": "nicht angegeben"
+        "standard": "EU ohne Label",
+        "origin": "Italien (geschützte Ursprungsbezeichnung, Milch aus dem Ursprungsgebiet)"
       }
     ],
     "retailerRule": null,
@@ -897,8 +897,8 @@
       {
         "ingredient": "Parmigiano Reggiano DOP",
         "species": "milk",
-        "standard": "unbekannt",
-        "origin": "nicht angegeben"
+        "standard": "EU ohne Label",
+        "origin": "Italien (geschützte Ursprungsbezeichnung, Milch aus dem Ursprungsgebiet)"
       }
     ],
     "retailerRule": null,
@@ -3134,8 +3134,8 @@
       {
         "ingredient": "Grana Padano (nur Margherita grande)",
         "species": "milk",
-        "standard": "unbekannt",
-        "origin": "nicht angegeben"
+        "standard": "EU ohne Label",
+        "origin": "Italien (geschützte Ursprungsbezeichnung, Milch aus dem Ursprungsgebiet)"
       }
     ],
     "retailerRule": null,
@@ -3974,8 +3974,8 @@
       {
         "ingredient": "18,4% formaggio Parmigiano Reggiano DOP",
         "species": "milk",
-        "standard": "unbekannt",
-        "origin": "nicht angegeben (Parmigiano Reggiano DOP)"
+        "standard": "EU ohne Label",
+        "origin": "Italien (geschützte Ursprungsbezeichnung, Milch aus dem Ursprungsgebiet)"
       }
     ],
     "retailerRule": null,

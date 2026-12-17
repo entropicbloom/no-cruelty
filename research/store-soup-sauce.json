@@ -495,8 +495,8 @@
       {
         "ingredient": "Parmigiano Reggiano (Käse), im Pesto Rosso Parmigiano Reggiano AOP 8 %",
         "species": "milk",
-        "standard": "unbekannt",
-        "origin": "nicht angegeben (Parmigiano Reggiano AOP)"
+        "standard": "EU ohne Label",
+        "origin": "Italien (geschützte Ursprungsbezeichnung, Milch aus dem Ursprungsgebiet)"
       }
     ],
     "retailerRule": null,
