@@ -210,7 +210,10 @@
         },
         {
           "id": "cervelat",
-          "name": "Cervelat"
+          "name": "Cervelat",
+          "keywords": [
+            "schüblig"
+          ]
         },
         {
           "id": "bratwurst",
@@ -247,7 +250,8 @@
           "name": "Lyoner und Aufschnitt",
           "keywords": [
             "aufschnitt",
-            "fleischwurst"
+            "fleischwurst",
+            "roastbeef"
           ]
         },
         {
@@ -1003,7 +1007,8 @@
             "wraps",
             "burrito",
             "dürüm",
-            "tortilla"
+            "tortilla",
+            "piadina"
           ]
         },
         {
@@ -1401,13 +1406,14 @@
         },
         {
           "id": "hackbaellchen",
-          "name": "Hackbällchen",
+          "name": "Hackbällchen und Cevapcici",
           "keywords": [
             "köttbullar",
             "meatballs",
             "fleischbällchen",
             "frikadellen",
-            "adrio"
+            "adrio",
+            "cevapcici"
           ]
         },
         {
@@ -1587,11 +1593,12 @@
         },
         {
           "id": "glace-stengel",
-          "name": "Stengelglace",
+          "name": "Stengelglace und Riegel",
           "keywords": [
             "magnum",
             "stängelglace",
-            "glacestengel"
+            "glacestengel",
+            "riegel"
           ]
         },
         {
