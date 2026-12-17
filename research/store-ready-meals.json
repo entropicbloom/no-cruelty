@@ -188,7 +188,6 @@
     "brandLabel": "Anna's Best Lasagne Bolognese (hergestellt in Belgien)",
     "subcategory": "ready_meal",
     "examples": [
-      "Anna's Best Lasagne Bolognese 400 g",
       "Anna's Best Lasagne Bolognese 900 g"
     ],
     "ingredients": [
@@ -1521,7 +1520,7 @@
     "subcategory": "pizza",
     "examples": [
       "M-Budget Don Giovanni Pizza mit Truten 430 g, 1 kg",
-      "M-Classic Pizza Toscana 360 g"
+      "Migros Pizza Toscana 360 g"
     ],
     "ingredients": [
       {
@@ -1801,10 +1800,11 @@
     "evidence": [
       "https://migipedia.migros.ch/de/m-classic-flammkuchen-elsaesser-art-mit-creme-fraiche-und-zwiebeln",
       "https://migipedia.migros.ch/de/tradition-flammkuchen-original-elsaesser-130220500000",
-      "https://migipedia.migros.ch/de/tradition-flammkuchen-original-elsaesser-130220800000"
+      "https://migipedia.migros.ch/de/tradition-flammkuchen-original-elsaesser-130220800000",
+      "https://world.openfoodfacts.org/product/7613269497363"
     ],
     "confidence": "medium",
-    "note": "Migipedia: Speck ohne Land, hergestellt in Frankreich. M-Check Tierwohl 2/5 (M-Classic)."
+    "note": "Migipedia: Speck ohne Land, hergestellt in Frankreich. M-Check Tierwohl 2/5 (M-Classic). Packung des Tradition Flammkuchen 240 g (Foto 2025-04): Schweinebrust aus der EU."
   },
   {
     "store": "coop",
@@ -3906,8 +3906,8 @@
     ],
     "ingredients": [
       {
-        "ingredient": "Fleisch (Tierart und Herkunft nicht angegeben)",
-        "species": "other",
+        "ingredient": "Schweinefleisch",
+        "species": "pork",
         "standard": "unbekannt",
         "origin": "nicht angegeben"
       }
@@ -3917,7 +3917,7 @@
       "https://sortiment.lidl.ch/de/catalog/product/view/id/13500/s/lasagne-bolognese-0010315/"
     ],
     "confidence": "low",
-    "note": "Lidl-Seite ohne Zutatenliste, kein passender Open-Food-Facts-Eintrag mit Zutaten gefunden. Tierart nicht belegt."
+    "note": "Packung auf sortiment.lidl.ch: «Mit Schweinefleisch». Keine Zutatenliste und keine Herkunft gesehen."
   },
   {
     "store": "lidl",

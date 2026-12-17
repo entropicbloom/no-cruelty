@@ -784,10 +784,10 @@
     ],
     "ingredients": [
       {
-        "ingredient": "Geflügelfleisch (Tierart und Anteil nicht angegeben)",
+        "ingredient": "Geflügelfleisch (Huhn und Truthahn laut Packungsbild)",
         "species": "other",
-        "standard": "unbekannt",
-        "origin": "nicht angegeben"
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (Lidl-Linie Qualité Suisse)"
       }
     ],
     "retailerRule": null,
@@ -795,7 +795,7 @@
       "https://sortiment.lidl.ch/de/catalog/product/view/id/19463/s/gefluegelaufstrich-5113361/"
     ],
     "confidence": "low",
-    "note": "Zutatenliste nicht gesehen. sortiment.lidl.ch (gelesen 2026-12-16): «Geflügelaufstrich», Artikel 5113361, 115 g, CHF 1.19, keine Zutaten. Das Produktbild (Packungsgrafik, kein Foto) zeigt «Geflügelaufstrich / Pâte à tartiner à la volaille» mit Truten- und Huhnsymbol, einem Symbol «ohne Schweinefleisch» und dem Lidl-Logo «Qualité Suisse» mit Schweizerkreuz; das ist eine Marke, keine Herkunftsangabe des Fleisches. Auf Open Food Facts kein Eintrag gefunden.",
+    "note": "sortiment.lidl.ch (gelesen 2026-12-17): «Geflügelaufstrich», Artikel 5113361, 115 g. Die Packung zeigt Huhn, Truthahn und das Zeichen Qualité Suisse. Lidl verspricht dafür mindestens 80 Prozent Rohstoffe aus der Schweiz. Zutatenliste nicht gesehen.",
     "products": [
       {
         "name": "Qualité Suisse Geflügelaufstrich 115 g (Lidl Artikel 5113361)",

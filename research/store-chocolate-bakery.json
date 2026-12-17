@@ -1,0 +1,5905 @@
+[
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "M-Classic Buttergipfel",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "M-Classic Silserbuttergipfel frischback",
+   "M-Classic Buttergipfel 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/111924200000",
+   "https://world.openfoodfacts.org/product/7623186151415"
+  ],
+  "products": [
+   {
+    "name": "M-Classic Silserbuttergipfel frischback",
+    "ean": "7623186151507",
+    "url": "https://migipedia.migros.ch/de/111924200000",
+    "seen": "migipedia.migros.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "M-Classic Buttergipfel 200 g",
+    "ean": "7623186151415",
+    "url": "https://world.openfoodfacts.org/product/7623186151415",
+    "seen": "Open Food Facts, Foto 2025-02",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Butter 24% ohne Herkunftsangabe. IP-SUISSE gilt nur für das Mehl."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Butterzopf",
+  "sorts": [
+   "zopf"
+  ],
+  "examples": [
+   "Butterzopf 300 g",
+   "Butterzopf 500 g",
+   "Butterzopf helles Mehl 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7616700103755",
+   "https://world.openfoodfacts.org/product/7616700002652",
+   "https://migipedia.migros.ch/de/111402000000"
+  ],
+  "products": [
+   {
+    "name": "Butterzopf 300 g",
+    "ean": "7616700103755",
+    "url": "https://world.openfoodfacts.org/product/7616700103755",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Butterzopf 500 g",
+    "ean": "7616700002652",
+    "url": "https://world.openfoodfacts.org/product/7616700002652",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Butterzopf helles Mehl 500 g",
+    "ean": null,
+    "url": "https://migipedia.migros.ch/de/111402000000",
+    "seen": "migipedia.migros.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Butter 9% und «Vollei (aus Bodenhaltung)» ohne Herkunftsangabe. IP-SUISSE gilt nur für das Mehl."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Migros Bio Zitronen-Sablé",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Migros Bio Zitronen-Sablé"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eigelb",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Land nicht genannt (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312408407"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Zitronen-Sablé",
+    "ean": "7613312408407",
+    "url": "https://world.openfoodfacts.org/product/7613312408407",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «Butter (Schweiz) 31%» und Eigelb. Knospe auf der Packung (2026). Das Land der Eier ist nicht genannt."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Migros Bio Haferbiscuits mit Milchschokolade",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Migros Bio Haferbiscuits Milchschokolade 125 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Land nicht genannt (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312442418"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Haferbiscuits Milchschokolade 125 g",
+    "ean": "7613312442418",
+    "url": "https://world.openfoodfacts.org/product/7613312442418",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Butter und Vollmilchpulver aus der Schweiz, Vollei ohne Land. Knospe auf der Packung (2026)."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Migros Bio Nuss-Stängeli",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Migros Bio Nuss-Stängeli 270 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312423745"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Nuss-Stängeli 270 g",
+    "ean": "7613312423745",
+    "url": "https://world.openfoodfacts.org/product/7613312423745",
+    "seen": "Open Food Facts, Foto 2024-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Magermilchpulver aus der Schweiz. Knospe auf der Packung (2024)."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Spitzbuben und Petits Cœurs",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Spitzbuben 200 g",
+   "Petits Cœurs Zitrone"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eigelb",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312303771",
+   "https://world.openfoodfacts.org/product/7613312303733"
+  ],
+  "products": [
+   {
+    "name": "Spitzbuben 200 g",
+    "ean": "7613312303771",
+    "url": "https://world.openfoodfacts.org/product/7613312303771",
+    "seen": "Open Food Facts, Foto 2024-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Petits Cœurs Zitrone",
+    "ean": "7613312303733",
+    "url": "https://world.openfoodfacts.org/product/7613312303733",
+    "seen": "Open Food Facts, Foto 2025-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Butter 22% und Eigelb «aus Freilandhaltung», beides ohne Land. «Élaboré en Suisse» auf den Packungen."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Petit Beurre mit Milchschokolade",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Petit Beurre mit Milchschokolade 150 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch und Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7617400032789"
+  ],
+  "products": [
+   {
+    "name": "Petit Beurre mit Milchschokolade 150 g",
+    "ean": "7617400032789",
+    "url": "https://world.openfoodfacts.org/product/7617400032789",
+    "seen": "Open Food Facts, Foto 2023-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Vollmilchpulver, Magermilchpulver und 2,5% Butter ohne Herkunftsangabe (Packung 2023). Hergestellt in der Schweiz (Midor, Meilen)."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Alnatura Dinkel Butterkeks",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Alnatura Dinkel Butterkeks 150 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Milch",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio-Logo (EU-/Nicht-EU-Landwirtschaft)"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4104420209640",
+   "https://www.migros.ch/de/brand/alnatura"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Dinkel Butterkeks 150 g",
+    "ean": "4104420209640",
+    "url": "https://world.openfoodfacts.org/product/4104420209640",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: 16% Butter und Vollmilch aus biologischer Landwirtschaft. EU-Bio-Logo mit «EU-/Nicht-EU-Landwirtschaft», das Land der Milch ist nicht genannt. «Hergestellt in: Deutschland»."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Kägi fret",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Kägi fret 128 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch und Butterfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eigelb",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610046115014",
+   "https://www.kaegi.com/en/",
+   "https://www.migros.ch/de/brand/kagi"
+  ],
+  "products": [
+   {
+    "name": "Kägi fret 128 g",
+    "ean": "7610046115014",
+    "url": "https://world.openfoodfacts.org/product/7610046115014",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollmilchpulver, Butterfett und Eigelbpulver. Kägi produziert nur im Toggenburg. Herkunft der Milch nicht genannt."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Meringues",
+  "sorts": [
+   "meringues"
+  ],
+  "examples": [
+   "Meringues mini 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eiweiss",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7617400033878"
+  ],
+  "products": [
+   {
+    "name": "Meringues mini 100 g",
+    "ean": "7617400033878",
+    "url": "https://world.openfoodfacts.org/product/7617400033878",
+    "seen": "Open Food Facts, Foto 2025-02",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Hühnereiweiss «aus Bodenhaltung», Land nicht genannt."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Petit Bonheur Madeleines",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Petit Bonheur Madeleines"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186103988"
+  ],
+  "products": [
+   {
+    "name": "Petit Bonheur Madeleines",
+    "ean": "7623186103988",
+    "url": "https://world.openfoodfacts.org/product/7623186103988",
+    "seen": "Open Food Facts, Foto 2025-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: 21% Butter (eingesotten) und Eier «d'élevage au sol» (Bodenhaltung), beides ohne Land."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "M-Budget Marmorcake",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "M-Budget Cake Marmor 400 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404587669"
+  ],
+  "products": [
+   {
+    "name": "M-Budget Cake Marmor 400 g",
+    "ean": "7613404587669",
+    "url": "https://world.openfoodfacts.org/product/7613404587669",
+    "seen": "Open Food Facts, Foto 2024-06",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Vollei «aus Bodenhaltung» ohne Land. Keine Butter, sondern Rapsöl."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Engadiner Nusstorte",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Engadiner Nusstorte 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm und Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7616700001358"
+  ],
+  "products": [
+   {
+    "name": "Engadiner Nusstorte 500 g",
+    "ean": "7616700001358",
+    "url": "https://world.openfoodfacts.org/product/7616700001358",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: 16% Rahm, Butter und Vollei aus Bodenhaltung, alles ohne Land (Packung 2023). Hergestellt in der Schweiz (Jowa, Volketswil)."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Brioche St-Germain",
+  "sorts": [
+   "brioche"
+  ],
+  "examples": [
+   "Brioche St-Germain 330 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186103827"
+  ],
+  "products": [
+   {
+    "name": "Brioche St-Germain 330 g",
+    "ean": "7623186103827",
+    "url": "https://world.openfoodfacts.org/product/7623186103827",
+    "seen": "Open Food Facts, Foto 2023-08",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Vollei aus Bodenhaltung und Magermilchpulver ohne Land. Margarine statt Butter."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "M-Classic Butterwaffeln",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "M-Classic Butterwaffeln"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312261361"
+  ],
+  "products": [
+   {
+    "name": "M-Classic Butterwaffeln",
+    "ean": "7613312261361",
+    "url": "https://world.openfoodfacts.org/product/7613312261361",
+    "seen": "Open Food Facts, Foto 2023-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Butter 20% und Vollei aus Bodenhaltung, beides ohne Land (Packung 2023)."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Crêpes Mix",
+  "sorts": [
+   "pancakes"
+  ],
+  "examples": [
+   "Crêpes Mix 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312400838"
+  ],
+  "products": [
+   {
+    "name": "Crêpes Mix 100 g",
+    "ean": "7613312400838",
+    "url": "https://world.openfoodfacts.org/product/7613312400838",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Backmischung mit Magermilchpulver und Volleipulver aus Bodenhaltung, beides ohne Herkunftsangabe."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Lebkuchen und Biber",
+  "sorts": [
+   "lebkuchen"
+  ],
+  "examples": [
+   "Lebkuchen assortiert 200 g",
+   "Echter St. Galler Biber"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Magermilch oder Butterreinfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/0110401000000",
+   "https://world.openfoodfacts.org/product/7616700001143"
+  ],
+  "products": [
+   {
+    "name": "Lebkuchen assortiert 200 g",
+    "ean": null,
+    "url": "https://world.openfoodfacts.org/product/0110401000000",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Echter St. Galler Biber",
+    "ean": "7616700001143",
+    "url": "https://world.openfoodfacts.org/product/7616700001143",
+    "seen": "Open Food Facts, Foto 2025-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollei aus Bodenhaltung und wenig Magermilchpulver oder Butterreinfett, alles ohne Land."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "M-Classic Lebkuchen",
+  "sorts": [
+   "lebkuchen"
+  ],
+  "examples": [
+   "M-Classic Lebkuchen 400 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinegelatine",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312382578"
+  ],
+  "products": [
+   {
+    "name": "M-Classic Lebkuchen 400 g",
+    "ean": "7613312382578",
+    "url": "https://world.openfoodfacts.org/product/7613312382578",
+    "seen": "Open Food Facts, Foto 2025-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: enthält «Schweinegelatine», Herkunft nicht genannt. Keine Milch und kein Ei in der Zutatenliste."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "San Antonio Panettone",
+  "sorts": [
+   "panettone"
+  ],
+  "examples": [
+   "San Antonio Il Panettone 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eigelb",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7616700026993"
+  ],
+  "products": [
+   {
+    "name": "San Antonio Il Panettone 500 g",
+    "ean": "7616700026993",
+    "url": "https://world.openfoodfacts.org/product/7616700026993",
+    "seen": "Open Food Facts, Foto 2025-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Eigelb «d'élevage au sol» (Bodenhaltung) und Butter, beides ohne Land. «Hergestellt in S. Antonino/Tessin» auf der Packung."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Frey Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Frey Milchschokolade 100 g",
+   "Frey Milch-Nuss 100 g",
+   "Frey Suprême Lait Noisettes 180 g",
+   "Frey Pralinor"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/100115100000",
+   "https://world.openfoodfacts.org/product/7616500011007",
+   "https://world.openfoodfacts.org/product/7616500644403",
+   "https://world.openfoodfacts.org/product/7616500020344"
+  ],
+  "products": [
+   {
+    "name": "Frey Milchschokolade 100 g",
+    "ean": "7616500678798",
+    "url": "https://migipedia.migros.ch/de/100115100000",
+    "seen": "migipedia.migros.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Frey Milch-Nuss 100 g",
+    "ean": "7616500011007",
+    "url": "https://world.openfoodfacts.org/product/7616500011007",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Frey Suprême Lait Noisettes 180 g",
+    "ean": "7616500644403",
+    "url": "https://world.openfoodfacts.org/product/7616500644403",
+    "seen": "Open Food Facts, Foto 2026-06",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Frey Pralinor",
+    "ean": "7616500020344",
+    "url": "https://world.openfoodfacts.org/product/7616500020344",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollmilchpulver ohne Herkunftsangabe. Die Migros nennt «Schweiz» nur als Herkunft des Produkts."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Frey Weisse Schokolade",
+  "sorts": [
+   "weisse-schokolade"
+  ],
+  "examples": [
+   "Frey Chocolat blanc fin 100 g",
+   "Frey Giandor Blanc 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7616500650961",
+   "https://world.openfoodfacts.org/product/7616500020139"
+  ],
+  "products": [
+   {
+    "name": "Frey Chocolat blanc fin 100 g",
+    "ean": "7616500650961",
+    "url": "https://world.openfoodfacts.org/product/7616500650961",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Frey Giandor Blanc 100 g",
+    "ean": "7616500020139",
+    "url": "https://world.openfoodfacts.org/product/7616500020139",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Vollmilch- und Magermilchpulver ohne Herkunftsangabe. «Élaboré en Suisse» auf der Packung."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Frey Pralinés du Confiseur",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "Frey Pralinés du Confiseur",
+   "Frey Truffes Assorted 256 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch, Butter und Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/frey-pralines-du-confiseur",
+   "https://world.openfoodfacts.org/product/7616500639904"
+  ],
+  "products": [
+   {
+    "name": "Frey Pralinés du Confiseur",
+    "ean": "7616500943087",
+    "url": "https://migipedia.migros.ch/de/frey-pralines-du-confiseur",
+    "seen": "migipedia.migros.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Frey Truffes Assorted 256 g",
+    "ean": "7616500639904",
+    "url": "https://world.openfoodfacts.org/product/7616500639904",
+    "seen": "Open Food Facts, Foto 2025-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollmilchpulver, Butterreinfett und Rahm ohne Herkunftsangabe. EAN laut Migipedia."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "M-Budget Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "M-Budget Milchschokolade mit ganzen Haselnüssen",
+   "M-Budget Milchschokolade 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312379783",
+   "https://world.openfoodfacts.org/product/7613269195306"
+  ],
+  "products": [
+   {
+    "name": "M-Budget Milchschokolade mit ganzen Haselnüssen",
+    "ean": "7613312379783",
+    "url": "https://world.openfoodfacts.org/product/7613312379783",
+    "seen": "Open Food Facts, Foto 2025-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "M-Budget Milchschokolade 100 g",
+    "ean": "7613269195306",
+    "url": "https://world.openfoodfacts.org/product/7613269195306",
+    "seen": "Open Food Facts, Foto 2024-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollmilchpulver ohne Herkunftsangabe (Packung 2025, Sorte mit ganzen Haselnüssen). «Élaboré en Suisse» auf der Packung."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Migros Bio Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Migros Bio Milchschokolade 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweizer Bio-Produktion"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312389157"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Milchschokolade 100 g",
+    "ean": "7613312389157",
+    "url": "https://world.openfoodfacts.org/product/7613312389157",
+    "seen": "Open Food Facts, Foto 2023-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Vollmilchpulver «Aus Schweizer Bio-Produktion». Vorne auf der Packung (2023) keine Knospe."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Ragusa",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Ragusa Classique 125 g",
+   "Ragusa Blond"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Angabe Camille Bloch)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610008711902",
+   "https://world.openfoodfacts.org/product/76420474",
+   "https://camillebloch.ch/en/our-passion/production/",
+   "https://www.migros.ch/de/brand/ragusa"
+  ],
+  "products": [
+   {
+    "name": "Ragusa Classique 125 g",
+    "ean": "7610008711902",
+    "url": "https://world.openfoodfacts.org/product/7610008711902",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Ragusa Blond",
+    "ean": "76420474",
+    "url": "https://world.openfoodfacts.org/product/76420474",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Schweizer Milchpulver laut Camille Bloch: «We use powdered milk and sugar from Switzerland.» Hergestellt in Courtelary."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Torino Milch",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Torino Milch 46 g",
+   "Torino Milch 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Angabe Camille Bloch)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/76415272",
+   "https://world.openfoodfacts.org/product/7610008641001",
+   "https://camillebloch.ch/en/our-passion/production/",
+   "https://www.migros.ch/de/brand/torino"
+  ],
+  "products": [
+   {
+    "name": "Torino Milch 46 g",
+    "ean": "76415272",
+    "url": "https://world.openfoodfacts.org/product/76415272",
+    "seen": "Open Food Facts, Foto 2025-08",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Torino Milch 100 g",
+    "ean": "7610008641001",
+    "url": "https://world.openfoodfacts.org/product/7610008641001",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Schweizer Milchpulver laut Camille Bloch: «We use powdered milk and sugar from Switzerland.» Hergestellt in Courtelary."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Villars Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Villars Lait Suisse 100 g",
+   "Villars Blanc"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Packung und Angabe Villars)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610036002751",
+   "https://world.openfoodfacts.org/product/7610036010107",
+   "https://www.villars.com/villars-100-suisse/",
+   "https://www.migros.ch/de/brand/villars-maitre-choc"
+  ],
+  "products": [
+   {
+    "name": "Villars Lait Suisse 100 g",
+    "ean": "7610036002751",
+    "url": "https://world.openfoodfacts.org/product/7610036002751",
+    "seen": "Open Food Facts, Foto 2024-08",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Villars Blanc",
+    "ean": "7610036010107",
+    "url": "https://world.openfoodfacts.org/product/7610036010107",
+    "seen": "Open Food Facts, Foto 2024-08",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Villars schreibt: «100% lait et 100% sucre suisse». Auf der Packung: «Ingredients from Switzerland» bei Milch und Zucker."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Lindt Milchschokolade und Lindor",
+  "sorts": [
+   "milchschokolade",
+   "pralinen"
+  ],
+  "examples": [
+   "Lindt Milch extra 100 g",
+   "Lindt Lindor Kugeln Milch 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610400010016",
+   "https://world.openfoodfacts.org/product/7610400030557",
+   "https://www.migros.ch/de/brand/lindt"
+  ],
+  "products": [
+   {
+    "name": "Lindt Milch extra 100 g",
+    "ean": "7610400010016",
+    "url": "https://world.openfoodfacts.org/product/7610400010016",
+    "seen": "Open Food Facts, Foto 2026-03",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Lindt Lindor Kugeln Milch 200 g",
+    "ean": "7610400030557",
+    "url": "https://world.openfoodfacts.org/product/7610400030557",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Schweiz nach der Kennzeichnung bei Open Food Facts. Lindt nennt keine Herkunft der Milch. Einzelne Artikel wie der Goldhase kommen aus Deutschland."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Toblerone",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Toblerone Milch 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7614500010013",
+   "https://api.swissmilk.ch/wp-content/uploads/2025/04/medienmitteilung-smp-toblerone-2025-04-10-de-2.pdf",
+   "https://www.srf.ch/news/schweiz/mehr-swissness-toblerone-investiert-in-bern-und-setzt-neu-aufs-schweizerkreuz",
+   "https://www.migros.ch/de/brand/toblerone"
+  ],
+  "products": [
+   {
+    "name": "Toblerone Milch 100 g",
+    "ean": "7614500010013",
+    "url": "https://world.openfoodfacts.org/product/7614500010013",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Auf der Packung (Foto 2026) steht nur noch «Established in Switzerland 1908», kein Herstellungsland. Ein Teil der Produktion ist seit 2023 in der Slowakei (SRF, 2025). Die Schweizer Milchproduzenten schrieben im April 2025, Toblerone habe beim Milchpulver vermehrt auf Veredelungsverkehr umgestellt. Herkunft der Milch deshalb offen."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Kinder Schokolade, Bueno und Riegel",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Kinder Schokolade 300 g",
+   "Kinder Bueno 43 g",
+   "Kinder Riegel 21 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/8000500111581",
+   "https://world.openfoodfacts.org/product/8000500037560",
+   "https://world.openfoodfacts.org/product/40084077",
+   "https://www.migros.ch/de/brand/kinder"
+  ],
+  "products": [
+   {
+    "name": "Kinder Schokolade 300 g",
+    "ean": "8000500111581",
+    "url": "https://world.openfoodfacts.org/product/8000500111581",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Kinder Bueno 43 g",
+    "ean": "8000500037560",
+    "url": "https://world.openfoodfacts.org/product/8000500037560",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Kinder Riegel 21 g",
+    "ean": "40084077",
+    "url": "https://world.openfoodfacts.org/product/40084077",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Ferrero nennt kein Herkunftsland der Milch."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Nutella",
+  "sorts": [
+   "nussaufstrich"
+  ],
+  "examples": [
+   "Nutella 750 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4008400404127",
+   "https://www.migros.ch/de/brand/nutella"
+  ],
+  "products": [
+   {
+    "name": "Nutella 750 g",
+    "ean": "4008400404127",
+    "url": "https://world.openfoodfacts.org/product/4008400404127",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: 8,7% Magermilchpulver. Ferrero nennt kein Herkunftsland der Milch. Nutella Plant-Based enthält keine Milch."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Migros Bio Ostereili Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Migros Bio Ostereili Milchschokolade"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312351178"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Ostereili Milchschokolade",
+    "ean": "7613312351178",
+    "url": "https://world.openfoodfacts.org/product/7613312351178",
+    "seen": "Open Food Facts, Foto 2024-02",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «lait entier en poudre (Suisse)», bio. Knospe auf der Packung (2024). Nur vor Ostern im Sortiment."
+ },
+ {
+  "store": "migros",
+  "category": "sweets",
+  "brandLabel": "Migros Bio Gummibärli",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "Migros Bio Gummibärli 150 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinegelatine",
+    "species": "pork",
+    "standard": "EU-Bio",
+    "origin": "Bio-Landwirtschaft, Land nicht genannt"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/bio-gummibaerli"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Gummibärli 150 g",
+    "ean": null,
+    "url": "https://migipedia.migros.ch/de/bio-gummibaerli",
+    "seen": "migipedia.migros.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «Schweinegelatine» aus biologischer Landwirtschaft, hergestellt in Frankreich. Land der Schweine nicht genannt; als EU-Bio eingetragen, weil ein Bio-Produkt aus Frankreich mindestens die EU-Bio-Regeln erfüllen muss."
+ },
+ {
+  "store": "migros",
+  "category": "sweets",
+  "brandLabel": "Alnatura Fruchtgummi Himbeer",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "Alnatura Fruchtgummi Himbeer 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinegelatine",
+    "species": "pork",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio-Logo, Land nicht genannt"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4104420057241",
+   "https://www.migros.ch/de/brand/alnatura"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Fruchtgummi Himbeer 100 g",
+    "ean": "4104420057241",
+    "url": "https://world.openfoodfacts.org/product/4104420057241",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «Schweinegelatine» aus biologischer Landwirtschaft. Herkunftsland der Schweine nicht genannt."
+ },
+ {
+  "store": "migros",
+  "category": "sweets",
+  "brandLabel": "Haribo Goldbären",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "Haribo Goldbären 340 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinegelatine",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4001686011225",
+   "https://www.haribo.com/de-ch/ueber-uns/faq",
+   "https://www.haribo.com/de-de/ueber-uns/faq",
+   "https://www.migros.ch/de/brand/haribo"
+  ],
+  "products": [
+   {
+    "name": "Haribo Goldbären 340 g",
+    "ean": "4001686011225",
+    "url": "https://world.openfoodfacts.org/product/4001686011225",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Haribo Schweiz: «HARIBO Goldbären enthalten Schweinegelatine». Herkunft der Schweine nicht genannt. Ohne Gelatine sind laut Haribo zum Beispiel Pico-Balla und Lakritz-Schnecken."
+ },
+ {
+  "store": "migros",
+  "category": "sweets",
+  "brandLabel": "Trolli Fruchtgummi",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "Trolli Ringe"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4000512016267",
+   "https://trolli.de/en/faq",
+   "https://www.migros.ch/de/brand/trolli"
+  ],
+  "products": [
+   {
+    "name": "Trolli Ringe",
+    "ean": "4000512016267",
+    "url": "https://world.openfoodfacts.org/product/4000512016267",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Trolli schreibt, die Gelatine stamme von Schwein und Rind («selected pork and cowhide»); auf der Packung steht nur «Gelatine». Einzelne Sorten sind als vegan gekennzeichnet."
+ },
+ {
+  "store": "migros",
+  "category": "sweets",
+  "brandLabel": "Trolli Marshmallows",
+  "sorts": [
+   "marshmallows"
+  ],
+  "examples": [
+   "Trolli Marshmallows 175 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Italien",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/101020000000",
+   "https://trolli.de/en/faq"
+  ],
+  "products": [
+   {
+    "name": "Trolli Marshmallows 175 g",
+    "ean": "4000512015246",
+    "url": "https://migipedia.migros.ch/de/101020000000",
+    "seen": "migipedia.migros.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Trolli schreibt, die Gelatine stamme von Schwein und Rind («selected pork and cowhide»); auf der Packung steht nur «Gelatine». Enthält auch etwas Milchprotein. EAN laut Migipedia."
+ },
+ {
+  "store": "migros",
+  "category": "sweets",
+  "brandLabel": "M-Budget Marshmallows",
+  "sorts": [
+   "marshmallows"
+  ],
+  "examples": [
+   "M-Budget Marshmallows"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Belgien",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/101003100000"
+  ],
+  "products": [
+   {
+    "name": "M-Budget Marshmallows",
+    "ean": "7613312378168",
+    "url": "https://migipedia.migros.ch/de/101003100000",
+    "seen": "migipedia.migros.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «Speisegelatine», die Tierart ist nicht genannt."
+ },
+ {
+  "store": "migros",
+  "category": "sweets",
+  "brandLabel": "M-Classic Weichcaramels",
+  "sorts": [
+   "caramel"
+  ],
+  "examples": [
+   "M-Classic Weichcaramels 150 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Kondensmilch",
+    "species": "milk",
+    "standard": "EU ohne Label",
+    "origin": "Niederlande"
+   },
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Grossbritannien",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613269332688"
+  ],
+  "products": [
+   {
+    "name": "M-Classic Weichcaramels 150 g",
+    "ean": "7613269332688",
+    "url": "https://world.openfoodfacts.org/product/7613269332688",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «Kondensmilch gezuckert (Niederlande)», Butter ohne Herkunft. Hergestellt in Grossbritannien (Packung 2023)."
+ },
+ {
+  "store": "migros",
+  "category": "sweets",
+  "brandLabel": "Micamu Rahmcaramels",
+  "sorts": [
+   "caramel"
+  ],
+  "examples": [
+   "Micamu Rahmcaramels 155 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Kondensmilch, Butter und Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610200068903",
+   "https://www.migros.ch/de/brand/micamu"
+  ],
+  "products": [
+   {
+    "name": "Micamu Rahmcaramels 155 g",
+    "ean": "7610200068903",
+    "url": "https://world.openfoodfacts.org/product/7610200068903",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Kondensmilch, Butter und 4,6% Rahm ohne Herkunftsangabe (Packung 2022). «Elaboré en Suisse»."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Betty Bossi Buttergipfeli",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "Betty Bossi Frischback Buttergipfeli 5 x 34 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534907426"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Frischback Buttergipfeli 5 x 34 g",
+    "ean": "7627534907426",
+    "url": "https://world.openfoodfacts.org/product/7627534907426",
+    "seen": "Open Food Facts, Foto 2025-08",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «Butter 22% (Schweiz)». IP-SUISSE gilt nur für das Mehl. Eier ohne Land."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Silser Buttergipfeli",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "Silser Buttergipfeli 160 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534909741"
+  ],
+  "products": [
+   {
+    "name": "Silser Buttergipfeli 160 g",
+    "ean": "7627534909741",
+    "url": "https://world.openfoodfacts.org/product/7627534909741",
+    "seen": "Open Food Facts, Foto 2023-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «beurre 20% (Suisse)», Eier «d'élevage en plein air» (Freiland) ohne Land (Packung 2023). Das IP-SUISSE-Logo auf der Packung gilt nur für das Mehl."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Betty Bossi Bio Buttergipfeli",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "Betty Bossi Bio Buttergipfeli 172 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841054829"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Bio Buttergipfeli 172 g",
+    "ean": "7624841054829",
+    "url": "https://world.openfoodfacts.org/product/7624841054829",
+    "seen": "Open Food Facts, Foto 2023-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «Butter 23% (Schweiz)» und Magermilchpulver (Schweiz). Knospe und «CH Butter» auf der Packung (2023)."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Prix Garantie Croissants",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "Prix Garantie Croissants 6 x 40 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613413563319"
+  ],
+  "products": [
+   {
+    "name": "Prix Garantie Croissants 6 x 40 g",
+    "ean": "7613413563319",
+    "url": "https://world.openfoodfacts.org/product/7613413563319",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vor allem Palmfett, dazu eingesottene Butter und Eier «aus Bodenhaltung», ohne Land. Hergestellt in Frankreich."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Coop Butterzopf",
+  "sorts": [
+   "zopf"
+  ],
+  "examples": [
+   "Coop Butterzopf 320 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7611654388890"
+  ],
+  "products": [
+   {
+    "name": "Coop Butterzopf 320 g",
+    "ean": "7611654388890",
+    "url": "https://world.openfoodfacts.org/product/7611654388890",
+    "seen": "Open Food Facts, Foto 2022-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «beurre 8% (Suisse)», Eier «d'élevage en plein air» (Freiland) ohne Land (Packung 2022)."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Naturaplan Bio Butterzopf",
+  "sorts": [
+   "zopf"
+  ],
+  "examples": [
+   "Naturaplan Bio Butterzopf 415 g",
+   "Naturaplan Bio Dinkel-Butterzopf"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Land nicht genannt (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613356622562",
+   "https://world.openfoodfacts.org/product/7624841857215"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Butterzopf 415 g",
+    "ean": "7613356622562",
+    "url": "https://world.openfoodfacts.org/product/7613356622562",
+    "seen": "Open Food Facts, Foto 2023-05",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Naturaplan Bio Dinkel-Butterzopf",
+    "ean": "7624841857215",
+    "url": "https://world.openfoodfacts.org/product/7624841857215",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Butter aus der Schweiz, Eier ohne Land, alle landwirtschaftlichen Zutaten bio. Knospe auf der Packung (2023 und 2026). Ein anderer Coop Bio Butterzopf nennt Eier aus Deutschland, Österreich, der Schweiz und Slowenien."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Naturaplan Bio Brioche",
+  "sorts": [
+   "brioche"
+  ],
+  "examples": [
+   "Naturaplan Bio Pain brioché 300 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Land nicht genannt (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627536241627"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Pain brioché 300 g",
+    "ean": "7627536241627",
+    "url": "https://world.openfoodfacts.org/product/7627536241627",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Butter und Milchpulver mit Herkunft Schweiz gekennzeichnet, die Eier ohne Land. Alle landwirtschaftlichen Zutaten bio, «Preneur de licence Bourgeon: Coop» (Packung 2024)."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Coop Brioche Fait Maison",
+  "sorts": [
+   "brioche"
+  ],
+  "examples": [
+   "Coop Fait Maison Brioche 300 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "Europa"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613331622976"
+  ],
+  "products": [
+   {
+    "name": "Coop Fait Maison Brioche 300 g",
+    "ean": "7613331622976",
+    "url": "https://world.openfoodfacts.org/product/7613331622976",
+    "seen": "Open Food Facts, Foto 2022-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Butter 8% aus der Schweiz, Vollei aus Freilandhaltung «Europa», ohne genaues Land (Packung 2022)."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Naturaplan Bio Guetzli mit Butter",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Naturaplan Bio Shortbread Zitrone 110 g",
+   "Naturaplan Bio Dinkel-Orangen Biscuits 145 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613379375735",
+   "https://world.openfoodfacts.org/product/7613379375339"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Shortbread Zitrone 110 g",
+    "ean": "7613379375735",
+    "url": "https://world.openfoodfacts.org/product/7613379375735",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Naturaplan Bio Dinkel-Orangen Biscuits 145 g",
+    "ean": "7613379375339",
+    "url": "https://world.openfoodfacts.org/product/7613379375339",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «beurre 30% (Suisse)» im Shortbread, «beurre (Suisse)» in den Dinkel-Orangen Biscuits. Knospe auf beiden Packungen."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Coop Petit Beurre mit Milchschokolade",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Coop Petit Beurre Milchschokolade 150 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Milch in der Schokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610849763610"
+  ],
+  "products": [
+   {
+    "name": "Coop Petit Beurre Milchschokolade 150 g",
+    "ean": "7610849763610",
+    "url": "https://world.openfoodfacts.org/product/7610849763610",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Butter 2,5% aus der Schweiz. Beim Vollmilchpulver der Schokolade und bei den Eiern steht kein Land."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Petit Beurre und Prix Garantie Buttergebäck",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Coop Petit Beurre 2 x 200 g",
+   "Prix Garantie Buttergebäck 175 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "Europa"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534008116",
+   "https://world.openfoodfacts.org/product/7624841350464"
+  ],
+  "products": [
+   {
+    "name": "Coop Petit Beurre 2 x 200 g",
+    "ean": "7627534008116",
+    "url": "https://world.openfoodfacts.org/product/7627534008116",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Prix Garantie Buttergebäck 175 g",
+    "ean": "7624841350464",
+    "url": "https://world.openfoodfacts.org/product/7624841350464",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Butter 13% oder 30% aus «Europa», ohne genaues Land. Das Buttergebäck enthält auch Volleipulver aus Bodenhaltung."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Bärentatzen",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Coop Bärentatzen 380 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841032018"
+  ],
+  "products": [
+   {
+    "name": "Coop Bärentatzen 380 g",
+    "ean": "7624841032018",
+    "url": "https://world.openfoodfacts.org/product/7624841032018",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: wenig Butter, Magermilchpulver und Eier aus Freilandhaltung, alles ohne Land."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Naturaplan Bio Meringues",
+  "sorts": [
+   "meringues"
+  ],
+  "examples": [
+   "Naturaplan Bio Meringues 120 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eiweiss",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610809115992"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Meringues 120 g",
+    "ean": "7610809115992",
+    "url": "https://world.openfoodfacts.org/product/7610809115992",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «Eiklar (Schweiz)», bio. Knospe auf der Packung (2022). Hersteller: Confiserie Berger, Münsingen."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Coop Meringues",
+  "sorts": [
+   "meringues"
+  ],
+  "examples": [
+   "Coop Meringues 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eiweiss",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "Europa"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610827619595"
+  ],
+  "products": [
+   {
+    "name": "Coop Meringues 100 g",
+    "ean": "7610827619595",
+    "url": "https://world.openfoodfacts.org/product/7610827619595",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Eiweisspulver aus Bodenhaltung, «Europe», ohne genaues Land."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Brownie und Betty Bossi Schokoladencake",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Rob & Lissy Brownie 80 g",
+   "Betty Bossi Schokoladencake 400 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "Europa"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613356575905",
+   "https://world.openfoodfacts.org/product/7624841855020"
+  ],
+  "products": [
+   {
+    "name": "Rob & Lissy Brownie 80 g",
+    "ean": "7613356575905",
+    "url": "https://world.openfoodfacts.org/product/7613356575905",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Betty Bossi Schokoladencake 400 g",
+    "ean": "7624841855020",
+    "url": "https://world.openfoodfacts.org/product/7624841855020",
+    "seen": "Open Food Facts, Foto 2024-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Butter aus der Schweiz, Eier aus Freilandhaltung «Europa», ohne genaues Land."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Betty Bossi Zitronencake",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Betty Bossi Zitronencake 110 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841848251"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Zitronencake 110 g",
+    "ean": "7624841848251",
+    "url": "https://world.openfoodfacts.org/product/7624841848251",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «beurre**», Fussnote «**Suisse». Eier aus Freilandhaltung ohne Land (Packung 2025)."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Bündner Nusstorte",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Coop Bündner Nusstorte 350 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm und Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627535819001"
+  ],
+  "products": [
+   {
+    "name": "Coop Bündner Nusstorte 350 g",
+    "ean": "7627535819001",
+    "url": "https://world.openfoodfacts.org/product/7627535819001",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Rahm, Butter und Eier aus Freilandhaltung, alles ohne Land."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Betty Bossi Lütticher Waffeln",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Betty Bossi Lütticher Waffeln 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "EU ohne Label",
+    "origin": "Belgien"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Belgien",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613413877423"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Lütticher Waffeln 200 g",
+    "ean": "7613413877423",
+    "url": "https://world.openfoodfacts.org/product/7613413877423",
+    "seen": "Open Food Facts, Foto 2025-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «Butter (Belgien)», Eier aus Freilandhaltung und Vollmilchpulver ohne Land."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Betty Bossi Herzwaffeln Vanille",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Betty Bossi Herzwaffeln Vanille 175 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "EU ohne Label",
+    "origin": "Deutschland, Niederlande, Polen"
+   },
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613331703958"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Herzwaffeln Vanille 175 g",
+    "ean": "7613331703958",
+    "url": "https://world.openfoodfacts.org/product/7613331703958",
+    "seen": "Open Food Facts, Foto 2024-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Eier aus Bodenhaltung «(Allemagne, Pays-Bas, Pologne)», Butter ohne Land."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Betty Bossi Pancake und Crêpes Mix",
+  "sorts": [
+   "pancakes"
+  ],
+  "examples": [
+   "Betty Bossi Pancake Mix 180 g",
+   "Betty Bossi Crêpes Mix 180 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eipulver",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627537971615",
+   "https://world.openfoodfacts.org/product/7627537970984"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Pancake Mix 180 g",
+    "ean": "7627537971615",
+    "url": "https://world.openfoodfacts.org/product/7627537971615",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Betty Bossi Crêpes Mix 180 g",
+    "ean": "7627537970984",
+    "url": "https://world.openfoodfacts.org/product/7627537970984",
+    "seen": "Open Food Facts, Foto 2026-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Backmischungen mit Eipulver aus Freilandhaltung, ohne Land. «Hergestellt in der Schweiz» auf der Packung des Crêpes Mix."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Coop Lebkuchen Sankt Nikolaus",
+  "sorts": [
+   "lebkuchen"
+  ],
+  "examples": [
+   "Coop Lebkuchen Sankt Nikolaus"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610800690634"
+  ],
+  "products": [
+   {
+    "name": "Coop Lebkuchen Sankt Nikolaus",
+    "ean": "7610800690634",
+    "url": "https://world.openfoodfacts.org/product/7610800690634",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Milch und Eier aus Freilandhaltung, beides ohne Land (Packung 2022). «Hergestellt in der Schweiz» auf der Packung. Saisonprodukt."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Coop Panettone",
+  "sorts": [
+   "panettone"
+  ],
+  "examples": [
+   "Coop Panettoncino 90 g",
+   "Coop Panettone Classico"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eigelb",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610800802587",
+   "https://world.openfoodfacts.org/product/7624841824507"
+  ],
+  "products": [
+   {
+    "name": "Coop Panettoncino 90 g",
+    "ean": "7610800802587",
+    "url": "https://world.openfoodfacts.org/product/7610800802587",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Coop Panettone Classico",
+    "ean": "7624841824507",
+    "url": "https://world.openfoodfacts.org/product/7624841824507",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «Butter (Schweiz)», Eigelb «aus Freilandhaltung» ohne Land (Packungen 2024). Eine ältere Packung nannte Eigelb aus Bodenhaltung, Schweiz und Europa."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Naturaplan Bio Dinkel-Rosinen Biscuits",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Naturaplan Bio Dinkel-Rosinen Biscuits"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Land nicht genannt (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627537486430"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Dinkel-Rosinen Biscuits",
+    "ean": "7627537486430",
+    "url": "https://world.openfoodfacts.org/product/7627537486430",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «Magermilchpulver (Schweiz)», Eier ohne Land, Palmfett statt Butter. Knospe auf der Packung (2026)."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Coop Bio Dreikönigskuchen",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Coop Bio Dreikönigskuchen 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Land nicht genannt (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627535265990"
+  ],
+  "products": [
+   {
+    "name": "Coop Bio Dreikönigskuchen 200 g",
+    "ean": "7627535265990",
+    "url": "https://world.openfoodfacts.org/product/7627535265990",
+    "seen": "Open Food Facts, Foto 2025-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Butter und Vollmilchpulver aus der Schweiz, Eier ohne Land, alle landwirtschaftlichen Zutaten bio. Knospe auf der Packung (2025). Nur um den 6. Januar im Sortiment."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Betty Bossi Rhabarberwähe",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Betty Bossi Rhabarberwähe 220 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Eipulver",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610807087314"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Rhabarberwähe 220 g",
+    "ean": "7610807087314",
+    "url": "https://world.openfoodfacts.org/product/7610807087314",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «lait (Suisse)», Eipulver aus Freilandhaltung ohne Land (Packung 2026)."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Prix Garantie Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Prix Garantie Cornflakes-Milchschokolade 100 g",
+   "Prix Garantie Milchschokolade Milch-Crème",
+   "Prix Garantie Milchschokolade 100 g",
+   "Prix Garantie Milchschokolade mit Haselnüssen 400 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534931735",
+   "https://world.openfoodfacts.org/product/7627535372704",
+   "https://world.openfoodfacts.org/product/7627534931087",
+   "https://world.openfoodfacts.org/product/7627534936457"
+  ],
+  "products": [
+   {
+    "name": "Prix Garantie Cornflakes-Milchschokolade 100 g",
+    "ean": "7627534931735",
+    "url": "https://world.openfoodfacts.org/product/7627534931735",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Prix Garantie Milchschokolade Milch-Crème",
+    "ean": "7627535372704",
+    "url": "https://world.openfoodfacts.org/product/7627535372704",
+    "seen": "Open Food Facts, Foto 2025-02",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Prix Garantie Milchschokolade 100 g",
+    "ean": "7627534931087",
+    "url": "https://world.openfoodfacts.org/product/7627534931087",
+    "seen": "Open Food Facts, Foto 2024-06",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Prix Garantie Milchschokolade mit Haselnüssen 400 g",
+    "ean": "7627534936457",
+    "url": "https://world.openfoodfacts.org/product/7627534936457",
+    "seen": "Open Food Facts, Foto 2023-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «Vollmilchpulver (Schweiz)». Beim beigefügten Magermilch- und Molkenpulver steht kein Land."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Prix Garantie Weisse Schokolade",
+  "sorts": [
+   "weisse-schokolade"
+  ],
+  "examples": [
+   "Prix Garantie Weisse Schokolade 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613379156914"
+  ],
+  "products": [
+   {
+    "name": "Prix Garantie Weisse Schokolade 100 g",
+    "ean": "7613379156914",
+    "url": "https://world.openfoodfacts.org/product/7613379156914",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Magermilchpulver aus der Schweiz, Molkenpulver und eingesottene Butter ohne Land (Packung 2023)."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Naturaplan Bio Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Naturaplan Bio Milchschokolade",
+   "Naturaplan Bio Milchschokolade mit karamellisierten Haselnüssen",
+   "Naturaplan Bio Milch-Haselnuss 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534622824",
+   "https://world.openfoodfacts.org/product/7627534622749",
+   "https://world.openfoodfacts.org/product/7627534622831"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Milchschokolade",
+    "ean": "7627534622824",
+    "url": "https://world.openfoodfacts.org/product/7627534622824",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Naturaplan Bio Milchschokolade mit karamellisierten Haselnüssen",
+    "ean": "7627534622749",
+    "url": "https://world.openfoodfacts.org/product/7627534622749",
+    "seen": "Open Food Facts, Foto 2025-01",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Naturaplan Bio Milch-Haselnuss 100 g",
+    "ean": "7627534622831",
+    "url": "https://world.openfoodfacts.org/product/7627534622831",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «Vollmilchpulver (Schweiz)», alle landwirtschaftlichen Zutaten bio. Knospe auf der Packung von Milch-Haselnuss (2024) und der weissen Tafel."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Naturaplan Bio Weisse Schokolade",
+  "sorts": [
+   "weisse-schokolade"
+  ],
+  "examples": [
+   "Naturaplan Bio Weisse Schokolade"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Land nicht genannt (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534622756"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Weisse Schokolade",
+    "ean": "7627534622756",
+    "url": "https://world.openfoodfacts.org/product/7627534622756",
+    "seen": "Open Food Facts, Foto 2023-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Knospe und Schweizerkreuz auf der Packung. Die Zutatenliste war nicht lesbar, das Land der Milch ist deshalb offen."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Coop Honig-Nougat Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Coop Honig-Nougat 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841022033"
+  ],
+  "products": [
+   {
+    "name": "Coop Honig-Nougat 500 g",
+    "ean": "7624841022033",
+    "url": "https://world.openfoodfacts.org/product/7624841022033",
+    "seen": "Open Food Facts, Foto 2023-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «Vollmilchpulver (Schweiz)», Magermilchpulver ohne Land (Packung 2023)."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Coop Osterhase Weisse Schokolade",
+  "sorts": [
+   "weisse-schokolade"
+  ],
+  "examples": [
+   "Coop Osterhase Weisse Schokolade"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613413900268"
+  ],
+  "products": [
+   {
+    "name": "Coop Osterhase Weisse Schokolade",
+    "ean": "7613413900268",
+    "url": "https://world.openfoodfacts.org/product/7613413900268",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollmilchpulver aus der Schweiz, Magermilchpulver ohne Land. Saisonprodukt zu Ostern."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Halba Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Halba Milch"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841866392"
+  ],
+  "products": [
+   {
+    "name": "Halba Milch",
+    "ean": "7624841866392",
+    "url": "https://world.openfoodfacts.org/product/7624841866392",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Vollmilch- und Magermilchpulver ohne Herkunftsangabe. «Schweizer Milchschokolade» auf der Packung (2023) belegt die Herstellung, nicht die Herkunft der Milch."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Cailler Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Cailler Milch 100 g",
+   "Cailler Air 100 g",
+   "Cailler Milch mit ganzen Haselnüssen 100 g",
+   "Cailler Blond mit Mandeln 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613031084814",
+   "https://world.openfoodfacts.org/product/7613031085149",
+   "https://world.openfoodfacts.org/product/7613031085385",
+   "https://world.openfoodfacts.org/product/7613036218368",
+   "https://www.nau.ch/cailler-schoggi-verspricht-zu-viel-nachhaltigkeit-65446933"
+  ],
+  "products": [
+   {
+    "name": "Cailler Milch 100 g",
+    "ean": "7613031084814",
+    "url": "https://world.openfoodfacts.org/product/7613031084814",
+    "seen": "Open Food Facts, Foto 2025-08",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Cailler Air 100 g",
+    "ean": "7613031085149",
+    "url": "https://world.openfoodfacts.org/product/7613031085149",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Cailler Milch mit ganzen Haselnüssen 100 g",
+    "ean": "7613031085385",
+    "url": "https://world.openfoodfacts.org/product/7613031085385",
+    "seen": "Open Food Facts, Foto 2024-12",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Cailler Blond mit Mandeln 100 g",
+    "ean": "7613036218368",
+    "url": "https://world.openfoodfacts.org/product/7613036218368",
+    "seen": "Open Food Facts, Foto 2022-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung 2026: «Au lait suisse», Packung 2025: «Schweizer Alpenmilchschokolade». IP-Suisse nur mit Mengenausgleich: Die Fussnoten auf den Packungen von 2024 bis 2026 sagen «en bilan de masse». Deshalb als Schweizer Milch ohne Label eingetragen. Cailler zur Milch: «aus der unmittelbaren Umgebung» von Broc (nau.ch, 2018). Verkauf bei Coop laut Open Food Facts 2022."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Galak",
+  "sorts": [
+   "weisse-schokolade"
+  ],
+  "examples": [
+   "Galak 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610100063145"
+  ],
+  "products": [
+   {
+    "name": "Galak 100 g",
+    "ean": "7610100063145",
+    "url": "https://world.openfoodfacts.org/product/7610100063145",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Magermilchpulver, Molkenpulver und Butter ohne Herkunftsangabe (Packung 2022)."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Lindt Lindor Milch",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "Lindt Lindor Milch 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610400030335"
+  ],
+  "products": [
+   {
+    "name": "Lindt Lindor Milch 500 g",
+    "ean": "7610400030335",
+    "url": "https://world.openfoodfacts.org/product/7610400030335",
+    "seen": "Open Food Facts, Foto 2021-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "In der Schweiz hergestellt. Lindt nennt keine Herkunft der Milch. Verkauf bei Coop nur durch einen Eintrag von 2021 belegt."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "M&M's Crispy",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "M&M's Crispy 213 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/5000159472029"
+  ],
+  "products": [
+   {
+    "name": "M&M's Crispy 213 g",
+    "ean": "5000159472029",
+    "url": "https://world.openfoodfacts.org/product/5000159472029",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Magermilchpulver und Butterreinfett ohne Herkunftsangabe. «Hergestellt in Frankreich» auf der Packung."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Prix Garantie Haselnuss-Brotaufstrich",
+  "sorts": [
+   "nussaufstrich"
+  ],
+  "examples": [
+   "Prix Garantie Haselnuss-Brotaufstrich 600 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch und Molke",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Belgien",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841347518"
+  ],
+  "products": [
+   {
+    "name": "Prix Garantie Haselnuss-Brotaufstrich 600 g",
+    "ean": "7624841347518",
+    "url": "https://world.openfoodfacts.org/product/7624841347518",
+    "seen": "Open Food Facts, Foto 2024-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Molken- und Magermilchpulver ohne Herkunftsangabe, hergestellt in Belgien."
+ },
+ {
+  "store": "coop",
+  "category": "sweets",
+  "brandLabel": "Prix Garantie Fruchtgummi Frösche",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "Prix Garantie Fruchtgummi Frösche 300 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinegelatine",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610848949848"
+  ],
+  "products": [
+   {
+    "name": "Prix Garantie Fruchtgummi Frösche 300 g",
+    "ean": "7610848949848",
+    "url": "https://world.openfoodfacts.org/product/7610848949848",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «gélatine alimentaire (porc)», also Schweinegelatine. Land nicht genannt (Packung 2022)."
+ },
+ {
+  "store": "coop",
+  "category": "sweets",
+  "brandLabel": "Haribo Fruchtgummi",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "Haribo Happy Easter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4001686820025",
+   "https://www.haribo.com/de-ch/ueber-uns/faq",
+   "https://www.haribo.com/de-de/ueber-uns/faq"
+  ],
+  "products": [
+   {
+    "name": "Haribo Happy Easter",
+    "ean": "4001686820025",
+    "url": "https://world.openfoodfacts.org/product/4001686820025",
+    "seen": "Open Food Facts, Foto 2021-02",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Zutaten: Gelatine ohne Tierart. Haribo Schweiz nennt Schweinegelatine für Goldbären, Haribo Deutschland allgemein für klassische Produkte, für diese Mischung steht es nirgends. Verkauf bei Coop nur durch einen Eintrag von 2021 belegt. Die Gummibärchen von Katjes bei Coop enthalten keine Gelatine."
+ },
+ {
+  "store": "coop",
+  "category": "sweets",
+  "brandLabel": "Sugus",
+  "sorts": [
+   "caramel"
+  ],
+  "examples": [
+   "Sugus Baumfrüchte 400 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4009900426107"
+  ],
+  "products": [
+   {
+    "name": "Sugus Baumfrüchte 400 g",
+    "ean": "4009900426107",
+    "url": "https://world.openfoodfacts.org/product/4009900426107",
+    "seen": "Open Food Facts, Foto 2021-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Kaubonbon. Zutaten: «Gelatine», die Tierart ist nicht genannt (Packung 2021)."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Finest Bakery Butterwaffeln",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Finest Bakery Feinste Butterwaffeln"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061459962802"
+  ],
+  "products": [
+   {
+    "name": "Finest Bakery Feinste Butterwaffeln",
+    "ean": "4061459962802",
+    "url": "https://world.openfoodfacts.org/product/4061459962802",
+    "seen": "Open Food Facts, Foto 2025-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: 18% Butter und Vollei ohne Herkunftsangabe."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Finest Bakery Butter-Mandelbiscuits",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Finest Bakery Butter-Mandelbiscuits 175 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Belgien",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200032115"
+  ],
+  "products": [
+   {
+    "name": "Finest Bakery Butter-Mandelbiscuits 175 g",
+    "ean": "4099200032115",
+    "url": "https://world.openfoodfacts.org/product/4099200032115",
+    "seen": "Open Food Facts, Foto 2026-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Butter 13% ohne Herkunftsangabe, hergestellt in Belgien."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Aldi Bio Butter-Haferkekse",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Nature Active Bio Butter-Haferkekse 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Milch",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio-Logo (EU-/Nicht-EU-Landwirtschaft)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200057705"
+  ],
+  "products": [
+   {
+    "name": "Nature Active Bio Butter-Haferkekse 200 g",
+    "ean": "4099200057705",
+    "url": "https://world.openfoodfacts.org/product/4099200057705",
+    "seen": "Open Food Facts, Foto 2023-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: 12% Butter und Milchschokolade aus kontrolliert biologischer Landwirtschaft. Land nicht genannt (Packung 2023)."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Finest Bakery Schokobrioche",
+  "sorts": [
+   "brioche"
+  ],
+  "examples": [
+   "Finest Bakery Schokobrioche geschnitten 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4069365645222"
+  ],
+  "products": [
+   {
+    "name": "Finest Bakery Schokobrioche geschnitten 500 g",
+    "ean": "4069365645222",
+    "url": "https://world.openfoodfacts.org/product/4069365645222",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Ei «aus Bodenhaltung» und Magermilchpulver ohne Land. Palmfett statt Butter. Hersteller: La Fournée Dorée, Frankreich."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Aldi Gâche",
+  "sorts": [
+   "brioche"
+  ],
+  "examples": [
+   "Gâche 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/3587220003938"
+  ],
+  "products": [
+   {
+    "name": "Gâche 500 g",
+    "ean": "3587220003938",
+    "url": "https://world.openfoodfacts.org/product/3587220003938",
+    "seen": "Open Food Facts, Foto 2023-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Butter 9,5%, Rahm 5,5% und Ei ohne Land. Hergestellt in Frankreich (Packung 2023)."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Maître Pâtissier Cheesecake",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Maître Pâtissier Cheesecake 150 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Ei",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Frischkäse, Rahm und Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200423487"
+  ],
+  "products": [
+   {
+    "name": "Maître Pâtissier Cheesecake 150 g",
+    "ean": "4099200423487",
+    "url": "https://world.openfoodfacts.org/product/4099200423487",
+    "seen": "Open Food Facts, Foto 2026-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «Ei (CH)», aus Freilandhaltung. Bei Frischkäse, Sauerrahm und Butter steht kein Land."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Monarc Pfeffernüsse",
+  "sorts": [
+   "lebkuchen"
+  ],
+  "examples": [
+   "Monarc Pfeffernüsse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinegelatine",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061461668624"
+  ],
+  "products": [
+   {
+    "name": "Monarc Pfeffernüsse",
+    "ean": "4061461668624",
+    "url": "https://world.openfoodfacts.org/product/4061461668624",
+    "seen": "Open Food Facts, Foto 2023-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «Speisegelatine (Schwein)» und etwas Milcheiweiss, ohne Land. Saisonprodukt (Packung 2023)."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Choceur Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Choceur Milchschokolade Nuss 200 g",
+   "Choceur Milch-Crème 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200032191",
+   "https://world.openfoodfacts.org/product/4099200110530"
+  ],
+  "products": [
+   {
+    "name": "Choceur Milchschokolade Nuss 200 g",
+    "ean": "4099200032191",
+    "url": "https://world.openfoodfacts.org/product/4099200032191",
+    "seen": "Open Food Facts, Foto 2023-04",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Choceur Milch-Crème 200 g",
+    "ean": "4099200110530",
+    "url": "https://world.openfoodfacts.org/product/4099200110530",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Vollmilch- und Buttermilch- oder Magermilchpulver ohne Herkunftsangabe."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Choceur Weisse Schokolade",
+  "sorts": [
+   "weisse-schokolade"
+  ],
+  "examples": [
+   "Choceur Feine Weisse 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch und Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200023465"
+  ],
+  "products": [
+   {
+    "name": "Choceur Feine Weisse 200 g",
+    "ean": "4099200023465",
+    "url": "https://world.openfoodfacts.org/product/4099200023465",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: 17,8% Vollmilch-, 6,7% Rahm- und Magermilchpulver ohne Herkunftsangabe."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Choceur Milchriegel",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Choceur Milch Riegel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061464493452"
+  ],
+  "products": [
+   {
+    "name": "Choceur Milch Riegel",
+    "ean": "4061464493452",
+    "url": "https://world.openfoodfacts.org/product/4061464493452",
+    "seen": "Open Food Facts, Foto 2024-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Vollmilchpulver, Buttermilchpulver und Molke ohne Herkunftsangabe (Packung 2024)."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Saveurs Suisses Alpenmilchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Saveurs Suisses Alpenmilchschokolade mit Bretzeli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061461366506"
+  ],
+  "products": [
+   {
+    "name": "Saveurs Suisses Alpenmilchschokolade mit Bretzeli",
+    "ean": "4061461366506",
+    "url": "https://world.openfoodfacts.org/product/4061461366506",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Auf der Packung: «Schweizer Alpenmilchschokolade», aus dem Kanton Freiburg. Die Zutatenliste war nicht zu sehen, deshalb ist nicht belegt, dass die Milch aus der Schweiz kommt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Moser Roth Délice Milch",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Moser Roth Délice Milch"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061463071521"
+  ],
+  "products": [
+   {
+    "name": "Moser Roth Délice Milch",
+    "ean": "4061463071521",
+    "url": "https://world.openfoodfacts.org/product/4061463071521",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: 17,6% Vollmilchpulver ohne Herkunftsangabe (Packung 2023)."
+ },
+ {
+  "store": "aldi",
+  "category": "sweets",
+  "brandLabel": "Sweet Land Fruchtgummi",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "Sweet Land Peach Rings 300 g",
+   "Sweet Land Fruity Snakes",
+   "Sweet Land Cherries"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061462248092",
+   "https://world.openfoodfacts.org/product/4099200189611",
+   "https://world.openfoodfacts.org/product/4061462248238"
+  ],
+  "products": [
+   {
+    "name": "Sweet Land Peach Rings 300 g",
+    "ean": "4061462248092",
+    "url": "https://world.openfoodfacts.org/product/4061462248092",
+    "seen": "Open Food Facts, Foto 2023-04",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sweet Land Fruity Snakes",
+    "ean": "4099200189611",
+    "url": "https://world.openfoodfacts.org/product/4099200189611",
+    "seen": "Open Food Facts, Foto 2023-08",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sweet Land Cherries",
+    "ean": "4061462248238",
+    "url": "https://world.openfoodfacts.org/product/4061462248238",
+    "seen": "Open Food Facts, Foto 2023-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: «Gelatine», die Tierart ist nicht genannt (Packungen 2023). Die veganen Sorten von Sweet Land enthalten keine Gelatine."
+ },
+ {
+  "store": "aldi",
+  "category": "sweets",
+  "brandLabel": "BBQ Marshmallows",
+  "sorts": [
+   "marshmallows"
+  ],
+  "examples": [
+   "BBQ Marshmallows 300 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinegelatine",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200177809"
+  ],
+  "products": [
+   {
+    "name": "BBQ Marshmallows 300 g",
+    "ean": "4099200177809",
+    "url": "https://world.openfoodfacts.org/product/4099200177809",
+    "seen": "Open Food Facts, Foto 2023-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Schweinegelatine, Land nicht genannt (Packung 2023). Sweet Land führt auch vegane Marshmallows."
+ },
+ {
+  "store": "aldi",
+  "category": "sweets",
+  "brandLabel": "Back Family Mini-Marshmallows",
+  "sorts": [
+   "marshmallows"
+  ],
+  "examples": [
+   "Back Family Mini-Marshmallows 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinegelatine",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061463312419"
+  ],
+  "products": [
+   {
+    "name": "Back Family Mini-Marshmallows 100 g",
+    "ean": "4061463312419",
+    "url": "https://world.openfoodfacts.org/product/4061463312419",
+    "seen": "Open Food Facts, Foto 2023-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Schweinegelatine, Land nicht genannt (Packung 2023)."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Buttergipfeli",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "Buttergipfeli 60 g",
+   "Butter Gipfeli Croissants 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11530/s/buttergipfeli-0121471/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11959/s/butter-gipfeli-croissants-0022694/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Buttergipfeli 60 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11530/s/buttergipfeli-0121471/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Butter Gipfeli Croissants 200 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11959/s/butter-gipfeli-croissants-0022694/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Produktseite nur mit Name und Preis, Zutaten und Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Butterzopf",
+  "sorts": [
+   "zopf"
+  ],
+  "examples": [
+   "Butterzopf 460 g",
+   "Grosi's Butterzopf 480 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13723/s/butterzopf-5103560/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16140/s/grosi-s-butterzopf-5111836/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Butterzopf 460 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13723/s/butterzopf-5103560/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Grosi's Butterzopf 480 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16140/s/grosi-s-butterzopf-5111836/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Produktseite ohne Zutaten. Lidl führt den Zopf in der Rubrik «Qualité Suisse»; das belegt die Herstellung in der Schweiz, nicht die Herkunft von Butter und Eiern."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Kambly Bretzeli",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Kambly Bretzeli",
+   "Kambly Bretzeli 98 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Emmental (Angabe Kambly)"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Emmental (Angabe Kambly)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15698/s/kambly-bretzeli-5111334/category/66/",
+   "https://world.openfoodfacts.org/product/7614800121242",
+   "https://kambly.com/de/product/bretzeli/"
+  ],
+  "products": [
+   {
+    "name": "Kambly Bretzeli",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15698/s/kambly-bretzeli-5111334/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Kambly Bretzeli 98 g",
+    "ean": "7614800121242",
+    "url": "https://world.openfoodfacts.org/product/7614800121242",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Kambly schreibt: «Frische Butter und frische Eier aus dem Emmental». Haltung der Hühner nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Wernli Guetzli",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Wernli Guetzli",
+   "Wernli Guetzli",
+   "Wernli Popcorn Style 80 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Angabe HUG)"
+   },
+   {
+    "ingredient": "Milch in der Schokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22385/s/wernli-guetzli-5114868/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12651/s/wernli-guetzli-5106083/category/66/",
+   "https://world.openfoodfacts.org/product/7610062087579",
+   "https://hug-familie.ch/en/hug-familie/sustainability/natural-raw-materials/"
+  ],
+  "products": [
+   {
+    "name": "Wernli Guetzli",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22385/s/wernli-guetzli-5114868/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Wernli Guetzli",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12651/s/wernli-guetzli-5106083/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Wernli Popcorn Style 80 g",
+    "ean": "7610062087579",
+    "url": "https://world.openfoodfacts.org/product/7610062087579",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "HUG (Wernli): für alle Produkte aus Malters und Willisau «100% Swiss butter» und «100% free range eggs». Beim Milchpulver steht auf der Packung kein Land."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Kägi fret",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Kägi fret",
+   "Kägi fret 128 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch und Butterfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eigelb",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13968/s/kaegi-fret-5106739/category/66/",
+   "https://world.openfoodfacts.org/product/7610046115014",
+   "https://www.kaegi.com/en/"
+  ],
+  "products": [
+   {
+    "name": "Kägi fret",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13968/s/kaegi-fret-5106739/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Kägi fret 128 g",
+    "ean": "7610046115014",
+    "url": "https://world.openfoodfacts.org/product/7610046115014",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollmilchpulver, Butterfett und Eigelbpulver. Kägi produziert nur im Toggenburg. Herkunft der Milch nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Sondey Butterwaffeln",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Sondey Butterwaffeln 250 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Belgien",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/20276607"
+  ],
+  "products": [
+   {
+    "name": "Sondey Butterwaffeln 250 g",
+    "ean": "20276607",
+    "url": "https://world.openfoodfacts.org/product/20276607",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: 18% Butter und Eier aus Bodenhaltung, beides ohne Land. Hergestellt in Belgien."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Duc de Cœur Madeleines",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Madeleines 250 g",
+   "Duc de Cœur Madeleines 250 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "EU ohne Label",
+    "origin": "EU"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20433/s/madeleines-5619297/category/55/",
+   "https://world.openfoodfacts.org/product/20396121"
+  ],
+  "products": [
+   {
+    "name": "Madeleines 250 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20433/s/madeleines-5619297/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Duc de Cœur Madeleines 250 g",
+    "ean": "20396121",
+    "url": "https://world.openfoodfacts.org/product/20396121",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: 21% Eier aus Bodenhaltung ohne Land und 20% Butter. Die fotografierte Packung (2026, finnisch beschriftet) nennt für das Butterfett die Herkunft EU und als Herstellungsland Frankreich."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "McEnnedy und Belbake Pancakes",
+  "sorts": [
+   "pancakes"
+  ],
+  "examples": [
+   "McEnnedy American Style Pancakes 300 g",
+   "Belbake Pancake Mix 200 g",
+   "Pancake Mix 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Magermilch und Molke",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/20385286",
+   "https://world.openfoodfacts.org/product/20149918",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14422/s/pancake-mix-0012968/category/55/"
+  ],
+  "products": [
+   {
+    "name": "McEnnedy American Style Pancakes 300 g",
+    "ean": "20385286",
+    "url": "https://world.openfoodfacts.org/product/20385286",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Belbake Pancake Mix 200 g",
+    "ean": "20149918",
+    "url": "https://world.openfoodfacts.org/product/20149918",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Pancake Mix 200 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14422/s/pancake-mix-0012968/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Ei ohne Herkunftsangabe. Die fertigen Pancakes enthalten auch Magermilch- und Molkenpulver, der Belbake Pancake Mix nicht."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Bischofberger Bärli-Biber",
+  "sorts": [
+   "lebkuchen"
+  ],
+  "examples": [
+   "Bischofberger Appenzeller Bärli-Biber 75 g",
+   "Bischofberger Appenzeller Bärli-Biber"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12000/s/bischofberger-appenzeller-baerli-biber-5102787/category/55/",
+   "https://world.openfoodfacts.org/product/7610095228000",
+   "https://www.baerli-biber.ch/"
+  ],
+  "products": [
+   {
+    "name": "Bischofberger Appenzeller Bärli-Biber 75 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12000/s/bischofberger-appenzeller-baerli-biber-5102787/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Bischofberger Appenzeller Bärli-Biber",
+    "ean": "7610095228000",
+    "url": "https://world.openfoodfacts.org/product/7610095228000",
+    "seen": "Open Food Facts, Foto 2025-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: nur wenig Magermilchpulver, ohne Herkunftsangabe. Hergestellt in Weissbad, Appenzell Innerrhoden."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Lidl Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Milchschokolade 100 g",
+   "Milchschokolade mit gehackten Haselnüssen 100 g",
+   "Milchschokolade mit ganzen Haselnüssen 100 g",
+   "Schokoladen Grosstafeln"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12565/s/milchschokolade-0021238/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12564/s/milchschokolade-0021237/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12585/s/milchschokolade-0027524/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13806/s/schokoladen-grosstafeln-0144007/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Milchschokolade 100 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12565/s/milchschokolade-0021238/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Milchschokolade mit gehackten Haselnüssen 100 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12564/s/milchschokolade-0021237/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Milchschokolade mit ganzen Haselnüssen 100 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12585/s/milchschokolade-0027524/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Schokoladen Grosstafeln",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13806/s/schokoladen-grosstafeln-0144007/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Produktseite nur mit Name und Preis, Zutaten und Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Lidl Weisse Schokolade",
+  "sorts": [
+   "weisse-schokolade"
+  ],
+  "examples": [
+   "Weisse Schokolade 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12561/s/weisse-schokolade-0019545/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Weisse Schokolade 100 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12561/s/weisse-schokolade-0019545/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Produktseite nur mit Name und Preis, Zutaten und Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Cailler Tafeln und Branches",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Cailler Tafelschokolade",
+   "Cailler Branches Milch",
+   "Cailler Milch 100 g",
+   "Cailler Air 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12577/s/cailler-tafelschokolade-0003395/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14069/s/cailler-branches-milch-0003947/category/66/",
+   "https://world.openfoodfacts.org/product/7613031084814",
+   "https://world.openfoodfacts.org/product/7613031085149",
+   "https://www.nau.ch/cailler-schoggi-verspricht-zu-viel-nachhaltigkeit-65446933"
+  ],
+  "products": [
+   {
+    "name": "Cailler Tafelschokolade",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12577/s/cailler-tafelschokolade-0003395/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Cailler Branches Milch",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14069/s/cailler-branches-milch-0003947/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Cailler Milch 100 g",
+    "ean": "7613031084814",
+    "url": "https://world.openfoodfacts.org/product/7613031084814",
+    "seen": "Open Food Facts, Foto 2025-08",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Cailler Air 100 g",
+    "ean": "7613031085149",
+    "url": "https://world.openfoodfacts.org/product/7613031085149",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packung 2026: «Au lait suisse», Packung 2025: «Schweizer Alpenmilchschokolade». IP-Suisse nur mit Mengenausgleich: Die Fussnoten auf den Packungen von 2024 bis 2026 sagen «en bilan de masse». Deshalb als Schweizer Milch ohne Label eingetragen. Cailler zur Milch: «aus der unmittelbaren Umgebung» von Broc (nau.ch, 2018)."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Ragusa",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Camille Bloch Ragusa Classique",
+   "Camille Bloch Ragusa Tafeln",
+   "Ragusa Classique 125 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Angabe Camille Bloch)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15389/s/camille-bloch-ragusa-classique-5110764/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16180/s/camille-bloch-ragusa-tafeln-5112263/category/66/",
+   "https://world.openfoodfacts.org/product/7610008711902",
+   "https://camillebloch.ch/en/our-passion/production/"
+  ],
+  "products": [
+   {
+    "name": "Camille Bloch Ragusa Classique",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15389/s/camille-bloch-ragusa-classique-5110764/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Camille Bloch Ragusa Tafeln",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16180/s/camille-bloch-ragusa-tafeln-5112263/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Ragusa Classique 125 g",
+    "ean": "7610008711902",
+    "url": "https://world.openfoodfacts.org/product/7610008711902",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Schweizer Milchpulver laut Camille Bloch: «We use powdered milk and sugar from Switzerland.» Hergestellt in Courtelary."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Torino Milch",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Camille Bloch Torino",
+   "Torino Milch 46 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Angabe Camille Bloch)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15390/s/camille-bloch-torino-5110766/category/66/",
+   "https://world.openfoodfacts.org/product/76415272",
+   "https://camillebloch.ch/en/our-passion/production/"
+  ],
+  "products": [
+   {
+    "name": "Camille Bloch Torino",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15390/s/camille-bloch-torino-5110766/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Torino Milch 46 g",
+    "ean": "76415272",
+    "url": "https://world.openfoodfacts.org/product/76415272",
+    "seen": "Open Food Facts, Foto 2025-08",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Schweizer Milchpulver laut Camille Bloch: «We use powdered milk and sugar from Switzerland.» Hergestellt in Courtelary."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Lindt Lindor Kugeln",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "Lindt Lindor Kugeln",
+   "Lindt Lindor Kugeln Milch 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14572/s/lindt-lindor-kugeln-5108407/category/66/",
+   "https://world.openfoodfacts.org/product/7610400030557"
+  ],
+  "products": [
+   {
+    "name": "Lindt Lindor Kugeln",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14572/s/lindt-lindor-kugeln-5108407/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Lindt Lindor Kugeln Milch 200 g",
+    "ean": "7610400030557",
+    "url": "https://world.openfoodfacts.org/product/7610400030557",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lindt nennt keine Herkunft der Milch. Schweiz nach der Kennzeichnung anderer Lindor-Packungen."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Milka Tafelschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Milka Schokoladentafeln",
+   "Milka Mandel 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "Alpen, Land nicht genannt"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12572/s/milka-schokoladentafeln-0005207/category/66/",
+   "https://world.openfoodfacts.org/product/7622202040429",
+   "https://www.lebensmittelklarheit.de/sites/default/files/2024-04/HA_04369-Milka%20Alpenmilchschokolade-anonymisiert.pdf"
+  ],
+  "products": [
+   {
+    "name": "Milka Schokoladentafeln",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12572/s/milka-schokoladentafeln-0005207/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Milka Mandel 100 g",
+    "ean": "7622202040429",
+    "url": "https://world.openfoodfacts.org/product/7622202040429",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Milka gibt an: «100% Alpenmilch» aus Höfen «innerhalb eines 100-Kilometer-Radius in den Alpen». Das Land ist nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Toblerone",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Toblerone",
+   "Toblerone Milch 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16729/s/toblerone-1800549/category/66/",
+   "https://world.openfoodfacts.org/product/7614500010013",
+   "https://api.swissmilk.ch/wp-content/uploads/2025/04/medienmitteilung-smp-toblerone-2025-04-10-de-2.pdf",
+   "https://www.srf.ch/news/schweiz/mehr-swissness-toblerone-investiert-in-bern-und-setzt-neu-aufs-schweizerkreuz"
+  ],
+  "products": [
+   {
+    "name": "Toblerone",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16729/s/toblerone-1800549/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Toblerone Milch 100 g",
+    "ean": "7614500010013",
+    "url": "https://world.openfoodfacts.org/product/7614500010013",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Auf der Packung (Foto 2026) steht nur noch «Established in Switzerland 1908», kein Herstellungsland. Ein Teil der Produktion ist seit 2023 in der Slowakei (SRF, 2025). Die Schweizer Milchproduzenten schrieben im April 2025, Toblerone habe beim Milchpulver vermehrt auf Veredelungsverkehr umgestellt. Herkunft der Milch deshalb offen."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Ritter Sport",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Ritter Sport Bunte Vielfalt",
+   "Ritter Sport Cornflakes 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12560/s/ritter-sport-bunte-vielfalt-0005200/category/66/",
+   "https://world.openfoodfacts.org/product/4000417011008"
+  ],
+  "products": [
+   {
+    "name": "Ritter Sport Bunte Vielfalt",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12560/s/ritter-sport-bunte-vielfalt-0005200/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Ritter Sport Cornflakes 100 g",
+    "ean": "4000417011008",
+    "url": "https://world.openfoodfacts.org/product/4000417011008",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollmilch- und Magermilchpulver ohne Herkunftsangabe, hergestellt in Deutschland."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Kinder Schokolade, Bueno und Country",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Ferrero Kinder Schokolade",
+   "Ferrero Kinder Bueno",
+   "Ferrero Kinder Country",
+   "Kinder Schokolade 300 g",
+   "Kinder Bueno 43 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14072/s/ferrero-kinder-schokolade-0038662/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12525/s/ferrero-kinder-bueno-7703540/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12529/s/ferrero-kinder-country-0001179/category/66/",
+   "https://world.openfoodfacts.org/product/8000500111581",
+   "https://world.openfoodfacts.org/product/8000500037560"
+  ],
+  "products": [
+   {
+    "name": "Ferrero Kinder Schokolade",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14072/s/ferrero-kinder-schokolade-0038662/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Ferrero Kinder Bueno",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12525/s/ferrero-kinder-bueno-7703540/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Ferrero Kinder Country",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12529/s/ferrero-kinder-country-0001179/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Kinder Schokolade 300 g",
+    "ean": "8000500111581",
+    "url": "https://world.openfoodfacts.org/product/8000500111581",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Kinder Bueno 43 g",
+    "ean": "8000500037560",
+    "url": "https://world.openfoodfacts.org/product/8000500037560",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Ferrero nennt kein Herkunftsland der Milch."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Nutella",
+  "sorts": [
+   "nussaufstrich"
+  ],
+  "examples": [
+   "Ferrero Nutella 750 g",
+   "Nutella 750 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11270/s/ferrero-nutella-0003365/category/63/",
+   "https://world.openfoodfacts.org/product/4008400404127"
+  ],
+  "products": [
+   {
+    "name": "Ferrero Nutella 750 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11270/s/ferrero-nutella-0003365/category/63/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nutella 750 g",
+    "ean": "4008400404127",
+    "url": "https://world.openfoodfacts.org/product/4008400404127",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: 8,7% Magermilchpulver. Ferrero nennt kein Herkunftsland der Milch."
+ },
+ {
+  "store": "lidl",
+  "category": "sweets",
+  "brandLabel": "Haribo Goldbären",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "Haribo Goldbären 340 g",
+   "Haribo Quaxi, Pfirsiche, Saure Goldbären"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinegelatine",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19616/s/haribo-goldbaeren-1801171/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16411/s/haribo-quaxi-pfirsiche-saure-goldbaeren-1800437/category/66/",
+   "https://world.openfoodfacts.org/product/4001686011225",
+   "https://www.haribo.com/de-ch/ueber-uns/faq",
+   "https://www.haribo.com/de-de/ueber-uns/faq"
+  ],
+  "products": [
+   {
+    "name": "Haribo Goldbären 340 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19616/s/haribo-goldbaeren-1801171/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Haribo Quaxi, Pfirsiche, Saure Goldbären",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16411/s/haribo-quaxi-pfirsiche-saure-goldbaeren-1800437/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Haribo Goldbären 340 g",
+    "ean": "4001686011225",
+    "url": "https://world.openfoodfacts.org/product/4001686011225",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Haribo Schweiz: «HARIBO Goldbären enthalten Schweinegelatine». Herkunft der Schweine nicht genannt. Ohne Gelatine sind laut Haribo zum Beispiel Pico-Balla und Lakritz-Schnecken."
+ },
+ {
+  "store": "lidl",
+  "category": "sweets",
+  "brandLabel": "Lidl Gummy Bears und Fruchtgummi",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "Gummy Bears 300 g",
+   "Pfirsichringe 400 g",
+   "Sour Worms 400 g",
+   "SugarLand Crazy Grapes 300 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14582/s/gummy-bears-0140136/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14081/s/pfirsichringe-0023136/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14080/s/sour-worms-0023135/category/66/",
+   "https://world.openfoodfacts.org/product/20358693"
+  ],
+  "products": [
+   {
+    "name": "Gummy Bears 300 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14582/s/gummy-bears-0140136/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Pfirsichringe 400 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14081/s/pfirsichringe-0023136/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sour Worms 400 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14080/s/sour-worms-0023135/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "SugarLand Crazy Grapes 300 g",
+    "ean": "20358693",
+    "url": "https://world.openfoodfacts.org/product/20358693",
+    "seen": "Open Food Facts, Foto 2022-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Produktseite nur mit Name und Preis, Zutaten und Herkunft nicht genannt. Eine Lidl-Sorte von 2022 (SugarLand Crazy Grapes) enthielt Schweinegelatine. Die Sorten «Vegane Fruchtgummi» enthalten keine."
+ },
+ {
+  "store": "lidl",
+  "category": "sweets",
+  "brandLabel": "Belbake Mini Marshmallows",
+  "sorts": [
+   "marshmallows"
+  ],
+  "examples": [
+   "Belbake Mini Marshmallows 180 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinegelatine",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4056489567653"
+  ],
+  "products": [
+   {
+    "name": "Belbake Mini Marshmallows 180 g",
+    "ean": "4056489567653",
+    "url": "https://world.openfoodfacts.org/product/4056489567653",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten auf der Packung (2026): «vepřová želatina», tschechisch für Schweinegelatine. Land nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "sweets",
+  "brandLabel": "Lidl Rahm-Karamell-Bonbons",
+  "sorts": [
+   "caramel"
+  ],
+  "examples": [
+   "Rahm-Karamell-Bonbons 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12467/s/rahm-karamell-bonbons-0057680/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Rahm-Karamell-Bonbons 200 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12467/s/rahm-karamell-bonbons-0057680/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Produktseite nur mit Name und Preis, Zutaten und Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "sweets",
+  "brandLabel": "Mister Choc Toffee & Nuts",
+  "sorts": [
+   "caramel"
+  ],
+  "examples": [
+   "Toffee & Nuts",
+   "Mister Choc Toffee & Nuts 125 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12492/s/toffee-nuts-7404099/category/66/",
+   "https://world.openfoodfacts.org/product/20243135"
+  ],
+  "products": [
+   {
+    "name": "Toffee & Nuts",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12492/s/toffee-nuts-7404099/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Mister Choc Toffee & Nuts 125 g",
+    "ean": "20243135",
+    "url": "https://world.openfoodfacts.org/product/20243135",
+    "seen": "Open Food Facts, Foto 2025-06",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollmilch-, Magermilch- und Molkenpulver ohne Herkunftsangabe."
+ },
+ {
+  "store": "denner",
+  "category": "bakery",
+  "brandLabel": "Denner Milchbrötchen",
+  "sorts": [
+   "brioche"
+  ],
+  "examples": [
+   "Denner Milchbrötchen 480 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029232950"
+  ],
+  "products": [
+   {
+    "name": "Denner Milchbrötchen 480 g",
+    "ean": "7610029232950",
+    "url": "https://world.openfoodfacts.org/product/7610029232950",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: 2% Vollmilchpulver und Vollei «aus Freilandhaltung», beides ohne Land. Keine Butter."
+ },
+ {
+  "store": "denner",
+  "category": "bakery",
+  "brandLabel": "Denner Petit Beurre mit Milchschokolade",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Denner Petit Beurre Milchschokolade 150 g",
+   "Denner Petit Beurre Milchschokolade 150 g (ältere Packung)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch und Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029227222",
+   "https://world.openfoodfacts.org/product/7610029207118"
+  ],
+  "products": [
+   {
+    "name": "Denner Petit Beurre Milchschokolade 150 g",
+    "ean": "7610029227222",
+    "url": "https://world.openfoodfacts.org/product/7610029227222",
+    "seen": "Open Food Facts, Foto 2025-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Denner Petit Beurre Milchschokolade 150 g (ältere Packung)",
+    "ean": "7610029207118",
+    "url": "https://world.openfoodfacts.org/product/7610029207118",
+    "seen": "Open Food Facts, Foto 2022-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollmilchpulver, 2,5% Butter, Magermilchpulver und Kondensmilch ohne Herkunftsangabe. Denner gibt beim Tierwohl drei von fünf Sternen an (Packung 2025)."
+ },
+ {
+  "store": "denner",
+  "category": "bakery",
+  "brandLabel": "Denner Nuss-Stängeli und Japonais",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Denner Nuss-Stängeli",
+   "Denner Japonais 115 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eiweiss",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029195859",
+   "https://world.openfoodfacts.org/product/7610029208962"
+  ],
+  "products": [
+   {
+    "name": "Denner Nuss-Stängeli",
+    "ean": "7610029195859",
+    "url": "https://world.openfoodfacts.org/product/7610029195859",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Denner Japonais 115 g",
+    "ean": "7610029208962",
+    "url": "https://world.openfoodfacts.org/product/7610029208962",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Eiweisspulver «aus Bodenhaltung» sowie Milchprotein oder Milchschokolade, alles ohne Land."
+ },
+ {
+  "store": "denner",
+  "category": "bakery",
+  "brandLabel": "Denner Madeleines",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Denner Madeleines pur beurre 300 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029138023"
+  ],
+  "products": [
+   {
+    "name": "Denner Madeleines pur beurre 300 g",
+    "ean": "7610029138023",
+    "url": "https://world.openfoodfacts.org/product/7610029138023",
+    "seen": "Open Food Facts, Foto 2023-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Auf der Packung «pur beurre», mit Bildern von Butter und Ei. Die Zutatenliste war nicht zu sehen (Packung 2023)."
+ },
+ {
+  "store": "denner",
+  "category": "bakery",
+  "brandLabel": "Denner Magdalenas",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Denner Magdalenas 350 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Spanien",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029205718"
+  ],
+  "products": [
+   {
+    "name": "Denner Magdalenas 350 g",
+    "ean": "7610029205718",
+    "url": "https://world.openfoodfacts.org/product/7610029205718",
+    "seen": "Open Food Facts, Foto 2025-06",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollei «aus Bodenhaltung» ohne Land, Sonnenblumenöl statt Butter. Hergestellt in Spanien."
+ },
+ {
+  "store": "denner",
+  "category": "bakery",
+  "brandLabel": "Denner Käsekuchen",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Denner Käsekuchen 2 x 80 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Quark, Rahm und Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029236217"
+  ],
+  "products": [
+   {
+    "name": "Denner Käsekuchen 2 x 80 g",
+    "ean": "7610029236217",
+    "url": "https://world.openfoodfacts.org/product/7610029236217",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: «Schweizer Vollei». Bei Magerquark (26%), Vollrahm und Butter steht kein Land (Packung 2026)."
+ },
+ {
+  "store": "denner",
+  "category": "bakery",
+  "brandLabel": "Appenzeller Bärli-Biber",
+  "sorts": [
+   "lebkuchen"
+  ],
+  "examples": [
+   "Appenzeller Bärli Biber",
+   "Bischofberger Appenzeller Bärli-Biber"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.denner.ch/de/aktionen/appenzeller-baerli-biber~p1020864",
+   "https://world.openfoodfacts.org/product/7610095228000",
+   "https://www.baerli-biber.ch/"
+  ],
+  "products": [
+   {
+    "name": "Appenzeller Bärli Biber",
+    "ean": null,
+    "url": "https://www.denner.ch/de/aktionen/appenzeller-baerli-biber~p1020864",
+    "seen": "denner.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Bischofberger Appenzeller Bärli-Biber",
+    "ean": "7610095228000",
+    "url": "https://world.openfoodfacts.org/product/7610095228000",
+    "seen": "Open Food Facts, Foto 2025-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten nach der Packung von Bischofberger: nur wenig Magermilchpulver, ohne Herkunftsangabe. Hergestellt in Weissbad, Appenzell Innerrhoden."
+ },
+ {
+  "store": "denner",
+  "category": "chocolate",
+  "brandLabel": "Denner Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Denner Milchschokolade mit Haselnüssen 100 g",
+   "Denner Vollmilchschokolade"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch und Butterreinfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029168792",
+   "https://world.openfoodfacts.org/product/7610029118100"
+  ],
+  "products": [
+   {
+    "name": "Denner Milchschokolade mit Haselnüssen 100 g",
+    "ean": "7610029168792",
+    "url": "https://world.openfoodfacts.org/product/7610029168792",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Denner Vollmilchschokolade",
+    "ean": "7610029118100",
+    "url": "https://world.openfoodfacts.org/product/7610029118100",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Magermilchpulver und Butterreinfett ohne Herkunftsangabe. «Hergestellt in der Schweiz» auf der Packung."
+ },
+ {
+  "store": "denner",
+  "category": "chocolate",
+  "brandLabel": "Denner Giandana",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Denner Giandana 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029119213"
+  ],
+  "products": [
+   {
+    "name": "Denner Giandana 100 g",
+    "ean": "7610029119213",
+    "url": "https://world.openfoodfacts.org/product/7610029119213",
+    "seen": "Open Food Facts, Foto 2025-02",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten: Vollmilchpulver ohne Herkunftsangabe. Auf der Packung «Schweiz» mit Schweizerkreuz."
+ },
+ {
+  "store": "denner",
+  "category": "chocolate",
+  "brandLabel": "Denner Branches",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Denner Branches"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029207583"
+  ],
+  "products": [
+   {
+    "name": "Denner Branches",
+    "ean": "7610029207583",
+    "url": "https://world.openfoodfacts.org/product/7610029207583",
+    "seen": "Open Food Facts, Foto 2023-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Auf der Packung «Schweiz» mit Schweizerkreuz. Die Zutatenliste war nicht lesbar, die Herkunft der Milch ist offen."
+ },
+ {
+  "store": "denner",
+  "category": "chocolate",
+  "brandLabel": "Cailler Milchschokolade",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Cailler Tafelschokolade Milch",
+   "Cailler Frigor Tafelschokoladen Milch",
+   "Cailler Milch mit ganzen Haselnüssen",
+   "Cailler Air 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.denner.ch/de/aktionen/cailler-tafelschokolade-milch~p1103539",
+   "https://www.denner.ch/de/aktionen/cailler-frigor-tafelschokoladen-milch~p1103533",
+   "https://www.denner.ch/de/aktionen/cailler-tafelschokoladen-milch-mit-ganzen-haselnuessen~p1021166",
+   "https://world.openfoodfacts.org/product/7613031085149",
+   "https://www.nau.ch/cailler-schoggi-verspricht-zu-viel-nachhaltigkeit-65446933"
+  ],
+  "products": [
+   {
+    "name": "Cailler Tafelschokolade Milch",
+    "ean": null,
+    "url": "https://www.denner.ch/de/aktionen/cailler-tafelschokolade-milch~p1103539",
+    "seen": "denner.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Cailler Frigor Tafelschokoladen Milch",
+    "ean": null,
+    "url": "https://www.denner.ch/de/aktionen/cailler-frigor-tafelschokoladen-milch~p1103533",
+    "seen": "denner.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Cailler Milch mit ganzen Haselnüssen",
+    "ean": null,
+    "url": "https://www.denner.ch/de/aktionen/cailler-tafelschokoladen-milch-mit-ganzen-haselnuessen~p1021166",
+    "seen": "denner.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Cailler Air 100 g",
+    "ean": "7613031085149",
+    "url": "https://world.openfoodfacts.org/product/7613031085149",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packung 2026: «Au lait suisse», Packung 2025: «Schweizer Alpenmilchschokolade». IP-Suisse nur mit Mengenausgleich: Die Fussnoten auf den Packungen von 2024 bis 2026 sagen «en bilan de masse». Deshalb als Schweizer Milch ohne Label eingetragen. Cailler zur Milch: «aus der unmittelbaren Umgebung» von Broc (nau.ch, 2018)."
+ },
+ {
+  "store": "denner",
+  "category": "chocolate",
+  "brandLabel": "Ragusa",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Camille Bloch Ragusa Classique",
+   "Camille Bloch Ragusa Blond Caramélisé",
+   "Ragusa Classique 125 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Angabe Camille Bloch)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.denner.ch/de/aktionen/camille-bloch-tafelschokolade-ragusa-classique~p1021654",
+   "https://www.denner.ch/de/aktionen/camille-bloch-tafelschokolade-ragusa-blond-caramelise~p1021655",
+   "https://world.openfoodfacts.org/product/7610008711902",
+   "https://camillebloch.ch/en/our-passion/production/"
+  ],
+  "products": [
+   {
+    "name": "Camille Bloch Ragusa Classique",
+    "ean": null,
+    "url": "https://www.denner.ch/de/aktionen/camille-bloch-tafelschokolade-ragusa-classique~p1021654",
+    "seen": "denner.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Camille Bloch Ragusa Blond Caramélisé",
+    "ean": null,
+    "url": "https://www.denner.ch/de/aktionen/camille-bloch-tafelschokolade-ragusa-blond-caramelise~p1021655",
+    "seen": "denner.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Ragusa Classique 125 g",
+    "ean": "7610008711902",
+    "url": "https://world.openfoodfacts.org/product/7610008711902",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Schweizer Milchpulver laut Camille Bloch: «We use powdered milk and sugar from Switzerland.» Hergestellt in Courtelary."
+ },
+ {
+  "store": "denner",
+  "category": "chocolate",
+  "brandLabel": "Lindt Les Grandes",
+  "sorts": [
+   "milchschokolade",
+   "weisse-schokolade"
+  ],
+  "examples": [
+   "Lindt Les Grandes Milch",
+   "Lindt Les Grandes Weiss"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.denner.ch/de/aktionen/lindt-les-grandes-tafelschokolade-milch~p1021161",
+   "https://www.denner.ch/de/aktionen/lindt-les-grandes-tafelschokolade-weiss~p1021160"
+  ],
+  "products": [
+   {
+    "name": "Lindt Les Grandes Milch",
+    "ean": null,
+    "url": "https://www.denner.ch/de/aktionen/lindt-les-grandes-tafelschokolade-milch~p1021161",
+    "seen": "denner.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Lindt Les Grandes Weiss",
+    "ean": null,
+    "url": "https://www.denner.ch/de/aktionen/lindt-les-grandes-tafelschokolade-weiss~p1021160",
+    "seen": "denner.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lindt nennt keine Herkunft der Milch. Ein Herstellungsland für diese Tafeln war nicht zu finden."
+ },
+ {
+  "store": "denner",
+  "category": "sweets",
+  "brandLabel": "Haribo Color-Rado",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "Haribo Color-Rado 350 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4001686723999",
+   "https://www.haribo.com/de-ch/ueber-uns/faq",
+   "https://www.haribo.com/de-de/ueber-uns/faq"
+  ],
+  "products": [
+   {
+    "name": "Haribo Color-Rado 350 g",
+    "ean": "4001686723999",
+    "url": "https://world.openfoodfacts.org/product/4001686723999",
+    "seen": "Open Food Facts, Foto 2023-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten: Gelatine ohne Tierart. Haribo Schweiz nennt Schweinegelatine für Goldbären, Haribo Deutschland allgemein für klassische Produkte, für diese Mischung steht es nirgends."
+ },
+ {
+  "store": "denner",
+  "category": "sweets",
+  "brandLabel": "Maoam",
+  "sorts": [
+   "caramel"
+  ],
+  "examples": [
+   "Maoam Party Mixx",
+   "Maoam Rote Früchte 220 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.denner.ch/de/aktionen/maoam-party-mixx~p1021646",
+   "https://world.openfoodfacts.org/product/4001686502075"
+  ],
+  "products": [
+   {
+    "name": "Maoam Party Mixx",
+    "ean": null,
+    "url": "https://www.denner.ch/de/aktionen/maoam-party-mixx~p1021646",
+    "seen": "denner.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Maoam Rote Früchte 220 g",
+    "ean": "4001686502075",
+    "url": "https://world.openfoodfacts.org/product/4001686502075",
+    "seen": "Open Food Facts, Foto 2022-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Kaubonbon. Zutaten (Sorte Rote Früchte): «Gelatine», die Tierart ist nicht genannt."
+ }
+]

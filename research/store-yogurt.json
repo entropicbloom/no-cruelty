@@ -1412,14 +1412,14 @@
       "Molkerei Lanz Naturjoghurt",
       "Molkerei Forster Naturejoghurt"
     ],
-    "milkStandard": "unbekannt",
-    "milkOrigin": "nicht angegeben (Schweizer Molkereien Lanz, Obergerlafingen, und Forster, Herisau)",
+    "milkStandard": "Suisse Garantie",
+    "milkOrigin": "Schweiz (Suisse Garantie)",
     "evidence": [
       "https://sortiment.lidl.ch/de/catalog/product/view/id/17866/",
       "https://sortiment.lidl.ch/de/catalog/product/view/id/13065/"
     ],
-    "confidence": "low",
-    "note": "sortiment.lidl.ch nennt weder Herkunft noch Label. Andere Produkte dieser Molkereien tragen auf Open Food Facts Suisse Garantie (Lanz Süzme CH-2461, Lidl-Joghurts von Forster CH-5765), für diese beiden Packungen ist nichts belegt."
+    "confidence": "medium",
+    "note": "sortiment.lidl.ch (gelesen 2026-12-17) zeigt bei beiden Produkten das Zeichen Suisse Garantie, bei Forster steht es auch auf dem Becher. Beide hergestellt in der Schweiz."
   },
   {
     "store": "lidl",

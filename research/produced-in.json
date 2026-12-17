@@ -1,0 +1,954 @@
+{
+ "al098aa546": {
+  "producedIn": "Frankreich",
+  "source": "https://world.openfoodfacts.org/product/4061464977877 (2026-05): «Hergestellt in Frankreich von H.C.L. Maître Pierre», Sarrebourg"
+ },
+ "al6b09d29e": {
+  "producedIn": "Österreich",
+  "source": "https://world.openfoodfacts.org/product/4061458126229 (2025-02): Packungsfoto: Landena KG, Stainach-Pürgg, Österreich"
+ },
+ "al6d8d2839": {
+  "producedIn": "Schweiz",
+  "source": "findus.ch: Plätzli Käse hergestellt in Rorschach"
+ },
+ "al7f03eef6": {
+  "producedIn": "Österreich",
+  "source": "research/store-soup-sauce.json: «Hergestellt in Österreich» (https://www.aldi-suisse.ch/de/produkt/le-gusto-suppenwuerfel-rind-000000000726620001)"
+ },
+ "al888a9d57": {
+  "producedIn": "Belgien oder Spanien",
+  "source": "Betriebszeichen auf Actimel-Packungen: BE M319, ES 15.00181/V (Open Food Facts)"
+ },
+ "al9cff7286": {
+  "producedIn": "Italien",
+  "source": "coop.ch p/3020017 (Suchsnippet für dasselbe Produkt: Produktionsland Italien)"
+ },
+ "ala03c204d": {
+  "producedIn": "Italien",
+  "source": "https://www.coop.ch/en/food/pantry/pasta-warm-sauces/pesto-pasta-sauces/pesto-carbonara/barilla-pesto-alla-genovese/p/3023244 (Suchsnippet: Produktionsland Italien)"
+ },
+ "alae297f72": {
+  "producedIn": "Deutschland",
+  "source": "https://world.openfoodfacts.org/product/4061462616648 (2026-01): Packungsfoto: Karwendel, Buchloe, Deutschland"
+ },
+ "alafdbeebb": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7610100034145 (2024-03): «Produit en Suisse» (Thomy Mayonnaise)"
+ },
+ "alc3c07e24": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7611100064750 (2024-07): «Hergestellt in der Schweiz mit Schweizer Rahm»"
+ },
+ "alc51e6c36": {
+  "producedIn": "Belgien",
+  "source": "https://world.openfoodfacts.org/product/4069365855447 (2026-07): Tops Foods, Olen, BE B447"
+ },
+ "ale02453a5": {
+  "producedIn": "Schweiz",
+  "source": "research/store-snack.json: Aldi-Seite mit Badge «Herkunft: Schweiz» für das Produkt"
+ },
+ "alfeb4ab2b": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/4099200401683 (2020-03): «Hergestellt in der Schweiz»"
+ },
+ "co01a2e538": {
+  "producedIn": "Deutschland oder Frankreich",
+  "source": "Nudeln breit Deutschland (https://world.openfoodfacts.org/product/7610849860623), Spiralen und Hörnli Frankreich (https://world.openfoodfacts.org/product/7610849860685)"
+ },
+ "co0887a71a": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7610845803402: «Hergestellt in der Schweiz» (Packung von 2017)"
+ },
+ "co158caa95": {
+  "producedIn": "Niederlande",
+  "source": "research/store-snack.json: Produktionsland Niederlande (https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/findus-springrolls-poulet-15-stueck/p/6562991)"
+ },
+ "co188f88cb": {
+  "producedIn": "Schweiz",
+  "source": "research/store-yogurt.json: Open Food Facts: hergestellt in Rorschach (CH-2437), Herkunftsfeld «EU, Schweiz» (https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/fuchs-plain-yogurt/p/5866079)"
+ },
+ "co1bb0d374": {
+  "producedIn": "Italien",
+  "source": "research/store-ready-meals.json: hergestellt in Italien (https://www.coop.ch/en/food/frozen/ready-made-products/frozen-pizza/pizza/prix-garantie-pizza-prosciutto-2x330g/p/7363474)"
+ },
+ "co1d3ac8bf": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7611613002416 (2020-05): Suisse Garantie (setzt Verarbeitung in der Schweiz voraus)"
+ },
+ "co24744997": {
+  "producedIn": "Deutschland",
+  "source": "research/store-yogurt.json: coop.ch-Snippet: Produktionsland Deutschland, Zutaten Milch, Rahm 16 %, Hartweizengriess 8 %, Zucker, ohne Herkunft der Milch. (https://www.coop.ch/en/food/dairy-products-eggs/desserts-cream/rice-pudding-semolina/prix-garantie-semolina-pudding/p/7075930)"
+ },
+ "co296ea6c7": {
+  "producedIn": "Schweiz",
+  "source": "research/store-ready-meals.json: Suchsnippet coop.ch (395 g): «Mozzarella [Milch [Schweiz]]», Rohschinken «Schweinefleisch [Europa]», Produktionsland Schweiz. (https://www.coop.ch/en/food/ready-made-meals/fresh-ready-made-meals/fresh-pizza/betty-bossi-prosciutto-pizza/p/4109058)"
+ },
+ "co299868e6": {
+  "producedIn": "Deutschland",
+  "source": "research/store-ready-meals.json: hergestellt in Deutschland (https://www.coop.ch/en/food/frozen/ready-made-products/frozen-pizza/pizza/dr-oetker-ristorante-pizza-salame/p/7327316)"
+ },
+ "co2a6dc09a": {
+  "producedIn": "Deutschland",
+  "source": "research/store-snack.json: Produktionsland Deutschland (https://www.coop.ch/en/food/frozen/ready-made-products/more-frozen-meals/prix-garantie-mozzarella-sticks/p/6536814)"
+ },
+ "co2d5b976d": {
+  "producedIn": "Italien",
+  "source": "research/store-canned.json: Nur Suchzusammenfassung der coop.ch-Seiten, Wortlaut nicht gesehen: Herkunft des Fleisches «South America», hergestellt in Italien (https://www.coop.ch/en/food/pantry/canned-conserved/meat/simmenthal/p/3020379)"
+ },
+ "co32dfe2b0": {
+  "producedIn": "Schweiz",
+  "source": "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/champignons-chueechli-4x70g/p/6538242 (Suchsnippet: Produktionsland Schweiz)"
+ },
+ "co36fee5df": {
+  "producedIn": "Italien oder Schweiz",
+  "source": "Himbeer 2x110 g: coop.ch p/7233855 (Suchsnippet: Produktionsland Italien); Esotica: https://world.openfoodfacts.org/product/7624841039352 (2020), hergestellt in der Schweiz mit Schweizer Milch, CH-3041"
+ },
+ "co3b9555fd": {
+  "producedIn": "Liechtenstein",
+  "source": "https://world.openfoodfacts.org/product/7624841867986 (2022-06): Deckelfoto «Fabriqué au Liechtenstein»"
+ },
+ "co4045e4a5": {
+  "producedIn": "Liechtenstein",
+  "source": "research/store-soup-sauce.json: Betty Bossi Rieslingsuppe mit Rahm (Schweiz, Liechtenstein), Riesling, Zwiebeln, Butter, Safran, hergestellt in Liechtenstein (Rahmanteil im Snippet nicht eindeutig) (https://www.coop.ch/de/lebensmittel/vorraete/suppen/gemuese-pilzsuppen/betty-bossi-rieslingsuppe/p/6630138)"
+ },
+ "co42e6a132": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7627535729065 (2024-08): Etikettfoto «Hergestellt in der Schweiz»"
+ },
+ "co44d95095": {
+  "producedIn": "Liechtenstein",
+  "source": "https://world.openfoodfacts.org/product/7613331009364 (2024-03): «Hergestellt in Liechtenstein»"
+ },
+ "co46952de0": {
+  "producedIn": "Liechtenstein",
+  "source": "https://world.openfoodfacts.org/product/7627534488277 (2022-06): Dosenfoto «Hergestellt in Liechtenstein», Rindfleisch aus Brasilien"
+ },
+ "co46adb9db": {
+  "producedIn": "Deutschland",
+  "source": "research/store-soup-sauce.json: hergestellt in Deutschland (https://www.coop.ch/de/lebensmittel/vorraete/pastasaucen-warme-saucen/saucen-gemischt/thomy-les-sauces-hollandaise/p/7241856)"
+ },
+ "co48b0093d": {
+  "producedIn": "Spanien oder Polen oder Belgien oder Frankreich",
+  "source": "coop.ch (Suchsnippets): Activia Spanien und Polen, Actimel Belgien, Danette Frankreich"
+ },
+ "co4e3c2893": {
+  "producedIn": "Liechtenstein",
+  "source": "research/store-ready-meals.json: Suchsnippet coop.ch: Tortelloni 500 g «beef at 11% (Switzerland)», Eier «aus Freilandhaltung», hergestellt in Liechtenstein. (https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/pasta-filled/betty-bossi-meat-filled-tortelloni/p/3381471)"
+ },
+ "co50a90a9a": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7627538466325 (2026-12): Etikett «Produktionsland: Schweiz»; Schweinefleisch und Speck dort ebenfalls aus der Schweiz"
+ },
+ "co5389c54c": {
+  "producedIn": "Belgien",
+  "source": "research/store-ready-meals.json: hergestellt in Belgien (https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/lasagna/beef-lasagne-bolognese/p/7299187)"
+ },
+ "co58bf8e8a": {
+  "producedIn": "Italien oder Deutschland",
+  "source": "Bella Napoli Italien (coop.ch p/7111820), Forno di Pietra Deutschland (Packung 2026 https://world.openfoodfacts.org/product/4009233002627: Original Wagner, Nonnweiler), La Fina Deutschland (https://world.openfoodfacts.org/product/7613033627293, 2017)"
+ },
+ "co58e8616e": {
+  "producedIn": "Deutschland oder Slowakei oder Dänemark",
+  "source": "coop.ch (Suchsnippets): je nach Sorte Deutschland, Slowakei, Dänemark"
+ },
+ "co59130d60": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7610100725098 (2025-01): Betrieb CH 2406"
+ },
+ "co5c9ce933": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7624841093866 (2025-06): «Hergestellt in der Schweiz»"
+ },
+ "co60abd847": {
+  "producedIn": "Polen",
+  "source": "research/store-ready-meals.json: hergestellt in Polen (https://www.coop.ch/en/food/pantry/soups/fish-meat-soup/knorr-hungarian-goulash-soup-mix/p/5644716)"
+ },
+ "co68b98641": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7613031523825 (2025-10): «Produit en Suisse»"
+ },
+ "co6da77cdd": {
+  "producedIn": "Polen",
+  "source": "coop.ch p/6741061 und p/6996199 (Suchsnippet: Produktionsland Polen)"
+ },
+ "co7afe48d1": {
+  "producedIn": "Schweiz",
+  "source": "research/store-soup-sauce.json: Rindfleischpulver 2,4 %, Produktionsland Schweiz (https://www.coop.ch/en/food/pantry/stocks-spices/bouillons-stocks/meat-stock/knorr-chicken-stock-5-cubes/p/3022406)"
+ },
+ "co7c880883": {
+  "producedIn": "Belgien",
+  "source": "research/store-ready-meals.json: hergestellt in Belgien (https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/lasagne/prix-garantie-lasagne-bolognese-schweinefleisch/p/7299188)"
+ },
+ "co8cdd2952": {
+  "producedIn": "Island",
+  "source": "research/store-yogurt.json: coop.ch-Snippet: Produktionsland Island. (https://www.coop.ch/en/food/dairy-products-eggs/quark/natural-quark/isey-natural-skyr-lactose-free/p/4846718)"
+ },
+ "co8f2c4b67": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7611100047425: «Hergestellt in der Schweiz» (haltbar bis 07/2023)"
+ },
+ "co8fe770a8": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7611654693369 (2024-10): Label «made-in-swiss»"
+ },
+ "co91f20554": {
+  "producedIn": "Schweiz",
+  "source": "research/store-soup-sauce.json: mit Fussnote zur Hühnerzutat «aus Freilandhaltung», Produktionsland Schweiz (https://www.coop.ch/de/lebensmittel/vorraete/bouillons-gewuerze/bouillons-fonds/fleisch-bouillon/oswald-huehnerbouillon-paste/p/7300849)"
+ },
+ "co97d0cdb3": {
+  "producedIn": "Frankreich",
+  "source": "research/store-yogurt.json: Suchsnippets coop.ch: Bonne Maman Produktionsland Frankreich, Michel et Augustin hergestellt in Frankreich (https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/la-laitiere-creme-chantilly-chocolat-8x100g/p/3891081)"
+ },
+ "co9df6ed93": {
+  "producedIn": "Serbien",
+  "source": "research/store-ready-meals.json: hergestellt in Serbien (https://www.coop.ch/en/food/pantry/canned-conserved/meat/podravka-canned-beef-goulash/p/3659829)"
+ },
+ "co9ffa8de1": {
+  "producedIn": "Schweiz",
+  "source": "research/store-cream-cheese.json: Produktionsland Schweiz. (https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/huettenkaese/hirz-huettenkaese-nature/p/3081176)"
+ },
+ "coa0fc5da6": {
+  "producedIn": "Italien",
+  "source": "research/store-ready-meals.json: hergestellt in Italien (https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/tiefkuehlpizza/pizza/italpizza-26x38-prosciutto-fungh/p/7332721)"
+ },
+ "coa23cf0c9": {
+  "producedIn": "Schweiz",
+  "source": "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/mini-quiches-16-pieces/p/5731510 (Suchsnippet: Produktionsland Schweiz)"
+ },
+ "coa3304dd8": {
+  "producedIn": "Deutschland",
+  "source": "https://world.openfoodfacts.org/product/7640151714765 (2024-09): Betriebszeichen DE SN-10683 laut Open Food Facts (Pudding Caramel); andere Sorten nicht geprüft"
+ },
+ "coa3b3defe": {
+  "producedIn": "Schweiz",
+  "source": "research/store-snack.json: Produktionsland Schweiz. (https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/prix-garantie-frozen-mini-party-croissants-20-pieces/p/4880667)"
+ },
+ "coa4ee4c0c": {
+  "producedIn": "Italien",
+  "source": "https://world.openfoodfacts.org/product/7610849371037: «Hergestellt in Italien» (Packung von 2017)"
+ },
+ "coa79b75d3": {
+  "producedIn": "Italien",
+  "source": "https://world.openfoodfacts.org/product/7627538253505 (2026-11): «Fabriqué en Italie»"
+ },
+ "cob476093c": {
+  "producedIn": "Frankreich",
+  "source": "https://world.openfoodfacts.org/product/3272770095495: «Hergestellt in Frankreich», FR 16.277.001 (Packung von 2016)"
+ },
+ "cobc475745": {
+  "producedIn": "Liechtenstein",
+  "source": "research/store-salad.json: Eigelb [aus Freilandhaltung]», «Hergestellt in Liechtenstein». (https://world.openfoodfacts.org/product/7627535713453)"
+ },
+ "cobde421e1": {
+  "producedIn": "Schweiz",
+  "source": "research/store-yogurt.json: coop.ch-Snippet: Produktionsland Schweiz, Zutat pasteurisierte Milch ohne Herkunftsangabe. (https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/baselbiet-natural-yogurt/p/4102282)"
+ },
+ "coc011791a": {
+  "producedIn": "Schweiz",
+  "source": "research/store-snack.json: coop.ch antwortet mit 403), englische Seite: Käse 12 % (Schweiz), Magermilch ohne Land, Eier aus Bodenhaltung, Produktionsland Schweiz. (https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/prix-garantie-mini-quiches-16-pieces/p/6551324)"
+ },
+ "coc0776e23": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7627534825485 (2022-02): «Hergestellt in der Schweiz»"
+ },
+ "coc45fbd57": {
+  "producedIn": "Italien",
+  "source": "https://www.coop.ch/en/food/pantry/pasta-warm-sauces/pesto-pasta-sauces/pesto-carbonara/barilla-pesto-alla-genovese/p/3023244 (Suchsnippet: Produktionsland Italien)"
+ },
+ "coc8d7ad8b": {
+  "producedIn": "Schweiz",
+  "source": "coop.ch p/6225817 (Suchsnippet: Produktionsland Schweiz)"
+ },
+ "cocc3489d5": {
+  "producedIn": "Italien",
+  "source": "https://world.openfoodfacts.org/product/7627537177680 (2025-11): «Hergestellt in Italien»"
+ },
+ "cod34fb21e": {
+  "producedIn": "Schweiz",
+  "source": "research/store-soup-sauce.json: hergestellt in der Schweiz (https://www.coop.ch/de/lebensmittel/vorraete/pastasaucen-warme-saucen/bratensauce/prix-garantie-bratensauce/p/6849288)"
+ },
+ "codad49373": {
+  "producedIn": "Italien",
+  "source": "https://world.openfoodfacts.org/product/7627535713231 (2024-04): Stempel «Prodotto tradizionale italiano»; Pesto derselben Linie «Hergestellt in Italien» (7627537177680)"
+ },
+ "code1b0a8f": {
+  "producedIn": "Niederlande",
+  "source": "research/store-snack.json: Eine einzelne Suchzusammenfassung coop.ch (Nebenbefund einer anderen Suche): «The BBQ Mozzarella Sticks, made in the Netherlands, use mozzarella with Swiss milk and a breading with egg white.» (https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/cheese-snacks-appetizers/bbq-mozzarella-sticks-8-pieces/p/6383359)"
+ },
+ "codf256a82": {
+  "producedIn": "Italien",
+  "source": "https://world.openfoodfacts.org/product/7624841394703 (2022-10): «Hergestellt in Italien»"
+ },
+ "coe46b9d29": {
+  "producedIn": "Schweiz",
+  "source": "research/store-salad.json: *Aus einer MSC-zertifizierten nachhaltigen Fischerei», «Hergestellt in der Schweiz», CH 301. (https://world.openfoodfacts.org/product/7613379171368)"
+ },
+ "coe501d917": {
+  "producedIn": "Italien",
+  "source": "coop.ch p/3020017 (Suchsnippet: Produktionsland Italien)"
+ },
+ "coe628fe2b": {
+  "producedIn": "Belgien",
+  "source": "research/store-ready-meals.json: Suchsnippet coop.ch (400 g): «Rindfleisch 8% (Belgien, Frankreich)», «Schweinefleisch 8% (Europa)», Produktionsland Belgien. (https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/lasagne/lasagne-bolognese/p/6726647)"
+ },
+ "cof4a87018": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7610411005315 (2019-05): Herstellungsland auf dem Packungsfoto gelesen"
+ },
+ "cof89a76c6": {
+  "producedIn": "Italien",
+  "source": "Packung: Werk San Giovanni Lupatoto (VR), https://world.openfoodfacts.org/product/3048665727501 (2025-09); coop.ch (Suchsnippet): Produktionsland Italien"
+ },
+ "cof8e96499": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7624841912235 (2021-04): «Fabriqué en Suisse», Betrieb CH-2461"
+ },
+ "cof96970c2": {
+  "producedIn": "Liechtenstein",
+  "source": "research/store-ready-meals.json: Suchsnippets coop.ch: «Wasser, Kartoffeln 17%, Rindfleisch 16% (Brasilien), Peperoni», hergestellt in Liechtenstein (https://www.coop.ch/en/food/pantry/soups/fish-meat-soup/hungarian-goulash-soup/p/3386256)"
+ },
+ "de01273d88": {
+  "producedIn": "Niederlande",
+  "source": "research/store-sandwich.json: hergestellt in den Niederlanden (https://world.openfoodfacts.org/product/7610029212501)"
+ },
+ "de020aed37": {
+  "producedIn": "Italien",
+  "source": "https://world.openfoodfacts.org/product/7610029188660 (2025-04): «Hergestellt in Italien»"
+ },
+ "de0757d112": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7610029196726 (2024-05): «Hergestellt in der Schweiz aus Schweizer Milch», CH 2410"
+ },
+ "de0b045be6": {
+  "producedIn": "Österreich",
+  "source": "research/store-ready-meals.json: Freilandhaltung, hergestellt in Österreich laut Open Food Facts (https://world.openfoodfacts.org/product/7610029192513)"
+ },
+ "de1dcaa6a1": {
+  "producedIn": "Deutschland",
+  "source": "research/store-cream-cheese.json: Nur ein Open-Food-Facts-Eintrag (11/2026, Laden Denner): hergestellt in Deutschland, Milchland nicht genannt. (https://world.openfoodfacts.org/product/4019300150762)"
+ },
+ "de3e641323": {
+  "producedIn": "Schweiz oder Frankreich",
+  "source": "Hirz und LC1 Schweiz, La Laitière Frankreich (FR 44.212.001), https://world.openfoodfacts.org/product/3023290009055"
+ },
+ "de4205ebc6": {
+  "producedIn": "Deutschland",
+  "source": "research/store-soup-sauce.json: «Hergestellt in Deutschland» (https://world.openfoodfacts.org/product/7610029170825)"
+ },
+ "de512405e8": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7610100034145 (2024-03): «Produit en Suisse» (Thomy Mayonnaise)"
+ },
+ "de6e9dbca2": {
+  "producedIn": "Italien",
+  "source": "Giovanni Rana, Werk San Giovanni Lupatoto (VR) laut Packung https://world.openfoodfacts.org/product/3048665727501 (2025-09)"
+ },
+ "de7124b1cb": {
+  "producedIn": "Deutschland",
+  "source": "https://world.openfoodfacts.org/product/7610029210576 (2026-01): «Hergestellt in Deutschland»"
+ },
+ "dea0fca366": {
+  "producedIn": "Frankreich",
+  "source": "research/store-yogurt.json: Nur Open Food Facts: Betriebscode FR 46.029.001 CE, Zutaten ohne Milchherkunft. (https://world.openfoodfacts.org/product/7610029141610)"
+ },
+ "dea77563dc": {
+  "producedIn": "Schweiz",
+  "source": "research/store-salad.json: Rückseitenfoto in Open Food Facts vom 1.4.2025 (EAN 7610029224207, 450 g, «Denner AG, 8045 Zürich», «Hergestellt in der Schweiz», «L09.04.25»): «Kartoffeln 71% [CH], Rapsöl, Zwiebeln ... (https://world.openfoodfacts.org/product/7610029224207)"
+ },
+ "dec66d8b22": {
+  "producedIn": "Belgien oder Spanien",
+  "source": "Betriebszeichen auf Actimel-Packungen: BE M319, ES 15.00181/V (Open Food Facts)"
+ },
+ "decb85a712": {
+  "producedIn": "Schweiz",
+  "source": "Packungsbild denner.ch: «SUTER VIANDES 1844 VILLENEUVE» (Waadt)"
+ },
+ "ded2b81d4a": {
+  "producedIn": "Schweiz",
+  "source": "wie co9ffa8de1: coop.ch nennt für Hirz Hüttenkäse Produktionsland Schweiz"
+ },
+ "deed0933ec": {
+  "producedIn": "Deutschland",
+  "source": "coop.ch (Suchsnippet): Dr. Oetker Ristorante Produktionsland Deutschland"
+ },
+ "def0c94bc5": {
+  "producedIn": "Deutschland",
+  "source": "research/store-yogurt.json: Betrieb DE-BY-77706-EC, Karwendel-Werke Buchloe (https://world.openfoodfacts.org/product/4019300168095)"
+ },
+ "li0669e03b": {
+  "producedIn": "Frankreich",
+  "source": "research/store-snack.json: «Hergestellt in Frankreich» (https://sortiment.lidl.ch/de/catalog/product/view/id/18385/s/cheese-twist-0207369/)"
+ },
+ "li0958ca7d": {
+  "producedIn": "Italien",
+  "source": "research/store-ready-meals.json: hergestellt in Italien, IT 772-L CE (https://sortiment.lidl.ch/de/catalog/product/view/id/16850/s/tortellini-mit-fleisch-6015694/)"
+ },
+ "li0b9f1684": {
+  "producedIn": "Deutschland",
+  "source": "research/store-yogurt.json: Packungsfoto Skyr fruchtunterlegt auf sortiment.lidl.ch: Identitätskennzeichen DE BY 303 EG, Zutatenliste ohne Milchherkunft. (https://sortiment.lidl.ch/de/catalog/product/view/id/13053/)"
+ },
+ "li13d25c19": {
+  "producedIn": "Schweiz",
+  "source": "Open Food Facts: Hirz und Yaos mit CH-2406, CH-2410 und CH-5893; Hersteller Lactalis Nestlé Chilled Dairy Schweiz AG"
+ },
+ "li15f516e2": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/20162986: «Hergestellt in der Schweiz», Opselt Food AG, Sargans, CH 301 (Packung von 2017)"
+ },
+ "li1badf889": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/76111563 (2026-07): Herstellungsland auf dem Packungsfoto gelesen"
+ },
+ "li1cc718ef": {
+  "producedIn": "Deutschland",
+  "source": "research/store-snack.json: «Hergestellt in Deutschland» (https://sortiment.lidl.ch/de/catalog/product/view/id/18793/s/schinken-kaese-croissant-0227544/)"
+ },
+ "li26fd33dc": {
+  "producedIn": "Griechenland",
+  "source": "research/store-snack.json: «Hergestellt in Griechenland» (https://sortiment.lidl.ch/de/catalog/product/view/id/19231/s/boerekstange-spinat-und-kaese-6205048/)"
+ },
+ "li2b9524b6": {
+  "producedIn": "Deutschland",
+  "source": "https://world.openfoodfacts.org/product/20397241 (2019-04): «Produit en Allemagne»"
+ },
+ "li33a4825f": {
+  "producedIn": "Schweiz",
+  "source": "coop.ch p/3022405 und p/3020734 (Suchsnippets: Produktionsland Schweiz); https://world.openfoodfacts.org/product/7611100345538: «Hergestellt in der Schweiz» (Packung von 2017)"
+ },
+ "li35c7593b": {
+  "producedIn": "Deutschland",
+  "source": "Open Food Facts: High Protein Blueberry 4056489258346 (DE BY 77721), Griesspudding 4056489406563 (DE TH 601)"
+ },
+ "li37e14055": {
+  "producedIn": "Deutschland oder Frankreich",
+  "source": "Packungsbilder bei Lidl: Pudding mit Rahm und Grandioso Deutschland, Crème Dessert Frankreich"
+ },
+ "li384c47ef": {
+  "producedIn": "Schweiz",
+  "source": "findus.ch: Werk Rorschach; bei Lidl mit Schweizer Kreuz"
+ },
+ "li3a28f930": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/20334253: «Hergestellt in der Schweiz» (2019)"
+ },
+ "li48d9c96f": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7611100107860 (2023-05): Herstellungsland auf dem Packungsfoto gelesen"
+ },
+ "li4d4963b5": {
+  "producedIn": "Österreich oder Deutschland",
+  "source": "Open Food Facts: Active Drink AT 30960, Yogo Drink DE BY 77723; Ayran und Schweizer Packung nicht geprüft"
+ },
+ "li4e4645cb": {
+  "producedIn": "Belgien",
+  "source": "https://world.openfoodfacts.org/product/20449490 (2023-08): «Élaboré en Belgique», BE B245"
+ },
+ "li516a4859": {
+  "producedIn": "Schweiz",
+  "source": "Packungsbilder bei Lidl (Artikel 17866 und 13065): Lanz «Hergestellt in der Schweiz», CH 2461, beide mit Suisse Garantie"
+ },
+ "li5db2ada9": {
+  "producedIn": "Schweiz",
+  "source": "findus.ch: Werk Rorschach; bei Lidl mit Schweizer Kreuz"
+ },
+ "li664731c3": {
+  "producedIn": "Schweiz",
+  "source": "https://sortiment.lidl.ch/de/catalog/product/view/id/16211/s/schinkengipfeli-5111922/category/67/: Zeichen Qualité Suisse auf der Lidl-Seite"
+ },
+ "li728d5ed4": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7610100034145 (2024-03): «Produit en Suisse» (Thomy Mayonnaise)"
+ },
+ "li875cdf00": {
+  "producedIn": "Deutschland",
+  "source": "research/store-yogurt.json: Müller stellt Milchreis in Deutschland her (Aretsried, Leppersdorf)"
+ },
+ "li9761a4d1": {
+  "producedIn": "Italien",
+  "source": "https://world.openfoodfacts.org/product/20284329 (2026-02): Betriebe IT T1L2R und IT 772/L"
+ },
+ "li9cbfe8b7": {
+  "producedIn": "Deutschland",
+  "source": "https://world.openfoodfacts.org/product/20155650 (2025-03): «Produced in Germany» (britische Packung)"
+ },
+ "liaba485fd": {
+  "producedIn": "Schweiz",
+  "source": "research/store-mayonnaise.json: OFF (OCR der Packung, CH): «4,5% jaune d'œuf* … *d'élevage en plein air … Produit en Suisse». (https://sortiment.lidl.ch/de/catalog/product/view/id/13579/s/mayonnaise-spezialitaeten-0003134/category/2/)"
+ },
+ "libaeb32fe": {
+  "producedIn": "Schweiz",
+  "source": "Packungsbild bei Lidl: Logo «Qualité Suisse» mit Schweizer Kreuz (Artikel 5113361)"
+ },
+ "lic94874c7": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/20334239 (2019-04): «Hergestellt in der Schweiz»"
+ },
+ "licbdd49ae": {
+  "producedIn": "Deutschland",
+  "source": "research/store-snack.json: «Hergestellt in Deutschland» (https://sortiment.lidl.ch/de/catalog/product/view/id/11550/s/kaese-laugenstange-0072938/)"
+ },
+ "lie2baea68": {
+  "producedIn": "Belgien oder Spanien oder Polen oder Deutschland",
+  "source": "Actimel Belgien und Spanien, Fruchtzwerge Polen, Activia Deutschland oder Spanien (Open Food Facts, coop.ch)"
+ },
+ "lie76218eb": {
+  "producedIn": "Italien",
+  "source": "https://www.coop.ch/en/food/pantry/pasta-warm-sauces/pesto-pasta-sauces/pesto-carbonara/barilla-pesto-alla-genovese/p/3023244 (Suchsnippet: Produktionsland Italien)"
+ },
+ "lie7f02b57": {
+  "producedIn": "Frankreich",
+  "source": "https://world.openfoodfacts.org/product/20085018 (2025-09): Packung von Lidl Frankreich mit gleicher EAN: hergestellt in Weyersheim (Elsass), Schweinefleisch und Crème fraîche «origine France»"
+ },
+ "lieac66a6f": {
+  "producedIn": "Deutschland",
+  "source": "https://world.openfoodfacts.org/product/7613035113220 (2021-01): Piccolinis «Hergestellt von Nestlé Wagner, Nonnweiler, Germany»; Gustavo Gusto https://world.openfoodfacts.org/product/4260414151378 «Hergestellt in Deutschland»; Dr. Oetker Ristorante laut coop.ch Deutschland"
+ },
+ "lif8a83747": {
+  "producedIn": "Schweiz",
+  "source": "findus.ch: Plätzli Käse hergestellt in Rorschach; bei Lidl mit Schweizer Kreuz"
+ },
+ "lif8b20a4a": {
+  "producedIn": "Italien",
+  "source": "coop.ch p/3020017 (Suchsnippet für dasselbe Produkt: Produktionsland Italien)"
+ },
+ "lifff9b7cc": {
+  "producedIn": "Schweiz",
+  "source": "research/store-snack.json: «Hergestellt in der Schweiz» (https://sortiment.lidl.ch/de/catalog/product/view/id/21424/s/poulet-wienerli-im-teig-mit-senf-1017843/)"
+ },
+ "mi061d81fa": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130431100000 (Herkunft: Schweiz)"
+ },
+ "mi069a1fd6": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/106605000000 (Herkunft: Schweiz)"
+ },
+ "mi07eb0470": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/migros-daily-pizza-prosciutto-131461500700 (Herkunft: Schweiz); ebenso Calzone al forno"
+ },
+ "mi08a10007": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7613404292051 (Identitätskennzeichen CH-2410)"
+ },
+ "mi08bc2bc8": {
+  "producedIn": "Italien",
+  "source": "https://migipedia.migros.ch/de/migros-tortellini-mit-rohschinken (Herkunft: Italien)"
+ },
+ "mi09a6a16f": {
+  "producedIn": "Italien",
+  "source": "https://migipedia.migros.ch/de/130149400000 (Herkunft: Italien)"
+ },
+ "mi0bca133f": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/131358900000 (Herkunft: Schweiz)"
+ },
+ "mi0c621ada": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130309600000 (Herkunft: Schweiz)"
+ },
+ "mi0c9de47d": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130327200000 (Herkunft: Schweiz)"
+ },
+ "mi10062705": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/131301700000 (Herkunft: Schweiz)"
+ },
+ "mi18a9f57b": {
+  "producedIn": "Belgien",
+  "source": "https://migipedia.migros.ch/de/lacroix-kalbs-fond (Herkunft: Belgien); Lacroix; Wild-Fond ohne Angabe"
+ },
+ "mi19a9acf1": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/131352500000 (Herkunft: Schweiz)"
+ },
+ "mi1a51d1eb": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/bon-chef-bouillon-huhn-granulat-fettfrei (Herkunft: Hergestellt in der Schweiz)"
+ },
+ "mi1eb1b8f1": {
+  "producedIn": "Schweiz",
+  "source": "frühere Recherche (research/store-sandwich.json), Snippet von produits.migros.ch: «Elaboré en Suisse»; heute nicht mehr abrufbar"
+ },
+ "mi1ee5ffec": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/200801600000 (Herkunft: Schweizer Produkt)"
+ },
+ "mi21cc22d5": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/m-classic-chaes-chueechli-160123000000 (Herkunft: Schweiz); ebenso Spinat und Champignons"
+ },
+ "mi21e64fbf": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/migros-chicken-mah-mee (Herkunft: Schweiz)"
+ },
+ "mi240a82d8": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/m-classic-spinat-strudel-mit-mascarpone (Herkunft: Schweiz)"
+ },
+ "mi2a514ad1": {
+  "producedIn": "Niederlande",
+  "source": "https://migipedia.migros.ch/de/m-classic-crispy-und-cheesy-mozzarella-sticks (Herkunft: Hergestellt in den Niederlanden, abgepackt in der Schweiz)"
+ },
+ "mi2d028119": {
+  "producedIn": "Österreich",
+  "source": "https://migipedia.migros.ch/de/bio-tortelloni-kaese (Herkunft: Hergestellt in Österreich)"
+ },
+ "mi2fbc2455": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/200604310000 (Herkunft: Schweiz)"
+ },
+ "mi30eb1c5c": {
+  "producedIn": "Italien",
+  "source": "https://migipedia.migros.ch/de/da-emilio-pizza-quattro-stagioni (Herkunft: Hergestellt in Italien)"
+ },
+ "mi3160b12f": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/200626200000 (Herkunft: Hergestellt in der Schweiz)"
+ },
+ "mi352f7894": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130324300000 (Herkunft: Schweiz)"
+ },
+ "mi3700cf77": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130313800000 (Herkunft: Schweiz)"
+ },
+ "mi38377a60": {
+  "producedIn": "Italien",
+  "source": "https://migipedia.migros.ch/de/annas-best-tortellini-rohschinken (Herkunft: Hergestellt in Italien)"
+ },
+ "mi39e94a5d": {
+  "producedIn": "Italien",
+  "source": "https://migipedia.migros.ch/de/simmenthal-rindfleisch-in-gelee (Herkunft: Italien)"
+ },
+ "mi3fb01696": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130308000000 (Herkunft: Schweiz)"
+ },
+ "mi4496cd29": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7617027071567 (Herstellungsort Suisse, Packungsfoto mit «… en Suisse» am unteren Rand)"
+ },
+ "mi460de5a4": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/m-classic-gruyere-chueechli (Herkunft: Schweiz)"
+ },
+ "mi4b97f93e": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/131312700000 (Herkunft: Schweiz)"
+ },
+ "mi4c5f087c": {
+  "producedIn": "Österreich",
+  "source": "https://migipedia.migros.ch/de/106084500000 (Herkunft: Hergestellt in Österreich)"
+ },
+ "mi4ce5aca9": {
+  "producedIn": "Deutschland",
+  "source": "https://migipedia.migros.ch/de/m-budget-mozzarella-sticks-mit-red-pepper-dip (Herkunft: Hergestellt in Deutschland)"
+ },
+ "mi61cbac1b": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/131359000000 (Herkunft: Schweiz)"
+ },
+ "mi676da8d0": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/bon-chef-easy-soup-fleischkuegeli (Herkunft: Schweiz)"
+ },
+ "mi6807ab46": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/104055300000 (Herkunft: Schweiz); nur Schwäbische Spätzle: Deutschland"
+ },
+ "mi68820c3c": {
+  "producedIn": "Italien",
+  "source": "https://migipedia.migros.ch/de/alnatura-bio-bolognese-rind-und-schweinefleisch (Herkunft: Italien)"
+ },
+ "mi69de93fd": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/bio-sauce-cinque-pi (Herkunft: Schweiz)"
+ },
+ "mi6f4e84fd": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/212603300000 (Herkunft: Schweiz)"
+ },
+ "mi786ea5a0": {
+  "producedIn": "Frankreich",
+  "source": "https://migipedia.migros.ch/de/m-budget-lasagne-bolognese-166063100000 (Herkunft: Frankreich)"
+ },
+ "mi7a8c1874": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/bio-huettensuppe (Herkunft: Schweiz)"
+ },
+ "mi7aed4edd": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/knorr-quick-soup-gemuesecreme-suppe (Herkunft: Schweiz)"
+ },
+ "mi7f8850be": {
+  "producedIn": "Frankreich",
+  "source": "https://migipedia.migros.ch/de/m-classic-flammkuchen-elsaesser-art-mit-creme-fraiche-und-zwiebeln (Herkunft: Hergestellt in Frankreich)"
+ },
+ "mi82b41edd": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/annas-best-piccata-milanese-mit-poulet (Herkunft: Hergestellt in der Schweiz)"
+ },
+ "mi860afe4f": {
+  "producedIn": "Frankreich",
+  "source": "https://migipedia.migros.ch/de/selection-mini-brioches-mit-frischkaese-comte-und-sommertrueffel (Herkunft: Hergestellt in Frankreich)"
+ },
+ "mi865b584b": {
+  "producedIn": "Vietnam",
+  "source": "https://migipedia.migros.ch/de/asia-snacks (Herkunft: Vietnam)"
+ },
+ "mi86dd2811": {
+  "producedIn": "Frankreich",
+  "source": "https://migipedia.migros.ch/de/marie-quiche-lorraine (Herkunft: Frankreich)"
+ },
+ "mi89155aed": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/annas-best-tortelloni-rindfleisch-130164300000 (Herkunft: Hergestellt in der Schweiz)"
+ },
+ "mi8ab924d1": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130325900000 (Herkunft: Schweiz)"
+ },
+ "mi8b33185d": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/m-classic-ravioli-alla-napoletana-mit-fleischfuellung-157132700000 (Herkunft: Schweiz)"
+ },
+ "mi8b71c292": {
+  "producedIn": "Deutschland",
+  "source": "https://migipedia.migros.ch/de/m-budget-pizza-prosciutto (Herkunft: Hergestellt in Deutschland)"
+ },
+ "mi8c4d3c05": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130492400000 (Herkunft: Schweiz)"
+ },
+ "mi91446b93": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/m-budget-don-giovanni-pizza-mit-truten-130271200000 (Herkunft: Schweiz)"
+ },
+ "mi94cf5eb7": {
+  "producedIn": "Deutschland",
+  "source": "https://migipedia.migros.ch/de/thomy-hollandaise-sauce-butter-geschmolzen (Herkunft: Deutschland); warme Saucen"
+ },
+ "mi958a9b32": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/bon-chef-carbonarasauce (Herkunft: Hergestellt in der Schweiz)"
+ },
+ "mi96f6d299": {
+  "producedIn": "Österreich",
+  "source": "https://migipedia.migros.ch/de/m-budget-tortelloni-kaese (Herkunft: Hergestellt in Österreich)"
+ },
+ "mi96fc8666": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/leberpains-154322000000 (Herkunft: Schweiz)"
+ },
+ "mi976183d5": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/m-budget-spaetzli (Herkunft: Schweiz)"
+ },
+ "mi9c168c17": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/migros-gerstensuppe (Herkunft: Schweiz); ebenso Fideli mit Fleischkügeli"
+ },
+ "mi9c6e1748": {
+  "producedIn": "Italien",
+  "source": "https://migipedia.migros.ch/de/barilla-pesto-genovese (Herkunft: Italien)"
+ },
+ "mi9dd9f7d4": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/annas-best-pizza-margherita-130208300000 (Herkunft: Schweiz)"
+ },
+ "mia20b7624": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/205044700000 (Herkunft: Schweizer Produkt)"
+ },
+ "mia2f3a022": {
+  "producedIn": "Belgien",
+  "source": "https://migipedia.migros.ch/de/130500800000 (900 g, Herkunft: Hergestellt in Belgien); die Seite der 400-g-Packung gibt es nicht mehr"
+ },
+ "mia310082d": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/migros-pastetli-113128700000 (Herkunft: Schweiz)"
+ },
+ "mia40fcdcb": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130326400000 (Herkunft: Schweiz)"
+ },
+ "mia4a52aca": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130324800000 (Herkunft: Schweiz)"
+ },
+ "mia5df3c1a": {
+  "producedIn": "Österreich",
+  "source": "https://migipedia.migros.ch/de/la-trattoria-pizza-prosciutto (Herkunft: Hergestellt in Österreich)"
+ },
+ "mia6e75866": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130324600000 (Herkunft: Schweiz)"
+ },
+ "mia90abd3b": {
+  "producedIn": "Österreich",
+  "source": "https://migipedia.migros.ch/de/130340500000 (Herkunft: Österreich)"
+ },
+ "mia9b28334": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/annas-best-momos-rind (Herkunft: Hergestellt in der Schweiz)"
+ },
+ "miac150f71": {
+  "producedIn": "Kroatien",
+  "source": "https://migipedia.migros.ch/de/podravka-rindergulasch (Herkunft: Kroatien)"
+ },
+ "miafaec5d1": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/131352400000 (Herkunft: Schweiz)"
+ },
+ "mib0a52f24": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/annas-best-sauce-carbonara (Herkunft: Schweiz)"
+ },
+ "mib0f16158": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/boule-dor-pao-de-queijo-appenzeller (Herkunft: Schweiz)"
+ },
+ "mib680120a": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/migros-fruehlingsrollen-mit-poulet (Herkunft: Schweiz)"
+ },
+ "mib702c294": {
+  "producedIn": "Frankreich",
+  "source": "https://migipedia.migros.ch/de/la-trattoria-lasagne-bolognese-166062400000 (Herkunft: Frankreich)"
+ },
+ "mib73f6460": {
+  "producedIn": "Griechenland",
+  "source": "https://migipedia.migros.ch/de/boerek-spinat-und-feta-weizenmehl-113126905500 (Herkunft: Griechenland)"
+ },
+ "mib9e71dd9": {
+  "producedIn": "Liechtenstein",
+  "source": "https://migipedia.migros.ch/de/malbuner-fleischkaese-truten-154018000000 (Herkunft: Liechtenstein)"
+ },
+ "mibbf06bd4": {
+  "producedIn": "Frankreich oder Schweiz",
+  "source": "Ziegenkäse: https://migipedia.migros.ch/de/212801800000 (Herkunft: Hergestellt in Frankreich); Schafkäse: https://world.openfoodfacts.org/product/7640109536999 (CH-3322)"
+ },
+ "mibdcb2a38": {
+  "producedIn": "Italien",
+  "source": "https://migipedia.migros.ch/de/m-budget-pesto-genovese (Herkunft: Hergestellt in Italien)"
+ },
+ "mibe49067c": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/annas-best-tortelloni-ricotta-und-spinat (Herkunft: Hergestellt in der Schweiz)"
+ },
+ "mibe5c0565": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/131352300000 (Herkunft: Schweiz)"
+ },
+ "mibe91b781": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/chaeschueechli-113110105500 (Herkunft: Schweiz)"
+ },
+ "mibf9ac754": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/bon-chef-champignoncremesuppe (Herkunft: Hergestellt in der Schweiz)"
+ },
+ "mic04416f6": {
+  "producedIn": "Frankreich",
+  "source": "https://migipedia.migros.ch/de/106611000000 (Tube 265 g, Herkunft: Hergestellt in Frankreich); ebenso Mayo mit Senf (106612500000)"
+ },
+ "mic12d52ca": {
+  "producedIn": "Italien",
+  "source": "https://migipedia.migros.ch/de/alnatura-bio-pesto-alla-genovese (Herkunft: Italien)"
+ },
+ "mic19cfa73": {
+  "producedIn": "Österreich",
+  "source": "https://migipedia.migros.ch/de/m-budget-tortellini-fleisch (Herkunft: Österreich)"
+ },
+ "mic4e3c3c8": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/131358800000 (Herkunft: Schweiz)"
+ },
+ "mic5c0088d": {
+  "producedIn": "Vietnam",
+  "source": "https://migipedia.migros.ch/de/annas-best-gyoza-shrimp (Herkunft: Vietnam)"
+ },
+ "mic74e09d1": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/bon-chef-bratensauce-fettfrei (Herkunft: Hergestellt in der Schweiz)"
+ },
+ "mica6085af": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/m-budget-pastetenfuellung-mit-champignons-und-fleisch (Herkunft: Schweiz)"
+ },
+ "mice2c15b8": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/205083300000 (Herkunft: Schweiz)"
+ },
+ "micf2cc806": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/annas-best-sauce-pesto-basilikum (Herkunft: Schweiz)"
+ },
+ "mid1711eab": {
+  "producedIn": "Frankreich",
+  "source": "https://migipedia.migros.ch/de/fleury-michon-moussaka (Herkunft: Frankreich)"
+ },
+ "mid1b14518": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/m-budget-ravioli-alla-napoletana-mit-fleischfuellung (Herkunft: Schweiz)"
+ },
+ "mid2349fbd": {
+  "producedIn": "Belgien",
+  "source": "https://migipedia.migros.ch/de/m-budget-lasagne-bolognese-130507900000 (Herkunft: Hergestellt in Belgien)"
+ },
+ "mid83fe940": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/bon-chef-bouillon-rind-granulat-fettfrei (Herkunft: Hergestellt in der Schweiz)"
+ },
+ "mid9c7e5db": {
+  "producedIn": "Schweiz",
+  "source": "https://world.openfoodfacts.org/product/7610100505737 (Identitätskennzeichen CH-2408)"
+ },
+ "mida6bff59": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130121300000 (Herkunft: Schweiz)"
+ },
+ "mie2ffc524": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/bon-chef-rahmsauce-106507500000 (Herkunft: Hergestellt in der Schweiz)"
+ },
+ "mie492e997": {
+  "producedIn": "Deutschland oder Italien",
+  "source": "https://migipedia.migros.ch/de/buitoni-forno-di-pietra-pizza-hawaii (Herkunft: Deutschland); Prosciutto e Pesto aus Italien (https://migipedia.migros.ch/de/buitoni-forno-di-pietra-pizza-prosciutto-e-pesto)"
+ },
+ "mie6e68007": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130448400000 (Herkunft: Schweiz)"
+ },
+ "mie748bdc5": {
+  "producedIn": "Liechtenstein",
+  "source": "https://migipedia.migros.ch/de/malbuner-fleischkaese-pikant (Herkunft: Liechtenstein)"
+ },
+ "miea2eca39": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/m-budget-chaes-chueechli (Herkunft: Schweiz)"
+ },
+ "mied579569": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/130448600000 (Herkunft: Schweiz)"
+ },
+ "mif3c61926": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/knorr-huehnerbouillon-wuerfel-106125800000 (Herkunft: Schweiz)"
+ },
+ "mif4bc5413": {
+  "producedIn": "Schweiz",
+  "source": "https://migipedia.migros.ch/de/migros-daily-butter-chicken (Herkunft: Schweiz)"
+ },
+ "mif6e7b136": {
+  "producedIn": "Vietnam",
+  "source": "https://migipedia.migros.ch/de/annas-best-dim-sum-sea-treasure-mit-shrimps-130531000000 (Herkunft: Vietnam)"
+ },
+ "mifbe011b3": {
+  "producedIn": "Italien",
+  "source": "https://migipedia.migros.ch/de/155129900000 (Herkunft: Italien)"
+ }
+}

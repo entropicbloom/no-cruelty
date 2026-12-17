@@ -2812,10 +2812,10 @@
     ],
     "ingredients": [
       {
-        "ingredient": "Schinken (Zutatenliste nicht gesehen)",
+        "ingredient": "Schinken (Schweinefleisch)",
         "species": "pork",
-        "standard": "unbekannt",
-        "origin": "unbekannt (Zutatenliste nicht gesehen)"
+        "standard": "CH ohne Label",
+        "origin": "Schweiz (Lidl-Linie Qualité Suisse)"
       }
     ],
     "retailerRule": null,
@@ -2823,7 +2823,7 @@
       "https://sortiment.lidl.ch/de/catalog/product/view/id/16211/s/schinkengipfeli-5111922/"
     ],
     "confidence": "low",
-    "note": "sortiment.lidl.ch (abgerufen 16.12.2026): Artikel 5111922 «Schinkengipfeli», CHF 5.89, 12 × 42 g, ohne Beschreibung und ohne Zutaten; das Bild zeigt nur die Gipfeli, keine Packung. Zutatenliste nicht gesehen: Schinken nur aus dem Namen; Marke, Teig (Butter, Ei) und Füllung nicht belegt.",
+    "note": "sortiment.lidl.ch (gelesen 2026-12-17): Artikel 5111922 «Schinkengipfeli» mit dem Zeichen Qualité Suisse. Lidl verspricht dafür mindestens 80 Prozent Rohstoffe aus der Schweiz. Zutatenliste nicht gesehen.",
     "products": [
       {
         "name": "Lidl Schinkengipfeli tiefgekühlt 12 × 42 g (Lidl 5111922)",

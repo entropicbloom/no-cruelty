@@ -1,0 +1,6276 @@
+[
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania mit Lachs aus Norwegen (Nigiri Lachs, Rice Sandwich Salmon)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Mania Sushi Nigiri Lachs",
+   "Sushi Mania Sandwich Salmon Rice 240 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs (Salmo salar), Zucht («in Aquakultur gewonnen»), Norwegen"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-sushi-nigiri-lachs",
+   "https://migipedia.migros.ch/de/sushi-mania-sandwich-salmon-rice"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Sushi Nigiri Lachs",
+    "ean": "7613404756317",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-sushi-nigiri-lachs",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Sandwich Salmon Rice 240 g",
+    "ean": "7613404756812",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-sandwich-salmon-rice",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenlisten auf Migipedia: Atlantischer Lachs 23 % (Nigiri) und 24 % (Rice Sandwich), Zucht in Norwegen. Ein Label ist nicht angegeben. Das Rice Sandwich enthält auch Eigelb aus Freilandhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania mit Lachs (Best of Salmon Mix, Salmon & Cream Cheese, Wrap Smoked Salmon)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Mania Sushi Best of Salmon Mix 195 g",
+   "Sushi Mania Sushi Salmon & Cream Cheese 205 g",
+   "Sushi Mania Wrap Smoked Salmon 240 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs (Salmo salar), Land, Haltung und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-sushi-best-of-salmon-mix",
+   "https://migipedia.migros.ch/de/sushi-mania-salmon-und-cream-cheese",
+   "https://migipedia.migros.ch/de/sushi-mania-wrap-smoked-salmon"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Sushi Best of Salmon Mix 195 g",
+    "ean": "7613404765333",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-sushi-best-of-salmon-mix",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Sushi Salmon & Cream Cheese 205 g",
+    "ean": "7613404764978",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-salmon-und-cream-cheese",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Wrap Smoked Salmon 240 g",
+    "ean": "7613404756850",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-wrap-smoked-salmon",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenlisten auf Migipedia: Atlantischer Lachs, roh, gekocht oder geräuchert, zusammen rund 17 %. Land und Label fehlen. Enthält je nach Sorte Frischkäse ohne Herkunftsangabe und Mayonnaise mit Eigelb aus Freilandhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania mit Thon (Tuna Mediterranean, Tuna Mix, Rice Sandwich Tuna)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Mania Tuna Mediterranean 190 g",
+   "Sushi Mania Sushi Tuna Mix 195 g",
+   "Sushi Mania Sandwich Tuna Rice 240 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Echter Bonito (Katsuwonus pelamis) oder Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-tuna-mediterranean",
+   "https://sushimania.ch/de/supermarkt/sushi",
+   "https://sushimania.ch/de/ueber-sushi-mania",
+   "https://migipedia.migros.ch/de/sushi-mania-sandwich-tuna-rice"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Tuna Mediterranean 190 g",
+    "ean": "7613404765135",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-tuna-mediterranean",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Sushi Tuna Mix 195 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Sandwich Tuna Rice 240 g",
+    "ean": "7613404756799",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-sandwich-tuna-rice",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Thonzubereitung gekocht je 15 % bei Tuna Mediterranean (Bonito) und Rice Sandwich (Bonito oder Gelbflossenthun, je nach Aufdruck). Für den Tuna Mix wurde keine Zutatenliste gefunden. Fanggebiet und Label fehlen überall. Mayonnaise mit Eigelb aus Freilandhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Maki Mix und Sushi Snack (Lachs, Thon, Crevetten)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Mania Maki Mix Family 370 g",
+   "Sushi Mania Maki Mix 190 g",
+   "Sushi Mania Sushi Snack 185 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben"
+   },
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs (Salmo salar), Land, Haltung und Label nicht angegeben"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Black-Tiger-Crevetten (Penaeus monodon), Land, Haltung und Label nicht angegeben"
+   },
+   {
+    "ingredient": "Thon gekocht",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Echter Bonito (Katsuwonus pelamis), Fanggebiet und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-maki-mix-family",
+   "https://sushimania.ch/de/supermarkt/sushi",
+   "https://sushimania.ch/de/ueber-sushi-mania"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Maki Mix Family 370 g",
+    "ean": "7613404765159",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-maki-mix-family",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Maki Mix 190 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Sushi Snack 185 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Maki Mix Family laut Zutatenliste: Gelbflossenthun 5 %, Lachs 4 %, Crevetten 4 %, Bonito-Zubereitung 3 %, dazu Frischkäse und Eigelb aus Freilandhaltung. Die kleine Packung hat laut Hersteller dieselben fünf Sorten. Für den Sushi Snack nennt der Hersteller Nigiri mit Lachs, Thon und Crevette, eine Zutatenliste wurde nicht gefunden."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Maki Mix Mini und Sushi Okinawa (Lachs, Thon)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Mania Maki Mix Mini",
+   "Sushi Mania Sushi Okinawa"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben"
+   },
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs (Salmo salar), Land, Haltung und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-maki-mix-mini",
+   "https://migipedia.migros.ch/de/sushi-mania-sushi-okinawa"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Maki Mix Mini",
+    "ean": "7623187042095",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-maki-mix-mini",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Sushi Okinawa",
+    "ean": "7623186781995",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-sushi-okinawa",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Maki Mix Mini: Gelbflossenthun 8 % und Lachs 8 %, dazu Frischkäse. Okinawa: Gelbflossenthun 16 % und Lachs 7 %. Land, Fanggebiet und Label fehlen. Die «Veggie Maki Mix Mini» ist ein anderes Produkt."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Best of Sushi Box und Sushi Nagoya (Lachs, Thon, Surimi)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Mania Best of Sushi Box 290 g",
+   "Sushi Mania Sushi Nagoya"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs (Salmo salar), Land, Haltung und Label nicht angegeben"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben"
+   },
+   {
+    "ingredient": "Thon gekocht",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Echter Bonito (Katsuwonus pelamis), Fanggebiet und Label nicht angegeben"
+   },
+   {
+    "ingredient": "Surimi",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Surimi aus Alaska-Seelachs (Theragra chalcogramma) und Pazifischem Seehecht (Merluccius productus), Fanggebiet nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-best-of-sushi-box",
+   "https://migipedia.migros.ch/de/sushi-mania-sushi-nagoya"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Best of Sushi Box 290 g",
+    "ean": "7623186243707",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-best-of-sushi-box",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Sushi Nagoya",
+    "ean": "7623186781698",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-sushi-nagoya",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Best of Sushi Box: Lachs 9 %, Gelbflossenthun 3 %, Bonito-Zubereitung 2 %, Surimi 1,5 %, dazu Frischkäse und Eigelb aus Freilandhaltung. Nagoya: Gelbflossenthun 7 %, Lachs 3 %, Surimi 3 %, dazu Omelette 4,5 % mit Eiern aus Bodenhaltung, Land nicht angegeben."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Box Tomi",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Box Tomi"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs (Salmo salar), Zucht, Land nicht angegeben, ASC"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Echter Bonito (Katsuwonus pelamis), Wildfang, Fanggebiet nicht angegeben, MSC"
+   },
+   {
+    "ingredient": "Surimi",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Surimi aus Pazifischem Seehecht (Merluccius productus) und Alaska-Seelachs (Theragra chalcogramma), Wildfang, MSC"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Crevetten (Penaeus vannamei), Zucht, Land nicht angegeben, ASC"
+   }
+  ],
+  "producedIn": "Polen",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-box-tomi"
+  ],
+  "products": [
+   {
+    "name": "Sushi Box Tomi",
+    "ean": "5905386409612",
+    "url": "https://migipedia.migros.ch/de/sushi-box-tomi",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Migipedia nennt ASC für Lachs und Crevetten, MSC für Thon und Surimi. Eigelb und Eiweiss aus Freilandhaltung. Produktionsland Polen laut Migipedia."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Sushi Corner Lachs-Sushi (Akita, Seto, Inzai, Kasai, Sano)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Akita 170 g",
+   "Sushi Seto",
+   "Sushi Seto Aburi 200 g",
+   "Sushi Inzai 250 g",
+   "Sushi Kasai 277 g",
+   "Sushi Sano 260 g",
+   "Sushi Sakura 220 g",
+   "Sushi Aomori 180 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404758137",
+   "https://world.openfoodfacts.org/product/7613404757475",
+   "https://world.openfoodfacts.org/product/7623186210518",
+   "https://world.openfoodfacts.org/product/7623186209000",
+   "https://sushimania.ch/de/sushi-corner/sushi",
+   "https://sushimania.ch/de/sushi-corner"
+  ],
+  "products": [
+   {
+    "name": "Sushi Akita 170 g",
+    "ean": "7613404758137",
+    "url": "https://world.openfoodfacts.org/product/7613404758137",
+    "seen": "Open Food Facts, Foto 2022-04",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Seto",
+    "ean": "7613404757475",
+    "url": "https://world.openfoodfacts.org/product/7613404757475",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Inzai 250 g",
+    "ean": "7623186210518",
+    "url": "https://world.openfoodfacts.org/product/7623186210518",
+    "seen": "Open Food Facts, Eintrag 2026-07 ohne Foto",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Seto Aburi 200 g",
+    "ean": "7623186209000",
+    "url": "https://world.openfoodfacts.org/product/7623186209000",
+    "seen": "Open Food Facts, Eintrag ohne Foto",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Kasai 277 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Sano 260 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Sakura 220 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Aomori 180 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Laut Hersteller im Sushi Corner: Lachs ASC, Thon MSC, Crevetten ASC. Art und Land stehen nicht auf der Seite. Nur in rund 40 Migros-Filialen mit Sushi Corner. Einziger Fisch dieser Sorten ist Lachs. Aomori enthält auch Frischkäse, Sakura Mayonnaise, beides ohne Herkunftsangabe."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Sushi Corner Mix mit Lachs und Thon (Kyoto, Tama, Komaki)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Kyoto 173 g",
+   "Sushi Tama 360 g",
+   "Sushi Komaki 277 g",
+   "Sushi Takayama 1336 g",
+   "Sushi Wakkanai 1080 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404757994",
+   "https://world.openfoodfacts.org/product/7613404757796",
+   "https://sushimania.ch/de/sushi-corner/sushi",
+   "https://sushimania.ch/de/sushi-corner"
+  ],
+  "products": [
+   {
+    "name": "Sushi Kyoto 173 g",
+    "ean": "7613404757994",
+    "url": "https://world.openfoodfacts.org/product/7613404757994",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Tama 360 g",
+    "ean": "7613404757796",
+    "url": "https://world.openfoodfacts.org/product/7613404757796",
+    "seen": "Open Food Facts, Eintrag ohne Foto",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Komaki 277 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Takayama 1336 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Wakkanai 1080 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Laut Hersteller im Sushi Corner: Lachs ASC, Thon MSC, Crevetten ASC. Art und Land stehen nicht auf der Seite. Nur in rund 40 Migros-Filialen mit Sushi Corner."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Sushi Corner Mix mit Lachs, Thon und Crevetten (Kobe, Yatomi)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Kobe 185 g",
+   "Sushi Yatomi 250 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/sushi-corner/sushi",
+   "https://sushimania.ch/de/sushi-corner"
+  ],
+  "products": [
+   {
+    "name": "Sushi Kobe 185 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Yatomi 250 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Laut Hersteller im Sushi Corner: Lachs ASC, Thon MSC, Crevetten ASC. Art und Land stehen nicht auf der Seite. Nur in rund 40 Migros-Filialen mit Sushi Corner."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Sushi Corner Sushi Katori (Thon)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Katori 135 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/sushi-corner/sushi",
+   "https://sushimania.ch/de/sushi-corner"
+  ],
+  "products": [
+   {
+    "name": "Sushi Katori 135 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Laut Hersteller im Sushi Corner: Lachs ASC, Thon MSC, Crevetten ASC. Art und Land stehen nicht auf der Seite. Nur in rund 40 Migros-Filialen mit Sushi Corner. Die Füllung ist Thon «Mittelmeer»."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Sushi Corner Bowls mit Lachs (Chirashi Salmon, Poké Spicy Salmon, Poké Salmon Teriyaki)",
+  "sorts": [
+   "poke",
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Mania Chirashi Salmon 282 g",
+   "Poké Bowl Spicy Salmon 306 g",
+   "Poké Bowl Salmon Teriyaki 320 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404756614",
+   "https://sushimania.ch/de/sushi-corner/asia-bowls",
+   "https://sushimania.ch/de/sushi-corner"
+  ],
+  "products": [
+   {
+    "name": "Chirashi Salmon 282 g",
+    "ean": "7613404756614",
+    "url": "https://world.openfoodfacts.org/product/7613404756614",
+    "seen": "Open Food Facts, Eintrag 2026-12 ohne Foto",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Chirashi Salmon",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Poké Bowl Spicy Salmon 306 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Poké Bowl Salmon Teriyaki 320 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Reis mit rohem Lachs (Chirashi, Spicy Salmon) oder gekochtem Lachs (Teriyaki), einziger Fisch dieser Bowls. Laut Hersteller im Sushi Corner: Lachs ASC, Thon MSC, Crevetten ASC. Art und Land stehen nicht auf der Seite. Nur in rund 40 Migros-Filialen mit Sushi Corner."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Gimbap Beef Bulgogi",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Gimbap Beef Bulgogi 135 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier (Omelette)",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/sushi-corner/sushi"
+  ],
+  "products": [
+   {
+    "name": "Gimbap Beef Bulgogi 135 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Koreanische Reisrollen mit Rindsfilet und Omelette aus dem Sushi Corner. Die Herkunft von Fleisch und Ei steht nicht auf der Seite des Herstellers."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Gimbap Surimi",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Gimbap Surimi 135 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Surimi",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Surimi, Wildfang, MSC, Fischarten nicht angegeben"
+   },
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/sushi-corner/sushi",
+   "https://sushimania.ch/de/sushi-corner"
+  ],
+  "products": [
+   {
+    "name": "Gimbap Surimi 135 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Koreanische Reisrollen mit MSC-Surimi, Lachspaste und Omelette. Laut Hersteller im Sushi Corner: Lachs ASC, Thon MSC, Crevetten ASC. Art und Land stehen nicht auf der Seite. Nur in rund 40 Migros-Filialen mit Sushi Corner. Die Herkunft der Eier ist nicht angegeben."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Gimbap Ham & Cheese",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Gimbap Ham & Cheese 135 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schinken",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/sushi-corner/sushi"
+  ],
+  "products": [
+   {
+    "name": "Gimbap Ham & Cheese 135 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Koreanische Reisrollen mit Schinken und Käse aus dem Sushi Corner. Tierart des Schinkens nicht genannt, hier als Schwein eingetragen. Die Herkunft fehlt."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Onigiri Tuna",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Sushi Mania Onigiri Tuna 110 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Gelbflossenthun (Thunnus albacares), Wildfang, westlicher, östlicher oder südwestlicher Pazifik, Haken und Langleinen"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-onigiri-tuna",
+   "https://world.openfoodfacts.org/product/7613404756737"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Onigiri Tuna 110 g",
+    "ean": "7613404756737",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-onigiri-tuna",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Thon 23 %. Das Fanggebiet steht als Buchstabe auf der Packung. Ein Label ist nicht angegeben. Das Fischbouillon-Pulver enthält Bonito (Katsuwonus pelamis)."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Onigiri Chicken Teriyaki",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Sushi Mania Onigiri Chicken Teriyaki 110 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Pouletfleisch 96 % [CH]»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-onigiri-chicken-teriyaki"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Onigiri Chicken Teriyaki 110 g",
+    "ean": "7613404756775",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-onigiri-chicken-teriyaki",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Pouletfleischerzeugnis 14 % mit Schweizer Poulet. Mayonnaise mit Eigelb aus Freilandhaltung, Land nicht angegeben."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Onigiri Lachs (Salmon Teriyaki, Cooked Salmon Horseradish)",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Sushi Mania Salmon Teriyaki Onigiri 110 g",
+   "Sushi Mania Cooked Salmon Horseradish Onigiri"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs (Salmo salar) gekocht, Land, Haltung und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-onigiri-salmon-teriyaki-131578600000",
+   "https://world.openfoodfacts.org/product/7623186646164",
+   "https://world.openfoodfacts.org/product/7623186646225",
+   "https://sushimania.ch/de/supermarkt/wraps-sandwiches"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Salmon Teriyaki Onigiri 110 g",
+    "ean": "7623186646164",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-onigiri-salmon-teriyaki-131578600000",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Cooked Salmon Horseradish Onigiri",
+    "ean": "7623186646225",
+    "url": "https://world.openfoodfacts.org/product/7623186646225",
+    "seen": "Open Food Facts, Foto 2025-03",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Salmon Teriyaki Onigiri",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/wraps-sandwiches",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Salmon Teriyaki laut Zutatenliste auf Migipedia: Atlantischer Lachs gekocht 15 %, Mayonnaise mit Eigelb aus Freilandhaltung, Land und Label fehlen. Von Cooked Salmon Horseradish ist nur die Vorderseite der Packung von 2025 bekannt."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Umami Onigiri (Thon Cuit, Saumon Cuit)",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Umami Onigiri Thon Cuit",
+   "Umami Onigiri Saumon Cuit"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon gekocht, Art, Fanggebiet und Label nicht lesbar"
+   },
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs gekocht, Art, Land und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7640163254242",
+   "https://world.openfoodfacts.org/product/7640163254259"
+  ],
+  "products": [
+   {
+    "name": "Umami Onigiri Thon Cuit",
+    "ean": "7640163254242",
+    "url": "https://world.openfoodfacts.org/product/7640163254242",
+    "seen": "Open Food Facts, Foto 2025-05",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Umami Onigiri Saumon Cuit",
+    "ean": "7640163254259",
+    "url": "https://world.openfoodfacts.org/product/7640163254259",
+    "seen": "Open Food Facts, Eintrag 2026-05 ohne Foto, Marke «Umami Migros»",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Verkauf bei Migros nur aus dem Markenfeld bei Open Food Facts («Umami Migros»). Das Foto zeigt nur die Vorderseite; die Fussnote zu «thon*» ist nicht sichtbar."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Umami Poke Thon",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Umami Poke Thon"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon roh, Art, Fanggebiet und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7640163254181",
+   "https://world.openfoodfacts.org/product/7640163254259"
+  ],
+  "products": [
+   {
+    "name": "Umami Poke Thon",
+    "ean": "7640163254181",
+    "url": "https://world.openfoodfacts.org/product/7640163254181",
+    "seen": "Open Food Facts, Foto 2025-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Reisschale mit rohem Thon. Verkauf bei Migros nur über andere Umami-Einträge mit «Umami Migros» belegt. Zutatenliste nicht sichtbar."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Umami Yakisoba au Bœuf",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Umami Yakisoba au Bœuf 345 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7640163254549"
+  ],
+  "products": [
+   {
+    "name": "Umami Yakisoba au Bœuf 345 g",
+    "ean": "7640163254549",
+    "url": "https://world.openfoodfacts.org/product/7640163254549",
+    "seen": "Open Food Facts, Foto 2025-08, Marke «Umami - Migros»",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Gebratene Nudeln mit Rindfleisch. Das Foto zeigt nur die Vorderseite, ohne Herkunft des Fleisches."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Rice Sandwich Spicy Shrimp",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Mania Sandwich Spicy Shrimp 240 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Black-Tiger-Crevetten (Penaeus monodon), Land, Haltung und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-sandwich-spicy-shrimp"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Sandwich Spicy Shrimp 240 g",
+    "ean": "7613404756836",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-sandwich-spicy-shrimp",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Crevetten 14 %. Enthält auch Frischkäse ohne Herkunftsangabe."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Tuna Yamakake Bowl",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Sushi Mania Tuna Yamakake Bowl 330 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon roh, Art, Fanggebiet und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/supermarkt/asia-bowls"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Tuna Yamakake Bowl 330 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Poké Bowl aus dem Kühlregal mit rohem Thon, Avocado und Mango. Eine Zutatenliste war nicht zu finden."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Sushi Corner Poké Bowl Yamakake",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Sushi Mania Poke Bowl Yamakake 305 g",
+   "Poke Bowl Yamakake"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Gelbflossenthun («thon albacore»), Wildfang, MSC (laut Hersteller für die Sushi Corners), Fanggebiet nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613269908937",
+   "https://world.openfoodfacts.org/product/7623186208829",
+   "https://sushimania.ch/de/sushi-corner/asia-bowls",
+   "https://sushimania.ch/de/sushi-corner"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Poke Bowl Yamakake 305 g",
+    "ean": "7613269908937",
+    "url": "https://world.openfoodfacts.org/product/7613269908937",
+    "seen": "Open Food Facts, Foto 2025-05",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Poke Bowl Yamakake",
+    "ean": "7623186208829",
+    "url": "https://world.openfoodfacts.org/product/7623186208829",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatentext 2025: Thon «albacore» 27 %. MSC nennt der Hersteller allgemein für die Sushi Corners, nicht auf dieser Packung."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Lachs-Bowls aus dem Kühlregal (Salmon Zukedon, Smoked Salmon Mustard & Dill)",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Sushi Mania Salmon Zukedon Bowl 325 g",
+   "Sushi Mania Smoked Salmon Bowl Mustard Dill Sauce 360 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs roh oder geräuchert, Land, Haltung und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/supermarkt/asia-bowls",
+   "https://world.openfoodfacts.org/product/7613404602669"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Salmon Zukedon Bowl 325 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Smoked Salmon Bowl Mustard Dill Sauce 360 g",
+    "ean": "7613404602669",
+    "url": "https://world.openfoodfacts.org/product/7613404602669",
+    "seen": "Open Food Facts, Foto 2024-04",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Smoked Salmon Mustard & Dill",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zukedon mit rohem Lachs, eine Zutatenliste wurde nicht gefunden. Smoked Salmon: Atlantischer Lachs geräuchert 11 % (Packung 2024), die Senf-Dill-Sauce enthält Volleipulver aus Bodenhaltung. Land und Label fehlen."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Sushi Corner Poké Bowl Zukedon",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Sushi Mania Poke Bowl Zukedon 307 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben"
+   },
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186209215",
+   "https://sushimania.ch/de/sushi-corner/asia-bowls",
+   "https://sushimania.ch/de/sushi-corner"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Poke Bowl Zukedon 307 g",
+    "ean": "7623186209215",
+    "url": "https://world.openfoodfacts.org/product/7623186209215",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Poké Bowl Zukedon",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Gekochte Crevetten, roher Thon und roher Lachs. Laut Hersteller im Sushi Corner: Lachs ASC, Thon MSC, Crevetten ASC. Art und Land stehen nicht auf der Seite. Nur in rund 40 Migros-Filialen mit Sushi Corner."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Sushi Corner Poké Bowl Shrimp",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Poké Bowl Shrimp 307 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/sushi-corner/asia-bowls",
+   "https://sushimania.ch/de/sushi-corner"
+  ],
+  "products": [
+   {
+    "name": "Poké Bowl Shrimp 307 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Gekochte Crevetten mit Cocktailsauce. Laut Hersteller im Sushi Corner: Lachs ASC, Thon MSC, Crevetten ASC. Art und Land stehen nicht auf der Seite. Nur in rund 40 Migros-Filialen mit Sushi Corner."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Shrimp Spicy Yuzu Bowl",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Sushi Mania Shrimp Spicy Yuzu Bowl 320 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten, Art, Land und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/supermarkt/asia-bowls"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Shrimp Spicy Yuzu Bowl 320 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Poké Bowl aus dem Kühlregal. Eine Zutatenliste war nicht zu finden."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Poké Bowls mit Poulet (Pulled Chicken BBQ, Korean Chicken)",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Sushi Mania Pulled Chicken BBQ Bowl 360 g",
+   "Sushi Mania Poke Bowl Korean Chicken 320 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/supermarkt/asia-bowls",
+   "https://world.openfoodfacts.org/product/7623186208669",
+   "https://sushimania.ch/de/sushi-corner/asia-bowls"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Pulled Chicken BBQ Bowl 360 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Poke Bowl Korean Chicken 320 g",
+    "ean": "7623186208669",
+    "url": "https://world.openfoodfacts.org/product/7623186208669",
+    "seen": "Open Food Facts, Foto 2024-06",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Poké Bowl Korean Chicken",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Pulled Chicken BBQ aus dem Kühlregal, Korean Chicken aus dem Sushi Corner. Die Herkunft des Poulets steht weder auf der Vorderseite der Packung noch beim Hersteller."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Poké Bowl Pulled Beef",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Poké Bowl Pulled Beef 320 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/sushi-corner/asia-bowls"
+  ],
+  "products": [
+   {
+    "name": "Poké Bowl Pulled Beef 320 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Aus dem Sushi Corner. Die Herkunft des Rindfleischs steht nicht auf der Seite des Herstellers."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Falafel Raïta Bowl",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Sushi Mania Falafel & Veggies Poke Bowl 410 g",
+   "Falafel Raïta Bowl 400 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Joghurt",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404602829",
+   "https://sushimania.ch/de/supermarkt/asia-bowls"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Falafel & Veggies Poke Bowl 410 g",
+    "ean": "7613404602829",
+    "url": "https://world.openfoodfacts.org/product/7613404602829",
+    "seen": "Open Food Facts, Foto 2024-02",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Falafel Raïta Bowl 400 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Vegetarisch. Raitasauce 12 % mit Joghurt und Mayonnaise mit Eipulver aus Bodenhaltung. Die Herkunft der Milch fehlt."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Vietnamese Bò Bún Pulled Beef Bowl",
+  "sorts": [
+   "poke",
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Sushi Mania Vietnamese Bò Bún 335 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («viande de bœuf [CH]»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186195143",
+   "https://sushimania.ch/de/supermarkt/asia-bowls"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Vietnamese Bò Bún 335 g",
+    "ean": "7623186195143",
+    "url": "https://world.openfoodfacts.org/product/7623186195143",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Vietnamese Bo Bun Pulled Beef Bowl",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/asia-bowls",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenliste auf dem Foto: Rindfleisch 12 % aus der Schweiz. Die Sauce enthält Fischsauce aus Sardellen («anchois»)."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Migros Take Away Poke Bowl Tuna",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Migros Take Away Poke Bowl Tuna"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Art, Fanggebiet und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186426353"
+  ],
+  "products": [
+   {
+    "name": "Migros Take Away Poke Bowl Tuna",
+    "ean": "7623186426353",
+    "url": "https://world.openfoodfacts.org/product/7623186426353",
+    "seen": "Open Food Facts, Eintrag 2026-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur der Name ist bekannt. Daneben gibt es eine «Poke Bowl Smoked», deren Zutaten nicht zu finden waren."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Nudelgerichte mit Poulet (Chicken Curry Noodles, Korean Japchae)",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Sushi Mania Chicken Curry Noodles 460 g",
+   "Korean Chicken Japchae Noodles 460 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404465455",
+   "https://sushimania.ch/de/sushi-corner/menus"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Chicken Curry Noodles 460 g",
+    "ean": "7613404465455",
+    "url": "https://world.openfoodfacts.org/product/7613404465455",
+    "seen": "Open Food Facts, Foto 2023-10",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Korean Chicken Japchae Noodles 460 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/menus",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Aus dem Sushi Corner. Herkunft des Poulets weder auf dem Foto noch beim Hersteller angegeben. Die «Korean Spicy Noodles» sind laut Hersteller vegetarisch."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Momos Chicken & Beef-Pork",
+  "sorts": [
+   "gyoza"
+  ],
+  "examples": [
+   "Momos Chicken & Beef-Pork 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/sushi-corner/menus"
+  ],
+  "products": [
+   {
+    "name": "Momos Chicken & Beef-Pork 200 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/menus",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Aus dem Sushi Corner. Die Herkunft des Fleisches steht nicht auf der Seite des Herstellers."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Tenz Beef Momo",
+  "sorts": [
+   "gyoza"
+  ],
+  "examples": [
+   "Tenz Beef Momo"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Rindshackfleisch (Schweiz)»)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7629999902541",
+   "https://www.migros.ch/de/brand/tenz"
+  ],
+  "products": [
+   {
+    "name": "Tenz Beef Momo",
+    "ean": "7629999902541",
+    "url": "https://world.openfoodfacts.org/product/7629999902541",
+    "seen": "Open Food Facts, Foto 2025-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung: «Rindshackfleisch (Schweiz) 28 %» in der Zutatenliste und Zeichen «CH Fleisch» auf der Vorderseite. Migros führt die Marke Tenz online; dass dieses Produkt dort verkauft wird, ist nicht direkt belegt."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Frühlingsrollen mit Poulet",
+  "sorts": [
+   "fruehlingsrollen"
+  ],
+  "examples": [
+   "Sushi Mania Frühlingsrollen mit Poulet-Gemüsefüllung 210 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-fruehlingsrollen-mit-poulet-gemuesefuellung"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Frühlingsrollen mit Poulet-Gemüsefüllung 210 g",
+    "ean": "7613404765531",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-fruehlingsrollen-mit-poulet-gemuesefuellung",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Pouletfleischerzeugnis 11 %, ohne Herkunftsangabe auf Migipedia. Der Teig enthält Milchprotein."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Summer Rolls Shrimp",
+  "sorts": [
+   "fruehlingsrollen"
+  ],
+  "examples": [
+   "Sushi Mania Summer Rolls Shrimp 150 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten (Litopenaeus vannamei), Land, Haltung und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-summer-rolls-shrimp"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Summer Rolls Shrimp 150 g",
+    "ean": "7613404765234",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-summer-rolls-shrimp",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Sommerrollen mit gekochten Crevetten 17 %. Land und Label fehlen in der Zutatenliste."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Summer Rolls Smoked Salmon",
+  "sorts": [
+   "fruehlingsrollen"
+  ],
+  "examples": [
+   "Smoked Salmon Summer Rolls Mustard & Dill 150 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs geräuchert, Art, Land und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/supermarkt/snacking"
+  ],
+  "products": [
+   {
+    "name": "Smoked Salmon Summer Rolls Mustard & Dill 150 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/supermarkt/snacking",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Sommerrollen mit Lachs und Senf-Dill-Sauce. Eine Zutatenliste war nicht zu finden."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Migros Daily Red Thai Curry (Schale)",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Migros Daily Red Thai Curry"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186538070"
+  ],
+  "products": [
+   {
+    "name": "Migros Daily Red Thai Curry",
+    "ean": "7623186538070",
+    "url": "https://world.openfoodfacts.org/product/7623186538070",
+    "seen": "Open Food Facts, Foto 2025-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Auf der Banderole steht «Chicken». Zutatenliste und Herkunft sind auf dem Foto nicht sichtbar."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Migros Daily Nouilles sautées aux crevettes",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Migros Daily Nouilles sautées aux crevettes 370 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten, Art, Land und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186075476"
+  ],
+  "products": [
+   {
+    "name": "Migros Daily Nouilles sautées aux crevettes 370 g",
+    "ean": "7623186075476",
+    "url": "https://world.openfoodfacts.org/product/7623186075476",
+    "seen": "Open Food Facts, Foto 2024-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Gebratene Nudeln mit Crevetten. Das Foto zeigt nur die Vorderseite."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Migros BBQ Chicken Bibimbap",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Migros BBQ Chicken Bibimbap"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186579349"
+  ],
+  "products": [
+   {
+    "name": "Migros BBQ Chicken Bibimbap",
+    "ean": "7623186579349",
+    "url": "https://world.openfoodfacts.org/product/7623186579349",
+    "seen": "Open Food Facts, Eintrag 2025-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur Name und Verkaufsstelle sind bekannt. Zutatenliste und Herkunft fehlen."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Nissin Demae Ramen Chicken",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Demae Ramen Chicken 100 g",
+   "Nissin Demae Ramen (Huhn)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hühnerfleischpulver",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/nissin-demae-ramen-chicken",
+   "https://migipedia.migros.ch/de/nissin-demae-ramen"
+  ],
+  "products": [
+   {
+    "name": "Nissin Demae Ramen Chicken 100 g",
+    "ean": "5997523392017",
+    "url": "https://migipedia.migros.ch/de/nissin-demae-ramen-chicken",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nissin Demae Ramen (Huhn)",
+    "ean": "8712429350100",
+    "url": "https://migipedia.migros.ch/de/nissin-demae-ramen",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Hühnerfleischpulver 0,4 % im Endprodukt. Herkunft des Fleisches nicht angegeben. Ohne deklarierte tierische Zutat sind bei Migros laut Migipedia: Demae Ramen Sesame, Soba Wok Style Classic und Chili im Beutel."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Nissin Demae Ramen Beef",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Demae Ramen Beef Flavour 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleischextrakt und Rinderfett",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/nissin-demae-ramen-beef-flavour"
+  ],
+  "products": [
+   {
+    "name": "Nissin Demae Ramen Beef Flavour 100 g",
+    "ean": "5997523392031",
+    "url": "https://migipedia.migros.ch/de/nissin-demae-ramen-beef-flavour",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Würzpulver mit Rindfleischextrakt, Rinderfett und Milcheiweiss, Würzöl mit Rinderfett. Herkunft nicht angegeben."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Nissin Cup Noodles Chicken",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Cup Noodles Chicken classic asian style 63 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hähnchenfleischpulver",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/nissin-cup-noodles-chicken-classic-asian-style"
+  ],
+  "products": [
+   {
+    "name": "Nissin Cup Noodles Chicken classic asian style 63 g",
+    "ean": "5997523313005",
+    "url": "https://migipedia.migros.ch/de/nissin-cup-noodles-chicken-classic-asian-style",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Pulverisiertes Hähnchenfleisch laut Zutatenliste, ohne Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Nissin Cup Noodles Beef 5 Spices",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Cup Noodles Beef aromatic spicy soup 64 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rinderfett, Rinderbrühe und Rindfleischextrakt",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/nissin-cup-noodles-beef-aromatic-spicy-soup"
+  ],
+  "products": [
+   {
+    "name": "Nissin Cup Noodles Beef aromatic spicy soup 64 g",
+    "ean": "8712429130207",
+    "url": "https://migipedia.migros.ch/de/nissin-cup-noodles-beef-aromatic-spicy-soup",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Rinderfett-Pulver und Rindfleischextraktpulver 0,02 % laut Zutatenliste, ohne Herkunft. Die Aromen enthalten Milch."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Nissin Soba Cup Classic",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Soba Wok-Style Classic (Becher) 90 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hühnerfleischwürfel",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/nissin-soba-wok-style-classic"
+  ],
+  "products": [
+   {
+    "name": "Nissin Soba Wok-Style Classic (Becher) 90 g",
+    "ean": "5997523313111",
+    "url": "https://migipedia.migros.ch/de/nissin-soba-wok-style-classic",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Der Becher enthält Hühnerfleischwürfel ohne Herkunftsangabe. Die Beutel Soba Classic und Chili enthalten laut Zutatenliste kein Fleisch."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Nissin Soba Japanese Curry",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Soba Wok Style Japanese Curry"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch (in den Aromen)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/nissin-soba-wok-style-japanese-curry"
+  ],
+  "products": [
+   {
+    "name": "Nissin Soba Wok Style Japanese Curry",
+    "ean": "5997523324391",
+    "url": "https://migipedia.migros.ch/de/nissin-soba-wok-style-japanese-curry",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vegetarisch laut V-Label. Milch kommt nur in den Aromen vor, ohne Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Tiger Kitchen Japanese Style Ramen Noodles",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Tiger Kitchen Japanese Style Ramen Noodles"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eigelbpulver",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben, Freilandhaltung"
+   }
+  ],
+  "producedIn": "China",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/tiger-kitchen-japanese-style-ramen-noodles-weizennudeln",
+   "https://world.openfoodfacts.org/product/7613312439265"
+  ],
+  "products": [
+   {
+    "name": "Tiger Kitchen Japanese Style Ramen Noodles",
+    "ean": "7613312439265",
+    "url": "https://migipedia.migros.ch/de/tiger-kitchen-japanese-style-ramen-noodles-weizennudeln",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenliste auf Migipedia: Weizenmehl, Eigelbpulver von Eiern aus Freilandhaltung, Meersalz. Hergestellt in China, das Land der Eier ist nicht genannt. Nest, Chinese, Mie und Udon Noodles von Tiger Kitchen enthalten laut Zutatenlisten keine tierischen Zutaten."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Sushi Corner Sushi Toyama (Lachs, Masago)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Toyama 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   },
+   {
+    "ingredient": "Masago (Fischrogen)",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Masago, Fischart, Fanggebiet und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186209024",
+   "https://sushimania.ch/de/sushi-corner/sushi",
+   "https://sushimania.ch/de/sushi-corner"
+  ],
+  "products": [
+   {
+    "name": "Sushi Toyama 200 g",
+    "ean": "7623186209024",
+    "url": "https://world.openfoodfacts.org/product/7623186209024",
+    "seen": "Open Food Facts, Eintrag 2026-10 ohne Foto",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Toyama 200 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Sechs Big Hoso-Maki mit Lachs, Gurke, Frischkäse und Masago. Laut Hersteller im Sushi Corner: Lachs ASC, Thon MSC, Crevetten ASC. Art und Land stehen nicht auf der Seite. Nur in rund 40 Migros-Filialen mit Sushi Corner. Zum Masago (Fischrogen) und zum Frischkäse steht keine Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Sushi Corner Mix mit Masago (Yokohama, Kamakura)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Yokohama 337 g",
+   "Sushi Kamakura 1040 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben"
+   },
+   {
+    "ingredient": "Masago (Fischrogen)",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Masago, Fischart, Fanggebiet und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sushimania.ch/de/sushi-corner/sushi",
+   "https://sushimania.ch/de/sushi-corner"
+  ],
+  "products": [
+   {
+    "name": "Sushi Yokohama 337 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Kamakura 1040 g",
+    "ean": null,
+    "url": "https://sushimania.ch/de/sushi-corner/sushi",
+    "seen": "Sushi Mania, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Boxen mit Lachs, Thon, Crevetten und Chu-Maki mit Masago (Fischrogen). Laut Hersteller im Sushi Corner: Lachs ASC, Thon MSC, Crevetten ASC. Art und Land stehen nicht auf der Seite. Nur in rund 40 Migros-Filialen mit Sushi Corner. Zum Masago steht keine Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Samyang Buldak Ramen",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Samyang Buldak Original",
+   "Samyang Buldak Carbonara",
+   "Samyang Buldak Cheese"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": "Südkorea",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/samyang-buldak-noodles-original",
+   "https://migipedia.migros.ch/de/samyang-buldak-noodles-carbonara",
+   "https://migipedia.migros.ch/de/samyang-buldak-noodles-cheese"
+  ],
+  "products": [
+   {
+    "name": "Samyang Buldak Noodles Original",
+    "ean": "8801073110502",
+    "url": "https://migipedia.migros.ch/de/samyang-buldak-noodles-original",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Samyang Buldak Noodles Carbonara",
+    "ean": "8801073116467",
+    "url": "https://migipedia.migros.ch/de/samyang-buldak-noodles-carbonara",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Samyang Buldak Noodles Cheese",
+    "ean": "8801073116474",
+    "url": "https://migipedia.migros.ch/de/samyang-buldak-noodles-cheese",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollständige Zutatenlisten auf Migipedia gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei, auch nicht bei Carbonara und Cheese. Die Liste nennt ein Aroma mit Huhngeschmack; woraus es besteht, steht nicht dabei. Spuren von Milch, Ei, Fisch und Krebstieren sind möglich."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Nongshim Shin Ramyun (auch Shin Red, Veggie und Kimchi)",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nongshim Shin Ramyun",
+   "Nongshim Shin Red Super Spicy",
+   "Nongshim Veggie Ramyun",
+   "Nongshim Kimchi Ramyun"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": "Südkorea",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/nongshim-shin-ramyun-noodle-soup-gourmet-spicy",
+   "https://migipedia.migros.ch/de/nongshim-shin-red-super-spicy",
+   "https://migipedia.migros.ch/de/nongshim-veggie-ramyun-noodle-soup",
+   "https://migipedia.migros.ch/de/nongshim-kimchi-soup"
+  ],
+  "products": [
+   {
+    "name": "Nongshim Shin Ramyun Noodle Soup Gourmet Spicy",
+    "ean": "8801043150620",
+    "url": "https://migipedia.migros.ch/de/nongshim-shin-ramyun-noodle-soup-gourmet-spicy",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nongshim Shin Red Super Spicy",
+    "ean": "8801043053167",
+    "url": "https://migipedia.migros.ch/de/nongshim-shin-red-super-spicy",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nongshim Veggie Ramyun Noodle Soup",
+    "ean": "8801043022705",
+    "url": "https://migipedia.migros.ch/de/nongshim-veggie-ramyun-noodle-soup",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nongshim Kimchi Soup",
+    "ean": "8801043157742",
+    "url": "https://migipedia.migros.ch/de/nongshim-kimchi-soup",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollständige Zutatenlisten auf Migipedia gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Die Würzmittel bestehen laut Liste aus Pflanzeneiweiss, Hefeextrakt und Gewürzen, die Herkunft der Geschmacksverstärker ist nicht angegeben. Spuren von Milch, Ei, Fisch und Krebstieren sind möglich."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Knorr Asia Noodles (Vegetable, Thai)",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Knorr Asia Noodles Vegetable Taste",
+   "Knorr Asia Noodles Thai"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/knorr-asia-noodles-vegetable-taste",
+   "https://migipedia.migros.ch/de/knorr-asia-noodles-thai",
+   "https://world.openfoodfacts.org/product/8714100397459",
+   "https://world.openfoodfacts.org/product/8710522599976"
+  ],
+  "products": [
+   {
+    "name": "Knorr Asia Noodles Vegetable Taste",
+    "ean": "8710522627556",
+    "url": "https://migipedia.migros.ch/de/knorr-asia-noodles-vegetable-taste",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Knorr Asia Noodles Thai",
+    "ean": "8710522599983",
+    "url": "https://migipedia.migros.ch/de/knorr-asia-noodles-thai",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollständige Zutatenlisten auf Migipedia gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Woher die Aromen stammen, steht nicht auf der Liste. Andere Sorten können abweichen: Curry und Saté enthalten laut Packung Milcheiweiss."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Nissin Demae Ramen Sesame und Soba im Beutel (Classic, Chili)",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Demae Ramen Sesame 100 g",
+   "Nissin Soba Wok Style Classic (Beutel)",
+   "Nissin Soba Wok Style Chili (Beutel)"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/nissin-demae-ramen-sesame",
+   "https://migipedia.migros.ch/de/nissin-soba-wok-style-classic-158504600000",
+   "https://migipedia.migros.ch/de/nissin-soba-wok-style-chili",
+   "https://migipedia.migros.ch/de/nissin-soba-wok-style-classic"
+  ],
+  "products": [
+   {
+    "name": "Nissin Demae Ramen Sesame",
+    "ean": "8712429350407",
+    "url": "https://migipedia.migros.ch/de/nissin-demae-ramen-sesame",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nissin Soba Wok-Style Classic (Beutel)",
+    "ean": "5997523324278",
+    "url": "https://migipedia.migros.ch/de/nissin-soba-wok-style-classic-158504600000",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nissin Soba Wok-Style Chili (Beutel)",
+    "ean": "5997523324292",
+    "url": "https://migipedia.migros.ch/de/nissin-soba-wok-style-chili",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollständige Zutatenlisten auf Migipedia gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Woher die Aromen stammen, steht nicht auf der Liste. Gilt nicht für den Becher Soba Classic, er enthält Hühnerfleischwürfel."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Sushi Mania Veggie Maki Mix Mini und Wrap Vuna",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Mania Veggie Maki Mix Mini",
+   "Sushi Mania Wrap Sushi Vuna"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/sushi-mania-veggie-maki-mix-mini",
+   "https://migipedia.migros.ch/de/sushi-mania-wrap-sushi-vuna"
+  ],
+  "products": [
+   {
+    "name": "Sushi Mania Veggie Maki Mix Mini",
+    "ean": "7623187042118",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-veggie-maki-mix-mini",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi Mania Wrap Sushi Vuna",
+    "ean": "7623186243899",
+    "url": "https://migipedia.migros.ch/de/sushi-mania-wrap-sushi-vuna",
+    "seen": "Migipedia, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollständige Zutatenlisten auf Migipedia gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Die Maki sind mit Avocado, Gurke, Rettich und Karotte gefüllt, der Wrap mit einem Sojaprotein-Erzeugnis. Dessen natürliches Aroma ist nicht aufgeschlüsselt."
+ },
+ {
+  "store": "migros",
+  "category": "asia",
+  "brandLabel": "Saitaku Ramen Noodles",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Saitaku Ramen Noodles 250 g"
+  ],
+  "ingredients": [],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/5060194791967",
+   "https://www.migros.ch/de/brand/saitaku"
+  ],
+  "products": [
+   {
+    "name": "Saitaku Ramen Noodles 250 g",
+    "ean": "5060194791967",
+    "url": "https://world.openfoodfacts.org/product/5060194791967",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Vollständige Zutatenliste auf dem Packungsfoto gelesen: Weizenmehl 98 %, Salz. Nudeln ohne Suppe und ohne Würzbeutel. Migros führt die Marke Saitaku online; dass dieses Produkt dort verkauft wird, ist nicht direkt belegt.",
+  "noAnimal": true
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Nigiri & Maki, Salmon Nigiri",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Nigiri & Maki",
+   "Zenbu Salmon Nigiri"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.zenbu.ch/sushi/nigiri-maki/",
+   "https://www.zenbu.ch/sushi/salmon-nigiri/",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Nigiri & Maki",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/nigiri-maki/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Salmon Nigiri",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/salmon-nigiri/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Laut zenbu.ch mit Lachs, bei Nigiri & Maki dazu Gurke und Rettich. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang und ASC-Zucht zu verwenden; für dieses Produkt ist kein Label genannt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Sushi Snack",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Sushi Snack"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs (Salmo salar), Zucht, Norwegen, ASC (Logo auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841142168",
+   "https://www.zenbu.ch/sushi/sushi-snack/",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Sushi Snack",
+    "ean": "7624841142168",
+    "url": "https://world.openfoodfacts.org/product/7624841142168",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Sushi Snack",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/sushi-snack/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packung 2026 mit ASC-Logo: Lachs 19 %, Zucht in Norwegen, einziger Fisch in der Box."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Maki Mix",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Maki Mix"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Art, Fanggebiet und Label für dieses Produkt nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.zenbu.ch/sushi/maki-mix/",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Maki Mix",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/maki-mix/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Sieben Füllungen, darunter roher Lachs sowie Lachs- und Thunfischmousse. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang und ASC-Zucht zu verwenden; für dieses Produkt ist kein Label genannt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Salmon Roll",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Salmon Roll"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Lachsmousse «norwegisch» laut Hersteller, Haltung und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.zenbu.ch/sushi/salmon-roll/",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Salmon Roll",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/salmon-roll/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lachsstreifen und norwegisches Lachsmousse, dazu Schweizer Bio-Frischkäse laut Hersteller. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang und ASC-Zucht zu verwenden; für dieses Produkt ist kein Label genannt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Tuna Roll",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Tuna Roll"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Art, Fanggebiet und Label für dieses Produkt nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.zenbu.ch/sushi/tuna-roll/",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Tuna Roll",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/tuna-roll/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Gekochtes Thunfischmousse mit Zitronengras. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang und ASC-Zucht zu verwenden; für dieses Produkt ist kein Label genannt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu California Roll",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu California Roll"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Surimi",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Surimi, Fischarten und Fanggebiet nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.zenbu.ch/sushi/california-roll/",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu California Roll",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/california-roll/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Surimi mit Edamame-Wasabi-Mayonnaise. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang und ASC-Zucht zu verwenden; für dieses Produkt ist kein Label genannt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Shrimp Roll",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Shrimp Roll"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten, Art, Land, Haltung und Label für dieses Produkt nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.zenbu.ch/sushi/sushi-detail/shrimp-roll/",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Shrimp Roll",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/sushi-detail/shrimp-roll/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Frittierte Crevetten im Tempurateig. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang und ASC-Zucht zu verwenden; für dieses Produkt ist kein Label genannt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Chicken Roll",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Chicken Roll"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Schweizer Poulet» laut Hersteller)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627538025393",
+   "https://www.zenbu.ch/sushi/chicken-roll/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Chicken Roll",
+    "ean": "7627538025393",
+    "url": "https://world.openfoodfacts.org/product/7627538025393",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Chicken Roll",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/chicken-roll/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Frittiertes Schweizer Poulet laut Hersteller, dazu Curry-Mayonnaise."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Sushi Roll Mix",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Sushi Roll Mix"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben"
+   },
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Schweizer Poulet» laut Hersteller)"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten, Art, Land, Haltung und Label für dieses Produkt nicht angegeben"
+   },
+   {
+    "ingredient": "Surimi",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Surimi, Fischarten und Fanggebiet nicht angegeben"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Art, Fanggebiet und Label für dieses Produkt nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627538025706",
+   "https://www.zenbu.ch/sushi/sushi-roll-mix/",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Sushi Roll Mix",
+    "ean": "7627538025706",
+    "url": "https://world.openfoodfacts.org/product/7627538025706",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Sushi Roll Mix",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/sushi-roll-mix/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Fünf Rollen, eine davon mit Schweizer Poulet laut Hersteller. Die Packung von 2026 trägt die Logos von ASC und MSC, ordnet sie auf der Vorderseite aber keinem Fisch zu."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Sushi Push Pop Chicken",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Sushi Push Pop Chicken"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (auf dem Foto abgeschnitten)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627538490474",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Sushi Push Pop Chicken",
+    "ean": "7627538490474",
+    "url": "https://world.openfoodfacts.org/product/7627538490474",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Frittiertes Poulet. Die Herkunft ist auf dem Foto abgeschnitten. Für andere Zenbu-Rollen nennt der Hersteller Schweizer Poulet."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Sushi Genki",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Sushi Genki",
+   "Zenbu Genki"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten, Art, Land, Haltung und Label für dieses Produkt nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841837941",
+   "https://world.openfoodfacts.org/product/7624841837934",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Sushi Genki",
+    "ean": "7624841837941",
+    "url": "https://world.openfoodfacts.org/product/7624841837941",
+    "seen": "Open Food Facts, Foto 2025-08",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Genki",
+    "ean": "7624841837934",
+    "url": "https://world.openfoodfacts.org/product/7624841837934",
+    "seen": "Open Food Facts, Foto 2022-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Etikett 2025: «Rouleau de riz au poisson, crevettes et légumes», Lachs ist nach dem Foto eingetragen. Ob weitere Fische enthalten sind, ist nicht lesbar. Auf zenbu.ch steht die Box nicht mehr. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang und ASC-Zucht zu verwenden; für dieses Produkt ist kein Label genannt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Sushi Box Large und Sushi Nigiri Large",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Sushi Box Large",
+   "Zenbu Sushi Nigiri Large"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Schweizer Poulet» laut Hersteller)"
+   },
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten, Art, Land, Haltung und Label für dieses Produkt nicht angegeben"
+   },
+   {
+    "ingredient": "Surimi",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Surimi, Fischarten und Fanggebiet nicht angegeben"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Art, Fanggebiet und Label für dieses Produkt nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.zenbu.ch/sushi/sushi-box-large/",
+   "https://www.zenbu.ch/sushi/sushi-nigiri-large/",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Sushi Box Large",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/sushi-box-large/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Sushi Nigiri Large",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/sushi-nigiri-large/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Nur in der Romandie. Beide Boxen enthalten laut Hersteller eine Rolle mit Schweizer Poulet, Thon nur die Nigiri Large. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang und ASC-Zucht zu verwenden; für dieses Produkt ist kein Label genannt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Sushiplatte Premium",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Sushiplatte Premium 1345 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs (Salmo salar), Zucht («in Aquakultur gewonnen»), Schottland"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Gelbflossenthun (Thunnus albacares), Wildfang, Fanggebiet nicht gesehen"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Black-Tiger-Crevetten, Zucht, Vietnam"
+   },
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-premium-sushi-platter/p/6839257",
+   "https://www.zenbu.ch/sushi/sushiplatte-premium/"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Premium Sushi Platter 1345 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-premium-sushi-platter/p/6839257",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Sushiplatte Premium",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/sushiplatte-premium/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lachs 9,3 %, Gelbflossenthun 4,5 %, dazu laut coop.ch auch Kaltwassercrevetten (Pandalus borealis). Der Hersteller nennt «Crispy Chicken Curry», die Herkunft des Poulets wurde nicht gesehen. coop.ch war nur als Suchauszug lesbar, eine Packung wurde nicht gesehen."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Sushiplatte Klassik",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Sushiplatte Klassik 974 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs (Salmo salar), Zucht, Schottland, Label für dieses Produkt nicht angegeben"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Art, Fanggebiet und Label für dieses Produkt nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260",
+   "https://www.zenbu.ch/sushi/sushiplatte-klassik/",
+   "https://www.zenbu.ch/nachhaltigkeit/"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Classic Sushi Platter 974 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Sushiplatte Klassik",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/sushiplatte-klassik/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lachs 6,8 % aus schottischer Zucht laut coop.ch. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang und ASC-Zucht zu verwenden; für dieses Produkt ist kein Label genannt. coop.ch war nur als Suchauszug lesbar, eine Packung wurde nicht gesehen."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Naturaplan Bio Sushi (Zenbu Bio Sushi Snack, Bio Sushi Mix)",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Coop Naturaplan Sushi",
+   "Coop Naturaplan Sushi 240 g",
+   "Coop Bio Sushi",
+   "Zenbu Bio Sushi Snack",
+   "Zenbu Bio Sushi Mix"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs (Salmo salar), Bio-Zucht, Irland, Bio-Knospe (laut Hersteller)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613356634022",
+   "https://world.openfoodfacts.org/product/7613331670007",
+   "https://world.openfoodfacts.org/product/7627538251945",
+   "https://www.zenbu.ch/sushi/bio-sushi-snack/",
+   "https://www.zenbu.ch/sushi/bio-sushi-mix/"
+  ],
+  "products": [
+   {
+    "name": "Coop Naturaplan Sushi",
+    "ean": "7613356634022",
+    "url": "https://world.openfoodfacts.org/product/7613356634022",
+    "seen": "Open Food Facts, Foto 2023-05",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Coop Naturaplan Sushi 240 g",
+    "ean": "7613331670007",
+    "url": "https://world.openfoodfacts.org/product/7613331670007",
+    "seen": "Open Food Facts, Foto 2023-01",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Coop Bio Sushi",
+    "ean": "7627538251945",
+    "url": "https://world.openfoodfacts.org/product/7627538251945",
+    "seen": "Open Food Facts, Eintrag 2026-05 ohne Foto",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Bio Sushi Snack",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/bio-sushi-snack/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Bio Sushi Mix",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/bio-sushi-mix/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Laut Hersteller «Bio-Knospe-zertifiziert», Zuchtlachs aus Irland; die Mix-Box hat dazu Schweizer Frischkäse. Die Packung von 2023 enthielt auch Bio-Crevetten aus Zucht in Vietnam."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Naturaplan Bio Onigiri Salmon (Zenbu)",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Naturaplan Bio Zenbu Salmon Onigiri",
+   "Coop Salmon Onigiri",
+   "Naturaplan Onigiri Spicy Salmon 120 g",
+   "Zenbu Bio Salmon Onigiri"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Bio-Zucht, Irland, Bio-Knospe (laut Hersteller)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627538251990",
+   "https://world.openfoodfacts.org/product/7627538251983",
+   "https://world.openfoodfacts.org/product/7624841654432",
+   "https://www.zenbu.ch/sushi/bio-salmon-onigiri/"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Zenbu Salmon Onigiri",
+    "ean": "7627538251990",
+    "url": "https://world.openfoodfacts.org/product/7627538251990",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Coop Salmon Onigiri",
+    "ean": "7627538251983",
+    "url": "https://world.openfoodfacts.org/product/7627538251983",
+    "seen": "Open Food Facts, Eintrag 2026-08 ohne Foto",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Naturaplan Onigiri Spicy Salmon 120 g",
+    "ean": "7624841654432",
+    "url": "https://world.openfoodfacts.org/product/7624841654432",
+    "seen": "Open Food Facts, Foto 2022-01",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Bio Salmon Onigiri",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/bio-salmon-onigiri/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Laut Hersteller «Bio-Knospe-zertifiziert», gegarter irischer Zuchtlachs, Schweizer Frischkäse. Die Sorte Spicy Salmon ist nur von 2022 belegt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Bio Chicken Onigiri",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Zenbu Bio Chicken Onigiri"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "Knospe",
+    "origin": "Schweiz («Schweizer Bio-Poulet», Bio-Knospe laut Hersteller)"
+   },
+   {
+    "ingredient": "Frischkäse",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz («Innerschweizer Frischkäse», Bio-Knospe laut Hersteller)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.zenbu.ch/sushi/onigiri/bio-chicken-onigiri/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Bio Chicken Onigiri",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/onigiri/bio-chicken-onigiri/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Laut Hersteller «Bio-Knospe-zertifiziert» und gefüllt mit Schweizer Bio-Poulet und Innerschweizer Frischkäse. Eine Packung wurde nicht gesehen."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Onigiri Tuna",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Zenbu Onigiri Tuna"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Echter Bonito (Katsuwonus pelamis), Wildfang, FAO 51, und Gelbflossenthun (Thunnus albacares), Langleinen, FAO 71 und 77, MSC"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534267056",
+   "https://www.zenbu.ch/sushi/onigiri/tuna-onigiri/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Onigiri Tuna",
+    "ean": "7627534267056",
+    "url": "https://world.openfoodfacts.org/product/7627534267056",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Tuna Onigiri",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/onigiri/tuna-onigiri/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Arten, Fanggebiete und MSC stehen auf der Packung von 2026. FAO 51 ist der westliche Indische Ozean, 71 und 77 liegen im Pazifik."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Onigiri Salmon",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Zenbu Salmon Onigiri"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.zenbu.ch/sushi/onigiri/salmon-onigiri/",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Salmon Onigiri",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/onigiri/salmon-onigiri/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Gegartes Lachsmousse. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang und ASC-Zucht zu verwenden; für dieses Produkt ist kein Label genannt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Onigiri Shrimp",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Zenbu Shrimp Onigiri"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Crevetten, Zucht, ASC («aus ASC-zertifizierter Zucht»), Art und Land nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.zenbu.ch/sushi/onigiri/shrimp-onigiri/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Shrimp Onigiri",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/onigiri/shrimp-onigiri/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Saisonal. Gekochte Crevetten mit Limette und Zitronengras. ASC nennt der Hersteller für dieses Produkt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Onigiri Chicken Curry",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Zenbu Chicken Curry Onigiri"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Schweizer Poulet» laut Hersteller)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627537192430",
+   "https://www.zenbu.ch/sushi/chicken-curry-onigiri/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Chicken Curry Onigiri Limited Edition",
+    "ean": "7627537192430",
+    "url": "https://world.openfoodfacts.org/product/7627537192430",
+    "seen": "Open Food Facts, Foto 2026-06",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Chicken Curry Onigiri",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/chicken-curry-onigiri/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Saisonal. Gefüllt mit gekochtem Schweizer Poulet laut Hersteller."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Tuna Wrap",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Tuna Wrap 240 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Echter Bonito (Katsuwonus pelamis), Wildfang, FAO 51, und Gelbflossenthun (Thunnus albacares), Langleinen, FAO 71, 77 und 81"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627537192409",
+   "https://www.zenbu.ch/sushi/snacks/tuna-wrap/",
+   "https://www.zenbu.ch/nachhaltigkeit/"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Tuna Wrap 240 g",
+    "ean": "7627537192409",
+    "url": "https://world.openfoodfacts.org/product/7627537192409",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Tuna Wrap",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/snacks/tuna-wrap/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Thonmasse 18 %. Arten und Fanggebiete aus der Zutatenliste 2024, ein Label steht dort nicht. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang zu verwenden."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Salmon Wrap",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Salmon Wrap"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs geräuchert, Art, Land, Haltung und Label für dieses Produkt nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.zenbu.ch/sushi/salmon-wrap/",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Salmon Wrap",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/salmon-wrap/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Rolle mit Rauchlachs, Eisbergsalat und Gurke. Zenbu schreibt allgemein, für frisches Sushi MSC-Wildfang und ASC-Zucht zu verwenden; für dieses Produkt ist kein Label genannt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Salmon Sandwich",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Zenbu Salmon Sandwich 240 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs geräuchert (Salmo salar), Zucht, Norwegen («élevé en Norvège»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613413073641",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Salmon Sandwich 240 g",
+    "ean": "7613413073641",
+    "url": "https://world.openfoodfacts.org/product/7613413073641",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Räucherlachs 12 %. Mayonnaise mit Eigelb aus Freilandhaltung («élevées en plein air»). Auf zenbu.ch steht das Produkt nicht."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Salmon Poké",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Zenbu Salmon Poké"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs (Salmo salar), Zucht, Schottland («aus Zucht [Schottland]»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613413480142",
+   "https://world.openfoodfacts.org/product/7613413327805",
+   "https://www.zenbu.ch/sushi/poke/salmon-poke/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Salmon Poké",
+    "ean": "7613413480142",
+    "url": "https://world.openfoodfacts.org/product/7613413480142",
+    "seen": "Open Food Facts, Foto 2025-03",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Salmon Poké",
+    "ean": "7613413327805",
+    "url": "https://world.openfoodfacts.org/product/7613413327805",
+    "seen": "Open Food Facts, Foto 2022-04",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Salmon Poké",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/poke/salmon-poke/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lachs mit Sesam 23 %. Das Land Schottland steht auf dem Etikett von 2022, neuere Fotos zeigen die Zutatenliste nicht."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Coop Udon Chicken Bowl Hot & Cold",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Coop Udon Chicken Bowl Hot & Cold 360 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Pouletfleisch 7,5 % [Schweiz]»)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627538599610"
+  ],
+  "products": [
+   {
+    "name": "Coop Udon Chicken Bowl Hot & Cold 360 g",
+    "ean": "7627538599610",
+    "url": "https://world.openfoodfacts.org/product/7627538599610",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Etikett 2026: «Pouletfleisch 7,5 % [Schweiz]». Das Pouleterzeugnis enthält Magermilchpulver ohne Herkunftsangabe."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Betty Bossi Chicken Satay",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Betty Bossi Chicken Satay Fairtrade 400 g",
+   "Betty Bossi Chicken Satay Bowl 350 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Zutatenliste und «CH Poulet» auf der Packung)"
+   },
+   {
+    "ingredient": "Rahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («crème (Suisse)», Menü 400 g)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613356147065",
+   "https://world.openfoodfacts.org/product/7627536629067"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Chicken Satay Fairtrade 400 g",
+    "ean": "7613356147065",
+    "url": "https://world.openfoodfacts.org/product/7613356147065",
+    "seen": "Open Food Facts, Foto 2025-08",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Betty Bossi Chicken Satay Bowl 350 g",
+    "ean": "7627536629067",
+    "url": "https://world.openfoodfacts.org/product/7627536629067",
+    "seen": "Open Food Facts, Foto 2025-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Menü 400 g: Poulet 19 % und Rahm aus der Schweiz laut Zutatenliste. Die Bowl trägt das Zeichen «CH Poulet», die Herkunft ihres Rahms wurde nicht gesehen."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Betty Bossi Feel Good Chicken Satay",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Betty Bossi Feel Good Chicken Satay"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627538161602"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Feel Good Chicken Satay",
+    "ean": "7627538161602",
+    "url": "https://world.openfoodfacts.org/product/7627538161602",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Das Foto zeigt nur die Vorderseite, ohne Herkunft des Poulets."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Betty Bossi Mah Mee mit Poulet",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Betty Bossi Mah Mee 400 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («viande de poulet 14 % [Suisse]»)"
+   },
+   {
+    "ingredient": "Eier (Teigwaren)",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben, Freilandhaltung"
+   }
+  ],
+  "producedIn": "Liechtenstein",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627535394898",
+   "https://world.openfoodfacts.org/product/7613356147096"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Mah Mee 400 g",
+    "ean": "7627535394898",
+    "url": "https://world.openfoodfacts.org/product/7627535394898",
+    "seen": "Open Food Facts, Foto 2024-02",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Betty Bossi Mah Mee 400 g",
+    "ean": "7613356147096",
+    "url": "https://world.openfoodfacts.org/product/7613356147096",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Poulet 14 % aus der Schweiz, hergestellt in Liechtenstein. Die Eier in den Nudeln stammen 2024 aus Freilandhaltung, 2022 aus Bodenhaltung."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Betty Bossi Red Thai Curry 500 g",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Betty Bossi Red Thai Curry 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («CH Fleisch» auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/asian-meals/betty-bossi-red-thai-curry/p/7031649",
+   "https://world.openfoodfacts.org/product/7627535169717"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Red Thai Curry 500 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/asian-meals/betty-bossi-red-thai-curry/p/7031649",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Betty Bossi Red Thai Curry 500 g",
+    "ean": "7627535169717",
+    "url": "https://world.openfoodfacts.org/product/7627535169717",
+    "seen": "Open Food Facts, Foto 2023-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Die Packung (Verbrauchsdatum Februar 2023) trägt «CH Fleisch» und «Mit Fleisch von Bell». Poulet 25 % laut coop.ch, die Seite war nur als Suchauszug lesbar."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Betty Bossi Pad Thai Chicken",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Betty Bossi Pad Thai Chicken 380 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (auf dem Foto abgeschnitten)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627535170027"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Pad Thai Chicken 380 g",
+    "ean": "7627535170027",
+    "url": "https://world.openfoodfacts.org/product/7627535170027",
+    "seen": "Open Food Facts, Foto 2023-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Reisnudeln mit Pouletfleischerzeugnis. Die Zutatenliste ist auf dem Foto abgeschnitten."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Betty Bossi Shrimp Gyoza Dim Sum",
+  "sorts": [
+   "gyoza"
+  ],
+  "examples": [
+   "Betty Bossi Shrimp Dumplings 300 g",
+   "Betty Bossi Shrimp Gyoza Dim Sum 300 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Black-Tiger-Crevetten (Penaeus monodon), Zucht, Vietnam"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610848531012",
+   "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/asian-meals/betty-bossi-shrimp-gyoza-dim-sum/p/4400137"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Shrimp Dumplings 300 g",
+    "ean": "7610848531012",
+    "url": "https://world.openfoodfacts.org/product/7610848531012",
+    "seen": "Open Food Facts, Foto 2024-07",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Betty Bossi Shrimp Gyoza Dim Sum 300 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/asian-meals/betty-bossi-shrimp-gyoza-dim-sum/p/4400137",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Crevetten 23 %, gezüchtet in Vietnam, ohne Label. Gleiches Gewicht und gleiche Füllung wie das Produkt auf coop.ch, dort aber unter anderem Namen."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Betty Bossi Beef Momos",
+  "sorts": [
+   "gyoza"
+  ],
+  "examples": [
+   "Betty Bossi Beef Momos 240 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («CH Fleisch» auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534494476",
+   "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/asian-meals/betty-bossi-beef-momos/p/6789992"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Beef Momos 240 g",
+    "ean": "7627534494476",
+    "url": "https://world.openfoodfacts.org/product/7627534494476",
+    "seen": "Open Food Facts, Foto 2025-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Betty Bossi Beef Momos 240 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/asian-meals/betty-bossi-beef-momos/p/6789992",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Rindfleisch rund 20 % laut coop.ch. Die Packung trägt das Zeichen «CH Fleisch»."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Betty Bossi Bao Buns Schweinefleisch",
+  "sorts": [
+   "gyoza"
+  ],
+  "examples": [
+   "Betty Bossi Bao Buns mit Schweinefleisch 165 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («CH Fleisch» auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627537956896"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Bao Buns mit Schweinefleisch 165 g",
+    "ean": "7627537956896",
+    "url": "https://world.openfoodfacts.org/product/7627537956896",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Gedämpfte Brötchen mit Schweinefleisch und Teriyaki-Sauce. Die Packung trägt das Zeichen «CH Fleisch»."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Nissin Demae Ramen Beef",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Demae Ramen Beef 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleischextrakt und Rinderfett",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nissin-demae-ramen-beef/p/3022576",
+   "https://migipedia.migros.ch/de/nissin-demae-ramen-beef-flavour"
+  ],
+  "products": [
+   {
+    "name": "Nissin Demae Ramen Beef 100 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nissin-demae-ramen-beef/p/3022576",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Rindfleischextrakt, Rinderfett und Milcheiweiss laut Zutatenliste auf coop.ch, ohne Herkunft. Produktionsland von Migipedia für dieselbe Sorte. Die Sorte Miso ist laut coop.ch vegetarisch."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Nissin Demae Ramen Chicken",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Demae Ramen Chicken 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hühnerfleischpulver",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nissin-demae-ramen-chicken/p/3022575",
+   "https://world.openfoodfacts.org/product/8712429350100",
+   "https://migipedia.migros.ch/de/nissin-demae-ramen"
+  ],
+  "products": [
+   {
+    "name": "Nissin Demae Ramen Chicken 100 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nissin-demae-ramen-chicken/p/3022575",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nissin Demae Ramen Chicken",
+    "ean": "8712429350100",
+    "url": "https://world.openfoodfacts.org/product/8712429350100",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Hühnerfleischpulver 6,2 % im Würzpulver, ohne Herkunft. Produktionsland von Migipedia für dieselbe EAN."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Nissin Cup Noodles Beef 5 Spices",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Cup Noodles Beef 5 Spices 64 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleischwürfel und Rinderfett",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/haltbare-fertiggerichte/uebrige-haltbare-fertiggerichte/nissin-cup-noodles-beef-5-spices/p/6520921",
+   "https://world.openfoodfacts.org/product/8712429130207",
+   "https://migipedia.migros.ch/de/nissin-cup-noodles-beef-aromatic-spicy-soup"
+  ],
+  "products": [
+   {
+    "name": "Nissin Cup Noodles Beef 5 Spices 64 g",
+    "ean": "8712429130207",
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/haltbare-fertiggerichte/uebrige-haltbare-fertiggerichte/nissin-cup-noodles-beef-5-spices/p/6520921",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nissin Cup Noodles 5 Spices Beef 64 g",
+    "ean": "8712429130207",
+    "url": "https://world.openfoodfacts.org/product/8712429130207",
+    "seen": "Open Food Facts, Foto 2025-08",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Je nach Quelle Rindfleischwürfel 1,7 % (Foto 2025) oder Rinderfett-Pulver und Rindfleischextrakt (Migipedia), beides ohne Herkunft. Die Aromen enthalten Milch."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Nissin Soba Cup Classic",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Soba Cup Noodles Classic 90 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hühnerfleischwürfel",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nissin-soba-cup-noodles-classic/p/4281493",
+   "https://world.openfoodfacts.org/product/5997523313111",
+   "https://migipedia.migros.ch/de/nissin-soba-wok-style-classic"
+  ],
+  "products": [
+   {
+    "name": "Nissin Soba Cup Noodles Classic 90 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nissin-soba-cup-noodles-classic/p/4281493",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nissin Soba Classic",
+    "ean": "5997523313111",
+    "url": "https://world.openfoodfacts.org/product/5997523313111",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Hühnerfleischstücke laut Zutatenliste, ohne Herkunft. Produktionsland von Migipedia für dieselbe EAN."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Nongshim Shin Ramyun Black",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nongshim Shin Ramyun Black Instant Noodles 130 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten (im Würzpulver), Art, Land und Label nicht angegeben"
+   },
+   {
+    "ingredient": "Fisch",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Fisch (im Gemüsemix), Art, Fanggebiet und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nongshim-shin-ramyun-black-instant-noodles/p/7234518",
+   "https://migipedia.migros.ch/de/nongshim-shin-ramyun-noodle-soup-gourmet-spicy"
+  ],
+  "products": [
+   {
+    "name": "Nongshim Shin Ramyun Black Instant Noodles 130 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nongshim-shin-ramyun-black-instant-noodles/p/7234518",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Laut coop.ch Crevetten im milden Würzpulver und Fisch im Gemüsemix, keine Fleischzutat genannt. Die Liste wurde nur als Suchauszug von coop.ch gesehen, eine Packung nicht. Andere Sorten von Nongshim enthalten laut Zutatenlisten keine deklarierten tierischen Zutaten."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Nongshim Spicy Chicken Big Cup Noodles",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nongshim Spicy Chicken Big Cup Noodles 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fisch",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Getrockneter Fischkuchen, Art, Fanggebiet und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nongshim-spicy-chicken-big-cup-noodles/p/7234791",
+   "https://migipedia.migros.ch/de/nongshim-shin-ramyun-noodle-soup-gourmet-spicy"
+  ],
+  "products": [
+   {
+    "name": "Nongshim Spicy Chicken Big Cup Noodles 100 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nongshim-spicy-chicken-big-cup-noodles/p/7234791",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Laut coop.ch getrockneter Fischkuchen in den Flocken. Huhn wurde im Auszug der Zutatenliste nicht genannt. Die Liste wurde nur als Suchauszug von coop.ch gesehen, eine Packung nicht. Andere Sorten von Nongshim enthalten laut Zutatenlisten keine deklarierten tierischen Zutaten."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Coop Tuna Poké Bowl",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Coop Tuna Poké Bowl 380 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thon, Art, Fanggebiet und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627538357708"
+  ],
+  "products": [
+   {
+    "name": "Coop Tuna Poké Bowl 380 g",
+    "ean": "7627538357708",
+    "url": "https://world.openfoodfacts.org/product/7627538357708",
+    "seen": "Open Food Facts, Eintrag 2026-07 ohne Foto",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur der Name ist bekannt. Das Regaletikett ist auf einem Foto der Coop Udon Chicken Bowl vom Dezember 2026 zu sehen. Zutatenliste, Fanggebiet und Label fehlen."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Samyang Buldak Ramen",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Samyang Buldak Hot Chicken Ramen Carbonara 130 g",
+   "Samyang Buldak Hot Chicken Ramen Cheese 140 g"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": "Südkorea",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/buldak-hot-chicken-ramen-carbonara/p/7431944",
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/buldak-hot-chicken-ramen-with-cheese/p/7431946",
+   "https://world.openfoodfacts.org/product/8801073116467",
+   "https://migipedia.migros.ch/de/samyang-buldak-noodles-carbonara",
+   "https://migipedia.migros.ch/de/samyang-buldak-noodles-cheese"
+  ],
+  "products": [
+   {
+    "name": "Buldak Hot Chicken Ramen Carbonara 130 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/buldak-hot-chicken-ramen-carbonara/p/7431944",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Buldak Hot Chicken Ramen with Cheese 140 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/buldak-hot-chicken-ramen-with-cheese/p/7431946",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Samyang Buldak Carbonara",
+    "ean": "8801073116467",
+    "url": "https://world.openfoodfacts.org/product/8801073116467",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Vollständige Zutatenlisten derselben Sorten auf Migipedia und bei Carbonara auch von der Packung gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. coop.ch war nur im Auszug lesbar, die Prozentangaben stimmen überein. Die Liste nennt ein Aroma mit Huhngeschmack; woraus es besteht, steht nicht dabei."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Nongshim Shin Ramyun (auch Shin Red, Shin Toomba, Veggie und Kimchi)",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nongshim Shin Ramyun 120 g",
+   "Nongshim Shin Red Super Spicy 120 g",
+   "Nongshim Veggie Ramyun 112 g",
+   "Nongshim Kimchi Ramen 120 g",
+   "Nongshim Shin Toomba 137 g"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": "Südkorea",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aktionis.ch/deals/nongshim-shintoomba-5x137g",
+   "https://www.aktionis.ch/deals/nongshim-veggie-ramen-5x112g-43",
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nongshim-shin-ramen/p/4489853",
+   "https://www.coop.ch/en/food/pantry/soups/clear-soup/nongshim-shin-red-super-spicy/p/6819748",
+   "https://www.coop.ch/en/food/frozen-food-ready-made-meals/fresh-ready-made-products/asian-indian-meals/nongshim-veggie-ramen-soup/p/5625831",
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nongshim-kimchi-ramen/p/4489857",
+   "https://world.openfoodfacts.org/product/8801043150620",
+   "https://world.openfoodfacts.org/product/8801043022705",
+   "https://world.openfoodfacts.org/product/8801043157742",
+   "https://migipedia.migros.ch/de/nongshim-shin-ramyun-noodle-soup-gourmet-spicy",
+   "https://migipedia.migros.ch/de/nongshim-shin-red-super-spicy",
+   "https://migipedia.migros.ch/de/nongshim-veggie-ramyun-noodle-soup",
+   "https://migipedia.migros.ch/de/nongshim-kimchi-soup"
+  ],
+  "products": [
+   {
+    "name": "Nongshim Shin Toomba 5 x 137 g",
+    "ean": null,
+    "url": "https://www.aktionis.ch/deals/nongshim-shintoomba-5x137g",
+    "seen": "Aktionis, Coop-Aktion Dezember 2026",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nongshim Shin Ramen 120 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nongshim-shin-ramen/p/4489853",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nongshim Shin Red Super Spicy 120 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/pantry/soups/clear-soup/nongshim-shin-red-super-spicy/p/6819748",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nongshim Veggie Ramen Soup 112 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/frozen-food-ready-made-meals/fresh-ready-made-products/asian-indian-meals/nongshim-veggie-ramen-soup/p/5625831",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nongshim Kimchi Ramen 120 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nongshim-kimchi-ramen/p/4489857",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nongshim Shin Ramyun",
+    "ean": "8801043150620",
+    "url": "https://world.openfoodfacts.org/product/8801043150620",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nongshim Soon Veggie Ramyun",
+    "ean": "8801043022705",
+    "url": "https://world.openfoodfacts.org/product/8801043022705",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nongshim Kimchi Ramen",
+    "ean": "8801043157742",
+    "url": "https://world.openfoodfacts.org/product/8801043157742",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Vollständige Zutatenlisten gelesen: Veggie und Shin Toomba auf der Seite zur Coop-Aktion vom Dezember 2026, die anderen Sorten bei Migipedia und Open Food Facts. Kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei, auch nicht beim cremigen Shin Toomba. Spuren davon sind möglich. Gilt nicht für Shin Ramyun Black und Spicy Chicken Big Cup, sie enthalten Fisch oder Crevetten."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Knorr Asia Noodles Beef Taste",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Knorr Asia Noodles Beef Taste 70 g"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/knorr-asia-noodles-beef-taste-pouch-instant-noodle-1-portion/p/4498441",
+   "https://world.openfoodfacts.org/product/8712100407079",
+   "https://world.openfoodfacts.org/product/8714100397459",
+   "https://world.openfoodfacts.org/product/8710522599976"
+  ],
+  "products": [
+   {
+    "name": "Knorr Asia Noodles Beef Taste 70 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/knorr-asia-noodles-beef-taste-pouch-instant-noodle-1-portion/p/4498441",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Knorr Asia Noodles Beef Taste",
+    "ean": "8712100407079",
+    "url": "https://world.openfoodfacts.org/product/8712100407079",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Vollständige Zutatenliste auf dem Packungsfoto von 2024 gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei, trotz «Rindfleischgeschmack». Woher die Aromen stammen, steht nicht auf der Liste. Andere Sorten können abweichen: Curry und Saté enthalten laut Packung Milcheiweiss."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Nissin Demae Ramen Sesame und Soba im Beutel (Classic, Chili)",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Demae Ramen Sesame 100 g",
+   "Nissin Soba Classic (Beutel)",
+   "Nissin Soba Chili (Beutel)"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nissin-demae-ramen-sesame/p/3022578",
+   "https://world.openfoodfacts.org/product/8712429350407",
+   "https://migipedia.migros.ch/de/nissin-demae-ramen-sesame",
+   "https://www.aktionis.ch/deals/nissin-soba-gebratene-nudeln-classic-trio-38",
+   "https://www.aktionis.ch/deals/nissin-soba-gebratene-nudeln-chili-trio-26"
+  ],
+  "products": [
+   {
+    "name": "Nissin Demae Ramen Sesame 100 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nissin-demae-ramen-sesame/p/3022578",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nissin Demae Ramen Sesame 100 g",
+    "ean": "8712429350407",
+    "url": "https://world.openfoodfacts.org/product/8712429350407",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nissin Soba gebratene Nudeln Classic Trio",
+    "ean": null,
+    "url": "https://www.aktionis.ch/deals/nissin-soba-gebratene-nudeln-classic-trio-38",
+    "seen": "Aktionis, Coop-Aktion ab 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nissin Soba gebratene Nudeln Chili Trio",
+    "ean": null,
+    "url": "https://www.aktionis.ch/deals/nissin-soba-gebratene-nudeln-chili-trio-26",
+    "seen": "Aktionis, Coop-Aktion ab 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollständige Zutatenlisten gelesen, Sesame auf dem Packungsfoto von 2026, Soba auf der Seite zur Coop-Aktion vom Dezember 2026: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Woher die Aromen stammen, steht nicht auf der Liste. Gilt nicht für den Becher Soba Classic, er enthält Hühnerfleischwürfel. Von den Sorten Spicy und Miso wurde keine vollständige Liste gesehen."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Prix Garantie Instant Noodles (Vegetable, Beef)",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Prix Garantie Instant Noodles Vegetable Taste 85 g",
+   "Prix Garantie Instant Noodles Beef Taste 85 g"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627537075481",
+   "https://world.openfoodfacts.org/product/0601534075450",
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/prix-garantie-instant-noodles-vegetarian/p/7305612",
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/prix-garantie-instant-noodles-beef/p/7305450",
+   "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/prix-garantie-instant-noodles-chicken/p/7305614"
+  ],
+  "products": [
+   {
+    "name": "Prix Garantie Instant Noodles Vegetable Taste 85 g",
+    "ean": "7627537075481",
+    "url": "https://world.openfoodfacts.org/product/7627537075481",
+    "seen": "Open Food Facts, Foto 2025-04",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Prix Garantie Instant Noodles Beef Taste 85 g",
+    "ean": null,
+    "url": "https://world.openfoodfacts.org/product/0601534075450",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Prix Garantie Instant Noodles Vegetarian 85 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/prix-garantie-instant-noodles-vegetarian/p/7305612",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Prix Garantie Instant Noodles Beef 85 g",
+    "ean": null,
+    "url": "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/prix-garantie-instant-noodles-beef/p/7305450",
+    "seen": "coop.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollständige Zutatenlisten auf den Packungsfotos gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei, auch nicht bei Beef Taste. Woher die Aromen stammen, steht nicht auf der Liste. Von der Sorte Chicken wurde nur ein Auszug der Liste gesehen, darin kein Huhn."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Onigiri Kürbis",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Zenbu Onigiri Kürbis 110 g"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627536470775",
+   "https://www.zenbu.ch/nachhaltigkeit/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Kürbis Onigiri 110 g",
+    "ean": "7627536470775",
+    "url": "https://world.openfoodfacts.org/product/7627536470775",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollständige Zutatenliste auf dem Packungsfoto von 2026 gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Gefüllt mit Kürbis und Ingwer, als «Limited Edition» bezeichnet. Produktionsland nach Angabe des Herstellers für frisches Sushi."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Gyoza mit Gemüse",
+  "sorts": [
+   "gyoza"
+  ],
+  "examples": [
+   "Zenbu Gyoza mit Gemüse"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627535872655",
+   "https://www.zenbu.ch/sushi/gyoza/",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Gyoza",
+    "ean": "7627535872655",
+    "url": "https://world.openfoodfacts.org/product/7627535872655",
+    "seen": "Open Food Facts, Foto 2024-03",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Zenbu Gyoza",
+    "ean": null,
+    "url": "https://www.zenbu.ch/sushi/gyoza/",
+    "seen": "Zenbu, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Vollständige Zutatenliste auf dem Packungsfoto von 2024 gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Gefüllt mit Kohl, Karotte, Zwiebel, Bambus und Pilzen. Spuren von Milch sind möglich."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Yolo Gyoza",
+  "sorts": [
+   "gyoza"
+  ],
+  "examples": [
+   "Yolo Gyoza 200 g"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534900045",
+   "https://world.openfoodfacts.org/product/7627534920302"
+  ],
+  "products": [
+   {
+    "name": "Yolo Gyoza 200 g",
+    "ean": "7627534900045",
+    "url": "https://world.openfoodfacts.org/product/7627534900045",
+    "seen": "Open Food Facts, Foto 2023-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Vollständige Zutatenliste auf dem Packungsfoto von 2023 gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Gefüllt mit einer Sojaprotein-Zubereitung. Deren natürliches Aroma ist nicht aufgeschlüsselt. Verkauf bei Coop über ein anderes Yolo-Produkt belegt, ob es die Gyoza noch gibt, wurde nicht geprüft."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Betty Bossi Karma Dim Sum mit Gemüse",
+  "sorts": [
+   "gyoza"
+  ],
+  "examples": [
+   "Betty Bossi Karma Dim Sum 160 g"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": "Vietnam",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613356166615"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Karma Dim Sum 160 g",
+    "ean": "7613356166615",
+    "url": "https://world.openfoodfacts.org/product/7613356166615",
+    "seen": "Open Food Facts, Foto 2023-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Vollständige Zutatenliste auf dem Packungsfoto von 2023 gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Teigtaschen mit Gemüse und Shiitake, «Hergestellt in Vietnam». Die Gewürzzubereitung ist nicht ganz aufgeschlüsselt."
+ },
+ {
+  "store": "coop",
+  "category": "asia",
+  "brandLabel": "Zenbu Bio Ramen Noodles",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Zenbu Bio Ramen Noodles 250 g"
+  ],
+  "ingredients": [],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/61058637",
+   "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
+  ],
+  "products": [
+   {
+    "name": "Zenbu Bio Ramen Noodles 250 g",
+    "ean": "61058637",
+    "url": "https://world.openfoodfacts.org/product/61058637",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollständige Zutatenliste auf dem Packungsfoto von 2026 gelesen: Weizenmehl, Wasser, Kochsalz. Nudeln ohne Suppe und ohne Würzbeutel.",
+  "noAnimal": true
+ },
+ {
+  "store": "aldi",
+  "category": "asia",
+  "brandLabel": "Snack Time Onigiri Lachs-Edamame",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Snack Time Onigiri Lachs-Edamame 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/snack-time-onigiri-lachs-edamame-000000000317257001"
+  ],
+  "products": [
+   {
+    "name": "Snack Time Onigiri Lachs-Edamame 100 g",
+    "ean": null,
+    "url": "https://www.aldi-suisse.ch/de/produkt/snack-time-onigiri-lachs-edamame-000000000317257001",
+    "seen": "aldi-suisse.ch, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur der Name ist bekannt, die Zutatenliste wurde nicht gesehen. Die Sorte Shiitake gibt es ebenfalls."
+ },
+ {
+  "store": "aldi",
+  "category": "asia",
+  "brandLabel": "Urban Bites Sushi Wrap Rauchlachs",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Urban Bites Sushi Wrap Rauchlachs"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs geräuchert, Art, Land und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061463411785"
+  ],
+  "products": [
+   {
+    "name": "Urban Bites Sushi Wrap Rauchlachs",
+    "ean": "4061463411785",
+    "url": "https://world.openfoodfacts.org/product/4061463411785",
+    "seen": "Open Food Facts, Eintrag ohne Foto",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur Name und Marke sind bekannt. Für die Smoked Salmon Bowl derselben Marke ist Lachs aus norwegischer ASC-Zucht belegt, für den Wrap nicht."
+ },
+ {
+  "store": "aldi",
+  "category": "asia",
+  "brandLabel": "Urban Bites Smoked Salmon Bowl",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Urban Bites Smoked Salmon Bowl 380 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs geräuchert (Salmo salar), Zucht, Norwegen, ASC"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061462928628"
+  ],
+  "products": [
+   {
+    "name": "Urban Bites Smoked Salmon Bowl 380 g",
+    "ean": "4061462928628",
+    "url": "https://world.openfoodfacts.org/product/4061462928628",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Rauchlachs 9 %. Enthält Joghurt ohne Herkunft und Eigelb aus Freilandhaltung."
+ },
+ {
+  "store": "aldi",
+  "category": "asia",
+  "brandLabel": "Good Choice Noodles Chicken Curry",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Good Choice Noodles Chicken Curry 400 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Rahm und Molke",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200422855"
+  ],
+  "products": [
+   {
+    "name": "Good Choice Noodles Chicken Curry 400 g",
+    "ean": "4099200422855",
+    "url": "https://world.openfoodfacts.org/product/4099200422855",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Pouletbrust gekocht 14 %, Rahm und Süssmolke, alles ohne Herkunftsangabe in der Zutatenliste."
+ },
+ {
+  "store": "aldi",
+  "category": "asia",
+  "brandLabel": "Good Choice Nasi Goreng mit Poulet",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Good Choice Nasi Goreng 350 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4069366312017"
+  ],
+  "products": [
+   {
+    "name": "Good Choice Nasi Goreng 350 g",
+    "ean": "4069366312017",
+    "url": "https://world.openfoodfacts.org/product/4069366312017",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Das Foto zeigt nur die Vorderseite («mit Poulet»), ohne Herkunft."
+ },
+ {
+  "store": "aldi",
+  "category": "asia",
+  "brandLabel": "Good Choice Chicken Tikka Masala, Chicken Curry und Chicken Satay",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Good Choice Chicken Tikka Masala 350 g",
+   "Good Choice Chicken Curry 350 g",
+   "Good Choice Chicken Satay 350 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200420806",
+   "https://world.openfoodfacts.org/product/4099200420820",
+   "https://world.openfoodfacts.org/product/4099200420776"
+  ],
+  "products": [
+   {
+    "name": "Good Choice Chicken Tikka Masala 350 g",
+    "ean": "4099200420806",
+    "url": "https://world.openfoodfacts.org/product/4099200420806",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Good Choice Chicken Curry 350 g",
+    "ean": "4099200420820",
+    "url": "https://world.openfoodfacts.org/product/4099200420820",
+    "seen": "Open Food Facts, Foto 2022-01",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Good Choice Chicken Satay 350 g",
+    "ean": "4099200420776",
+    "url": "https://world.openfoodfacts.org/product/4099200420776",
+    "seen": "Open Food Facts, Foto 2022-01",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Menüs mit Reis. Die Fotos zeigen nur die Vorderseite, ohne Herkunft des Poulets. Nur von 2022 und 2023 belegt."
+ },
+ {
+  "store": "aldi",
+  "category": "asia",
+  "brandLabel": "Asia Green Garden Thai Nudeln",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Asia Green Garden Thai Nudeln 330 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fischsauce",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Sardellenextrakt, Art, Fanggebiet und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061462607929"
+  ],
+  "products": [
+   {
+    "name": "Asia Green Garden Thai Nudeln 330 g",
+    "ean": "4061462607929",
+    "url": "https://world.openfoodfacts.org/product/4061462607929",
+    "seen": "Open Food Facts, Foto 2024-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Einzige tierische Zutat ist die Fischsauce mit Sardellenextrakt."
+ },
+ {
+  "store": "aldi",
+  "category": "asia",
+  "brandLabel": "Aldi Sushi mit Peperoni, Tofu und Gurke",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Aldi Sushi mit Peperoni, Tofu und Gurke 350 g"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": "Polen",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061459865738"
+  ],
+  "products": [
+   {
+    "name": "Sushi 350 g (5 Nigiri, 8 Hoso-Maki, 3 California-Rolls)",
+    "ean": "4061459865738",
+    "url": "https://world.openfoodfacts.org/product/4061459865738",
+    "seen": "Open Food Facts, Foto 2025-12",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollständige Zutatenliste auf dem Packungsfoto von 2025 gelesen: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Hersteller Sushi & Food Factor in Polen. Das Aroma in der Chilisauce ist nicht aufgeschlüsselt. Spuren von Fisch, Krebstieren, Milch und Ei sind möglich. Die Vorderseite mit dem genauen Namen wurde nicht gesehen."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Deluxe Sushi Japanese Style",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Deluxe Sushi Japanese Style 330 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs (Salmo salar), Zucht (intensive Aquakultur, Netzgehege), Norwegen, ASC"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Crevetten (Litopenaeus vannamei), Zucht (intensive Aquakultur, Teichwirtschaft), Vietnam, ASC"
+   }
+  ],
+  "producedIn": "Polen",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13220/s/sushi-japanese-style-0122085/category/57/",
+   "https://world.openfoodfacts.org/product/4056489668664"
+  ],
+  "products": [
+   {
+    "name": "Sushi Japanese Style 330 g",
+    "ean": "4056489668664",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13220/s/sushi-japanese-style-0122085/category/57/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Deluxe Sushi Japanese Style 330 g",
+    "ean": "4056489668664",
+    "url": "https://world.openfoodfacts.org/product/4056489668664",
+    "seen": "Open Food Facts, Foto 2024-09",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Lachs 21,2 %, Crevetten 3,2 %. Arten und Länder von der Packung 2024; die aktuelle Lidl-Seite nennt weiterhin ASC."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Sushi4You Sora Box",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi4You Sora 205 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs (Salmo salar), Zucht (intensive Aquakultur, Netzgehege), Norwegen, Färöer, Schottland oder Island, ASC"
+   },
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Echter Bonito (Katsuwonus pelamis), Wildfang, FAO 51 und/oder FAO 87, Umschliessungs- und Hebenetze, MSC"
+   }
+  ],
+  "producedIn": "Polen",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16528/s/sushi4you-manami-sora-box-0218512/category/57/",
+   "https://world.openfoodfacts.org/product/5905386402415"
+  ],
+  "products": [
+   {
+    "name": "Sushi4You Sora 205 g",
+    "ean": "5905386402415",
+    "url": "https://world.openfoodfacts.org/product/5905386402415",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Sushi4You Manami / Sora Box 205 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16528/s/sushi4you-manami-sora-box-0218512/category/57/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packung 2026: Lachs ASC, Bonito MSC. Enthält Frischkäse und Eigelbpulver, beides ohne Herkunftsangabe."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Select & Go Sushi Box Tokyo-Style",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Box Tokyo-Style 460 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land und Haltung nicht angegeben, Logos ASC und MSC auf der Packung ohne Zuordnung"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten, Art, Land und Haltung nicht angegeben, Logos ASC und MSC auf der Packung ohne Zuordnung"
+   },
+   {
+    "ingredient": "Surimi",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Surimi, Fischarten nicht angegeben, Logos ASC und MSC auf der Packung ohne Zuordnung"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13219/s/sushi-box-tokyo-style-0114168/category/57/"
+  ],
+  "products": [
+   {
+    "name": "Sushi Box Tokyo-Style 460 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13219/s/sushi-box-tokyo-style-0114168/category/57/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Die Packung bei Lidl trägt die Logos von ASC und MSC, ohne sie auf der Vorderseite einem Fisch zuzuordnen. Die Fischsorten sind nach dem Packungsbild eingetragen, eine aktuelle Zutatenliste wurde nicht gesehen."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Lidl Sushi Wraps Lachs",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi Wraps 210 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs (Salmo salar), Zucht, Norwegen, ASC"
+   }
+  ],
+  "producedIn": "Polen",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4056489714682"
+  ],
+  "products": [
+   {
+    "name": "Sushi Wraps 210 g",
+    "ean": "4056489714682",
+    "url": "https://world.openfoodfacts.org/product/4056489714682",
+    "seen": "Open Food Facts, Foto 2025-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Lachs 10 %. Enthält Frischkäsezubereitung 7 % ohne Herkunftsangabe. Im Lidl-Sortiment vom 17.12.2026 nicht aufgeführt."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Sushi4You Onigiri Lachs Edamame",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Sushi4You Onigiri Lachs Edamame 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Lachs, Zucht, ASC auf der Packung, Art und Land nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20971/s/sushi-4-you-onigiri-1000249/category/57/"
+  ],
+  "products": [
+   {
+    "name": "Sushi 4 You Onigiri 100 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20971/s/sushi-4-you-onigiri-1000249/category/57/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Das Packungsbild bei Lidl zeigt das ASC-Logo. Die Zutatenliste wurde nicht gesehen. Es gibt auch die Sorte Shiitake, auf deren Packung keine tierische Zutat genannt ist."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Sushi4You Onigiri Chicken Teriyaki",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Sushi4You Onigiri Chicken Teriyaki 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20971/s/sushi-4-you-onigiri-1000249/category/57/"
+  ],
+  "products": [
+   {
+    "name": "Sushi 4 You Onigiri 100 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20971/s/sushi-4-you-onigiri-1000249/category/57/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Nur die Vorderseite der Packung wurde gesehen. Die Herkunft des Poulets fehlt."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Asia 4 You Poke Bowl Salmon",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Asia 4 You Poke Bowl Salmon 250 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19853/s/asia-4-you-poke-bowl-salmon-chicken-1002341/category/57/"
+  ],
+  "products": [
+   {
+    "name": "Asia 4 You Poke Bowl Salmon, Chicken 250 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19853/s/asia-4-you-poke-bowl-salmon-chicken-1002341/category/57/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Lidl zeigt nur den Namen, ohne Packungsbild und Zutaten."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Asia 4 You Poke Bowl Chicken",
+  "sorts": [
+   "poke"
+  ],
+  "examples": [
+   "Asia 4 You Poke Bowl Chicken 250 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19853/s/asia-4-you-poke-bowl-salmon-chicken-1002341/category/57/"
+  ],
+  "products": [
+   {
+    "name": "Asia 4 You Poke Bowl Salmon, Chicken 250 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19853/s/asia-4-you-poke-bowl-salmon-chicken-1002341/category/57/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Lidl zeigt nur den Namen, ohne Packungsbild und Zutaten."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Chef Select Nasi Goreng und Bami Goreng mit Poulet",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Chef Select Nasi Goreng 350 g",
+   "Chef Select Bami Goreng 350 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13502/s/asiatische-fertiggerichte-0085237/category/170/",
+   "https://world.openfoodfacts.org/product/4335619317628"
+  ],
+  "products": [
+   {
+    "name": "Asiatische Fertiggerichte Nasi Goreng / Bami Goreng 350 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13502/s/asiatische-fertiggerichte-0085237/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Chef Select Nasi Goreng 350 g",
+    "ean": "4335619317628",
+    "url": "https://world.openfoodfacts.org/product/4335619317628",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Pouletfleisch ohne Herkunftsangabe in der Zutatenliste von Nasi Goreng (2026). Die Liste von Bami Goreng wurde nicht gesehen."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Chef Select Riz Casimir",
+  "sorts": [
+   "asia-gerichte"
+  ],
+  "examples": [
+   "Chef Select Riz Casimir 350 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Rahm und Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/20571054"
+  ],
+  "products": [
+   {
+    "name": "Chef Select Riz Casimir 350 g",
+    "ean": "20571054",
+    "url": "https://world.openfoodfacts.org/product/20571054",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Pouletfleischerzeugnis 30 %, «Hergestellt in der Schweiz». Die Herkunft des Poulets ist nicht angegeben. Nur von 2022 belegt."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Findus Mini Springrolls Poulet (bei Lidl)",
+  "sorts": [
+   "fruehlingsrollen"
+  ],
+  "examples": [
+   "Findus Mini Springrolls Poulet 300 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/17363/s/findus-mini-springrolls-poulet-5111082/category/67/",
+   "https://world.openfoodfacts.org/product/7613037602470"
+  ],
+  "products": [
+   {
+    "name": "Findus Mini Springrolls Poulet 300 g",
+    "ean": "7613037602470",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/17363/s/findus-mini-springrolls-poulet-5111082/category/67/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Findus Mini Spring Rolls Poulet 300 g",
+    "ean": "7613037602470",
+    "url": "https://world.openfoodfacts.org/product/7613037602470",
+    "seen": "Open Food Facts, Foto 2023-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Pouletfleischerzeugnis 15 %, auf dem Foto von 2023 ohne Herkunft des Fleisches."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Nissin Cup Noodles Tasty Chicken",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Cup Noodles Tasty Chicken 63 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hähnchenfleischpulver",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16306/s/nissin-cup-noodles-0183835/category/170/",
+   "https://migipedia.migros.ch/de/nissin-cup-noodles-chicken-classic-asian-style",
+   "https://de.nissin-foods.eu/products/nissin-cup-noodles-spicy"
+  ],
+  "products": [
+   {
+    "name": "Nissin Cup Noodles Chicken, Shrimps, Spicy 63 g, 66 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16306/s/nissin-cup-noodles-0183835/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten und Produktionsland von Migipedia für dieselbe Sorte. Die Sorte Hot Chili Spicy enthält laut Hersteller keine tierischen Allergene; ihre Zutatenliste wurde nicht gesehen."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Nissin Cup Noodles Roasted Duck",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Cup Noodles Roasted Duck"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Entenfleischpulver",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Hühnerfleischpulver",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16306/s/nissin-cup-noodles-0183835/category/170/",
+   "https://world.openfoodfacts.org/product/5997523313333"
+  ],
+  "products": [
+   {
+    "name": "Nissin Cup Noodles Chicken, Shrimps, Spicy 63 g, 66 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16306/s/nissin-cup-noodles-0183835/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nissin Cup Noodles Duck 65 g",
+    "ean": "5997523313333",
+    "url": "https://world.openfoodfacts.org/product/5997523313333",
+    "seen": "Open Food Facts, Foto 2025-03",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Entenfleischpulver 0,02 %, dazu Hühnerfleischpulver und Milcheiweiss, alles ohne Herkunft. Auf der Packung: «Hergestellt in Ungarn»."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Nissin Cup Noodles Soy Sauce Shrimps",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Cup Noodles Soy Sauce Shrimps"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten, Art, Land und Label nicht angegeben"
+   },
+   {
+    "ingredient": "Fisch",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Fisch-Erzeugnis (laut Allergenliste), Art und Fanggebiet nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16306/s/nissin-cup-noodles-0183835/category/170/",
+   "https://de.nissin-foods.eu/products/nissin-cup-noodles-shrimps",
+   "https://migipedia.migros.ch/de/nissin-cup-noodles-chicken-classic-asian-style"
+  ],
+  "products": [
+   {
+    "name": "Nissin Cup Noodles Chicken, Shrimps, Spicy 63 g, 66 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16306/s/nissin-cup-noodles-0183835/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Der Hersteller nennt Crevetten sowie Fisch und Krebstiere als Allergene. Die Zutatenliste wurde nicht gesehen. Ungarn ist das Produktionsland der anderen Cup Noodles."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Nissin Demae Ramen Beef",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Demae Ramen Beef 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleischextrakt und Rinderfett",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16305/s/nissin-soba-cup-noodles-0178298/category/170/",
+   "https://migipedia.migros.ch/de/nissin-demae-ramen-beef-flavour"
+  ],
+  "products": [
+   {
+    "name": "Nissin Soba Cup Noodles diverse Sorten, Demae Ramen 100 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16305/s/nissin-soba-cup-noodles-0178298/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lidl zeigt die Packung bei den Nissin-Nudeln. Zutaten und Produktionsland von Migipedia für dieselbe Sorte. Demae Ramen Spicy trägt das V-Label vegetarisch."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Nissin Demae Ramen Chicken",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Demae Ramen Chicken 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hühnerfleischpulver",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16305/s/nissin-soba-cup-noodles-0178298/category/170/",
+   "https://migipedia.migros.ch/de/nissin-demae-ramen-chicken"
+  ],
+  "products": [
+   {
+    "name": "Nissin Soba Cup Noodles diverse Sorten, Demae Ramen 100 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16305/s/nissin-soba-cup-noodles-0178298/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lidl zeigt die Packung bei den Nissin-Nudeln. Zutaten und Produktionsland von Migipedia für dieselbe Sorte. Bei Soba Sukiyaki Beef und Yakitori Chicken wurde die Zutatenliste nicht gesehen."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Sushi4You Manami Box",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi4You Manami 205 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land, Haltung und Label nicht gesehen"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten, Art, Land, Haltung und Label nicht gesehen"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16528/s/sushi4you-manami-sora-box-0218512/category/57/"
+  ],
+  "products": [
+   {
+    "name": "Sushi4You Manami / Sora Box 205 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16528/s/sushi4you-manami-sora-box-0218512/category/57/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur die Vorderseite der Packung auf dem Bild bei Lidl gesehen: Maki und Nigiri mit Lachs und Crevette. Die Zutatenliste fehlt."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Knorr Asia Noodles (Vegetable, Beef Taste)",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Knorr Asia Noodles Vegetable",
+   "Knorr Asia Noodles Beef Taste"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11526/s/knorr-asia-noodles-0003495/category/170/",
+   "https://world.openfoodfacts.org/product/8712100407079",
+   "https://migipedia.migros.ch/de/knorr-asia-noodles-vegetable-taste",
+   "https://world.openfoodfacts.org/product/8714100396575"
+  ],
+  "products": [
+   {
+    "name": "Knorr Asia Noodles diverse Sorten 70 g, 75 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11526/s/knorr-asia-noodles-0003495/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Knorr Asia Noodles Beef Taste",
+    "ean": "8712100407079",
+    "url": "https://world.openfoodfacts.org/product/8712100407079",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lidl zeigt die Packungen, aber keine Zutaten. Die vollständigen Listen stammen von Migipedia (Vegetable) und vom Packungsfoto 2024 (Beef): kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Woher die Aromen stammen, steht nicht auf der Liste. Für Chicken Taste wurde nur die Liste einer anders gestalteten Packung gesehen."
+ },
+ {
+  "store": "lidl",
+  "category": "asia",
+  "brandLabel": "Nissin Demae Ramen Sesame",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Demae Ramen Sesame 100 g"
+  ],
+  "ingredients": [],
+  "noAnimal": true,
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16305/s/nissin-soba-cup-noodles-0178298/category/170/",
+   "https://world.openfoodfacts.org/product/8712429350407",
+   "https://migipedia.migros.ch/de/nissin-demae-ramen-sesame"
+  ],
+  "products": [
+   {
+    "name": "Nissin Soba Cup Noodles diverse Sorten, Demae Ramen 100 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16305/s/nissin-soba-cup-noodles-0178298/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-17",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Nissin Demae Ramen Sesame 100 g",
+    "ean": "8712429350407",
+    "url": "https://world.openfoodfacts.org/product/8712429350407",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Lidl zeigt die Packung. Die vollständige Zutatenliste stammt vom Packungsfoto 2026: kein Fleisch, kein Fisch, keine Krebstiere, keine Milch und kein Ei. Woher die Aromen stammen, steht nicht auf der Liste. Von der Sorte Spicy wurde keine Liste gesehen."
+ },
+ {
+  "store": "denner",
+  "category": "asia",
+  "brandLabel": "Mowi Sushi Set",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Mowi Sushi Set Weihnachtsbaum 646 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land und Label nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.denner.ch/de/aktionen/mowi-sushi-set~p1103646"
+  ],
+  "products": [
+   {
+    "name": "Mowi Sushi Set Weihnachtsbaum 646 g",
+    "ean": null,
+    "url": "https://www.denner.ch/de/aktionen/mowi-sushi-set~p1103646",
+    "seen": "denner.ch, Aktion 17.12. bis 23.12.2026",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Aktion bei Denner, Artikelnummer 1103646. Das Packungsbild zeigt Nigiri und Maki mit Lachs, einige mit einer weissen Creme, und Gemüse-Maki. Zutaten, Herkunft und Label stehen nicht auf der Seite."
+ },
+ {
+  "store": "denner",
+  "category": "asia",
+  "brandLabel": "Mowi Onigiri Lachs Teriyaki",
+  "sorts": [
+   "onigiri"
+  ],
+  "examples": [
+   "Mowi Onigiri Lachs Teriyaki 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs roh, Art, Land und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Polen",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.denner.ch/fr/actions/mowi-onigiri-saumon-teryiaki~p1103439",
+   "https://www.knuspr.de/94643-mowi-onigiri-teriyaki-100g"
+  ],
+  "products": [
+   {
+    "name": "Mowi Onigiri Saumon Teriyaki 100 g",
+    "ean": null,
+    "url": "https://www.denner.ch/fr/actions/mowi-onigiri-saumon-teryiaki~p1103439",
+    "seen": "denner.ch, Suchauszug 2026-12-17, Seite nicht mehr abrufbar",
+    "checked": "2026-12-17"
+   },
+   {
+    "name": "Mowi Onigiri Teriyaki 100 g",
+    "ean": null,
+    "url": "https://www.knuspr.de/94643-mowi-onigiri-teriyaki-100g",
+    "seen": "knuspr.de, Suchauszug 2026-12-17",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Denner führte das Produkt als Aktion, Artikelnummer 1103439. Lachs rund 14 % und Herstellung in Polen laut einem deutschen Händler."
+ },
+ {
+  "store": "denner",
+  "category": "asia",
+  "brandLabel": "Asia Gourmet Gyoza mit Gemüse und Poulet",
+  "sorts": [
+   "gyoza"
+  ],
+  "examples": [
+   "Asia Gourmet Gyoza Teigtaschen mit Gemüse und Poulet 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610745218542"
+  ],
+  "products": [
+   {
+    "name": "Asia Gourmet Gyoza Teigtaschen mit Gemüse und Poulet 500 g",
+    "ean": "7610745218542",
+    "url": "https://world.openfoodfacts.org/product/7610745218542",
+    "seen": "Open Food Facts, Foto 2022-07 mit Denner-Preisschild",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Das Foto zeigt nur die Vorderseite. Die Herkunft des Poulets fehlt. Nur von 2022 belegt."
+ },
+ {
+  "store": "denner",
+  "category": "asia",
+  "brandLabel": "House of Momos Teigtaschen mit Rindfleisch",
+  "sorts": [
+   "gyoza"
+  ],
+  "examples": [
+   "House of Momos Teigtaschen mit Rindfleisch 280 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («100 % Schweizer Fleisch» auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aktionis.ch/deals/house-of-momos-momos-mit-rindfleisch-13",
+   "https://www.aktionis.ch/deals/house-of-momos-momos-mit-rindfleisch"
+  ],
+  "products": [
+   {
+    "name": "House of Momos Teigtaschen mit Rindfleisch 8 Stück, 280 g",
+    "ean": null,
+    "url": "https://www.aktionis.ch/deals/house-of-momos-momos-mit-rindfleisch-13",
+    "seen": "Aktionis, Denner-Aktion November 2026",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Die Packung auf dem Aktionsbild trägt «100 % Schweizer Fleisch». Ein Label ist nicht genannt, die Zutatenliste wurde nicht gesehen. Es gibt auch vegetarische Momos."
+ },
+ {
+  "store": "denner",
+  "category": "asia",
+  "brandLabel": "Sushi4You Satoru",
+  "sorts": [
+   "sushi"
+  ],
+  "examples": [
+   "Sushi4You Satoru 400 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Lachs, Art, Land, Haltung und Label nicht angegeben"
+   },
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Crevetten, Art, Land, Haltung und Label nicht angegeben"
+   }
+  ],
+  "producedIn": "Polen",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aktionis.ch/deals/sushi-4-you-satoru"
+  ],
+  "products": [
+   {
+    "name": "Sushi 4 you Satoru 400 g",
+    "ean": null,
+    "url": "https://www.aktionis.ch/deals/sushi-4-you-satoru",
+    "seen": "Aktionis, Denner-Aktion Dezember 2026",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Box mit California Rolls, Futomaki, Hosomaki und Nigiri. Lachs und Crevette sind nach dem Packungsbild eingetragen, ob die Rollen weitere Fische enthalten, ist nicht lesbar. Auf der Vorderseite steht «Hergestellt in Polen», die Zutatenliste wurde nicht gesehen."
+ },
+ {
+  "store": "denner",
+  "category": "asia",
+  "brandLabel": "Nissin Demae Ramen Chicken",
+  "sorts": [
+   "ramen"
+  ],
+  "examples": [
+   "Nissin Demae Ramen Chicken 5 x 100 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hühnerfleischpulver",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Ungarn",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aktionis.ch/deals/nissin-instant-noodle-soup-demae-ramen-8",
+   "https://migipedia.migros.ch/de/nissin-demae-ramen-chicken"
+  ],
+  "products": [
+   {
+    "name": "Nissin Instant Noodle Soup Demae Ramen Poulet 5 x 100 g",
+    "ean": null,
+    "url": "https://www.aktionis.ch/deals/nissin-instant-noodle-soup-demae-ramen-8",
+    "seen": "Aktionis, Denner-Aktion Dezember 2026",
+    "checked": "2026-12-17"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Denner-Aktion im Dezember 2026 für den Fünferpack. Zutaten (Hühnerfleischpulver) und Produktionsland von Migipedia für dieselbe Sorte, die Herkunft des Fleisches fehlt."
+ }
+]
