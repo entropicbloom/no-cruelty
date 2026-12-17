@@ -85,6 +85,14 @@ SOURCES = [
         "year": "2026",
         "scale": "0 bis 10 Punkte für die Tierwohl-Vorgaben von Zertifikaten für Zuchtfisch, mehr ist besser. Bewertet die Richtlinien, nicht die Farmen.",
     },
+    {
+        "id": "fair-fish-catch",
+        "name": "fair-fish database, WelfareCheck catch",
+        "publisher": "fair-fish international association, CC BY 4.0",
+        "url": "https://fair-fish-database.net/",
+        "year": "abgerufen am 17.12.2026",
+        "scale": "0 bis 10 Punkte für eine Fischart mit einer Fangmethode, mehr ist besser. Zählt, wie viele von 10 Schritten vom Suchen der Fische bis zum Töten gut abschneiden. Erst wenige Kombinationen geprüft, mit den anderen Skalen nicht vergleichbar.",
+    },
 ]
 
 CATEGORY_NOTES = {
@@ -96,7 +104,7 @@ CATEGORY_NOTES = {
     "turkey": "Die Werte für Truthahn beruhen auf STS-Punkten von 2023 (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "lamb": "Die Werte für Lamm beruhen auf dem STS-Wert von 2023 für Schweizer Lamm (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "other_meat": "Für Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung von Labels.",
-    "fish_seafood": "Für Wildfang gibt es keine Tierwohl-Bewertung, MSC bewertet Bestände, nicht das Tierwohl. Zuchtfisch-Zertifikate wie ASC bewertet das Aquatic Life Institute, Bio Suisse und EU-Bio sind dort nicht enthalten.",
+    "fish_seafood": "Für Wildfang gibt es kaum Tierwohl-Bewertungen: fair-fish hat erst einzelne Arten mit einer Fangmethode geprüft, und MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Zuchtfisch-Zertifikate wie ASC bewertet das Aquatic Life Institute, Bio Suisse und EU-Bio sind dort nicht enthalten.",
     "cheese": "Käse, Butter und Joghurt übernehmen die Milch-Bewertung des Labels. Das gilt nur für Kuhmilch.",
     "cream_butter": "Butter und Rahm übernehmen die Milch-Bewertung des Labels.",
     "yogurt_quark": "Joghurt und Quark übernehmen die Milch-Bewertung des Labels.",
@@ -183,15 +191,20 @@ def corrected_entries():
         if extra:
             by_id[i]["noteDe"] = f"{by_id[i].get('noteDe') or ''} {extra}".strip()
         by_id[i]["evidence"] = list(dict.fromkeys(by_id[i].get("evidence", []) + urls))
+    added = [(make_id(a), dict(a)) for a in C.ADD]
+    unknown = C.REPLACED - set(by_id) - {i for i, _ in added}
+    if unknown:
+        sys.exit(f"replaced ids that do not exist: {sorted(unknown)}")
     for i in C.REMOVE:
         del by_id[i]
-    out = [(i, e, C.LABELS.get(i)) for i, e in by_id.items()]
-    for a in C.ADD:
-        a = dict(a)
+    out = [(i, e, C.LABELS.get(i)) for i, e in by_id.items() if i not in C.REPLACED]
+    for i, a in added:
+        if i in C.REPLACED:
+            continue
         label = a.pop("_label", None)
         if isinstance(a.get("evidence"), str) and a["evidence"].startswith("@"):
             a["evidence"] = list(by_id[a["evidence"][1:]].get("evidence", []))
-        out.append((make_id(a), a, label))
+        out.append((i, a, label))
     for i, e, _ in out:
         C.estimate_entry(i, e)
     return out
@@ -227,7 +240,7 @@ for iid, e, label_fix in corrected_entries():
     it["sorts"] = SORTS.sorts_of(it, e.get("sorts"))
     # every recorded product name, for the search; label and examples are searched anyway
     shown = f"{it['label']} {it['examples'] or ''}".lower()
-    names = dict.fromkeys(str(n).strip() for n in [*(e.get("names") or []), *(p.get("name") for p in e.get("products") or [])] if n)
+    names = dict.fromkeys(re.sub(r"\s*\((?:Open Food Facts|OFF)[^)]*\)", "", str(n)).strip() for n in [*(e.get("names") or []), *(p.get("name") for p in e.get("products") or [])] if n)
     it["search"] = " | ".join(n for n in names if n.lower() not in shown) or None
     mb = e.get("mappingBasis")
     if isinstance(mb, dict):
@@ -305,6 +318,25 @@ for iid, e, label_fix in corrected_entries():
     if it["kind"] == "estimate":
         it["grade"] = None  # an assumption, not a rating of this product
     items.append(it)
+
+# Wild fish: catch method and what is known about it (research/wild-fish.json). No points on our scales;
+# the fair-fish score is shown only where it exists for that species and the stated method.
+_by_id = {i["id"]: i for i in items}
+for w in json.loads((R / "wild-fish.json").read_text()):
+    it = _by_id.get(w["id"])
+    if it is None:
+        if w["id"] not in C.REPLACED:
+            problems.append(f"wild-fish.json: {w['id']} {w['label']} is not in the catalog")
+        continue
+    old = it["note"] or ""
+    for s in (C._WILD_BASE, C.WILD):
+        old = old.replace(s, "")
+    it["note"] = re.sub(r"\s+", " ", f"{w['note']} {old}").strip()
+    it["catch"] = w["catch"]
+    if w["url"] and not w["fairFish"]:
+        it["catchUrl"] = w["url"]
+    if w["fairFish"]:
+        it.update(fairFish=w["fairFish"], sourceId="fair-fish-catch", sourceUrl=w["fairFish"]["url"])
 
 ids = Counter(i["id"] for i in items)
 dupes = [k for k, v in ids.items() if v > 1]

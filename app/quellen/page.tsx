@@ -119,9 +119,18 @@ export default function Quellen() {
             </dd>
           </div>
           <div>
+            <dt className="font-medium">Wildfang</dt>
+            <dd className="text-muted">
+              MSC prüft Bestände und Fischerei, macht aber keine Vorgaben zum Tierwohl beim Fang. Deshalb zeigen wir keinen
+              Tierwohl-Wert, sondern die Fangmethode, wenn der Händler sie nennt. fair-fish hat erst einzelne Fischarten mit einer
+              Fangmethode geprüft. Passt beides zum Produkt, steht die Punktzahl von 0 bis 10 beim Eintrag, etwa 1 für Bonito von
+              Angelrute und Handleine und 0 für Sardinen aus Ringwaden.
+            </dd>
+          </div>
+          <div>
             <dt className="font-medium">Ohne Bewertung</dt>
             <dd className="text-muted">
-              Für Wildfang, Kaninchen, Wild, Ziege, Pferd, Ente, importiertes Lamm sowie Schaf-, Ziegen- und Büffelmilch gibt es
+              Für Kaninchen, Wild, Ziege, Pferd, Ente, importiertes Lamm sowie Schaf-, Ziegen- und Büffelmilch gibt es
               keine Tierwohl-Bewertung. Diese Produkte stehen trotzdem in der Liste, damit du siehst, was es gibt. Wo
               Tierschutzorganisationen, Gesetze oder Händler etwas Belegtes dazu sagen, steht es als Hinweis beim Eintrag,
               ohne Punkte.

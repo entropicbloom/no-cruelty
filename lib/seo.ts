@@ -47,6 +47,7 @@ export function pageMetadata({
 
 /** One line on how an item is rated, as on its tile: grade or score, what it is rated as, origin. */
 export function verdictText(it: ShopItem): string {
+  if (it.fairFish) return `Wildfang, fair-fish: ${it.fairFish.score} von 10 Punkten für Fischart und Fangmethode`;
   if (it.kind === "none") return "Ohne Tierwohl-Bewertung";
   if (it.kind === "estimate") return `Tierwohl geschätzt, etwa ${welfareScore(it.points!)} von 100 (${it.ratedAs})`;
   const min = it.kind === "floor" ? "mindestens " : "";

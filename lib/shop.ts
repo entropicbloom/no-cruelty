@@ -59,18 +59,22 @@ export function rank(items: ShopItem[]): ShopItem[] {
   return [...items].sort((a, b) => sortKey(a) - sortKey(b) || a.label.localeCompare(b.label, "de"));
 }
 
-/** Ranked items of one page, split as shown: STS-rated, farmed fish (ALI), estimates, unrated, and the best choice. */
+/** Ranked items of one page, split as shown: STS-rated, farmed fish (ALI), estimates, wild fish, unrated, and the best choice. */
 export function ranking(items: ShopItem[]) {
   const ranked = rank(items);
   const rated = ranked.filter((i) => i.kind !== "none" && i.kind !== "estimate");
   const sts = rated.filter((i) => i.points != null);
   const ali = rated.filter((i) => i.points == null && i.aliScore != null);
   const estimated = ranked.filter((i) => i.kind === "estimate");
-  const unrated = ranked.filter((i) => i.kind === "none" || (i.points == null && i.aliScore == null));
+  const open = ranked.filter((i) => i.kind === "none" || (i.points == null && i.aliScore == null));
+  // Wild fish has no score on our scales: own section, the few with a fair-fish score first
+  const isWild = (i: ShopItem) => i.fishType === "wild";
+  const wild = open.filter(isWild).sort((a, b) => (b.fairFish?.score ?? 0) - (a.fairFish?.score ?? 0));
+  const unrated = open.filter((i) => !isWild(i));
   // Best choice: everything tied with the first entry of the main list (max. 3); never an estimate
   const main = sts.length ? sts : ali;
   const best = main.filter((i) => sortKey(i) === sortKey(main[0])).slice(0, 3);
-  return { ranked, sts, ali, estimated, unrated, main, best, rest: main.slice(best.length) };
+  return { ranked, sts, ali, estimated, wild, unrated, main, best, rest: main.slice(best.length) };
 }
 
 /** What the search of a store page needs, without the rest of the catalog. */

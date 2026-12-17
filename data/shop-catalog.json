@@ -44,6 +44,14 @@
    "url": "https://www.ali.fish/resource-library/benchmark-2026",
    "year": "2026",
    "scale": "0 bis 10 Punkte für die Tierwohl-Vorgaben von Zertifikaten für Zuchtfisch, mehr ist besser. Bewertet die Richtlinien, nicht die Farmen."
+  },
+  {
+   "id": "fair-fish-catch",
+   "name": "fair-fish database, WelfareCheck catch",
+   "publisher": "fair-fish international association, CC BY 4.0",
+   "url": "https://fair-fish-database.net/",
+   "year": "abgerufen am 17.12.2026",
+   "scale": "0 bis 10 Punkte für eine Fischart mit einer Fangmethode, mehr ist besser. Zählt, wie viele von 10 Schritten vom Suchen der Fische bis zum Töten gut abschneiden. Erst wenige Kombinationen geprüft, mit den anderen Skalen nicht vergleichbar."
   }
  ],
  "categoryNotes": {
@@ -55,7 +63,7 @@
   "turkey": "Die Werte für Truthahn beruhen auf STS-Punkten von 2023 (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
   "lamb": "Die Werte für Lamm beruhen auf dem STS-Wert von 2023 für Schweizer Lamm (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
   "other_meat": "Für Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung von Labels.",
-  "fish_seafood": "Für Wildfang gibt es keine Tierwohl-Bewertung, MSC bewertet Bestände, nicht das Tierwohl. Zuchtfisch-Zertifikate wie ASC bewertet das Aquatic Life Institute, Bio Suisse und EU-Bio sind dort nicht enthalten.",
+  "fish_seafood": "Für Wildfang gibt es kaum Tierwohl-Bewertungen: fair-fish hat erst einzelne Arten mit einer Fangmethode geprüft, und MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Zuchtfisch-Zertifikate wie ASC bewertet das Aquatic Life Institute, Bio Suisse und EU-Bio sind dort nicht enthalten.",
   "cheese": "Käse, Butter und Joghurt übernehmen die Milch-Bewertung des Labels. Das gilt nur für Kuhmilch.",
   "cream_butter": "Butter und Rahm übernehmen die Milch-Bewertung des Labels.",
   "yogurt_quark": "Joghurt und Quark übernehmen die Milch-Bewertung des Labels.",
@@ -2374,7 +2382,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Für Wildlachs gibt es keine Punktzahl. Laut Migros gefangen mit Kiemennetzen. Darin bleiben die Fische mit dem Kopf stecken, laut fishcount viele Stunden oder sogar Tage.",
    "evidence": [
     "https://migipedia.migros.ch/de/migros-msc-wildlachsfilet-mit-haut",
     "https://migipedia.migros.ch/de/migros-wildlachs-sockeye-alaska?community=qanda",
@@ -2386,7 +2394,9 @@
    "sorts": [
     "lachs"
    ],
-   "search": null
+   "search": null,
+   "catch": "Kiemennetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet"
   },
   {
    "id": "mi9782b99a",
@@ -2406,7 +2416,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Für Alaska-Seelachs gibt es keine Punktzahl. Laut Migros gefangen mit Schleppnetzen. Laut fishcount kann ein Schleppzug viele Stunden dauern, die Fische werden im Netz zusammengedrückt.",
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-msc-fish-fingers-alaska-pollack",
     "https://migipedia.migros.ch/en/pelican-filets-gourmet-msc-bordelaise-alaska-pollack",
@@ -2419,7 +2429,9 @@
     "fischstaebchen",
     "kabeljau"
    ],
-   "search": null
+   "search": null,
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl"
   },
   {
    "id": "mi7d378b2f",
@@ -2429,7 +2441,7 @@
    "label": "Pelican MSC Kabeljau",
    "examples": null,
    "packName": "Pelican MSC Kabeljau Rückenfilet / Fischstäbchen Atlantischer Dorsch (wild)",
-   "origin": "Atlantik",
+   "origin": "Pazifik, Atlantik",
    "kind": "none",
    "grade": null,
    "points": null,
@@ -2439,7 +2451,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Für Kabeljau gibt es keine Punktzahl. Das Rückenfilet stammt laut Migros aus Schleppnetzen, der Dorsch in den Fischstäbchen aus Schleppnetzen, Wadennetzen oder von Haken und Langleinen.",
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-msc-cod-atlantic-back-fillet-165004700000",
     "https://migipedia.migros.ch/en/pelican-fish-fingers-breaded-atlantic-cod",
@@ -2450,7 +2462,9 @@
    "sorts": [
     "kabeljau"
    ],
-   "search": null
+   "search": null,
+   "catch": "Schleppnetze, Fischstäbchen auch Wadennetze oder Langleinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl"
   },
   {
    "id": "mife7b51ca",
@@ -2707,7 +2721,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Für Egli aus Wildfang gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden.",
    "evidence": [
     "https://migipedia.migros.ch/en/msc-eglifilets-500g-block",
     "https://fair-fish.net/page/QK6/which-labels",
@@ -2717,7 +2731,8 @@
    "sorts": [
     "suesswasserfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": null
   },
   {
    "id": "mi5d990b77",
@@ -5631,7 +5646,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Verschiedene Fischarten in einer Zeile. Eine Punktzahl gibt es nur für einzelne Arten mit bekannter Fangmethode.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/ganze-fische-filets/prix-garantie-wildlachsfilet-msc/p/6614293",
     "https://www.coop.ch/en/food/meat-fish/packaged-fish/smoked-fish/prix-garantie-msc-sockeye-smoked-salmon/p/6539224",
@@ -5641,7 +5656,8 @@
    ],
    "confidence": "high",
    "sorts": [],
-   "search": null
+   "search": null,
+   "catch": null
   },
   {
    "id": "co58e5219f",
@@ -7222,7 +7238,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Für Alaska-Seelachs gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden. MSC-Alaska-Seelachs stammt fast immer aus Schleppnetzen. Laut fishcount kann ein Schleppzug viele Stunden dauern, die Fische werden im Netz zusammengedrückt.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/golden-seafood-alaska-seelachsfilets-000000000000444402",
     "https://fair-fish.net/page/QK6/which-labels",
@@ -7232,7 +7248,9 @@
    "sorts": [
     "kabeljau"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl"
   },
   {
    "id": "al5d504932",
@@ -7252,7 +7270,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Für Weissen Thun gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden. MSC-Fischereien fangen ihn mit Langleinen, Schleppangeln und Angelruten.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041",
     "https://fair-fish.net/page/QK6/which-labels",
@@ -7262,7 +7280,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fisheries.msc.org/en/fisheries/@@search?q=Thunnus+alalunga"
   },
   {
    "id": "ale16e2263",
@@ -7282,7 +7302,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Für Wildlachs gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden. In Kiemennetzen hängen Fische laut fishcount viele Stunden oder sogar Tage, an Schleppangeln kommen sie schneller an Bord.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041",
     "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504",
@@ -7293,7 +7313,9 @@
    "sorts": [
     "lachs"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet"
   },
   {
    "id": "li57282e6f",
@@ -9138,7 +9160,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Sieben Arten in einer Zeile. Eine Punktzahl gibt es nur für einzelne Arten mit bekannter Fangmethode.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14455/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15978/",
@@ -9151,7 +9173,8 @@
    ],
    "confidence": "high",
    "sorts": [],
-   "search": null
+   "search": null,
+   "catch": null
   },
   {
    "id": "liae45b8f8",
@@ -9171,7 +9194,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Drei Arten in einer Zeile, ohne Zertifikat. Für sie gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden.",
    "evidence": [
     "https://www.lidl.ch/p/de-CH/deluxe-pulpotentakel/p10062493",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16406/",
@@ -9184,7 +9207,8 @@
     "muscheln",
     "suesswasserfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": null
   },
   {
    "id": "de0700b47f",
@@ -10812,7 +10836,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Für Wildlachs gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden. Alaska-Lachs aus MSC-Fischereien wird mit Kiemennetzen, Ringwaden und Schleppangeln gefangen.",
    "evidence": [
     "https://www.denner.ch/de/aktionen/ancora-alaska-wildlachs~p1003584",
     "https://fair-fish.net/page/QK6/which-labels",
@@ -10822,7 +10846,9 @@
    "sorts": [
     "lachs"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fisheries.msc.org/en/fisheries/@@search?q=Oncorhynchus+nerka"
   },
   {
    "id": "dec2c4694f",
@@ -10842,7 +10868,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt.",
+   "note": "Drei Fischarten in einer Zeile, Fangmethode online nicht gefunden. Für Kabeljau und Alaska-Seelachs gibt es keine Punktzahl.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7617100309785",
     "https://world.openfoodfacts.org/product/4014760001548",
@@ -10855,7 +10881,9 @@
    "sorts": [
     "kabeljau"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl"
   },
   {
    "id": "de68eb7faa",
@@ -16703,7 +16731,7 @@
     "pouletsandwich",
     "eiersandwich"
    ],
-   "search": "Wrap Poulet Curry (175 g) | Sandwich poulet oeufs (160 g) | Sandwich poulet moutarde (OFF 2022)"
+   "search": "Wrap Poulet Curry (175 g) | Sandwich poulet oeufs (160 g) | Sandwich poulet moutarde"
   },
   {
    "id": "miecbf0cc1",
@@ -16736,7 +16764,7 @@
    "sorts": [
     "pouletsandwich"
    ],
-   "search": "M-Budget Sandwich Chicken (205 g) | M-Budget Sandwich Chicken Curry (OFF 2025) | M-Budget Sandwich mit Salami (165 g) | M-Budget Zöpfli Vorderschinken (170 g)"
+   "search": "M-Budget Sandwich Chicken (205 g) | M-Budget Sandwich mit Salami (165 g) | M-Budget Zöpfli Vorderschinken (170 g)"
   },
   {
    "id": "mi10062705",
@@ -16763,7 +16791,7 @@
    ],
    "confidence": "low",
    "sorts": [],
-   "search": "Baguette salami (Open Food Facts, erfasst 2022)"
+   "search": null
   },
   {
    "id": "mi061d81fa",
@@ -16783,7 +16811,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs 26 % (Atlantischer Lachs, Zucht): Norwegen, Zucht. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs 26 % (Atlantischer Lachs, Zucht): Norwegen, Zucht. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://produkte.migros.ch/annas-best-asc-sandwich-lachs",
     "https://produkte.migros.ch/annas-best-asc-sandwich-lachs-130431100000",
@@ -16812,7 +16840,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon / Echter Bonito (Katsuwonus pelamis): westlicher Pazifik, Wildfang / océan Pacifique occidental, sauvage. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon / Echter Bonito (Katsuwonus pelamis): westlicher Pazifik, Wildfang / océan Pacifique occidental, sauvage. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://produkte.migros.ch/sandwich-thon-tomates",
     "https://produits.migros.ch/sandwich-thon-oeufs-et-olives",
@@ -16912,7 +16940,7 @@
    ],
    "confidence": "medium",
    "sorts": [],
-   "search": "Migros Daily Sandwich Rauchkäse mit Tomaten & Peperoni (OFF 2026) | Migros Daily Baguette Caprese mit Pesto & Rucola (OFF 2023)"
+   "search": null
   },
   {
    "id": "mi7cf27d62",
@@ -17296,7 +17324,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841093866",
     "https://world.openfoodfacts.org/product/7624841094313",
@@ -17368,7 +17396,7 @@
    "sorts": [
     "schinkensandwich"
    ],
-   "search": "Select & Go XXL Baguette Salami & Fleischkäse (Open Food Facts, erfasst 2023)"
+   "search": null
   },
   {
    "id": "licfb442b9",
@@ -17399,7 +17427,7 @@
    "sorts": [
     "schinkensandwich"
    ],
-   "search": "Chef Select Sandwich Schinken & Gouda Käse 185 g (Mehrkornbrot mit Schinken, Gouda Käse und Ei) | Select & Go Sandwich Salami-Cheese (Open Food Facts, erfasst 2023)"
+   "search": "Chef Select Sandwich Schinken & Gouda Käse 185 g (Mehrkornbrot mit Schinken, Gouda Käse und Ei)"
   },
   {
    "id": "li042193f0",
@@ -17577,7 +17605,7 @@
    "sorts": [
     "schinkensandwich"
    ],
-   "search": "Good Choice Tramezzino Prosciutto di Praga (Open Food Facts, erfasst 2023)"
+   "search": null
   },
   {
    "id": "alc4e9054c",
@@ -17606,7 +17634,7 @@
     "wrap",
     "pouletsandwich"
    ],
-   "search": "Urban Bites Wrap Chicken Shawarma (Open Food Facts, erfasst 2025, Land Schweiz)"
+   "search": null
   },
   {
    "id": "de343b1ee1",
@@ -17754,7 +17782,7 @@
    "sorts": [
     "pouletsandwich"
    ],
-   "search": "Chicken breast sandwich / Pouletbrust 250 g (Open Food Facts, erfasst 2023)"
+   "search": null
   },
   {
    "id": "decbe547e5",
@@ -17783,7 +17811,7 @@
     "pouletsandwich",
     "eiersandwich"
    ],
-   "search": "Denner Sandwich mit marinierter Pouletbrust, Eiern, Tomaten, Spinat 190 g (Open Food Facts, erfasst 2023)"
+   "search": null
   },
   {
    "id": "de9768d562",
@@ -17809,7 +17837,7 @@
    ],
    "confidence": "low",
    "sorts": [],
-   "search": "Mmmh Jura Käse 145 g (Open Food Facts, erfasst 2022)"
+   "search": null
   },
   {
    "id": "miad0bb59b",
@@ -17825,11 +17853,11 @@
    "points": null,
    "aliScore": null,
    "ratedAs": null,
-   "sourceId": null,
-   "sourceUrl": null,
+   "sourceId": "fair-fish-catch",
+   "sourceUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/",
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Echter Bonito (Katsuwonus pelamis). Fanggebiet: Westlicher Indischer Ozean (FAO 51); einzelne ältere Packungen «Indischer Ozean». Fangmethode: «avec lignes et hameçons» (Leinen und Haken); laut Migros Pole-and-Line von den Malediven. Zertifikat: MSC.",
+   "note": "fair-fish gibt Echtem Bonito aus Angelruten- und Handleinenfang 1 von 10 Punkten, mit bester Praxis 3. Die Angelrute gilt als tierfreundlichste Fangmethode. Haken verletzen aber das Maul, und auf den meisten Schiffen fehlt eine Betäubung. Art: Echter Bonito (Katsuwonus pelamis). Fanggebiet: Westlicher Indischer Ozean (FAO 51); einzelne ältere Packungen «Indischer Ozean». Fangmethode: «avec lignes et hameçons» (Leinen und Haken); laut Migros Pole-and-Line von den Malediven. Zertifikat: MSC.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312094297",
     "https://world.openfoodfacts.org/product/7613269258230",
@@ -17843,7 +17871,13 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": "Angelrute",
+   "fairFish": {
+    "score": 1,
+    "best": 3,
+    "url": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/"
+   }
   },
   {
    "id": "mib1056771",
@@ -17863,7 +17897,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Weisser Thun (Thunnus alalunga). Fanggebiet: Pazifik (laut Suchsnippet). Fangmethode: Haken und Leinen (laut Suchsnippet). Zertifikat: MSC.",
+   "note": "Für Weissen Thun gibt es keine Punktzahl. Haken und Leinen kann Angelrute, Schleppangel oder Langleine heissen. Bei der Angelrute ist der Fang kurz, an der Langleine hängen Fische laut fishcount viele Stunden oder sogar Tage. Art: Weisser Thun (Thunnus alalunga). Fanggebiet: Pazifik (laut Suchsnippet). Fangmethode: Haken und Leinen (laut Suchsnippet). Zertifikat: MSC.",
    "evidence": [
     "https://produkte.migros.ch/m-classic-msc-weisser-thon",
     "https://world.openfoodfacts.org/product/7613269093787",
@@ -17876,7 +17910,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": "Haken und Leinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing"
   },
   {
    "id": "mi40fb9eea",
@@ -17896,7 +17932,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: laut OFF «Thon blanc (Thunnus alalunga)». Zertifikat: MSC.",
+   "note": "Für Weissen Thun gibt es keine Punktzahl. Haken und Leinen kann Angelrute, Schleppangel oder Langleine heissen. Bei der Angelrute ist der Fang kurz, an der Langleine hängen Fische laut fishcount viele Stunden oder sogar Tage. Art: laut OFF «Thon blanc (Thunnus alalunga)». Zertifikat: MSC.",
    "evidence": [
     "https://migipedia.migros.ch/en/selection-tuna-fillets-albacore",
     "https://world.openfoodfacts.org/product/7613269306825",
@@ -17908,7 +17944,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": "Haken und Langleinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing"
   },
   {
    "id": "mi851305ca",
@@ -17924,11 +17962,11 @@
    "points": null,
    "aliScore": null,
    "ratedAs": null,
-   "sourceId": null,
-   "sourceUrl": null,
+   "sourceId": "fair-fish-catch",
+   "sourceUrl": "https://fair-fish-database.net/db/species/sardina-pilchardus/catch/welfarecheck/purse-seines/",
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Sardine (Sardina pilchardus). Fanggebiet: Nordostatlantik (FAO 27). Fangmethode: «pêchées dans l'Atlantique Nord-Est avec des sennes» (Ringwade). Zertifikat: MSC.",
+   "note": "fair-fish gibt Sardinen aus Ringwaden 0 von 10 Punkten, mit bester Praxis 3. Die Fische werden im Netz zusammengedrängt und sterben ohne Betäubung. Art: Sardine (Sardina pilchardus). Fanggebiet: Nordostatlantik (FAO 27). Fangmethode: «pêchées dans l'Atlantique Nord-Est avec des sennes» (Ringwade). Zertifikat: MSC.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610200026880",
     "https://world.openfoodfacts.org/product/7610200026897",
@@ -17942,7 +17980,13 @@
    "sorts": [
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": "Ringwaden",
+   "fairFish": {
+    "score": 0,
+    "best": 3,
+    "url": "https://fair-fish-database.net/db/species/sardina-pilchardus/catch/welfarecheck/purse-seines/"
+   }
   },
   {
    "id": "mi1fe491e8",
@@ -17962,7 +18006,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Sardine. Fanggebiet: laut Kundenantwort Marokko. Kein Zertifikat belegt.",
+   "note": "Fangmethode online nicht gefunden. Für Sardinen aus Ringwaden gibt fair-fish 0 von 10 Punkten. Ob diese Sardinen so gefangen wurden, ist nicht belegt. Art: Sardine. Fanggebiet: laut Kundenantwort Marokko. Kein Zertifikat belegt.",
    "evidence": [
     "https://migipedia.migros.ch/en/migros-sardines-skin-boneless-in-olive-oil?community=qanda",
     "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
@@ -17971,7 +18015,9 @@
    "sorts": [
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/sardina-pilchardus/catch/welfarecheck/purse-seines/"
   },
   {
    "id": "mi1c62ff95",
@@ -17991,7 +18037,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Sardelle. Fanggebiet: Nordostatlantik (FAO 27), Spanien. Zertifikat: MSC.",
+   "note": "Für Europäische Sardellen gibt es keine Punktzahl. Laut Migros gefangen mit Umschliessungs- und Hebenetzen, dazu gehören Ringwaden. Art: Sardelle. Fanggebiet: Nordostatlantik (FAO 27), Spanien. Zertifikat: MSC.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312033371",
     "https://migipedia.migros.ch/en/m-classic-msc-anchovies-cantabrian-anchovies-in-olive-oil-155930900000",
@@ -18002,7 +18048,9 @@
    "sorts": [
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": "Umschliessungsnetze",
+   "catchUrl": "https://fair-fish-database.net/db/species/engraulis-ringens/catch/welfarecheck/purse-seines/"
   },
   {
    "id": "mic5d9b2da",
@@ -18022,7 +18070,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Sardine (Sardina pilchardus); Echter Bonito (Katsuwonus pelamis). Fanggebiet: Sardinen: Nordostatlantik; Thon: westlicher Indischer Ozean. Fangmethode: Thon: Haken und Leinen (laut Suchsnippet); Sardinen: nicht angegeben. Zertifikat: MSC.",
+   "note": "Zwei Fischarten in einer Zeile. Für Sardinen aus Ringwaden gibt fair-fish 0 von 10 Punkten, für Echten Bonito von der Angelrute 1 von 10. Wie diese Fische gefangen wurden, ist nicht genau angegeben. Art: Sardine (Sardina pilchardus); Echter Bonito (Katsuwonus pelamis). Fanggebiet: Sardinen: Nordostatlantik; Thon: westlicher Indischer Ozean. Fangmethode: Thon: Haken und Leinen (laut Suchsnippet); Sardinen: nicht angegeben. Zertifikat: MSC.",
    "evidence": [
     "https://produits.migros.ch/mimare-msc-filets-de-sardines",
     "https://produkte.migros.ch/mimare-msc-thon-mit-chili",
@@ -18038,7 +18086,9 @@
     "thunfisch",
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/sardina-pilchardus/catch/welfarecheck/purse-seines/"
   },
   {
    "id": "mi1b79c636",
@@ -18058,7 +18108,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Makrele (Scomber scombrus). Kein Zertifikat belegt.",
+   "note": "Laut Migros Thunmakrele aus Umschliessungs- und Hebenetzen, dazu gehören Ringwaden. Für Thunmakrelen aus Ringwaden steht bei fair-fish in einer Vorabversion 0 von 10 Punkten. Geprüft ist das noch nicht abschliessend. Art: Thunmakrele laut Migros. Kein Zertifikat belegt.",
    "evidence": [
     "https://migipedia.migros.ch/en/migros-mackerel-fillets-skinless-and-boneless-in-olive-oil",
     "https://world.openfoodfacts.org/product/7610200027061",
@@ -18070,7 +18120,9 @@
    "sorts": [
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": "Umschliessungsnetze",
+   "catchUrl": "https://fair-fish-database.net/db/species/scomber-colias/catch/welfarecheck/purse-seines/"
   },
   {
    "id": "mi402e29c6",
@@ -18090,7 +18142,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Atlantischer Hering (Clupea harengus). Fanggebiet: Nordostatlantik (FAO 27). Zertifikat: MSC.",
+   "note": "Fangmethode online nicht gefunden. MSC-Hering aus dem Nordostatlantik stammt vor allem aus Schleppnetzen und Ringwaden. Für Ringwaden steht bei fair-fish in einer Vorabversion 0 von 10 Punkten, für Schleppnetze gibt es keine Punktzahl. Art: Atlantischer Hering (Clupea harengus). Fanggebiet: Nordostatlantik (FAO 27). Zertifikat: MSC.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7617100242310",
     "https://world.openfoodfacts.org/product/7617100242327",
@@ -18101,7 +18153,9 @@
    "sorts": [
     "hering"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/clupea-harengus/catch/welfarecheck/purse-seines/"
   },
   {
    "id": "mi23f41520",
@@ -18121,7 +18175,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Thunfisch, Art auf den gesehenen Seiten nicht angegeben. Fangmethode: Thonfisch ohne Öl: «mit der Angel gefangen» (Suchsnippet). Zertifikat: Dolphin Safe (Thon in Olivenöl 104 g), MSC bei 1 von 12 Artikeln laut Filter. Marke: Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+   "note": "Die Thunfischart haben wir online nicht gefunden. Nur für Echten Bonito von Angelrute und Handleine gibt es eine Punktzahl (fair-fish: 1 von 10). Rio Mare zeigt Art und Fangmethode online pro Dose. Art: Thunfisch, Art auf den gesehenen Seiten nicht angegeben. Fangmethode: Thonfisch ohne Öl: «mit der Angel gefangen» (Suchsnippet). Zertifikat: Dolphin Safe (Thon in Olivenöl 104 g), MSC bei 1 von 12 Artikeln laut Filter. Marke: Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
    "evidence": [
     "https://produkte.migros.ch/rio-mare-thonfisch-ohne-oel-155127600000",
     "https://migipedia.migros.ch/en/tuna-rose-rio-mare-104g",
@@ -18138,7 +18192,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/"
   },
   {
    "id": "mi3a5eda7f",
@@ -18158,7 +18214,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Alaska-Seelachs (Colin d'Alaska). Zertifikat: MSC. Marke: Thai Union (Petit Navire): Nachhaltigkeitsbericht 2025, «99% of sourced tuna from fisheries that are Marine Stewardship Council certified, in MSC assessment, or engaged in Fishery Improvement Projects». Keine FAD-Zusage auf dieser Seite. Ältere Berichte (2016) zeigen, dass Petit Navire FAD-Fang verteidigte.",
+   "note": "Für Alaska-Seelachs gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden. MSC-Alaska-Seelachs stammt fast immer aus Schleppnetzen. Laut fishcount kann ein Schleppzug viele Stunden dauern, die Fische werden im Netz zusammengedrückt. Art: Alaska-Seelachs (Colin d'Alaska). Zertifikat: MSC. Marke: Thai Union (Petit Navire): Nachhaltigkeitsbericht 2025, «99% of sourced tuna from fisheries that are Marine Stewardship Council certified, in MSC assessment, or engaged in Fishery Improvement Projects». Keine FAD-Zusage auf dieser Seite. Ältere Berichte (2016) zeigen, dass Petit Navire FAD-Fang verteidigte.",
    "evidence": [
     "https://produits.migros.ch/petit-navire-msc-emiette-colin-basil",
     "https://www.thaiunion.com/newsroom/sustainability-and-csr/thai-union-marks-10-years-of-leadership-in-tuna-sustainability-new-2025-sustainability-report-detail",
@@ -18167,7 +18223,9 @@
    ],
    "confidence": "low",
    "sorts": [],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl"
   },
   {
    "id": "mi36f31ace",
@@ -18187,7 +18245,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Weisser Thun (Thunnus alalunga). Fanggebiet: «Atlantique ou Pacifique» (OFF, Packung ohne Laden, Zuordnung unsicher). Zertifikat: MSC.",
+   "note": "Für Weissen Thun gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden. MSC-Fischereien fangen ihn mit Langleinen, Schleppangeln und Angelruten. Art: Weisser Thun (Thunnus alalunga). Fanggebiet: «Atlantique ou Pacifique» (OFF, Packung ohne Laden, Zuordnung unsicher). Zertifikat: MSC.",
    "evidence": [
     "https://produkte.migros.ch/albo-msc-thon-blanc-entier",
     "https://migipedia.migros.ch/en/albo-msc-white-tuna-in-olive-oil-155127000000",
@@ -18201,7 +18259,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fisheries.msc.org/en/fisheries/@@search?q=Thunnus+alalunga"
   },
   {
    "id": "mi33640378",
@@ -18221,7 +18281,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Sardine. Kein Zertifikat belegt.",
+   "note": "Fangmethode online nicht gefunden. Für Sardinen aus Ringwaden gibt fair-fish 0 von 10 Punkten. Ob diese Sardinen so gefangen wurden, ist nicht belegt. Art: Sardine. Kein Zertifikat belegt.",
    "evidence": [
     "https://produkte.migros.ch/albo-sardinas-picantonas",
     "https://migipedia.migros.ch/en/albo-sardines-in-olive-oil?community=details",
@@ -18232,7 +18292,9 @@
    "sorts": [
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/sardina-pilchardus/catch/welfarecheck/purse-seines/"
   },
   {
    "id": "mi8a0e36f8",
@@ -18252,7 +18314,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Sardine. Zertifikat: MSC.",
+   "note": "fair-fish gibt Sardinen aus Ringwaden 0 von 10 Punkten, mit bester Praxis 3. Die Fische werden im Netz zusammengedrängt und sterben ohne Betäubung. Die Fangmethode haben wir online nicht gefunden. Die zertifizierten MSC-Sardinenfischereien im Nordostatlantik arbeiten mit Ringwaden. Art: Sardine. Zertifikat: MSC.",
    "evidence": [
     "https://migipedia.migros.ch/en/marie-elisabeth-msc-portuguese-sardines-in-olive-oil",
     "https://migipedia.migros.ch/en/marie-elisabeth-portuguese-sardines-in-olive-oil",
@@ -18263,7 +18325,9 @@
    "sorts": [
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/sardina-pilchardus/catch/welfarecheck/purse-seines/"
   },
   {
    "id": "mi4595cc74",
@@ -18283,7 +18347,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Sardine (Sardina pilchardus). Kein Zertifikat belegt.",
+   "note": "Fangmethode online nicht gefunden. Für Sardinen aus Ringwaden gibt fair-fish 0 von 10 Punkten. Ob diese Sardinen so gefangen wurden, ist nicht belegt. Art: Sardine (Sardina pilchardus). Kein Zertifikat belegt.",
    "evidence": [
     "https://produits.migros.ch/ramirez-sardines-a-la-sauce-tomate",
     "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
@@ -18292,7 +18356,9 @@
    "sorts": [
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/sardina-pilchardus/catch/welfarecheck/purse-seines/"
   },
   {
    "id": "coaea7b745",
@@ -18308,11 +18374,11 @@
    "points": null,
    "aliScore": null,
    "ratedAs": null,
-   "sourceId": null,
-   "sourceUrl": null,
+   "sourceId": "fair-fish-catch",
+   "sourceUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/",
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Echter Bonito / Skipjack (Katsuwonus pelamis). Fanggebiet: Westlicher Indischer Ozean (FAO 51). Fangmethode: «Haken und Langleinen [Handleinen und Angelleinen [handbetrieben]]»; Olivenöl-Variante «hand lines and pole lines [LHP]». Zertifikat: MSC.",
+   "note": "fair-fish gibt Echtem Bonito aus Angelruten- und Handleinenfang 1 von 10 Punkten, mit bester Praxis 3. Die Angelrute gilt als tierfreundlichste Fangmethode. Haken verletzen aber das Maul, und auf den meisten Schiffen fehlt eine Betäubung. Art: Echter Bonito / Skipjack (Katsuwonus pelamis). Fanggebiet: Westlicher Indischer Ozean (FAO 51). Fangmethode: «Haken und Langleinen [Handleinen und Angelleinen [handbetrieben]]»; Olivenöl-Variante «hand lines and pole lines [LHP]». Zertifikat: MSC.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-mit-oel/thunfisch-rose-in-oel-msc-3x155g/p/4940563",
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-ohne-oel/thunfisch-rose-nature-msc-3x155g/p/4940566",
@@ -18328,7 +18394,13 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": "Handleinen und Angelleinen",
+   "fairFish": {
+    "score": 1,
+    "best": 3,
+    "url": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/"
+   }
   },
   {
    "id": "co5572ec89",
@@ -18348,7 +18420,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Weisser Thun (Thunnus alalunga). Fanggebiet: Südwestpazifik (FAO 81); ältere Packung auch Nordostpazifik (FAO 67). Fangmethode: Haken und Leinen. Zertifikat: MSC.",
+   "note": "Für Weissen Thun gibt es keine Punktzahl. Haken und Leinen kann Angelrute, Schleppangel oder Langleine heissen. Bei der Angelrute ist der Fang kurz, an der Langleine hängen Fische laut fishcount viele Stunden oder sogar Tage. Art: Weisser Thun (Thunnus alalunga). Fanggebiet: Südwestpazifik (FAO 81); ältere Packung auch Nordostpazifik (FAO 67). Fangmethode: Haken und Leinen. Zertifikat: MSC.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-ohne-oel/msc-weisser-thon-au-naturel-4x155g/p/7385376",
     "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-in-oil/tuna-white-natural/p/5797889",
@@ -18361,7 +18433,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": "Haken und Leinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing"
   },
   {
    "id": "coa4c82fa6",
@@ -18381,7 +18455,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Sardine (Sardina pilchardus). Fanggebiet: Nordostatlantik (FAO 27); pikant: Nordost- und Mittlerer Ostatlantik (FAO 27, 34). Zertifikat: MSC.",
+   "note": "fair-fish gibt Sardinen aus Ringwaden 0 von 10 Punkten, mit bester Praxis 3. Die Fische werden im Netz zusammengedrängt und sterben ohne Betäubung. Die Fangmethode haben wir online nicht gefunden. Die zertifizierten MSC-Sardinenfischereien im Nordostatlantik arbeiten mit Ringwaden. Art: Sardine (Sardina pilchardus). Fanggebiet: Nordostatlantik (FAO 27); pikant: Nordost- und Mittlerer Ostatlantik (FAO 27, 34). Zertifikat: MSC.",
    "evidence": [
     "https://www.coop.ch/en/food/pantry/canned-conserved/fish/pickled-fish-mussels/sardines-in-olive-oil-msc/p/3947656",
     "https://world.openfoodfacts.org/product/7610846854786",
@@ -18393,7 +18467,9 @@
    "sorts": [
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/sardina-pilchardus/catch/welfarecheck/purse-seines/"
   },
   {
    "id": "coede6d92b",
@@ -18413,7 +18489,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Gelbflossenthun (Thunnus albacares). Fanggebiet: West- und Ostpazifik, Südwestpazifik (laut Suchsnippet). Fangmethode: «Umschliessungsnetze und Hebenetze [Ringwaden], Haken und Langleinen [Langleine [treibend]]» (laut Suchsnippet). Zertifikat: MSC.",
+   "note": "Für Gelbflossenthun gibt es keine Punktzahl. Laut Produktseite gefangen mit Ringwaden und treibenden Langleinen. An Langleinen hängen Fische laut fishcount viele Stunden oder sogar Tage. Art: Gelbflossenthun (Thunnus albacares). Fanggebiet: West- und Ostpazifik, Südwestpazifik (laut Suchsnippet). Fangmethode: «Umschliessungsnetze und Hebenetze [Ringwaden], Haken und Langleinen [Langleine [treibend]]» (laut Suchsnippet). Zertifikat: MSC.",
    "evidence": [
     "https://www.coop.ch/en/food/meat-fish/packaged-fish/msc-thunfisch-geraeuchert/p/6717603",
     "https://wwf.ch/en/partner/partnership-with-coop-2023"
@@ -18422,7 +18498,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": "Ringwaden und Langleinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing"
   },
   {
    "id": "co54d042a7",
@@ -18442,7 +18520,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Insalatissime: «Euthynnus (Katsuwonus) pelamis»; übrige: nicht angegeben. Fanggebiet: Thon in Olivenöl 104 g: «Indian Ocean, Eastern» (FAO 57); Insalatissime: «Pazifik, West Zentral» (FAO 71). Zertifikat: MSC unklar; Coop-MSC-Filter listet Rio Mare, einzelne Artikel nicht bestätigt. Marke: Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+   "note": "Fangmethode online nicht gefunden. Nur für Echten Bonito von Angelrute und Handleine gibt es eine Punktzahl (fair-fish: 1 von 10). Echter Bonito wird aber auch häufig mit Ringwaden gefangen, dafür gibt es noch keine. Art: Insalatissime: «Euthynnus (Katsuwonus) pelamis»; übrige: nicht angegeben. Fanggebiet: Thon in Olivenöl 104 g: «Indian Ocean, Eastern» (FAO 57); Insalatissime: «Pazifik, West Zentral» (FAO 71). Zertifikat: MSC unklar; Coop-MSC-Filter listet Rio Mare, einzelne Artikel nicht bestätigt. Marke: Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
    "evidence": [
     "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-in-oil/rio-mare-thon-in-olivenoel/p/3465974",
     "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-without-oil/rio-mare-thon-au-naturel/p/3466299",
@@ -18458,7 +18536,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/"
   },
   {
    "id": "co60b636d9",
@@ -18478,7 +18558,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: «Euthynnus (Katsuwonus) pelamis». Fanggebiet: Südostpazifik (FAO 87) (laut Suchsnippet). Kein Zertifikat belegt. Marke: Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+   "note": "Fangmethode online nicht gefunden. Nur für Echten Bonito von Angelrute und Handleine gibt es eine Punktzahl (fair-fish: 1 von 10). Echter Bonito wird aber auch häufig mit Ringwaden gefangen, dafür gibt es noch keine. Art: «Euthynnus (Katsuwonus) pelamis». Fanggebiet: Südostpazifik (FAO 87) (laut Suchsnippet). Kein Zertifikat belegt. Marke: Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
    "evidence": [
     "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-without-oil/saupiquet-tuna-fillets-with-lemon/p/3870789",
     "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
@@ -18489,7 +18569,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/"
   },
   {
    "id": "cocf0b8ac3",
@@ -18509,7 +18591,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Kein Zertifikat belegt. Marke: Thai Union (Petit Navire): Nachhaltigkeitsbericht 2025, «99% of sourced tuna from fisheries that are Marine Stewardship Council certified, in MSC assessment, or engaged in Fishery Improvement Projects». Keine FAD-Zusage auf dieser Seite. Ältere Berichte (2016) zeigen, dass Petit Navire FAD-Fang verteidigte.",
+   "note": "Fischart und Fangmethode haben wir online nicht gefunden, darum keine Punktzahl. Kein Zertifikat belegt. Marke: Thai Union (Petit Navire): Nachhaltigkeitsbericht 2025, «99% of sourced tuna from fisheries that are Marine Stewardship Council certified, in MSC assessment, or engaged in Fishery Improvement Projects». Keine FAD-Zusage auf dieser Seite. Ältere Berichte (2016) zeigen, dass Petit Navire FAD-Fang verteidigte.",
    "evidence": [
     "https://www.coop.ch/en/food/pantry/canned-conserved/conserved-fish/c/m_0156",
     "https://www.thaiunion.com/newsroom/sustainability-and-csr/thai-union-marks-10-years-of-leadership-in-tuna-sustainability-new-2025-sustainability-report-detail",
@@ -18518,7 +18600,8 @@
    ],
    "confidence": "low",
    "sorts": [],
-   "search": null
+   "search": null,
+   "catch": null
   },
   {
    "id": "co3f80d944",
@@ -18538,7 +18621,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Weisser Thun (Germon). Zertifikat: MSC.",
+   "note": "Für Weissen Thun gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden. MSC-Fischereien fangen ihn mit Langleinen, Schleppangeln und Angelruten. Art: Weisser Thun (Germon). Zertifikat: MSC.",
    "evidence": [
     "https://world.openfoodfacts.org/product/8410040111116",
     "https://wwf.ch/en/partner/partnership-with-coop-2023"
@@ -18547,7 +18630,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fisheries.msc.org/en/fisheries/@@search?q=Thunnus+alalunga"
   },
   {
    "id": "al88ddd4e9",
@@ -18567,7 +18652,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Thunfisch (Art nicht angegeben); Hering. Zertifikat: MSC.",
+   "note": "Zwei Fischarten in einer Zeile, Fangmethode online nicht gefunden. Für Hering aus Ringwaden steht bei fair-fish in einer Vorabversion 0 von 10 Punkten. Für den Thunfisch fehlt die Art. Art: Thunfisch (Art nicht angegeben); Hering. Zertifikat: MSC.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischfilets-in-sonnenblumenoel-000000000000487506",
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-mini-dosen-thunfisch-in-saft-aufguss-000000000639820001",
@@ -18581,7 +18666,9 @@
     "thunfisch",
     "hering"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/clupea-harengus/catch/welfarecheck/purse-seines/"
   },
   {
    "id": "al04a45a9f",
@@ -18601,7 +18688,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Thunfisch; Sardelle. Kein Zertifikat belegt.",
+   "note": "Zwei Fischarten in einer Zeile. Für Sardellen gibt es keine Punktzahl, zum Thunfisch fanden wir weder Art noch Fangmethode. Art: Thunfisch; Sardelle. Kein Zertifikat belegt.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischfilets-000000000000109585",
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-sardellenfilets-knoblauch-peter-000000000706292001",
@@ -18613,7 +18700,8 @@
     "thunfisch",
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": null
   },
   {
    "id": "al8eb327ac",
@@ -18633,7 +18721,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Fanggebiet: Ostsee nur im Produktnamen. Zertifikat: MSC.",
+   "note": "Fischart und Fangmethode haben wir online nicht gefunden, darum keine Punktzahl. Fanggebiet: Ostsee nur im Produktnamen. Zertifikat: MSC.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-ostsee-sardinen-olivenoel-000000000528032003",
     "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-thunfisch-in-rapsoel-000000000265092003",
@@ -18645,7 +18733,8 @@
     "thunfisch",
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": null
   },
   {
    "id": "lib6c308f6",
@@ -18665,7 +18754,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Zertifikat: MSC. Marke: Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+   "note": "Thunfischart und Fangmethode haben wir online nicht gefunden, darum keine Punktzahl. Rio Mare zeigt Art und Fangmethode online pro Dose. Zertifikat: MSC. Marke: Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14824/s/rio-mare-msc-thunfisch-5109900/category/2/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/20326/s/rio-mare-insalatissime-msc-5113738/category/2/",
@@ -18677,7 +18766,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/"
   },
   {
    "id": "lia366972b",
@@ -18726,14 +18817,15 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Zertifikat: MSC.",
+   "note": "Fischart und Fangmethode haben wir online nicht gefunden, darum keine Punktzahl. Zertifikat: MSC.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14127/s/msc-surimi-sticks-5601454/category/2/",
     "https://www.wwf.ch/en/partner/partnership-with-lidl-switzerland-2025"
    ],
    "confidence": "medium",
    "sorts": [],
-   "search": null
+   "search": null,
+   "catch": null
   },
   {
    "id": "def52b242f",
@@ -18753,7 +18845,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Echter Bonito («thon listao»). Fanggebiet: Indischer Ozean (OFF, ältere Packung). Zertifikat: MSC.",
+   "note": "Fangmethode online nicht gefunden. Nur für Echten Bonito von Angelrute und Handleine gibt es eine Punktzahl (fair-fish: 1 von 10). Echter Bonito wird aber auch häufig mit Ringwaden gefangen, dafür gibt es noch keine. Art: Echter Bonito («thon listao»). Fanggebiet: Indischer Ozean (OFF, ältere Packung). Zertifikat: MSC.",
    "evidence": [
     "https://www.denner.ch/de/aktionen-und-sortiment/denner-rosa-thon~p1002690",
     "https://www.denner.ch/de/aktionen/denner-thon-rosa~p1002689",
@@ -18766,7 +18858,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/"
   },
   {
    "id": "def52218f4",
@@ -18786,7 +18880,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Sardine. Kein Zertifikat belegt.",
+   "note": "Fangmethode online nicht gefunden. Für Sardinen aus Ringwaden gibt fair-fish 0 von 10 Punkten. Ob diese Sardinen so gefangen wurden, ist nicht belegt. Art: Sardine. Kein Zertifikat belegt.",
    "evidence": [
     "https://test.denner.ch/de/aktionen/",
     "https://wwf.ch/en/partner/partnership-with-denner-2021"
@@ -18795,7 +18889,9 @@
    "sorts": [
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fair-fish-database.net/db/species/sardina-pilchardus/catch/welfarecheck/purse-seines/"
   },
   {
    "id": "de4286e4e3",
@@ -18815,7 +18911,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfisch gibt es keine Tierwohl-Bewertung. MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Laut fair-fish garantiert derzeit kein Label ein gutes Fischwohl; beim Fang werden Fische meist nicht betäubt. Art: Thunfisch. Kein Zertifikat belegt.",
+   "note": "Thunfischart und Fangmethode haben wir online nicht gefunden, darum keine Punktzahl. Für den Fisch ist beides wichtig: An der Angelrute dauert der Fang kurz, an der Langleine laut fishcount viele Stunden oder sogar Tage. Art: Thunfisch. Kein Zertifikat belegt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/8005960511780",
     "https://world.openfoodfacts.org/product/8005960511803",
@@ -18825,7 +18921,9 @@
    "sorts": [
     "thunfisch"
    ],
-   "search": null
+   "search": null,
+   "catch": null,
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing"
   },
   {
    "id": "mi8c8c2f13",
@@ -20440,7 +20538,7 @@
    "sorts": [
     "lasagne"
    ],
-   "search": "Lasagne Bolognese 400 g (coop.ch, ohne Submarke im Titel) | Qualité & Prix Lasagne alla Bolognese 1 kg (Open Food Facts, 2021)"
+   "search": "Lasagne Bolognese 400 g (coop.ch, ohne Submarke im Titel)"
   },
   {
    "id": "co5389c54c",
@@ -20500,7 +20598,7 @@
    "sorts": [
     "lasagne"
    ],
-   "search": "Coop Prix Garantie Lasagne mit Schweinefleisch (Open Food Facts, 2024)"
+   "search": null
   },
   {
    "id": "coeee98e79",
@@ -20529,7 +20627,7 @@
    "sorts": [
     "lasagne"
    ],
-   "search": "Coop Prix Garantie Lasagne (Open Food Facts, 2017)"
+   "search": null
   },
   {
    "id": "coc05ed192",
@@ -20559,7 +20657,7 @@
    "sorts": [
     "lasagne"
    ],
-   "search": "Betty Bossi Naturaplan Lasagne alla bolognese (Open Food Facts, 2020)"
+   "search": null
   },
   {
    "id": "co8825e7bb",
@@ -20775,7 +20873,7 @@
    "sorts": [
     "gulasch"
    ],
-   "search": "Coop Cornettes à la viande hachée (Open Food Facts, 2016)"
+   "search": null
   },
   {
    "id": "co4e3c2893",
@@ -21041,7 +21139,7 @@
    "sorts": [
     "ravioli"
    ],
-   "search": "Qualité & Prix Ravioli alla Napoletana (Open Food Facts)"
+   "search": null
   },
   {
    "id": "co1a119508",
@@ -21100,7 +21198,7 @@
    "sorts": [
     "ravioli"
    ],
-   "search": "Prix Garantie Ravioli (Open Food Facts, 2017)"
+   "search": null
   },
   {
    "id": "cof96970c2",
@@ -21189,7 +21287,7 @@
    "sorts": [
     "gulasch"
    ],
-   "search": "Qualité & Prix Chili con Carne (Open Food Facts)"
+   "search": null
   },
   {
    "id": "co16516d43",
@@ -21334,7 +21432,7 @@
    "sorts": [
     "pizza"
    ],
-   "search": "Betty Bossi Pizza Pancetta e cipolle (Open Food Facts)"
+   "search": "Betty Bossi Pizza Pancetta e cipolle"
   },
   {
    "id": "co296ea6c7",
@@ -21451,7 +21549,7 @@
    "sorts": [
     "pizza"
    ],
-   "search": "Coop Prix Garantie Pizza Prosciutto 430 g (Open Food Facts, 2022)"
+   "search": null
   },
   {
    "id": "co299868e6",
@@ -21512,7 +21610,7 @@
    "sorts": [
     "pizza"
    ],
-   "search": "Buitoni La Fina Diavola piccante 350 g (Open Food Facts, 2015)"
+   "search": null
   },
   {
    "id": "coa0fc5da6",
@@ -23059,7 +23157,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 20 %: Thunfisch Echter Bonito (Katsuwonus pelamis), Westlicher Indischer Ozean, Wildfang, «Handleinen und Angelleinen handbetrieben (LHP)», MSC (Label auf der Produktseite). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 20 %: Thunfisch Echter Bonito (Katsuwonus pelamis), Westlicher Indischer Ozean, Wildfang, «Handleinen und Angelleinen handbetrieben (LHP)», MSC (Label auf der Produktseite). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130313800000",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -23231,7 +23329,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 95 % im Thonerzeugnis bzw. in der Thonzubereitung 12 %: Thunfisch Echter Bonito (Katsuwonus pelamis); Fanggebiet, Fangmethode und Zertifikat nicht angegeben.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 95 % im Thonerzeugnis bzw. in der Thonzubereitung 12 %: Thunfisch Echter Bonito (Katsuwonus pelamis); Fanggebiet, Fangmethode und Zertifikat nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/131352500000",
     "https://migipedia.migros.ch/de/131357600000"
@@ -23320,7 +23418,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs geräuchert 10 %: Atlantischer Lachs (Salmo salar); Zucht oder Wildfang, Land und Zertifikat nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs geräuchert 10 %: Atlantischer Lachs (Salmo salar); Zucht oder Wildfang, Land und Zertifikat nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/131359000000",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -23455,7 +23553,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 95 % im Thonerzeugnis 17 %: Thunfisch Echter Bonito (Katsuwonus pelamis); Fanggebiet, Fangmethode und Zertifikat nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 95 % im Thonerzeugnis 17 %: Thunfisch Echter Bonito (Katsuwonus pelamis); Fanggebiet, Fangmethode und Zertifikat nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130324600000",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -23569,7 +23667,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 23 bis 26 %: Thunfisch Echter Bonito («Euthynnus (Katsuwonus) pelamis»); Fanggebiet und Fangmethode nicht angegeben; MSC-Label auf der Seite bei Messicana und Corn, bei Lentils kein Label angezeigt.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 23 bis 26 %: Thunfisch Echter Bonito («Euthynnus (Katsuwonus) pelamis»); Fanggebiet und Fangmethode nicht angegeben; MSC-Label auf der Seite bei Messicana und Corn, bei Lentils kein Label angezeigt.",
    "evidence": [
     "https://migipedia.migros.ch/de/155129900000",
     "https://migipedia.migros.ch/de/155130100000",
@@ -23627,7 +23725,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten gekocht 49 %: Nördliche Garnele (Pandalus borealis), Nordwest Atlantik, Schleppnetze, Wildfang aus Kanada, MSC (Label auf der Produktseite). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten gekocht 49 %: Nördliche Garnele (Pandalus borealis), Nordwest Atlantik, Schleppnetze, Wildfang aus Kanada, MSC (Label auf der Produktseite). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130309600000",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -23950,7 +24048,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfischerzeugnis 35 % (Thon listao): Thon listao (Katsuwonus pelamis), Westlicher Indischer Ozean (FAO 51), «mit Haken und [Leinen]» bzw. «pêché à la ligne et à l'hameçon», kein Zertifikat genannt.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfischerzeugnis 35 % (Thon listao): Thon listao (Katsuwonus pelamis), Westlicher Indischer Ozean (FAO 51), «mit Haken und [Leinen]» bzw. «pêché à la ligne et à l'hameçon», kein Zertifikat genannt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627538049337",
     "https://images.openfoodfacts.org/images/products/762/753/804/9337/2.jpg",
@@ -23978,7 +24076,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte).",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/en/food/pantry/canned-conserved/pickles-canned-salads/tinned-salads/mexican-tuna-insalata/p/6148844",
     "https://www.coop.ch/it/prodotti-alimentari/dispensa/conserve/aceti-conserve-da-insalata/insalata-in-scatola/coop-insalata-tonno-mediterranea/p/6148846",
@@ -24128,7 +24226,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten aufgetaut 58 %: Crevetten («Panadalus spp.», gemeint Pandalus), Herkunft im Datierungsfeld (nicht auf dem Foto), Schleppnetze (Zweischiffgrundschleppnetze), MSC. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten aufgetaut 58 %: Crevetten («Panadalus spp.», gemeint Pandalus), Herkunft im Datierungsfeld (nicht auf dem Foto), Schleppnetze (Zweischiffgrundschleppnetze), MSC. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613379171368",
     "https://images.openfoodfacts.org/images/products/761/337/917/1368/2.jpg"
@@ -24268,7 +24366,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon (nur Sachbezeichnung; Zutatenliste nicht gesehen): Art, Fanggebiet und Zertifikat nicht angegeben (Zutatenliste nicht gesehen). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon (nur Sachbezeichnung; Zutatenliste nicht gesehen): Art, Fanggebiet und Zertifikat nicht angegeben (Zutatenliste nicht gesehen). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14338/s/nicoise-greek-salad-bowl-5109620/category/2/",
     "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5109620_SaladBowlNicoise_KI_PSXX.jpg"
@@ -24423,7 +24521,7 @@
     "pouletsalat",
     "pastasalat"
    ],
-   "search": "Chef Select Penne-Poulet Pastasalat / Salade de pâtes 250 g (Open Food Facts, Packung 2024) | Lidl Chef Select Penne-Poulet Pastasalat 250 g"
+   "search": "Lidl Chef Select Penne-Poulet Pastasalat 250 g"
   },
   {
    "id": "li3f9e215d",
@@ -24453,7 +24551,7 @@
    "sorts": [
     "pastasalat"
    ],
-   "search": "Chef Select Teigwarensalat mit Käse, Zucchetti, Tomaten und Basilikumzubereitung (Open Food Facts, Packung 2024) | Lidl Chef Select Teigwarensalat mit Käse, Zucchetti, Tomaten und Basilikumzubereitung"
+   "search": "Lidl Chef Select Teigwarensalat mit Käse, Zucchetti, Tomaten und Basilikumzubereitung"
   },
   {
    "id": "li3869b729",
@@ -24562,7 +24660,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon (Sachbezeichnung «Tuna»; Zutatenliste nicht gesehen): Art, Fanggebiet und Zertifikat nicht angegeben (Zutatenliste nicht gesehen).",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon (Sachbezeichnung «Tuna»; Zutatenliste nicht gesehen): Art, Fanggebiet und Zertifikat nicht angegeben (Zutatenliste nicht gesehen).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029212365",
     "https://images.openfoodfacts.org/images/products/761/002/921/2365/1.jpg"
@@ -24620,7 +24718,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten (Sachbezeichnung; Zutatenliste der Packung 2023 nicht gesehen): MSC-Logo auf der Vorderseite (Foto 2023); Art und Fanggebiet für diese Packung nicht belegt.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten (Sachbezeichnung; Zutatenliste der Packung 2023 nicht gesehen): MSC-Logo auf der Vorderseite (Foto 2023); Art und Fanggebiet für diese Packung nicht belegt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029192094",
     "https://images.openfoodfacts.org/images/products/761/002/919/2094/5.jpg"
@@ -24647,7 +24745,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs (Sachbezeichnung; Fisch-Symbol; Zutatenliste nicht gesehen): Art, Zucht oder Wildfang, Land und Zertifikat nicht angegeben (Zutatenliste nicht gesehen).",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs (Sachbezeichnung; Fisch-Symbol; Zutatenliste nicht gesehen): Art, Zucht oder Wildfang, Land und Zertifikat nicht angegeben (Zutatenliste nicht gesehen).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029211757",
     "https://images.openfoodfacts.org/images/products/761/002/921/1757/1.jpg"
@@ -24736,7 +24834,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten gekocht 40 %: Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten gekocht 40 %: Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC.",
    "evidence": [
     "https://migipedia.migros.ch/de/annas-best-dim-sum-sea-treasure-mit-shrimps-130531000000",
     "https://world.openfoodfacts.org/product/7613404762202"
@@ -24794,7 +24892,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten 25 % (Gyoza), 9 bis 25 % je Sorte (Dim Sum): Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC; Pangasius 12 % (Dim Sum Cherry blossom, nur Dim Sum Shrimps & Gemüse): Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten 25 % (Gyoza), 9 bis 25 % je Sorte (Dim Sum): Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC; Pangasius 12 % (Dim Sum Cherry blossom, nur Dim Sum Shrimps & Gemüse): Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC.",
    "evidence": [
     "https://migipedia.migros.ch/de/annas-best-gyoza-shrimp",
     "https://migipedia.migros.ch/de/annas-best-dim-sum-shrimps-und-gemuese"
@@ -24850,7 +24948,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten (Frühlingsrollen mit Crevetten 25 %, Samosas 10 %): Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC; Crevetten paniert 12 % (Crevetten 38 %): Crevetten, Zucht, Vietnam, ASC; Art laut Migipedia Penaeus vannamei, laut Packungsfoto April 2026 Riesengarnelen (Penaeus monodon); Pangasius 9 % (Samosas): Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC.",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten (Frühlingsrollen mit Crevetten 25 %, Samosas 10 %): Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC; Crevetten paniert 12 % (Crevetten 38 %): Crevetten, Zucht, Vietnam, ASC; Art laut Migipedia Penaeus vannamei, laut Packungsfoto April 2026 Riesengarnelen (Penaeus monodon); Pangasius 9 % (Samosas): Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC.",
    "evidence": [
     "https://migipedia.migros.ch/de/asia-snacks",
     "https://world.openfoodfacts.org/product/7617027949835"
@@ -25696,7 +25794,7 @@
    ],
    "confidence": "high",
    "sorts": [],
-   "search": "Betty Bossi Empanadas de Carne mit Rindshackfleisch 200 g (Open Food Facts 7627535315039)"
+   "search": null
   },
   {
    "id": "cof1230959",
@@ -25784,7 +25882,7 @@
    "sorts": [
     "schinkengipfeli"
    ],
-   "search": "Schinkengipfeli 24 Stück 1008 g (coop.ch Art. 7339970) | Laugen-Schinkengipfeli 12 Stück 504 g (coop.ch Art. 7567107) | Coop Schinkengipfeli 12 Stück à 42 g, 504 g (Open Food Facts 7627538407052, Fotos 2026) | Coop Schinkengipfeli 24 Stück, 1008 g (coop.ch Art. 7339970) | Coop Laugen-Schinkengipfeli 12 Stück, 504 g (coop.ch Art. 7567107) | Coop Schinkengipfeli 12 Stück, 504 g"
+   "search": "Schinkengipfeli 24 Stück 1008 g (coop.ch Art. 7339970) | Laugen-Schinkengipfeli 12 Stück 504 g (coop.ch Art. 7567107) | Coop Schinkengipfeli 24 Stück, 1008 g (coop.ch Art. 7339970) | Coop Laugen-Schinkengipfeli 12 Stück, 504 g (coop.ch Art. 7567107) | Coop Schinkengipfeli 12 Stück, 504 g"
   },
   {
    "id": "coa3b3defe",
@@ -26027,7 +26125,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte).",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-blaetterteig-minis-lachs-spinat-000000000191295001"
    ],
@@ -26307,7 +26405,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte).",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/18394/s/dim-sum-6014263/"
    ],
@@ -26529,7 +26627,7 @@
    "sorts": [
     "schinkengipfeli"
    ],
-   "search": "Culinea Burek, «Blätterteig mit Frischkäsefüllung», tiefgekühlt (750 g, Lidl Artikel 7306429, CHF 5.99) | Culinea Burek mit Frischkäsefüllung 750 g (Lidl 7306429) | Lidl Burek (Open Food Facts, Sorte nicht lesbar)"
+   "search": "Culinea Burek, «Blätterteig mit Frischkäsefüllung», tiefgekühlt (750 g, Lidl Artikel 7306429, CHF 5.99) | Culinea Burek mit Frischkäsefüllung 750 g (Lidl 7306429) | Lidl Burek"
   },
   {
    "id": "li664731c3",
@@ -26577,7 +26675,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs, Thunfisch (Zutatenliste nicht gesehen): «Norwegen/Thailand» (Denner-Produktseite, ohne Zuordnung zur Fischart; Art, Wildfang oder Zucht und Zertifikat nicht angegeben).",
+   "note": "Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs, Thunfisch (Zutatenliste nicht gesehen): «Norwegen/Thailand» (Denner-Produktseite, ohne Zuordnung zur Fischart; Art, Wildfang oder Zucht und Zertifikat nicht angegeben).",
    "evidence": [
     "https://www.denner.ch/de/aktionen/bigler-canapes-lachs-und-thon~p1008695",
     "https://denner.imgix.net/assets/df73a38f-9de9-45b2-aedf-6e70c908d698/web/903961_20_12_03.png"

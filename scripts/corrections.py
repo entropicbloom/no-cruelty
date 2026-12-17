@@ -42,6 +42,7 @@ DUCK = ("In der Schweiz sind Stopfen und Lebendrupf verboten, und Enten und Gän
 
 # id -> fields to set
 SET = {
+    "mi7d378b2f": {"origin": "Pazifik, Atlantik"},  # Migipedia 2026-12-17: Gadus macrocephalus
     # --- Swiss organic without Knospe: floor at RAUS (matrix 2023) instead of CH law ---
     "al35f797d8": {"ratingKind": "floor", "matrix": {"category": "beef", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
                    "noteDe": f"{BIO_RAUS} {EMH_RAS} (6 Schritte)."},
@@ -556,7 +557,7 @@ def _mix_entry(r, category):
         e.update(ratingKind="none", noteDe="Keine tierische Hauptzutat mit Angaben.")
     elif main is fish and not meat:
         facts = "; ".join(f"{i['ingredient']}: {i['origin']}" for i in fish if _stated(i.get("origin")))
-        e.update(ratingKind="none", noteDe="Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es keine Tierwohl-Bewertung, "
+        e.update(ratingKind="none", noteDe="Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, "
                  "Zuchtfisch wird auf einer anderen Skala bewertet (ALI, siehe Fisch und Meeresfrüchte)."
                  + (f" Laut Produktangaben: {facts}." if facts else "") + side_note)
     else:
@@ -612,12 +613,13 @@ def _mix_entry(r, category):
 _SW_PATH = _R / "store-sandwich.json"
 
 
-def _mix_entries(path, category):
-    out = [_mix_entry(r, category) for r in _json.loads(path.read_text())]
+def _mix_entries(path, category=None):
+    """All lines of a research file; files without a fixed category name it per line."""
+    out = [_mix_entry(r, category or r["category"]) for r in _json.loads(path.read_text())]
     # two lines with the same short name in one store keep their bracket (e.g. «deutsche Herstellung»)
     seen = {}
     for e in out:
-        seen.setdefault((e["store"], e["_label"][0]), []).append(e)
+        seen.setdefault((e["store"], e["category"], e["_label"][0]), []).append(e)
     for group in seen.values():
         if len(group) > 1:
             for e in group:
@@ -683,6 +685,17 @@ for _f, _cat in (("store-salad.json", "salad"), ("store-snack.json", "snack"),
                  ("store-soup-sauce.json", "soup_sauce"), ("store-canned.json", "ready_meal")):
     if (_R / _f).exists():
         ADD += _mix_entries(_R / _f, _cat)
+
+# Products per sort (research/store-*.json, 2026-12-17, checked by a second agent): cheese, cold cuts, Asian food,
+# pizza and pasta, breaded, baby food, ice cream, milk drinks, sweets and baked goods. Each line names its category
+# and sorts; `replaces` lists older collective lines it makes superfluous (ids, also of lines added above).
+PER_SORT = ("store-cheese.json", "store-charcuterie.json", "store-asia.json", "store-pizza-pasta-breaded.json",
+            "store-dairy-sweet.json", "store-chocolate-bakery.json")
+REPLACED = set()
+for _f in PER_SORT:
+    if (_R / _f).exists():
+        ADD += _mix_entries(_R / _f)
+        REPLACED |= {i for r in _json.loads((_R / _f).read_text()) for i in r.get("replaces") or []}
 
 
 # ---------------------------------------------------------------------------

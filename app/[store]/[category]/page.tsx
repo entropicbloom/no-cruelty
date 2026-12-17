@@ -61,7 +61,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
   if (!store || !view) notFound();
   const { cat } = view;
 
-  const { ranked: items, sts, ali, estimated, unrated, best, rest } = ranking(itemsOf(store.id, view));
+  const { ranked: items, sts, ali, estimated, wild, unrated, best, rest } = ranking(itemsOf(store.id, view));
   const sorts = view.sort ? [] : sortsWithItems(store.id, cat.id);
   const note = catalog.categoryNotes[cat.id];
   const usedSources = [...new Set(items.map((i) => i.sourceId).filter(Boolean))] as string[];
@@ -129,6 +129,21 @@ export default function RankingPage({ params }: { params: { store: string; categ
           </p>
           <ul className="space-y-2.5">
             {estimated.map((it) => (
+              <Tile key={it.id} item={it} />
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {wild.length > 0 && (
+        <section className="mt-7">
+          <h2 className="text-[15px] font-medium text-muted">Wildfang, ohne Tierwohl-Wert</h2>
+          <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">
+            MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Für die Fische zählt, wie sie gefangen werden. fair-fish hat dazu erst
+            wenige Fangarten geprüft, unter üblichen Bedingungen kam keine über 1 von 10 Punkten.
+          </p>
+          <ul className="space-y-2.5">
+            {wild.map((it) => (
               <Tile key={it.id} item={it} />
             ))}
           </ul>
@@ -213,7 +228,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
             dateModified: standDate(cat.id),
             itemListOrder: "https://schema.org/ItemListOrderDescending",
             numberOfItems: items.length,
-            itemListElement: [...best, ...rest, ...(sts.length ? ali : []), ...estimated, ...unrated].map((it, i) => ({
+            itemListElement: [...best, ...rest, ...(sts.length ? ali : []), ...estimated, ...wild, ...unrated].map((it, i) => ({
               "@type": "ListItem",
               position: i + 1,
               name: it.label,
@@ -298,6 +313,7 @@ function verdict(it: ShopItem): { text: string; color?: string } | null {
   if (it.grade) return { text: `${it.kind === "floor" ? "mindestens " : ""}${GRADE_NAMES[it.grade]}`, color: GRADE_TEXT[it.grade] };
   if (it.kind === "estimate") return { text: `geschätzt: ${ASSUMED[it.ratedAs?.split(", ")[0] ?? ""] ?? it.ratedAs}` };
   if (it.points != null) return { text: it.kind === "floor" ? "Mindestwert, ältere STS-Punkte" : "ältere STS-Punkte" };
+  if (it.catch) return { text: `Fang: ${it.catch}${it.fairFish ? ` (fair-fish: ${it.fairFish.score} von 10)` : ""}` };
   if (it.aliScore != null) return { text: `${it.kind === "floor" ? "mindestens " : ""}Zertifikat ${it.ratedAs ?? ""}`.trim() };
   return null;
 }
@@ -358,6 +374,14 @@ function Tile({ item: it, big }: { item: ShopItem; big?: boolean }) {
             </p>
           )}
           {it.note && <p className="text-muted">{it.note}</p>}
+          {it.catchUrl && (
+            <p className="text-muted">
+              Zur Fangmethode:{" "}
+              <a href={it.catchUrl} target="_blank" rel="noreferrer" className={A}>
+                {host(it.catchUrl)}
+              </a>
+            </p>
+          )}
           {it.confidence !== "high" && (
             <p className="text-[13px] text-muted">
               {it.confidence === "low" ? "Unsicher: Label oder Herkunft auf der Packung nicht eindeutig belegt." : "Teilweise belegt: bitte Packung prüfen."}
@@ -399,6 +423,17 @@ function Tile({ item: it, big }: { item: ShopItem; big?: boolean }) {
 
 function Explanation({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; srcUrl?: string | null }) {
   if (it.kind === "none" || (!it.grade && it.points == null && it.aliScore == null)) {
+    if (it.fairFish) {
+      return (
+        <p>
+          fair-fish: {it.fairFish.score} von 10 Punkten für diese Fischart und Fangmethode, mit bester Praxis {it.fairFish.best} laut{" "}
+          <a href={it.fairFish.url} target="_blank" rel="noreferrer" className={A}>
+            fair-fish database
+          </a>
+          . Nicht vergleichbar mit den Werten für Fleisch, Milch oder Zuchtfisch.
+        </p>
+      );
+    }
     return <p>Für diesen Eintrag gibt es keine Tierwohl-Bewertung.</p>;
   }
   const link = srcName ? (

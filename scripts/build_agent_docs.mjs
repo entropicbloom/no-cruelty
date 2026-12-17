@@ -75,6 +75,7 @@ function score(i) {
     return `Tierwohl-Wert ${i.kind === "floor" ? "mindestens " : ""}${ws} von 100 (${i.kind === "floor" ? "höchstens " : ""}${i.points} fehlende STS-Punkte)${g}`;
   }
   if (isAli(i)) return `${i.kind === "floor" ? "mindestens " : ""}${i.aliScore} von 10 Punkten (ALI-Benchmark, mehr ist besser)`;
+  if (i.fairFish) return `${i.fairFish.score} von 10 Punkten bei fair-fish für Fischart und Fangmethode, mit bester Praxis ${i.fairFish.best} (eigene Skala)`;
   return "keine Bewertung";
 }
 
@@ -88,6 +89,8 @@ function itemMd(i, place) {
   if (src) add("Quelle der Bewertung", `${src.name} (${src.publisher}), ${i.sourceUrl ?? src.url}`);
   add("Zuordnung", i.basis && `${i.basis}${i.basisUrl ? ` Beleg: ${i.basisUrl}` : ""}`);
   add("Herkunft", i.origin);
+  add("Fangmethode", i.catch);
+  add("Quelle zur Fangmethode", i.catchUrl);
   add("Beispielprodukte", i.examples);
   add("Weitere Produktnamen", i.search?.replaceAll(" | ", ", "));
   add("Hinweis", i.note);
@@ -119,6 +122,7 @@ const COMPARE = `So vergleichst du zwei Einträge:
 - Bei der Art «estimate» (geschätzt) ist die Herkunft nicht bekannt und die Mindestregel des Herstellungslandes angenommen. Solche Werte stehen in einer eigenen Liste und taugen nur für einen groben Vergleich.
 - Einträge «ohne Stufe» stammen aus der Coop-Tierwohlmatrix 2023 (ältere STS-Punkte). Der STS hat seine Methode seither teils angepasst, der Vergleich mit aktuellen Label-Kompass-Punkten ist nur ungefähr.
 - ALI-Punkte (Zuchtfisch, 0 bis 10, mehr ist besser) sind eine andere Skala und nicht mit STS-Punkten vergleichbar.
+- Wildfang hat keinen Tierwohl-Wert. Wo fair-fish die Fischart mit der angegebenen Fangmethode geprüft hat, steht dessen Punktzahl (0 bis 10) beim Eintrag, sie ist mit den anderen Skalen nicht vergleichbar. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.
 - Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Die Gründe für einen Punktunterschied (Auslauf, Platz, Transport, Schlachtung usw.) stehen auf der Seite des Labels im STS-Label-Kompass, verlinkt bei «Quelle der Bewertung».`;
 
 const out = join(root, "public");
