@@ -640,6 +640,7 @@ def _mix_entry(r, category):
     if r.get("seal"):
         if e["ratingKind"] == "derived" and (e.get("derivedFrom") or {}).get("label") in _ZONE_LAW.values():
             e["ratingKind"] = "floor"
+            e["noteDe"] = "Gezeigt ist deshalb, was das Gesetz am Herkunftsort mindestens verlangt. " + e["noteDe"].replace("ohne Label", "ohne bewertetes Label")
         e["noteDe"] = f"{r['seal']['text']} {e['noteDe']}"
         e["evidence"] = [*e["evidence"], r["seal"]["url"]]
     if e["ratingKind"] == "floor" and e.get("derivedFrom"):  # the build looks a minimum up by this field
