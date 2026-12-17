@@ -28,6 +28,7 @@ const KIND = {
     "Mindestwert: das eigentliche Label ist nicht bewertet. Gezeigt ist der Wert, den die Herkunft mindestens garantiert (Schweizer oder EU-Gesetz, bei Schweizer Bio ohne Knospe RAUS, oder ein Mindeststandard, den der Händler selbst angibt, z. B. Lidl für frisches Geflügel; bei Zuchtfisch der ALI-Wert eines Zertifikats, das das Label vorschreibt). Das tatsächliche Tierwohl kann besser sein, die Punkte sind eine Obergrenze.",
   estimate:
     "Geschätzt: die Herkunft oder Haltung des tierischen Rohstoffs ist nicht angegeben oder nicht bewertet. Angenommen ist die Vorgabe, die im Herstellungsland mindestens gilt (Schweizer Gesetz nur bei Schweizer Milchprodukten, EU-Gesetz für die EU, bei Schweizer Produkten mit möglicherweise importiertem Rohstoff und ohne Angabe, STS-Wert für Länder ohne geprüfte Standards ausserhalb der EU, EU-Bio bei Bio-Produkten). Trutenfleisch ist gerechnet wie Poulet. Der STS hat das Produkt nicht bewertet, eine Schätzung hat deshalb keine Stufe und ist nie die beste Wahl.",
+  plant: "Ohne tierische Zutat: die Zutatenliste nennt nichts vom Tier, deshalb gibt es keinen Tierwohl-Wert. Woraus ein Aroma besteht, ist meist nicht angegeben.",
   none: "Ohne Bewertung: für dieses Produkt gibt es keine Tierwohl-Bewertung der Labels.",
 };
 const CONFIDENCE = {
@@ -52,8 +53,9 @@ const laterParen = laterList.length ? ` (${laterList.map(([d, n]) => `${listDe(n
 
 // Same ordering as rank() in lib/shop.ts
 const key = (i) =>
-  i.kind === "none" ? 10_000 : i.kind === "estimate" ? 5_000 + i.points : i.points != null ? i.points - (i.kind === "floor" ? 0.5 : 0) : i.aliScore != null ? 1000 + (10 - i.aliScore) : 9_000;
+  i.kind === "none" ? 10_000 : i.kind === "plant" ? 4_000 : i.kind === "estimate" ? 5_000 + i.points : i.points != null ? i.points - (i.kind === "floor" ? 0.5 : 0) : i.aliScore != null ? 1000 + (10 - i.aliScore) : 9_000;
 const rank = (items) => [...items].sort((a, b) => key(a) - key(b) || a.label.localeCompare(b.label, "de"));
+const isPlant = (i) => i.kind === "plant";
 const isEst = (i) => i.kind === "estimate";
 const isSts = (i) => i.kind !== "none" && !isEst(i) && i.points != null;
 const isAli = (i) => i.kind !== "none" && i.points == null && i.aliScore != null;
@@ -76,7 +78,7 @@ function score(i) {
   }
   if (isAli(i)) return `${i.kind === "floor" ? "mindestens " : ""}${i.aliScore} von 10 Punkten (ALI-Benchmark, mehr ist besser)`;
   if (i.fairFish) return `${i.fairFish.score} von 10 Punkten bei fair-fish für Fischart und Fangmethode, mit bester Praxis ${i.fairFish.best} (eigene Skala)`;
-  return "keine Bewertung";
+  return isPlant(i) ? "keine, laut Zutatenliste ohne tierische Zutat" : "keine Bewertung";
 }
 
 function itemMd(i, place) {
@@ -135,12 +137,12 @@ const write = (rel, text) => {
 };
 
 const index = [];
-const split = (items) => ({ sts: items.filter(isSts), ali: items.filter(isAli), est: items.filter(isEst), rest: items.filter((i) => !isSts(i) && !isAli(i) && !isEst(i)) });
+const split = (items) => ({ sts: items.filter(isSts), ali: items.filter(isAli), plant: items.filter(isPlant), est: items.filter(isEst), rest: items.filter((i) => !isSts(i) && !isAli(i) && !isPlant(i) && !isEst(i)) });
 
 /** One ranking file: a category, or one of its sorts (x). Returns the ranked items. */
 function writeRanking(s, c, x, list, sorts) {
   const items = rank(list);
-  const { sts, ali, est, rest } = split(items);
+  const { sts, ali, plant, est, rest } = split(items);
   const rel = `${s.id}/${x.id}.md`;
   index.push({ s, c, x, rel, n: items.length });
   const note = catalog.categoryNotes[c.id];
@@ -161,6 +163,7 @@ function writeRanking(s, c, x, list, sorts) {
   };
   section("Rangliste nach STS-Punkten", sts, true);
   section("Zuchtfisch nach Zertifikat (ALI-Benchmark)", ali, true);
+  section("Laut Zutatenliste ohne tierische Zutat", plant, false);
   section("Geschätzt, Herkunft nicht angegeben", est, true);
   section("Ohne Tierwohl-Bewertung", rest, false);
   write(rel, parts.join("\n"));
@@ -179,11 +182,12 @@ for (const s of stores) {
     const items = writeRanking(s, c, c, ofStore.filter((i) => i.category === c.id), sorts);
     for (const [x, list] of sorts) writeRanking(s, c, x, list, []);
     if (items.length) {
-      const { sts, ali, est, rest } = split(items);
+      const { sts, ali, plant, est, rest } = split(items);
       storeParts.push("", `## ${c.name}`, "", `Details: ${SITE}/${s.id}/${c.id}.md`);
       if (sorts.length) storeParts.push("", `Einzelne Sorten: ${sorts.map(([x, l]) => `[${x.name}](${SITE}/${s.id}/${x.id}.md) (${l.length})`).join(", ")}`);
       if (sts.length) storeParts.push("", "Nach STS-Punkten:", "", table(sts));
       if (ali.length) storeParts.push("", "Zuchtfisch nach ALI-Benchmark (eigene Skala):", "", table(ali));
+      if (plant.length) storeParts.push("", "Laut Zutatenliste ohne tierische Zutat:", "", table(plant, false));
       if (est.length) storeParts.push("", "Geschätzt, Herkunft nicht angegeben:", "", table(est));
       if (rest.length) storeParts.push("", "Ohne Tierwohl-Bewertung:", "", table(rest, false));
     }

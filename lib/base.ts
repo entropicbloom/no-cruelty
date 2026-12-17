@@ -12,9 +12,10 @@ export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "saus
  * derived : rating of the same label for the raw material (milk for cheese, meat for sausage)
  * floor   : actual label is unrated; shown at the level the origin guarantees at minimum
  * estimate: origin of the raw material not stated; the legal standard of the producing country (or the EU) is assumed
+ * plant   : the ingredient list names no animal ingredient (Korean ramyun, say); no rating, listed so the search finds it
  * none    : no welfare rating exists
  */
-export type RatingKind = "direct" | "mapped" | "derived" | "floor" | "estimate" | "none";
+export type RatingKind = "direct" | "mapped" | "derived" | "floor" | "estimate" | "plant" | "none";
 
 export interface ShopItem {
   id: string;

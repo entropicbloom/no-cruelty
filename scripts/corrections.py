@@ -426,14 +426,17 @@ _STD_K = {
     "KAGfreiland": {"*": "KAGfreiland"},
     "IP-Suisse": {"chicken": "IP-Suisse Freilandpoulet", "milk": "IP-Suisse Wiesenmilch", "*": "IP-Suisse"},
     "Naturafarm": {"pork": "Coop Naturafarm", "chicken": "Coop Naturafarm", "eggs": "Coop Naturafarm"},
+    "Lidl Cura Porc": {"pork": "Lidl Cura Porc"},
     "Suisse Garantie": {"beef": "Suisse Garantie", "pork": "Suisse Garantie", "veal": "Suisse Garantie", "milk": "Suisse Garantie"},
     "CH ohne Label": {"*": "CH-Gesetzgebung"},
     "EU ohne Label": {"*": "EU Gesetzgebung"},
     "Import ohne Label": {"*": "Weltweit ohne geprüfte Standards"},
 }
 _STD_M = {"CH-Bio ohne Knospe": "RAUS", "EU-Bio": "EU-Bio", "swissmilk green": "Swiss Milk Green"}
-_SWISS = ("Knospe", "Demeter", "KAGfreiland", "IP-Suisse", "Naturafarm", "Suisse Garantie", "CH-Bio ohne Knospe", "CH ohne Label", "swissmilk green")
+_SWISS = ("Knospe", "Demeter", "KAGfreiland", "IP-Suisse", "Naturafarm", "Suisse Garantie", "CH-Bio ohne Knospe", "CH ohne Label", "swissmilk green", "Lidl Cura Porc")
 _CH_MX = "Schweizer Tierschutzverordnung"
+# farmed fish: score of the certificate in the ALI benchmark (0 to 10, more is better)
+_STD_FISH = {"ASC": 7.95, "Naturland": 7.15, "GLOBALG.A.P.": 6.9}
 _STD_TURKEY = {"CH ohne Label": "Schweizer Tierschutzverordnung", "Knospe": "Bio Suisse (Knospe) / Coop Naturaplan", "IP-Suisse": "IP-Suisse"}
 _STD_DE = {"CH ohne Label": "Schweiz, ohne Label", "EU ohne Label": "EU, ohne Label", "CH-Bio ohne Knospe": "Schweizer Bio ohne Knospe",
            "EU-Bio": "EU-Bio", "Naturafarm": "Coop Naturafarm", "Import ohne Label": "Import von ausserhalb der EU, ohne Label"}
@@ -563,9 +566,19 @@ def _mix_entry(r, category):
          "evidence": r["evidence"] + ([r["retailerRule"]["url"]] if isinstance(r.get("retailerRule"), dict) and r["retailerRule"].get("url") else [])}
     unknown_side = sorted({_what(i) for i in side if _rate(i["species"], i["standard"]) is None and i["standard"] != _OTHER_MILK})
     side_note = (f" Herkunft oder Haltung nicht angegeben für: {', '.join(unknown_side)}; nicht in der Bewertung." if unknown_side else "") \
-        + (f" Enthält Schaf- oder Ziegenmilch, nicht in der Bewertung." if any(i["standard"] == _OTHER_MILK for i in side) else "")
-    if not main:
+        + (f" Enthält Schaf- oder Ziegenmilch, nicht in der Bewertung." if any(i["standard"] == _OTHER_MILK for i in side) else "") \
+        + (" Enthält auch Fisch oder Meeresfrüchte, nicht in der Bewertung." if fish and meat else "")
+    if r.get("noAnimal"):
+        e.update(ratingKind="plant", noteDe="Die Zutatenliste nennt keine tierische Zutat. Ob ein Aroma tierischen Ursprungs ist, steht meist nicht dabei.")
+    elif not main:
         e.update(ratingKind="none", noteDe="Keine tierische Hauptzutat mit Angaben.")
+    elif main is fish and not meat and all(i["standard"] in _STD_FISH for i in fish):
+        worst = min(fish, key=lambda i: _STD_FISH[i["standard"]])
+        facts = "; ".join(dict.fromkeys(f"{i['ingredient']}: {i['origin']}" for i in fish))
+        e.update(ratingKind="derived", aliScore=_STD_FISH[worst["standard"]],
+                 derivedFrom={"category": "fish_seafood", "label": worst["standard"], "source": "ali-benchmark-2026", "url": "https://www.ali.fish/resource-library/benchmark-2026"},
+                 noteDe="Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. "
+                        f"Laut Produktangaben: {facts}." + side_note)
     elif main is fish and not meat:
         facts = "; ".join(f"{i['ingredient']}: {i['origin']}" for i in fish if _stated(i.get("origin")))
         e.update(ratingKind="none", noteDe="Fisch ist in dieser Kategorie nicht bewertet: Für Wildfang gibt es kaum Tierwohl-Bewertungen, "

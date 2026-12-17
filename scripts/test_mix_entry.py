@@ -110,6 +110,31 @@ class MixEntry(unittest.TestCase):
         e = C._mix_entry(line("Naturafarm Cervelas", ("Schweinefleisch", "pork", "Naturafarm", "Schweiz"), ("Rindfleisch", "beef", "Naturafarm", "Schweiz")), "charcuterie")
         self.assertEqual((e["ratingKind"], e["kompassLabel"], e["derivedFrom"]["category"]), ("floor", "CH-Gesetzgebung", "beef"))
 
+    def test_certified_farmed_fish_gets_the_ali_score_of_its_certificate(self):
+        asc = ("Lachs", "fish", "ASC", "Lachs (Salmo salar), Zucht, Norwegen, ASC")
+        e = C._mix_entry(line("Sushi Wraps Lachs", asc), "asia")
+        self.assertEqual((e["ratingKind"], e["aliScore"], e["derivedFrom"]["label"]), ("derived", 7.95, "ASC"))
+        self.assertIn("Norwegen", e["noteDe"])
+        # two certificates: the weaker one counts
+        e = C._mix_entry(line("Sushi", asc, ("Crevetten", "fish", "GLOBALG.A.P.", "Zucht, Vietnam")), "asia")
+        self.assertEqual((e["aliScore"], e["derivedFrom"]["label"]), (6.9, "GLOBALG.A.P."))
+        # wild tuna in the same box has no score, so the box has none
+        e = C._mix_entry(line("Sushi Mix", asc, ("Thon", "fish", "unbekannt", "Wildfang, MSC")), "asia")
+        self.assertEqual(e["ratingKind"], "none")
+        # chicken next to fish: rated by the chicken, the note says that the fish is left out
+        e = C._mix_entry(line("Roll Mix", ("Poulet", "chicken", "CH ohne Label", "Schweiz"), asc), "asia")
+        self.assertEqual((e["ratingKind"], e["derivedFrom"]["category"]), ("derived", "chicken"))
+        self.assertIn("Enthält auch Fisch oder Meeresfrüchte, nicht in der Bewertung.", e["noteDe"])
+
+    def test_product_without_animal_ingredient(self):
+        e = C._mix_entry({**line("Samyang Buldak"), "noAnimal": True, "note": "x"}, "asia")
+        self.assertEqual(e["ratingKind"], "plant")
+        self.assertIn("keine tierische Zutat", e["noteDe"])
+
+    def test_lidl_cura_porc(self):
+        e = C._mix_entry(line("Cervelas", ("Schweinefleisch", "pork", "Lidl Cura Porc", "Schweiz")), "charcuterie")
+        self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"]), ("derived", "Lidl Cura Porc"))
+
     def test_gelatine_is_not_called_meat(self):
         e = C._mix_entry(line("Goldbären", ("Schweinegelatine", "pork", "unbekannt", "nicht angegeben")), "sweets")
         self.assertIn("Herkunft nicht angegeben für: Gelatine vom Schwein.", e["noteDe"])

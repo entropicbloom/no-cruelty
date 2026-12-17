@@ -61,7 +61,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
   if (!store || !view) notFound();
   const { cat } = view;
 
-  const { ranked: items, sts, ali, estimated, wild, unrated, best, rest } = ranking(itemsOf(store.id, view));
+  const { ranked: items, sts, ali, plant, estimated, wild, unrated, best, rest } = ranking(itemsOf(store.id, view));
   const sorts = view.sort ? [] : sortsWithItems(store.id, cat.id);
   const note = catalog.categoryNotes[cat.id];
   const usedSources = [...new Set(items.map((i) => i.sourceId).filter(Boolean))] as string[];
@@ -106,6 +106,16 @@ export default function RankingPage({ params }: { params: { store: string; categ
         <section className="mt-7">
           <h2 className="mb-2 text-[15px] font-medium text-muted">Zuchtfisch nach Zertifikat</h2>
           <Items items={ali} />
+        </section>
+      )}
+
+      {plant.length > 0 && (
+        <section className="mt-7">
+          <h2 className="text-[15px] font-medium text-muted">Laut Packung ohne tierische Zutat</h2>
+          <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">
+            Die Zutatenliste nennt nichts Tierisches, deshalb gibt es keinen Tierwohl-Wert. Ob ein Aroma vom Tier stammt, steht meist nicht dabei.
+          </p>
+          <Items items={plant} />
         </section>
       )}
 
@@ -204,7 +214,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
             dateModified: standDate(cat.id),
             itemListOrder: "https://schema.org/ItemListOrderDescending",
             numberOfItems: items.length,
-            itemListElement: [...best, ...rest, ...(sts.length ? ali : []), ...estimated, ...wild, ...unrated].map((it, i) => ({
+            itemListElement: [...best, ...rest, ...(sts.length ? ali : []), ...plant, ...estimated, ...wild, ...unrated].map((it, i) => ({
               "@type": "ListItem",
               position: i + 1,
               name: it.label,
@@ -497,7 +507,7 @@ function Explanation({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; 
         </p>
       );
     }
-    return <p>Für diesen Eintrag gibt es keine Tierwohl-Bewertung.</p>;
+    return it.kind === "plant" ? null : <p>Für diesen Eintrag gibt es keine Tierwohl-Bewertung.</p>;
   }
   const link = srcName ? (
     srcUrl ? (

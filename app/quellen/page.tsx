@@ -111,6 +111,14 @@ export default function Quellen() {
             </dd>
           </div>
           <div>
+            <dt className="font-medium">Ohne tierische Zutat</dt>
+            <dd className="text-muted">
+              Manche Produkte einer Gruppe enthalten laut Zutatenliste nichts vom Tier, etwa viele koreanische Ramyun. Sie stehen
+              in einer eigenen Liste, damit die Suche sie findet, und haben keinen Tierwohl-Wert. Woraus ein Aroma besteht, geben
+              die Hersteller meist nicht an.
+            </dd>
+          </div>
+          <div>
             <dt className="font-medium">Zuchtfisch</dt>
             <dd className="text-muted">
               Zertifikate wie ASC oder GLOBALG.A.P. bewertet das Aquatic Life Institute auf einer eigenen Skala von 0 bis 10.

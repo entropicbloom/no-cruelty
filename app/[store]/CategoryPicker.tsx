@@ -127,6 +127,7 @@ function Tile({ href, name, animal, product }: { href: string; name: string; ani
 
 /** Welfare score of a hit in the same signs as on the ranking: «≥» floor, «≈» estimate, «?» not rated. */
 function Score({ it }: { it: SearchItem }) {
+  if (it.k === "plant") return <span className="w-24 shrink-0 text-right text-[13px] leading-tight text-muted">ohne tierische Zutat</span>;
   if (it.k === "none" || (it.p == null && it.a == null)) return <span className="shrink-0 text-[15px] text-ink/40">?</span>;
   if (it.p == null) return <span className="shrink-0 text-[15px] tabular-nums">{it.a} von 10</span>;
   return (

@@ -60,7 +60,7 @@ try {
   for (const s of shop.STORES)
     for (const id of [...shop.CATEGORIES.map((c) => c.id), ...shop.CATEGORIES.flatMap((c) => shop.sortsWithItems(s.id, c.id).map((x) => x.view.id))]) {
       const r = shop.ranking(shop.itemsOf(s.id, shop.getView(id)));
-      const shown = [...r.best, ...r.rest, ...(r.main === r.sts ? r.ali : []), ...r.estimated, ...r.wild, ...r.unrated].map((i) => i.id);
+      const shown = [...r.best, ...r.rest, ...(r.main === r.sts ? r.ali : []), ...r.plant, ...r.estimated, ...r.wild, ...r.unrated].map((i) => i.id);
       if (r.best.some((i) => i.kind === "estimate") || r.estimated.some((i) => i.grade)) ok(false, `${s.id}/${id}: estimates are kept apart`);
       if (shown.length !== r.ranked.length || new Set(shown).size !== shown.length) ok(false, `${s.id}/${id}: every item is shown once`);
       if (r.wild.some((i) => i.points != null || i.aliScore != null || i.grade)) ok(false, `${s.id}/${id}: wild fish has no score on our scales`);

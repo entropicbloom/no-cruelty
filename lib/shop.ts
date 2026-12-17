@@ -47,9 +47,10 @@ export function sortsWithItems(store: StoreId, categoryId: string): { view: View
 /** A sort page with fewer entries than this is no real ranking: reachable, but not for search engines. */
 export const MIN_INDEXED = 3;
 
-/** Best first: STS points ascending, then ALI score descending, then estimates, unrated last. */
+/** Best first: STS points ascending, then ALI score descending, then products without an animal ingredient, estimates, unrated last. */
 const sortKey = (i: ShopItem) => {
   if (i.kind === "none") return 10_000;
+  if (i.kind === "plant") return 4_000;
   if (i.kind === "estimate") return 5_000 + (i.points ?? 0);
   if (i.points != null) return i.points - (i.kind === "floor" ? 0.5 : 0);
   if (i.aliScore != null) return 1000 + (10 - i.aliScore);
@@ -62,11 +63,12 @@ export function rank(items: ShopItem[]): ShopItem[] {
 /** Ranked items of one page, split as shown: STS-rated, farmed fish (ALI), estimates, wild fish, unrated, and the best choice. */
 export function ranking(items: ShopItem[]) {
   const ranked = rank(items);
-  const rated = ranked.filter((i) => i.kind !== "none" && i.kind !== "estimate");
+  const rated = ranked.filter((i) => i.kind !== "none" && i.kind !== "estimate" && i.kind !== "plant");
   const sts = rated.filter((i) => i.points != null);
   const ali = rated.filter((i) => i.points == null && i.aliScore != null);
   const estimated = ranked.filter((i) => i.kind === "estimate");
-  const open = ranked.filter((i) => i.kind === "none" || (i.points == null && i.aliScore == null));
+  const plant = ranked.filter((i) => i.kind === "plant");
+  const open = ranked.filter((i) => i.kind === "none" || (i.kind !== "plant" && i.points == null && i.aliScore == null));
   // Wild fish has no score on our scales: own section, the few with a fair-fish score first
   const isWild = (i: ShopItem) => i.fishType === "wild";
   const wild = open.filter(isWild).sort((a, b) => (b.fairFish?.score ?? 0) - (a.fairFish?.score ?? 0));
@@ -74,7 +76,7 @@ export function ranking(items: ShopItem[]) {
   // Best choice: everything tied with the first entry of the main list; never an estimate
   const main = sts.length ? sts : ali;
   const best = main.filter((i) => sortKey(i) === sortKey(main[0]));
-  return { ranked, sts, ali, estimated, wild, unrated, main, best, rest: main.slice(best.length) };
+  return { ranked, sts, ali, plant, estimated, wild, unrated, main, best, rest: main.slice(best.length) };
 }
 
 /** What the search of a store page needs, without the rest of the catalog. */
