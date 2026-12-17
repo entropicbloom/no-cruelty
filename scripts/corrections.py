@@ -370,6 +370,10 @@ def _cc_entry(r, category="cream_cheese"):
     elif std in _CC_KOMPASS:
         e.update(ratingKind="derived", derivedFrom=kompass("milk", _CC_KOMPASS[std]),
                  noteDe=f"{std} laut Produktangaben. Übernommen von der Milch.")
+    elif std == "swissmilk green":
+        e.update(ratingKind="derived", matrix={"category": "milk", "label": "Swiss Milk Green"},
+                 noteDe="Trägt das Logo swissmilk green: Die Höfe machen bei mindestens einem Tierwohlprogramm des Bundes mit. "
+                        "Gezeigt sind die STS-Punkte für swissmilk green von 2023. Übernommen von der Milch.")
     elif std == "CH ohne Label":
         e.update(ratingKind="derived", derivedFrom=kompass("milk", "CH-Gesetzgebung"),
                  noteDe="Schweizer Milch ohne Tierwohl-Label laut Produktangaben, gezeigt ist das Schweizer Gesetz.")
@@ -427,8 +431,8 @@ _STD_K = {
     "EU ohne Label": {"*": "EU Gesetzgebung"},
     "Import ohne Label": {"*": "Weltweit ohne geprüfte Standards"},
 }
-_STD_M = {"CH-Bio ohne Knospe": "RAUS", "EU-Bio": "EU-Bio"}
-_SWISS = ("Knospe", "Demeter", "KAGfreiland", "IP-Suisse", "Naturafarm", "Suisse Garantie", "CH-Bio ohne Knospe", "CH ohne Label")
+_STD_M = {"CH-Bio ohne Knospe": "RAUS", "EU-Bio": "EU-Bio", "swissmilk green": "Swiss Milk Green"}
+_SWISS = ("Knospe", "Demeter", "KAGfreiland", "IP-Suisse", "Naturafarm", "Suisse Garantie", "CH-Bio ohne Knospe", "CH ohne Label", "swissmilk green")
 _CH_MX = "Schweizer Tierschutzverordnung"
 _STD_TURKEY = {"CH ohne Label": "Schweizer Tierschutzverordnung", "Knospe": "Bio Suisse (Knospe) / Coop Naturaplan", "IP-Suisse": "IP-Suisse"}
 _STD_DE = {"CH ohne Label": "Schweiz, ohne Label", "EU ohne Label": "EU, ohne Label", "CH-Bio ohne Knospe": "Schweizer Bio ohne Knospe",
@@ -600,6 +604,12 @@ def _mix_entry(r, category):
                      origin="CH" if worst_i["standard"].startswith("CH") else ("EU" if worst_i["standard"].startswith("EU") else None),
                      noteDe=f"Laut Produktangaben: {what}. " + (f"Gezeigt ist die schlechteste dieser Zutaten ({_SP_DE[worst_i['species']]})." if len(parts) > 1 else "Übernommen von dieser Zutat.")
                             + why + side_note)
+    # a brand's own welfare seal that STS has not rated: named in the note; the law of a stated origin becomes a minimum
+    if r.get("seal"):
+        if e["ratingKind"] == "derived" and (e.get("derivedFrom") or {}).get("label") in _ZONE_LAW.values():
+            e["ratingKind"] = "floor"
+        e["noteDe"] = f"{r['seal']['text']} {e['noteDe']}"
+        e["evidence"] = [*e["evidence"], r["seal"]["url"]]
     name = r["brandLabel"].split(" (")[0]
     ex = ", ".join(x.split(" (")[0] for x in (r.get("examples") or [])[:3])
     e["_label"] = [name, ex or None]

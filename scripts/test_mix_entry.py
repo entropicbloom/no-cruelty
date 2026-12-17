@@ -126,6 +126,27 @@ class MixEntry(unittest.TestCase):
         e = C._mix_entry(line("Käseküchlein", ("Käse", "milk", "unbekannt", "nicht angegeben"), ("Rahm", "milk", "unbekannt", "nicht angegeben")), "snack")
         self.assertNotIn("schlechteste", e["noteDe"])
 
+    def test_swissmilk_green_uses_the_sts_value_of_2023(self):
+        e = C._mix_entry(line("Jogurt mit swissmilk green", ("Milch", "milk", "swissmilk green", "Schweiz")), "yogurt_quark")
+        self.assertEqual((e["ratingKind"], e["matrix"]), ("derived", {"category": "milk", "label": "Swiss Milk Green"}))
+        e = C._cc_entry({"store": "coop", "brandLabel": "Jogurt", "examples": [], "milkStandard": "swissmilk green", "milkOrigin": "Schweiz",
+                         "evidence": [], "confidence": "medium"}, "yogurt_quark")
+        self.assertEqual((e["ratingKind"], e["matrix"]), ("derived", {"category": "milk", "label": "Swiss Milk Green"}))
+
+    def test_brand_seal_makes_the_law_a_minimum(self):
+        # a brand's own welfare seal that STS does not rate: the law stays the value, shown as a minimum with the seal named
+        seal = {"name": "Citterio Animal Welfare", "text": "Trägt das Siegel Citterio Animal Welfare.", "url": "https://example.org/seal"}
+        r = line("Citterio Prosciutto di Parma", ("Schweinefleisch", "pork", "EU ohne Label", "Italien (g.U.)"))
+        e = C._mix_entry({**r, "seal": seal}, "charcuterie")
+        self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"]), ("floor", "EU Gesetzgebung"))
+        self.assertIn("Siegel Citterio Animal Welfare", e["noteDe"])
+        self.assertIn("https://example.org/seal", e["evidence"])
+        # origin not stated: still an estimate, but the seal is named
+        r = line("Citterio Salami Milano", ("Schweinefleisch", "pork", "unbekannt", "nicht angegeben"), made="Italien")
+        e = C._mix_entry({**r, "seal": seal}, "charcuterie")
+        self.assertEqual(e["ratingKind"], "estimate")
+        self.assertIn("Siegel Citterio Animal Welfare", e["noteDe"])
+
     def test_zone(self):
         self.assertEqual([C._zone(x) for x in ("Schweiz", "Italien", "Deutschland oder Polen", "EU", "Südkorea", "Grossbritannien", None, "Schweiz oder Deutschland")],
                          ["CH", "EU", "EU", "EU", "WORLD", "WORLD", None, "EU"])

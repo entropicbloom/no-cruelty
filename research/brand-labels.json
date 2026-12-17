@@ -1,0 +1,2742 @@
+[
+ {
+  "brand_or_scheme": "Citterio, Siegel \"Citterio Animal Welfare\"",
+  "claim_wording": {
+   "logo": "CITTERIO ANIMAL WELFARE, WWW.CITTERIO.COM/X/ANIMAL-WELFARE (rundes grünes Siegel), daneben auf der Rückseite oft \"SGS Product Certification Food, Animal Welfare, STP 005/231, IT/CT20180041\"",
+   "it": "Benessere animale certificato per tutta la filiera secondo i più restrittivi parametri della normativa svizzera",
+   "de": "Zertifiziertes Tierwohl entlang der gesamten Lieferkette, gemäß den strengsten Vorgaben der Schweizer Richtlinien",
+   "fr": "... selon les normes suisses les plus strictes ...",
+   "en": "Certified animal welfare across the entire supply chain, following the strictest parameters of Swiss regulations"
+  },
+  "species": [
+   "pork"
+  ],
+  "lines": [
+   "Tagliofresco Salami Milano 100 g (7610352008154, Dez. 2026)",
+   "Salame Ventricina piccante Riserva 1878 90 g (8008410635753, Dez. 2026)",
+   "Tagliofresco Prosciutto di Parma DOP (8008410558274, Nov. 2026)",
+   "Tagliofresco Hinterschinken / Grancotto di Vignola 120 g (8008410697546, Nov. 2022)",
+   "Salame Gentile 120 g (8008410771123, Juni 2022)",
+   "Mortadella 90 g Migros (7613404675892, Juli 2022)",
+   "Salami Milano 130 g Migros (7613404655610, Sept. 2021)"
+  ],
+  "sold_in_ch": {
+   "migros": "https://world.openfoodfacts.org/product/7610352008154",
+   "coop": "https://world.openfoodfacts.org/product/8008410558274",
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "space": "\"spazi adeguati\", keine Zahl genannt",
+   "floor": "Liegebereich mit festem Boden, Stroh oder anderes Material in allen Phasen",
+   "tail_docking": "in den eigenen Betrieben verboten, Partnerbetriebe \"entro la fine del 2026\"",
+   "teeth_ears": "in den eigenen Betrieben verboten",
+   "castration": "nicht erwähnt",
+   "sow_crates": "Ziel: ab 2027 keine Fixierung mehr, also heute noch nicht überall erfüllt",
+   "antibiotics": "begrenzt, laut WHO besonders wichtige Wirkstoffe ausgeschlossen",
+   "outdoor": "nicht erwähnt",
+   "daylight": "nicht erwähnt",
+   "scope": "\"almeno per parte della loro produzione\"",
+   "since": "Zertifikatsnummer deutet auf 2018 (Schlussfolgerung), Firmenmeldung vom 8.9.2020",
+   "standard_public": false
+  },
+  "certifier": "SGS (STP 005/231)",
+  "sources": [
+   "https://www.citterio.com/it/azienda/certificazioni",
+   "https://www.citterio.com/it/citterio-for-our-planet-ch",
+   "https://www.citterio.com/de/agentur/zertifizierungen",
+   "https://www.citterio.com/fr/societe/certifications",
+   "https://www.citterio.com/en/company/certifications",
+   "https://web.archive.org/web/20210923045017/https://citterio.com/de/news/animale-welfare-unser-engagement",
+   "https://3tre3.it/3tres3_common/art/it/15276/fitxers/206029_gfawa-2024-winners-information-by-award.pdf",
+   "https://en.ilsole24ore.com/art/benessere-animale-suini-ecco-salumifici-italiani-promossi-AGRZAoZ",
+   "https://www.greenme.it/?p=1190610",
+   "https://ilfattoalimentare.it/salumi-benessere-animale-etichette.html",
+   "https://www.bfh.ch/de/aktuell/news/2022/das-tierwohl-im-fokus/",
+   "https://assets.ctfassets.net/ra41rfif8mpw/4S4lUAb9O7zKekyeDiLXXW/593725540072da1f08d468fa296e5e1a/2025_Migros_Tierwohl-Policy_en-GB.pdf",
+   "https://www.tierimrecht.org/documents/8095/Blick-2025-01-28-Migros-senkt-Tierwohl-Standards-bei-Importfleisch.pdf",
+   "https://world.openfoodfacts.org/product/7610352008154",
+   "https://world.openfoodfacts.org/product/8008410635753",
+   "https://world.openfoodfacts.org/product/8008410558274",
+   "https://world.openfoodfacts.org/product/8008410771123",
+   "https://world.openfoodfacts.org/product/8008410697546",
+   "https://world.openfoodfacts.org/product/7613404655610",
+   "https://world.openfoodfacts.org/product/7613404675892"
+  ],
+  "quotes": [
+   {
+    "text": "Benessere animale certificato per tutta la filiera secondo i più restrittivi parametri della normativa svizzera: allevamenti, mangimifici, trasportatori, macelli, aree di produzione.",
+    "url": "https://www.citterio.com/it/azienda/certificazioni"
+   },
+   {
+    "text": "Entro la fine del 2026 saranno completamente allineati anche gli allevamenti con cui collaboriamo.",
+    "url": "https://www.citterio.com/it/citterio-for-our-planet-ch"
+   },
+   {
+    "text": "Ad oggi sono tanti i prodotti coinvolti, almeno per parte della loro produzione.",
+    "url": "https://www.citterio.com/it/citterio-for-our-planet-ch"
+   },
+   {
+    "text": "con l'obiettivo di garantire entro il 2027 che tutte le scrofe siano allevate in ambienti privi di costrizioni",
+    "url": "https://www.citterio.com/it/citterio-for-our-planet-ch"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Näher an \"CH-Gesetzgebung\" Schwein (35) als an \"EU Gesetzgebung\" (46), aber nicht belegt: Kastenstand erst ab 2027 überall weg, Partnerbetriebe beim Schwanzkupieren erst Ende 2026 so weit, nur ein Teil der Produktion, keine Masse, Standard STP 005/231 nicht öffentlich.",
+  "note_de": "Viele Packungen tragen das Siegel Citterio Animal Welfare, kontrolliert von SGS. Der Standard ist nicht öffentlich, darum zeigen wir das EU-Gesetz als Mindestwert.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Citterio Bio",
+  "claim_wording": "Bio (EU-Bio-Logo)",
+  "species": [
+   "pork",
+   "beef"
+  ],
+  "lines": [
+   "Bio-Linie, z. B. Bresaola Bio (80529200, Foto 2022)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "standard": "EU-Öko-Verordnung"
+  },
+  "certifier": "EU-Öko-Kontrollstelle",
+  "sources": [
+   "https://www.citterio.com/it/azienda/certificazioni",
+   "https://world.openfoodfacts.org/product/80529200",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "I nostri prodotti a marchio Bio rispondono a tutti i requisiti previsti dalla certificazione",
+    "url": "https://www.citterio.com/it/azienda/certificazioni"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "pork",
+   "label": "EU-Bio / EU Organic"
+  },
+  "sts_points_2023": [
+   {
+    "label": "EU-Bio / EU Organic",
+    "category": "pork",
+    "points": 29,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "EU-Bio / EU Organic",
+    "category": "beef",
+    "points": 31,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "Gleiches Label wie die STS-Zeile EU-Bio. Für Bresaola gilt die Rinderzeile (31). Verkauf in einem der fünf Läden nicht belegt.",
+  "note_de": "EU-Bio, bewertet mit den STS-Punkten 2023 für EU-Bio.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Migros M-Check Tierwohl auf Importwurst (Citterio, Beretta)",
+  "claim_wording": "M-CHECK, Schweizer Tierschutz-Vorschriften / Loi suisse sur la protection des animaux",
+  "species": [
+   "pork"
+  ],
+  "lines": [
+   "Citterio Salami Milano Action (7613404655474)",
+   "Citterio Irresistibili Classici (7617027988650, haltbar bis 14.3.2025, Wert 3)",
+   "Beretta Salami Milano (2158683004650, Okt. 2024)",
+   "Beretta Mortadella (2130260003904)"
+  ],
+  "sold_in_ch": {
+   "migros": "https://world.openfoodfacts.org/product/7613404655474",
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "3_stars": "Programme, die mindestens dem Schweizer Tierschutzgesetz entsprechen",
+   "policy": "kein Kupieren von Schwänzen und Zähnen (Schweiz oder Italien), keine Kastenstände für Sauen (Europa), kein vorbeugender Einsatz von Antibiotika",
+   "kpi": "Sauen ohne Kastenstand 85 bis 95 %, Schweine ohne Kupieren 95 % (Migros insgesamt)"
+  },
+  "certifier": "Kriterien: BFH-HAFL, Bewertung: Migros",
+  "sources": [
+   "https://www.bfh.ch/de/aktuell/news/2022/das-tierwohl-im-fokus/",
+   "https://assets.ctfassets.net/ra41rfif8mpw/4S4lUAb9O7zKekyeDiLXXW/593725540072da1f08d468fa296e5e1a/2025_Migros_Tierwohl-Policy_en-GB.pdf",
+   "https://www.tierimrecht.org/documents/8095/Blick-2025-01-28-Migros-senkt-Tierwohl-Standards-bei-Importfleisch.pdf",
+   "https://world.openfoodfacts.org/product/7613404655474",
+   "https://world.openfoodfacts.org/product/7617027988650",
+   "https://world.openfoodfacts.org/product/2158683004650",
+   "https://world.openfoodfacts.org/product/2130260003904"
+  ],
+  "quotes": [
+   {
+    "text": "Drei Sterne gibt es laut Küng für jene Programme aus der Schweiz oder dem Ausland, die mindestens dem Niveau der Schweizer Tierschutzgesetzgebung entsprechen.",
+    "url": "https://www.bfh.ch/de/aktuell/news/2022/das-tierwohl-im-fokus/"
+   },
+   {
+    "text": "No docking of pig tails or clipping of teeth in piglets (for products originating in Switzerland or Italy)",
+    "url": "https://assets.ctfassets.net/ra41rfif8mpw/4S4lUAb9O7zKekyeDiLXXW/593725540072da1f08d468fa296e5e1a/2025_Migros_Tierwohl-Policy_en-GB.pdf"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Stärkster Kandidat für einen Mindestwert \"CH-Gesetzgebung\" (35) als Angabe von Migros, wie beim Lidl-Geflügel. Vorher aktuellen M-Check-Wert auf migros.ch prüfen: Migros hat das Importziel im Januar 2025 aufgegeben, die neueste Etikette (Dez. 2026) trägt den Text nicht mehr.",
+  "note_de": "Im M-Check verwies Migros bei dieser Wurst auf die Schweizer Tierschutzvorschriften. Auf der neuesten Packung fanden wir die Angabe nicht mehr, darum gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Beretta / Puro Beretta",
+  "claim_wording": "Eigenes Siegel auf CH-Packungen: not found. Auf einem Beretta-Parma Aufkleber \"TIERWOHL GARANTIE / Le bien-être des animaux / Benessere degli animali / IMPORT\"",
+  "species": [
+   "pork"
+  ],
+  "lines": [
+   "Prosciutto di Parma (8007660718933, haltbar bis 29.8.2022)"
+  ],
+  "sold_in_ch": {
+   "migros": "https://world.openfoodfacts.org/product/2158683004650",
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "definition": "not found"
+  },
+  "certifier": null,
+  "sources": [
+   "https://world.openfoodfacts.org/product/8007660718933",
+   "https://en.ilsole24ore.com/art/benessere-animale-suini-ecco-salumifici-italiani-promossi-AGRZAoZ",
+   "https://ilfattoalimentare.it/salumi-benessere-animale-etichette.html"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Anforderungen hinter dem Aufkleber nicht gefunden. fratelliberetta.com war nicht lesbar, Puro Beretta auf CH-Packungen nicht gefunden. Essere Animali 2024: 2,5 von 11 Punkten.",
+  "note_de": "Auf den Packungen fanden wir kein geprüftes Tierwohl-Label. Es gilt das EU-Gesetz.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Levoni, Linie \"Animal Welfare Supply Chain\"",
+  "claim_wording": "Products from Levoni's Animal Welfare Supply Chain line are certified by KIWA",
+  "species": [
+   "pork"
+  ],
+  "lines": [
+   "Linie Animal Welfare Supply Chain, auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "space": "\"reducing density\", keine Zahl",
+   "tail_docking": "Ziel 100 % intakte Schwänze 2026",
+   "castration": "nur in den ersten 7 Tagen, mit Anästhesie und Analgesie",
+   "sow_crates": "Ausstieg bis Ende 2030",
+   "antibiotics": "keine in den letzten 4 Lebensmonaten",
+   "transport": "höchstens 6 Stunden",
+   "outdoor": "nicht erwähnt"
+  },
+  "certifier": "Kiwa (DT040, DT035)",
+  "sources": [
+   "https://www.levoni.it/en-us/corporate/animal-welfare",
+   "https://www.kiwa.com/4954e7/globalassets/dam/kiwa-italy/downloads/certificazione-benessere-animale-suini.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Levoni has undertaken a continuous journey that sets far stricter standards than those outlined in current EU regulations for a select group of farms.",
+    "url": "https://www.levoni.it/en-us/corporate/animal-welfare"
+   },
+   {
+    "text": "Castration consented exclusively in the first 7 days of life and with anaesthesia and analgesia.",
+    "url": "https://www.levoni.it/en-us/corporate/animal-welfare"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Besser als EU-Gesetz bei Kastration, Transport und Antibiotika, Kastenstand bleibt bis 2030. Nur ausgewählte Betriebe, nur diese Linie. Text von DT040 nicht öffentlich.",
+  "note_de": "Levoni hat eine von Kiwa zertifizierte Tierwohl-Linie mit einzelnen Pluspunkten. Platz und Auslauf sind nicht beziffert, darum gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Negroni",
+  "claim_wording": "not found · Coop führt Negroni (Katalog der App).",
+  "species": [
+   "pork"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.greenme.it/?p=1190610"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Keine Aussage auf CH-Packungsfotos. Tierwohlseite 404. Essere Animali 2024: 1 von 11 Punkten.",
+  "note_de": "Auf den Packungen fanden wir kein Tierwohl-Label. Es gilt das Gesetz des Herkunftslands.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Rovagnati",
+  "claim_wording": "not found · Snello aus Truthahn: \"Da tacchini allevati a terra\" (Bodenhaltung ist bei Truthahn üblich).",
+  "species": [
+   "pork"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.rovagnati.it/en/company/values",
+   "https://www.greenme.it/?p=1190610"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Keine Aussage zum Schwein auf CH-Packungsfotos, Firmenseite nennt keine Anforderungen. Essere Animali 2024: 2 von 11 Punkten.",
+  "note_de": "Auf den Packungen fanden wir kein Tierwohl-Label. Es gilt das Gesetz des Herkunftslands.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Parmacotto",
+  "claim_wording": "not found",
+  "species": [
+   "pork"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://ilfattoalimentare.it/salumi-benessere-animale-etichette.html"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Webseite nicht lesbar (403), auf CH-Packungen nichts gefunden. Il Fatto Alimentare 2021 nennt Parmacotto unter den Marken mit Tierwohl-Aussagen.",
+  "note_de": "Eine Angabe zum Tierwohl fanden wir nicht. Es gilt das Gesetz des Herkunftslands.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Casa Modena",
+  "claim_wording": "not found",
+  "species": [
+   "pork"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.greenme.it/?p=1190610"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Webseite nicht erreichbar, auf CH-Packungen nichts gefunden. Essere Animali 2024: 0 von 11 Punkten.",
+  "note_de": "Eine Angabe zum Tierwohl fanden wir nicht. Es gilt das Gesetz des Herkunftslands.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Espuña",
+  "claim_wording": "not found",
+  "species": [
+   "pork"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.espuna.es/"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Keine CH-Produkte in Open Food Facts, auf espuna.es keine Seite zum Tierwohl gefunden. Welfair-Zertifikat: not found.",
+  "note_de": "Eine Angabe zum Tierwohl fanden wir nicht. Es gilt das Gesetz des Herkunftslands.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Prosciutto di Parma DOP, San Daniele DOP, Nduja",
+  "claim_wording": "DOP / g.U. (kein Tierwohl-Label)",
+  "species": [
+   "pork"
+  ],
+  "lines": [
+   "alle Marken"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": "https://world.openfoodfacts.org/product/8008410558274",
+   "aldi": "https://www.aldi-suisse.ch/de/produkt/regione-che-vai-prosciutto-di-parma-000000000000636012",
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "parma": "Das Pflichtenheft (17.5.2025) verlangt beim Tierwohl nur, was EU- und italienisches Recht vorschreiben. Mindestalter bei der Schlachtung neun Monate.",
+   "san_daniele": "Pflichtenheft nicht gelesen (not found)",
+   "nduja": "keine Tierwohl-Vorgabe gefunden"
+  },
+  "certifier": null,
+  "sources": [
+   "https://www.prosciuttodiparma.com/wp-content/uploads/2025/05/Disciplinare_Prosciutto_di_Parma_17_5_2025.pdf",
+   "https://eu-cap-network.ec.europa.eu/projects/parsutt-parma-ham-high-sustainability-standard",
+   "https://thesustainabilityofsandaniele.eu/"
+  ],
+  "quotes": [
+   {
+    "text": "standard di salute e benessere, nel rispetto dei requisiti previsti dalla normativa vigente dell'UE e nazionale",
+    "url": "https://www.prosciuttodiparma.com/wp-content/uploads/2025/05/Disciplinare_Prosciutto_di_Parma_17_5_2025.pdf"
+   }
+  ],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Kein Unterschied zum EU-Gesetz im Pflichtenheft von Parma. Das Projekt ASBBA (freiwilliger Standard des Konsortiums) ist auf keiner Packung gefunden worden.",
+  "note_de": "DOP schützt Herkunft und Herstellung. Beim Tierwohl gilt das Gesetz.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Barilla, Eierteigwaren",
+  "claim_wording": "100% uova fresche da allevamento a terra",
+  "species": [
+   "eggs"
+  ],
+  "lines": [
+   "Emiliane Lasagne spesse (8076800376999, Foto April 2026)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "eggs": "Bodenhaltung, keine Käfige, seit 2019 für alle Marken weltweit",
+   "density": "keine Zahl genannt"
+  },
+  "certifier": null,
+  "sources": [
+   "https://www.barillagroup.com/sites/default/files/La_Nostra_Posizione_Benessere_Animale_IT.pdf",
+   "https://world.openfoodfacts.org/product/8076800376999",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "decisione di utilizzare, dal 2019 per tutti i nostri brand nel mondo, esclusivamente uova solo 100% cage free",
+    "url": "https://www.barillagroup.com/sites/default/files/La_Nostra_Posizione_Benessere_Animale_IT.pdf"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "eggs",
+   "label": "EU Bodenhaltung"
+  },
+  "sts_points_2023": [
+   {
+    "label": "EU Bodenhaltung",
+    "category": "eggs",
+    "points": 45,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "Bodenhaltung ist die Haltungsart der STS-Zeile, die App nutzt sie schon für Importeier. Nur für Produkte mit Eiern, nicht für Pesto und Saucen. Verkaufsstelle in der Schweiz nicht belegt.",
+  "note_de": "Eier aus Bodenhaltung, laut Packung. Bewertet mit den STS-Punkten 2023 für EU-Bodenhaltung.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Giovanni Rana",
+  "claim_wording": "EXTRA FRESH eggs from FREE-RANGE hens (eine Packung), sonst not found",
+  "species": [
+   "eggs"
+  ],
+  "lines": [
+   "Pasta per Lasagne 250 g (8001665123068, Foto Aug. 2026, englische Packung)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "eggs": "Freilandhaltung laut dieser Packung, auf den anderen CH-Packungen (2025 und 2026) keine Haltungsart"
+  },
+  "certifier": null,
+  "sources": [
+   "https://world.openfoodfacts.org/product/8001665123068",
+   "https://world.openfoodfacts.org/product/8001665730563",
+   "https://world.openfoodfacts.org/product/8001665727525"
+  ],
+  "quotes": [],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Nur wenn die Packung im Laden \"Freiland\" nennt, wäre die STS-Zeile EU Freilandhaltung (38) richtig. Die Seiten von Rana waren nicht lesbar (403). Für Füllungen mit Schinken gibt es keine Aussage.",
+  "note_de": "Die Haltung der Hühner steht auf den meisten Packungen nicht. Es gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Buitoni",
+  "claim_wording": "not found",
+  "species": [
+   "pork",
+   "milk"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://world.openfoodfacts.org/product/7613034642271"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Keine Aussage in den Open-Food-Facts-Texten der CH-Produkte, Webseite 403.",
+  "note_de": "Eine Angabe zum Tierwohl fanden wir nicht.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Leerdammer, Piktogramm Kuh auf der Weide",
+  "claim_wording": "Grünes Piktogramm mit Kuh, italienische Packung \"MUCCHE AL PASCOLO\", Webseite \"Kühe aus Weidehaltung\"",
+  "species": [
+   "milk"
+  ],
+  "lines": [
+   "Lightlife (8721800400686, 8721800401577)",
+   "Finesse (8721800401539)",
+   "Special Toast (8721800081854)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": "https://world.openfoodfacts.org/product/8721800400686"
+  },
+  "requirements": {
+   "pasture": "mindestens 120 Tage im Jahr, mindestens 6 Stunden am Tag, Frühling bis Herbst",
+   "tethering": "nicht erwähnt",
+   "barn": "nicht erwähnt",
+   "dehorning": "nicht erwähnt"
+  },
+  "certifier": "unabhängige Kontrollen nach den Vorgaben der Stichting Weidegang (NL)",
+  "sources": [
+   "https://www.leerdammer.de/leerd-page-nachhaltigkeit",
+   "https://www.leerdammer.ch/fr/durabilité",
+   "https://www.weidemelk.nl/nl/",
+   "https://world.openfoodfacts.org/product/8721800400686",
+   "https://world.openfoodfacts.org/product/8721800401539",
+   "https://world.openfoodfacts.org/product/8721800401577"
+  ],
+  "quotes": [
+   {
+    "text": "die Milch von Kühen aus Weidehaltung* stammt von Kühen, die zwischen Frühling und Herbst ein Minimum von 6 Stunden am Tag an mindestens 120 Tagen pro Jahr auf niederländischen Weiden grasen",
+    "url": "https://www.leerdammer.de/leerd-page-nachhaltigkeit"
+   },
+   {
+    "text": "entre le printemps et l'automne, paissent au moins 6 heures par jour pendant au moins 120 jours par an dans les pâturages néerlandais",
+    "url": "https://www.leerdammer.ch/fr/durabilité"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Echter, kontrollierter Pluspunkt, aber nur ein Kriterium. RAUS verlangt 26 Weidetage pro Monat im Sommer und 13 Tage Auslauf pro Monat im Winter. Keine STS-Zeile. Das Symbol wurde auf CH-Packungen von 2022 und 2023 gesehen, nicht auf einer von 2026.",
+  "note_de": "Packungen mit dem Kuh-Symbol: Die Kühe weiden an mindestens 120 Tagen im Jahr je 6 Stunden. Für Stall und Enthornung ist nichts festgelegt, darum gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Kerrygold",
+  "claim_wording": "AUS IRISCHER WEIDEMILCH",
+  "species": [
+   "milk"
+  ],
+  "lines": [
+   "Original Irische Meersalzbutter (4001954161867, Foto 2023)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "pasture": "\"fast das ganze Jahr\", keine Mindestzahl, keine Prüfstelle genannt"
+  },
+  "certifier": null,
+  "sources": [
+   "https://www.kerrygold.de/",
+   "https://world.openfoodfacts.org/product/4001954161867"
+  ],
+  "quotes": [
+   {
+    "text": "Die irischen Kerrygold Kühe stehen fast das ganze Jahr auf der Weide",
+    "url": "https://www.kerrygold.de/"
+   }
+  ],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Weidemilch ist rechtlich nicht definiert. Keine Mindestdauer und keine Kontrolle genannt.",
+  "note_de": "Weidemilch laut Hersteller, ohne feste Mindestzahl. Es gilt das EU-Gesetz.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Fattorie Osella, Linea Primosale",
+  "claim_wording": "Latte da allevamenti Piemontesi ... conformi allo standard DTP122 per il benessere animale (Cert. CSQA)",
+  "species": [
+   "milk"
+  ],
+  "lines": [
+   "Linea Primosale (80019640, Foto Aug. 2025)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "standard": "CSQA DTP122, Text not found",
+   "other": "laut Suchtreffer Bewertung nach CReNBA mit rund 90 Indikatoren"
+  },
+  "certifier": "CSQA",
+  "sources": [
+   "https://world.openfoodfacts.org/product/80019640"
+  ],
+  "quotes": [],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Unabhängig zertifiziert, aber Anforderungen nicht lesbar. Webseite von Osella 403. Verkaufsstelle in der Schweiz nicht belegt.",
+  "note_de": "Der Betrieb ist nach einem CSQA-Standard zum Tierwohl zertifiziert. Dessen Anforderungen fanden wir nicht, darum gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Galbani",
+  "claim_wording": "not found",
+  "species": [
+   "milk"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.galbani.ch/fr/",
+   "https://world.openfoodfacts.org/product/8000430133257"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Mozzarella (Nov. 2026): nur \"lait (UE)\". Keine Aussage auf Packung oder Webseite.",
+  "note_de": "Auf den Packungen fanden wir kein Tierwohl-Label. Es gilt das EU-Gesetz.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Président",
+  "claim_wording": "not found",
+  "species": [
+   "milk"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.president.ch/fr/"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Keine Aussage in den Daten der CH-Produkte oder auf der Startseite. Packungen nicht einzeln angesehen.",
+  "note_de": "Eine Angabe zum Tierwohl fanden wir nicht. Es gilt das EU-Gesetz.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Philadelphia",
+  "claim_wording": "not found",
+  "species": [
+   "milk"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.philadelphia.eu/ch-de/",
+   "https://world.openfoodfacts.org/product/7622300318918"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Keine Aussage auf den angesehenen Packungen (Okt. 2026) oder der Startseite.",
+  "note_de": "Auf den Packungen fanden wir kein Tierwohl-Label. Es gilt das EU-Gesetz.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Arla",
+  "claim_wording": "not found",
+  "species": [
+   "milk"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.arla.com/sustainability/"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Arla nennt das Hofprogramm Arlagården mit Vorgaben zu Gesundheit, Futter, Stall und Platz, ohne Zahlen auf der Seite. Auf CH-Packungen nichts gefunden (letzte Fotos 2021).",
+  "note_de": "Eine Angabe zum Tierwohl fanden wir nicht. Es gilt das EU-Gesetz.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Müller",
+  "claim_wording": "not found",
+  "species": [
+   "milk"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.muellergroup.com/"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Keine Aussage in den Daten der CH-Produkte oder auf der Startseite.",
+  "note_de": "Eine Angabe zum Tierwohl fanden wir nicht. Es gilt das EU-Gesetz.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Danone (Activia, Actimel, Oikos)",
+  "claim_wording": "not found",
+  "species": [
+   "milk"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.danone.com/ch/de/gruppe/nachhaltigkeit/natur.html"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Konzernbericht zum Tierwohl (Okt. 2024), nicht gelesen. Keine Aussage in den Daten der CH-Produkte.",
+  "note_de": "Eine Angabe zum Tierwohl fanden wir nicht. Es gilt das EU-Gesetz.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Emmi und andere Schweizer Milch: swissmilk green",
+  "claim_wording": "swissmilk green (Logo)",
+  "species": [
+   "milk"
+  ],
+  "lines": [
+   "nur Packungen mit dem Logo, z. B. Prix Garantie Jogurt (Coop), Joghurt bei Aldi laut research/store-yogurt.json"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "programme": "mindestens eines von RAUS, BTS oder Weidebeitrag",
+   "raus": "im Sommer 26 Tage Weide pro Monat, im Winter 13 Tage Auslauf pro Monat"
+  },
+  "certifier": "Branchenorganisation Milch / Schweizer Milchproduzenten",
+  "sources": [
+   "https://www.swissmilk.ch/de/green/ch/",
+   "https://group.emmi.com/che/en/sustainability/sustainability-model/planet",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "muss mindestens eines der Tierwohlprogramme des Schweizer Bundes umgesetzt werden",
+    "url": "https://www.swissmilk.ch/de/green/ch/"
+   },
+   {
+    "text": "100% of our Swiss milk suppliers have been meeting the requirements set by the “Sustainable Swiss Milk” industry standard, and the associated animal welfare and feeding requirements",
+    "url": "https://group.emmi.com/che/en/sustainability/sustainability-model/planet"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "milk",
+   "label": "Swiss Milk Green"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Swiss Milk Green",
+    "category": "milk",
+    "points": 28,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label bewertet. Nur anwenden, wo das Logo auf der Packung belegt ist. Ein Hof nur mit BTS läge bei 31, darum ist 28 ein Durchschnitt des Labels und kein Mindestwert. Heute zeigt die App dort das CH-Gesetz (39).",
+  "note_de": "Logo swissmilk green: Die Höfe erfüllen mindestens ein Tierwohlprogramm des Bundes. Bewertet mit den STS-Punkten 2023.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Rapelli (Schweiz)",
+  "claim_wording": "Nur allgemeine Aussage: \"hohen Tierwohlstandards in der Schweiz\"",
+  "species": [
+   "pork"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.rapelli.ch/de/la-bottega-rapelli/nachhaltigkeit/produktverantwortung"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Keine Anforderungen genannt. Herkunft pro Produkt prüfen, nicht alles ist aus Schweizer Fleisch belegt.",
+  "note_de": "Kein Tierwohl-Label. Bei Schweizer Fleisch gilt das Schweizer Gesetz.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Malbuner (Liechtenstein)",
+  "claim_wording": "not found",
+  "species": [
+   "pork",
+   "beef"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {},
+  "certifier": null,
+  "sources": [
+   "https://www.malbuner.ch/"
+  ],
+  "quotes": [],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Keine Aussage auf der Startseite oder in den Daten der CH-Produkte. Packungen nicht einzeln angesehen.",
+  "note_de": "Eine Angabe zum Tierwohl fanden wir nicht. Bei Schweizer Fleisch gilt das Schweizer Gesetz.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Bell, Importgeflügel nach BTS-Vorbild",
+  "claim_wording": "BTS-zertifiziertes Sortiment (Import)",
+  "species": [
+   "chicken"
+  ],
+  "lines": [
+   "laut Bell bei Coop, einzelne Produkte nicht geprüft"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "model": "kontrollierte Produktion nach dem Vorbild der Schweizer BTS-Haltung",
+   "bts": "erhöhte Sitzflächen, ab dem 22. Tag Aussenklimabereich"
+  },
+  "certifier": "nicht genannt",
+  "sources": [
+   "https://www.bell.ch/de/ueber-bell/nachhaltigkeit/"
+  ],
+  "quotes": [
+   {
+    "text": "wurde mit ausländischen Lieferanten über Jahre eine kontrollierte Produktion nach dem Vorbild der Schweizer BTS-Haltung aufgebaut",
+    "url": "https://www.bell.ch/de/ueber-bell/nachhaltigkeit/"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Nur wo die Packung BTS nennt, passt die STS-Zeile BTS (Poulet 32, die App nutzt sie schon). \"Nach dem Vorbild\" allein reicht nicht.",
+  "note_de": "Laut Bell nach dem Vorbild der Schweizer BTS-Haltung produziert. Ohne Angabe auf der Packung gilt das Gesetz des Herkunftslands als Mindestwert.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Haltungsform 1 Stall",
+  "claim_wording": "Haltungsform 1 · Stall",
+  "species": [
+   "pork",
+   "beef",
+   "milk",
+   "chicken"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "pork": "0,75 m² (50 bis 110 kg), 1,0 m² (über 110 kg)",
+   "beef": "2,2 m² (über 400 kg)",
+   "milk": "Anbindehaltung möglich",
+   "chicken": "39 kg/m²"
+  },
+  "certifier": "haltungsform.de (Trägergesellschaft des Handels), Prüfung über die Programme",
+  "sources": [
+   "https://haltungsform.de/kriterien-5stufig/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [
+   {
+    "label": "Haltungsform 1 (EU Gesetz / EU Law)",
+    "category": "pork",
+    "points": 45,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Haltungsform 1 (EU Gesetz / EU Law)",
+    "category": "beef",
+    "points": 46,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Haltungsform 1 (EU Gesetz / EU Law)",
+    "category": "milk",
+    "points": 47,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Haltungsform 1 (EU Gesetz / EU Law)",
+    "category": "chicken",
+    "points": 52,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS setzt Stufe 1 gleich dem EU-Gesetz.",
+  "note_de": "Haltungsform 1 entspricht dem gesetzlichen Minimum.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Haltungsform 2 Stall+Platz / Initiative Tierwohl (ITW)",
+  "claim_wording": "Haltungsform 2 · Stall+Platz, Initiative Tierwohl",
+  "species": [
+   "pork",
+   "beef",
+   "milk",
+   "chicken"
+  ],
+  "lines": [
+   "Aldi Gut Drei Eichen Buffet Koch-Hinterschinken (4061458145077, Foto Sept. 2026, beide Logos)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "pork": "0,844 m² (50 bis 110 kg), 1,125 m² (über 110 kg), kein Auslauf",
+   "beef": "3 m² (über 400 kg)",
+   "milk": "Laufstall oder Kombinationshaltung mit 120 Tagen à 2 Stunden Weide",
+   "chicken": "35 kg/m²"
+  },
+  "certifier": "Initiative Tierwohl, QS",
+  "sources": [
+   "https://haltungsform.de/kriterien-5stufig/",
+   "https://initiative-tierwohl.de/",
+   "https://world.openfoodfacts.org/product/4061458145077",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Im Programm „Stall plus Platz“ sind das ein vergrößertes Platzangebot und weitere Basiskriterien.",
+    "url": "https://initiative-tierwohl.de/"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [
+   {
+    "label": "Haltungsform 2 (ITW)",
+    "category": "pork",
+    "points": 45,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Haltungsform 2 (ITW)",
+    "category": "beef",
+    "points": 44,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Haltungsform 2 (ITW)",
+    "category": "milk",
+    "points": 47,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Haltungsform 2 (ITW)",
+    "category": "chicken",
+    "points": 50,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS 2023: gleich wie EU-Gesetz bei Schwein und Milch, 2 Punkte besser bei Rind und Poulet. Das Aldi-Produkt ist in Open Food Facts auch der Schweiz zugeordnet, der Verkauf bei Aldi Suisse ist nicht belegt.",
+  "note_de": "Haltungsform 2 bringt etwas mehr Platz im Stall, aber keinen Auslauf. Es gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Haltungsform 3 Frischluftstall",
+  "claim_wording": "Haltungsform 3 · Frischluftstall",
+  "species": [
+   "pork",
+   "beef",
+   "milk",
+   "chicken"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "pork": "1,3 m² im Offenfrontstall oder 1,1 m² mit Auslauf",
+   "beef": "4 m² (über 400 kg)",
+   "milk": "Laufstall mit Laufhof 3 m² pro Kuh, Offenfront oder Weide 120 Tage à 6 Stunden",
+   "chicken": "29 kg/m² mit mindestens 20 % Aussenklimabereich, 30 kg/m² mit mindestens 30 %"
+  },
+  "certifier": "haltungsform.de, Prüfung über die Programme",
+  "sources": [
+   "https://haltungsform.de/kriterien-5stufig/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "29 kg/m² bei einem Außenklimabereich von mind. 20 % der nutzbaren Stallgrundfläche",
+    "url": "https://haltungsform.de/kriterien-5stufig/"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [
+   {
+    "label": "Haltungsform 3 ohne Label",
+    "category": "pork",
+    "points": 43,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Haltungsform 3 ohne Label",
+    "category": "beef",
+    "points": 44,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Haltungsform 3 ohne Label",
+    "category": "milk",
+    "points": 44,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Haltungsform 3 ohne Label",
+    "category": "chicken",
+    "points": 46,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat 2023 \"Haltungsform 3 ohne Label\" bewertet: 2 bis 6 Punkte besser als das EU-Gesetz. Danach wurde das System auf fünf Stufen umgebaut, ob die Kriterien von 2023 gleich sind, ist nicht geprüft.",
+  "note_de": "Haltungsform 3 heisst mehr Platz und Kontakt zu Aussenklima, aber nicht immer Auslauf. Es gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Haltungsform 4 Auslauf/Weide",
+  "claim_wording": "Haltungsform 4 · Auslauf/Weide",
+  "species": [
+   "pork",
+   "beef",
+   "milk",
+   "chicken"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "pork": "1,5 m², davon 0,5 m² im Freien",
+   "beef": "5 bis 6 m² mit Auslauf oder Weide (über 400 kg)",
+   "milk": "Laufhof und Weide 120 Tage à 6 Stunden",
+   "chicken": "25 kg/m², Freiland, langsamer wachsende Rassen"
+  },
+  "certifier": "haltungsform.de, Prüfung über die Programme",
+  "sources": [
+   "https://haltungsform.de/kriterien-5stufig/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Stallhaltung mit ständigem Zugang zu Auslauf oder Freilandhaltung",
+    "url": "https://haltungsform.de/kriterien-5stufig/"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Nicht mit der STS-Zeile \"Haltungsform 4 (EU-Bio)\" von 2023 verwechseln: Damals war Stufe 4 Premium einschliesslich Bio, heute ist Bio Stufe 5. Die Stufe ist klar besser als das Gesetz, der EU-Wert ist hier streng.",
+  "note_de": "Haltungsform 4 verlangt Auslauf oder Weide. STS hat diese Stufe nicht bewertet, darum gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Haltungsform 5 Bio",
+  "claim_wording": "Haltungsform 5 · Bio",
+  "species": [
+   "pork"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "pork": "1,3 m² im Stall und 1 m² im Freien",
+   "standard": "EU-Öko-Verordnung oder strengerer Anbauverband"
+  },
+  "certifier": "EU-Öko-Kontrollstelle",
+  "sources": [
+   "https://haltungsform.de/kriterien-5stufig/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Nach EU-Öko Verordnung zertifiziert",
+    "url": "https://haltungsform.de/kriterien-5stufig/"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "pork",
+   "label": "EU-Bio / EU Organic"
+  },
+  "sts_points_2023": [
+   {
+    "label": "EU-Bio / EU Organic",
+    "category": "pork",
+    "points": 29,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "Stufe 5 setzt die Zertifizierung nach EU-Öko-Verordnung voraus, also dasselbe Label wie die STS-Zeile.",
+  "note_de": "Haltungsform 5 ist Bio, bewertet mit den STS-Punkten 2023 für EU-Bio.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Haltungsform 5 Bio",
+  "claim_wording": "Haltungsform 5 · Bio",
+  "species": [
+   "beef"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "beef": "5 m² und mehr, mit Auslauf (über 400 kg)",
+   "standard": "EU-Öko-Verordnung oder strengerer Anbauverband"
+  },
+  "certifier": "EU-Öko-Kontrollstelle",
+  "sources": [
+   "https://haltungsform.de/kriterien-5stufig/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Nach EU-Öko Verordnung zertifiziert",
+    "url": "https://haltungsform.de/kriterien-5stufig/"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "beef",
+   "label": "EU-Bio / EU Organic"
+  },
+  "sts_points_2023": [
+   {
+    "label": "EU-Bio / EU Organic",
+    "category": "beef",
+    "points": 31,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "Stufe 5 setzt die Zertifizierung nach EU-Öko-Verordnung voraus, also dasselbe Label wie die STS-Zeile.",
+  "note_de": "Haltungsform 5 ist Bio, bewertet mit den STS-Punkten 2023 für EU-Bio.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Haltungsform 5 Bio",
+  "claim_wording": "Haltungsform 5 · Bio",
+  "species": [
+   "milk"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "milk": "EU-Bio, Kombinationshaltung in bestimmten Fällen erlaubt",
+   "standard": "EU-Öko-Verordnung oder strengerer Anbauverband"
+  },
+  "certifier": "EU-Öko-Kontrollstelle",
+  "sources": [
+   "https://haltungsform.de/kriterien-5stufig/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Nach EU-Öko Verordnung zertifiziert",
+    "url": "https://haltungsform.de/kriterien-5stufig/"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "milk",
+   "label": "EU-Bio / EU Organic"
+  },
+  "sts_points_2023": [
+   {
+    "label": "EU-Bio / EU Organic",
+    "category": "milk",
+    "points": 30,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "Stufe 5 setzt die Zertifizierung nach EU-Öko-Verordnung voraus, also dasselbe Label wie die STS-Zeile.",
+  "note_de": "Haltungsform 5 ist Bio, bewertet mit den STS-Punkten 2023 für EU-Bio.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Haltungsform 5 Bio",
+  "claim_wording": "Haltungsform 5 · Bio",
+  "species": [
+   "chicken"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "chicken": "21 kg/m², Freiland",
+   "standard": "EU-Öko-Verordnung oder strengerer Anbauverband"
+  },
+  "certifier": "EU-Öko-Kontrollstelle",
+  "sources": [
+   "https://haltungsform.de/kriterien-5stufig/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Nach EU-Öko Verordnung zertifiziert",
+    "url": "https://haltungsform.de/kriterien-5stufig/"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "chicken",
+   "label": "EU-Bio / EU Organic"
+  },
+  "sts_points_2023": [
+   {
+    "label": "EU-Bio / EU Organic",
+    "category": "chicken",
+    "points": 28,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "Stufe 5 setzt die Zertifizierung nach EU-Öko-Verordnung voraus, also dasselbe Label wie die STS-Zeile.",
+  "note_de": "Haltungsform 5 ist Bio, bewertet mit den STS-Punkten 2023 für EU-Bio.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Staatliche Tierhaltungskennzeichnung (DE)",
+  "claim_wording": "Tierhaltung · Stall, Stall+Platz, Frischluftstall, Auslauf/Weide, Bio",
+  "species": [
+   "pork"
+  ],
+  "lines": [
+   "nur frisches Schweinefleisch"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "start": "verschoben auf 1.10.2027, Pflicht ab 1.1.2028",
+   "levels": "fünf Haltungsformen"
+  },
+  "certifier": "Behörden der Länder",
+  "sources": [
+   "https://www.gesetze-im-internet.de/tierhaltkennzg/BJNR0DC0A0023.html",
+   "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/staatliches-tierhaltungslogo-verschiebung-tierschutz-verbraucherschutz-eu-2026-11-06",
+   "https://lebensmittelpraxis.de/industrie-aktuell/fleisch/50110-neuer-start-am-1-oktober-2027-bundesregierung-verschiebt-gesetz-zur-tierhaltungskennzeichnung-erneut.html"
+  ],
+  "quotes": [
+   {
+    "text": "erst zum 1. Oktober 2027 starten und zum 1. Januar 2028 verbindlich werden",
+    "url": "https://lebensmittelpraxis.de/industrie-aktuell/fleisch/50110-neuer-start-am-1-oktober-2027-bundesregierung-verschiebt-gesetz-zur-tierhaltungskennzeichnung-erneut.html"
+   },
+   {
+    "text": "Die Haltung von Tieren nach Anlage 2 ist den Haltungsformen Stall, Stall+Platz, Frischluftstall und Auslauf/Weide zuzuordnen",
+    "url": "https://www.gesetze-im-internet.de/tierhaltkennzg/BJNR0DC0A0023.html"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Noch nicht in Kraft, kein Handlungsbedarf vor Herbst 2027. Danach wie Haltungsform behandeln: Bio ist EU-Bio.",
+  "note_de": "Das staatliche deutsche Zeichen nennt die Haltungsform. Es ist noch nicht Pflicht, darum gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Für Mehr Tierschutz, Einstiegsstufe",
+  "claim_wording": "Tierschutzlabel Für Mehr Tierschutz · Einstiegsstufe",
+  "species": [
+   "pork"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "space": "1,3 m² (50 bis 120 kg) oder 1,0 bis 1,3 m² mit Auslauf, Liegefläche 0,6 m²",
+   "tail_docking": "verboten",
+   "transport": "höchstens 4 Stunden"
+  },
+  "certifier": "Deutscher Tierschutzbund, unabhängige Zertifizierungsstellen",
+  "sources": [
+   "https://www.tierschutzlabel.info/richtlinien",
+   "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Mastschweine/2026/RL_Mastschwein_2026_BFSG.pdf",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Das Einstallen und Halten von Schweinen mit kupierten Schwänzen ist verboten.",
+    "url": "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Mastschweine/2026/RL_Mastschwein_2026_BFSG.pdf"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "pork",
+   "label": "Für mehr Tierschutz 1*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Für mehr Tierschutz 1*",
+    "category": "pork",
+    "points": 35,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet (1* = Einstieg, 2* = Premium). Gelesen wurden die Richtlinien 2026, die Bewertung ist von 2023.",
+  "note_de": "Label des Deutschen Tierschutzbunds, Einstiegsstufe. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Für Mehr Tierschutz, Premiumstufe",
+  "claim_wording": "Tierschutzlabel Für Mehr Tierschutz · Premiumstufe",
+  "species": [
+   "pork"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "space": "1,5 m² oder 1,0 m² und 0,5 m² Auslauf",
+   "outdoor": "ständiger Auslauf",
+   "tail_docking": "verboten",
+   "transport": "höchstens 4 Stunden"
+  },
+  "certifier": "Deutscher Tierschutzbund, unabhängige Zertifizierungsstellen",
+  "sources": [
+   "https://www.tierschutzlabel.info/richtlinien",
+   "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Mastschweine/2026/RL_Mastschwein_2026_BFSG.pdf",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Das Einstallen und Halten von Schweinen mit kupierten Schwänzen ist verboten.",
+    "url": "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Mastschweine/2026/RL_Mastschwein_2026_BFSG.pdf"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "pork",
+   "label": "Für mehr Tierschutz 2*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Für mehr Tierschutz 2*",
+    "category": "pork",
+    "points": 33,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet (1* = Einstieg, 2* = Premium). Gelesen wurden die Richtlinien 2026, die Bewertung ist von 2023.",
+  "note_de": "Label des Deutschen Tierschutzbunds, Premiumstufe. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Für Mehr Tierschutz, Einstiegsstufe",
+  "claim_wording": "Tierschutzlabel Für Mehr Tierschutz · Einstiegsstufe",
+  "species": [
+   "chicken"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "density": "25 kg/m² und 15 Tiere/m², mit grösserem Wintergarten bis 30 kg/m² und 18 Tiere/m²",
+   "growth": "langsamer wachsend, höchstens 51 g pro Tag"
+  },
+  "certifier": "Deutscher Tierschutzbund, unabhängige Zertifizierungsstellen",
+  "sources": [
+   "https://www.tierschutzlabel.info/richtlinien",
+   "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Masthuehner/2026/RL_Masthuehner_2026.pdf",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "25 kg/m² & 15 Tiere/m² 29 kg/m² & 17 Tiere/m² 30 kg/m² & 18 Tiere/m²",
+    "url": "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Masthuehner/2026/RL_Masthuehner_2026.pdf"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "chicken",
+   "label": "Für mehr Tierschutz 1*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Für mehr Tierschutz 1*",
+    "category": "chicken",
+    "points": 34,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet (1* = Einstieg, 2* = Premium). Gelesen wurden die Richtlinien 2026, die Bewertung ist von 2023.",
+  "note_de": "Label des Deutschen Tierschutzbunds, Einstiegsstufe. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Für Mehr Tierschutz, Premiumstufe",
+  "claim_wording": "Tierschutzlabel Für Mehr Tierschutz · Premiumstufe",
+  "species": [
+   "chicken"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "density": "25 kg/m² und 15 Tiere/m² (bis 26 und 16)",
+   "outdoor": "2,5 m² Auslauf pro Tier, mindestens ein Drittel des Lebens"
+  },
+  "certifier": "Deutscher Tierschutzbund, unabhängige Zertifizierungsstellen",
+  "sources": [
+   "https://www.tierschutzlabel.info/richtlinien",
+   "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Masthuehner/2026/RL_Masthuehner_2026.pdf",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Die Tiere haben mindestens während eines Drittels ihres Lebens freien Zugang zum Auslauf. K.O.",
+    "url": "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Masthuehner/2026/RL_Masthuehner_2026.pdf"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "chicken",
+   "label": "Für mehr Tierschutz 2*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Für mehr Tierschutz 2*",
+    "category": "chicken",
+    "points": 23,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet (1* = Einstieg, 2* = Premium). Gelesen wurden die Richtlinien 2026, die Bewertung ist von 2023.",
+  "note_de": "Label des Deutschen Tierschutzbunds, Premiumstufe. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Für Mehr Tierschutz, Einstiegsstufe",
+  "claim_wording": "Tierschutzlabel Für Mehr Tierschutz · Einstiegsstufe",
+  "species": [
+   "milk"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "tethering": "verboten",
+   "dehorning": "nur mit medizinischem Grund",
+   "outdoor": "Laufhof oder Weide"
+  },
+  "certifier": "Deutscher Tierschutzbund, unabhängige Zertifizierungsstellen",
+  "sources": [
+   "https://www.tierschutzlabel.info/richtlinien",
+   "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Milchkuehe/2026/Richtlinie_Milchkuehe_2026.pdf",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
+   "https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/weidemilch-wie-viel-weide-steckt-wirklich-drin-35574"
+  ],
+  "quotes": [
+   {
+    "text": "Die Anbindehaltung ist verboten. K.O.",
+    "url": "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Milchkuehe/2026/Richtlinie_Milchkuehe_2026.pdf"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "milk",
+   "label": "Für mehr Tierschutz 1*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Für mehr Tierschutz 1*",
+    "category": "milk",
+    "points": 34,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet (1* = Einstieg, 2* = Premium). Gelesen wurden die Richtlinien 2026, die Bewertung ist von 2023.",
+  "note_de": "Label des Deutschen Tierschutzbunds, Einstiegsstufe. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Für Mehr Tierschutz, Premiumstufe",
+  "claim_wording": "Tierschutzlabel Für Mehr Tierschutz · Premiumstufe",
+  "species": [
+   "milk"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "tethering": "verboten",
+   "dehorning": "nur mit medizinischem Grund",
+   "outdoor": "Weide, laut Verbraucherzentrale April bis Oktober mindestens 6 Stunden täglich"
+  },
+  "certifier": "Deutscher Tierschutzbund, unabhängige Zertifizierungsstellen",
+  "sources": [
+   "https://www.tierschutzlabel.info/richtlinien",
+   "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Milchkuehe/2026/Richtlinie_Milchkuehe_2026.pdf",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
+   "https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/weidemilch-wie-viel-weide-steckt-wirklich-drin-35574"
+  ],
+  "quotes": [
+   {
+    "text": "Die Anbindehaltung ist verboten. K.O.",
+    "url": "https://www.tierschutzlabel.info/fileadmin/users/redakteur/redakteur_upload/Milchkuehe/2026/Richtlinie_Milchkuehe_2026.pdf"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "milk",
+   "label": "Für mehr Tierschutz 2*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Für mehr Tierschutz 2*",
+    "category": "milk",
+    "points": 25,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet (1* = Einstieg, 2* = Premium). Gelesen wurden die Richtlinien 2026, die Bewertung ist von 2023.",
+  "note_de": "Label des Deutschen Tierschutzbunds, Premiumstufe. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Beter Leven, 1 Stern",
+  "claim_wording": "Beter Leven keurmerk · 1 Stern",
+  "species": [
+   "pork"
+  ],
+  "lines": [
+   "auf CH-Packungen not found (einziger Treffer: Jumbo, Niederlande, 2021)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "space": "1 m² pro Mastschwein (Gesetz 0,8)",
+   "tail_docking": "bis 2030 erlaubt",
+   "outdoor": "kein Auslauf",
+   "transport": "höchstens 8 Stunden"
+  },
+  "certifier": "Dierenbescherming / Stichting Beter Leven keurmerk",
+  "sources": [
+   "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/varkens/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "1 m2 per vleesvarken",
+    "url": "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/varkens/"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "pork",
+   "label": "Beter Leven 1*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Beter Leven 1*",
+    "category": "pork",
+    "points": 38,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet.",
+  "note_de": "Niederländisches Label Beter Leven, 1 Stern. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Beter Leven, 3 Sterne",
+  "claim_wording": "Beter Leven keurmerk · 3 Sterne",
+  "species": [
+   "pork"
+  ],
+  "lines": [
+   "auf CH-Packungen not found (einziger Treffer: Jumbo, Niederlande, 2021)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "space": "1,3 m² und 1 m² im Freien",
+   "tail_docking": "verboten",
+   "transport": "höchstens 6 Stunden"
+  },
+  "certifier": "Dierenbescherming / Stichting Beter Leven keurmerk",
+  "sources": [
+   "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/varkens/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "1,3 m2 per vleesvarken",
+    "url": "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/varkens/"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "pork",
+   "label": "Beter Leven 3*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Beter Leven 3*",
+    "category": "pork",
+    "points": 33,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet.",
+  "note_de": "Niederländisches Label Beter Leven, 3 Sterne. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Beter Leven, 1 Stern",
+  "claim_wording": "Beter Leven keurmerk · 1 Stern",
+  "species": [
+   "chicken"
+  ],
+  "lines": [
+   "auf CH-Packungen not found (einziger Treffer: Jumbo, Niederlande, 2021)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "density": "12 Tiere/m²",
+   "outdoor": "überdeckter Auslauf, bei einem Teil der Höfe erst bis Ende 2028",
+   "breed": "langsamer wachsend"
+  },
+  "certifier": "Dierenbescherming / Stichting Beter Leven keurmerk",
+  "sources": [
+   "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/vleeskuikens/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Max. 12 kuikens per m2",
+    "url": "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/vleeskuikens/"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "chicken",
+   "label": "Beter Leven 1*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Beter Leven 1*",
+    "category": "chicken",
+    "points": 37,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet.",
+  "note_de": "Niederländisches Label Beter Leven, 1 Stern. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Beter Leven, 2 Sterne",
+  "claim_wording": "Beter Leven keurmerk · 2 Sterne",
+  "species": [
+   "chicken"
+  ],
+  "lines": [
+   "auf CH-Packungen not found (einziger Treffer: Jumbo, Niederlande, 2021)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "density": "13 Tiere/m²",
+   "outdoor": "1 m² Auslauf pro Tier"
+  },
+  "certifier": "Dierenbescherming / Stichting Beter Leven keurmerk",
+  "sources": [
+   "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/vleeskuikens/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Verplicht. Vrije uitloop (1 kip per 1 m2).",
+    "url": "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/vleeskuikens/"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "chicken",
+   "label": "Beter Leven 2*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Beter Leven 2*",
+    "category": "chicken",
+    "points": 29,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet.",
+  "note_de": "Niederländisches Label Beter Leven, 2 Sterne. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Beter Leven, 3 Sterne",
+  "claim_wording": "Beter Leven keurmerk · 3 Sterne",
+  "species": [
+   "chicken"
+  ],
+  "lines": [
+   "auf CH-Packungen not found (einziger Treffer: Jumbo, Niederlande, 2021)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "density": "11 Tiere/m²",
+   "outdoor": "2 m² Auslauf pro Tier"
+  },
+  "certifier": "Dierenbescherming / Stichting Beter Leven keurmerk",
+  "sources": [
+   "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/vleeskuikens/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Verplicht. Vrije uitloop (1 kip per 2 m2).",
+    "url": "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/vleeskuikens/"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "chicken",
+   "label": "Beter Leven 3*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Beter Leven 3*",
+    "category": "chicken",
+    "points": 26,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet.",
+  "note_de": "Niederländisches Label Beter Leven, 3 Sterne. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Beter Leven, 1 Stern",
+  "claim_wording": "Beter Leven keurmerk · 1 Stern",
+  "species": [
+   "milk"
+  ],
+  "lines": [
+   "auf CH-Packungen not found (einziger Treffer: Jumbo, Niederlande, 2021)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "pasture": "120 Tage à 6 Stunden",
+   "walking_area": "5 m² pro Kuh"
+  },
+  "certifier": "Dierenbescherming / Stichting Beter Leven keurmerk",
+  "sources": [
+   "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/melkkoeien/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Melkkoe: 120 dagen, 6 uur per dag.",
+    "url": "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/melkkoeien/"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "milk",
+   "label": "Beter Leven 1*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Beter Leven 1*",
+    "category": "milk",
+    "points": 33,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet.",
+  "note_de": "Niederländisches Label Beter Leven, 1 Stern. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Beter Leven, 3 Sterne",
+  "claim_wording": "Beter Leven keurmerk · 3 Sterne",
+  "species": [
+   "milk"
+  ],
+  "lines": [
+   "auf CH-Packungen not found (einziger Treffer: Jumbo, Niederlande, 2021)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "pasture": "180 Tage à 8 Stunden",
+   "walking_area": "10 m² pro Kuh"
+  },
+  "certifier": "Dierenbescherming / Stichting Beter Leven keurmerk",
+  "sources": [
+   "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/melkkoeien/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Melkkoe:180 dagen, 8 uur per dag.",
+    "url": "https://beterleven.dierenbescherming.nl/over-de-dieren/alle-dieren/melkkoeien/"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "milk",
+   "label": "Beter Leven 3*"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Beter Leven 3*",
+    "category": "milk",
+    "points": 35,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label und diese Stufe bewertet. Auffällig: In der Matrix steht Milch mit 3 Sternen (35) schlechter als mit 1 Stern (33), obwohl die Vorgaben strenger sind. Vor Gebrauch bei STS nachfragen.",
+  "note_de": "Niederländisches Label Beter Leven, 3 Sterne. Bewertet mit den STS-Punkten 2023 für dieses Label.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Label Rouge, Poulet",
+  "claim_wording": "Label Rouge",
+  "species": [
+   "chicken"
+  ],
+  "lines": [
+   "Geflügel, z. B. Poulet fermier (2131569010105, Migros, 2019), Loué (2020)"
+  ],
+  "sold_in_ch": {
+   "migros": "https://world.openfoodfacts.org/product/2131569010105",
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "outdoor": "Auslauf (\"élevé en plein air\")",
+   "age": "mindestens 81 Tage",
+   "breed": "langsam wachsend",
+   "density": "nicht gelesen (INAO-Dokument nicht erreichbar)"
+  },
+  "certifier": "Zugelassene Zertifizierer, Aufsicht INAO",
+  "sources": [
+   "https://info.agriculture.gouv.fr/boagri/document_administratif-f398458d-5e84-434e-a141-d9e5bec0e3fd/telechargement",
+   "https://world.openfoodfacts.org/product/2131569010105",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Les produits label rouge sont issus d’un poulet jaune fermier élevé en plein air abattu à 81 jours",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f398458d-5e84-434e-a141-d9e5bec0e3fd/telechargement"
+   }
+  ],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "chicken",
+   "label": "Label Rouge"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Label Rouge",
+    "category": "chicken",
+    "points": 21,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau dieses Label bewertet. Nur für Poulet: Bei anderen Tierarten liegt Label Rouge auf Gesetzesniveau. Aktueller Verkauf in der Schweiz nicht belegt (Fotos 2019 und 2020).",
+  "note_de": "Französisches Label Rouge: Auslauf und langsames Wachstum. Bewertet mit den STS-Punkten 2023 für Label Rouge.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Label Rouge, Schwein und Milch",
+  "claim_wording": "Label Rouge",
+  "species": [
+   "pork",
+   "milk",
+   "beef"
+  ],
+  "lines": [
+   "Bell Saucisse sèche d'Auvergne Label Rouge (3333681030439, 2024)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "age": "mindestens 182 Tage (üblich rund 170)",
+   "transport": "höchstens 6 Stunden oder 200 km",
+   "space": "Porc fermier mindestens 1,2 m² (ab 17 Wochen)",
+   "outdoor": "nur \"plein air\" (83 m² pro Tier) und \"en liberté\" (250 m² pro Tier)"
+  },
+  "certifier": "Zugelassene Zertifizierer, Aufsicht INAO",
+  "sources": [
+   "https://www.inao.gouv.fr/sites/default/files/2024-11/CPC-Label-Rouge-Porc-en-vigueur.pdf",
+   "https://world.openfoodfacts.org/product/3333681030439",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "Minimum 182 jours.",
+    "url": "https://www.inao.gouv.fr/sites/default/files/2024-11/CPC-Label-Rouge-Porc-en-vigueur.pdf"
+   },
+   {
+    "text": "- Porc élevé en plein air : ≥ 83 m2/animal",
+    "url": "https://www.inao.gouv.fr/sites/default/files/2024-11/CPC-Label-Rouge-Porc-en-vigueur.pdf"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [
+   {
+    "label": "Label Rouge",
+    "category": "pork",
+    "points": 45,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Label Rouge",
+    "category": "beef",
+    "points": 46,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Label Rouge",
+    "category": "milk",
+    "points": 47,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS 2023: Schwein 45, Rind 46, Milch 47, also gleich wie EU-Gesetz. \"Porc fermier plein air\" ist besser, aber nicht separat bewertet.",
+  "note_de": "Label Rouge steht bei Wurst vor allem für Qualität. Beim Tierwohl liegt es nach STS auf dem Niveau des EU-Gesetzes.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Étiquette Bien-Être Animal, Poulet, Stufe A Supérieur",
+  "claim_wording": "Bien-être animal · A Supérieur",
+  "species": [
+   "chicken"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "outdoor": "ja",
+   "density": "25 kg/m²",
+   "age": "mindestens 81 Tage",
+   "transport": "höchstens 4 Stunden"
+  },
+  "certifier": "Association Étiquette Bien-Être Animal, jährliche unabhängige Audits",
+  "sources": [
+   "https://www.etiquettebienetreanimal.fr/la-demarche/",
+   "https://www.etiquettebienetreanimal.fr/le-poulet/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "chicken",
+   "label": "Etiquette Bien-etre animal - Supérieur"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Etiquette Bien-etre animal - Supérieur",
+    "category": "chicken",
+    "points": 37,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau diese Stufe bewertet. Auffällig: Stufe A verlangt fast dasselbe wie Label Rouge, STS gibt aber 37 statt 21 Punkte.",
+  "note_de": "Französische Tierwohl-Etikette, Stufe A Supérieur. Bewertet mit den STS-Punkten 2023 für diese Stufe.",
+  "confidence": "low",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Étiquette Bien-Être Animal, Poulet, Stufe B Bien",
+  "claim_wording": "Bien-être animal · B Bien",
+  "species": [
+   "chicken"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "outdoor": "ja",
+   "density": "27,5 kg/m²",
+   "age": "mindestens 56 Tage",
+   "transport": "höchstens 6 Stunden"
+  },
+  "certifier": "Association Étiquette Bien-Être Animal, jährliche unabhängige Audits",
+  "sources": [
+   "https://www.etiquettebienetreanimal.fr/la-demarche/",
+   "https://www.etiquettebienetreanimal.fr/le-poulet/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "chicken",
+   "label": "Etiquette Bien-etre animal - Bien"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Etiquette Bien-etre animal - Bien",
+    "category": "chicken",
+    "points": 40,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau diese Stufe bewertet.",
+  "note_de": "Französische Tierwohl-Etikette, Stufe B Bien. Bewertet mit den STS-Punkten 2023 für diese Stufe.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Étiquette Bien-Être Animal, Poulet, Stufe C Assez bien",
+  "claim_wording": "Bien-être animal · C Assez bien",
+  "species": [
+   "chicken"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "outdoor": "nein",
+   "density": "30 kg/m²",
+   "daylight": "ja",
+   "transport": "höchstens 8 Stunden"
+  },
+  "certifier": "Association Étiquette Bien-Être Animal, jährliche unabhängige Audits",
+  "sources": [
+   "https://www.etiquettebienetreanimal.fr/la-demarche/",
+   "https://www.etiquettebienetreanimal.fr/le-poulet/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [],
+  "recommendation": "a",
+  "sts_row": {
+   "category": "chicken",
+   "label": "Etiquette Bien-etre animal - Assez bien"
+  },
+  "sts_points_2023": [
+   {
+    "label": "Etiquette Bien-etre animal - Assez bien",
+    "category": "chicken",
+    "points": 47,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "STS hat genau diese Stufe bewertet.",
+  "note_de": "Französische Tierwohl-Etikette, Stufe C Assez bien. Bewertet mit den STS-Punkten 2023 für diese Stufe.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Étiquette Bien-Être Animal, Poulet D und E, Schwein A bis E",
+  "claim_wording": "Bien-être animal · A bis E",
+  "species": [
+   "chicken",
+   "pork"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "chicken_D": "38 kg/m², Betäubung",
+   "chicken_E": "42 kg/m² (mit Ausnahmebewilligung)",
+   "pork_A": "1,5 m², Auslauf, Ziel 100 % intakte Schwänze, Sau höchstens 3 Tage fixiert",
+   "pork_B": "1,4 bis 1,6 m², halboffener Stall, sonst wie A",
+   "pork_D": "0,8 m²",
+   "pork_E": "keine Anforderung"
+  },
+  "certifier": "Association Étiquette Bien-Être Animal",
+  "sources": [
+   "https://www.etiquettebienetreanimal.fr/le-poulet/",
+   "https://www.etiquettebienetreanimal.fr/le-porc/",
+   "https://www.etiquettebienetreanimal.fr/wp-content/uploads/2025/06/Tableau-Niveaux-Porc-2025-web.jpg",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [
+   {
+    "label": "Etiquette Bien-etre animal - Standard",
+    "category": "chicken",
+    "points": 52,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Etiquette Bien-etre animal - Minimal",
+    "category": "chicken",
+    "points": 52,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "Poulet D und E: STS 52, gleich wie EU-Gesetz. Schwein: von STS nicht bewertet, A und B sind klar besser als das Gesetz.",
+  "note_de": "Französische Tierwohl-Etikette. Für diese Stufe oder Tierart gibt es keine bessere STS-Bewertung als das EU-Gesetz, das als Mindestwert gilt.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "SQNBA (Italien)",
+  "claim_wording": "Sistema di Qualità Nazionale per il Benessere Animale",
+  "species": [
+   "pork",
+   "beef",
+   "milk"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "pork": "nur Mastschweine über 50 kg im Freien: 250 m² pro Tier, mindestens die letzten 4 Monate, höchstens 10 % kupierte Schwänze",
+   "cattle_barn": "Laufstall, Anbindehaltung ausgeschlossen, Milchkühe 6 m² pro Tier oder Liegeboxen für über 90 % der Tiere, kein Auslauf nötig",
+   "cattle_pasture": "mindestens 30 % der Rinder mindestens 60 Tage im Jahr auf der Weide"
+  },
+  "certifier": "Von Accredia akkreditierte Stellen, z. B. CSQA, Kiwa",
+  "sources": [
+   "https://www.csqa.it/getattachment/cb2b08f9-b6fa-4c52-bddc-5aa7ae76be92/SQNBA-disciplinare-Suino-all-aperto_24-10-2024.pdf?lang=it-IT",
+   "https://www.unionalimentari.com/wp-content/uploads/2025/01/MASAF-decreto-23.10.2024-specie-bovina-SQ-benessere-animale.pdf",
+   "https://www.csqa.it/getattachment/854dd1fe-2c0e-4fe0-b2e3-7457a20e46da/SQNBA-disciplinare-bovino-al-pascolo_24-10-2024.pdf?lang=it-IT",
+   "https://www.regione.lombardia.it/agricoltura/sistema-di-qualit--benessere-animale"
+  ],
+  "quotes": [
+   {
+    "text": "assenza di suini con coda tagliata (tollerato il 10%)",
+    "url": "https://www.csqa.it/getattachment/cb2b08f9-b6fa-4c52-bddc-5aa7ae76be92/SQNBA-disciplinare-Suino-all-aperto_24-10-2024.pdf?lang=it-IT"
+   },
+   {
+    "text": "almeno 250 m2/capo",
+    "url": "https://www.csqa.it/getattachment/cb2b08f9-b6fa-4c52-bddc-5aa7ae76be92/SQNBA-disciplinare-Suino-all-aperto_24-10-2024.pdf?lang=it-IT"
+   },
+   {
+    "text": "Allevamento nel quale almeno il 30% dei bovini accedono al pascolo per almeno 60 giorni all’anno.",
+    "url": "https://www.csqa.it/getattachment/854dd1fe-2c0e-4fe0-b2e3-7457a20e46da/SQNBA-disciplinare-bovino-al-pascolo_24-10-2024.pdf?lang=it-IT"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Beim Schwein (Freiland) deutlich besser als das Gesetz, Vorgaben zu Sauen und Geburt fehlen im gelesenen Teil. Beim Rind im Stall nur kleine Pluspunkte.",
+  "note_de": "Staatliches italienisches Tierwohl-Zeichen. STS hat es nicht bewertet, darum gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "ClassyFarm / CReNBA (Italien)",
+  "claim_wording": "Benessere animale valutato secondo CReNBA / ClassyFarm",
+  "species": [
+   "pork",
+   "milk",
+   "beef"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "system": "Risikobewertung der Betriebe durch das Gesundheitsministerium, kein Label",
+   "threshold": "Beispiel Aostatal, Milch: über 60 von 100 Punkten und keine Gesetzesverstösse",
+   "pasture_space": "keine feste Vorgabe"
+  },
+  "certifier": "Ministero della Salute / IZSLER",
+  "sources": [
+   "https://www.classyfarm.it/",
+   "https://www.ausl.vda.it/Media/AUSL/Hierarchy/67/6707/classyfarm-arev-anaborava-2023.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "ClassyFarm è un sistema informatico del Ministero della Salute per il monitoraggio degli allevamenti",
+    "url": "https://www.classyfarm.it/"
+   }
+  ],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Ein Bewertungssystem ohne feste Haltungsvorgaben über dem Gesetz.",
+  "note_de": "ClassyFarm bewertet Betriebe nach Risiko und garantiert keine bessere Haltung. Es gilt das EU-Gesetz.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Welfair (Spanien)",
+  "claim_wording": "Bienestar animal certificado · Welfair",
+  "species": [
+   "pork",
+   "beef",
+   "chicken"
+  ],
+  "lines": [
+   "auf CH-Packungen not found"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "method": "bis 60 Kriterien je Tierart, am Tier beurteilt (Welfare Quality, AWIN)",
+   "prerequisites": "geltendes Recht des Landes",
+   "space_outdoor": "keine zusätzlichen Masse gefunden"
+  },
+  "certifier": "IRTA / NEIKER, jährliche Audits durch zugelassene Stellen",
+  "sources": [
+   "https://animalwelfair.com/en/certificacion-welfair/",
+   "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+  ],
+  "quotes": [
+   {
+    "text": "include requirements of each country's current law",
+    "url": "https://animalwelfair.com/en/certificacion-welfair/"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [
+   {
+    "label": "Bienestar Animal Welfare Standard Spain",
+    "category": "pork",
+    "points": 45,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Bienestar Animal Welfare Standard Spain",
+    "category": "beef",
+    "points": 46,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   },
+   {
+    "label": "Bienestar Animal Welfare Standard Spain",
+    "category": "chicken",
+    "points": 52,
+    "source": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
+   }
+  ],
+  "reason": "Die STS-Zeile \"Bienestar Animal Welfare Standard Spain\" ist sehr wahrscheinlich Welfair und liegt auf dem Niveau des EU-Gesetzes.",
+  "note_de": "Spanisches Siegel mit Kontrolle am Tier, ohne feste Vorgaben zu Platz oder Auslauf. Es gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Pro Weideland / Weidemelk (NL)",
+  "claim_wording": "PRO WEIDELAND, Weidemilch mit Siegel, Weidemelk",
+  "species": [
+   "milk"
+  ],
+  "lines": [
+   "auf CH-Packungen not found, ausser Leerdammer mit eigenem Piktogramm"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "pasture": "mindestens 120 Tage à 6 Stunden, oder 120 Tage und 720 Stunden",
+   "tethering": "bei Pro Weideland auch zeitweise verboten",
+   "grassland": "mindestens 2000 m² Dauergrünland pro Kuh",
+   "feed": "ohne Gentechnik"
+  },
+  "certifier": "Unabhängige Zertifizierungsstellen",
+  "sources": [
+   "https://proweideland.eu/wp-content/uploads/2026/10/Rahmenbedingungen-und-Kriterien-fuer-die-Erzeugung-und-Vermarktung-von-Weideprodukten-unter-PRO-WEIDELAND-Version-6_23.06.2025.pdf",
+   "https://www.weidemelk.nl/nl/",
+   "https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/weidemilch-wie-viel-weide-steckt-wirklich-drin-35574"
+  ],
+  "quotes": [
+   {
+    "text": "ist die Anbindehaltung für Milchkühe im Rahmen des Labels PRO WEIDELAND grundsätzlich (auch zeitweise) ausgeschlossen",
+    "url": "https://proweideland.eu/wp-content/uploads/2026/10/Rahmenbedingungen-und-Kriterien-fuer-die-Erzeugung-und-Vermarktung-von-Weideprodukten-unter-PRO-WEIDELAND-Version-6_23.06.2025.pdf"
+   },
+   {
+    "text": "ten minste 120 dagen per jaar, minimaal 6 uur per dag in de wei lopen",
+    "url": "https://www.weidemelk.nl/nl/"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Klar mehr als das Gesetz, aber deutlich weniger als RAUS. Keine STS-Zeile.",
+  "note_de": "Weide an mindestens 120 Tagen im Jahr je 6 Stunden, kontrolliert. STS hat das Siegel nicht bewertet, darum gilt das EU-Gesetz als Mindestwert.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Weidemilch ohne Siegel",
+  "claim_wording": "Weidemilch, aus Weidemilch",
+  "species": [
+   "milk"
+  ],
+  "lines": [],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": null
+  },
+  "requirements": {
+   "definition": "rechtlich nicht definiert, Gerichte akzeptieren 120 Tage à 6 Stunden als nicht irreführend"
+  },
+  "certifier": null,
+  "sources": [
+   "https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/weidemilch-wie-viel-weide-steckt-wirklich-drin-35574"
+  ],
+  "quotes": [
+   {
+    "text": "lebensmittelrechtlich weder definiert noch geschützt",
+    "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/weidemilch-wie-viel-weide-steckt-wirklich-drin-35574"
+   }
+  ],
+  "recommendation": "c",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "Keine Kontrolle, keine verbindliche Zahl.",
+  "note_de": "Weidemilch ist rechtlich nicht definiert. Ohne Siegel hat die Angabe keinen Einfluss.",
+  "confidence": "high",
+  "retrieved": "2026-12-17"
+ },
+ {
+  "brand_or_scheme": "Heumilch g.t.S. (Österreich, Deutschland)",
+  "claim_wording": "Heumilch",
+  "species": [
+   "milk"
+  ],
+  "lines": [
+   "Heumilch Bergkäse (7695847002008, Denner, März 2025)",
+   "Milsani Heumilch Emmentaler (10614594, Aldi-Marke, Sept. 2026)"
+  ],
+  "sold_in_ch": {
+   "migros": null,
+   "coop": null,
+   "aldi": null,
+   "lidl": null,
+   "denner": "https://world.openfoodfacts.org/product/7695847002008"
+  },
+  "requirements": {
+   "feed": "keine Silage",
+   "housing": "Laufstall oder mindestens 120 Tage Weide oder Auslauf im Jahr (Österreich)",
+   "tethering": "dauernd verboten, Kombinationshaltung erlaubt"
+  },
+  "certifier": "ARGE Heumilch, unabhängige Kontrollstellen",
+  "sources": [
+   "https://www.heumilch.com/heumilch/regulativ",
+   "https://www.heumilch.com/wp-content/uploads/2024/10/Heumilch-Regulativ-Oesterreich_ND-29102024.pdf",
+   "https://world.openfoodfacts.org/product/7695847002008",
+   "https://world.openfoodfacts.org/product/10614594"
+  ],
+  "quotes": [
+   {
+    "text": "Laufstall oder mindestens 120 Tage Weide bzw. Auslauf im Jahr sind verpflichtend.",
+    "url": "https://www.heumilch.com/heumilch/regulativ"
+   },
+   {
+    "text": "dauernde Anbindehaltung (365d/24h) ist verboten",
+    "url": "https://www.heumilch.com/wp-content/uploads/2024/10/Heumilch-Regulativ-Oesterreich_ND-29102024.pdf"
+   }
+  ],
+  "recommendation": "b",
+  "sts_row": null,
+  "sts_points_2023": [],
+  "reason": "g.t.S. schützt die Fütterung. Die Haltungsregel ist die der ARGE Heumilch und gilt nicht für jede Heumilch. Verkauf des Emmentalers bei Aldi Suisse nicht belegt. Heumilch bei Coop ist Schweizer Ware.",
+  "note_de": "Heumilch heisst vor allem Fütterung ohne Silage, dauernde Anbindehaltung ist in Österreich verboten. Es gilt das Gesetz des Herkunftslands als Mindestwert.",
+  "confidence": "medium",
+  "retrieved": "2026-12-17"
+ }
+]

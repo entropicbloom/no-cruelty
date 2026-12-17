@@ -607,7 +607,7 @@
       "Prix Garantie Jogurt Popcornaroma 200 g",
       "Prix Garantie Jogurt Eistee Pfirsich 200 g"
     ],
-    "milkStandard": "CH ohne Label",
+    "milkStandard": "swissmilk green",
     "milkOrigin": "Schweiz («Lait partiellement écrémé (Suisse)», swissmilk green)",
     "evidence": [
       "https://world.openfoodfacts.org/product/7627537451834",
@@ -617,7 +617,7 @@
       "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/prix-garantie-jogurt-nature-15/p/7341117"
     ],
     "confidence": "medium",
-    "note": "Open Food Facts (erfasst 2023 bis 2025, Betrieb CH-2410): Label swissmilk green und Milch aus der Schweiz. swissmilk green ist der Branchenstandard der Schweizer Milchproduzenten und steht nicht in der Liste der Milchstandards, darum «CH ohne Label». coop.ch nennt für Prix Garantie Jogurt nature 1,5 % Milch aus der Schweiz, das Logo ist im Snippet nicht sichtbar. Ob alle Prix-Garantie-Jogurts das Logo tragen, ist nicht geprüft; ältere Packungen (Open Food Facts 2017 bis 2021, Betriebe CH-2406 und CH-2434) zeigen es nicht."
+    "note": "Open Food Facts (erfasst 2023 bis 2025, Betrieb CH-2410): Label swissmilk green und Milch aus der Schweiz. swissmilk green ist der Branchenstandard der Schweizer Milchproduzenten und steht nicht in der Liste der Milchstandards, darum «CH ohne Label». coop.ch nennt für Prix Garantie Jogurt nature 1,5 % Milch aus der Schweiz, das Logo ist im Snippet nicht sichtbar. Ob alle Prix-Garantie-Jogurts das Logo tragen, ist nicht geprüft; ältere Packungen (Open Food Facts 2017 bis 2021, Betriebe CH-2406 und CH-2434) zeigen es nicht. Nachtrag 17.12.2026: swissmilk green ist in der Coop-Tierwohlmatrix 2023 vom STS bewertet (Milch, 28 Punkte); das Logo ist belegt, darum gilt dieser Wert."
   },
   {
     "store": "coop",
@@ -1011,7 +1011,7 @@
       "Milsani Joghurt Chocolat 180 g",
       "Milsani Joghurt Caramel 180 g"
     ],
-    "milkStandard": "Suisse Garantie",
+    "milkStandard": "swissmilk green",
     "milkOrigin": "Schweiz (Suisse-Garantie-Logo auf allen drei Packungen)",
     "evidence": [
       "https://www.aldi-suisse.ch/de/produkt/milsani-mokkajoghurt-stichfest-000000000000733683",
@@ -1019,7 +1019,7 @@
       "https://www.aldi-suisse.ch/de/produkt/milsani-joghurt-caramel-000000000733991002"
     ],
     "confidence": "high",
-    "note": "Packungsfotos auf aldi-suisse.ch selbst angesehen (abgerufen 2026-11-30): alle drei Becher tragen das Suisse-Garantie-Logo und zusätzlich das Logo swissmilk green. Die Produktseiten selbst nennen weder Label noch Herkunft, sie zeigen «Aus unserem dauerhaften Sortiment». Ersetzt den bisherigen Eintrag mit Herkunft unbekannt. Open Food Facts zeigt eine ältere Mokka-Packung (4099200406725) ohne erfasstes Label und eine Milfina-Mokka-Packung (28006688) mit Suisse Garantie."
+    "note": "Packungsfotos auf aldi-suisse.ch selbst angesehen (abgerufen 2026-11-30): alle drei Becher tragen das Suisse-Garantie-Logo und zusätzlich das Logo swissmilk green. Die Produktseiten selbst nennen weder Label noch Herkunft, sie zeigen «Aus unserem dauerhaften Sortiment». Ersetzt den bisherigen Eintrag mit Herkunft unbekannt. Open Food Facts zeigt eine ältere Mokka-Packung (4099200406725) ohne erfasstes Label und eine Milfina-Mokka-Packung (28006688) mit Suisse Garantie. Nachtrag 17.12.2026: swissmilk green ist in der Coop-Tierwohlmatrix 2023 vom STS bewertet (Milch, 28 Punkte); das Logo ist belegt, darum gilt dieser Wert."
   },
   {
     "store": "aldi",
