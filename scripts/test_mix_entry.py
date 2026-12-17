@@ -176,6 +176,18 @@ class MixEntry(unittest.TestCase):
         self.assertEqual((e["ratingKind"], e["matrix"]), ("derived", {"category": "chicken", "label": "BTS"}))
         self.assertIn("BTS", e["noteDe"])
 
+    def test_sausage_and_breaded_meat_are_rated_by_the_meat(self):
+        # milk powder in a veal sausage or the cheese in a cordon bleu must not decide the value
+        r = line("Naturafarm Kalbsbratwurst", ("Kalbfleisch", "veal", "CH ohne Label", "Schweiz"), ("Milchpulver", "milk", "CH ohne Label", "Schweiz"))
+        e = C._mix_entry(r, "charcuterie")
+        self.assertEqual(e["derivedFrom"]["category"], "veal")
+        self.assertIn("Enthält auch Milchprodukte, nicht in der Bewertung.", e["noteDe"])
+        e = C._mix_entry(line("Cordon bleu IP-SUISSE", ("Schweinefleisch", "pork", "IP-Suisse", "Schweiz"), ("Käse", "milk", "CH ohne Label", "Schweiz")), "breaded")
+        self.assertEqual(e["derivedFrom"]["category"], "pork")
+        # pizza, sandwich and the like: the cheese is a main part, the worst ingredient still counts
+        e = C._mix_entry(r, "ready_meal")
+        self.assertEqual(e["derivedFrom"]["category"], "milk")
+
     def test_brand_seal_makes_the_law_a_minimum(self):
         # a brand's own welfare seal that STS does not rate: the law stays the value, shown as a minimum with the seal named
         seal = {"name": "Citterio Animal Welfare", "text": "Trägt das Siegel Citterio Animal Welfare.", "url": "https://example.org/seal"}

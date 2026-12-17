@@ -561,12 +561,16 @@ def _mix_entry(r, category):
     egg_line = _EGG_LINE.search(r["brandLabel"])
     main = meat or fish or [i for i in ings if i["species"] == "milk" or egg_line] or ings
     side = [i for i in ings if i not in main and i["species"] != "fish"]
+    # sausage and breaded meat: the meat alone decides, not the milk powder or the cheese filling
+    minor = [i for i in side if _rate(i["species"], i["standard"])] if meat and category in ("charcuterie", "breaded") else []
+    side = [i for i in side if i not in minor]
     e = {"store": r["store"], "category": category, "fishType": None, "brandLabel": r["brandLabel"],
          "origin": None, "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
          "evidence": r["evidence"] + ([r["retailerRule"]["url"]] if isinstance(r.get("retailerRule"), dict) and r["retailerRule"].get("url") else [])}
     unknown_side = sorted({_what(i) for i in side if _rate(i["species"], i["standard"]) is None and i["standard"] != _OTHER_MILK})
     side_note = (f" Herkunft oder Haltung nicht angegeben für: {', '.join(unknown_side)}; nicht in der Bewertung." if unknown_side else "") \
         + (f" Enthält Schaf- oder Ziegenmilch, nicht in der Bewertung." if any(i["standard"] == _OTHER_MILK for i in side) else "") \
+        + (f" Enthält auch {' und '.join(sorted({_what(i) for i in minor}))}, nicht in der Bewertung." if minor else "") \
         + (" Enthält auch Fisch oder Meeresfrüchte, nicht in der Bewertung." if fish and meat else "")
     if r.get("noAnimal"):
         e.update(ratingKind="plant", noteDe="Die Zutatenliste nennt keine tierische Zutat. Ob ein Aroma tierischen Ursprungs ist, steht meist nicht dabei.")
