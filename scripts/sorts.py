@@ -19,7 +19,8 @@ RX = {
     # Käse
     "brie": r"\bbrie\b", "camembert": r"camembert", "gorgonzola": r"gorgonzola|dolcelatte",
     "blauschimmel": r"gorgonzola|roquefort|stilton|\bbleu\b|blauschimmel|\bblue\b|cambozola", "mozzarella": r"mozzarella",
-    "burrata": r"burrat|stracciatella di buf", "feta": r"\bfeta\b|hirtenkäse|salatkäse", "parmesan": r"parmes|parmigiano|grana padano",
+    "burrata": r"burrat|stracciatella di buf", "feta": r"\bfeta\b", "salatkaese": r"hirtenkäse|salatkäse",
+    "weichkaese": r"caprice des dieux|reblochon|saint albray|münster|munster", "halbhartkaese": r"rahmkäse|fontal|leerdammer|fol epi|halbhartkäse", "parmesan": r"parmes|parmigiano|grana padano",
     "gruyere": r"gruy[eè]re|greyerzer", "emmentaler": r"emmental", "appenzeller": r"appenzeller", "tilsiter": r"tilsiter", "raclette": r"raclette",
     "fondue": r"(?<!chinoise )fondue(?! chinoise| bourg)|moitié", "gouda": r"gouda|edamer|maasdam", "cheddar": r"cheddar", "manchego": r"manchego",
     "halloumi": r"halloumi|grillkäse|grillk|bratkäse", "ziegenkaese": r"ziege|chèvre|geiss|\bchavroux", "pecorino": r"pecorino|schafkäse|schafskäse|schafmilch",
@@ -54,7 +55,7 @@ RX = {
     "pesto": r"pesto", "carbonara": r"carbonara|rahmsauce|formaggi|cream ?sauce|crème", "kaesesauce": r"käsesauce|cheddar|cheese|nacho",
     # Milchprodukte
     "joghurt": r"joghurt|jogurt|yog[h]?urt|activia|\blc1\b|hirz", "skyr": r"skyr", "quark": r"quark", "joghurtdrink": r"actimel|kefir|trinkjog|jog[h]?urt ?drink|drink|yakult",
-    "tiramisu": r"tiramis", "panna-cotta": r"panna ?cotta", "pudding": r"pudding|crème|creme|flan|danette|köpfli|dessert", "mousse": r"mousse", "milchreis": r"milchreis|griess|reisdessert",
+    "tiramisu": r"tiramis", "panna-cotta": r"panna ?cotta", "pudding": r"pudding|crème|creme|flan|danette|köpfli|dessert", "mousse": r"mousse", "creme-brulee": r"cr[eè]me br[uû]l[eé]e", "milchreis": r"milchreis|griess|reisdessert",
     "mascarpone": r"mascarpone|ricotta", "huettenkaese": r"hüttenkäse|cottage", "butter": r"butter", "rahm": r"rahm|crème fraîche|creme fraiche|sahne",
     "spaetzli": r"spätzl|spätzle|chnöpfli|knöpfli", "eierteigwaren": r"teigwaren|nudeln|eiernudel|hörnli|lasagneblätter|pasta",
     "freilandeier": r"freiland|free.?range", "bodenhaltung": r"boden",

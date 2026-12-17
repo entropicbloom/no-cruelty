@@ -91,33 +91,21 @@ export default function RankingPage({ params }: { params: { store: string; categ
       {best.length > 0 && (
         <section className="mt-5">
           <h2 className="mb-2 text-[15px] font-medium text-muted">{best.length > 1 ? "Beste Wahl, gleich gut" : "Beste Wahl"}</h2>
-          <ul className="space-y-2.5">
-            {best.map((it) => (
-              <Tile key={it.id} item={it} big />
-            ))}
-          </ul>
+          <Items items={best} big />
         </section>
       )}
 
       {rest.length > 0 && (
         <section className="mt-7">
           <h2 className="mb-2 text-[15px] font-medium text-muted">{sts.length ? "Weitere, nach Tierwohl" : "Weitere Zertifikate"}</h2>
-          <ul className="space-y-2.5">
-            {rest.map((it) => (
-              <Tile key={it.id} item={it} />
-            ))}
-          </ul>
+          <Items items={rest} />
         </section>
       )}
 
       {sts.length > 0 && ali.length > 0 && (
         <section className="mt-7">
           <h2 className="mb-2 text-[15px] font-medium text-muted">Zuchtfisch nach Zertifikat</h2>
-          <ul className="space-y-2.5">
-            {ali.map((it) => (
-              <Tile key={it.id} item={it} />
-            ))}
-          </ul>
+          <Items items={ali} />
         </section>
       )}
 
@@ -127,11 +115,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
           <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">
             Die Herkunft oder Haltung ist nicht angegeben oder nicht bewertet. Gerechnet ist mit dem, was im Herstellungsland mindestens gilt.
           </p>
-          <ul className="space-y-2.5">
-            {estimated.map((it) => (
-              <Tile key={it.id} item={it} />
-            ))}
-          </ul>
+          <Items items={estimated} />
         </section>
       )}
 
@@ -142,22 +126,14 @@ export default function RankingPage({ params }: { params: { store: string; categ
             MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Für die Fische zählt, wie sie gefangen werden. fair-fish hat dazu erst
             wenige Fangarten geprüft, unter üblichen Bedingungen kam keine über 1 von 10 Punkten.
           </p>
-          <ul className="space-y-2.5">
-            {wild.map((it) => (
-              <Tile key={it.id} item={it} />
-            ))}
-          </ul>
+          <Items items={wild} />
         </section>
       )}
 
       {unrated.length > 0 && (
         <section className="mt-7">
           <h2 className="mb-2 text-[15px] font-medium text-muted">Ohne Tierwohl-Bewertung</h2>
-          <ul className="space-y-2.5">
-            {unrated.map((it) => (
-              <Tile key={it.id} item={it} />
-            ))}
-          </ul>
+          <Items items={unrated} />
         </section>
       )}
 
@@ -245,9 +221,9 @@ export default function RankingPage({ params }: { params: { store: string; categ
 
 /** The kinds of product in this category, each with its own ranking; the most frequent ones first. */
 function Sorts({ store, sorts }: { store: string; sorts: ReturnType<typeof sortsWithItems> }) {
-  const byCount = [...sorts].sort((a, b) => b.count - a.count);
-  const shown = byCount.slice(0, 8);
-  const more = byCount.slice(8).sort((a, b) => a.view.name.localeCompare(b.view.name, "de"));
+  // taxonomy order puts the best-known sorts first; the rest alphabetically
+  const shown = sorts.slice(0, sorts.length > 14 ? 12 : 14);
+  const more = sorts.slice(shown.length).sort((a, b) => a.view.name.localeCompare(b.view.name, "de"));
   const list = (xs: typeof sorts) => (
     <ul className="flex flex-wrap gap-x-4">
       {xs.map(({ view, count }) => (
@@ -318,106 +294,193 @@ function verdict(it: ShopItem): { text: string; color?: string } | null {
   return null;
 }
 
-function Tile({ item: it, big }: { item: ShopItem; big?: boolean }) {
-  const src = it.sourceId ? sourceById.get(it.sourceId) : undefined;
-  const hasRail = it.kind !== "none" && (it.points != null || it.aliScore != null);
-  const frac = it.points != null ? welfareScore(it.points) / 100 : it.aliScore != null ? it.aliScore / 10 : 0;
-  const v = verdict(it);
-  const meta = [it.origin, kindLine(it)].filter(Boolean).join(", ");
+/** Same box and same verdict: such products share one card (wild fish and unrated products have no box at all). */
+function tieKey(it: ShopItem): string {
+  if (!hasValue(it)) return "none";
+  return [it.kind === "floor", it.kind === "estimate", it.points != null ? welfareScore(it.points) : `ali${it.aliScore}`, verdict(it)?.text].join("|");
+}
 
+const hasValue = (it: ShopItem) => it.kind !== "none" && (it.points != null || it.aliScore != null);
+
+/** A section of the ranking: three or more products in a row with the same value become one card with a line per product. */
+function Items({ items, big }: { items: ShopItem[]; big?: boolean }) {
+  const runs: ShopItem[][] = [];
+  for (const it of items) {
+    const last = runs[runs.length - 1];
+    if (last && tieKey(last[0]) === tieKey(it)) last.push(it);
+    else runs.push([it]);
+  }
+  const min = big ? 4 : 3;
   return (
-    <li id={it.id} className="scroll-mt-6">
-      <details className={`group rounded-2xl border bg-white shadow-[0_1px_0_#cdd4c6] ${big ? "border-ink/30" : "border-line"}`}>
+    <div className="space-y-2.5">
+      {runs.map((run) => (run.length >= min ? <Group key={run[0].id} items={run} big={big} /> : run.map((it) => <Tile key={it.id} item={it} big={big} />)))}
+    </div>
+  );
+}
+
+const CARD = "rounded-2xl border bg-white shadow-[0_1px_0_#cdd4c6]";
+
+function Chevron({ className }: { className?: string }) {
+  return (
+    <svg width="14" height="14" viewBox="0 0 12 12" className={`shrink-0 text-ink/40 transition-transform group-open:rotate-180 ${className ?? ""}`} aria-label="Details">
+      <path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+function Box({ it, big }: { it: ShopItem; big?: boolean }) {
+  return (
+    <ScoreBox
+      grade={it.grade}
+      points={it.kind === "none" ? null : it.points}
+      aliScore={it.kind === "none" ? null : it.aliScore}
+      floor={it.kind === "floor"}
+      estimate={it.kind === "estimate"}
+      big={big}
+    />
+  );
+}
+
+function Verdict({ it, className = "" }: { it: ShopItem; className?: string }) {
+  const v = verdict(it);
+  if (!v) return null;
+  return (
+    <span className={`block text-[13.5px] font-medium ${v.color ? "" : "text-muted"} ${className}`} style={{ color: v.color }}>
+      {v.text}
+    </span>
+  );
+}
+
+function ItemRail({ it, animal }: { it: ShopItem; animal: AnimalKey }) {
+  if (!hasValue(it)) return null;
+  const frac = it.points != null ? welfareScore(it.points) / 100 : (it.aliScore ?? 0) / 10;
+  return (
+    <span className="mt-1 block">
+      <Rail animal={animal} frac={frac} floor={it.kind === "floor"} estimate={it.kind === "estimate"} kind={it.points != null ? "sts" : "ali"} size={24} />
+    </span>
+  );
+}
+
+function Group({ items, big }: { items: ShopItem[]; big?: boolean }) {
+  const first = items[0];
+  const rated = hasValue(first);
+  return (
+    <div className={`${CARD} overflow-hidden ${big ? "border-ink/30" : "border-line"}`}>
+      {rated && (
+        <div className="flex items-center gap-3 border-b border-line p-3">
+          <Box it={first} big={big} />
+          <span className="min-w-0 flex-1">
+            <Verdict it={first} className="text-[15px]" />
+            <span className="block text-[13.5px] text-muted">{items.length} Produkte</span>
+            <ItemRail it={first} animal={railAnimal(first)} />
+          </span>
+        </div>
+      )}
+      <ul className="divide-y divide-line">
+        {items.map((it) => (
+          <li key={it.id} id={it.id} className="scroll-mt-6">
+            <details className="group">
+              <summary className="flex min-h-[46px] cursor-pointer items-center gap-3 px-3.5 py-2">
+                <span className="min-w-0 flex-1">
+                  <span className="block text-[16px] font-medium leading-snug">{it.label}</span>
+                  {!rated && <Verdict it={it} />}
+                </span>
+                <LabelLogo item={it} size={26} />
+                <Chevron />
+              </summary>
+              <Body it={it} />
+            </details>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function Tile({ item: it, big }: { item: ShopItem; big?: boolean }) {
+  return (
+    <div id={it.id} className="scroll-mt-6">
+      <details className={`group ${CARD} ${big ? "border-ink/30" : "border-line"}`}>
         <summary className="flex cursor-pointer items-center gap-3 p-3">
-          <ScoreBox
-            grade={it.grade}
-            points={it.kind === "none" ? null : it.points}
-            aliScore={it.kind === "none" ? null : it.aliScore}
-            floor={it.kind === "floor"}
-            estimate={it.kind === "estimate"}
-            big={big}
-          />
+          <Box it={it} big={big} />
           <span className="min-w-0 flex-1">
             <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{it.label}</span>
-            {v && (
-              <span className={`mt-0.5 block text-[13.5px] font-medium ${v.color ? "" : "text-muted"}`} style={{ color: v.color }}>
-                {v.text}
-              </span>
-            )}
-            {hasRail && (
-              <span className="mt-1 block">
-                <Rail animal={railAnimal(it)} frac={frac} floor={it.kind === "floor"} estimate={it.kind === "estimate"} kind={it.points != null ? "sts" : "ali"} size={24} />
-              </span>
-            )}
+            <Verdict it={it} className="mt-0.5" />
+            <ItemRail it={it} animal={railAnimal(it)} />
           </span>
           <LabelLogo item={it} size={big ? 44 : 38} />
-          <svg width="14" height="14" viewBox="0 0 12 12" className="shrink-0 self-start text-ink/40 transition-transform group-open:rotate-180" aria-label="Details">
-            <path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
+          <Chevron className="self-start" />
         </summary>
+        <Body it={it} />
+      </details>
+    </div>
+  );
+}
 
-        <div className="space-y-2 border-t border-line px-4 pb-4 pt-3 text-[14.5px] leading-snug">
-          {it.examples && <p>{it.examples}</p>}
-          {meta && <p className="text-muted">{meta}</p>}
-          <Explanation it={it} srcName={src?.name} srcUrl={it.sourceUrl ?? src?.url} />
-          {it.basis && (
-            <p className="text-muted">
-              Zuordnung: {it.basis}
-              {it.basisUrl && (
+function Body({ it }: { it: ShopItem }) {
+  const src = it.sourceId ? sourceById.get(it.sourceId) : undefined;
+  const meta = [it.origin, kindLine(it)].filter(Boolean).join(", ");
+  return (
+    <div className="space-y-2 border-t border-line px-4 pb-4 pt-3 text-[14.5px] leading-snug">
+      {it.examples && <p>{it.examples}</p>}
+      {meta && <p className="text-muted">{meta}</p>}
+      <Explanation it={it} srcName={src?.name} srcUrl={it.sourceUrl ?? src?.url} />
+      {it.basis && (
+        <p className="text-muted">
+          Zuordnung: {it.basis}
+          {it.basisUrl && (
+            <>
+              {" "}
+              <a href={it.basisUrl} target="_blank" rel="noreferrer" className={A}>
+                Beleg
+              </a>
+            </>
+          )}
+        </p>
+      )}
+      {it.note && <p className="text-muted">{it.note}</p>}
+      {it.catchUrl && (
+        <p className="text-muted">
+          Zur Fangmethode:{" "}
+          <a href={it.catchUrl} target="_blank" rel="noreferrer" className={A}>
+            {host(it.catchUrl)}
+          </a>
+        </p>
+      )}
+      {it.confidence !== "high" && (
+        <p className="text-[13px] text-muted">
+          {it.confidence === "low" ? "Unsicher: Label oder Herkunft auf der Packung nicht eindeutig belegt." : "Teilweise belegt: bitte Packung prüfen."}
+        </p>
+      )}
+      {it.evidence.length > 0 && (
+        <p className="text-[13px] text-muted">
+          Im Sortiment laut{" "}
+          {byHost(it.evidence.slice(0, 4)).map(([h, urls], i) => (
+            <span key={h}>
+              {i > 0 && ", "}
+              {urls.length === 1 ? (
+                <a href={urls[0]} target="_blank" rel="noreferrer" className={A}>
+                  {h}
+                </a>
+              ) : (
                 <>
-                  {" "}
-                  <a href={it.basisUrl} target="_blank" rel="noreferrer" className={A}>
-                    Beleg
-                  </a>
+                  {h} (
+                  {urls.map((u, j) => (
+                    <span key={u}>
+                      {j > 0 && ", "}
+                      <a href={u} target="_blank" rel="noreferrer" className={A}>
+                        {j + 1}
+                      </a>
+                    </span>
+                  ))}
+                  )
                 </>
               )}
-            </p>
-          )}
-          {it.note && <p className="text-muted">{it.note}</p>}
-          {it.catchUrl && (
-            <p className="text-muted">
-              Zur Fangmethode:{" "}
-              <a href={it.catchUrl} target="_blank" rel="noreferrer" className={A}>
-                {host(it.catchUrl)}
-              </a>
-            </p>
-          )}
-          {it.confidence !== "high" && (
-            <p className="text-[13px] text-muted">
-              {it.confidence === "low" ? "Unsicher: Label oder Herkunft auf der Packung nicht eindeutig belegt." : "Teilweise belegt: bitte Packung prüfen."}
-            </p>
-          )}
-          {it.evidence.length > 0 && (
-            <p className="text-[13px] text-muted">
-              Im Sortiment laut{" "}
-              {byHost(it.evidence.slice(0, 4)).map(([h, urls], i) => (
-                <span key={h}>
-                  {i > 0 && ", "}
-                  {urls.length === 1 ? (
-                    <a href={urls[0]} target="_blank" rel="noreferrer" className={A}>
-                      {h}
-                    </a>
-                  ) : (
-                    <>
-                      {h} (
-                      {urls.map((u, j) => (
-                        <span key={u}>
-                          {j > 0 && ", "}
-                          <a href={u} target="_blank" rel="noreferrer" className={A}>
-                            {j + 1}
-                          </a>
-                        </span>
-                      ))}
-                      )
-                    </>
-                  )}
-                </span>
-              ))}
-            </p>
-          )}
-        </div>
-      </details>
-    </li>
+            </span>
+          ))}
+        </p>
+      )}
+    </div>
   );
 }
 

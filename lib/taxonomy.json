@@ -358,30 +358,27 @@
           "name": "Camembert"
         },
         {
-          "id": "gorgonzola",
-          "name": "Gorgonzola",
-          "keywords": [
-            "dolcelatte"
-          ]
-        },
-        {
-          "id": "blauschimmel",
-          "name": "Blauschimmelkäse",
-          "keywords": [
-            "roquefort",
-            "stilton",
-            "bleu",
-            "blauschimmelkäse",
-            "blue cheese"
-          ]
-        },
-        {
           "id": "mozzarella",
           "name": "Mozzarella"
         },
         {
-          "id": "burrata",
-          "name": "Burrata"
+          "id": "gruyere",
+          "name": "Gruyère",
+          "keywords": [
+            "greyerzer"
+          ]
+        },
+        {
+          "id": "emmentaler",
+          "name": "Emmentaler"
+        },
+        {
+          "id": "raclette",
+          "name": "Raclette"
+        },
+        {
+          "id": "fondue",
+          "name": "Fondue"
         },
         {
           "id": "feta",
@@ -402,15 +399,55 @@
           ]
         },
         {
-          "id": "gruyere",
-          "name": "Gruyère",
+          "id": "gorgonzola",
+          "name": "Gorgonzola",
           "keywords": [
-            "greyerzer"
+            "dolcelatte"
           ]
         },
         {
-          "id": "emmentaler",
-          "name": "Emmentaler"
+          "id": "cheddar",
+          "name": "Cheddar"
+        },
+        {
+          "id": "halloumi",
+          "name": "Halloumi und Grillkäse",
+          "keywords": [
+            "grillkäse",
+            "bratkäse"
+          ]
+        },
+        {
+          "id": "weichkaese",
+          "name": "Andere Weichkäse",
+          "keywords": [
+            "weichkäse",
+            "caprice des dieux",
+            "reblochon"
+          ]
+        },
+        {
+          "id": "blauschimmel",
+          "name": "Blauschimmelkäse",
+          "keywords": [
+            "roquefort",
+            "stilton",
+            "bleu",
+            "blauschimmelkäse",
+            "blue cheese"
+          ]
+        },
+        {
+          "id": "burrata",
+          "name": "Burrata"
+        },
+        {
+          "id": "salatkaese",
+          "name": "Salatkäse",
+          "keywords": [
+            "hirtenkäse",
+            "feta alternative"
+          ]
         },
         {
           "id": "appenzeller",
@@ -421,12 +458,15 @@
           "name": "Tilsiter"
         },
         {
-          "id": "raclette",
-          "name": "Raclette"
-        },
-        {
-          "id": "fondue",
-          "name": "Fondue"
+          "id": "halbhartkaese",
+          "name": "Halbhartkäse und Hartkäse",
+          "keywords": [
+            "rahmkäse",
+            "fontal",
+            "maasdamer",
+            "leerdammer",
+            "hartkäse"
+          ]
         },
         {
           "id": "gouda",
@@ -437,20 +477,8 @@
           ]
         },
         {
-          "id": "cheddar",
-          "name": "Cheddar"
-        },
-        {
           "id": "manchego",
           "name": "Manchego"
-        },
-        {
-          "id": "halloumi",
-          "name": "Halloumi und Grillkäse",
-          "keywords": [
-            "grillkäse",
-            "bratkäse"
-          ]
         },
         {
           "id": "ziegenkaese",
@@ -594,41 +622,6 @@
       ],
       "sorts": [
         {
-          "id": "tiramisu",
-          "name": "Tiramisu"
-        },
-        {
-          "id": "panna-cotta",
-          "name": "Panna cotta"
-        },
-        {
-          "id": "pudding",
-          "name": "Pudding und Crème",
-          "keywords": [
-            "crème",
-            "flan",
-            "vanillepudding",
-            "crème brûlée",
-            "caramelköpfli"
-          ]
-        },
-        {
-          "id": "mousse",
-          "name": "Mousse",
-          "keywords": [
-            "mousse au chocolat",
-            "schokomousse"
-          ]
-        },
-        {
-          "id": "milchreis",
-          "name": "Milchreis",
-          "keywords": [
-            "reisdessert",
-            "griess"
-          ]
-        },
-        {
           "id": "joghurt",
           "name": "Joghurt",
           "keywords": [
@@ -659,6 +652,49 @@
             "actimel",
             "kefir",
             "trinkjoghurt"
+          ]
+        },
+        {
+          "id": "pudding",
+          "name": "Pudding und Crème",
+          "keywords": [
+            "crème",
+            "flan",
+            "vanillepudding",
+            "crème brûlée",
+            "caramelköpfli"
+          ]
+        },
+        {
+          "id": "tiramisu",
+          "name": "Tiramisu"
+        },
+        {
+          "id": "panna-cotta",
+          "name": "Panna cotta"
+        },
+        {
+          "id": "creme-brulee",
+          "name": "Crème brûlée",
+          "keywords": [
+            "creme brulee",
+            "gebrannte creme"
+          ]
+        },
+        {
+          "id": "mousse",
+          "name": "Mousse",
+          "keywords": [
+            "mousse au chocolat",
+            "schokomousse"
+          ]
+        },
+        {
+          "id": "milchreis",
+          "name": "Milchreis",
+          "keywords": [
+            "reisdessert",
+            "griess"
           ]
         }
       ]
@@ -722,6 +758,24 @@
             "kaffeerahm pulver",
             "milchpulver",
             "kondensmilch gezuckert"
+          ]
+        },
+        {
+          "id": "milchdrink",
+          "name": "Milchdrinks und Shakes",
+          "keywords": [
+            "milkshake",
+            "erdbeermilch",
+            "vanillemilch",
+            "shake"
+          ]
+        },
+        {
+          "id": "trinkmahlzeit",
+          "name": "Trinkmahlzeiten",
+          "keywords": [
+            "yfood",
+            "mahlzeitenersatz"
           ]
         }
       ]
@@ -1551,10 +1605,26 @@
         },
         {
           "id": "glace-torte",
-          "name": "Glacetorten",
+          "name": "Glacetorten und Desserts",
           "keywords": [
             "vacherin glacé",
             "glacetorte"
+          ]
+        },
+        {
+          "id": "glace-sandwich",
+          "name": "Glacesandwiches",
+          "keywords": [
+            "ice sandwich",
+            "sandwich glace"
+          ]
+        },
+        {
+          "id": "mochi",
+          "name": "Mochi",
+          "keywords": [
+            "mochis",
+            "mochi ice cream"
           ]
         }
       ]

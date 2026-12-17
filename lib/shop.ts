@@ -71,9 +71,9 @@ export function ranking(items: ShopItem[]) {
   const isWild = (i: ShopItem) => i.fishType === "wild";
   const wild = open.filter(isWild).sort((a, b) => (b.fairFish?.score ?? 0) - (a.fairFish?.score ?? 0));
   const unrated = open.filter((i) => !isWild(i));
-  // Best choice: everything tied with the first entry of the main list (max. 3); never an estimate
+  // Best choice: everything tied with the first entry of the main list; never an estimate
   const main = sts.length ? sts : ali;
-  const best = main.filter((i) => sortKey(i) === sortKey(main[0])).slice(0, 3);
+  const best = main.filter((i) => sortKey(i) === sortKey(main[0]));
   return { ranked, sts, ali, estimated, wild, unrated, main, best, rest: main.slice(best.length) };
 }
 

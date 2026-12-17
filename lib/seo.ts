@@ -68,7 +68,7 @@ export function rankingDescription(storeName: string, name: string, items: ShopI
   if (!best.length && estimated) return `${head}: ${n}, Tierwohl geschätzt nach den Regeln des Herstellungslandes, weil die Herkunft nicht angegeben ist.`;
   if (!best.length) return `${head}: ${n} erfasst, für keines gibt es eine Tierwohl-Bewertung der Labels.`;
   const grade = best[0].grade ? ` (${best[0].kind === "floor" ? "mindestens " : ""}${GRADE_NAMES[best[0].grade]})` : "";
-  return `${head}: ${n} nach Tierwohl sortiert. Beste Wahl: ${best.map((i) => i.label).join(", ")}${grade}. Jede Bewertung mit Quelle.`;
+  return `${head}: ${n} nach Tierwohl sortiert. Beste Wahl: ${best.slice(0, 3).map((i) => i.label).join(", ")}${best.length > 3 ? ` und ${best.length - 3} weitere` : ""}${grade}. Jede Bewertung mit Quelle.`;
 }
 
 /** The rating sources used by some items, for citation in structured data. */

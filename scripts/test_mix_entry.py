@@ -106,6 +106,10 @@ class MixEntry(unittest.TestCase):
         goat = C._mix_entry(line("Chèvre", ("Ziegenmilch", "milk", "andere Milch", "Frankreich"), made="Frankreich"), "cheese")
         self.assertEqual(goat["ratingKind"], "none")
 
+    def test_label_without_a_row_for_the_animal_is_a_minimum_the_build_can_look_up(self):
+        e = C._mix_entry(line("Naturafarm Cervelas", ("Schweinefleisch", "pork", "Naturafarm", "Schweiz"), ("Rindfleisch", "beef", "Naturafarm", "Schweiz")), "charcuterie")
+        self.assertEqual((e["ratingKind"], e["kompassLabel"], e["derivedFrom"]["category"]), ("floor", "CH-Gesetzgebung", "beef"))
+
     def test_gelatine_is_not_called_meat(self):
         e = C._mix_entry(line("Goldbären", ("Schweinegelatine", "pork", "unbekannt", "nicht angegeben")), "sweets")
         self.assertIn("Herkunft nicht angegeben für: Gelatine vom Schwein.", e["noteDe"])
@@ -147,6 +151,7 @@ class MixEntry(unittest.TestCase):
         r = line("Citterio Prosciutto di Parma", ("Schweinefleisch", "pork", "EU ohne Label", "Italien (g.U.)"))
         e = C._mix_entry({**r, "seal": seal}, "charcuterie")
         self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"]), ("floor", "EU Gesetzgebung"))
+        self.assertEqual(e["kompassLabel"], "EU Gesetzgebung")  # the build looks a minimum up by this field
         self.assertIn("Siegel Citterio Animal Welfare", e["noteDe"])
         self.assertIn("https://example.org/seal", e["evidence"])
         # origin not stated: still an estimate, but the seal is named

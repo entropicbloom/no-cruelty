@@ -617,6 +617,8 @@ def _mix_entry(r, category):
             e["ratingKind"] = "floor"
         e["noteDe"] = f"{r['seal']['text']} {e['noteDe']}"
         e["evidence"] = [*e["evidence"], r["seal"]["url"]]
+    if e["ratingKind"] == "floor" and e.get("derivedFrom"):  # the build looks a minimum up by this field
+        e["kompassLabel"] = e["derivedFrom"]["label"]
     name = r["brandLabel"].split(" (")[0]
     ex = ", ".join(x.split(" (")[0] for x in (r.get("examples") or [])[:3])
     e["_label"] = [name, ex or None]
