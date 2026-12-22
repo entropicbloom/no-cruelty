@@ -23,7 +23,7 @@ try {
   const rows = {};
   for (const t of truth) {
     if (!read[t.n] || (half && Number(t.n) % 2 !== Number(half))) continue;
-    const r = findProducts(index, others, read[t.n]);
+    const r = findProducts(index, others, { ...read[t.n], inShop: process.env.SHOP ? t.shop : undefined });
     const key = `${t.src} ${t.shop}${t.ids.length ? "" : " (ohne Eintrag)"}`;
     const c = (rows[key] ??= { n: 0, first: 0, shown: 0, sameRating: 0, wrong: 0, other: 0, none: 0 });
     c.n++;

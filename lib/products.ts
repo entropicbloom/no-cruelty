@@ -23,7 +23,8 @@ export interface ScanProduct {
 /** What was read on the pack. */
 export interface PackText {
   barcode?: string | null;
-  shop?: string | null;
+  /** as the pack shows it */ shop?: string | null;
+  /** as the visitor chose it */ inShop?: StoreId | null;
   brand?: string | null;
   name?: string | null;
   nameDe?: string | null;
@@ -72,16 +73,99 @@ export function byBarcode(index: ScanProduct[], code: string): ScanProduct[] {
   return [];
 }
 
-/** Spellings and languages that mean the same on Swiss packs. */
-const SAME: Record<string, string> = {
-  jogurt: "joghurt", yogurt: "joghurt", yoghurt: "joghurt", yogourt: "joghurt", jog: "joghurt",
-  huhn: "poulet", hahnchen: "poulet", huhnchen: "poulet", chicken: "poulet", pollo: "poulet",
-  pute: "truten", puten: "truten", truthahn: "truten", dinde: "truten",
-  biologisch: "bio", organic: "bio", biologique: "bio", biologico: "bio",
-  naturel: "nature", natur: "nature", glace: "glace", eis: "glace",
-  ei: "eier", eiern: "eier", lait: "milch", latte: "latte", fromage: "kase", formaggio: "kase",
-  laktosefrei: "laktosefrei", lactosefree: "laktosefrei", geschn: "geschnitten", tranchen: "geschnitten",
-};
+/** Spellings and languages that mean the same on Swiss packs: German word first, then what stands for it. */
+const SAME: Record<string, string> = Object.fromEntries(
+  `joghurt jogurt yogurt yoghurt yogourt yaourt jog jogurts
+poulet poule huhn hahnchen huhnchen chicken pollo hahn
+truten pute puten truthahn dinde tacchino turkey
+rind boeuf manzo beef bovino
+kalb veau vitello veal
+schwein schweins porc maiale pork suino
+lamm agneau agnello lamb
+lachs saumon salmone salmon
+thon tonno thunfisch tuna
+crevetten crevettes gamberetti shrimps shrimp garnelen gamberi
+forelle truite trota trout
+tintenfisch poulpe octopus oktopus calamares calmar
+fisch poisson pesce fish
+eier ei eiern oeuf oeufs uova uovo eggs egg
+milch lait milk
+rahm creme crema cream sahne panna
+butter beurre burro
+kase fromage fromages formaggio cheese
+reibkase rape grattugiato
+schinken jambon prosciutto ham
+speck lard bacon lardons pancetta
+wurst saucisse saucisses salsiccia sausage wurstchen
+bratwurst rostbratwurst
+hackfleisch hachee hachis macinata gehacktes hache
+schnitzel escalope escalopes scaloppine
+brust poitrine petto breast
+paniert panee pane panees impanata breaded
+schokolade chocolat cioccolato chocolate choco schoko schoggi chocolats
+erdbeer fraise fraises fragola strawberry erdbeere erdbeeren
+himbeer framboise framboises lampone raspberry himbeere himbeeren
+heidelbeer myrtille myrtilles mirtillo blueberry heidelbeere heidelbeeren blaubeere
+kirsche cerise cerises ciliegia cherry kirschen
+aprikose abricot abricots albicocca apricot aprikosen
+pfirsich peche pesca peach
+apfel pomme mela apple
+zitrone citron limone lemon
+kokos coco cocco coconut kokosnuss
+haselnuss noisette noisettes nocciola hazelnut haselnusse nocciole
+mandel amande amandes mandorla almond mandeln
+vanille vaniglia vanilla
+caramel karamell caramello
+kaffee cafe caffe coffee
+honig miel miele honey
+bio biologisch biologique biologico organic
+laktosefrei lactosefree lactose
+nature naturel natur naturale
+glace eis gelato
+suppe soupe zuppa soup veloute potage
+salat salade insalata salad
+nudeln nouilles noodles noodle
+teigwaren pates
+kartoffel pomme-de-terre patate potato kartoffeln
+gemuse legume legumes verdura vegetable
+krauter herbes erbe herbs
+knoblauch ail aglio garlic
+geschnitten geschn tranchen tranches scheiben fette sliced
+gerauchert fume affumicato smoked fumee
+frisch frais fraiche fresco
+halbfett demi
+mager maigre magro
+gebraten roti arrosto
+milchreis riz-au-lait
+quark sere
+brot pain pane bread
+fleischballchen boulettes meatballs polpette hackballchen
+mandarine clementine
+orange arancia
+feige figue figues fig feigen
+birne poire pera pear birnen
+nuss noix noci nuts nusse
+pistazie pistache pistacchio pistazien
+mokka mocha moka mocca
+reis riz riso rice
+scharf piquant piccante spicy hot
+pfeffer poivre pepe pepper
+senf moutarde senape mustard
+tomate tomates pomodoro tomaten tomato
+spinat epinards spinaci
+pilz champignons funghi mushroom pilze champignon
+kuchen gateau torta cake
+guetzli biscuits biscuit biscotti kekse guezli cookies
+fruchte fruits frutta fruit fruit
+waldbeer waldbeeren
+schweizer suisse svizzero swiss schweiz svizzera
+drink boisson bevanda getrank
+weiss blanc bianco white weisse
+dunkel noir noire fondente dark nero
+wild gibier selvaggina`
+    .split("\n")
+    .flatMap((l) => l.split(" ").slice(1).filter((w) => !w.includes("-")).map((w) => [w, l.split(" ")[0]])),
+);
 const STOP = new Set("und mit aus der die das den im in vom von zum zur fur ohne et de la le du les au aux avec con di e il del della the of with ca g kg ml l cl x stuck portionen ab".split(" "));
 /** Lines and marks that make another product: a pack without them is not that product, and the other way round. */
 const MARKS = new Set(["bio", "demeter", "knospe", "naturaplan", "naturafarm", "kagfreiland", "vegan", "protein"]);
@@ -102,11 +186,13 @@ interface Variant {
 interface Prepared {
   variants: Variant[];
   idf: Map<string, number>;
+  /** word -> shops with an article that carries it */
+  shops: Map<string, Set<StoreId>>;
 }
+/** Weights, tuned on photos and barcode names (scripts/scan_eval.mjs) */
+const T = { nameDe: 0.7, words: 0.4, label: 0.2, foreign: 0.3, pack: 0.55, own: 0.94, brand: 0.7, shop: 0.8, chosen: 0.7, full: 11, unknown: 4, bio: 0.8, mark: 0.9, vegan: 0.6, min: 0.42, other: 1.04 };
 const cache = new WeakMap<ScanProduct[], Prepared>();
 const SHOPS = new Set(["migros", "coop", "aldi", "lidl", "denner"]);
-/** An article name of one common word («Poulet») tells little even if the pack shows it: it counts as if it had this much more to say. */
-const FULL_NAME = 11;
 
 function prepare(index: ScanProduct[], others: OtherArticles): Prepared {
   let p = cache.get(index);
@@ -126,13 +212,18 @@ function prepare(index: ScanProduct[], others: OtherArticles): Prepared {
       own.forEach((t) => count.set(t, (count.get(t) ?? 0) + 1));
       variants.push({ product: null, store, article, label: [], own });
     }
-  p = { variants, idf: new Map([...count].map(([t, n]) => [t, SHOPS.has(t) ? 1.5 : Math.log(1 + variants.length / n)])) };
+  const shops = new Map<string, Set<StoreId>>();
+  for (const v of variants) for (const t of [...v.label, ...v.own]) (shops.get(t) ?? shops.set(t, new Set()).get(t)!).add(v.store);
+  p = { variants, shops, idf: new Map([...count].map(([t, n]) => [t, SHOPS.has(t) ? 1.5 : Math.log(1 + variants.length / n)])) };
   cache.set(index, p);
   return p;
 }
 
 /** Among equals: what the shop still lists, then the worse rating. */
 const byRating = (a: ScanProduct, b: ScanProduct) => Number(!!a.gone) - Number(!!b.gone) || (b.p ?? 0) - (a.p ?? 0);
+
+/** Not for eating, or not by people: «Shampoo Milk & Honey», «Katzenfutter mit Rind». */
+const NOT_FOOD = /shampoo|duschgel|douchegel|gel douche|seife\b|savon|sapone|waschmittel|lessive|detersivo|spülmittel|weichspüler|bodylotion|handcreme|körpermilch|zahnpasta|dentifrice|deodorant|(hunde|katzen|tier|vogel)(futter|snack|nahrung)|(cat|dog|pet) food|pour (chat|chien)s?\b|per (gatti|cani)\b|kerze\b/i;
 
 /** How well a word on the pack fits a word of an article: the same, or one inside the other («erdbeer» in «erdbeerjoghurt»). */
 function fit(q: string, t: string): number {
@@ -154,8 +245,18 @@ function fit(q: string, t: string): number {
   return 0;
 }
 
-export function byName(index: ScanProduct[], others: OtherArticles, pack: PackText, max = 6): { hits: ProductHit[]; other?: ProductResult["other"] } {
-  const { variants, idf } = prepare(index, others);
+/** The shop: where the visitor says to be, else a brand only one shop carries (Maestade: Lidl), else what the model saw. */
+function shopOf(pack: PackText, shops: Map<string, Set<StoreId>>): string | null {
+  if (pack.inShop) return pack.inShop;
+  const own = tokens(pack.brand ?? "").filter((t) => t.length > 3 && shops.get(t)?.size === 1);
+  const found = new Set(own.map((t) => [...shops.get(t)!][0]));
+  return found.size === 1 ? [...found][0] : pack.shop ?? null;
+}
+
+export function byName(index: ScanProduct[], others: OtherArticles, pack: PackText, max = 6): { hits: ProductHit[]; others: NonNullable<ProductResult["other"]>[] } {
+  if (NOT_FOOD.test(`${pack.name ?? ""} ${pack.nameDe ?? ""}`)) return { hits: [], others: [] };
+  const { variants, idf, shops } = prepare(index, others);
+  const shop = shopOf(pack, shops);
   // words of the pack with their weight: the brand and the name say most
   const weight = new Map<string, number>();
   const add = (s: string | null | undefined, w: number) => {
@@ -166,29 +267,34 @@ export function byName(index: ScanProduct[], others: OtherArticles, pack: PackTe
   };
   add(pack.brand, 1);
   add(pack.name, 1);
-  add(pack.nameDe, 0.7);
-  for (const w of pack.words ?? []) add(w, 0.4);
-  if (!tokens(`${pack.brand ?? ""} ${pack.name ?? ""} ${pack.nameDe ?? ""}`).length) return { hits: [] };
-  for (const w of pack.labels ?? []) add(w, 0.2);
+  add(pack.nameDe, T.nameDe);
+  for (const w of pack.words ?? []) add(w, T.words);
+  if (!tokens(`${pack.brand ?? ""} ${pack.name ?? ""} ${pack.nameDe ?? ""}`).length) return { hits: [], others: [] };
+  for (const w of pack.labels ?? []) add(w, T.label);
 
   // per word of the pack: the words of the catalog it fits
   const fits = new Map<string, [string, number][]>(); // catalog word -> [pack word, fit]
   const german = new Set([...tokens(pack.nameDe ?? ""), ...tokens(pack.brand ?? "")]);
   const hasGerman = tokens(pack.nameDe ?? "").length > 0;
   const isGerman = (q: string) => [...german].some((g) => fit(q, g));
+  const nameWords = new Set(tokens(pack.nameDe ?? "")), inName = new Set(tokens(pack.name ?? ""));
   let total = 0;
   for (const [q, w] of weight) {
     let rarest = 0;
     for (const [t, n] of idf) {
-      const f = fit(q, t);
+      let f = fit(q, t);
       if (!f) continue;
+      // «Mozzarella» inside the rarer «Büffelmozzarella» says no more than «Mozzarella» itself
+      if (f < 1 && idf.has(q)) f *= Math.min(1, idf.get(q)! / n);
       rarest = Math.max(rarest, f * n);
       (fits.get(t) ?? fits.set(t, []).get(t)!).push([q, f]);
     }
-    // a word no article has says nothing; one that is not in the German name may be its translation and counts half
-    total += (hasGerman && !isGerman(q) ? 0.5 : 1) * w * rarest;
+    // a word of the product name no article has («Shampoo») speaks against all of them; elsewhere it says nothing
+    if (!rarest && (hasGerman ? nameWords.has(q) : inName.has(q))) rarest = T.unknown;
+    // one that is not in the German name may be its translation and counts less
+    total += (hasGerman && !isGerman(q) ? T.foreign : 1) * w * rarest;
   }
-  if (!total) return { hits: [] };
+  if (!total) return { hits: [], others: [] };
   const brand = tokens(pack.brand ?? "").filter((t) => fits.has(t));
   const covered = (toks: string[]) => {
     let all = 0, hit = 0;
@@ -197,10 +303,10 @@ export function byName(index: ScanProduct[], others: OtherArticles, pack: PackTe
       all += n;
       hit += n * Math.max(0, ...(fits.get(t) ?? []).map(([, f]) => f));
     }
-    return hit / Math.max(all, FULL_NAME);
+    return hit / Math.max(all, T.full);
   };
   const byProduct = new Map<string, ProductHit>();
-  let other: ProductResult["other"];
+  const plain: NonNullable<ProductResult["other"]>[] = [];
   const packWords = new Set(weight.keys());
   for (const v of variants) {
     const toks = [...new Set([...v.label, ...v.own])];
@@ -210,43 +316,45 @@ export function byName(index: ScanProduct[], others: OtherArticles, pack: PackTe
     let sum = 0;
     for (const [q, x] of got) sum += weight.get(q)! * x;
     // how much of the pack the article explains, and how much of the article the pack shows
-    let score = 0.55 * Math.min(1, sum / total) + 0.45 * Math.max(covered(v.own), 0.9 * covered(toks));
+    let score = T.pack * Math.min(1, sum / total) + (1 - T.pack) * Math.max(covered(v.own), 0.9 * covered(toks));
     const hasBrand = brand.some((b) => toks.some((t) => fit(b, t)));
     // shops sell one product under several own brands, and their lists often leave the brand out
-    if (brand.length && !hasBrand) score *= pack.shop === v.store ? 0.88 : 0.7;
-    if (pack.shop && pack.shop !== v.store) score *= 0.8;
-    for (const m of MARKS) if (packWords.has(m) !== toks.includes(m)) score *= m === "bio" ? 0.8 : 0.9;
+    if (brand.length && !hasBrand) score *= shop === v.store ? T.own : T.brand;
+    if (shop && shop !== v.store) score *= pack.inShop ? T.chosen : T.shop;
+    for (const m of MARKS) if (packWords.has(m) !== toks.includes(m)) score *= m === "bio" ? T.bio : m === "vegan" ? T.vegan : T.mark;
     // the pack shows every word of a telling name, brand included: that is enough, whatever else it says
     const sameMarks = [...MARKS].every((m) => packWords.has(m) === toks.includes(m));
-    if (sameMarks && hasBrand && pack.shop === v.store && v.own.length > 1 && v.own.reduce((n, t) => n + idf.get(t)!, 0) >= 7 && v.own.every((t) => fits.get(t)?.some(([, f]) => f >= 0.9)))
+    if (sameMarks && hasBrand && shop === v.store && v.own.length > 1 && v.own.reduce((n, t) => n + idf.get(t)!, 0) >= 7 && v.own.every((t) => fits.get(t)?.some(([, f]) => f >= 0.9)))
       score = Math.max(score, 0.5);
     if (!v.product) {
-      if (!other || score > other.score) other = { store: v.store, article: v.article, score };
+      if (score > 0.25) plain.push({ store: v.store, article: v.article, score });
       continue;
     }
     const old = byProduct.get(v.product.id);
     if (!old || score > old.score) byProduct.set(v.product.id, { product: v.product, article: v.article, score, brand: hasBrand });
   }
-  return { hits: [...byProduct.values()].sort((a, b) => Math.round(50 * (b.score - a.score)) || byRating(a.product, b.product)).slice(0, max), other };
+  return { hits: [...byProduct.values()].sort((a, b) => Math.round(50 * (b.score - a.score)) || byRating(a.product, b.product)).slice(0, max), others: plain.sort((a, b) => b.score - a.score) };
 }
 
-/** Below this the pack text fits no known article well enough. */
-const MIN_SCORE = 0.45;
+/** From this score on, and with the brand of the pack, a hit counts as sure. */
+export const SURE = 0.6;
 
 /** The product on the pack: by its barcode if that is known, else by what the pack says. */
 export function findProducts(index: ScanProduct[], others: OtherArticles, pack: PackText): ProductResult {
   const code = pack.barcode ? byBarcode(index, pack.barcode) : [];
   if (code.length) {
     // the same barcode in several shops: the one the pack names first
+    const shop = pack.inShop ?? pack.shop;
     const hits = code.map((product) => ({ product, article: product.l, score: 1, brand: true }));
-    hits.sort((a, b) => Number(b.product.s === pack.shop) - Number(a.product.s === pack.shop) || byRating(a.product, b.product));
+    hits.sort((a, b) => Number(b.product.s === shop) - Number(a.product.s === shop) || byRating(a.product, b.product));
     return { by: "barcode", hits };
   }
-  const { hits, other } = byName(index, others, pack);
+  const { hits, others: plain } = byName(index, others, pack);
+  const other: ProductResult["other"] = plain[0];
   const best = hits[0]?.score ?? 0;
   // an unrated article fits clearly better: name that one, and rated ones only if they come close
-  const unrated = other && other.score >= MIN_SCORE && other.score > best * 1.04 ? other : undefined;
-  if (best < MIN_SCORE && !unrated) return { by: null, hits: [] };
-  const min = Math.max(MIN_SCORE, unrated ? unrated.score * 0.85 : best * 0.8);
+  const unrated = other && other.score >= T.min && other.score > best * T.other ? other : undefined;
+  if (best < T.min && !unrated) return { by: null, hits: [] };
+  const min = Math.max(T.min, unrated ? unrated.score * 0.85 : best * 0.8);
   return { by: "name", hits: hits.filter((h) => h.score >= min), other: unrated };
 }

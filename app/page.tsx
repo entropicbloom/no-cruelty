@@ -3,19 +3,12 @@ import { AnimalGlyph, BookIcon, CameraIcon } from "../components/Animals";
 import { JsonLd } from "../components/JsonLd";
 import { STORES } from "../lib/shop";
 import { SITE, SITE_NAME, pageMetadata } from "../lib/seo";
+import { STORE_LOGO } from "../components/StoreLogos";
 
 const DESCRIPTION =
   "Welches Label im Regal ist für die Tiere am besten? Labels und Marken bei Migros, Coop, Aldi, Lidl und Denner nach Tierwohl sortiert, mit Bewertungen des Schweizer Tierschutz STS.";
 
 export const metadata = pageMetadata({ title: SITE_NAME, description: DESCRIPTION, path: "/", markdown: "/llms.txt" });
-
-const LOGO: Record<string, string> = {
-  migros: "/stores/migros.svg",
-  coop: "/stores/coop.svg",
-  aldi: "/stores/aldi.png",
-  lidl: "/stores/lidl.svg",
-  denner: "/stores/denner.svg",
-};
 
 export default function Start() {
   return (
@@ -39,7 +32,7 @@ export default function Start() {
                 className="flex h-[88px] items-center justify-center rounded-2xl border border-line bg-white px-4 shadow-[0_1px_0_#cdd4c6] active:translate-y-px active:shadow-none"
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={LOGO[s.id]} alt={s.name} className="max-h-[52px] max-w-[75%] object-contain" />
+                <img src={STORE_LOGO[s.id]} alt={s.name} className="max-h-[52px] max-w-[75%] object-contain" />
               </Link>
             </li>
           ))}

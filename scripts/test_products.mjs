@@ -58,10 +58,31 @@ try {
   // a name read in three languages
   assert.equal(find({ shop: "denner", brand: "Denner", name: "Landjäger Gendarmes Gendarmini", nameDe: "Landjäger (geräucherte Rohwurst)", words: ["geräuchert", "Schwein", "Rind"] }).hits[0]?.product.l, "Denner Landjäger");
   // no German name read: the other words still count in full; a vegan one is not the meat
-  for (const pack of [{ name: "Shampoo Milk & Honey" }, { name: "Waschmittel Color" }])
+  for (const pack of [{ name: "Shampoo Milk & Honey" }, { name: "Waschmittel Color" }, { name: "Katzenfutter Rind", nameDe: "Katzenfutter Rind" }])
     assert.deepEqual(find({ shop: "coop", brand: "Coop", nameDe: null, words: [], ...pack }), { by: null, hits: [] }, pack.name);
   assert(!find({ shop: "denner", brand: "Denner", name: "Vegane Landjäger", nameDe: "Vegane Landjäger", words: ["vegan"] }).hits.length, "vegan Landjäger");
   assert(find({ shop: null, brand: "Hellmann's", name: "Real", nameDe: "Mayonnaise", words: ["Real"] }).hits.every((h) => h.score <= 1));
+  // the shop the visitor chose counts more than the one the model saw
+  for (const inShop of ["coop", "migros", "denner"])
+    assert.equal(find({ shop: "aldi", inShop, brand: null, name: "Mozzarella", nameDe: "Mozzarella" }).hits[0]?.product.s, inShop);
+  // a plain name is not the special one that contains it
+  assert.doesNotMatch(find({ inShop: "coop", brand: null, name: "Mozzarella", nameDe: "Mozzarella" }).hits[0].product.l, /büffel/i);
+  // a brand only one shop carries tells the shop, whatever the model guessed
+  assert.equal(find({ shop: "migros", brand: "Milbona", name: "Mozzarella", nameDe: "Mozzarella" }).hits[0]?.product.s, "lidl");
+  // names in French, Italian and English, as they stand in Open Food Facts
+  for (const [name, word] of [["Beurre", /butter/i], ["Yogourt aux fraises", /erdbeer|joghurt/i], ["Prosciutto cotto", /schinken|prosciutto cotto/i], ["Crème entière", /rahm/i], ["Chicken nuggets", /nugget/i]])
+    assert.match(JSON.stringify(find({ inShop: "coop", brand: null, name }).hits.slice(0, 1).map((h) => [h.product.l, h.article])), word, name);
+  // names for barcodes without an entry: split by the last two digits, none of them known to the index
+  const known = new Set(index.flatMap((p) => p.e ?? []).map((e) => e.replace(/^0+/, "")));
+  let codes = 0;
+  for (let i = 0; i < 100; i++) {
+    const key = String(i).padStart(2, "0"), part = JSON.parse(readFileSync(`public/strichcodes/${key}.json`));
+    for (const [code, [name, brand]] of Object.entries(part)) {
+      codes++;
+      if (!code.endsWith(key) || !/^[1-9]\d+$/.test(code) || !name || typeof brand !== "string" || known.has(code)) assert.fail(`${key}.json: ${code} ${name}`);
+    }
+  }
+  assert(codes > 50000, `${codes} names`);
   // without a brand that fits, a hit is marked as approximate
   assert(find({ name: "Meersalz" }).hits.every((h) => !h.brand));
   assert(find(cases[1][0]).hits[0].brand);

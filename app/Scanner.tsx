@@ -1,15 +1,16 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
-import { byBarcode, findProducts, type OtherArticles, type ProductHit, type ProductResult, type ScanProduct } from "@/lib/products";
+import { byBarcode, findProducts, SURE, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct } from "@/lib/products";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { CameraIcon } from "../components/Animals";
 import { LabelLogo } from "../components/LabelLogo";
 import { Rail } from "../components/Rail";
+import { STORE_LOGO } from "../components/StoreLogos";
 import { ScoreBox } from "../components/ScoreBox";
-import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, getCategory, getStore, welfareScore, type Grade } from "../lib/base";
+import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, STORES, getCategory, getStore, welfareScore, type Grade, type StoreId } from "../lib/base";
 
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
 const asGrade = (tier: string): Grade | null => (tier in GRADE_NAMES ? (tier as Grade) : null);
@@ -18,10 +19,28 @@ const loadIndex = async () => {
   const [products, others] = await Promise.all([import("@/data/scan-products.json"), import("@/data/scan-others.json")]);
   return { products: products.default as unknown as ScanProduct[], others: others.default as OtherArticles };
 };
+/** What is known about the photo; the search runs over it again when the visitor names the shop. */
 interface Found {
-  products: ProductResult;
+  index: Awaited<ReturnType<typeof loadIndex>>;
+  pack: PackText;
   /** null when the barcode was enough and no photo was sent */
   photo: IdentifyResult | null;
+  /** the name stands for the barcode in Open Food Facts */
+  openFood?: boolean;
+  /** a barcode nobody knows, and nothing else to read */
+  unknownCode?: boolean;
+}
+const EMPTY = { products: [] as ScanProduct[], others: {} as OtherArticles };
+/** Name and brand of a barcode we have no entry for (public/strichcodes, from Open Food Facts). */
+async function nameOf(barcode: string): Promise<PackText | null> {
+  const key = barcode.replace(/^0+/, "");
+  try {
+    const res = await fetch(`/strichcodes/${key.slice(-2)}.json`);
+    const hit = res.ok ? ((await res.json()) as Record<string, [string, string]>)[key] : null;
+    return hit ? { name: hit[0], brand: hit[1] || null } : null;
+  } catch {
+    return null;
+  }
 }
 const categoryOf = (productType: string) => CATEGORIES.find((c) => c.id === productType);
 
@@ -30,6 +49,7 @@ export default function Scanner() {
   const [result, setResult] = useState<Found | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [preview, setPreview] = useState<string | null>(null);
+  const [shop, setShop] = useState<StoreId | null>(null);
   const fileRef = useRef<HTMLInputElement | null>(null);
   const resultRef = useRef<HTMLDivElement | null>(null);
 
@@ -37,6 +57,29 @@ export default function Scanner() {
   useEffect(() => {
     if (result) resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [result]);
+
+  // the shop stays chosen for the next pack
+  useEffect(() => {
+    try {
+      setShop((getStore(localStorage.getItem("laden") ?? "")?.id as StoreId) ?? null);
+    } catch {
+      // storage switched off
+    }
+  }, []);
+  function choose(id: StoreId) {
+    const next = id === shop ? null : id;
+    setShop(next);
+    try {
+      if (next) localStorage.setItem("laden", next);
+      else localStorage.removeItem("laden");
+    } catch {
+      // storage switched off
+    }
+  }
+  const products = useMemo(
+    () => result && findProducts(result.index.products, result.index.others, { ...result.pack, inShop: shop }),
+    [result, shop],
+  );
 
   async function handleFile(file: File) {
     setBusy(true);
@@ -47,12 +90,20 @@ export default function Scanner() {
       const { url: resized } = await resizeImage(dataUrl, 1280);
       setPreview(resized);
       // without the index (bad connection) the labels on the pack still give a rating
-      const { products, others } = await loadIndex().catch(() => ({ products: [], others: {} }));
+      const index = await loadIndex().catch(() => EMPTY);
       // a barcode we know settles it on the phone, the photo is not sent anywhere
-      const barcode = products.length > 0 && (await readBarcode((await resizeImage(dataUrl, 2000)).pixels));
-      if (barcode && byBarcode(products, barcode).length) {
-        setResult({ products: findProducts(products, others, { barcode }), photo: null });
+      const barcode = index.products.length > 0 ? await readBarcode((await resizeImage(dataUrl, 2000)).pixels) : null;
+      if (barcode && byBarcode(index.products, barcode).length) {
+        setResult({ index, pack: { barcode }, photo: null });
         return;
+      }
+      const named = barcode ? await nameOf(barcode) : null;
+      if (named) {
+        const { hits, other } = findProducts(index.products, index.others, { ...named, inShop: shop });
+        if (other || (hits[0]?.brand && hits[0].score >= SURE)) {
+          setResult({ index, pack: named, photo: null, openFood: true });
+          return;
+        }
       }
       const res = await fetch("/api/identify", {
         method: "POST",
@@ -62,7 +113,8 @@ export default function Scanner() {
       const json = await res.json().catch(() => ({}));
       if (!res.ok || !json.pack) throw new Error(json.error ?? "Das Foto konnte nicht ausgewertet werden.");
       const photo = json as IdentifyResult;
-      setResult({ products: findProducts(products, others, photo.pack), photo });
+      const legible = !!(photo.pack.name || photo.pack.nameDe);
+      setResult({ index, pack: legible || !named ? photo.pack : named, photo, openFood: !legible && !!named, unknownCode: !!barcode && !legible && !named });
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
     } finally {
@@ -72,6 +124,7 @@ export default function Scanner() {
 
   return (
     <div className="flex flex-col gap-5">
+      <ShopPicker shop={shop} onPick={choose} />
       <CameraPanel busy={busy} preview={preview} onPick={() => fileRef.current?.click()} />
 
       <input
@@ -89,11 +142,33 @@ export default function Scanner() {
 
       {busy && <Notice>Foto wird ausgewertet …</Notice>}
       {error && <Notice error>{error}</Notice>}
-      {result && (
+      {result && products && (
         <div ref={resultRef} className="scroll-mt-4">
-          <FoundPanel found={result} />
+          <FoundPanel products={products} found={result} />
         </div>
       )}
+    </div>
+  );
+}
+
+function ShopPicker({ shop, onPick }: { shop: StoreId | null; onPick: (id: StoreId) => void }) {
+  return (
+    <div role="group" aria-label="Laden wählen" className="flex flex-col gap-2">
+      <p className="text-[14px] font-medium">Wo bist du?</p>
+      <div className="grid grid-cols-5 gap-2">
+        {STORES.map((s) => (
+          <button
+            key={s.id}
+            type="button"
+            aria-pressed={shop === s.id}
+            onClick={() => onPick(s.id)}
+            className={`flex h-12 items-center justify-center rounded-xl border-2 bg-white px-1.5 ${shop === s.id ? "border-ink" : `border-line ${shop ? "opacity-50" : ""}`}`}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={STORE_LOGO[s.id]} alt={s.name} className="max-h-[26px] max-w-full object-contain" />
+          </button>
+        ))}
+      </div>
     </div>
   );
 }
@@ -147,9 +222,18 @@ function Notice({ children, error }: { children: React.ReactNode; error?: boolea
   );
 }
 
-function FoundPanel({ found: { products, photo } }: { found: Found }) {
+function FoundPanel({ products, found: { photo, openFood, unknownCode } }: { products: ProductResult; found: Found }) {
   const { hits, other, by } = products;
-  if (!hits.length && !other) return photo && <ResultPanel result={photo} />;
+  if (!hits.length && !other) {
+    if (unknownCode)
+      return (
+        <div className="flex flex-col gap-2 rounded-2xl border border-line bg-white p-4">
+          <h2 className="text-[17px] font-medium">Strichcode noch nicht erfasst</h2>
+          <p className="text-[14px] leading-snug text-muted">Fotografiere die Vorderseite der Packung, dann sucht die App nach Marke und Name.</p>
+        </div>
+      );
+    return photo && <ResultPanel result={photo} />;
+  }
   const [first, ...rest] = other ? [null, ...hits] : hits;
   return (
     <div className="flex flex-col gap-3">
@@ -160,6 +244,15 @@ function FoundPanel({ found: { products, photo } }: { found: Found }) {
           <h2 className="text-[17px] font-medium leading-snug">{other!.article}</h2>
           <p className="text-[14px] text-muted">{getStore(other!.store)?.name}, keine Bewertung erfasst</p>
         </div>
+      )}
+      {openFood && (
+        <p className="px-1 text-[12px] leading-snug text-muted">
+          Name zum Strichcode aus{" "}
+          <a href="https://ch.openfoodfacts.org/" target="_blank" rel="noreferrer" className={A}>
+            Open Food Facts
+          </a>
+          , danach gesucht. Sicherer ist ein Foto der Vorderseite.
+        </p>
       )}
       {rest.length > 0 && (
         <>
@@ -203,7 +296,7 @@ function ProductCard({ hit, big, sure }: { hit: ProductHit; big?: boolean; sure?
             <Rail animal={cat.animal} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />
           </span>
         )}
-        {big && !sure && (hit.score < 0.6 || !hit.brand) && <span className="mt-1 block text-[13px] text-muted">Ungefährer Treffer. Bitte mit der Packung vergleichen.</span>}
+        {big && !sure && (hit.score < SURE || !hit.brand) && <span className="mt-1 block text-[13px] text-muted">Ungefährer Treffer. Bitte mit der Packung vergleichen.</span>}
         <span className="mt-1 block text-[13px] text-muted">
           {p.gone ? (
             <>

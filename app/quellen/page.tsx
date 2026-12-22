@@ -195,15 +195,19 @@ export default function Quellen() {
       <section className="mt-9 space-y-3">
         <h2 className="text-[20px] font-semibold tracking-[-0.01em]">Fotos</h2>
         <p>
-          Die Packungsfotos stammen von{" "}
+          Die Packungsfotos und die Namen zu Strichcodes, die nicht in den Ranglisten vorkommen, stammen von{" "}
           <a className={A} href="https://ch.openfoodfacts.org/" target="_blank" rel="noreferrer">
             Open Food Facts
           </a>
-          , einer offenen Datenbank, und stehen unter der Lizenz{" "}
+          , einer offenen Datenbank. Die Daten stehen unter der{" "}
+          <a className={A} href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noreferrer">
+            Open Database License
+          </a>
+          , die Fotos unter der Lizenz{" "}
           <a className={A} href="https://creativecommons.org/licenses/by-sa/3.0/deed.de" target="_blank" rel="noreferrer">
             CC BY-SA 3.0
           </a>
-          . Wir haben sie verkleinert und wo nötig gedreht, die kleinen Fassungen stehen unter derselben Lizenz. Bei jedem
+          . Wir haben die Fotos verkleinert und wo nötig gedreht, die kleinen Fassungen stehen unter derselben Lizenz. Bei jedem
           Foto ist das Produkt verlinkt. Es zeigt ein Beispiel aus dem Eintrag, die Packung kann inzwischen anders aussehen.
         </p>
       </section>
