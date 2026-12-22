@@ -39027,7 +39027,8 @@
    }
   ],
   "confidence": "high",
-  "note": "Zutatenliste bei Coop: «Joghurt (Schweizer Vollmilch, Joghurtkulturen, Milchprotein)». Herkunft des Milchproteins und der Magermilch im Getränkepulver nicht angegeben."
+  "note": "Zutatenliste bei Coop: «Joghurt (Schweizer Vollmilch, Joghurtkulturen, Milchprotein)». Herkunft des Milchproteins und der Magermilch im Getränkepulver nicht angegeben.",
+  "caveat": "Herkunft des Milchproteins nicht angegeben."
  },
  {
   "store": "coop",

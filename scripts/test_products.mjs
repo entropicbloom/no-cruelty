@@ -57,6 +57,11 @@ try {
   assert.equal(find({ shop: "coop", name: "Cipollata", nameDe: "Kalb Cipollata", words: ["Kalb"] }).hits[0].product.s, "coop");
   // a name read in three languages
   assert.equal(find({ shop: "denner", brand: "Denner", name: "Landjäger Gendarmes Gendarmini", nameDe: "Landjäger (geräucherte Rohwurst)", words: ["geräuchert", "Schwein", "Rind"] }).hits[0]?.product.l, "Denner Landjäger");
+  // no German name read: the other words still count in full; a vegan one is not the meat
+  for (const pack of [{ name: "Shampoo Milk & Honey" }, { name: "Waschmittel Color" }])
+    assert.deepEqual(find({ shop: "coop", brand: "Coop", nameDe: null, words: [], ...pack }), { by: null, hits: [] }, pack.name);
+  assert(!find({ shop: "denner", brand: "Denner", name: "Vegane Landjäger", nameDe: "Vegane Landjäger", words: ["vegan"] }).hits.length, "vegan Landjäger");
+  assert(find({ shop: null, brand: "Hellmann's", name: "Real", nameDe: "Mayonnaise", words: ["Real"] }).hits.every((h) => h.score <= 1));
   // without a brand that fits, a hit is marked as approximate
   assert(find({ name: "Meersalz" }).hits.every((h) => !h.brand));
   assert(find(cases[1][0]).hits[0].brand);
