@@ -5089,36 +5089,13 @@
    "sorts": [
     "freilandeier"
    ],
-   "search": null
-  },
-  {
-   "id": "co7d1a0748",
-   "store": "coop",
-   "category": "milk",
-   "fishType": null,
-   "label": "Coop Vollmilch ohne Zusatzlabel",
-   "examples": null,
-   "packName": "Coop Vollmilch ohne Zusatzlabel (Coop Milch-Programm)",
-   "origin": "Schweiz",
-   "kind": "floor",
-   "grade": "UNBEFRIEDIGEND",
-   "points": 39,
-   "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Coop-Milchprogramm ist nicht bewertet. Ob es noch gilt, ist unklar.",
-   "evidence": [
-    "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/pasteurized-whole-milk-35-fat/p/3600851",
-    "https://blick.ch/wirtschaft/es-gibt-fast-70-verschiedene-sorten-und-neue-kommen-dazu-label-wirrwarr-bei-der-milch-id15303180.html"
-   ],
-   "confidence": "low",
-   "sorts": [
-    "vollmilch"
-   ],
-   "search": null
+   "search": null,
+   "links": [
+    {
+     "name": "Freilandeier 53g+ 10 Stück",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/freilandeier-53g-10-stueck/p/7510474"
+    }
+   ]
   },
   {
    "id": "coa911d7f2",
@@ -96422,7 +96399,6 @@
    "note": "Laut Produktangaben: Milchprodukte (Knospe). Übernommen von dieser Zutat.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627535127175",
-    "https://world.openfoodfacts.org/product/7627535128660",
     "https://world.openfoodfacts.org/product/7610807242270",
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-halbrahm-28-milchfett-past/p/3438343",
     "https://www.coop.ch/en/food/dairy-products-eggs/cream/full-fat-cream-half-fat-cream/naturaplan-organic-pasteurized-regional-whole-cream/p/3414568"
@@ -96444,18 +96420,8 @@
     {
      "name": "Naturaplan Bio Vollrahm pasteurisiert",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-vollrahm-pasteurisiert/p/7480234"
-    },
-    {
-     "name": "Naturaplan Bio Vollrahm UHT",
-     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-vollrahm-uht/p/7019709"
     }
-   ],
-   "image": {
-    "ean": "7627535128660",
-    "name": "Bio Vollrahm",
-    "w": 184,
-    "h": 260
-   }
+   ]
   },
   {
    "id": "co22104297",
@@ -151489,6 +151455,47 @@
    ]
   },
   {
+   "id": "co5bb717b5",
+   "store": "coop",
+   "category": "cream_butter",
+   "fishType": null,
+   "label": "Naturaplan Bio Vollrahm UHT",
+   "examples": "Naturaplan Bio Vollrahm UHT",
+   "packName": "Naturaplan Bio Vollrahm UHT",
+   "origin": "Schweiz",
+   "kind": "floor",
+   "grade": null,
+   "points": 25,
+   "aliScore": null,
+   "ratedAs": "RAUS, Milch, STS 2023",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "evidence": [
+    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-vollrahm-uht/p/7019709",
+    "https://world.openfoodfacts.org/product/7627535128660"
+   ],
+   "confidence": "medium",
+   "sorts": [
+    "rahm"
+   ],
+   "search": null,
+   "links": [
+    {
+     "name": "Naturaplan Bio Vollrahm UHT",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-vollrahm-uht/p/7019709"
+    }
+   ],
+   "image": {
+    "ean": "7627535128660",
+    "name": "Bio Vollrahm",
+    "w": 184,
+    "h": 260
+   }
+  },
+  {
    "id": "co2c0b7b55",
    "store": "coop",
    "category": "cream_cheese",
@@ -164477,14 +164484,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 47,
+   "points": 39,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Milch",
+   "ratedAs": "CH-Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/hazal-jogurt-suezme/p/6763588"
    ],

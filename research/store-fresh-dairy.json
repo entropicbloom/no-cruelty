@@ -7155,7 +7155,6 @@
   ],
   "examples": [
    "Naturaplan Bio Vollrahm",
-   "Naturaplan Bio Vollrahm",
    "Naturaplan Bio Halbrahm"
   ],
   "ingredients": [
@@ -7170,7 +7169,6 @@
   "retailerRule": null,
   "evidence": [
    "https://world.openfoodfacts.org/product/7627535127175",
-   "https://world.openfoodfacts.org/product/7627535128660",
    "https://world.openfoodfacts.org/product/7610807242270",
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-halbrahm-28-milchfett-past/p/3438343",
    "https://www.coop.ch/en/food/dairy-products-eggs/cream/full-fat-cream-half-fat-cream/naturaplan-organic-pasteurized-regional-whole-cream/p/3414568"
@@ -7181,13 +7179,6 @@
     "ean": "7627535127175",
     "url": "https://world.openfoodfacts.org/product/7627535127175",
     "seen": "Open Food Facts, Foto 2023-04",
-    "checked": "2026-12-22"
-   },
-   {
-    "name": "Naturaplan Bio Vollrahm",
-    "ean": "7627535128660",
-    "url": "https://world.openfoodfacts.org/product/7627535128660",
-    "seen": "Open Food Facts, Foto 2024-01",
     "checked": "2026-12-22"
    },
    {

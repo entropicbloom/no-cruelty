@@ -2618,10 +2618,6 @@
       {
        "name": "Naturaplan Bio Vollrahm pasteurisiert",
        "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-vollrahm-pasteurisiert/p/7480234"
-      },
-      {
-       "name": "Naturaplan Bio Vollrahm UHT",
-       "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-vollrahm-uht/p/7019709"
       }
      ]
     },
@@ -9445,6 +9441,15 @@
       }
      ]
     },
+    "co5bb717b5": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Naturaplan Bio Vollrahm UHT",
+       "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-vollrahm-uht/p/7019709"
+      }
+     ]
+    },
     "co5bce8477": {
      "status": "listed",
      "links": [
@@ -12679,14 +12684,8 @@
      ]
     },
     "co7d1a0748": {
-     "status": "unsure",
-     "links": [
-      {
-       "name": "Qualité & Prix Vollmilch past",
-       "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/uht-milch/qualite-prix-vollmilch-past/p/7191793"
-      }
-     ],
-     "why": "Nur \"Qualité & Prix Vollmilch past\" ohne IP-Suisse im Namen; alle anderen Coop-Vollmilchen sind IP-Suisse."
+     "status": "not_listed",
+     "why": "Die einzige Kandidatin, Qualité & Prix Vollmilch past, ist laut Produktseite IP-Suisse. Alle Coop-Vollmilchen ohne Bio sind IP-Suisse."
     },
     "co7d5c081a": {
      "status": "listed",
@@ -24673,14 +24672,13 @@
      ]
     },
     "cof0a0b070": {
-     "status": "unsure",
+     "status": "listed",
      "links": [
       {
        "name": "Freilandeier 53g+ 10 Stück",
        "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/freilandeier-53g-10-stueck/p/7510474"
       }
-     ],
-     "why": "Coop \"Freilandeier 53g+ 10 Stück\" ohne Herkunftsangabe: Importware nicht bestätigt (Produktseite antwortet 403)."
+     ]
     },
     "cof0a532bc": {
      "status": "listed",

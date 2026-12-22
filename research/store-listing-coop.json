@@ -25157,6 +25157,41 @@
  },
  {
   "store": "coop",
+  "category": "cream_butter",
+  "brandLabel": "Naturaplan Bio Vollrahm UHT",
+  "sorts": [
+   "rahm"
+  ],
+  "examples": [
+   "Naturaplan Bio Vollrahm UHT"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz («Bio Vollrahm (Schweiz)»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-vollrahm-uht/p/7019709",
+   "https://world.openfoodfacts.org/product/7627535128660"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Vollrahm UHT",
+    "ean": "7627535128660",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-vollrahm-uht/p/7019709",
+    "seen": "Coop-Onlinesortiment 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Die Produktseite coop.ch vom 22.12.2026 führt diesen Rahm als «Bio ohne Knospe», anders als den pasteurisierten Rahm. Auf dem Packungsfoto (Open Food Facts) ist keine Knospe zu sehen."
+ },
+ {
+  "store": "coop",
   "category": "cream_cheese",
   "brandLabel": "Naturaplan Bio Ricotta",
   "sorts": [
@@ -38983,7 +39018,7 @@
     "origin": "nicht angegeben"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/hazal-jogurt-suezme/p/6763588"
   ],
@@ -38992,11 +39027,12 @@
     "name": "Hazal Jogurt Süzme",
     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/hazal-jogurt-suezme/p/6763588",
     "seen": "Coop-Onlinesortiment 2026-12-22",
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "ean": "7649997198012"
    }
   ],
   "confidence": "low",
-  "note": "Nur Name und Marke aus dem Coop-Sortiment; Milchherkunft unbekannt."
+  "note": "Zutaten laut Produktseite coop.ch vom 22.12.2026: Joghurt aus pasteurisierter Milch, Rahm; Herkunft der Milch nicht angegeben, Produktionsland Schweiz."
  },
  {
   "store": "coop",
