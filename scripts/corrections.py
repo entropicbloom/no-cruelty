@@ -116,7 +116,9 @@ SET = {
                    "noteDe": "Mischprodukte mit Schwein, Rind und Poulet. Naturafarm-Rind ist im Label-Kompass nicht bewertet, gezeigt ist das Schweizer Gesetz für Rind als Mindestwert. Naturafarm-Schwein allein wäre Gut (23 Punkte)."},
 
     # --- EU free-range eggs: STS points 2023 where the EU origin is known; unknown country stays none ---
-    "cof0a0b070": {"ratingKind": "direct", "matrix": {"category": "eggs", "label": "EU Freilandhaltung"}, "kompassLabel": None, "derivedFrom": None,
+    "cof0a0b070": {"ratingKind": "direct", "origin": "EU",
+                   "evidence": ["https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/freilandeier-53g-10-stueck/p/7510474"],
+                   "matrix": {"category": "eggs", "label": "EU Freilandhaltung"}, "kompassLabel": None, "derivedFrom": None,
                    "noteDe": "Freilandhaltung nach EU-Recht, im Label-Kompass nicht bewertet. Gezeigt sind die STS-Punkte von 2023."},
     "li68534507": {"ratingKind": "none", "kompassLabel": None, "matrix": None, "derivedFrom": None,
                    "noteDe": "Herkunftsland nicht angegeben. Aus der EU wären es 38 STS-Punkte (EU-Freilandhaltung, 2023). «Ohne Kükentöten» ist nicht bewertet."},

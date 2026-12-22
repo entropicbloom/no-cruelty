@@ -5071,7 +5071,7 @@
    "label": "Freilandeier Import ohne Label",
    "examples": null,
    "packName": "Import Freilandeier ohne Label (Frankreich)",
-   "origin": "Frankreich",
+   "origin": "EU",
    "kind": "direct",
    "grade": null,
    "points": 38,
@@ -5083,7 +5083,7 @@
    "basisUrl": null,
    "note": "Freilandhaltung nach EU-Recht, im Label-Kompass nicht bewertet. Gezeigt sind die STS-Punkte von 2023.",
    "evidence": [
-    "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/imported-extra-fresh-free-range-eggs-63g-6-pieces/p/4450858"
+    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/freilandeier-53g-10-stueck/p/7510474"
    ],
    "confidence": "low",
    "sorts": [
