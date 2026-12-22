@@ -173,6 +173,8 @@ export function byName(index: ScanProduct[], others: OtherArticles, pack: PackTe
 
   // per word of the pack: the words of the catalog it fits
   const fits = new Map<string, [string, number][]>(); // catalog word -> [pack word, fit]
+  const german = new Set([...tokens(pack.nameDe ?? ""), ...tokens(pack.brand ?? "")]);
+  const isGerman = (q: string) => [...german].some((g) => fit(q, g));
   let total = 0;
   for (const [q, w] of weight) {
     let rarest = 0;
@@ -182,7 +184,8 @@ export function byName(index: ScanProduct[], others: OtherArticles, pack: PackTe
       rarest = Math.max(rarest, f * n);
       (fits.get(t) ?? fits.set(t, []).get(t)!).push([q, f]);
     }
-    total += w * rarest; // a word no article has says nothing
+    // a word no article has says nothing; one that is not in the German name may be its translation and counts half
+    total += (german.size && !isGerman(q) ? 0.5 : 1) * w * rarest;
   }
   if (!total) return { hits: [] };
   const brand = tokens(pack.brand ?? "").filter((t) => fits.has(t));
@@ -212,6 +215,9 @@ export function byName(index: ScanProduct[], others: OtherArticles, pack: PackTe
     if (brand.length && !hasBrand) score *= pack.shop === v.store ? 0.88 : 0.7;
     if (pack.shop && pack.shop !== v.store) score *= 0.8;
     for (const m of MARKS) if (packWords.has(m) !== toks.includes(m)) score *= m === "bio" ? 0.8 : 0.9;
+    // the pack shows every word of a telling name, brand included: that is enough, whatever else it says
+    if (hasBrand && pack.shop === v.store && v.own.length > 1 && v.own.reduce((n, t) => n + idf.get(t)!, 0) >= 7 && v.own.every((t) => fits.get(t)?.some(([, f]) => f >= 0.9)))
+      score = Math.max(score, 0.5);
     if (!v.product) {
       if (!other || score > other.score) other = { store: v.store, article: v.article, score };
       continue;

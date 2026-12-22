@@ -14321,6 +14321,18 @@
     {
      "name": "Emmi Yogi Jogurtdrink Mokka",
      "url": "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/joghurtdrink-buttermilch/emmi-yogi-jogurtdrink-mokka/p/3692038"
+    },
+    {
+     "name": "Toni Joghurt Schokolade",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/toni-joghurt-schokolade/p/3616700"
+    },
+    {
+     "name": "Toni Joghurt Stracciatella",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/toni-joghurt-stracciatella/p/3081498"
+    },
+    {
+     "name": "Emmi Kefir Drink Nature",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/emmi-kefir-drink-nature/p/7507206"
     }
    ]
   },
@@ -14573,6 +14585,46 @@
     {
      "name": "Yaos Joghurt Nature 0% nach Griechischer Art",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/yaos-joghurt-nature-0-nach-griechischer-art/p/6234874"
+    },
+    {
+     "name": "Yaos Joghurt Feigen nach Griechischer Art 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/yaos-joghurt-feigen-nach-griechischer-art/p/4398616"
+    },
+    {
+     "name": "Yaos Joghurt Honig nach Griechischer Art 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/yaos-joghurt-honig-nach-griechischer-art/p/4398622"
+    },
+    {
+     "name": "Yaos Joghurt Nature nach Griechischer Art 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/yaos-joghurt-nature-nach-griechischer-art/p/4959990"
+    },
+    {
+     "name": "Yaos Joghurt Nature nach Griechischer Art 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/yaos-joghurt-nature-nach-griechischer-art/p/4398621"
+    },
+    {
+     "name": "LC1 Joghurt Ballaststoffe Mango Papaya Chia 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/lc1-joghurt-ballaststoffe-mango-papaya-chia/p/7432939"
+    },
+    {
+     "name": "LC1 Joghurt Aprikose 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/lc1-joghurt-aprikose/p/4195964"
+    },
+    {
+     "name": "LC1 Joghurt Blutorange & Ingwer 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/lc1-joghurt-blutorange-ingwer/p/4656621"
+    },
+    {
+     "name": "Hirz Joghurt 0% Brombeer & Vanille 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/hirz-joghurt-0-brombeer-vanille/p/6743112"
+    },
+    {
+     "name": "Nestlé Yaos Blutorange-Granatapfel 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/nestle-yaos-blutorange-granatapfel/p/7574350"
+    },
+    {
+     "name": "LC1 ohne Zuckerzusatz Pfirsich Mango 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/lc1-ohne-zuckerzusatz-pfirsich-mango/p/7432938"
     }
    ],
    "image": {
@@ -37334,21 +37386,22 @@
    "label": "Coop High Protein Schmelzkäsescheiben",
    "examples": "Coop High Protein Schmelzkäsescheiben",
    "packName": "Coop High Protein Schmelzkäsescheiben",
-   "origin": null,
-   "kind": "estimate",
-   "grade": null,
-   "points": 47,
+   "origin": "Schweiz",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 39,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Milch",
+   "ratedAs": "CH-Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
+    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/schmelzkaese-bratkaese/high-protein-schmelzkaesescheiben/p/7561012",
     "https://world.openfoodfacts.org/product/7627538452946"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "sorts": [
     "schmelzkaese",
     "protein-snack"
@@ -97845,6 +97898,14 @@
     {
      "name": "Naturaplan Bio Dessert Extrafin 12%",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/naturaplan-bio-dessert-extrafin-12/p/6989226"
+    },
+    {
+     "name": "Naturaplan Bio Jogurt Kokos ohne Zucker 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/naturaplan-bio-jogurt-kokos-ohne-zucker/p/7559597"
+    },
+    {
+     "name": "Naturaplan Bio Jogurt Bircher zuckerreduziert 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/naturaplan-bio-jogurt-bircher-zuckerreduziert/p/7464423"
     }
    ],
    "image": {
@@ -105192,9 +105253,9 @@
    "label": "Tartare High Protein Kräuter Knoblauch",
    "examples": "Tartare High Protein Kräuter Knoblauch, Kräuter & Knoblauch HIGH PROTEIN",
    "packName": "Tartare High Protein Kräuter Knoblauch",
-   "origin": null,
-   "kind": "estimate",
-   "grade": null,
+   "origin": "EU",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
    "points": 47,
    "aliScore": null,
    "ratedAs": "EU Gesetzgebung, Milch",
@@ -105202,11 +105263,11 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Laut Produktangaben: Milchprodukte (EU, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-high-protein-kraeuter-knoblauch/p/7292403"
    ],
-   "confidence": "low",
+   "confidence": "high",
    "sorts": [
     "streichfrischkaese",
     "protein-snack"
@@ -164242,21 +164303,21 @@
    "label": "Ovomaltine Joghurt Crisp Müesli",
    "examples": "Wander Ovo Joghurt Crisp Müsli",
    "packName": "Ovomaltine Joghurt Crisp Müesli",
-   "origin": null,
-   "kind": "estimate",
-   "grade": null,
-   "points": 47,
+   "origin": "Schweiz",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 39,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Milch",
+   "ratedAs": "CH-Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/wander-ovo-joghurt-crisp-muesli/p/7435911"
    ],
-   "confidence": "low",
+   "confidence": "high",
    "sorts": [
     "joghurt",
     "birchermuesli"

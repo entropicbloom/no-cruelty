@@ -55,6 +55,8 @@ try {
   // but its inflections are the same word
   assert.match(find({ shop: "migros", name: "Cevapcici", nameDe: "Rind-Cevapcici" }).hits[0].product.l, /Migros.*Cevapcici/);
   assert.equal(find({ shop: "coop", name: "Cipollata", nameDe: "Kalb Cipollata", words: ["Kalb"] }).hits[0].product.s, "coop");
+  // a name read in three languages
+  assert.equal(find({ shop: "denner", brand: "Denner", name: "Landjäger Gendarmes Gendarmini", nameDe: "Landjäger (geräucherte Rohwurst)", words: ["geräuchert", "Schwein", "Rind"] }).hits[0]?.product.l, "Denner Landjäger");
   // without a brand that fits, a hit is marked as approximate
   assert(find({ name: "Meersalz" }).hits.every((h) => !h.brand));
   assert(find(cases[1][0]).hits[0].brand);

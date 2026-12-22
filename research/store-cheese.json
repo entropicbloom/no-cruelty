@@ -7703,15 +7703,16 @@
   ],
   "ingredients": [
    {
-    "ingredient": "Käse (Milch) 54%, Milchprotein, Magermilchpulver",
+    "ingredient": "Käse 54%, Milchprotein, Magermilchpulver",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
    }
   ],
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/schmelzkaese-bratkaese/high-protein-schmelzkaesescheiben/p/7561012",
    "https://world.openfoodfacts.org/product/7627538452946"
   ],
   "products": [
@@ -7721,12 +7722,18 @@
     "url": "https://world.openfoodfacts.org/product/7627538452946",
     "seen": "Open Food Facts, Foto 2026-11",
     "checked": "2026-12-17"
+   },
+   {
+    "name": "High Protein Schmelzkäsescheiben",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/schmelzkaese-bratkaese/high-protein-schmelzkaesescheiben/p/7561012",
+    "ean": "7627538452946",
+    "seen": "Coop-Produktseite 2026-12-22, Zutatenliste",
+    "checked": "2026-12-22"
    }
   ],
   "replaces": [],
-  "confidence": "medium",
-  "note": "Packungsfotos 2026: «fromage 54%, eau, protéines lactiques, lait écrémé en poudre» ohne Herkunft, «Hergestellt in der Schweiz».",
-  "importPossible": true
+  "confidence": "high",
+  "note": "Herkunftsangabe bei Coop: Käse, Milchprotein und Magermilchpulver aus der Schweiz."
  },
  {
   "store": "coop",

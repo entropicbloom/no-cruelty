@@ -1401,13 +1401,13 @@
   ],
   "ingredients": [
    {
-    "ingredient": "Milch",
+    "ingredient": "Frischkäse",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "EU ohne Label",
+    "origin": "Deutschland"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Deutschland",
   "retailerRule": null,
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-high-protein-kraeuter-knoblauch/p/7292403"
@@ -1415,15 +1415,15 @@
   "products": [
    {
     "name": "Tartare High Protein Kräuter Knoblauch",
-    "ean": "",
+    "ean": "4045357012791",
     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-high-protein-kraeuter-knoblauch/p/7292403",
-    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "seen": "Coop-Produktseite 2026-12-22, Zutatenliste",
     "checked": "2026-12-22"
    }
   ],
   "replaces": [],
-  "confidence": "low",
-  "note": "Herkunft nicht gelesen."
+  "confidence": "high",
+  "note": "Zutatenliste bei Coop: «Frischkäse (Herkunft: Deutschland), Butter»."
  },
  {
   "store": "coop",

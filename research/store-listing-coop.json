@@ -39007,13 +39007,13 @@
   ],
   "ingredients": [
    {
-    "ingredient": "Joghurt",
+    "ingredient": "Joghurt (Schweizer Vollmilch, Milchprotein)",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/wander-ovo-joghurt-crisp-muesli/p/7435911"
   ],
@@ -39021,12 +39021,13 @@
    {
     "name": "Wander Ovo Joghurt Crisp Müsli",
     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/wander-ovo-joghurt-crisp-muesli/p/7435911",
-    "seen": "Coop-Onlinesortiment 2026-12-22",
-    "checked": "2026-12-22"
+    "seen": "Coop-Produktseite 2026-12-22, Zutatenliste",
+    "checked": "2026-12-22",
+    "ean": "7612100923696"
    }
   ],
-  "confidence": "low",
-  "note": "Joghurt laut Produktname; Milchherkunft unbekannt."
+  "confidence": "high",
+  "note": "Zutatenliste bei Coop: «Joghurt (Schweizer Vollmilch, Joghurtkulturen, Milchprotein)». Herkunft des Milchproteins und der Magermilch im Getränkepulver nicht angegeben."
  },
  {
   "store": "coop",

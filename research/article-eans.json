@@ -1,5 +1,5 @@
 {
- "about": "Barcodes (GTIN) per shop article, for the photo scanner. Migros: product pages on migipedia.migros.ch.",
+ "about": "Barcodes (GTIN) per shop article, for the photo scanner. Migros: product pages on migipedia.migros.ch. Coop: product pages read in the browser.",
  "checked": "2026-12-22",
  "articles": {
   "https://www.migros.ch/de/product/103011000000": [
@@ -7040,6 +7040,552 @@
   ],
   "https://www.migros.ch/de/product/521148400000": [
    "4260133236455"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/activia-probiotischer-joghurt-cerealien-4x115g/p/6080683": [
+   "4009700068934"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/activia-probiotischer-joghurt-cerealienmix-8x115g/p/6333974": [
+   "4009700069535"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/erdbeer/activia-probiotischer-joghurt-erbeere-4x115g/p/6080684": [
+   "4009700036988"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/activia-probiotischer-joghurt-fruchtmix-8x115g/p/6333943": [
+   "4009700069559"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/activia-probiotischer-joghurt-pfirsich-maracuja-4x115g/p/6080731": [
+   "4009700076243"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/activia-probiotischer-joghurt-vorratspack-fruchtmix-8x115g/p/6156938": [
+   "4009700070272"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/activia-waldfrucht-cerealien-4x115g/p/7431600": [
+   "4009700052216"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-nature/prix-garantie-rahmquark/p/6570311": [
+   "7624841552493"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/prix-garantie-vollmilch-35-hochpasteurisiert/p/6762621": [
+   "7627534392758"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/prix-garantie-vollmilch-35-uht/p/7076403": [
+   "7627535393662"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/prix-garantie-vollrahm-35-uht/p/6810201": [
+   "7627534547196"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/schlagrahm/prix-garantie-vollrahm-dose/p/7545920": [
+   "7627538402620"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/pro-montagna-buendner-bergjoghurt-nature/p/3740080": [
+   "7610829628687"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/pro-montagna-buendner-bergjogurt-apfel-birne/p/7200327": [
+   "7627536260048"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/himbeer/pro-montagna-buendner-bergjogurt-himbeere/p/7200328": [
+   "7627536260024"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/pro-montagna-buendner-bergjogurt-waldbeeren/p/3740129": [
+   "7610829635135"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/pro-montagna-milch-drink-27-milchfett-past/p/4016179": [
+   "7611654007425"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/pro-montagna-milchdrink-past-pet/p/7191795": [
+   "7627536197016"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/pro-montagna-vollmilch-39-milchfett-past/p/4016202": [
+   "7611654008729"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/pro-montagna-vollmilch-past-pet/p/7191812": [
+   "7627536197030"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/spezialmilch/prospecierara-ziegenmilch-hochpasteurisiert/p/6623543": [
+   "7624841844802"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/qualite-prix-milchdrink-past/p/7191794": [
+   "7627536196897"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/uht-milch/qualite-prix-milchdrink-uht-ip-suisse-6x15l/p/6828636": [
+   "7627534186470"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/uht-milch/qualite-prix-vollmilch-past/p/7191793": [
+   "7627536196873"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/uht-milch/qualite-prix-vollmilch-uht-ip-suisse-6x15l/p/6828686": [
+   "7627534186432"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/quarkcreme-himbeer/p/7317826": [
+   "7627537145382"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/quarkcreme-truffes/p/7294691": [
+   "7627536995704"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/quarkcreme-vanille/p/7294692": [
+   "7627536995728"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/kaesesnack-apero/quaese-protein-kaesesnack-mini/p/7562723": [
+   "42393801"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/weichkaese/weissschimmelkaese/quaese-protein-weichkaese/p/7562724": [
+   "7640107601620"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-nature/rahmquark-nature-ip-suisse/p/6979598": [
+   "7627534995621"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/schlagrahm/rama-cremefine-schlagrahm-dose/p/3556908": [
+   "8719200060777"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/rama-cremefine-zum-kochen-15-fett/p/3428669": [
+   "8719200040595"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/rama-cremefine-zum-kochen-7-fett/p/4217660": [
+   "8719200041219"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/rama-cremefine-zum-kochen-laktosefrei-15-fett/p/6631486": [
+   "8719200040571"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/regio-baselbiet-joghurt-waldbeer/p/6345472": [
+   "7610900224449"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/salat-ei-pic-nic-schweiz-bodenhaltung-53g-4-stueck/p/3658485": [
+   "7610845758764"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/sapori-d-italia-panna-cotta-himbeere-2x110g/p/7233855": [
+   "7627536572943"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/spezielle-desserts/sapori-d-italia-tiramisu-2x90g/p/6539580": [
+   "7624841333351"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/spezielle-desserts/sapori-d-italia-tiramisu-spekalatius-2x90g/p/7296017": [
+   "7627537001169"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/saucen-halbrahm-ip-suisse/p/6969130": [
+   "7627534970130"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/rahm-spezialitaeten/saurer-halbrahm-ip-suisse/p/6973098": [
+   "7627534972417"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/mokka-nuss/schafmilch-joghurt-mokka/p/3845517": [
+   "76237720"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/schafmilch-joghurt-nature/p/3364633": [
+   "76237508"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/schweizer-eier-bodenhaltung-53g-10-stueck/p/3080143": [
+   "7610800012030"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/skyr-amarena/p/7167946": [
+   "7627536114327"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/skyr-choco/p/6803939": [
+   "7627534518899"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/himbeer/skyr-himbeere/p/6622072": [
+   "7624841841429"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/skyr-nature/p/7584456": [
+   "7627538509343"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/snack-box-2-eier-ch-53g-country-thomy/p/7567056": [
+   "7627538467629"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/st-moret-frischkaese-ligne-plaisir/p/5756505": [
+   "3272770093583"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/st-moret-frischkaese-nature/p/3080382": [
+   "3272770004817"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/st-moret-natur/p/7368887": [
+   "3272770098304"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/stalden-creme-caramel/p/3030624": [
+   "7610042061735"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/stalden-creme-choco-lait/p/3030625": [
+   "7610042061704"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/stalden-creme-chocolat-30-zucker/p/7345836": [
+   "7610042070508"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/stalden-creme-vanille/p/3030623": [
+   "7610042061766"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/tamtam-le-flan-schokolade-4x100g/p/3642095": [
+   "7612464723024"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/tamtam-le-flan-vanille-4x100g/p/3641886": [
+   "7612464723048"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/tamtam-le-flan-vanille-mit-caramel-4x100g/p/3642242": [
+   "7612464723062"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-ail-et-fines-herbes--10/p/4062855": [
+   "3272770094245"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-fleur-de-sel/p/7120144": [
+   "7609999001239"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-frischkaese-kraeuter-knoblauch/p/4325795": [
+   "3272770014205"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-frischkaese-kraeuter-knoblauch-8-portionen/p/3658297": [
+   "3272770091640"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-high-protein-kraeuter-knoblauch/p/7292403": [
+   "4045357012791"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-vegetal-kraeuter-knoblauch/p/7028566": [
+   "3272770015516"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/kokosmilch/thai-kitchen-bio-kokosnuss-milch/p/6837730": [
+   "5021047000421"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/kokosmilch/thai-kitchen-coconut-cream/p/6709577": [
+   "5021047105287"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/kokosmilch/thai-kitchen-kokosnussmilch/p/6336313": [
+   "5021047105300"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/kokosmilch/thai-kitchen-kokosnussmilch/p/6139128": [
+   "5021047105317"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/kokosmilch/thai-kitchen-kokosnussmilch/p/3021253": [
+   "5021047105027"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/spezialmilch/thai-kitchen-kokosnussmilch-6x250ml/p/6136389": [
+   "5021047105171"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/kokosmilch/thai-kitchen-kokosnussmilch-light/p/5796964": [
+   "5021047105195"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/himbeer/toni-joghurt-himbeer/p/3081404": [
+   "7610900042937"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/mokka-nuss/toni-joghurt-mokka/p/3616703": [
+   "7610900044061"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/toni-joghurt-schokolade/p/3616700": [
+   "7610900042777"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/toni-joghurt-stracciatella/p/3081498": [
+   "7613100028855"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/vollmilch-pasteurisiert-ip-suisse/p/6638345": [
+   "7624841865470"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/vollmilch-pasteurisiert-ip-suisse/p/6638289": [
+   "7624841865425"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/uht-milch/vollmilch-uht-35-ip-suisse/p/6858301": [
+   "7627534826734"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/uht-milch/vollmilch-uht-35-ip-suisse/p/6850514": [
+   "7627534814311"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/uht-milch/vollmilch-uht-35-ip-suisse/p/6850174": [
+   "7627536685254"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/uht-milch/vollmilch-uht-35-ip-suisse/p/6849858": [
+   "7627534811433"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/multipacks-ab-1l/vollmilch-uht-35-ip-suisse-6x15l/p/6850511": [
+   "7627538557368"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/uht-milch/vollmilch-uht-35-ip-suisse-6x1l/p/6858302": [
+   "7627534826758"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/uht-milch/vollmilch-uht-35-ip-suisse-6x1l/p/6850515": [
+   "7627534814342"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/vollrahm-35-milchfett-pasteurisiert-ip-suisse/p/6595388": [
+   "7624841700658"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/vollrahm-pasteurisiert-ip-suisse/p/6595472": [
+   "7624841701013"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/vollrahm-uht-ip-suisse/p/6726770": [
+   "7627534202521"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/vollrahm-uht-ip-suisse/p/6719799": [
+   "7627534186708"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/vollrahm-uht-ip-suisse/p/6726845": [
+   "7627534345624"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/vollrahm-uht-ip-suisse-3x125ml/p/6729853": [
+   "7627534209742"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/wander-ovo-joghurt-crisp-muesli/p/7435911": [
+   "7612100923696"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/yaos-joghurt-0-fett-nature-nach-griechischer-art/p/4959615": [
+   "7613196008496"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/yaos-joghurt-feigen-nach-griechischer-art/p/4398616": [
+   "7613196005198"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/yaos-joghurt-honig-nach-griechischer-art/p/4398622": [
+   "7613196005174"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/yaos-joghurt-nature-0-nach-griechischer-art/p/6234874": [
+   "7613196013797"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/yaos-joghurt-nature-nach-griechischer-art/p/4959990": [
+   "7613196008656"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/yaos-joghurt-nature-nach-griechischer-art/p/4398621": [
+   "7613196005150"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/yaos-joghurt-nature-nach-griechischer-art-ungesuesst/p/6151042": [
+   "7613196013735"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/yaos-joghurt-nature-nach-griechischer-art-ungesuesst/p/6541373": [
+   "7613196015098"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/mokka-nuss/yoplait-joghurt-perle-de-lait-coco-4x125g/p/3696484": [
+   "7612464732224"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/yoplait-joghurt-perle-de-lait-nature-4x125g/p/3696619": [
+   "7612464732200"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/yoplait-joghurt-perle-de-lait-nature-8x125g/p/3888024": [
+   "7612464732217"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/himbeer/yoplait-joghurt-perle-de-lait-regional-himbeer-4x125g/p/7327819": [
+   "7612464731463"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/yoplait-joghurt-perle-de-lait-vanille-4x125g/p/3769818": [
+   "7612464732262"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/yoplait-joghurt-perle-de-lait-zitrone-4x125g/p/3696621": [
+   "7612464732248"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/erdbeer/yoplait-perle-de-lait-joghrt-regio-erdbeere-4x125g/p/7257647": [
+   "7612464731425"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/yoplait-perle-de-lait-joghurt-regio-aprikose-4x125g/p/7258537": [
+   "7612464731401"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/yoplait-perle-de-lait-joghurt-regio-kirsche-4x125g/p/7257646": [
+   "7612464731449"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/yoplait-perle-de-lait-joghurt-regional-kiwi-4x125g/p/7416047": [
+   "7612464731487"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/huettenkaese/zueger-bio-cottage-drops/p/7196672": [
+   "7640166798880"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/cocor-schweizer-freilandeier-10-stueck/p/6721302": [
+   "7611142530398"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/mokka-nuss/lc1-joghurt-mokka/p/3845453": [
+   "7610100529931"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/lc1-joghurt-ballaststoffe-mango-papaya-chia/p/7432939": [
+   "7613196018358"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/spezialmilch/free-from-milchdrink-uht/p/6798609": [
+   "7627534509002"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/kinderpudding-ei-mit-ueberraschung/p/6701690": [
+   "8595588204107"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/baselbiet-joghurt-apfel/p/4102285": [
+   "7610900036042"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/cailler-mousse-schokolade-2x60g/p/6785608": [
+   "7613196016248"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/schmelzkaese-bratkaese/high-protein-schmelzkaesescheiben/p/7561012": [
+   "7627538452946"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/naturaplan-bio-fairtrade-schafmilch-jogurt-vanille/p/5625976": [
+   "7613331647559"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/huettenkaese/hirz-huettenkaese-schnittlauch/p/7369526": [
+   "7613196017870"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/emmi-mix-it-joghurt-waldbeeren/p/3845498": [
+   "7610900063734"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/naturaplan-bio-regio-eier-53g-4-stueck-zueribiet/p/4133018": [
+   "7611654855491"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/karma-bio-fairtrade-kokos-mango/p/7398456": [
+   "7627537734364"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/fairtrade-mousse-au-chocolat/p/6316275": [
+   "7613413555437"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/milchreis-griess/emmi-milchreis-himbeer/p/3845447": [
+   "7610900118182"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/cantadou-pfeffer-mix/p/6445380": [
+   "3073781124682"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/emmi-milkiss-4x75g/p/3570333": [
+   "7610900183654"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/gourmand-vegetal-kokos-nature/p/6789276": [
+   "3608580016663"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/danone-fruchtzwerge-rot-6x50g/p/7469860": [
+   "4009700035707"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-cook-dip-rote-zwiebel-kraeuter/p/7501256": [
+   "7640149770452"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/la-laitiere-maronsui-s-marronicreme-4x69g/p/3445794": [
+   "3023290030356"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/spezielle-desserts/bonne-maman-creme-brulee-2x100g/p/3700337": [
+   "3608580005261"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/bio-regio-gruyere-vollmilch-past-pet/p/7192491": [
+   "7627536197092"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/eier-freiland-nordwestschweiz-53g-6-stueck/p/6844330": [
+   "7627534723217"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/baselbiet-joghurt-kirsche/p/4102592": [
+   "7610900036097"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/spezielle-desserts/creme-brulee-2x100g/p/6475937": [
+   "7624841115049"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/boursin-frischkaese-pfeffer/p/3845369": [
+   "3175460000062"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/danette-pudding-schokolade-4x125g/p/6369761": [
+   "4009700033154"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/fruechtequark-himbeer-4x125g/p/4279825": [
+   "7610848040460"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/schlagrahm/emmi-good-day-halbrahm-dose/p/7504992": [
+   "7610900886883"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/danone-activia-cerealien-mix-8x115g/p/7336680": [
+   "4009700045294"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/naturaplan-bio-kefir-honig-ingwer/p/7397080": [
+   "7627537723801"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/emmi-mix-it-joghurt-kirschen/p/3845501": [
+   "7610900063727"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/danone-fruchtzwerge-xxl-erdbeere-aprikose-4x100g/p/7469965": [
+   "4009700036100"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/lc1-joghurt-nature/p/3080799": [
+   "7610100529399"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/naturaplan-bio-jogurt-kokos-ohne-zucker/p/7559597": [
+   "7627538454315"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/naturaplan-bio-jogurt-bircher-zuckerreduziert/p/7464423": [
+   "7627538083317"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/erdbeer/lc1-joghurt-erdbeer/p/3845454": [
+   "7610100529566"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/castello-ananas/p/3080370": [
+   "5760466872102"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/himbeer/naturaplan-bio-schafmilch-jogurt-himbeer/p/3845533": [
+   "7610807181081"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/hazal-jogurt-suezme/p/6763588": [
+   "7649997198012"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/lc1-joghurt-aprikose/p/4195964": [
+   "7613196004191"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/hartkaese-halbhartkaese/kaesescheiben/high-protein-halbhartkaese-scheiben/p/7497861": [
+   "7627538215015"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/new-roots-cashew-natur/p/7078675": [
+   "7640182882839"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/spezialmilch/magermilchpulver/p/3080756": [
+   "7610800996958"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/lc1-joghurt-blutorange-ingwer/p/4656621": [
+   "7613196001954"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/hirz-joghurt-0-brombeer-vanille/p/6743112": [
+   "7613196005068"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/natuerli-frische-vollmilch-min-38-milchfett-past/p/5753195": [
+   "7640134520369"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/chiefs-hp-millionaires-dream/p/7608605": [
+   "7640151718060"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-nature/isey-skyr-nature/p/7576650": [
+   "5690845004049"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/nestle-yaos-blutorange-granatapfel/p/7574350": [
+   "7613196018853"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/isey-skyr-vanille/p/7577351": [
+   "5690845004056"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/mokka-nuss/la-semeuse-joghurt-mokka/p/7023533": [
+   "7610244012702"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/natuerli-frische-milch-drink-teilentrahmt-25-milchfett-past/p/5753199": [
+   "7640134520376"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/baselbiet-joghurt-brombeer-vanille/p/4102421": [
+   "7610900036110"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/spezielle-desserts/cheesecake-toblerone-2x85g/p/7300650": [
+   "5412949097105"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/chaes-huette-fruechtequark-himbeer/p/4912658": [
+   "7640121910340"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/naturaplan-bio-regio-eier-nordwestschweiz-4er-53g-/p/4327278": [
+   "7610848302889"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/natuerli-joghurt-schokolade/p/4937146": [
+   "7640134521113"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/la-laitiere-creme-chantilly-schokolade-4x100g/p/3666186": [
+   "3023290209837"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-nature/naturaplan-bio-regio-magerquark-nature/p/3414567": [
+   "7610807142532"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/nordwestschweizer-milchdrink-pasteurisiert-ip-suisse/p/6689965": [
+   "7627534076702"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/philadelphia-huettenkaese/p/7564397": [
+   "7622202843686"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/emmi-kefir-drink-nature/p/7507206": [
+   "7610900888856"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/filona-frischkaese-nature/p/7402028": [
+   "7640171280622"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/high-protein-creme-tropical/p/7459716": [
+   "7627538056724"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/lc1-ohne-zuckerzusatz-pfirsich-mango/p/7432938": [
+   "7613196018396"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/cantadou-basilikum/p/7501402": [
+   "3073781225808"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/milchsnacks/kinder-delice-4-stueck/p/6814116": [
+   "8000500264379"
+  ],
+  "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/natuerli-joghurt-vanille/p/4937202": [
+   "7640134521120"
   ]
  }
 }
