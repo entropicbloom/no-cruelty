@@ -76,6 +76,7 @@ export function byBarcode(index: ScanProduct[], code: string): ScanProduct[] {
 /** Spellings and languages that mean the same on Swiss packs: German word first, then what stands for it. */
 const SAME: Record<string, string> = Object.fromEntries(
   `joghurt jogurt yogurt yoghurt yogourt yaourt jog jogurts
+geflugel volaille pollame
 poulet poule huhn hahnchen huhnchen chicken pollo hahn
 truten pute puten truthahn dinde tacchino turkey
 rind boeuf manzo beef bovino
@@ -101,7 +102,7 @@ bratwurst rostbratwurst
 hackfleisch hachee hachis macinata gehacktes hache
 schnitzel escalope escalopes scaloppine
 brust poitrine petto breast
-paniert panee pane panees impanata breaded
+paniert panee panees impanata impanati impanato panata panati panato breaded
 schokolade chocolat cioccolato chocolate choco schoko schoggi chocolats
 erdbeer fraise fraises fragola strawberry erdbeere erdbeeren
 himbeer framboise framboises lampone raspberry himbeere himbeeren
@@ -170,9 +171,17 @@ const STOP = new Set("und mit aus der die das den im in vom von zum zur fur ohne
 /** Lines and marks that make another product: a pack without them is not that product, and the other way round. */
 const MARKS = new Set(["bio", "demeter", "knospe", "naturaplan", "naturafarm", "kagfreiland", "vegan", "protein"]);
 
+/** Words that mean something else together than each alone. «pané» is breaded, «pane» is bread: told apart before the accents go. */
+const phrases = (s: string) =>
+  norm(s.replace(/pané(?![a-zà-ü])/gi, "paniert"))
+    .replace(/\bm (classic|budget)\b/g, "m$1")
+    .replace(/\bice cream\b/g, "glace")
+    .replace(/\bcream cheese\b/g, "frischkase")
+    .replace(/\bblancs? (de |d )?(poulet|dinde|volaille)\b/g, "brust $2")
+    .replace(/\bblancs? d (oeuf|oeufs)\b/g, "eiweiss");
 const tokens = (s: string) => {
   const out = new Set<string>();
-  for (const w of norm(s).replace(/\bm (classic|budget)\b/g, "m$1").split(" ")) if (w && !STOP.has(w) && !/^\d/.test(w)) out.add(SAME[w] ?? w);
+  for (const w of phrases(s).split(" ")) if (w && !STOP.has(w) && !/^\d/.test(w)) out.add(SAME[w] ?? w);
   return [...out];
 };
 
@@ -223,7 +232,7 @@ function prepare(index: ScanProduct[], others: OtherArticles): Prepared {
 const byRating = (a: ScanProduct, b: ScanProduct) => Number(!!a.gone) - Number(!!b.gone) || (b.p ?? 0) - (a.p ?? 0);
 
 /** Not for eating, or not by people: «Shampoo Milk & Honey», «Katzenfutter mit Rind». */
-const NOT_FOOD = /shampoo|duschgel|douchegel|gel douche|seife\b|savon|sapone|waschmittel|lessive|detersivo|spülmittel|weichspüler|bodylotion|handcreme|körpermilch|zahnpasta|dentifrice|deodorant|(hunde|katzen|tier|vogel)(futter|snack|nahrung)|(cat|dog|pet) food|pour (chat|chien)s?\b|per (gatti|cani)\b|kerze\b/i;
+const NOT_FOOD = /shampoo|shampo+ing|pour les mains|duschgel|douchegel|gel douche|seife\b|savon|sapone|waschmittel|lessive|detersivo|spülmittel|weichspüler|bodylotion|handcreme|körpermilch|zahnpasta|dentifrice|deodorant|(hunde|katzen|tier|vogel)(futter|snack|nahrung)|(cat|dog|pet) food|pour (chat|chien)s?\b|per (gatti|cani)\b|kerze\b/i;
 
 /** How well a word on the pack fits a word of an article: the same, or one inside the other («erdbeer» in «erdbeerjoghurt»). */
 function fit(q: string, t: string): number {
@@ -357,4 +366,18 @@ export function findProducts(index: ScanProduct[], others: OtherArticles, pack: 
   if (best < T.min && !unrated) return { by: null, hits: [] };
   const min = Math.max(T.min, unrated ? unrated.score * 0.85 : best * 0.8);
   return { by: "name", hits: hits.filter((h) => h.score >= min), other: unrated };
+}
+
+/** Whether a bare name, without a photo, settles it: more than one telling word, all found in a clear hit with the brand, and no close one with another rating. */
+export function sureByName(pack: PackText, { hits, other }: ProductResult): boolean {
+  const [first, ...rest] = hits;
+  const name = tokens(pack.name ?? "");
+  if (other || !first?.brand || first.score < 0.7 || name.length < 2) return false;
+  // «Abricots secs» are no apricot quark: every word must stand in the article
+  const known = tokens(`${first.product.l} ${first.article}`);
+  if (!name.every((q) => known.some((t) => fit(q, t)))) return false;
+  // nor may the article be the bio one when the name does not say so
+  const said = new Set(tokens(`${pack.brand ?? ""} ${pack.name}`));
+  if ([...MARKS].some((m) => known.includes(m) !== said.has(m))) return false;
+  return rest.every((h) => h.score < first.score * 0.9 || (h.product.p === first.product.p && h.product.k === first.product.k));
 }

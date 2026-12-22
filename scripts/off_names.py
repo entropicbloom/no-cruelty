@@ -5,6 +5,7 @@ Input: the Swiss products of the Open Food Facts database export, one JSON objec
 public/strichcodes/<last two digits>.json, {barcode: [name, brand]}. The photo scanner loads one of these small
 files when it reads a barcode it does not know, and searches with the name. Data: Open Food Facts, ODbL 1.0.
 """
+import html
 import json
 import re
 import sys
@@ -15,7 +16,7 @@ OUT = ROOT / "public" / "strichcodes"
 
 
 def clean(s, n):
-    return " ".join(re.sub(r"&quot;|&amp;|<[^>]*>", " ", s or "").split())[:n]
+    return " ".join(re.sub(r"<[^>]*>", " ", html.unescape(html.unescape(s or ""))).split())[:n]
 
 
 def valid(c):

@@ -14,7 +14,7 @@ try {
     const js = ts.transpileModule(readFileSync(`lib/${f}.ts`, "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
     writeFileSync(join(tmp, `${f}.mjs`), js.replace('from "./base"', 'from "./base.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
   }
-  const { findProducts, byBarcode, validBarcode } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
+  const { findProducts, byBarcode, validBarcode, sureByName } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
   const raw = readFileSync("data/scan-products.json"), rawOthers = readFileSync("data/scan-others.json");
   const index = JSON.parse(raw), others = JSON.parse(rawOthers);
   const find = (pack) => findProducts(index, others, pack);
@@ -72,6 +72,17 @@ try {
   // names in French, Italian and English, as they stand in Open Food Facts
   for (const [name, word] of [["Beurre", /butter/i], ["Yogourt aux fraises", /erdbeer|joghurt/i], ["Prosciutto cotto", /schinken|prosciutto cotto/i], ["Crème entière", /rahm/i], ["Chicken nuggets", /nugget/i]])
     assert.match(JSON.stringify(find({ inShop: "coop", brand: null, name }).hits.slice(0, 1).map((h) => [h.product.l, h.article])), word, name);
+  // words that change their meaning together, or with an accent
+  for (const [name, inShop, word] of [["Blanc de poulet", null, /poulet|chicken/i], ["Blanc de poulet", "coop", /poulet/i], ["Poulet pané", "coop", /poulet|chicken/i], ["Cream Cheese", "coop", /frischk/i], ["Vanilla Ice Cream", "coop", /glac|ice cream|eis/i]]) {
+    const r = find({ inShop, brand: "Coop", name });
+    assert(!r.other && word.test(`${r.hits[0]?.product.l} ${r.hits[0]?.article}`), `${name}: ${r.other?.article ?? r.hits[0]?.product.l}`);
+  }
+  for (const name of ["Shampoing au lait et miel", "Crème pour les mains au lait"]) assert.equal(find({ brand: "Coop", name }).by, null, name);
+  // only a clear hit does without a photo
+  const sure = (pack) => sureByName(pack, find(pack));
+  assert(sure({ name: "Torino Lait", brand: "Torino" }) && sure({ name: "Mini Landjäger Scharf", brand: "Bell" }));
+  for (const [name, brand] of [["Sel marin avec herbes et épices", "M Classic"], ["Gingerbread décoration", "Dr. Oetker"], ["Sodium bicarbonate", "Dr. Oetker"], ["Abricots secs", "Qualité & Prix"], ["Saumon", "Coop"], ["Appenzeller Mostbröckli", "Migros"]])
+    assert(!sure({ name, brand }), `${name} needs a photo`);
   // names for barcodes without an entry: split by the last two digits, none of them known to the index
   const known = new Set(index.flatMap((p) => p.e ?? []).map((e) => e.replace(/^0+/, "")));
   let codes = 0;

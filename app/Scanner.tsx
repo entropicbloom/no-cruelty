@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
-import { byBarcode, findProducts, SURE, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct } from "@/lib/products";
+import { byBarcode, findProducts, sureByName, SURE, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct } from "@/lib/products";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { CameraIcon } from "../components/Animals";
 import { LabelLogo } from "../components/LabelLogo";
@@ -76,10 +76,13 @@ export default function Scanner() {
       // storage switched off
     }
   }
-  const products = useMemo(
-    () => result && findProducts(result.index.products, result.index.others, { ...result.pack, inShop: shop }),
-    [result, shop],
-  );
+  const products = useMemo(() => {
+    if (!result) return null;
+    const find = (inShop: StoreId | null) => findProducts(result.index.products, result.index.others, { ...result.pack, inShop });
+    const inShop = find(shop);
+    // without a photo there is nothing to fall back on: a shop that lacks the product must not empty the result
+    return inShop.by || result.photo ? inShop : find(null);
+  }, [result, shop]);
 
   async function handleFile(file: File) {
     setBusy(true);
@@ -99,8 +102,8 @@ export default function Scanner() {
       }
       const named = barcode ? await nameOf(barcode) : null;
       if (named) {
-        const { hits, other } = findProducts(index.products, index.others, { ...named, inShop: shop });
-        if (other || (hits[0]?.brand && hits[0].score >= SURE)) {
+        const pack = { ...named, inShop: shop };
+        if (sureByName(pack, findProducts(index.products, index.others, pack))) {
           setResult({ index, pack: named, photo: null, openFood: true });
           return;
         }
