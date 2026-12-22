@@ -3548,11 +3548,11 @@
    {
     "ingredient": "Milch",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Teilentrahmte Milch 81% (Schweiz)»; Milchprotein ohne Angabe)"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/high-protein-flan-caramel/p/7103643"
@@ -3560,15 +3560,15 @@
   "products": [
    {
     "name": "High Protein Flan Caramel 2x150g",
-    "ean": "",
+    "ean": "7627535669767",
     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/high-protein-flan-caramel/p/7103643",
     "seen": "coop.ch Sortimentsliste 2026-12-22",
     "checked": "2026-12-22"
    }
   ],
   "replaces": [],
-  "confidence": "low",
-  "note": "Neu in der coop.ch-Liste vom 22.12.2026. Packung und Zutatenliste nicht gesehen."
+  "confidence": "high",
+  "note": "Zutaten und Herkunft laut Produktseite coop.ch vom 22.12.2026. Herkunft des Milchproteins nicht angegeben."
  },
  {
   "store": "coop",
@@ -3682,7 +3682,7 @@
     "origin": "nicht angegeben"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/nestle-yaos-high-protein-joghurt-pfirsich-passionsfrucht/p/7501621",
@@ -3692,14 +3692,14 @@
   "products": [
    {
     "name": "Nestlé Yaos High Protein Joghurt Pfirsich & Passionsfrucht",
-    "ean": "",
+    "ean": "7613196018662",
     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/nestle-yaos-high-protein-joghurt-pfirsich-passionsfrucht/p/7501621",
     "seen": "coop.ch Sortimentsliste 2026-12-22",
     "checked": "2026-12-22"
    },
    {
     "name": "Nestlé Yaos High Protein Jogurt Heidelbeere",
-    "ean": "",
+    "ean": "7613196018686",
     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/nestle-yaos-high-protein-jogurt-heidelbeere/p/7501622",
     "seen": "coop.ch Sortimentsliste 2026-12-22",
     "checked": "2026-12-22"

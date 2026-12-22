@@ -13874,40 +13874,6 @@
    }
   },
   {
-   "id": "cofaa14f1e",
-   "store": "coop",
-   "category": "yogurt_quark",
-   "fishType": null,
-   "label": "Coop Fine Food Crème double de la Gruyère au caramel salé",
-   "examples": "Fine Food Crème double de la Gruyère au caramel salé 140 g",
-   "packName": "Coop Fine Food Crème double de la Gruyère au caramel salé",
-   "origin": "Schweiz",
-   "kind": "derived",
-   "grade": "UNBEFRIEDIGEND",
-   "points": 39,
-   "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Milch",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Schweizer Milch ohne Tierwohl-Label laut Produktangaben, gezeigt ist das Schweizer Gesetz.",
-   "evidence": [
-    "https://world.openfoodfacts.org/product/7613379878953"
-   ],
-   "confidence": "low",
-   "sorts": [
-    "pudding"
-   ],
-   "search": null,
-   "image": {
-    "ean": "7613379878953",
-    "name": "Crème double de la gruyère au caramel salé",
-    "w": 192,
-    "h": 144
-   }
-  },
-  {
    "id": "coc231132c",
    "store": "coop",
    "category": "yogurt_quark",
@@ -14333,6 +14299,42 @@
     {
      "name": "Emmi Kefir Drink Nature",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/emmi-kefir-drink-nature/p/7507206"
+    },
+    {
+     "name": "Emmi Kefir Drink Erdbeere",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/emmi-kefir-drink-erdbeere/p/7507207"
+    },
+    {
+     "name": "Emmi Kefir Natur 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/emmi-kefir-natur/p/7507308"
+    },
+    {
+     "name": "Emmi Kefir Natur",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/emmi-kefir-natur/p/7507053"
+    },
+    {
+     "name": "Emmi Knusper Mix Classic",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/emmi-knusper-mix-classic/p/3845439"
+    },
+    {
+     "name": "Emmi Griess Töpfli Erdbeer & Rhabarber",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/milchreis-griess/emmi-griess-toepfli-erdbeer-rhabarber/p/3845443"
+    },
+    {
+     "name": "Emmi pur Joghurt Mokka 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/mokka-nuss/emmi-pur-joghurt-mokka/p/7021297"
+    },
+    {
+     "name": "Emmi Birchermüesli Classic",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/emmi-birchermueesli-classic/p/3845491"
+    },
+    {
+     "name": "Emmi Knusper Mix Schokolade & Truffes",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/emmi-knusper-mix-schokolade-truffes/p/3845440"
+    },
+    {
+     "name": "Emmi Milchreis Vanille",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/milchreis-griess/emmi-milchreis-vanille/p/3845446"
     }
    ]
   },
@@ -14625,6 +14627,138 @@
     {
      "name": "LC1 ohne Zuckerzusatz Pfirsich Mango 2x150g",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/lc1-ohne-zuckerzusatz-pfirsich-mango/p/7432938"
+    },
+    {
+     "name": "LC1 Joghurt Mandarine Kaki 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/lc1-joghurt-mandarine-kaki/p/7574237"
+    },
+    {
+     "name": "Hirz Joghurt Vanille-Madagaskar 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/hirz-joghurt-vanille-madagaskar/p/7574220"
+    },
+    {
+     "name": "LC1 Joghurt Granatapfel Cranberries & Aroniabeeren 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/lc1-joghurt-granatapfel-cranberries-aroniabeeren/p/6723252"
+    },
+    {
+     "name": "Hirz Joghurt 0% Stracciatella 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/hirz-joghurt-0-stracciatella/p/6860562"
+    },
+    {
+     "name": "LC1 Joghurt Vanille 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/lc1-joghurt-vanille/p/3080800"
+    },
+    {
+     "name": "Hirz Joghurt Kokosnuss & Schokolade 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/hirz-joghurt-kokosnuss-schokolade-2x180g/p/3081358"
+    },
+    {
+     "name": "Hirz Joghurt Waldbeeren 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/hirz-joghurt-waldbeeren-2x180g/p/3845458"
+    },
+    {
+     "name": "Hirz Joghurt 0% Erdbeer 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/erdbeer/hirz-joghurt-0-erdbeer-2x180g/p/4765251"
+    },
+    {
+     "name": "LC1 Joghurt Passionsfrucht 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/lc1-joghurt-passionsfrucht/p/3575740"
+    },
+    {
+     "name": "Hirz Joghurt ohne Zuckerzusatz Kirsche laktosefrei 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/hirz-joghurt-ohne-zuckerzusatz-kirsche-laktosefrei/p/7174610"
+    },
+    {
+     "name": "Hirz Joghurt Zuger Chriesi 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/hirz-joghurt-zuger-chriesi-2x180g/p/3081191"
+    },
+    {
+     "name": "Hirz Joghurt 0% Mokka 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/mokka-nuss/hirz-joghurt-0-mokka-2x180g/p/4059421"
+    },
+    {
+     "name": "Hirz Joghurt ohne Zuckerzusatz Mango & Pfirsich laktosefrei 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/hirz-joghurt-ohne-zuckerzusatz-mango-pfirsich-laktosefrei/p/7017042"
+    },
+    {
+     "name": "Hirz Joghurt 0% Birchermüesli 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/hirz-joghurt-0-birchermueesli-2x180g/p/3701275"
+    },
+    {
+     "name": "Hirz Joghurt 0% Aprikose 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/hirz-joghurt-0-aprikose/p/7371505"
+    },
+    {
+     "name": "Hirz Joghurt Vanille & Himbeer 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/hirz-joghurt-vanille-himbeer-2x180g/p/3081669"
+    },
+    {
+     "name": "Hirz Joghurt Schokolade 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/hirz-joghurt-schokolade-2x180g/p/4508470"
+    },
+    {
+     "name": "LC1 Joghurt ohne Zuckerzusatz Banane & Erdbeere laktosefrei 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/lc1-joghurt-ohne-zuckerzusatz-banane-erdbeere-laktosefrei/p/6627658"
+    },
+    {
+     "name": "Hirz Joghurt 0% Waldbeeren 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/hirz-joghurt-0-waldbeeren/p/3655118"
+    },
+    {
+     "name": "Hirz Joghurt Mocca 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/mokka-nuss/hirz-joghurt-mocca-2x180g/p/4508719"
+    },
+    {
+     "name": "Hirz Joghurt 0% Pfirsich Maracuja 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/hirz-joghurt-0-pfirsich-maracuja/p/4120653"
+    },
+    {
+     "name": "Hirz Joghurt Saison Mandarine 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/hirz-joghurt-saison-mandarine/p/6293520"
+    },
+    {
+     "name": "Hirz Joghurt Rhabarber 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/hirz-joghurt-rhabarber-2x180g/p/4217454"
+    },
+    {
+     "name": "Hirz Joghurt 0% Limette 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/hirz-joghurt-0-limette/p/6649708"
+    },
+    {
+     "name": "Hirz Jogurt 0% Himbeere 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/himbeer/hirz-jogurt-0-himbeere/p/7501683"
+    },
+    {
+     "name": "Hirz Joghurt Caramel 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/hirz-joghurt-caramel/p/4709379"
+    },
+    {
+     "name": "Hirz Joghurt 0% Zwetschge & Zimt 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/hirz-joghurt-0-zwetschge-zimt-2x180g/p/6014210"
+    },
+    {
+     "name": "Hirz Joghurt Stracciatella 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/hirz-joghurt-stracciatella-2x180g/p/3702352"
+    },
+    {
+     "name": "Hirz Joghurt Pfirsich & Himbeer 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/hirz-joghurt-pfirsich-himbeer-2x180g/p/3845457"
+    },
+    {
+     "name": "LC1 Joghurt Nature ohne Zuckerzusatz 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/lc1-joghurt-nature-ohne-zuckerzusatz/p/6076672"
+    },
+    {
+     "name": "Hirz Joghurt ohne Zuckerzusatz Banane & Himbeere laktosefrei 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/hirz-joghurt-ohne-zuckerzusatz-banane-himbeere-laktosefrei/p/7017045"
+    },
+    {
+     "name": "Hirz Joghurt Walliser Aprikosen 4x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/hirz-joghurt-walliser-aprikosen-4x180g/p/5746962"
+    },
+    {
+     "name": "LC1 Joghurt Heidelbeere Aronia Leinsamen 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/lc1-joghurt-heidelbeere-aronia-leinsamen/p/7582920"
     }
    ],
    "image": {
@@ -14712,6 +14846,14 @@
     {
      "name": "Isey Skyr Sweet Apple",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/isey-skyr-sweet-apple/p/7571818"
+    },
+    {
+     "name": "Isey Skyr High Protein Strawberry & Banana",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/isey-skyr-high-protein-strawberry-banana/p/7438058"
+    },
+    {
+     "name": "Isey Skyr High Protein Peach",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/isey-skyr-high-protein-peach/p/7438057"
     }
    ],
    "image": {
@@ -82755,14 +82897,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 47,
+   "points": 39,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Milch",
+   "ratedAs": "CH-Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
    "evidence": [
     "https://www.aktionis.ch/deals/cailler-creme-dessert-choco-au-lait-4x100g-54"
    ],
@@ -96487,6 +96629,10 @@
     {
      "name": "Saucen Halbrahm IP-Suisse",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/saucen-halbrahm-ip-suisse/p/6969130"
+    },
+    {
+     "name": "Halbrahm UHT IP-Suisse 3x125ml",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/halbrahm-uht-ip-suisse-3x125ml/p/6729857"
     }
    ],
    "image": {
@@ -97582,6 +97728,10 @@
     {
      "name": "Qualité & Prix Milchdrink Past",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/qualite-prix-milchdrink-past/p/7191794"
+    },
+    {
+     "name": "Magermilch UHT 0.1% IP-Suisse 6x1.5l",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/uht-milch/magermilch-uht-01-ip-suisse-6x15l/p/6849620"
     }
    ],
    "image": {
@@ -97906,6 +98056,54 @@
     {
      "name": "Naturaplan Bio Jogurt Bircher zuckerreduziert 2x180g",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/naturaplan-bio-jogurt-bircher-zuckerreduziert/p/7464423"
+    },
+    {
+     "name": "Natura Plan Bio Jogurt Dörrpflaume 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/natura-plan-bio-jogurt-doerrpflaume/p/7516505"
+    },
+    {
+     "name": "Natura Plan Bio Jogurt Erdbeere Vanille 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/erdbeer/natura-plan-bio-jogurt-erdbeere-vanille/p/7559595"
+    },
+    {
+     "name": "Natura Plan Bio Jogurt Mango-Passionsfrucht 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/natura-plan-bio-jogurt-mango-passionsfrucht/p/7559598"
+    },
+    {
+     "name": "Naturaplan Bio Fairtrade Jogurt Cappuccino 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/mokka-nuss/naturaplan-bio-fairtrade-jogurt-cappuccino/p/7516363"
+    },
+    {
+     "name": "Naturaplan Bio Fairtrade Jogurt Vanille ohne Zuckerzusatz 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/naturaplan-bio-fairtrade-jogurt-vanille-ohne-zuckerzusatz/p/7437312"
+    },
+    {
+     "name": "Naturaplan Bio Jogurt Feige-Orange ohne Zuckerzusatz 2x150g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/naturaplan-bio-jogurt-feige-orange-ohne-zuckerzusatz/p/7437313"
+    },
+    {
+     "name": "Naturaplan Bio Jogurt Heidelbeer zuckerreduziert 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/naturaplan-bio-jogurt-heidelbeer-zuckerreduziert/p/7464422"
+    },
+    {
+     "name": "Naturaplan Bio Jogurt Mango zuckerreduziert 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/naturaplan-bio-jogurt-mango-zuckerreduziert/p/7463707"
+    },
+    {
+     "name": "Naturaplan Bio Fairtrade Jogurt Mango 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/naturaplan-bio-fairtrade-jogurt-mango/p/6690329"
+    },
+    {
+     "name": "Naturaplan Bio Fairtrade Jogurt Stracciatella 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/naturaplan-bio-fairtrade-jogurt-stracciatella/p/6693199"
+    },
+    {
+     "name": "Bio Jogurt Himbeer zuckerreduziert",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/himbeer/bio-jogurt-himbeer-zuckerreduziert/p/7464424"
+    },
+    {
+     "name": "Bio Jogurt Vanille zuckerreduziert",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/bio-jogurt-vanille-zuckerreduziert/p/7465098"
     }
    ],
    "image": {
@@ -98452,6 +98650,14 @@
     {
      "name": "Jogurt Zitrone 2x180g",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/jogurt-zitrone/p/3080182"
+    },
+    {
+     "name": "Fairtrade Jogurt Birchermüesli 2x180g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/fairtrade-jogurt-birchermueesli/p/6077546"
+    },
+    {
+     "name": "Fairtrade Jogurt Birchermüesli",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/fairtrade-jogurt-birchermueesli/p/6077581"
     }
    ],
    "image": {
@@ -106690,21 +106896,21 @@
    "label": "Coop High Protein Flan Caramel",
    "examples": "High Protein Flan Caramel 2x150g",
    "packName": "Coop High Protein Flan Caramel",
-   "origin": null,
-   "kind": "estimate",
-   "grade": null,
-   "points": 47,
+   "origin": "Schweiz",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 39,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Milch",
+   "ratedAs": "CH-Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/high-protein-flan-caramel/p/7103643"
    ],
-   "confidence": "low",
+   "confidence": "high",
    "sorts": [
     "pudding",
     "protein-dessert"
@@ -106805,14 +107011,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 47,
+   "points": 39,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Milch",
+   "ratedAs": "CH-Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/nestle-yaos-high-protein-joghurt-pfirsich-passionsfrucht/p/7501621",
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/nestle-yaos-high-protein-jogurt-heidelbeere/p/7501622",
@@ -150465,7 +150671,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Gelatine. Angenommen ist das EU-Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Gelatine. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/rahm-spezialitaeten/emmi-qimiq-rahm-basis/p/3081751",
     "https://world.openfoodfacts.org/product/7610900153206"
@@ -151222,21 +151428,21 @@
    "label": "Prix Garantie Saurer Halbrahm",
    "examples": "Prix Garantie Saurer Halbrahm",
    "packName": "Prix Garantie Saurer Halbrahm",
-   "origin": null,
-   "kind": "estimate",
-   "grade": null,
-   "points": 47,
+   "origin": "Schweiz",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 39,
    "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Milch",
+   "ratedAs": "CH-Gesetzgebung, Milch",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/rahm-spezialitaeten/prix-garantie-saurer-halbrahm/p/7518187"
    ],
-   "confidence": "low",
+   "confidence": "high",
    "sorts": [
     "sauerrahm"
    ],
@@ -151324,9 +151530,9 @@
    "label": "natürli Hüttenkäse",
    "examples": "natürli Hüttenkäse",
    "packName": "natürli Hüttenkäse",
-   "origin": null,
-   "kind": "estimate",
-   "grade": null,
+   "origin": "Schweiz",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
    "points": 39,
    "aliScore": null,
    "ratedAs": "CH-Gesetzgebung, Milch",
@@ -151334,11 +151540,11 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/huettenkaese/natuerli-huettenkaese/p/7295453"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "sorts": [
     "huettenkaese"
    ],
@@ -151772,21 +151978,21 @@
    "label": "natürli Bio Eier roh",
    "examples": "Bio Eier 53g+ 6er",
    "packName": "natürli Bio Eier roh",
-   "origin": null,
-   "kind": "estimate",
+   "origin": "Schweiz",
+   "kind": "floor",
    "grade": null,
-   "points": 28,
+   "points": 25,
    "aliScore": null,
-   "ratedAs": "EU-Bio, STS 2023",
+   "ratedAs": "RAUS, STS 2023",
    "sourceId": "coop-tierwohlmatrix-2023",
    "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Eier. Bio-Produkte erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023.",
+   "note": "Laut Produktangaben: Eier (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/bio-eier-53g-6er/p/7036700"
    ],
-   "confidence": "low",
+   "confidence": "medium",
    "sorts": [],
    "search": null,
    "links": [
@@ -156415,9 +156621,9 @@
    "label": "Nestlé Leite Condensado",
    "examples": "Nestlé Leite Condensado Tradicional",
    "packName": "Nestlé Leite Condensado",
-   "origin": null,
-   "kind": "estimate",
-   "grade": null,
+   "origin": "EU",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
    "points": 47,
    "aliScore": null,
    "ratedAs": "EU Gesetzgebung, Milch",
@@ -156425,11 +156631,11 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Laut Produktangaben: Milchprodukte (EU, ohne Label). Übernommen von dieser Zutat.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/spezialmilch/nestle-leite-condensado-tradicional/p/7242902"
    ],
-   "confidence": "low",
+   "confidence": "high",
    "sorts": [
     "kondensmilch"
    ],
@@ -164704,6 +164910,40 @@
     {
      "name": "Skyr Drink Mango & Passion",
      "url": "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/skyr-drink-mango-passion/p/7021097"
+    }
+   ]
+  },
+  {
+   "id": "coc8e9dae2",
+   "store": "coop",
+   "category": "yogurt_quark",
+   "fishType": null,
+   "label": "Coop Fine Food Crème Caramel Beurre Salé",
+   "examples": "Fine Food Crème Caramel Beurre Salé 2x120g",
+   "packName": "Coop Fine Food Crème Caramel Beurre Salé",
+   "origin": "EU",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 47,
+   "aliScore": null,
+   "ratedAs": "EU Gesetzgebung, Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Laut Produktangaben: Milchprodukte (EU, ohne Label). Übernommen von dieser Zutat. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "evidence": [
+    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/fine-food-creme-caramel-beurre-sale-2x120g/p/6433069"
+   ],
+   "confidence": "high",
+   "sorts": [
+    "pudding"
+   ],
+   "search": null,
+   "links": [
+    {
+     "name": "Fine Food Crème Caramel Beurre Salé 2x120g",
+     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/fine-food-creme-caramel-beurre-sale-2x120g/p/6433069"
     }
    ]
   },

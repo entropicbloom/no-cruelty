@@ -24375,7 +24375,7 @@
     "origin": "nicht angegeben"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/rahm-spezialitaeten/emmi-qimiq-rahm-basis/p/3081751",
    "https://world.openfoodfacts.org/product/7610900153206"
@@ -24390,7 +24390,7 @@
    }
   ],
   "confidence": "medium",
-  "note": "Open Food Facts: Halbrahm, Speisegelatine; Herkunft nicht angegeben."
+  "note": "Halbrahm, Speisegelatine; Herkunft nicht angegeben. Hergestellt in der Schweiz laut Produktseite coop.ch vom 22.12.2026."
  },
  {
   "store": "coop",
@@ -25101,11 +25101,11 @@
    {
     "ingredient": "Halbrahm",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Rahm (Schweiz)»)"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/rahm-spezialitaeten/prix-garantie-saurer-halbrahm/p/7518187"
   ],
@@ -25114,11 +25114,12 @@
     "name": "Prix Garantie Saurer Halbrahm",
     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/rahm-spezialitaeten/prix-garantie-saurer-halbrahm/p/7518187",
     "seen": "Coop-Onlinesortiment 2026-12-22",
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "ean": "7627538261722"
    }
   ],
-  "confidence": "low",
-  "note": "Keine Packung dieses Prix-Garantie-Bechers gelesen."
+  "confidence": "high",
+  "note": "Zutaten und Herkunft laut Produktseite coop.ch vom 22.12.2026."
  },
  {
   "store": "coop",
@@ -25203,8 +25204,8 @@
    {
     "ingredient": "Milch",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Magermilch (Schweiz), Vollmilch (Schweiz), Rahm (Schweiz)»)"
    }
   ],
   "producedIn": "Schweiz",
@@ -25217,12 +25218,13 @@
     "name": "natürli Hüttenkäse",
     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/huettenkaese/natuerli-huettenkaese/p/7295453",
     "seen": "coop.ch Sortimentsliste 2026-12-22",
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "ean": "7640134523087"
    }
   ],
   "replaces": [],
-  "confidence": "medium",
-  "note": "Laut coop.ch-Liste vom 22.12.2026. Zutaten und Herkunft der Milch nicht gelesen. Die Liste führt die Schweiz als Herkunft bzw. es ist eine Schweizer Käserei; das belegt nur die Herstellung, nicht die Milch. natürli ist eine Regionalmarke aus dem Zürcher Oberland, die Milchherkunft wurde nicht gelesen."
+  "confidence": "high",
+  "note": "Zutaten und Herkunft laut Produktseite coop.ch vom 22.12.2026."
  },
  {
   "store": "coop",
@@ -25676,11 +25678,11 @@
    {
     "ingredient": "Bio-Eier",
     "species": "eggs",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Produktionsland laut Produktseite coop.ch)"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/bio-eier-53g-6er/p/7036700"
   ],
@@ -25689,11 +25691,12 @@
     "name": "Bio Eier 53g+ 6er",
     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-roh/bio-eier-53g-6er/p/7036700",
     "seen": "Coop-Onlinesortiment 2026-12-22",
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "ean": "7640102516813"
    }
   ],
-  "confidence": "low",
-  "note": "«Bio» laut Produktname, Herkunft, Haltung und Bio-Verband nicht belegt."
+  "confidence": "medium",
+  "note": "Bio laut Produktseite coop.ch vom 22.12.2026, Produktionsland Schweiz. Ein Bio-Verband (Knospe) ist nicht genannt."
  },
  {
   "store": "coop",
@@ -30645,11 +30648,11 @@
    {
     "ingredient": "Kondensmilch",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "EU ohne Label",
+    "origin": "Spanien («Milch (Spanien)»)"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Spanien",
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/spezialmilch/nestle-leite-condensado-tradicional/p/7242902"
   ],
@@ -30658,11 +30661,12 @@
     "name": "Nestlé Leite Condensado Tradicional",
     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/spezialmilch/nestle-leite-condensado-tradicional/p/7242902",
     "seen": "Coop-Onlinesortiment 2026-12-22",
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "ean": "5601001120503"
    }
   ],
-  "confidence": "low",
-  "note": "Herkunft nicht angegeben."
+  "confidence": "high",
+  "note": "Zutaten und Herkunft laut Produktseite coop.ch vom 22.12.2026."
  },
  {
   "store": "coop",
@@ -39417,5 +39421,45 @@
   "replaces": [],
   "confidence": "medium",
   "note": "Coop führt das Getränk unter der Marke Emmi Energy Milk. Emmi-FAQ: für Produkte der Marke Emmi nur Rohmilch aus der Schweiz. Kein Label belegt."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Coop Fine Food Crème Caramel Beurre Salé",
+  "sorts": [
+   "pudding"
+  ],
+  "examples": [
+   "Fine Food Crème Caramel Beurre Salé 2x120g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch und Rahm",
+    "species": "milk",
+    "standard": "EU ohne Label",
+    "origin": "Frankreich («Milch (Frankreich), Rahm (Frankreich)»)"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "Frankreich («Eier* (Frankreich)»)"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/fine-food-creme-caramel-beurre-sale-2x120g/p/6433069"
+  ],
+  "products": [
+   {
+    "name": "Fine Food Crème Caramel Beurre Salé 2x120g",
+    "ean": "7624841036528",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/fine-food-creme-caramel-beurre-sale-2x120g/p/6433069",
+    "seen": "Coop-Onlinesortiment 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "confidence": "high",
+  "note": "Zutaten und Herkunft laut Produktseite coop.ch vom 22.12.2026."
  }
 ]
