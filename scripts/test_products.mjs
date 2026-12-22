@@ -52,6 +52,9 @@ try {
   // a short word is not the start of another one: an apple is no Galak
   for (const pack of [{ shop: "coop", name: "Gala", nameDe: "Gala Äpfel", words: ["Schweiz"] }, { name: "Apfel Gala" }])
     assert(!find(pack).hits.some((h) => /galak/i.test(h.product.l)), "Gala is not Galak");
+  // but its inflections are the same word
+  assert.match(find({ shop: "migros", name: "Cevapcici", nameDe: "Rind-Cevapcici" }).hits[0].product.l, /Migros.*Cevapcici/);
+  assert.equal(find({ shop: "coop", name: "Cipollata", nameDe: "Kalb Cipollata", words: ["Kalb"] }).hits[0].product.s, "coop");
   // without a brand that fits, a hit is marked as approximate
   assert(find({ name: "Meersalz" }).hits.every((h) => !h.brand));
   assert(find(cases[1][0]).hits[0].brand);

@@ -528,7 +528,7 @@ for i in researched:
         "id": i["id"], "s": i["store"], "c": i["category"], "l": i["label"], "k": i["kind"], "g": i.get("grade"), "p": i.get("points"),
         "a": i.get("aliScore"), "gone": i["id"] in _h, "n": sorted({n.strip() for n in names if n.strip() and n.strip() != i["label"]}),
         # no page of its own to link to: the card shows basis, note and source itself
-        **({"r": i.get("ratedAs"), "t": i.get("note") or i.get("basis"), "u": i.get("basisUrl") or i.get("sourceUrl")} if i["id"] in _h else {}),
+        **({"r": i.get("ratedAs"), "t": i.get("note") or i.get("basis"), "u": i.get("sourceUrl") or i.get("basisUrl")} if i["id"] in _h else {}),
         "e": sorted({e.lstrip("0") for e in eans}),
     }.items() if v})
 (ROOT / "data" / "scan-products.json").write_text(json.dumps(products, ensure_ascii=False, separators=(",", ":")) + "\n")

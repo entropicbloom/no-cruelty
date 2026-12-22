@@ -139,7 +139,8 @@ function fit(q: string, t: string): number {
   if (q === t) return 1;
   const [a, b] = q.length < t.length ? [q, t] : [t, q];
   if (a.length < 4 || SHOPS.has(a)) return 0;
-  if (a.length === 4 && b.length < 7) return 0; // «Gala» is not «Galak», but «Rind» is in «Rindfleisch»
+  // «Gala» is not «Galak», but «Rinds» is «Rind» and «Rindfleisch» holds it
+  if (a.length === 4 && b.length < 7) return b.startsWith(a) && /^(s|n|e|r|en|er)$/.test(b.slice(4)) ? 0.9 : 0;
   if (b.startsWith(a) || b.endsWith(a)) return a.length / b.length > 0.6 ? 0.9 : 0.7;
   if (a.length >= 5 && b.includes(a)) return 0.6;
   // one wrong letter in a long word
