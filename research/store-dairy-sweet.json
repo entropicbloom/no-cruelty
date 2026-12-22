@@ -2040,15 +2040,16 @@
   ],
   "ingredients": [
    {
-    "ingredient": "Milch",
+    "ingredient": "Magermilch",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "Knospe",
+    "origin": "Schweiz («Magermilch (CH)*», Knospe auf Migipedia)"
    }
   ],
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
+   "https://migipedia.migros.ch/de/204570300000",
    "https://world.openfoodfacts.org/product/7613404763445"
   ],
   "products": [
@@ -2061,8 +2062,8 @@
    }
   ],
   "replaces": [],
-  "confidence": "low",
-  "note": "Nur Vorderseite lesbar (Foto 2022): Logo Migros Bio mit Schweizerkreuz, Fairtrade. Ob die Knospe auf der Packung steht und woher die Milch kommt, ist nicht belegt, deshalb kein Bio-Standard gesetzt."
+  "confidence": "high",
+  "note": "Migipedia (2026-12-22): Labels «Bio Suisse Knospe» und «Swissness», Magermilch und Vollmilchpulver aus der Schweiz."
  },
  {
   "store": "migros",
@@ -2284,8 +2285,7 @@
    "Emmi Caffè Latte Macchiato",
    "Emmi Caffè Latte Cappuccino",
    "Emmi Caffè Latte Vanilla",
-   "Emmi Caffè Latte Double Zero",
-   "Emmi Caffè Latte High Protein"
+   "Emmi Caffè Latte Double Zero"
   ],
   "ingredients": [
    {
@@ -2331,20 +2331,6 @@
     "ean": "7610900292745",
     "url": "https://world.openfoodfacts.org/product/7610900292745",
     "seen": "Open Food Facts, Foto 2026-02",
-    "checked": "2026-12-17"
-   },
-   {
-    "name": "Emmi Caffè Latte High Protein",
-    "ean": "7610900237654",
-    "url": "https://world.openfoodfacts.org/product/7610900237654",
-    "seen": "Open Food Facts, Foto 2026-11",
-    "checked": "2026-12-17"
-   },
-   {
-    "name": "Emmi Caffè Latte 26 g Protein Coffee",
-    "ean": "7610900876969",
-    "url": "https://world.openfoodfacts.org/product/7610900876969",
-    "seen": "Open Food Facts, Foto 2026-07",
     "checked": "2026-12-17"
    },
    {
@@ -5729,8 +5715,7 @@
    "Emmi Caffè Latte Macchiato",
    "Emmi Caffè Latte Double Zero",
    "Emmi Caffè Latte Espresso",
-   "Emmi Caffè Latte Balance",
-   "Emmi Caffè Latte High Protein"
+   "Emmi Caffè Latte Balance"
   ],
   "ingredients": [
    {
@@ -5749,7 +5734,6 @@
    "https://world.openfoodfacts.org/product/7610900292868",
    "https://world.openfoodfacts.org/product/7610900232222",
    "https://world.openfoodfacts.org/product/7610900292806",
-   "https://world.openfoodfacts.org/product/7610900237654",
    "https://group.emmi.com/che/en/brands/faq/emmi-caffe-latte"
   ],
   "products": [
@@ -5793,13 +5777,6 @@
     "ean": "7610900292806",
     "url": "https://world.openfoodfacts.org/product/7610900292806",
     "seen": "Open Food Facts, Foto 2026-04",
-    "checked": "2026-12-17"
-   },
-   {
-    "name": "Emmi Caffè Latte High Protein",
-    "ean": "7610900237654",
-    "url": "https://world.openfoodfacts.org/product/7610900237654",
-    "seen": "Open Food Facts, Foto 2026-11",
     "checked": "2026-12-17"
    }
   ],

@@ -1,0 +1,3475 @@
+[
+ {
+  "store": "migros",
+  "category": "baby",
+  "brandLabel": "Holle Demeter Little Farm Biscuits",
+  "sorts": [
+   "babysnack"
+  ],
+  "examples": [
+   "Holle Little Farm Biscuits"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Demeter-Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Demeter)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/holle",
+   "https://world.openfoodfacts.org/product/7640230490726"
+  ],
+  "products": [
+   {
+    "name": "Holle Little Farm Biscuits",
+    "ean": "7640230490726",
+    "url": "https://world.openfoodfacts.org/product/7640230490726",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Foto 2026: Butter in Demeter-Qualität, keine Herkunft. Produktionsland nicht gelesen, darum weder Demeter (gilt nur für Schweizer Produktion) noch EU-Bio gesetzt. Holle ist auf der Migros-Markenseite geführt, das Produkt selbst nicht im Laden belegt."
+ },
+ {
+  "store": "migros",
+  "category": "baby",
+  "brandLabel": "babybio Petits Boudoirs",
+  "sorts": [
+   "babysnack"
+  ],
+  "examples": [
+   "babybio Petits Boudoirs"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "EU-Bio",
+    "origin": "Frankreich (Bio)"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/babybio",
+   "https://world.openfoodfacts.org/product/3288131500201"
+  ],
+  "products": [
+   {
+    "name": "babybio Petits Boudoirs",
+    "ean": "3288131500201",
+    "url": "https://world.openfoodfacts.org/product/3288131500201",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "babybio ist auf der Migros-Markenseite geführt; Produkt selbst nicht im Laden belegt. Zutaten: œufs entiers de France 18%."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Alnatura Bio Guetzli",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Alnatura Dinkel Mandel Spekulatius",
+   "Alnatura Schoko Butterkeks Zartbitter",
+   "Alnatura Dinkel Doppelkeks"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter oder Milchpulver",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420175112",
+   "https://world.openfoodfacts.org/product/4104420251533",
+   "https://world.openfoodfacts.org/product/4104420053922"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Dinkel Mandel Spekulatius",
+    "ean": "4104420175112",
+    "url": "https://world.openfoodfacts.org/product/4104420175112",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Schoko Butterkeks Zartbitter",
+    "ean": "4104420251533",
+    "url": "https://world.openfoodfacts.org/product/4104420251533",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Dinkel Doppelkeks",
+    "ean": "4104420053922",
+    "url": "https://world.openfoodfacts.org/product/4104420053922",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Dinkel Doppelkeks Kakao",
+    "ean": "42247111",
+    "url": "https://world.openfoodfacts.org/product/42247111",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Dinkel Mandeltaler",
+    "ean": "4104420053366",
+    "url": "https://world.openfoodfacts.org/product/4104420053366",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Dinkel Gebäck mit Vollmilchschokolade",
+    "ean": "4104420054509",
+    "url": "https://world.openfoodfacts.org/product/4104420054509",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. Spekulatius mit Butter; einzelne Sorten enthalten auch Eigelbpulver. Ergänzt die Zeile «Alnatura Dinkel Butterkeks»."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Alnatura Bio Waffeln",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Alnatura Dinkel Eierwaffeln",
+   "Alnatura Honigwaffeln",
+   "Alnatura Mini Karamell Waffeln"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   },
+   {
+    "ingredient": "Milchpulver",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420240742",
+   "https://world.openfoodfacts.org/product/4104420252608",
+   "https://world.openfoodfacts.org/product/4104420244818"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Dinkel Eierwaffeln",
+    "ean": "4104420240742",
+    "url": "https://world.openfoodfacts.org/product/4104420240742",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Honigwaffeln",
+    "ean": "4104420252608",
+    "url": "https://world.openfoodfacts.org/product/4104420252608",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Mini Karamell Waffeln",
+    "ean": "4104420244818",
+    "url": "https://world.openfoodfacts.org/product/4104420244818",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Alnatura Bio Reis- und Maiswaffeln mit Schokolade oder Joghurt",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Alnatura Schoko-Reiswaffeln Kokos",
+   "Alnatura Schoko-Reiswaffeln",
+   "Alnatura Reiswaffeln Joghurt-Erdbeer"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilchschokolade oder Joghurtüberzug",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420054363",
+   "https://world.openfoodfacts.org/product/4104420053069",
+   "https://world.openfoodfacts.org/product/4104420232884"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Schoko-Reiswaffeln Kokos",
+    "ean": "4104420054363",
+    "url": "https://world.openfoodfacts.org/product/4104420054363",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Schoko-Reiswaffeln",
+    "ean": "4104420053069",
+    "url": "https://world.openfoodfacts.org/product/4104420053069",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Reiswaffeln Joghurt-Erdbeer",
+    "ean": "4104420232884",
+    "url": "https://world.openfoodfacts.org/product/4104420232884",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Schoko Reis Minis",
+    "ean": "4104420265493",
+    "url": "https://world.openfoodfacts.org/product/4104420265493",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Mais Minis",
+    "ean": "11044204",
+    "url": "https://world.openfoodfacts.org/product/11044204",
+    "seen": "Open Food Facts, Foto 2025-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Alnatura Bio Lebkuchen",
+  "sorts": [
+   "lebkuchen"
+  ],
+  "examples": [
+   "Alnatura Feine Oblaten-Lebkuchen",
+   "Alnatura Mini Schoko-Lebkuchen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420005280",
+   "https://world.openfoodfacts.org/product/4104420007987"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Feine Oblaten-Lebkuchen",
+    "ean": "4104420005280",
+    "url": "https://world.openfoodfacts.org/product/4104420005280",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Mini Schoko-Lebkuchen",
+    "ean": "4104420007987",
+    "url": "https://world.openfoodfacts.org/product/4104420007987",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "M-Classic Butterweggli (IP-SUISSE Mehl)",
+  "sorts": [
+   "brioche"
+  ],
+  "examples": [
+   "M-Classic Frischback Butterweggli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butterreinfett und Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier (Bodenhaltung)",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7616700027112"
+  ],
+  "products": [
+   {
+    "name": "M-Classic Frischback Butterweggli",
+    "ean": "7616700027112",
+    "url": "https://world.openfoodfacts.org/product/7616700027112",
+    "seen": "Open Food Facts, Foto 2023-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste (2023): IP-SUISSE nur beim Weizenmehl, Vollei aus Bodenhaltung ohne Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Migros Bio Bündner Nusstorte und Königskuchen",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Migros Bio Bündner Nusstorte",
+   "Migros Bio Gâteau des Rois"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Rahm",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Zutatenlisten)"
+   },
+   {
+    "ingredient": "Bio-Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186106477",
+   "https://world.openfoodfacts.org/product/7613269479048"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Bündner Nusstorte",
+    "ean": "7623186106477",
+    "url": "https://world.openfoodfacts.org/product/7623186106477",
+    "seen": "Open Food Facts, Foto 2024-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Bio Gâteau des Rois",
+    "ean": "7613269479048",
+    "url": "https://world.openfoodfacts.org/product/7613269479048",
+    "seen": "Open Food Facts, Foto 2022-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Nusstorte: Butter (Schweiz). Königskuchen: Butter aus Schweizer Bio-Produktion laut Fussnote. Ei ohne Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Migros Bio Nuss-Stängeli Vollkorn, Choco Cookies und Zwieback",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Migros Bio Haselnuss-Stängeli Vollkorn",
+   "Migros Bio Choco Cookies",
+   "Migros Bio Zwieback"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Magermilchpulver",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz («Aus Schweizer Bio-Produktion»)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7617400037623",
+   "https://world.openfoodfacts.org/product/7617400037784",
+   "https://world.openfoodfacts.org/product/7617400033342"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Haselnuss-Stängeli Vollkorn",
+    "ean": "7617400037623",
+    "url": "https://world.openfoodfacts.org/product/7617400037623",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Bio Choco Cookies",
+    "ean": "7617400037784",
+    "url": "https://world.openfoodfacts.org/product/7617400037784",
+    "seen": "Open Food Facts, Foto 2022-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Bio Zwieback",
+    "ean": "7617400033342",
+    "url": "https://world.openfoodfacts.org/product/7617400033342",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Fotos 2022: Magermilchpulver mit ** «Aus Schweizer Bio-Produktion», keine Knospe sichtbar."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Migros Bio Lebkuchen",
+  "sorts": [
+   "lebkuchen"
+  ],
+  "examples": [
+   "Migros Bio Elisen-Lebkuchen",
+   "Migros Bio Délices de pain d’épice"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eiweiss (Freiland)",
+    "species": "eggs",
+    "standard": "EU-Bio",
+    "origin": "Ausländische Bio-Produktion, hergestellt in Deutschland"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4006780076859",
+   "https://world.openfoodfacts.org/product/4006780059616"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Elisen-Lebkuchen",
+    "ean": "4006780076859",
+    "url": "https://world.openfoodfacts.org/product/4006780076859",
+    "seen": "Open Food Facts, Foto 2019-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Bio Délices de pain d’épice",
+    "ean": "4006780059616",
+    "url": "https://world.openfoodfacts.org/product/4006780059616",
+    "seen": "Open Food Facts, Foto 2023-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Elisen-Lebkuchen: Eiweiss aus Freilandhaltung, ausländische Bio-Produktion, Zertifizierung DE-ÖKO-001. Fotos 2019 und 2023."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Migros Bio Hafercookies und Löffelbiscuits",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Migros Bio Haferbiscuit",
+   "Migros Bio Löffelbiscuits"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "Ausländische Bio-Produktion, Land nicht angegeben"
+   },
+   {
+    "ingredient": "Bio-Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "Ausländische Bio-Produktion, Land nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312304921",
+   "https://world.openfoodfacts.org/product/7617027960908"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Haferbiscuit",
+    "ean": "7613312304921",
+    "url": "https://world.openfoodfacts.org/product/7613312304921",
+    "seen": "Open Food Facts, Foto 2022-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Bio Löffelbiscuits",
+    "ean": "7617027960908",
+    "url": "https://world.openfoodfacts.org/product/7617027960908",
+    "seen": "Open Food Facts, Foto 2022-08",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Fotos 2022: Butter und Ei «aus ausländischer Bio-Produktion». Butter nur in den Hafercookies; Löffelbiscuits mit Zertifizierung IT-BIO-009, Produktionsland nicht ausgeschrieben."
+ },
+ {
+  "store": "migros",
+  "category": "breaded",
+  "brandLabel": "Migros Bio Tofu-Piccata",
+  "sorts": [
+   "schnitzel"
+  ],
+  "examples": [
+   "Migros Bio Tofu-Piccata mit Kräutern",
+   "Migros Bio Vegi-Plätzli mit Ei und Käse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Bio-Käse, Milchprotein, Milchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186372582",
+   "https://world.openfoodfacts.org/product/7613269129967"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Tofu-Piccata mit Kräutern",
+    "ean": "7623186372582",
+    "url": "https://world.openfoodfacts.org/product/7623186372582",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Bio Vegi-Plätzli mit Ei und Käse",
+    "ean": "7613269129967",
+    "url": "https://world.openfoodfacts.org/product/7613269129967",
+    "seen": "Open Food Facts, Foto 2024-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vegetarisch. Zutaten: Vollei, Käse und Milchprotein «aus biologischer Landwirtschaft» ohne Land."
+ },
+ {
+  "store": "migros",
+  "category": "breaded",
+  "brandLabel": "Migros Bio Poulet-Nuggets",
+  "sorts": [
+   "nuggets"
+  ],
+  "examples": [
+   "Migros Bio Nuggets de poulet"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Pouletfleisch",
+    "species": "chicken",
+    "standard": "EU-Bio",
+    "origin": "Deutschland (Bio)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404860113"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Nuggets de poulet",
+    "ean": "7613404860113",
+    "url": "https://world.openfoodfacts.org/product/7613404860113",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten (OFF, Foto 2022): Pouletschenkelfleisch 55% (Allemagne), aus biologischer Landwirtschaft."
+ },
+ {
+  "store": "migros",
+  "category": "breaded",
+  "brandLabel": "Migros Bio Gemüse-Kartoffel-Plätzli",
+  "sorts": [
+   "schnitzel"
+  ],
+  "examples": [
+   "Migros Bio Gemüse-Kartoffel-Schnitzel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch- und Vollmilchpulver",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (CH, Knospe auf der Packung)"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Knospe auf der Packung, Herkunft nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186123528"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Gemüse-Kartoffel-Schnitzel",
+    "ean": "7623186123528",
+    "url": "https://world.openfoodfacts.org/product/7623186123528",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Foto 2026: Knospe auf der Front, Milchpulver (CH), Vollei und Eiweiss ohne Land."
+ },
+ {
+  "store": "migros",
+  "category": "charcuterie",
+  "brandLabel": "Migros Bio Ofenfleischkäse",
+  "sorts": [
+   "fleischkaese"
+  ],
+  "examples": [
+   "Migros Bio Ofenfleischkäse",
+   "Migros Bio Ofenfleischkäse Tranchen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "Knospe",
+    "origin": "Schweiz (Label «Bio Suisse Knospe» auf Migipedia)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/231040882020",
+   "https://world.openfoodfacts.org/product/2155634005001",
+   "https://world.openfoodfacts.org/product/2155634005209"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Ofenfleischkäse",
+    "ean": "2155634005001",
+    "url": "https://world.openfoodfacts.org/product/2155634005001",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Bio Ofenfleischkäse Tranchen",
+    "ean": "2155634005209",
+    "url": "https://world.openfoodfacts.org/product/2155634005209",
+    "seen": "Open Food Facts, Foto 2019-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Migipedia (2026-12-22) zeigt das Label «Bio Suisse Knospe», Zutaten aus der Schweiz. Thekenpackung 2022: Migros Bio mit Schweizerkreuz, Symbol Schwein."
+ },
+ {
+  "store": "migros",
+  "category": "charcuterie",
+  "brandLabel": "IP-SUISSE Bündner Rohschinken",
+  "sorts": [
+   "rohschinken"
+  ],
+  "examples": [
+   "Spécialité Suisse Bündner Rohschinken IP-SUISSE"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "IP-Suisse",
+    "origin": "Schweiz (IP-SUISSE laut Angebot)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aktionis.ch/deals/specialite-suisse-bundner-rohschinken-ip-suisse-44"
+  ],
+  "products": [
+   {
+    "name": "Spécialité Suisse Bündner Rohschinken IP-SUISSE",
+    "url": "https://www.aktionis.ch/deals/specialite-suisse-bundner-rohschinken-ip-suisse-44",
+    "seen": "Aktionis, Migros-Angebot Dezember 2026",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Aktionsseite Migros ab 17.12.2026 nennt IP-SUISSE, ohne Zutatenliste."
+ },
+ {
+  "store": "migros",
+  "category": "charcuterie",
+  "brandLabel": "IP-SUISSE Schüfeli und Nuss-Schinkli",
+  "sorts": [
+   "schinken"
+  ],
+  "examples": [
+   "Quick Nuss-Schinkli IP-SUISSE",
+   "Quick Schüfeli IP-SUISSE"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "IP-Suisse",
+    "origin": "Schweiz (IP-SUISSE laut Angebot)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aktionis.ch/deals/quick-nuss-schinkli-ip-suisse-48",
+   "https://www.aktionis.ch/deals/quick-schufeli-ip-suisse-48"
+  ],
+  "products": [
+   {
+    "name": "Quick Nuss-Schinkli IP-SUISSE",
+    "url": "https://www.aktionis.ch/deals/quick-nuss-schinkli-ip-suisse-48",
+    "seen": "Aktionis, Migros-Angebot Oktober 2026",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Quick Schüfeli IP-SUISSE",
+    "url": "https://www.aktionis.ch/deals/quick-schufeli-ip-suisse-48",
+    "seen": "Aktionis, Migros-Angebot Dezember 2026",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Aktionsseiten Migros nennen IP-SUISSE, ohne Zutatenliste."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Alnatura Bio Griechischer Ziegenkäse",
+  "sorts": [
+   "ziegenkaese"
+  ],
+  "examples": [
+   "Alnatura Griechischer Ziegenkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Ziegen- und Schafmilch",
+    "species": "milk",
+    "standard": "andere Milch",
+    "origin": "Griechenland laut Name, Ziegen- und Schafmilch"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420208988"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Griechischer Ziegenkäse",
+    "ean": "4104420208988",
+    "url": "https://world.openfoodfacts.org/product/4104420208988",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Alnatura Bio Hirtenkäse",
+  "sorts": [
+   "salatkaese"
+  ],
+  "examples": [
+   "Alnatura Hirtenkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420231498"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Hirtenkäse",
+    "ean": "4104420231498",
+    "url": "https://world.openfoodfacts.org/product/4104420231498",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Alnatura Bio Schokolade",
+  "sorts": [
+   "milchschokolade",
+   "weisse-schokolade"
+  ],
+  "examples": [
+   "Alnatura Caramel Fleur de Sel Schokolade",
+   "Alnatura Limone Mohn Schokolade",
+   "Alnatura Kokos Zartbitter Schokolade"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchpulver, Rahm oder Butterfett",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420224445",
+   "https://world.openfoodfacts.org/product/4104420223882",
+   "https://world.openfoodfacts.org/product/4104420210936"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Caramel Fleur de Sel Schokolade",
+    "ean": "4104420224445",
+    "url": "https://world.openfoodfacts.org/product/4104420224445",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Limone Mohn Schokolade",
+    "ean": "4104420223882",
+    "url": "https://world.openfoodfacts.org/product/4104420223882",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Kokos Zartbitter Schokolade",
+    "ean": "4104420210936",
+    "url": "https://world.openfoodfacts.org/product/4104420210936",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Chocolat 64% Cacao",
+    "ean": "4104420222809",
+    "url": "https://world.openfoodfacts.org/product/4104420222809",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Espresso Schokolade",
+    "ean": "4104420223462",
+    "url": "https://world.openfoodfacts.org/product/4104420223462",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Good Mood Mix mit Milchschokolade",
+    "ean": "4104420219823",
+    "url": "https://world.openfoodfacts.org/product/4104420219823",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Alnatura Bio Pralinen und Konfekt",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "Alnatura Trüffel Pralinen",
+   "Alnatura Selection Pralinen aus Belgien",
+   "Alnatura Nougat Cashews"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchpulver, Rahm oder Butterfett",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420225992",
+   "https://world.openfoodfacts.org/product/4104420132627",
+   "https://world.openfoodfacts.org/product/4104420007963"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Trüffel Pralinen",
+    "ean": "4104420225992",
+    "url": "https://world.openfoodfacts.org/product/4104420225992",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Selection Pralinen aus Belgien",
+    "ean": "4104420132627",
+    "url": "https://world.openfoodfacts.org/product/4104420132627",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Nougat Cashews",
+    "ean": "4104420007963",
+    "url": "https://world.openfoodfacts.org/product/4104420007963",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Selection Kakao-Mandeln",
+    "ean": "4104420055605",
+    "url": "https://world.openfoodfacts.org/product/4104420055605",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Marzipan-Taler",
+    "ean": "4104420056008",
+    "url": "https://world.openfoodfacts.org/product/4104420056008",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Mohn Marzipan Konfekt",
+    "ean": "4104420179189",
+    "url": "https://world.openfoodfacts.org/product/4104420179189",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Alnatura Bio Schokoriegel",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Alnatura Cocos Riegel Vollmilch",
+   "Alnatura Coconut Riegel",
+   "Alnatura Café Biscuit Schokoriegel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilchschokolade",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/42100522",
+   "https://world.openfoodfacts.org/product/42143956",
+   "https://world.openfoodfacts.org/product/40045009"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Cocos Riegel Vollmilch",
+    "ean": "42100522",
+    "url": "https://world.openfoodfacts.org/product/42100522",
+    "seen": "Open Food Facts, Foto 2025-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Coconut Riegel",
+    "ean": "42143956",
+    "url": "https://world.openfoodfacts.org/product/42143956",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Café Biscuit Schokoriegel",
+    "ean": "40045009",
+    "url": "https://world.openfoodfacts.org/product/40045009",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "ice_cream",
+  "brandLabel": "Migros Bio Kaffee Rahmglace",
+  "sorts": [
+   "glace-becher"
+  ],
+  "examples": [
+   "Migros Bio Kaffee Rahmglace"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Vollmilch und Rahm",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz («Aus Schweizer Bio-Produktion»)"
+   },
+   {
+    "ingredient": "Bio-Vollei",
+    "species": "eggs",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz («Aus Schweizer Bio-Produktion»)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312315866"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Kaffee Rahmglace",
+    "ean": "7613312315866",
+    "url": "https://world.openfoodfacts.org/product/7613312315866",
+    "seen": "Open Food Facts, Foto 2021-08",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2021: Vollmilch, Rahm, Vollei und Magermilchpulver mit ** «Aus Schweizer Bio-Produktion». Keine Knospe sichtbar."
+ },
+ {
+  "store": "migros",
+  "category": "ready_meal",
+  "brandLabel": "Alnatura Bio Kartoffelpüree mit Röstzwiebeln",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "Alnatura Kartoffelpüree mit Röstzwiebeln"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilchpulver",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420208506"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Kartoffelpüree mit Röstzwiebeln",
+    "ean": "4104420208506",
+    "url": "https://world.openfoodfacts.org/product/4104420208506",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "ready_meal",
+  "brandLabel": "Alnatura Bio Buttergemüse (tiefgekühlt)",
+  "sorts": [],
+  "examples": [
+   "Alnatura Buttergemüse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420112209"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Buttergemüse",
+    "ean": "4104420112209",
+    "url": "https://world.openfoodfacts.org/product/4104420112209",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "ready_meal",
+  "brandLabel": "Migros Bio Pizza Antipasti",
+  "sorts": [
+   "pizza"
+  ],
+  "examples": [
+   "Migros Bio Pizza Antipasti"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse (Bio)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404657188"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Pizza Antipasti",
+    "ean": "7613404657188",
+    "url": "https://world.openfoodfacts.org/product/7613404657188",
+    "seen": "Open Food Facts, Foto 2023-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2023: nur Front, Herkunft des Käses nicht gelesen."
+ },
+ {
+  "store": "migros",
+  "category": "ready_meal",
+  "brandLabel": "Migros Bio Risotto Milanese",
+  "sorts": [],
+  "examples": [
+   "Migros Bio Risotto Milanese au safran"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Parmigiano Reggiano",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "Italien (Parmigiano Reggiano g.U.)"
+   },
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Bio), Knospe nicht gesehen"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404636800"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Risotto Milanese au safran",
+    "ean": "7613404636800",
+    "url": "https://world.openfoodfacts.org/product/7613404636800",
+    "seen": "Open Food Facts, Foto 2025-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten (2025): Parmigiano Reggiano 7%, Butter (Schweiz)."
+ },
+ {
+  "store": "migros",
+  "category": "ready_meal",
+  "brandLabel": "Migros Bio Kartoffelstock Flocken",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "Migros Bio Kartoffelstock Flocken"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (CH, Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312389966"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Kartoffelstock Flocken",
+    "ean": "7613312389966",
+    "url": "https://world.openfoodfacts.org/product/7613312389966",
+    "seen": "Open Food Facts, Foto 2024-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2024: Bio-Suisse-Knospe auf der Packung, Milchprotein (CH)."
+ },
+ {
+  "store": "migros",
+  "category": "ready_meal",
+  "brandLabel": "Migros Bio Pizza Spinaci e Mascarpone",
+  "sorts": [
+   "pizza"
+  ],
+  "examples": [
+   "Migros Bio Pizza spinaci e mascarpone"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse (Bio)",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz («Aus Schweizer Bio-Produktion»)"
+   },
+   {
+    "ingredient": "Mascarpone",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "Schweizer und ausländische Bio-Produktion"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4594413902410"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Pizza spinaci e mascarpone",
+    "ean": "4594413902410",
+    "url": "https://world.openfoodfacts.org/product/4594413902410",
+    "seen": "Open Food Facts, Foto 2021-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenfoto 2021: Schmelzkäsezubereitung mit ** (Schweizer Bio-Produktion), Mascarpone mit */** (gemischt). Keine Knospe sichtbar."
+ },
+ {
+  "store": "migros",
+  "category": "ready_meal",
+  "brandLabel": "Migros Bio Kartoffelstock frisch",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "Migros Bio Kartoffelstock frisch"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Milch, Butter, Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht ausgeschrieben gelesen"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404678886"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Kartoffelstock frisch",
+    "ean": "7613404678886",
+    "url": "https://world.openfoodfacts.org/product/7613404678886",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2022: Milch, Butter, Rahm mit **; die Erklärung zum Stern ist auf keinem Foto, darum offen."
+ },
+ {
+  "store": "migros",
+  "category": "sandwich",
+  "brandLabel": "Migros Bio Sandwich Käse",
+  "sorts": [],
+  "examples": [
+   "Migros Bio Sandwich mit Raclettekäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Raclettekäse (Bio)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404738948"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Sandwich mit Raclettekäse",
+    "ean": "7613404738948",
+    "url": "https://world.openfoodfacts.org/product/7613404738948",
+    "seen": "Open Food Facts, Foto 2022-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2022: Migros Bio, Raclettekäse, Herkunft nicht sichtbar."
+ },
+ {
+  "store": "migros",
+  "category": "snack",
+  "brandLabel": "Alnatura Bio Knuspergebäck und Käseknäcke",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Alnatura Knusper Gebäck",
+   "Alnatura Knuspergebäck Sesam",
+   "Alnatura Dinkelknäcke Käse Kürbiskern"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchpulver oder Käse",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420266780",
+   "https://world.openfoodfacts.org/product/4104420254411",
+   "https://world.openfoodfacts.org/product/4104420145986"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Knusper Gebäck",
+    "ean": "4104420266780",
+    "url": "https://world.openfoodfacts.org/product/4104420266780",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Knuspergebäck Sesam",
+    "ean": "4104420254411",
+    "url": "https://world.openfoodfacts.org/product/4104420254411",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Dinkelknäcke Käse Kürbiskern",
+    "ean": "4104420145986",
+    "url": "https://world.openfoodfacts.org/product/4104420145986",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "snack",
+  "brandLabel": "Migros Bio Gruyère-Plätzli",
+  "sorts": [
+   "quiche"
+  ],
+  "examples": [
+   "Migros Bio Gruyère-Plätzli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gruyère AOP, Molke, Butter",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Bio), Knospe nicht gesehen"
+   },
+   {
+    "ingredient": "Eier (Freiland)",
+    "species": "eggs",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Bio), Knospe nicht gesehen"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312339350"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Gruyère-Plätzli",
+    "ean": "7613312339350",
+    "url": "https://world.openfoodfacts.org/product/7613312339350",
+    "seen": "Open Food Facts, Foto 2023-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2023: Migros Bio mit Schweizerkreuz; Zutaten aus Schweizer Bio-Produktion, Vollei aus Freilandhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "soup_sauce",
+  "brandLabel": "Alnatura Bio Hühnerbouillon",
+  "sorts": [
+   "bouillon"
+  ],
+  "examples": [
+   "Alnatura Hühner Bouillon"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Huhn (Fleischpulver, Brühe, Fett)",
+    "species": "chicken",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420025905"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Hühner Bouillon",
+    "ean": "4104420025905",
+    "url": "https://world.openfoodfacts.org/product/4104420025905",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. Enthält auch Truthahnkarkasse."
+ },
+ {
+  "store": "migros",
+  "category": "soup_sauce",
+  "brandLabel": "Alnatura Bio Backerbsen",
+  "sorts": [
+   "suppen"
+  ],
+  "examples": [
+   "Alnatura Backerbsen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchpulver",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420020467"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Backerbsen",
+    "ean": "4104420020467",
+    "url": "https://world.openfoodfacts.org/product/4104420020467",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "soup_sauce",
+  "brandLabel": "Alnatura Bio Pesto Rosso, Verde und Calabrese",
+  "sorts": [
+   "pesto"
+  ],
+  "examples": [
+   "Alnatura Pesto Rosso",
+   "Alnatura Pesto Verde",
+   "Alnatura Pesto Calabrese"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hartkäse (Parmesan) und Ricotta",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   },
+   {
+    "ingredient": "Pecorino",
+    "species": "milk",
+    "standard": "andere Milch",
+    "origin": "Schafmilch (Pecorino), Land nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420257344",
+   "https://world.openfoodfacts.org/product/4104420031807",
+   "https://world.openfoodfacts.org/product/40045412"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Pesto Rosso",
+    "ean": "4104420257344",
+    "url": "https://world.openfoodfacts.org/product/4104420257344",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Pesto Verde",
+    "ean": "4104420031807",
+    "url": "https://world.openfoodfacts.org/product/4104420031807",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Pesto Calabrese",
+    "ean": "40045412",
+    "url": "https://world.openfoodfacts.org/product/40045412",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Alnatura Pesto Rosso mit Hartkäse",
+    "ean": "4104420218642",
+    "url": "https://world.openfoodfacts.org/product/4104420218642",
+    "seen": "Open Food Facts, Foto 2024-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "migros",
+  "category": "soup_sauce",
+  "brandLabel": "Alnatura Bio Thai-Curry-Kokos-Sauce",
+  "sorts": [],
+  "examples": [
+   "Alnatura Thai-Curry-Kokos Sauce"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchpulver",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-Bio (Import, Land nicht näher angegeben)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/alnatura",
+   "https://world.openfoodfacts.org/product/4104420212794"
+  ],
+  "products": [
+   {
+    "name": "Alnatura Thai-Curry-Kokos Sauce",
+    "ean": "4104420212794",
+    "url": "https://world.openfoodfacts.org/product/4104420212794",
+    "seen": "Open Food Facts, Foto 2024-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Alnatura ist auf der Migros-Markenseite geführt (Sitemap 17.12.2026); das einzelne Produkt im Laden nicht geprüft. Deutsche Bio-Marke mit EU-Bio-Logo. "
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Naturaplan Bio Grittibänz",
+  "sorts": [
+   "zopf"
+  ],
+  "examples": [
+   "Naturaplan Bio Grittibänz"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Butter",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Knospe auf der Packung, Herkunft nicht angegeben"
+   },
+   {
+    "ingredient": "Bio-Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Knospe auf der Packung, Herkunft nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627536991690"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Grittibänz",
+    "ean": "7627536991690",
+    "url": "https://world.openfoodfacts.org/product/7627536991690",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2026: Knospe auf der Packung. Zutaten Butter und Eier ohne Herkunft. Saisonartikel, nicht in der heutigen coop.ch-Liste."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Naturaplan Bio Brot mit Milch oder Ei, Zwieback",
+  "sorts": [],
+  "examples": [
+   "Naturaplan Bio Tessinerbrot",
+   "Naturaplan Bio Brot mit gekeimten Körnern",
+   "Naturaplan Bio Zwieback"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchpulver oder Butter",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (Knospe auf der Packung)"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Knospe auf der Packung, Herkunft nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627536160386",
+   "https://world.openfoodfacts.org/product/7613413888450",
+   "https://world.openfoodfacts.org/product/7611654227021",
+   "https://www.coop.ch/de/lebensmittel/brot-backwaren/baeckerei/bio-tessinerbrot/p/7180433"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Tessinerbrot",
+    "ean": "7627536160386",
+    "url": "https://world.openfoodfacts.org/product/7627536160386",
+    "seen": "Open Food Facts, Foto 2024-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Brot mit gekeimten Körnern",
+    "ean": "7613413888450",
+    "url": "https://world.openfoodfacts.org/product/7613413888450",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Zwieback",
+    "ean": "7611654227021",
+    "url": "https://world.openfoodfacts.org/product/7611654227021",
+    "seen": "Open Food Facts, Foto 2024-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto Tessinerbrot: Knospe. Vollmilchpulver, Magermilchpulver und Butter (Schweiz) laut Zutatenlisten. Nicht jede Sorte enthält Ei. Die dunkle Kruste (Couronne) mit Milchpulver ohne Herkunft ist nicht in dieser Zeile. Beim Tessinerbrot steht beim Ei kein Herkunftsstern. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Naturaplan Bio Haselnussrollen",
+  "sorts": [],
+  "examples": [
+   "Naturaplan Bio Haselnussrollen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Schweiz, Europa (Knospe auf der Packung)"
+   },
+   {
+    "ingredient": "Bio-Milchpulver",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Knospe auf der Packung, Herkunft nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610848898504",
+   "https://www.coop.ch/de/lebensmittel/brot-backwaren/kuchen-suessgebaeck/kuchen-toertchen/naturaplan-bio-haselnussrollen-3-stueck/p/3041085"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Haselnussrollen",
+    "ean": "7610848898504",
+    "url": "https://world.openfoodfacts.org/product/7610848898504",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2026: Knospe auf der Packung. Vollei (Schweiz, Europa), Milchpulver ohne Herkunft. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Naturaplan Bio Bündner Nusstorte",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Naturaplan Bio Bündner Nusstorte"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm und Butter",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (Zutatenliste)"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613379907103",
+   "https://www.coop.ch/de/lebensmittel/brot-backwaren/kuchen-suessgebaeck/kuchen-toertchen/naturaplan-bio-buendner-nusstorte/p/6102963"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Bündner Nusstorte",
+    "ean": "7613379907103",
+    "url": "https://world.openfoodfacts.org/product/7613379907103",
+    "seen": "Open Food Facts, Foto 2022-06",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten Rahm und Butter (Schweiz), Eier ohne Herkunft. Knospe nach Naturaplan-Regel (Schweizer Rohstoff belegt), Logo auf keinem Foto gesehen. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Naturaplan Bio Mini-Reiswaffeln mit Milchschokolade",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Naturaplan Bio Mini-Reiswaffeln Milchschokolade"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Vollmilchpulver",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "Bio, hergestellt in den Niederlanden, Herkunft der Milch nicht angegeben"
+   }
+  ],
+  "producedIn": "Niederlande",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627536249296",
+   "https://www.coop.ch/de/lebensmittel/brot-backwaren/cracker-knaeckebrot/reiswaffeln/naturaplan-bio-mini-reiswaffeln-milchschokolade/p/7200243"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Mini-Reiswaffeln Milchschokolade",
+    "ean": "7627536249296",
+    "url": "https://world.openfoodfacts.org/product/7627536249296",
+    "seen": "Open Food Facts, Foto 2025-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2025: «Hergestellt in den Niederlanden», alle Zutaten bio. In der EU hergestellt, darum EU-Bio. Keine Knospe lesbar. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "charcuterie",
+  "brandLabel": "Naturaplan Bio Kalbs-Cipollata",
+  "sorts": [
+   "cipollata"
+  ],
+  "examples": [
+   "Naturaplan Bio Kalbs-Cipollata"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Kalbfleisch",
+    "species": "veal",
+    "standard": "Knospe",
+    "origin": "Schweiz (Zutatentext in Open Food Facts)"
+   },
+   {
+    "ingredient": "Schweinefleisch und Speck",
+    "species": "pork",
+    "standard": "Knospe",
+    "origin": "Schweiz (Zutatentext in Open Food Facts)"
+   },
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (Zutatentext in Open Food Facts)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610829175808",
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/wuerste/grillwuerste/naturaplan-bio-kalbscipollata/p/7090609"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Kalbs-Cipollata",
+    "ean": "7610829175808",
+    "url": "https://world.openfoodfacts.org/product/7610829175808",
+    "seen": "Open Food Facts, ohne Fotodatum",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Zutaten (Text in Open Food Facts, ohne Foto): Kalbfleisch 41% (Schweiz), Milch 23% (Schweiz), Speck und Schweinefleisch 5% (Schweiz), alle bio. Knospe nach Naturaplan-Regel (Schweizer Rohstoff belegt), Logo auf keinem Foto gesehen. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "charcuterie",
+  "brandLabel": "Naturaplan Bio Bündner Coppa",
+  "sorts": [
+   "coppa"
+  ],
+  "examples": [
+   "Naturaplan Bio Bündner Coppa"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Schweinefleisch",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627536694690",
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/trockenfleisch-salami/salami-aufschnitt/naturaplan-bio-buendner-coppa/p/7264906"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Coppa",
+    "ean": "7627536694690",
+    "url": "https://world.openfoodfacts.org/product/7627536694690",
+    "seen": "Open Food Facts, ohne Fotodatum",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Keine Zutaten und keine Herkunft gefunden; «Bündner» legt die Herkunft des Fleisches nicht fest. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "charcuterie",
+  "brandLabel": "Naturaplan Bio Schüfeli",
+  "sorts": [
+   "schinken"
+  ],
+  "examples": [
+   "Bell Naturaplan Bio Quick Mini Schüfeli ca. 450 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Schweinefleisch",
+    "species": "pork",
+    "standard": "Knospe",
+    "origin": "Schweiz (Zutatenliste der Aktionsseite)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aktionis.ch/deals/bell-naturaplan-bio-quick-mini-schufeli-ca-450g-45",
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/speck-schinkli/schinkli-schuefeli/bell-naturaplan-bio-quick-mini-schuefeli-ca/p/7353218"
+  ],
+  "products": [
+   {
+    "name": "Bell Naturaplan Bio Quick Mini Schüfeli ca. 450 g",
+    "url": "https://www.aktionis.ch/deals/bell-naturaplan-bio-quick-mini-schufeli-ca-450g-45",
+    "seen": "Aktionis, Coop-Angebot Dezember 2026",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Aktionsseite Coop: Schweinefleisch (Schweiz). Knospe nach Naturaplan-Regel (Schweizer Rohstoff belegt), Logo auf keinem Foto gesehen. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "charcuterie",
+  "brandLabel": "Naturafarm Rippli geräucht",
+  "sorts": [
+   "schinken"
+  ],
+  "examples": [
+   "Naturafarm Rippli geräucht ca. 600 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "Naturafarm",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aktionis.ch/deals/naturafarm-rippli-geraucht-ca-600g-201",
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/speck-schinkli/schinkli-schuefeli/naturafarm-rippli-geraeucht-ca/p/3394038",
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/metzgete-innereien/naturafarm-rippli-geraeucht-ca/p/3067483"
+  ],
+  "products": [
+   {
+    "name": "Naturafarm Rippli geräucht ca. 600 g",
+    "url": "https://www.aktionis.ch/deals/naturafarm-rippli-geraucht-ca-600g-201",
+    "seen": "Aktionis, Coop-Angebot Dezember 2026",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Aktionsseite Coop: Marke Naturafarm, Schweinefleisch (Schweiz). Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "charcuterie",
+  "brandLabel": "Bell Bio Quick Rollschinkli",
+  "sorts": [
+   "schinken"
+  ],
+  "examples": [
+   "Bell Bio Quick Rollschinkli ca. 390 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Schweinefleisch",
+    "species": "pork",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Bio), Knospe nicht gesehen"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aktionis.ch/deals/bell-bio-quick-rollschinkli-ca-390g-7",
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/speck-schinkli/schinkli-schuefeli/bell-bio-quick-rollschinkli-ca/p/7290121"
+  ],
+  "products": [
+   {
+    "name": "Bell Bio Quick Rollschinkli ca. 390 g",
+    "url": "https://www.aktionis.ch/deals/bell-bio-quick-rollschinkli-ca-390g-7",
+    "seen": "Aktionis, Coop-Angebot Dezember 2026",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Aktionsseite Coop: Schweinefleisch (Schweiz), alle landwirtschaftlichen Zutaten bio. Kein Naturaplan im Namen und keine Knospe belegt. Coop führt das Produkt heute."
+ },
+ {
+  "store": "coop",
+  "category": "cheese",
+  "brandLabel": "Naturaplan Bio Appenzeller",
+  "sorts": [
+   "appenzeller"
+  ],
+  "examples": [
+   "Naturaplan Bio Appenzeller mild",
+   "Naturaplan Bio Appenzeller surchoix corsé",
+   "Naturaplan Bio Appenzeller"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/2410723004809",
+   "https://world.openfoodfacts.org/product/2112821004957",
+   "https://world.openfoodfacts.org/product/2112426004550",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/hartkaese-halbhartkaese/tilsiter-appenzeller/naturaplan-bio-appenzeller-mild-wuerzig-portion-ca220g/p/3080938",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/hartkaese-halbhartkaese/tilsiter-appenzeller/naturaplan-bio-appenzeller-kraeftig-wuerzig-ca/p/6548162"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Appenzeller mild",
+    "ean": "2410723004809",
+    "url": "https://world.openfoodfacts.org/product/2410723004809",
+    "seen": "Open Food Facts, Foto 2021-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Appenzeller surchoix corsé",
+    "ean": "2112821004957",
+    "url": "https://world.openfoodfacts.org/product/2112821004957",
+    "seen": "Open Food Facts, Foto 2019-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Appenzeller",
+    "ean": "2112426004550",
+    "url": "https://world.openfoodfacts.org/product/2112426004550",
+    "seen": "Open Food Facts, Foto 2019-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Knospe und Schweizerkreuz auf der Packung (Foto 2021). Ältere Fotos (2019 bis 2021), Sortiment nicht auf einer aktuellen Coop-Seite gesehen. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "cheese",
+  "brandLabel": "Naturaplan Bio Burrata",
+  "sorts": [
+   "burrata"
+  ],
+  "examples": [
+   "Naturaplan Bio Burrata"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "Italien (Milch und Rahm)"
+   }
+  ],
+  "producedIn": "Italien",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841993388"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Burrata",
+    "ean": "7624841993388",
+    "url": "https://world.openfoodfacts.org/product/7624841993388",
+    "seen": "Open Food Facts, Foto 2021-06",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste: Lait (Italie), crème (Italie); Genusstauglichkeitszeichen IT L547C CE, IT-BIO-009. Foto 2021. Nicht in der coop.ch-Liste vom 22.12.2026 (keine Filiale gewählt), Aktualität offen."
+ },
+ {
+  "store": "coop",
+  "category": "cheese",
+  "brandLabel": "Naturaplan Bio Paneer",
+  "sorts": [
+   "halloumi",
+   "protein-snack"
+  ],
+  "examples": [
+   "Naturaplan Bio Paneer 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Knospe (BioSuisse) auf der Packung, Land der Milch nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627538211291",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/hartkaese-halbhartkaese/weitere-kaesesorten/bio-paneer/p/7496326"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Paneer 200 g",
+    "ean": "7627538211291",
+    "url": "https://world.openfoodfacts.org/product/7627538211291",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Foto 2026: Knospe «BioSuisse», Aufdruck «High Protein», Zutaten Bio Milch. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Naturaplan Bio dunkle Schokolade mit Butterfett oder Milch",
+  "sorts": [],
+  "examples": [
+   "Naturaplan Bio Crémant",
+   "Naturaplan Bio Dunkle Schokolade Caramel Fleur de Sel",
+   "Naturaplan Bio Chocolat Crémant"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butterfett oder Milchpulver",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534622800",
+   "https://world.openfoodfacts.org/product/7627537004375"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Crémant",
+    "ean": "7627534622800",
+    "url": "https://world.openfoodfacts.org/product/7627534622800",
+    "seen": "Open Food Facts, Foto 2024-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Dunkle Schokolade Caramel Fleur de Sel",
+    "ean": "7627537004375",
+    "url": "https://world.openfoodfacts.org/product/7627537004375",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Chocolat Crémant",
+    "ean": "30021463",
+    "url": "https://world.openfoodfacts.org/product/30021463",
+    "seen": "Open Food Facts, Foto 2022-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Assortiment dunkle Schokoladen",
+    "ean": "7613413579266",
+    "url": "https://world.openfoodfacts.org/product/7613413579266",
+    "seen": "Open Food Facts, Foto 2022-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto Crémant: Knospe und Schweizerkreuz. Butterfett beziehungsweise Vollmilchpulver (Schweiz); beim Sortiment teils nur eine Sorte mit Butterfett. Reine dunkle Sorten ohne Milch sind nicht gemeint. Süsswaren sind in der coop.ch-Liste nur teilweise erfasst, Aktualität offen."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "Naturaplan Bio Praliné Honduras",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "Naturaplan Bio Praliné Honduras"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butterfett",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz («beurre fondu (Suisse)», Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534622855"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Praliné Honduras",
+    "ean": "7627534622855",
+    "url": "https://world.openfoodfacts.org/product/7627534622855",
+    "seen": "Open Food Facts, Foto 2023-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2023: Knospe, beurre fondu (Suisse). Süsswaren in der coop.ch-Liste nur teilweise erfasst, Aktualität offen."
+ },
+ {
+  "store": "coop",
+  "category": "ice_cream",
+  "brandLabel": "Naturaplan Bio Rahmglace",
+  "sorts": [
+   "glace-becher",
+   "glace-vanille",
+   "glace-stengel"
+  ],
+  "examples": [
+   "Naturaplan Bio Vanilla Doppelrahmglace",
+   "Naturaplan Bio Chocolate Doppelrahmglace",
+   "Naturaplan Mini Almond Bio"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch und Rahm",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613356828513",
+   "https://world.openfoodfacts.org/product/7613356828537",
+   "https://world.openfoodfacts.org/product/7613356828551",
+   "https://world.openfoodfacts.org/product/7627536468710",
+   "https://world.openfoodfacts.org/product/7613379565419",
+   "https://world.openfoodfacts.org/product/7624841918435",
+   "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/glace-dessert/glace-in-dosen/schoko-stracciatella/naturaplan-bio-glace-chocolat/p/7220589",
+   "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/glace-dessert/glace-in-dosen/vanille-rahm/naturaplan-bio-glace-vanille/p/6034269"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Vanilla Doppelrahmglace",
+    "ean": "7613356828513",
+    "url": "https://world.openfoodfacts.org/product/7613356828513",
+    "seen": "Open Food Facts, Foto 2020-12",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Chocolate Doppelrahmglace",
+    "ean": "7613356828537",
+    "url": "https://world.openfoodfacts.org/product/7613356828537",
+    "seen": "Open Food Facts, Foto 2021-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Stracciatella Glace",
+    "ean": "7613356828551",
+    "url": "https://world.openfoodfacts.org/product/7613356828551",
+    "seen": "Open Food Facts, Foto 2020-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Exotic Doppelrahmglace & Sorbet 480 ml",
+    "ean": "7627534895969",
+    "url": "https://world.openfoodfacts.org/product/7627534895969",
+    "seen": "Open Food Facts, Foto 2023-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Chocolate Bio Rahmglace",
+    "ean": "7627536468710",
+    "url": "https://world.openfoodfacts.org/product/7627536468710",
+    "seen": "Open Food Facts, Foto 2024-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Chocolate Bio Doppelrahmglace 900 ml (ältere Packung)",
+    "ean": "7613379565419",
+    "url": "https://world.openfoodfacts.org/product/7613379565419",
+    "seen": "Open Food Facts, Foto 2020-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Mini Almond Bio 360 ml",
+    "ean": "7624841918435",
+    "url": "https://world.openfoodfacts.org/product/7624841918435",
+    "seen": "Open Food Facts, Foto 2021-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "co502a7eb9"
+  ],
+  "confidence": "medium",
+  "note": "Knospe auf den Fotos Vanilla, Chocolate, Stracciatella, Exotic und Mini Almond; Vollmilch und Rahm laut Zutatenlisten aus der Schweiz. Fotos 2019 bis 2024. Ersetzt die bisherige Zeile «Naturaplan Bio Rahmglace» mit denselben Produkten. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "ready_meal",
+  "brandLabel": "Coop Pizza Prosciutto Slice (Take-away, Naturafarm)",
+  "sorts": [
+   "pizza"
+  ],
+  "examples": [
+   "Coop Pizza Prosciutto Slice"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schinken",
+    "species": "pork",
+    "standard": "Naturafarm",
+    "origin": "Schweiz (Naturafarm laut Etikett)"
+   },
+   {
+    "ingredient": "Mozzarella",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/0581655004600"
+  ],
+  "products": [
+   {
+    "name": "Coop Pizza Prosciutto Slice",
+    "ean": "0581655004600",
+    "url": "https://world.openfoodfacts.org/product/0581655004600",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Thekenetikett Coop vom Januar 2020: jambon 7% (viande de porc Naturafarm, Suisse), Mozzarella (lait Suisse). Aktualität offen. Nicht in der coop.ch-Liste vom 22.12.2026 (keine Filiale gewählt), Aktualität offen."
+ },
+ {
+  "store": "coop",
+  "category": "ready_meal",
+  "brandLabel": "Naturaplan Bio Ravioli mit Rindfleisch",
+  "sorts": [
+   "ravioli"
+  ],
+  "examples": [
+   "Naturaplan Bio Ravioli alla Bolognese",
+   "Naturaplan Bio Ravioli alla Napoletana",
+   "Naturaplan Bio Ravioli Napoli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "Knospe",
+    "origin": "Schweiz (Knospe auf der Packung)"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Knospe-Produkt, Herkunft der Eier nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610848722366",
+   "https://world.openfoodfacts.org/product/7610807091540",
+   "https://world.openfoodfacts.org/product/7610827762703"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Ravioli alla Bolognese",
+    "ean": "7610848722366",
+    "url": "https://world.openfoodfacts.org/product/7610848722366",
+    "seen": "Open Food Facts, Foto 2017-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Ravioli alla Napoletana",
+    "ean": "7610807091540",
+    "url": "https://world.openfoodfacts.org/product/7610807091540",
+    "seen": "Open Food Facts, Foto 2019-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Ravioli Napoli",
+    "ean": "7610827762703",
+    "url": "https://world.openfoodfacts.org/product/7610827762703",
+    "seen": "Open Food Facts, Foto 2020-12",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Foto Bolognese: Knospe und Schweizer Fleisch; Zutaten Rindfleisch 7 bis 17% (Schweiz). Fotos 2017 bis 2020, Aktualität offen. Coop führt heute «Naturaplan Bio Ravioli mit Tomatensauce», Füllung nicht belegt."
+ },
+ {
+  "store": "coop",
+  "category": "ready_meal",
+  "brandLabel": "Naturaplan Bio Kroketten",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "Naturaplan Bio Kroketten"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eiweiss und Eigelb",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Schweiz (Knospe auf der Packung)"
+   },
+   {
+    "ingredient": "Magermilchpulver und Milchprotein",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841127899"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Kroketten",
+    "ean": "7624841127899",
+    "url": "https://world.openfoodfacts.org/product/7624841127899",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Foto 2026: Knospe, Schweizerkreuz; Zutaten Eiweiss, Magermilchpulver (Schweiz). Nicht in der coop.ch-Liste vom 22.12.2026 (keine Filiale gewählt), Aktualität offen."
+ },
+ {
+  "store": "coop",
+  "category": "ready_meal",
+  "brandLabel": "Naturaplan Bio Rösti",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "Naturaplan Bio Rösti fixfertig",
+   "Naturaplan Bio Rösti"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Knospe auf der Packung, Herkunft der Butter nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610809111093",
+   "https://world.openfoodfacts.org/product/7610807052800",
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/kartoffelprodukte/roesti-gratin/naturaplan-bio-roesti-fixfertig/p/3375423",
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/kartoffelprodukte/roesti-gratin/naturaplan-bio-roesti-fixfertig/p/3032754"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Rösti fixfertig",
+    "ean": "7610809111093",
+    "url": "https://world.openfoodfacts.org/product/7610809111093",
+    "seen": "Open Food Facts, Foto 2024-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Rösti",
+    "ean": "7610807052800",
+    "url": "https://world.openfoodfacts.org/product/7610807052800",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto: Knospe. Zutaten Butter ohne Herkunft. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "salad",
+  "brandLabel": "Naturaplan Bio Maissalat",
+  "sorts": [],
+  "examples": [
+   "Naturaplan Bio Maissalat"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (Knospe auf der Packung)"
+   },
+   {
+    "ingredient": "Eigelb",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Knospe-Produkt, Herkunft nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841884051",
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/fertigsalate/naturaplan-bio-maissalat/p/7586991"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Maissalat",
+    "ean": "7624841884051",
+    "url": "https://world.openfoodfacts.org/product/7624841884051",
+    "seen": "Open Food Facts, Foto 2023-12",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2023: Knospe. Zutaten Milch (Schweiz), Eigelb ohne Herkunft. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "salad",
+  "brandLabel": "Naturaplan Bio Saison Salat mit French Dressing",
+  "sorts": [],
+  "examples": [
+   "Naturaplan Bio Saison Salat Winter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Eigelb",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Knospe auf der Packung, Herkunft nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534916657"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Saison Salat Winter",
+    "ean": "7627534916657",
+    "url": "https://world.openfoodfacts.org/product/7627534916657",
+    "seen": "Open Food Facts, Foto 2025-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2025: Packung «coop naturaplan» mit Knospe. Sauce mit Eigelb ohne Herkunft. Nicht in der coop.ch-Liste vom 22.12.2026 (keine Filiale gewählt), Aktualität offen."
+ },
+ {
+  "store": "coop",
+  "category": "sandwich",
+  "brandLabel": "Coop Betty Bossi Laugensandwich Schinken (Naturafarm)",
+  "sorts": [
+   "schinkensandwich"
+  ],
+  "examples": [
+   "Coop Betty Bossi Sandwich Schinken"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schinken",
+    "species": "pork",
+    "standard": "Naturafarm",
+    "origin": "Schweiz (Naturafarm laut Zutatenliste)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610807051063"
+  ],
+  "products": [
+   {
+    "name": "Coop Betty Bossi Sandwich Schinken",
+    "ean": "7610807051063",
+    "url": "https://world.openfoodfacts.org/product/7610807051063",
+    "seen": "Open Food Facts, Foto 2024-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Zutatenliste: jambon 26% (viande de porc Naturafarm, Suisse). Foto-Upload 2024, die Packung trägt ein Datum von 2021. Brot enthält Ei, Milchpulver und Butter ohne Herkunft. Nicht in der coop.ch-Liste vom 22.12.2026 (keine Filiale gewählt), Aktualität offen."
+ },
+ {
+  "store": "coop",
+  "category": "snack",
+  "brandLabel": "Naturaplan Bio Flûtes Gruyère",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Naturaplan Bio Flûtes Gruyère 125 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Gruyère",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610848621379",
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/salzgebaeck-flutes/flutes-blaetterteiggebaeck/naturaplan-bio-flutes-gruyere/p/4412757"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Flûtes Gruyère 125 g",
+    "ean": "7610848621379",
+    "url": "https://world.openfoodfacts.org/product/7610848621379",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Foto: Knospe, Gruyère Switzerland. Butter und Gruyère AOP (Schweiz). Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "snack",
+  "brandLabel": "Naturaplan Bio Flûtes au sel und Ficelles",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Naturaplan Bio Flûtes au sel",
+   "Naturaplan Bio Ficelles Tomaten und Kräuter (Kambly)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Butter",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (Zutatenlisten auf beiden Fotos, Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610827634864",
+   "https://world.openfoodfacts.org/product/7610058215160",
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/salzgebaeck-flutes/flutes-blaetterteiggebaeck/naturaplan-bio-flutes-gesalzen/p/3479421"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Flûtes au sel",
+    "ean": "7610827634864",
+    "url": "https://world.openfoodfacts.org/product/7610827634864",
+    "seen": "Open Food Facts, Foto 2022-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Ficelles Tomaten und Kräuter (Kambly)",
+    "ean": "7610058215160",
+    "url": "https://world.openfoodfacts.org/product/7610058215160",
+    "seen": "Open Food Facts, Foto 2021-12",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Flûtes au sel: beurre 24% (Suisse), Knospe auf der Packung. Ficelles (Kambly): beurre (Suisse), Knospe, «Fabriqué en Suisse». Magermilchpulver ohne Herkunft. Fotos 2021 und 2022. Coop führt das Produkt heute (coop.ch-Liste vom 22.12.2026)."
+ },
+ {
+  "store": "coop",
+  "category": "soup_sauce",
+  "brandLabel": "Coop Karma Bio Tzatziki",
+  "sorts": [],
+  "examples": [
+   "Karma Bio Tzatziki 175 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Joghurt und Rahm",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz (Knospe auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7624841549233"
+  ],
+  "products": [
+   {
+    "name": "Karma Bio Tzatziki 175 g",
+    "ean": "7624841549233",
+    "url": "https://world.openfoodfacts.org/product/7624841549233",
+    "seen": "Open Food Facts, Foto 2022-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Foto: Bio-Suisse-Knospe mit Schweizerkreuz, «Milch Schweiz». MHD 2020. Foto mit Verbrauchsdatum 2020. coop.ch führt heute nur «Karma Betty Bossi Tzatziki» ohne «Bio» im Namen; Aktualität des Bio-Produkts offen."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Natur aktiv Bio Vital Gebäck",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Vital Gebäck Erdnuss-Cashew"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061459468809"
+  ],
+  "products": [
+   {
+    "name": "Vital Gebäck Erdnuss-Cashew",
+    "ean": "4061459468809",
+    "url": "https://world.openfoodfacts.org/product/4061459468809",
+    "seen": "Open Food Facts, Foto 2025-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten (2025): Honig, Magermilchpulver, Herkunft nicht gelesen. Marke laut OFF Hofer/Aldi."
+ },
+ {
+  "store": "aldi",
+  "category": "charcuterie",
+  "brandLabel": "Nature Suisse Bio Hobelfleisch",
+  "sorts": [
+   "trockenfleisch"
+  ],
+  "examples": [
+   "Nature Suisse Bio Hobelfleisch 70 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Bio, Suisse Garantie)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200405926"
+  ],
+  "products": [
+   {
+    "name": "Nature Suisse Bio Hobelfleisch 70 g",
+    "ean": "4099200405926",
+    "url": "https://world.openfoodfacts.org/product/4099200405926",
+    "seen": "Open Food Facts, Foto 2025-06",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto: «Bio», Suisse Garantie, «garantiert aus der Schweiz», keine Knospe sichtbar. MHD 2019, Upload 2025."
+ },
+ {
+  "store": "aldi",
+  "category": "charcuterie",
+  "brandLabel": "Nature Suisse Bio Rohschinken",
+  "sorts": [
+   "rohschinken"
+  ],
+  "examples": [
+   "Nature Suisse Bio Rohschinken 70 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Bio, Suisse Garantie)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200405889"
+  ],
+  "products": [
+   {
+    "name": "Nature Suisse Bio Rohschinken 70 g",
+    "ean": "4099200405889",
+    "url": "https://world.openfoodfacts.org/product/4099200405889",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto: «Bio», Suisse Garantie; Zutaten aus Schweizer Bio-Landwirtschaft. MHD 2020."
+ },
+ {
+  "store": "aldi",
+  "category": "charcuterie",
+  "brandLabel": "Nature Suisse Bio Speckwürfeli",
+  "sorts": [
+   "speck"
+  ],
+  "examples": [
+   "Nature Suisse Bio Speckwürfeli 2x80 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Bio, Suisse Garantie)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200425498"
+  ],
+  "products": [
+   {
+    "name": "Nature Suisse Bio Speckwürfeli 2x80 g",
+    "ean": "4099200425498",
+    "url": "https://world.openfoodfacts.org/product/4099200425498",
+    "seen": "Open Food Facts, Foto 2025-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Foto 2025: «Bio», Suisse Garantie, «garantiert aus der Schweiz»."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Aldi Bio Bûche de chèvre",
+  "sorts": [
+   "ziegenkaese"
+  ],
+  "examples": [
+   "Aldi Bio Bûche de chèvre 150 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Ziegenmilch",
+    "species": "milk",
+    "standard": "andere Milch",
+    "origin": "Frankreich (Ziegenmilch, EU-Bio und AB-Logo)"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061461462826"
+  ],
+  "products": [
+   {
+    "name": "Aldi Bio Bûche de chèvre 150 g",
+    "ean": "4061461462826",
+    "url": "https://world.openfoodfacts.org/product/4061461462826",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Foto 2026: Lait de chèvre, Origine France."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Bio natura Weichkäse in Salzlake",
+  "sorts": [
+   "salatkaese"
+  ],
+  "examples": [
+   "Bio natura Weichkäse in Salzlake"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200201450"
+  ],
+  "products": [
+   {
+    "name": "Bio natura Weichkäse in Salzlake",
+    "ean": "4099200201450",
+    "url": "https://world.openfoodfacts.org/product/4099200201450",
+    "seen": "Open Food Facts, Foto 2023-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Foto 2023: nur Front. Tierart der Milch und Herkunft nicht gelesen. Die Front zeigt eine Kuh."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Bio natura Grill- und Bratkäse",
+  "sorts": [
+   "halloumi"
+  ],
+  "examples": [
+   "Bio natura Grill- und Bratkäse 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Kuhmilch",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "Österreich (AT-BIO, EU-Bio-Logo)"
+   },
+   {
+    "ingredient": "Schaf- und Ziegenmilch",
+    "species": "milk",
+    "standard": "andere Milch",
+    "origin": "Schaf- und Ziegenmilch, mindestens 20%"
+   }
+  ],
+  "producedIn": "Österreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061461801816"
+  ],
+  "products": [
+   {
+    "name": "Bio natura Grill- und Bratkäse 200 g",
+    "ean": "4061461801816",
+    "url": "https://world.openfoodfacts.org/product/4061461801816",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2022: EU-Bio-Logo, AT-BIO-902 (Austria Agriculture), Käserei Stift."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Natur aktiv Bio Schaf-Schnittkäse",
+  "sorts": [
+   "pecorino"
+  ],
+  "examples": [
+   "Natur aktiv Bio Schaf Schnittkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schafmilch",
+    "species": "milk",
+    "standard": "andere Milch",
+    "origin": "Schafmilch, Land nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200018768"
+  ],
+  "products": [
+   {
+    "name": "Natur aktiv Bio Schaf Schnittkäse",
+    "ean": "4099200018768",
+    "url": "https://world.openfoodfacts.org/product/4099200018768",
+    "seen": "Open Food Facts, Foto 2022-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2022."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Aldi Bio Triangoli mit Käsefüllung",
+  "sorts": [
+   "ravioli",
+   "tortellini"
+  ],
+  "examples": [
+   "Aldi Bio Triangoli mit käsehaltiger Füllung",
+   "Aldi Bio Triangoli au fromage"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käsemischung",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "EU-/Nicht-EU-Landwirtschaft mit EU-Bio-Logo"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061458020695",
+   "https://world.openfoodfacts.org/product/4099200430102"
+  ],
+  "products": [
+   {
+    "name": "Aldi Bio Triangoli mit käsehaltiger Füllung",
+    "ean": "4061458020695",
+    "url": "https://world.openfoodfacts.org/product/4061458020695",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Aldi Bio Triangoli au fromage",
+    "ean": "4099200430102",
+    "url": "https://world.openfoodfacts.org/product/4099200430102",
+    "seen": "Open Food Facts, Foto 2025-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2025: EU-Bio-Logo, DE-ÖKO, Naturland-Logo (Naturland ist im Standard nur für Fisch vorgesehen). 4099200430102 trägt das Genusstauglichkeitszeichen DE BY-77076 EG."
+ },
+ {
+  "store": "aldi",
+  "category": "soup_sauce",
+  "brandLabel": "Natur aktiv Bio Pesto Rosso",
+  "sorts": [
+   "pesto"
+  ],
+  "examples": [
+   "Natur aktiv Bio Pesto Rosso"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Pecorino",
+    "species": "milk",
+    "standard": "andere Milch",
+    "origin": "Schafmilch (Pecorino), Land nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061459485967"
+  ],
+  "products": [
+   {
+    "name": "Natur aktiv Bio Pesto Rosso",
+    "ean": "4061459485967",
+    "url": "https://world.openfoodfacts.org/product/4061459485967",
+    "seen": "Open Food Facts, Foto 2026-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenfoto 2026: Pecorino Käse 7% (Schafmilch), Bio."
+ },
+ {
+  "store": "aldi",
+  "category": "soup_sauce",
+  "brandLabel": "Bio Natura French Dressing",
+  "sorts": [
+   "salatsauce"
+  ],
+  "examples": [
+   "Bio Natura French Dressing"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Eigelb",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200412320"
+  ],
+  "products": [
+   {
+    "name": "Bio Natura French Dressing",
+    "ean": "4099200412320",
+    "url": "https://world.openfoodfacts.org/product/4099200412320",
+    "seen": "Open Food Facts, Foto 2025-12",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten (2025): Eigelb aus biologischer Landwirtschaft, Herkunft nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Chef Select Bio Pancakes",
+  "sorts": [
+   "pancakes"
+  ],
+  "examples": [
+   "Chef Select Bio Pancakes"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilch",
+    "species": "milk",
+    "standard": "EU-Bio",
+    "origin": "Landwirtschaft EU/Nicht-EU, hergestellt in Belgien"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "EU-Bio",
+    "origin": "Landwirtschaft EU/Nicht-EU, hergestellt in Belgien"
+   }
+  ],
+  "producedIn": "Belgien",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/20809072"
+  ],
+  "products": [
+   {
+    "name": "Chef Select Bio Pancakes",
+    "ean": "20809072",
+    "url": "https://world.openfoodfacts.org/product/20809072",
+    "seen": "Open Food Facts, Foto 2022-08",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2022: Front «Bio Pancakes», EU-Bio-Logo mit BE-BIO-02, «EU-/Nicht-EU-Landwirtschaft». In der EU hergestellt, darum EU-Bio. Aktualität offen."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Sondey Bio Vitalgebäck",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Sondey Bio Vital Gebäck",
+   "Bio Vitalgebäck 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Milchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/20816759",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12662/s/bio-vitalgebaeck-0122343/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Sondey Bio Vital Gebäck",
+    "ean": "20816759",
+    "url": "https://world.openfoodfacts.org/product/20816759",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Bio Vitalgebäck 200 g",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12662/s/bio-vitalgebaeck-0122343/category/66/",
+    "seen": "sortiment.lidl.ch, Stand 17.12.2026",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten (OFF, 2022): Magermilchpulver; im aktuellen Lidl-Sortiment geführt."
+ },
+ {
+  "store": "lidl",
+  "category": "charcuterie",
+  "brandLabel": "Maestade Bio Fleischkäse",
+  "sorts": [
+   "fleischkaese"
+  ],
+  "examples": [
+   "Maestade Bio Fleischkäse 150 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch (Tierart nicht gelesen)",
+    "species": "other",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Schweizerkreuz, Bio)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4056489553298"
+  ],
+  "products": [
+   {
+    "name": "Maestade Bio Fleischkäse 150 g",
+    "ean": "4056489553298",
+    "url": "https://world.openfoodfacts.org/product/4056489553298",
+    "seen": "Open Food Facts, Foto 2023-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2023: «Bio Organic», Schweizerkreuz. Zutaten nicht gelesen; ob Rind dabei ist, offen. Nicht im Lidl-Sortiment vom 17.12.2026 gefunden, Aktualität offen."
+ },
+ {
+  "store": "denner",
+  "category": "cheese",
+  "brandLabel": "Denner IP-SUISSE Le Mousquetaire",
+  "sorts": [
+   "halbhartkaese"
+  ],
+  "examples": [
+   "Denner Le Mousquetaire Hartkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "IP-Suisse",
+    "origin": "Schweiz (IP-SUISSE Wiesenmilch auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7617067055237"
+  ],
+  "products": [
+   {
+    "name": "Denner Le Mousquetaire Hartkäse",
+    "ean": "7617067055237",
+    "url": "https://world.openfoodfacts.org/product/7617067055237",
+    "seen": "Open Food Facts, Foto 2022-12",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2022: IP-SUISSE-Käfer, «aus Wiesenmilch»."
+ },
+ {
+  "store": "denner",
+  "category": "cheese",
+  "brandLabel": "Denner IP-SUISSE Raclette",
+  "sorts": [
+   "raclette"
+  ],
+  "examples": [
+   "Denner Raclette Surchoix Scheiben"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "IP-Suisse",
+    "origin": "Schweiz (IP-SUISSE Wiesenmilch auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/2231214005552"
+  ],
+  "products": [
+   {
+    "name": "Denner Raclette Surchoix Scheiben",
+    "ean": "2231214005552",
+    "url": "https://world.openfoodfacts.org/product/2231214005552",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Foto 2022: IP-SUISSE-Logo, «aus Wiesenmilch»."
+ }
+]

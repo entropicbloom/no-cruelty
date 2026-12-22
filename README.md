@@ -1,18 +1,15 @@
 # no-cruelty
 
-Mobile web app for checking the animal-welfare rating of a food product. Take a photo or pick the product manually, get the welfare tier of the visible label.
+Mobile web app «Tierwohl im Laden»: choose a Swiss store (Migros, Coop, Aldi, Lidl, Denner) and a product group, then see the products sold there ranked by animal welfare. A photo scanner lives at `/scan`, a text version for AI agents starts at `/llms.txt`.
 
 Live: https://tierwohl.flaessig.com
 
 ## Data
 
-All current ratings come from [Essen mit Herz](https://essenmitherz.ch/label-und-marken/), the welfare-label database of Schweizer Tierschutz STS. 164 entries across beef, veal, pork, chicken, eggs, milk. The source is linked on every result; no rating is shown without attribution.
+Ratings come mainly from the [STS-Label-Kompass](https://sts-label-kompass.ch/) of Schweizer Tierschutz STS. Method, all sources and their limits: https://tierwohl.flaessig.com/quellen. Every result names its source, estimates are marked as such.
 
-The data layer supports multiple sources. Drop a JSON file into `data/sources/` matching `data/sources/_template.example.json` and it is loaded automatically.
-
-## How it works
-
-- **Photo scanner** (`/scan`): image is sent to Claude Sonnet 5.5 with a strict tool schema that emits the product type and visible labels (chosen from the embedded catalog). The server matches them against the data sources. No match links to the store rankings.
+- `research/`: the researched assortment per product group, with evidence links, plus the rating tables. The `.md` next to a file says how it was made.
+- `scripts/build_shop_catalog.py`: turns it into `data/shop-catalog.json` (generated, never edited by hand) and the scanner source in `data/sources/`.
 
 ## Stack
 
@@ -21,37 +18,23 @@ Next.js 14 (App Router, edge runtime), TypeScript, Tailwind, Anthropic SDK. Depl
 ## Run locally
 
 ```bash
-cp .env.example .env.local      # add ANTHROPIC_API_KEY
+cp .env.example .env.local      # add ANTHROPIC_API_KEY (only the scanner needs it)
 npm install
 npm run dev
 ```
 
-Open `http://localhost:3000` on the same network from a phone to test the camera flow.
+## Build the catalog and test
 
-## Layout
-
-```
-app/
-  page.tsx              landing
-  Scanner.tsx           camera UI + result panels
-  api/
-    identify/route.ts   POST image -> vision LLM -> lookup
-    lookup/route.ts     POST {productType,label} -> lookup
-lib/
-  sources.ts            loads data/sources/*.json + fuzzy lookup
-  vision.ts             Anthropic SDK + structured-output tool
-  types.ts
-data/sources/
-  essenmitherz.ch.json
-  _template.example.json
+```bash
+python3 scripts/build_shop_catalog.py
+python3 -m unittest scripts/test_mix_entry.py
+node scripts/test_search.mjs
+npm run typecheck && npm run build
+node scripts/test_seo_output.mjs    # after npm run build
 ```
 
-## Roadmap
-
-- Label logos in the manual-mode tiles.
-- At least one fish-welfare source.
-- PWA manifest, offline catalog for the manual path.
+`CLAUDE.md` documents the architecture and the rating rules in detail.
 
 ## License
 
-Code: MIT. Welfare data: owned by the respective source organisation; this repo only re-displays it with attribution.
+Code: MIT. Welfare ratings: owned by the respective source organisation, shown here with attribution.

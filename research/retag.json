@@ -1,9 +1,28 @@
 {
+ "al076cc31e": [
+  "gekochte-eier",
+  "freilandeier"
+ ],
+ "al27b2b0fa": [
+  "protein-dessert"
+ ],
+ "al45f80831": [
+  "protein-dessert"
+ ],
  "al47ea0ce9": [
   "asia-gerichte"
  ],
+ "al7bda536f": [
+  "protein-dessert"
+ ],
  "al8eb0921e": [
   "asia-gerichte"
+ ],
+ "ala798c201": [
+  "protein-snack"
+ ],
+ "albfd3ed76": [
+  "protein-dessert"
  ],
  "alc51e6c36": [
   "asia-gerichte"
@@ -11,8 +30,18 @@
  "co158caa95": [
   "fruehlingsrollen"
  ],
+ "co1c1c45f1": [
+  "protein-dessert"
+ ],
+ "co2507842a": [
+  "gekochte-eier",
+  "freilandeier"
+ ],
  "co36ce0205": [
   "fruehlingsrollen"
+ ],
+ "co3c7b4c36": [
+  "protein-snack"
  ],
  "co4a7d22ef": [
   "fruehlingsrollen"
@@ -20,14 +49,40 @@
  "co76d69ea7": [
   "asia-gerichte"
  ],
+ "co8b97c936": [
+  "protein-snack"
+ ],
+ "co8cdd2952": [
+  "protein-joghurt"
+ ],
+ "co9b98cc00": [
+  "protein-snack"
+ ],
+ "coac3d2ad4": [
+  "protein-snack"
+ ],
  "coefdd49cd": [
   "asia-gerichte"
  ],
  "de0165306c": [
   "fleischkaese"
  ],
+ "de1ecfd472": [
+  "protein-dessert"
+ ],
  "de7124b1cb": [
   "asia-gerichte"
+ ],
+ "de748e4ca7": [
+  "gekochte-eier",
+  "freilandeier"
+ ],
+ "li0c8d2e4e": [
+  "protein-snack"
+ ],
+ "li3188efcb": [
+  "gekochte-eier",
+  "freilandeier"
  ],
  "li378437a1": [
   "fruehlingsrollen"
@@ -38,8 +93,21 @@
  "li3e0caa63": [
   "gyoza"
  ],
+ "li4c102323": [
+  "protein-dessert"
+ ],
+ "li72897d41": [
+  "protein-snack"
+ ],
+ "li8e16376a": [
+  "protein-snack"
+ ],
  "li8e5062a2": [
   "gyoza"
+ ],
+ "lia1e26589": [
+  "gekochte-eier",
+  "freilandeier"
  ],
  "libc6fe642": [
   "fruehlingsrollen"
@@ -47,11 +115,23 @@
  "lie67f2822": [
   "gyoza"
  ],
+ "lied99fac4": [
+  "protein-dessert"
+ ],
  "mi1f45e535": [
   "fruehlingsrollen"
  ],
  "mi21e64fbf": [
   "asia-gerichte"
+ ],
+ "mi53312804": [
+  "protein-snack"
+ ],
+ "mi56e0885c": [
+  "protein-snack"
+ ],
+ "mi5acb3af6": [
+  "protein-snack"
  ],
  "mi5e11eed4": [
   "halbhartkaese"
@@ -59,11 +139,20 @@
  "mi75e89bdf": [
   "gyoza"
  ],
+ "mi85b8d5d0": [
+  "protein-dessert"
+ ],
  "mi865b584b": [
   "fruehlingsrollen"
  ],
  "mi8c8c2f13": [
   "asia-gerichte"
+ ],
+ "mi9d263d6e": [
+  "protein-dessert"
+ ],
+ "mia63ffddb": [
+  "protein-snack"
  ],
  "mia9b28334": [
   "gyoza"
@@ -71,13 +160,25 @@
  "mib680120a": [
   "fruehlingsrollen"
  ],
+ "mib737c02a": [
+  "protein-dessert"
+ ],
  "mic5c0088d": [
   "gyoza"
+ ],
+ "mied8ba6e9": [
+  "protein-dessert"
+ ],
+ "mif11f3932": [
+  "protein-dessert"
  ],
  "mif4bc5413": [
   "-asia-gerichte"
  ],
  "mif6e7b136": [
   "gyoza"
+ ],
+ "mif6fc2d56": [
+  "protein-snack"
  ]
 }

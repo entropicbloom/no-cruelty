@@ -90,7 +90,7 @@ SET = {
 
     # --- BTS and Suisse Garantie poultry: STS points 2023 (32) ---
     "mi48836b80": {"ratingKind": "mapped", "matrix": {"category": "chicken", "label": "BTS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": "Optigal erfüllt BTS. Der Label-Kompass bewertet BTS-Poulet nicht, gezeigt sind die STS-Punkte für BTS von 2023. Umstellung auf IP-Suisse bis Ende 2027 angekündigt."},
+                   "noteDe": "Optigal erfüllt BTS. Der Label-Kompass bewertet BTS-Poulet nicht, gezeigt sind die STS-Punkte für BTS von 2023. Umstellung auf IP-Suisse bis Ende 2027 angekündigt. Einzelne Artikel tragen das Zeichen schon. Bewertet ist unter IP-Suisse aber nur Freilandpoulet."},
     "co735b8102": {"ratingKind": "mapped", "matrix": {"category": "chicken", "label": "BTS"}, "kompassLabel": None, "derivedFrom": None,
                    "noteDe": "Coop-Standardpoulet erfüllt BTS. Der Label-Kompass bewertet BTS-Poulet nicht, gezeigt sind die STS-Punkte für BTS von 2023. «Mit Wintergarten» ist nicht separat bewertet."},
     "al45e19e5c": {"ratingKind": "direct", "matrix": {"category": "chicken", "label": "Suisse Garantie"}, "kompassLabel": None, "derivedFrom": None,
@@ -149,10 +149,10 @@ SET = {
     **{i: {"noteDe": BIO_FISH} for i in ["mi749f88d7", "al8c970d48", "li7a8c380c", "lib03b60de", "de65e1d7e8"]},
     **{i: {"noteDe": f"{BIO_FISH} Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio und bei Lachs und Forellen eine Betäubung mit Kopfschlag oder Strom."}
        for i in ["miaa8acc6a", "miab945758"]},
-    "co9b19760b": {"noteDe": f"{BIO_FISH} Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³ und eine Betäubung mit Strom, Schlag oder Nelkenöl."},
-    "co88ca57b5": {"noteDe": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Für Knospe-Forellen gelten höchstens 20 kg Fisch pro m³ (im Durchfluss bis 30 kg), das Schweizer Gesetz erlaubt 80 kg."},
+    **{i: {"noteDe": f"{BIO_FISH} Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³ und eine Betäubung mit Strom, Schlag oder Nelkenöl."} for i in ["co94a9f86a", "co6bc206be"]},
+    "cod8781973": {"noteDe": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Für Knospe-Forellen gelten höchstens 20 kg Fisch pro m³ (im Durchfluss bis 30 kg), das Schweizer Gesetz erlaubt 80 kg."},
     # Knospe shrimp must be Naturland-certified (Bio Suisse Richtlinien 2026, Teil V 4.4.2); Coop: Naturaplan shrimp farms are Bio Suisse certified
-    "cof075b51b": {"ratingKind": "floor", "kompassLabel": None, "matrix": None, "aliScore": 7.15, "origin": "Vietnam", "confidence": "medium",
+    "cobc090106": {"ratingKind": "floor", "kompassLabel": None, "matrix": None, "aliScore": 7.15, "origin": "Vietnam", "confidence": "medium",
                    "derivedFrom": {"category": "fish_seafood", "label": "Naturland", "source": "ali-benchmark-2026", "url": "https://www.ali.fish/resource-library/benchmark-2026"},
                    "mappingBasis": {"text": "Laut Coop sind die Naturaplan-Crevettenzuchten in Vietnam nach Bio Suisse zertifiziert. Bio Suisse verlangt für Crevetten eine Naturland-Zertifizierung.",
                                     "url": "https://www.taten-statt-worte.ch/de/nachhaltigkeitsthemen/tierwohl/nachhaltiger-fisch/zucht.html"},
@@ -163,6 +163,11 @@ SET = {
     "licb7963a8": {"ratingKind": "floor", "kompassLabel": "CH-Gesetzgebung", "matrix": None, "derivedFrom": None, "noteDe": LIDL_C, "mappingBasis": LIDL_C_BASIS},
     "li1051bfac": {"ratingKind": "floor", "kompassLabel": "CH-Gesetzgebung", "matrix": None, "derivedFrom": None, "mappingBasis": LIDL_C_BASIS,
                    "noteDe": f"Herkunft Schweiz oder EU, Lidl-Bio trägt keine Knospe. {LIDL_C}"},
+    # corn-fed chicken (fresh, so the same claim holds; the pack of the breast shows the rating C), 2026-12-22
+    "lib898ab03": {"ratingKind": "floor", "kompassLabel": "CH-Gesetzgebung", "matrix": None, "derivedFrom": None, "mappingBasis": LIDL_C_BASIS,
+                   "noteDe": f"Fleisch aus Österreich laut Packung, die das STS-Tierwohlrating C zeigt. {LIDL_C}"},
+    "lie7ac31a6": {"ratingKind": "floor", "kompassLabel": "CH-Gesetzgebung", "matrix": None, "derivedFrom": None, "mappingBasis": LIDL_C_BASIS,
+                   "noteDe": f"Herkunft nicht gelesen. {LIDL_C}"},
 
     # --- origin found (research/missing-ratings-2026-11-29.json) ---
     "co0d5c8972": {"ratingKind": "direct", "matrix": {"category": "eggs", "label": "EU-Bio"}, "kompassLabel": None, "derivedFrom": None, "origin": "Frankreich",
@@ -187,8 +192,16 @@ SET = {
     "co4ab8ac50": {"noteDe": "Ohne Tierwohl-Label gilt das Schweizer Gesetz, übernommen von der Milch. swissmilk green ist im Label-Kompass nicht bewertet (STS 2023: 28 Punkte), auf diesen Packungen aber nicht belegt."},
 }
 
+# Display names of entries made from research lines (a new brandLabel there would change the id)
+NAMES = {
+    "mi4b514283": ("Anna's Best MSC Kliesche Müllerinnenart", "früher M-Classic Pazifische Kliesche Filets"),
+    "mi5a1178bf": ("M-Budget Milch", None),
+}
+
 # Display-label fixes that belong to the overrides
 LABELS = {
+    # the whole organic chicken has an entry of its own (li36f38e1b)
+    "li1051bfac": ["Lidl Bio Poulet", "Bio Pouletbrust, Bio Poulet Innenfilet, Bio Pouletschenkel"],
     "al4c9f727e": ["Saveurs Suisses Naturejoghurt", None],
     "mia63ffddb": ["Migros High Protein Eiweiss, Import", None],
     "mi24096f95": ["Migros Bio Rind", "Knospe, Schweiz"],
@@ -316,10 +329,10 @@ APPEND = {
         "mi506047d7", "mi9782b99a", "mi7d378b2f", "mi6fe98061", "mi69a6f1da", "co9d9533eb", "al0620a4bb", "al5d504932",
         "ale16e2263", "alc8ed2afe", "li69e5ee95", "liae45b8f8", "de64c5ba92", "de56dc28a8", "dec2c4694f", "mied1a3a1b"]},
     **{i: ("", [_ASS]) for i in ["mi749f88d7", "al8c970d48", "li7a8c380c", "lib03b60de", "de65e1d7e8"]},
-    "co9b19760b": ("", [_ASS, _BS_RL]),
+    **{i: ("", [_ASS, _BS_RL]) for i in ["co94a9f86a", "co6bc206be"]},
     **{i: ("", [_ASS, _MIGROS_BIO]) for i in ["miaa8acc6a", "miab945758"]},
-    "co88ca57b5": ("", [_BS_RL, "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"]),
-    "cof075b51b": ("", [_BS_RL, "https://www.taten-statt-worte.ch/de/nachhaltigkeitsthemen/tierwohl/nachhaltiger-fisch/zucht.html"]),
+    "cod8781973": ("", [_BS_RL, "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"]),
+    "cobc090106": ("", [_BS_RL, "https://www.taten-statt-worte.ch/de/nachhaltigkeitsthemen/tierwohl/nachhaltiger-fisch/zucht.html"]),
     "liac3552d0": ("", ["https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250", "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"]),
     **{i: ("", [_LIDL_PM]) for i in ["licb7963a8", "li1051bfac", "li14226590", "lif319f1f6"]},
     "co0d5c8972": ("", ["https://www.20min.ch/story/33-prozent-billiger-coop-gruendet-label-bio-365-103089685"]),
@@ -438,20 +451,23 @@ _STD_K = {
     "KAGfreiland": {"*": "KAGfreiland"},
     "IP-Suisse": {"chicken": "IP-Suisse Freilandpoulet", "milk": "IP-Suisse Wiesenmilch", "*": "IP-Suisse"},
     "Naturafarm": {"pork": "Coop Naturafarm", "chicken": "Coop Naturafarm", "eggs": "Coop Naturafarm"},
+    "Natura-Veal": {"veal": "Natura-Veal"},
+    "Natura-Beef": {"beef": "Natura-Beef"},
     "Lidl Cura Porc": {"pork": "Lidl Cura Porc"},
     "Suisse Garantie": {"beef": "Suisse Garantie", "pork": "Suisse Garantie", "veal": "Suisse Garantie", "milk": "Suisse Garantie"},
     "CH ohne Label": {"*": "CH-Gesetzgebung"},
     "EU ohne Label": {"*": "EU Gesetzgebung"},
     "Import ohne Label": {"*": "Weltweit ohne geprüfte Standards"},
 }
-_STD_M = {"CH-Bio ohne Knospe": "RAUS", "EU-Bio": "EU-Bio", "swissmilk green": "Swiss Milk Green", "BTS": "BTS"}
-_SWISS = ("Knospe", "Demeter", "KAGfreiland", "IP-Suisse", "Naturafarm", "Suisse Garantie", "CH-Bio ohne Knospe", "CH ohne Label", "swissmilk green", "Lidl Cura Porc", "BTS")
+_STD_M = {"CH-Bio ohne Knospe": "RAUS", "EU-Bio": "EU-Bio", "swissmilk green": "Swiss Milk Green", "BTS": "BTS",
+          "EU Freilandhaltung": "EU Freilandhaltung", "EU Bodenhaltung": "EU Bodenhaltung"}  # the last two: set by _egg_housing()
+_SWISS = ("Knospe", "Demeter", "KAGfreiland", "IP-Suisse", "Naturafarm", "Natura-Veal", "Natura-Beef", "Suisse Garantie", "CH-Bio ohne Knospe", "CH ohne Label", "swissmilk green", "Lidl Cura Porc", "BTS")
 _CH_MX = "Schweizer Tierschutzverordnung"
 # farmed fish: score of the certificate in the ALI benchmark (0 to 10, more is better)
 _STD_FISH = {"ASC": 7.95, "Naturland": 7.15, "GLOBALG.A.P.": 6.9}
 _STD_TURKEY = {"CH ohne Label": "Schweizer Tierschutzverordnung", "Knospe": "Bio Suisse (Knospe) / Coop Naturaplan", "IP-Suisse": "IP-Suisse", "BTS": "BTS"}
 _STD_DE = {"CH ohne Label": "Schweiz, ohne Label", "BTS": "Schweizer Programm BTS", "EU ohne Label": "EU, ohne Label", "CH-Bio ohne Knospe": "Schweizer Bio ohne Knospe",
-           "EU-Bio": "EU-Bio", "Naturafarm": "Coop Naturafarm", "Import ohne Label": "Import von ausserhalb der EU, ohne Label"}
+           "EU-Bio": "EU-Bio", "EU Freilandhaltung": "EU, Freilandhaltung", "EU Bodenhaltung": "EU, Bodenhaltung", "Naturafarm": "Coop Naturafarm", "Import ohne Label": "Import von ausserhalb der EU, ohne Label"}
 
 
 def _rate(sp, std):
@@ -487,7 +503,7 @@ _EU = ("eu|belgien|bulgarien|dänemark|deutschland|estland|finnland|frankreich|g
        "luxemburg|malta|niederlande|österreich|polen|portugal|rumänien|schweden|slowakei|slowenien|spanien|tschechien|ungarn|zypern").split("|")
 _ZONE_LAW = {"CH": "CH-Gesetzgebung", "EU": "EU Gesetzgebung", "WORLD": "Weltweit ohne geprüfte Standards"}
 _ZONE_DE = {"CH": "das Schweizer Gesetz", "EU": "das EU-Gesetz", "WORLD": "der STS-Wert für Länder ohne geprüfte Standards"}
-_NO_RATING = re.compile(r"wild|hirsch|reh|pferd|lamm|schaf|ziege|gitzi|ente|gans|kaninchen|strauss|bison|büffel|insekt", re.I)
+_NO_RATING = re.compile(r"weinbergschneck|escargot|wild|hirsch|reh|pferd|lamm|schaf|ziege|gitzi|ente|gans|kaninchen|strauss|bison|büffel|insekt", re.I)
 
 
 def _zone(made):
@@ -551,6 +567,11 @@ def entry_id(e):
     return e["store"][:2] + _hashlib.sha1(raw.encode()).hexdigest()[:8]
 
 
+def line_id(r):
+    """Catalog id of a research line that names its category."""
+    return entry_id({**r, "fishType": r["fishKind"] if r.get("fishKind") in ("wild", "farmed") else None})
+
+
 # catalog id -> country of production for lines researched before the field existed (research/produced-in.json)
 _PRODUCED_RAW = _json.loads((_R / "produced-in.json").read_text()) if (_R / "produced-in.json").exists() else {}
 _PRODUCED = {k: v["producedIn"] for k, v in _PRODUCED_RAW.items()}
@@ -586,8 +607,16 @@ def _std_de(i):
     return _STD_DE.get(i["standard"], i["standard"])
 
 
+def _egg_housing(i):
+    """EU eggs with a stated housing have a row of their own; barn when both are named."""
+    if i["species"] != "eggs" or i["standard"] != "EU ohne Label":
+        return i
+    housing = set(re.findall(r"freiland|boden", f"{i['ingredient']} {i.get('origin') or ''}".lower()))
+    return {**i, "standard": "EU Freilandhaltung" if housing == {"freiland"} else "EU Bodenhaltung"} if housing else i
+
+
 def _mix_entry(r, category):
-    ings = [i for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
+    ings = [_egg_housing(i) for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
     meat = [i for i in ings if i["species"] in _MEAT]
     fish = [i for i in ings if i["species"] == "fish"]
     # without meat or fish: the dairy (cheese), and the egg only in egg sandwiches (else it is the egg yolk in the sauce)
@@ -597,7 +626,7 @@ def _mix_entry(r, category):
     # sausage and breaded meat: the meat alone decides, not the milk powder or the cheese filling
     minor = [i for i in side if _rate(i["species"], i["standard"])] if meat and category in ("charcuterie", "breaded") else []
     side = [i for i in side if i not in minor]
-    e = {"store": r["store"], "category": category, "fishType": None, "brandLabel": r["brandLabel"],
+    e = {"store": r["store"], "category": category, "fishType": r.get("fishKind") if r.get("fishKind") in ("wild", "farmed") else None, "brandLabel": r["brandLabel"],
          "origin": None, "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
          "evidence": r["evidence"] + ([r["retailerRule"]["url"]] if isinstance(r.get("retailerRule"), dict) and r["retailerRule"].get("url") else [])}
     # dairy can be listed twice, with and without an origin (e.g. Gruyère AOP and cream)
@@ -776,12 +805,38 @@ for _f, _cat in (("store-salad.json", "salad"), ("store-snack.json", "snack"),
 # pizza and pasta, breaded, baby food, ice cream, milk drinks, sweets and baked goods. Each line names its category
 # and sorts; `replaces` lists older collective lines it makes superfluous (ids, also of lines added above).
 PER_SORT = ("store-cheese.json", "store-charcuterie.json", "store-asia.json", "store-pizza-pasta-breaded.json",
-            "store-dairy-sweet.json", "store-chocolate-bakery.json")
-REPLACED = set()
+            "store-dairy-sweet.json", "store-chocolate-bakery.json",
+            # 2026-12-22: the groups the sweep of 12-17 left out, and products found in the shops' own listings
+            "store-fresh-dairy.json", "store-protein.json", "store-eggs-pasta.json", "store-organic.json", "store-meat-fish.json",
+            "store-listing-lidl.json", "store-listing-aldi.json", "store-listing-coop.json", "store-listing-migros.json")
+REPLACED, RENEWED = set(), set()
 for _f in PER_SORT:
     if (_R / _f).exists():
-        ADD += _mix_entries(_R / _f)
-        REPLACED |= {i for r in _json.loads((_R / _f).read_text()) for i in r.get("replaces") or []}
+        _lines = _json.loads((_R / _f).read_text())
+        # a new version of a line under the same label has the same id: the older one goes, the new one stays
+        _new = {line_id(r) for r in _lines if line_id(r) in (r.get("replaces") or [])}
+        ADD = [e for e in ADD if entry_id(e) not in _new] + _mix_entries(_R / _f)
+        RENEWED |= _new
+        REPLACED |= {i for r in _lines for i in r.get("replaces") or [] if i != line_id(r)}
+
+# The same shop article in two entries, decided case by case on 2026-12-22 (the kept entry is named behind each id)
+DOUBLES = {
+    "li13d25c19",  # li09dc6c8a: Alle sechs Artikel haben eigene Einträge (li09dc6c8a, li18b29fab, li0be4a129, libfcdd0e7, lid546b4d9)
+    "li382d5166",  # li80a84ffd: Frischkäse und Goldessa stehen bei li80a84ffd, Crefée bei lid7c6004d
+    "li475c64da",  # li401a49fe: Gleiche Produkte und Bewertung
+    "li0669e03b",  # lia81fcc3f: Gleicher Cheese Twist
+    "licbdd49ae",  # li20ca558f: Gleiche Käse-Laugenstange
+    "li1cc718ef",  # li12121fe4: Gleiches Croissant
+    "al88ddd4e9",  # aldd63f3ed: Sammeleintrag: Thunfisch steht bei aldd63f3ed, Heringsfilets bei al78bccca8
+    "co8cd30f25",  # coad1090e1: Gleiches Coop-Rinderpastrami
+    # Migros, read on Migipedia on 2026-12-22: the article on sale today is described by the entry named
+    "mi57d576ec",  # «Don Pollo» of unknown origin: nine articles, each with its own entry (e.g. mid1a00597) and stated origin
+    "mi8ac88ac7",  # Alfredo Mozzarella di Bufala: mieb9b6270 (the DOP one)
+    "miec6da8f2",  # Migros Trutenschnitzel as Swiss meat: comes from Hungary now, miaed041f9
+    "mi36a2b184",  # M-Budget Burger Beef as Swiss meat: «Schweiz, Deutschland» now, mib4138730
+    "mi105991a0",  # Migros Bio Rahmglace Vanille Bourbon as Knospe: the page shows Bio without Knospe, mi6043e7f3
+}
+REPLACED |= DOUBLES
 
 
 # ---------------------------------------------------------------------------

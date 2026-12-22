@@ -560,15 +560,12 @@
     "brandLabel": "Free From Frischkäse / Hüttenkäse (laktosefrei)",
     "examples": [
       "Free From Doppelrahm-Frischkäse laktosefrei 125 g",
-      "Free From Bio Frischkäse nature 150 g",
-      "Free From Hüttenkäse 200 g",
-      "Free From Bio Cottage Cheese"
+      "Free From Hüttenkäse 200 g"
     ],
     "milkStandard": "CH ohne Label",
     "milkOrigin": "Schweiz («Vollmilch (Schweiz), Vollrahm (Schweiz)»)",
     "evidence": [
       "https://world.openfoodfacts.org/product/7610818168804",
-      "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/free-from-bio-frischkaese-nature/p/7213364",
       "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/huettenkaese/free-from-huettenkaese/p/6859545"
     ],
     "confidence": "medium",

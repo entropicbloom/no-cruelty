@@ -6,7 +6,7 @@ export interface SearchItem {
   id: string;
   cat: string;
   label: string;
-  /** Normalised text: label, all recorded product names, sorts */
+  /** Normalised words of all recorded product names and sorts that are not in the label */
   t: string;
   k: RatingKind;
   g?: Grade | null;
@@ -55,9 +55,9 @@ function run(index: SearchIndex, toks: string[]): SearchResult {
   if (q.length < 2) return { cats, sorts, items: [] };
   const hits: { it: SearchItem; s: number }[] = [];
   for (const it of index.items) {
-    const ws = it.t.split(" ");
-    if (!toks.every((t) => ws.some((w) => fits(w, t)))) continue;
     const label = words(it.label);
+    const ws = [...label, ...it.t.split(" ")];
+    if (!toks.every((t) => ws.some((w) => fits(w, t)))) continue;
     // relevance: label starts with it, label contains it, only an example or the sort does
     const s = label.join(" ").startsWith(q) ? 0 : toks.every((t) => label.some((w) => fits(w, t))) ? 1 : 2;
     hits.push({ it, s });
@@ -112,7 +112,7 @@ export function search(index: SearchIndex, query: string): SearchResult {
     [c.name, ...c.keywords].forEach(add);
     for (const s of c.sorts ?? []) if (index.sorts[s.id]) [s.name, ...(s.keywords ?? [])].forEach(add);
   }
-  index.items.forEach((i) => add(i.t));
+  index.items.forEach((i) => add(`${i.label} ${i.t}`));
   const fixed = toks.map((t) => correct(t, vocab));
   if (fixed.join(" ") === toks.join(" ")) return direct;
   const r = run(index, fixed);

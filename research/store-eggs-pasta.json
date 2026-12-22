@@ -1,0 +1,1733 @@
+[
+ {
+  "store": "migros",
+  "category": "egg_products",
+  "brandLabel": "Migros Eierteigwaren (Freilandeier)",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "Migros Tagliatelle (IP-SUISSE Griess)",
+   "Migros Penne",
+   "M-Classic 5-Eier-Nudeln"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/104065400000",
+   "https://migipedia.migros.ch/de/104064300000",
+   "https://migipedia.migros.ch/de/104062100000",
+   "https://migipedia.migros.ch/de/104064500000",
+   "https://migipedia.migros.ch/de/104065300000",
+   "https://migipedia.migros.ch/de/104061900000",
+   "https://migipedia.migros.ch/de/104063100000",
+   "https://migipedia.migros.ch/de/104066000000",
+   "https://migipedia.migros.ch/de/104074500000",
+   "https://migipedia.migros.ch/de/104075600000"
+  ],
+  "products": [
+   {
+    "name": "Migros Tagliatelle",
+    "ean": "7613312009871",
+    "url": "https://migipedia.migros.ch/de/104065400000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Pappardelle",
+    "ean": "7613312009932",
+    "url": "https://migipedia.migros.ch/de/104064300000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Taglierini",
+    "ean": "7613312521977",
+    "url": "https://migipedia.migros.ch/de/104062100000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Tagliatelle tricolore",
+    "ean": "7613312009918",
+    "url": "https://migipedia.migros.ch/de/104064500000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Trottole",
+    "ean": "7613312423240",
+    "url": "https://migipedia.migros.ch/de/104065300000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Fiorelli",
+    "ean": "7613312262283",
+    "url": "https://migipedia.migros.ch/de/104066000000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Krawättli",
+    "ean": "7613312459928",
+    "url": "https://migipedia.migros.ch/de/104061900000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Penne",
+    "ean": "7613312338759",
+    "url": "https://migipedia.migros.ch/de/104063100000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Älplermagronen",
+    "ean": "7613269182535",
+    "url": "https://migipedia.migros.ch/de/104074500000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "M-Classic Pasta ABC",
+    "ean": "7613269197720",
+    "url": "https://migipedia.migros.ch/de/104075600000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "M-Classic 5-Eier-Nudeln",
+    "ean": "7613269184294",
+    "url": "https://world.openfoodfacts.org/product/7613269184294",
+    "seen": "Open Food Facts, Foto 2023-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollei 13,5 bis 18% aus Freilandhaltung laut Migipedia (bei 5-Eier-Nudeln laut Packungsfoto). Auf der Zutatenliste gilt der Stern «IP-SUISSE» nur dem Hartweizengriess, nicht den Eiern. «Herkunft: Schweiz» auf Migipedia meint das Herstellland, die Eierherkunft ist nicht genannt. Einzelne EAN stammen aus Migipedia und stehen nicht im OFF-Auszug."
+ },
+ {
+  "store": "migros",
+  "category": "egg_products",
+  "brandLabel": "Migros Schwäbische Spätzle",
+  "sorts": [
+   "spaetzli",
+   "eierteigwaren"
+  ],
+  "examples": [
+   "Migros Schwäbische Spätzle"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/104065600000"
+  ],
+  "products": [
+   {
+    "name": "Migros Schwäbische Spätzle",
+    "ean": "7613312029657",
+    "url": "https://migipedia.migros.ch/de/104065600000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Migipedia: Eier 18% aus Freilandhaltung, «Hergestellt in Deutschland»."
+ },
+ {
+  "store": "migros",
+  "category": "egg_products",
+  "brandLabel": "Agnesi Lasagne all'uovo",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "Agnesi Lasagne all'uovo"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Italien",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/104066400000"
+  ],
+  "products": [
+   {
+    "name": "Agnesi Lasagne all'uovo",
+    "ean": "7610200290830",
+    "url": "https://migipedia.migros.ch/de/104066400000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Migipedia: Freilandhaltung, Herkunft (Herstellung) Italien. Andere Agnesi-Sorten nicht belegt: Ein älteres Foto der Spinatlasagne (8001200027967, 2022) nennt Bodenhaltung. EAN aus Migipedia."
+ },
+ {
+  "store": "migros",
+  "category": "egg_products",
+  "brandLabel": "Migros Bio Knöpfli mit Ei",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Migros Bio Knöpfli mit Ei"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Eier",
+    "species": "eggs",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Zutatenliste)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/bio-knoepfli-mit-ei",
+   "https://world.openfoodfacts.org/product/7623186686399",
+   "https://world.openfoodfacts.org/product/7623186172229"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Knöpfli mit Ei",
+    "ean": "7623186686399",
+    "url": "https://migipedia.migros.ch/de/bio-knoepfli-mit-ei",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Bio Knöpfli aux œufs",
+    "ean": "7623186172229",
+    "url": "https://world.openfoodfacts.org/product/7623186172229",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Migipedia: «Vollei 15% (Schweiz)», Bio. Die neue Packung (7623186686399, Foto 2026) zeigt keine Knospe; die ältere (7623186172229, Foto 2025) trug die Knospe «Bio»."
+ },
+ {
+  "store": "migros",
+  "category": "egg_products",
+  "brandLabel": "Migros Bio Spätzli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Migros Bio Spätzli mit Ei",
+   "Migros Bio Spätzli mit Ei (pasteurisiert)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/130122400000",
+   "https://migipedia.migros.ch/de/130124700000"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Spätzli mit Ei",
+    "ean": "7623186686368",
+    "url": "https://migipedia.migros.ch/de/130122400000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Bio Spätzli mit Ei (pasteurisiert)",
+    "ean": "7623186686375",
+    "url": "https://migipedia.migros.ch/de/130124700000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Vollei 15% aus biologischer Landwirtschaft, Eierherkunft nicht genannt, Herkunft (Herstellung) Schweiz, keine Knospe. Bio Vollkorn-, Bärlauch- und Dinkel-Spätzli nicht gelesen. EAN 7623186686368 aus Migipedia."
+ },
+ {
+  "store": "migros",
+  "category": "egg_products",
+  "brandLabel": "M-Budget Spätzli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "M-Budget Spätzli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/130123900000",
+   "https://www.migros.ch/en/product/130123900000",
+   "https://world.openfoodfacts.org/product/7613404017722"
+  ],
+  "products": [
+   {
+    "name": "M-Budget Spätzli",
+    "ean": "7613404017722",
+    "url": "https://migipedia.migros.ch/de/130123900000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "mi976183d5"
+  ],
+  "confidence": "medium",
+  "note": "Zutatenliste auf Migipedia «Vollei 11% (aus Bodenhaltung)», ebenso migros.ch laut Suchtreffer. Produktbeschrieb derselben Seite und Zutatenfoto 2024-08 (7613404017722) nennen Freilandhaltung. Gerechnet mit der heutigen Zutatenliste (Bodenhaltung). Herstellung Schweiz."
+ },
+ {
+  "store": "migros",
+  "category": "egg_products",
+  "brandLabel": "Aus der Region Spätzli (Quark, Spinat)",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Aus der Region Quarkspätzli",
+   "Seeländer Spinatspätzli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier (aus Freilandhaltung)",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, CH)"
+   },
+   {
+    "ingredient": "Quark oder Vollmilch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, CH)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/130123100000",
+   "https://migipedia.migros.ch/de/130123000000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Quarkspätzli",
+    "ean": "7613269945468",
+    "url": "https://migipedia.migros.ch/de/130123100000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Seeländer Spinatspätzli",
+    "ean": "7610200426758",
+    "url": "https://migipedia.migros.ch/de/130123000000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "mid9712fd9"
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Eier aus Freilandhaltung und Quark bzw. Vollmilch «aus der Region (CH)»."
+ },
+ {
+  "store": "migros",
+  "category": "egg_products",
+  "brandLabel": "aha! Spätzli glutenfrei",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "aha! Spätzli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/130120600000"
+  ],
+  "products": [
+   {
+    "name": "aha! Spätzli",
+    "ean": "7613269524519",
+    "url": "https://migipedia.migros.ch/de/130120600000",
+    "seen": "Migipedia, abgerufen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Migipedia: Eiweiss 22% und Eier 11% aus Freilandhaltung, in der Schweiz hergestellt, Eierherkunft nicht genannt."
+ },
+ {
+  "store": "migros",
+  "category": "egg_products",
+  "brandLabel": "Migros Bio Fettuccine mit Ei",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "Migros Bio Fettuccine mit Ei"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Schweiz (Zutatenliste), Knospe auf der Packung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186175459"
+  ],
+  "products": [
+   {
+    "name": "Migros Bio Fettuccine aux œufs",
+    "ean": "7623186175459",
+    "url": "https://world.openfoodfacts.org/product/7623186175459",
+    "seen": "Open Food Facts, Foto 2025-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung (Foto 2025-03): Knospe «Bio» vorne, «œufs pasteurisés 18% (Suisse)»."
+ },
+ {
+  "store": "migros",
+  "category": "eggs",
+  "brandLabel": "Migros Picknick-Eier Schweiz Freiland (IP-SUISSE)",
+  "sorts": [
+   "gekochte-eier",
+   "freilandeier"
+  ],
+  "examples": [
+   "Migros Picknick-Eier Freilandhaltung (gekocht, gefärbt)",
+   "Aus der Region 6 Picknick-Eier Freilandeier",
+   "Migros Picknick-Eier Regenbogen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "IP-Suisse",
+    "origin": "Schweiz (auf der Packung), IP-SUISSE-Marienkäfer"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186516474",
+   "https://world.openfoodfacts.org/product/7613404195246",
+   "https://world.openfoodfacts.org/product/7613269850113"
+  ],
+  "products": [
+   {
+    "name": "Migros Picknick-Eier Freilandhaltung (gekocht, gefärbt)",
+    "ean": "7623186516474",
+    "url": "https://world.openfoodfacts.org/product/7623186516474",
+    "seen": "Open Food Facts, Foto 2026-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Aus der Region 6 Picknick-Eier Freilandeier",
+    "ean": "7613404195246",
+    "url": "https://world.openfoodfacts.org/product/7613404195246",
+    "seen": "Open Food Facts, Foto 2025-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Migros Picknick-Eier Regenbogen",
+    "ean": "7613269850113",
+    "url": "https://world.openfoodfacts.org/product/7613269850113",
+    "seen": "Open Food Facts, Foto 2023-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Auf allen drei Packungen: Freilandhaltung und Marienkäfer-Logo (IP-SUISSE), bei 7623186516474 und 7613269850113 «Schweizer Eier». Neuestes Foto 2026-06 (MHD 09.06.26)."
+ },
+ {
+  "store": "migros",
+  "category": "eggs",
+  "brandLabel": "M-Budget Picknick-Eier Import Bodenhaltung",
+  "sorts": [
+   "gekochte-eier",
+   "bodenhaltung"
+  ],
+  "examples": [
+   "M-Budget Picknick Eier 48+, Import, Bodenhaltung"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "EU ohne Label",
+    "origin": "EU (Deutschland, Italien, Bulgarien, Niederlande, Polen, Belgien, Spanien)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/m-budget-picknick-eier-48-import-bodenhaltung",
+   "https://world.openfoodfacts.org/product/7613269850052"
+  ],
+  "products": [
+   {
+    "name": "M-Budget Picknick Eier 48+, Import, Bodenhaltung",
+    "ean": "7613269850052",
+    "url": "https://migipedia.migros.ch/de/m-budget-picknick-eier-48-import-bodenhaltung",
+    "seen": "Migipedia 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Migipedia: Bodenhaltung, Eier aus Deutschland, Italien, Bulgarien, Niederlande, Polen, Belgien oder Spanien, in der Schweiz hergestellt. Ein Foto von 2022 zum selben Strichcode zeigt noch Freilandhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "eggs",
+  "brandLabel": "Qualibresse Freilandeier Frankreich",
+  "sorts": [
+   "freilandeier"
+  ],
+  "examples": [
+   "Qualibresse 20 Freilandeier (Aktion)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier (aus Freilandhaltung)",
+    "species": "eggs",
+    "standard": "EU ohne Label",
+    "origin": "Frankreich (auf der Packung)"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404376690"
+  ],
+  "products": [
+   {
+    "name": "Qualibresse 20 Freilandeier (Aktion)",
+    "ean": "7613404376690",
+    "url": "https://world.openfoodfacts.org/product/7613404376690",
+    "seen": "Open Food Facts, Foto 2022-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung: «Œufs origine France», Freilandhaltung, Migros-Adresse. Aktionsartikel, Foto 2022."
+ },
+ {
+  "store": "migros",
+  "category": "eggs",
+  "brandLabel": "Migros Bio Schweizer Picknick-Eier",
+  "sorts": [
+   "gekochte-eier",
+   "freilandeier"
+  ],
+  "examples": [
+   "Migros Bio Schweizer Bio-Picknickeier 4 Stück"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Schweiz (Packung), Bio Suisse Knospe"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613404859070"
+  ],
+  "products": [
+   {
+    "name": "Schweizer Bio-Picknickeier",
+    "ean": "7613404859070",
+    "url": "https://world.openfoodfacts.org/product/7613404859070",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packung: Schweizer Bio-Picknickeier, gekocht und gefärbt, Bio Suisse Knospe."
+ },
+ {
+  "store": "migros",
+  "category": "eggs",
+  "brandLabel": "Migros Bio Picknick-Eier Import",
+  "sorts": [
+   "gekochte-eier",
+   "freilandeier"
+  ],
+  "examples": [
+   "Bio Eier 53+, Import, Picknick"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "EU-Bio",
+    "origin": "Deutschland, Niederlande, Italien oder EU"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/bio-eier-53-import-picknick"
+  ],
+  "products": [
+   {
+    "name": "Bio Eier 53+, Import, Picknick",
+    "ean": "7613404166772",
+    "url": "https://migipedia.migros.ch/de/bio-eier-53-import-picknick",
+    "seen": "Migipedia 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Migipedia: Freilandhaltung, biologisch, Deutschland, Niederlande, Italien oder EU, in der Schweiz hergestellt."
+ },
+ {
+  "store": "coop",
+  "category": "egg_products",
+  "brandLabel": "Betty Bossi Spätzli und Knöpfli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Betty Bossi Eierspätzli",
+   "Betty Bossi Knöpfli",
+   "Betty Bossi Spätzli Tomaten-Basilikum"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610807061635",
+   "https://world.openfoodfacts.org/product/7627534049263",
+   "https://world.openfoodfacts.org/product/7627534895945",
+   "https://world.openfoodfacts.org/product/7610846032467",
+   "https://world.openfoodfacts.org/product/7610846387338",
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/betty-bossi-spaetzli/p/4969489",
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/betty-bossi-spaetzli/p/7105684"
+  ],
+  "products": [
+   {
+    "name": "Betty Bossi Eierspätzli",
+    "ean": "7610807061635",
+    "url": "https://world.openfoodfacts.org/product/7610807061635",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Betty Bossi Knöpfli",
+    "ean": "7627534049263",
+    "url": "https://world.openfoodfacts.org/product/7627534049263",
+    "seen": "Open Food Facts, Foto 2022-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Betty Bossi Spätzli Tomaten-Basilikum",
+    "ean": "7627534895945",
+    "url": "https://world.openfoodfacts.org/product/7627534895945",
+    "seen": "Open Food Facts, Foto 2022-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Betty Bossi Spätzli Bärlauch",
+    "ean": "7610846032467",
+    "url": "https://world.openfoodfacts.org/product/7610846032467",
+    "seen": "Open Food Facts, Foto 2024-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Betty Bossi Spätzli Kürbis",
+    "ean": "7610846387338",
+    "url": "https://world.openfoodfacts.org/product/7610846387338",
+    "seen": "Open Food Facts, Foto 2022-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Betty Bossi Spätzli aux tomates et au basilic",
+    "ean": "7627536587596",
+    "url": "https://world.openfoodfacts.org/product/7627536587596",
+    "seen": "Open Food Facts, Foto 2024-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Betty Bossi Spätzli Marroni",
+    "ean": "7613331703392",
+    "url": "https://world.openfoodfacts.org/product/7613331703392",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Betty Bossi Spätzli",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/betty-bossi-spaetzli/p/4969489",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Betty Bossi Spätzli",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/betty-bossi-spaetzli/p/7105684",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten nennen Freilandhaltung; ein Land steht nur bei einzelnen Sorten («Suisse, Europe» bzw. «Europe»)."
+ },
+ {
+  "store": "coop",
+  "category": "egg_products",
+  "brandLabel": "Prix Garantie Spätzli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Prix Garantie Spätzli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627535703553"
+  ],
+  "products": [
+   {
+    "name": "Prix Garantie Spätzli",
+    "ean": "7627535703553",
+    "url": "https://world.openfoodfacts.org/product/7627535703553",
+    "seen": "Open Food Facts, Foto 2025-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenliste (Foto 2025-04): Eier 10% aus Bodenhaltung, Herkunft nicht genannt."
+ },
+ {
+  "store": "coop",
+  "category": "egg_products",
+  "brandLabel": "Coop Free From Spätzli glutenfrei",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Free From Spätzli glutenfrei & lactosefrei"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "Europa (Zutatenliste)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613356220683",
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/free-from-spaetzli-glutenfrei-lactosefrei/p/5759254"
+  ],
+  "products": [
+   {
+    "name": "Coop Spätzli ohne Gluten und Laktose",
+    "ean": "7613356220683",
+    "url": "https://world.openfoodfacts.org/product/7613356220683",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Free From Spätzli glutenfrei & lactosefrei",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/free-from-spaetzli-glutenfrei-lactosefrei/p/5759254",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "«œufs d'élevage en plein air», Eiweiss und Vollei aus Europa."
+ },
+ {
+  "store": "coop",
+  "category": "egg_products",
+  "brandLabel": "Naturaplan Bio Spätzli und Knöpfli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Naturaplan Bio Knöpfli",
+   "Naturaplan Bio Spätzli",
+   "Naturaplan Bio Dinkel Spätzli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Knospe «Bio» auf der Packung, Eierland nicht genannt"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610848004028",
+   "https://world.openfoodfacts.org/product/7627535209598",
+   "https://world.openfoodfacts.org/product/7624841876933",
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/naturaplan-bio-spaetzli/p/6585301",
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/betty-bossi-naturaplan-bio-knoepfli/p/4267301",
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/naturaplan-bio-betty-bossi-gemuese-spaetzli/p/3381715"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Knöpfli",
+    "ean": "7610848004028",
+    "url": "https://world.openfoodfacts.org/product/7610848004028",
+    "seen": "Open Food Facts, Foto 2024-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Spätzli",
+    "ean": "7627535209598",
+    "url": "https://world.openfoodfacts.org/product/7627535209598",
+    "seen": "Open Food Facts, Foto 2025-12",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Dinkel Spätzli",
+    "ean": "7624841876933",
+    "url": "https://world.openfoodfacts.org/product/7624841876933",
+    "seen": "Open Food Facts, Foto 2025-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Spätzli",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/naturaplan-bio-spaetzli/p/6585301",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Betty Bossi Naturaplan Bio Knöpfli",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/betty-bossi-naturaplan-bio-knoepfli/p/4267301",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Betty Bossi Gemüse-Spätzli",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/naturaplan-bio-betty-bossi-gemuese-spaetzli/p/3381715",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Knospe «Bio» auf allen drei Packungsfronten (nicht «Bio Suisse», Rohstoffe also nicht überwiegend aus der Schweiz belegt). Zutaten: Bio-Eier 8 bis 18%, ohne Land."
+ },
+ {
+  "store": "coop",
+  "category": "egg_products",
+  "brandLabel": "Gala 3-Eier Teigwaren",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "Qualité & Prix Gala Hörnli / Cornettes",
+   "Qualité & Prix Spaghetti 3 Eier",
+   "Qualité & Prix Gala Nudeln breit"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz, Frankreich oder Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627535172861",
+   "https://world.openfoodfacts.org/product/7627535173448",
+   "https://world.openfoodfacts.org/product/7627535172786",
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/gala-3-eier-nudeln-breit/p/7032989",
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/spiralen-hoernli/gala-3-eier-hoernli-fein/p/7033018",
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/spiralen-hoernli/gala-3-eier-drelli/p/7033017",
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/gala-3-eier-chinesische-nuedeli/p/7032717",
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/geformt/gala-3-eier-krawaettli/p/7032914",
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/penne-roehren/gala-3-eier-penne-rigate/p/7033016",
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/spaghetti/gala-3-eier-spaghetti/p/7033073",
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/spiralen-hoernli/gala-3-eier-aelpler-magronen/p/7032820",
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/geformt/gala-3-eier-wellenspaetzli/p/7032819"
+  ],
+  "products": [
+   {
+    "name": "Qualité & Prix Gala Hörnli / Cornettes",
+    "ean": "7627535172861",
+    "url": "https://world.openfoodfacts.org/product/7627535172861",
+    "seen": "Open Food Facts, Foto 2023-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Qualité & Prix Spaghetti 3 Eier",
+    "ean": "7627535173448",
+    "url": "https://world.openfoodfacts.org/product/7627535173448",
+    "seen": "Open Food Facts, Foto 2023-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Qualité & Prix Gala Nudeln breit",
+    "ean": "7627535172786",
+    "url": "https://world.openfoodfacts.org/product/7627535172786",
+    "seen": "Open Food Facts, Foto 2025-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Gala 3-Eier Hörnli fein",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/spiralen-hoernli/gala-3-eier-hoernli-fein/p/7033018",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Gala 3-Eier Drelli",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/spiralen-hoernli/gala-3-eier-drelli/p/7033017",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Gala 3-Eier Chinesische Nüdeli",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/gala-3-eier-chinesische-nuedeli/p/7032717",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Gala 3-Eier Krawättli",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/geformt/gala-3-eier-krawaettli/p/7032914",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Gala 3-Eier Penne Rigate",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/penne-roehren/gala-3-eier-penne-rigate/p/7033016",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Gala 3-Eier Spaghetti 4x 750g",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/spaghetti/gala-3-eier-spaghetti/p/7033073",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Gala 3-Eier Älpler Magronen 4x 500g",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/spiralen-hoernli/gala-3-eier-aelpler-magronen/p/7032820",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Gala 3-Eier Wellenspätzli 4x 500g",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/geformt/gala-3-eier-wellenspaetzli/p/7032819",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "co01a2e538"
+  ],
+  "confidence": "medium",
+  "note": "Freilandhaltung laut coop.ch und Zeichen auf den Packungsfotos. Eierherkunft nur bei einzelnen Sorten als «Europa», Herstellung je nach Sorte Schweiz, Frankreich oder Deutschland (coop.ch-Suchtreffer). Frühere Zeile rechnete ohne Haltung."
+ },
+ {
+  "store": "coop",
+  "category": "egg_products",
+  "brandLabel": "Coop Eierfideli (Fideli 3-Eier)",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "Coop Fideli 3-Eier",
+   "Coop Eierfideli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "Europa (coop.ch)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/pantry/stocks-spices/soup-salad-garnishes/egg-vermicelli-noodles/p/4237722",
+   "https://www.coop.ch/de/lebensmittel/vorraete/bouillons-gewuerze/suppen-salateinlagen/fideli-3-eier/p/4237722"
+  ],
+  "products": [
+   {
+    "name": "Fideli 3-Eier",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/vorraete/bouillons-gewuerze/suppen-salateinlagen/fideli-3-eier/p/4237722",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "co85c708ac"
+  ],
+  "confidence": "medium",
+  "note": "coop.ch (Suchtreffer 2026-12-22): «Eier aus Freilandhaltung 13,5% (Europa)», hergestellt in der Schweiz."
+ },
+ {
+  "store": "coop",
+  "category": "eggs",
+  "brandLabel": "Naturaplan Bio Pic-Nic Eier",
+  "sorts": [
+   "gekochte-eier",
+   "freilandeier"
+  ],
+  "examples": [
+   "Naturaplan Bio Pic-Nic Eier 6 Stück",
+   "Naturaplan 4 Pic-Nic Eier (Umstellung)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Knospe",
+    "origin": "Schweiz (Packung), Bio Suisse Knospe"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7612199000001",
+   "https://world.openfoodfacts.org/product/7627534349141",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/naturaplan-bio-schweizer-pic-nic-eier-50g-4-stueck/p/3081812",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/naturaplan-bio-pic-nic-eier-50g-mit-herbamare-2-stueck/p/6767454"
+  ],
+  "products": [
+   {
+    "name": "Naturaplan Bio Pic-Nic Eier 6 Stück",
+    "ean": "7612199000001",
+    "url": "https://world.openfoodfacts.org/product/7612199000001",
+    "seen": "Open Food Facts, Foto 2025-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan 4 Pic-Nic Eier (Umstellung)",
+    "ean": "7627534349141",
+    "url": "https://world.openfoodfacts.org/product/7627534349141",
+    "seen": "Open Food Facts, Foto 2022-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Schweizer Pic-Nic Eier 50g+ 4 Stück",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/naturaplan-bio-schweizer-pic-nic-eier-50g-4-stueck/p/3081812",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturaplan Bio Pic Nic Eier 50g+ mit Herbamare 2 Stück",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/naturaplan-bio-pic-nic-eier-50g-mit-herbamare-2-stueck/p/6767454",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packung 7612199000001: Schweizer Kreuz, Freilandhaltung, Knospe (Foto 2025-06). Die 4er-Packung (Foto 2022) trug die Umstellungs-Knospe."
+ },
+ {
+  "store": "coop",
+  "category": "eggs",
+  "brandLabel": "Naturafarm Pic-Nic Eier und Ostereier",
+  "sorts": [
+   "gekochte-eier",
+   "freilandeier"
+  ],
+  "examples": [
+   "Naturafarm Pic-Nic Eier 53g+ 6 Stück",
+   "Naturafarm Schweizer Ostereier"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Naturafarm",
+    "origin": "Schweiz (Packung), Naturafarm"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610848025498",
+   "https://world.openfoodfacts.org/product/7610818120161",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/naturafarm-pic-nic-eier-53g-6-stueck/p/4010752",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/naturafarm-pic-nic-eier-fest-53g-6-stueck/p/4102256"
+  ],
+  "products": [
+   {
+    "name": "Naturafarm 6 Schweizer Ostereier",
+    "ean": "7610848025498",
+    "url": "https://world.openfoodfacts.org/product/7610848025498",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturafarm Ostereier 6 Stück",
+    "ean": "7610818120161",
+    "url": "https://world.openfoodfacts.org/product/7610818120161",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturafarm Pic-Nic Eier 53g+ 6 Stück",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/naturafarm-pic-nic-eier-53g-6-stueck/p/4010752",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Naturafarm Pic-Nic Eier Fest 53g+ 6 Stück",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/naturafarm-pic-nic-eier-fest-53g-6-stueck/p/4102256",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packungen der Ostereier: Schweizer Eier, gekocht und gefärbt, Naturafarm, Freilandhaltung, STS-Zeichen. coop.ch-Liste 2026-12-22: «Naturafarm Pic-Nic Eier» und «Pic-Nic Eier Fest»."
+ },
+ {
+  "store": "coop",
+  "category": "eggs",
+  "brandLabel": "Prix Garantie Picnic-Eier Bodenhaltung",
+  "sorts": [
+   "gekochte-eier",
+   "bodenhaltung"
+  ],
+  "examples": [
+   "Prix Garantie Pic-Nic Eier aus Bodenhaltung 10 Stück"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/prix-garantie-pic-nic-eier-aus-bodenhaltung-48g-10-stueck/p/4327019"
+  ],
+  "products": [
+   {
+    "name": "Prix Garantie Pic-Nic Eier aus Bodenhaltung 48g+ 10 Stück",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/prix-garantie-pic-nic-eier-aus-bodenhaltung-48g-10-stueck/p/4327019",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "coop.ch-Liste 2026-12-22: Bodenhaltung, Herkunft im Namen nicht genannt."
+ },
+ {
+  "store": "coop",
+  "category": "eggs",
+  "brandLabel": "Coop Salat-Ei Pic-Nic Schweiz Bodenhaltung",
+  "sorts": [
+   "gekochte-eier",
+   "bodenhaltung"
+  ],
+  "examples": [
+   "Salat-Ei Pic-Nic Schweiz Bodenhaltung 4 Stück"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Produktname)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/salat-ei-pic-nic-schweiz-bodenhaltung-53g-4-stueck/p/3658485"
+  ],
+  "products": [
+   {
+    "name": "Salat-Ei Pic-Nic Schweiz Bodenhaltung 53g+ 4 Stück",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/eier/eier-gekocht/salat-ei-pic-nic-schweiz-bodenhaltung-53g-4-stueck/p/3658485",
+    "seen": "coop.ch, Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "coop.ch-Liste 2026-12-22: Name nennt Schweiz und Bodenhaltung; kein Label belegt."
+ },
+ {
+  "store": "aldi",
+  "category": "egg_products",
+  "brandLabel": "Good Choice Eierteigwaren frisch",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "Good Choice Pappardelle"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061463728746"
+  ],
+  "products": [
+   {
+    "name": "Good Choice Pappardelle",
+    "ean": "4061463728746",
+    "url": "https://world.openfoodfacts.org/product/4061463728746",
+    "seen": "Open Food Facts, Foto 2025-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packung: Frischeierteigwaren, Eier 11% aus Bodenhaltung. Good Choice Tagliatelle (4061463728722) ohne lesbare Zutaten."
+ },
+ {
+  "store": "aldi",
+  "category": "egg_products",
+  "brandLabel": "Good Choice Eierspätzli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Good Choice Eierspätzli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200422756"
+  ],
+  "products": [
+   {
+    "name": "Good Choice Eierspätzli",
+    "ean": "4099200422756",
+    "url": "https://world.openfoodfacts.org/product/4099200422756",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenliste (Foto 2026-07): 12% Vollei, weder Haltung noch Herkunft."
+ },
+ {
+  "store": "aldi",
+  "category": "eggs",
+  "brandLabel": "Aldi Schweizer Eier Bodenhaltung",
+  "sorts": [
+   "bodenhaltung"
+  ],
+  "examples": [
+   "Schweizer Eier aus Bodenhaltung, 10 Stück"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier (aus Bodenhaltung)",
+    "species": "eggs",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse Garantie auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200426099"
+  ],
+  "products": [
+   {
+    "name": "Schweizer Eier aus Bodenhaltung, 10 Stück",
+    "ean": "4099200426099",
+    "url": "https://world.openfoodfacts.org/product/4099200426099",
+    "seen": "Open Food Facts, Foto 2023-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung: «Schweizer Eier aus Bodenhaltung», Suisse Garantie. Daten auf dem Karton 2021, aktuelles Sortiment nicht geprüft. Die bestehende Zeile al0b3af57c (Herkunft unklar) bleibt."
+ },
+ {
+  "store": "aldi",
+  "category": "mayonnaise",
+  "brandLabel": "Gourmet Curry-Mayonnaise",
+  "sorts": [],
+  "examples": [
+   "Gourmet Curry Mayonnaise"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200408422"
+  ],
+  "products": [
+   {
+    "name": "Gourmet Curry Mayonnaise",
+    "ean": "4099200408422",
+    "url": "https://world.openfoodfacts.org/product/4099200408422",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenfoto (2022): Eigelb 4,2% von Eiern aus Bodenhaltung, produziert in der Schweiz. Gourmet Senf-Mayonnaise (4099200408453): Haltung nicht lesbar."
+ },
+ {
+  "store": "lidl",
+  "category": "egg_products",
+  "brandLabel": "Qualité Suisse Spätzli mit Schweizer Eiern",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Qualité Suisse Schweizer Spätzli 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier (aus Freilandhaltung)",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22322/s/schweizer-spaetzli-5114144/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Qualité Suisse Schweizer Spätzli 500 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22322/s/schweizer-spaetzli-5114144/category/170/",
+    "seen": "Lidl Sortiment 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packungsbild: «mit Schweizer Eiern», Freilandhaltung."
+ },
+ {
+  "store": "lidl",
+  "category": "egg_products",
+  "brandLabel": "Chef Select Spätzli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Chef Select Spätzli aux œufs",
+   "Chef Select Eierspätzli 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Liechtenstein",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4056489313250",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13522/s/eierspaetzli-0031773/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Chef Select Spätzli aux œufs",
+    "ean": "4056489313250",
+    "url": "https://world.openfoodfacts.org/product/4056489313250",
+    "seen": "Open Food Facts, Foto 2025-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chef Select Eierspätzli 500 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13522/s/eierspaetzli-0031773/category/170/",
+    "seen": "Lidl Sortiment 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten 4056489313250 (Foto 2025-11): 10% Eier aus Freilandhaltung, hergestellt in Liechtenstein. Ob die heutige Packung Eierspätzli dieselbe Rezeptur hat, ist am Bild nicht ablesbar."
+ },
+ {
+  "store": "lidl",
+  "category": "egg_products",
+  "brandLabel": "Lidl Bio Knöpfli und Spätzli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Chef Select Bio Organic Knöpfli",
+   "Bio Spätzli Klassik / Gemüse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bio-Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Bio-Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4056489675242",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16195/s/bio-spaetzli-5110088/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Chef Select Bio Organic Knöpfli",
+    "ean": "4056489675242",
+    "url": "https://world.openfoodfacts.org/product/4056489675242",
+    "seen": "Open Food Facts, Foto 2023-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Bio Spätzli Klassik / Gemüse",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16195/s/bio-spaetzli-5110088/category/170/",
+    "seen": "Lidl Sortiment 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten Knöpfli (Foto 2023-07): Eier und Milch bio, «Produit en Suisse», Herkunft der Rohstoffe nicht genannt. Heutige Spätzli-Packung nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "egg_products",
+  "brandLabel": "Italiamo Pappardelle frisch",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "Italiamo Tagliatelle / Pappardelle, frische Eierteigwaren 250 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16840/s/tagliatelle-pappardelle-6000203/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Italiamo Tagliatelle / Pappardelle, frische Eierteigwaren 250 g",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16840/s/tagliatelle-pappardelle-6000203/category/170/",
+    "seen": "Lidl Sortiment 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lidl-Seite «Frische Eierteigwaren», Bild zeigt Italiamo Egg Pasta. Haltung und Herkunft nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "eggs",
+  "brandLabel": "Lidl Picknickeier Import Bodenhaltung",
+  "sorts": [
+   "gekochte-eier",
+   "bodenhaltung"
+  ],
+  "examples": [
+   "Picknickeier Bodenhaltung, 10 Stück"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "Import (Land nicht genannt)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19227/s/picknickeier-5113432/category/62/"
+  ],
+  "products": [
+   {
+    "name": "Picknickeier Bodenhaltung, 10 Stück",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19227/s/picknickeier-5113432/category/62/",
+    "seen": "Lidl Sortiment 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Lidl-Sortimentsseite: «Picknickeier», «Bodenhaltung», «Import». Die Repo-Recherche zählte diesen Artikel fälschlich zu den Schweizer Eiern (Qualité Suisse)."
+ },
+ {
+  "store": "lidl",
+  "category": "eggs",
+  "brandLabel": "Qualité Suisse Schweizer Eier Bodenhaltung",
+  "sorts": [
+   "bodenhaltung"
+  ],
+  "examples": [
+   "Qualité Suisse 10 Schweizer Eier Bodenhaltung"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse Garantie auf dem Karton)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11316/s/schweizer-eier-bodenhaltung-0001344/category/62/",
+   "https://sortiment.lidl.ch/media/catalog/product/1/3/1344_QS_SchweizerEierBodenhaltung_PSXX.jpg",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22172/s/schweizer-eier-bodenhaltung-5114825/category/62/"
+  ],
+  "products": [
+   {
+    "name": "Schweizer Eier Bodenhaltung 10 Stück",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11316/s/schweizer-eier-bodenhaltung-0001344/category/62/",
+    "seen": "lidl.ch, Packungsbild mit Suisse Garantie",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Schweizer Eier Bodenhaltung 6 Stück",
+    "ean": null,
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22172/s/schweizer-eier-bodenhaltung-5114825/category/62/",
+    "seen": "lidl.ch ohne Bild",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "li1c10470b"
+  ],
+  "confidence": "medium",
+  "note": "Kartonbild (10 Stück): Suisse Garantie (ProCert), Schweizer Eier aus Bodenhaltung. 6er-Karton ohne Bild. Die Picknickeier Bodenhaltung sind Import und stehen in einer eigenen Zeile."
+ },
+ {
+  "store": "denner",
+  "category": "egg_products",
+  "brandLabel": "Mmmh Eierspätzli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Mmmh Eierspätzli 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029192445"
+  ],
+  "products": [
+   {
+    "name": "Mmmh Eierspätzli 500 g",
+    "ean": "7610029192445",
+    "url": "https://world.openfoodfacts.org/product/7610029192445",
+    "seen": "Open Food Facts, Foto 2023-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste (Foto 2023-01, MHD auf der Packung 2019): Eier 20% aus Bodenhaltung."
+ },
+ {
+  "store": "denner",
+  "category": "egg_products",
+  "brandLabel": "Denner Pappardelle",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "Denner Pappardelle"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029187267"
+  ],
+  "products": [
+   {
+    "name": "Denner Pappardelle",
+    "ean": "7610029187267",
+    "url": "https://world.openfoodfacts.org/product/7610029187267",
+    "seen": "Open Food Facts, Foto 2022-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste: Eier 13,5% aus Bodenhaltung. Foto 2022."
+ }
+]

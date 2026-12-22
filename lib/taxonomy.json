@@ -292,6 +292,39 @@
         "drink",
         "lait",
         "milchdrink"
+      ],
+      "sorts": [
+        {
+          "id": "vollmilch",
+          "name": "Vollmilch",
+          "keywords": [
+            "lait entier"
+          ]
+        },
+        {
+          "id": "drinkmilch",
+          "name": "Milchdrink und Magermilch",
+          "keywords": [
+            "fettarme milch",
+            "magermilch",
+            "drink milch"
+          ]
+        },
+        {
+          "id": "laktosefreie-milch",
+          "name": "Laktosefreie Milch",
+          "keywords": [
+            "laktosefrei"
+          ]
+        },
+        {
+          "id": "buttermilch",
+          "name": "Buttermilch"
+        },
+        {
+          "id": "ziegenmilch",
+          "name": "Ziegen- und Schafmilch"
+        }
       ]
     },
     {
@@ -325,10 +358,20 @@
           "keywords": [
             "sahne",
             "vollrahm",
-            "halbrahm",
-            "kaffeerahm",
+            "halbrahm"
+          ]
+        },
+        {
+          "id": "kaffeerahm",
+          "name": "Kaffeerahm"
+        },
+        {
+          "id": "sauerrahm",
+          "name": "Sauerrahm und Crème fraîche",
+          "keywords": [
             "crème fraîche",
-            "sauerrahm"
+            "sauerhalbrahm",
+            "saure sahne"
           ]
         }
       ]
@@ -585,6 +628,15 @@
       ],
       "sorts": [
         {
+          "id": "streichfrischkaese",
+          "name": "Frischkäse zum Streichen",
+          "keywords": [
+            "philadelphia",
+            "streichkäse",
+            "cream cheese"
+          ]
+        },
+        {
           "id": "mascarpone",
           "name": "Mascarpone und Ricotta",
           "keywords": [
@@ -635,10 +687,19 @@
           ]
         },
         {
+          "id": "bifidus",
+          "name": "Bifidus",
+          "keywords": [
+            "probiotisch",
+            "bifidus joghurt",
+            "bifidus drink"
+          ]
+        },
+        {
           "id": "skyr",
           "name": "Skyr",
           "keywords": [
-            "protein joghurt"
+            "isländisch"
           ]
         },
         {
@@ -650,12 +711,48 @@
           ]
         },
         {
+          "id": "joghurt-griechisch",
+          "name": "Griechisches Joghurt",
+          "keywords": [
+            "greek",
+            "griechische art",
+            "tzatziki joghurt"
+          ]
+        },
+        {
+          "id": "kefir",
+          "name": "Kefir"
+        },
+        {
           "id": "joghurtdrink",
-          "name": "Joghurtdrinks und Kefir",
+          "name": "Joghurtdrinks",
           "keywords": [
             "actimel",
-            "kefir",
             "trinkjoghurt"
+          ]
+        },
+        {
+          "id": "joghurt-schaf-ziege",
+          "name": "Schaf- und Ziegenjoghurt",
+          "keywords": [
+            "schafjoghurt",
+            "ziegenjoghurt",
+            "büffeljoghurt"
+          ]
+        },
+        {
+          "id": "birchermuesli",
+          "name": "Birchermüesli",
+          "keywords": [
+            "müesli"
+          ]
+        },
+        {
+          "id": "petit-suisse",
+          "name": "Petit Suisse und Kinderquark",
+          "keywords": [
+            "fruchtzwerge",
+            "kinderjoghurt"
           ]
         },
         {
@@ -700,6 +797,15 @@
             "reisdessert",
             "griess"
           ]
+        },
+        {
+          "id": "milchsnack",
+          "name": "Milchschnitten und Milchsnacks",
+          "keywords": [
+            "milchschnitte",
+            "milk snack",
+            "pinguí"
+          ]
         }
       ]
     },
@@ -735,15 +841,6 @@
             "ovomaltine",
             "comella",
             "schokomilch"
-          ]
-        },
-        {
-          "id": "protein-drink",
-          "name": "Proteindrinks",
-          "keywords": [
-            "protein shake",
-            "energy milk",
-            "high protein"
           ]
         },
         {
@@ -785,6 +882,84 @@
       ]
     },
     {
+      "id": "protein",
+      "name": "High Protein",
+      "group": "Milch und Eier",
+      "animal": "cow",
+      "product": "protein",
+      "collects": true,
+      "keywords": [
+        "protein",
+        "eiweiss",
+        "proteine",
+        "whey"
+      ],
+      "sorts": [
+        {
+          "id": "protein-drink",
+          "name": "Proteindrinks",
+          "keywords": [
+            "protein shake",
+            "energy milk"
+          ],
+          "alsoIn": [
+            "milk_drinks"
+          ],
+          "product": "drink"
+        },
+        {
+          "id": "protein-joghurt",
+          "name": "Protein-Joghurt, Quark und Skyr",
+          "keywords": [
+            "protein joghurt",
+            "protein quark",
+            "protein skyr"
+          ],
+          "product": "yogurt",
+          "alsoIn": [
+            "yogurt_quark"
+          ]
+        },
+        {
+          "id": "protein-dessert",
+          "name": "Protein-Desserts",
+          "keywords": [
+            "protein pudding",
+            "protein mousse"
+          ],
+          "product": "yogurt",
+          "alsoIn": [
+            "yogurt_quark"
+          ]
+        },
+        {
+          "id": "protein-riegel",
+          "name": "Proteinriegel",
+          "keywords": [
+            "protein bar",
+            "eiweissriegel"
+          ]
+        },
+        {
+          "id": "protein-pulver",
+          "name": "Proteinpulver",
+          "keywords": [
+            "whey",
+            "eiweisspulver",
+            "casein"
+          ]
+        },
+        {
+          "id": "protein-snack",
+          "name": "Käse, Fleisch und Snacks mit viel Protein",
+          "keywords": [
+            "protein käse",
+            "protein snack"
+          ]
+        }
+      ]
+    },
+    {
       "id": "eggs",
       "name": "Eier",
       "group": "Milch und Eier",
@@ -809,6 +984,14 @@
           "name": "Eier aus Bodenhaltung",
           "keywords": [
             "bodenhaltung"
+          ]
+        },
+        {
+          "id": "gekochte-eier",
+          "name": "Gekochte Eier",
+          "keywords": [
+            "picknickeier",
+            "ostereier"
           ]
         }
       ]
@@ -973,6 +1156,11 @@
             "felchen",
             "saibling"
           ]
+        },
+        {
+          "id": "pangasius",
+          "name": "Pangasius",
+          "keywords": []
         }
       ]
     },
@@ -1356,6 +1544,15 @@
             "chili con carne",
             "eintopf"
           ]
+        },
+        {
+          "id": "kartoffelprodukte",
+          "name": "Rösti und Kartoffelprodukte",
+          "keywords": [
+            "rösti",
+            "kartoffelgratin",
+            "kroketten"
+          ]
         }
       ]
     },
@@ -1524,6 +1721,14 @@
             "cheddar sauce",
             "cheese dip"
           ]
+        },
+        {
+          "id": "salatsauce",
+          "name": "Salatsauce",
+          "keywords": [
+            "dressing",
+            "french dressing"
+          ]
         }
       ]
     },
@@ -1559,6 +1764,13 @@
             "bimbosan",
             "anfangsmilch",
             "folgemilch"
+          ]
+        },
+        {
+          "id": "babysnack",
+          "name": "Babysnacks",
+          "keywords": [
+            "babykeks"
           ]
         }
       ]

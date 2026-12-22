@@ -1,0 +1,6384 @@
+[
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Oh! High Protein Bergkäse",
+  "sorts": [
+   "bergkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Bergkäse",
+   "Fromage de montagne high protein",
+   "Fromage High Protein"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Schweizer Kreuz, Kennzeichen CH-2049)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/2167832004106",
+   "https://world.openfoodfacts.org/product/2167832005257",
+   "https://world.openfoodfacts.org/product/2167832005103"
+  ],
+  "products": [
+   {
+    "name": "High Protein Bergkäse",
+    "ean": "2167832004106",
+    "url": "https://world.openfoodfacts.org/product/2167832004106",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Fromage de montagne high protein",
+    "ean": "2167832005257",
+    "url": "https://world.openfoodfacts.org/product/2167832005257",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Fromage High Protein",
+    "ean": "2167832005103",
+    "url": "https://world.openfoodfacts.org/product/2167832005103",
+    "seen": "Open Food Facts, Foto 2023-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Oh HIGH PROTEIN Fromage de Montagne",
+    "ean": "2167832004755",
+    "url": "https://world.openfoodfacts.org/product/2167832004755",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Frommage de montagne Oh!high protein",
+    "ean": "2167832004557",
+    "url": "https://world.openfoodfacts.org/product/2167832004557",
+    "seen": "Open Food Facts, Foto 2022-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Offen gewogener Käse mit variablem Code; Schweizer Kreuz auf dem Etikett."
+ },
+ {
+  "store": "migros",
+  "category": "chocolate",
+  "brandLabel": "Oh! High Protein Crème Haselnuss",
+  "sorts": [
+   "nussaufstrich",
+   "protein-snack"
+  ],
+  "examples": [
+   "HIGH PROTEIN CREME HASELNUSS NOISETTES NOCCIOLE"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenproteinkonzentrat",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312352953"
+  ],
+  "products": [
+   {
+    "name": "HIGH PROTEIN CREME HASELNUSS NOISETTES NOCCIOLE",
+    "ean": "7613312352953",
+    "url": "https://world.openfoodfacts.org/product/7613312352953",
+    "seen": "Open Food Facts, Foto 2022-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Molkenproteinkonzentrat 30%, Herkunft nicht angegeben. Foto 2022, evtl. ausgelistet."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "brandLabel": "Migros High Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Riegel",
+   "Protein Bar Salted Caramel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein, Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Rindergelatine",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186819148",
+   "https://world.openfoodfacts.org/product/7613312527160"
+  ],
+  "products": [
+   {
+    "name": "High Protein Riegel",
+    "ean": "7623186819148",
+    "url": "https://world.openfoodfacts.org/product/7623186819148",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar Salted Caramel",
+    "ean": "7613312527160",
+    "url": "https://world.openfoodfacts.org/product/7613312527160",
+    "seen": "Open Food Facts, Foto 2026-06",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenliste (2026): Milchproteinkonzentrat und Rindergelatine; Herkunft nicht angegeben."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "brandLabel": "M-Budget Protein Bar Cookies & Cream",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Cookies&cream Protein Bar"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchproteine, Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Rindergelatine",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7613312461099"
+  ],
+  "products": [
+   {
+    "name": "Cookies&cream Protein Bar",
+    "ean": "7613312461099",
+    "url": "https://world.openfoodfacts.org/product/7613312461099",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenliste: «gélatine de boeuf»; Herkunft nicht angegeben."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "brandLabel": "M-Budget Whey Proteinpulver",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "examples": [
+   "M-Budget Whey Proteinpulver Vanille"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/64190747",
+   "https://world.openfoodfacts.org/product/7623186827013",
+   "https://world.openfoodfacts.org/product/7613312320747"
+  ],
+  "products": [
+   {
+    "name": "M-Budget Whey Proteinpulver Vanille",
+    "ean": "64190747",
+    "url": "https://world.openfoodfacts.org/product/64190747",
+    "seen": "Open Food Facts, Foto 2025-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "M-Budget Whey Proteinpulver Vanille",
+    "ean": "7623186827013",
+    "url": "https://world.openfoodfacts.org/product/7623186827013",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "M-Budget Whey Proteinpulver Vanille (frühere Packung)",
+    "ean": "7613312320747",
+    "url": "https://world.openfoodfacts.org/product/7613312320747",
+    "seen": "Open Food Facts, Foto 2024-12",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "midcf28ed0"
+  ],
+  "confidence": "medium",
+  "note": "Aktuelle Packung (Foto 2026) ohne Herkunft der Molke, «Élaboré en Suisse»; die frühere Packung nannte laut Recherche vom 17.12. «protéines de lactosérum (Suisse)». producedIn bewusst leer: die alte Zeile wurde wegen möglichem Import nach EU-Recht geschätzt. Aus Milchgetränke in die Kategorie Protein verschoben."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "brandLabel": "Chiefs Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Marke bei Migros Online: chiefs",
+   "Double Choc Protein Bar",
+   "Protein Bar Strawberry"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein, Vollmilchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/chiefs",
+   "https://world.openfoodfacts.org/product/7640151713591",
+   "https://world.openfoodfacts.org/product/7640151712969",
+   "https://world.openfoodfacts.org/product/7640151715304"
+  ],
+  "products": [
+   {
+    "name": "Marke bei Migros Online: chiefs",
+    "ean": "",
+    "url": "https://www.migros.ch/de/brand/chiefs",
+    "seen": "Migros-Sitemap 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Double Choc Protein Bar",
+    "ean": "7640151713591",
+    "url": "https://world.openfoodfacts.org/product/7640151713591",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar Strawberry",
+    "ean": "7640151712969",
+    "url": "https://world.openfoodfacts.org/product/7640151712969",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "PROTEIN SOFT BAR",
+    "ean": "7640151715304",
+    "url": "https://world.openfoodfacts.org/product/7640151715304",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar Birthday Cake",
+    "ean": "7640151714802",
+    "url": "https://world.openfoodfacts.org/product/7640151714802",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar Double Choc",
+    "ean": "7640151713645",
+    "url": "https://world.openfoodfacts.org/product/7640151713645",
+    "seen": "Open Food Facts, Foto 2024-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "White Mocca Protein Bar",
+    "ean": "7640151710095",
+    "url": "https://world.openfoodfacts.org/product/7640151710095",
+    "seen": "Open Food Facts, Foto 2024-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chiefs protein bar",
+    "ean": "7640151710071",
+    "url": "https://world.openfoodfacts.org/product/7640151710071",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "chiefs protein bar crispy cookie",
+    "ean": "2068147090009",
+    "url": "https://world.openfoodfacts.org/product/2068147090009",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "protein bar crispy cookie",
+    "ean": "2786151710071",
+    "url": "https://world.openfoodfacts.org/product/2786151710071",
+    "seen": "Open Food Facts, Foto 2022-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "chiefs protein bar",
+    "ean": "7950151710071",
+    "url": "https://world.openfoodfacts.org/product/7950151710071",
+    "seen": "Open Food Facts, Foto 2022-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Migros führt die Marke (Markenseite in der Sitemap); welche Sorten in Filialen liegen, ist nicht geprüft. Herkunft nicht angegeben."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "brandLabel": "Barebells Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Marke bei Migros Online: barebells",
+   "Soft Protein Bar",
+   "Salty Peanut Protein Bar"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Kollagen-Hydrolysat",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/barebells",
+   "https://world.openfoodfacts.org/product/7340001805116",
+   "https://world.openfoodfacts.org/product/7340001800999"
+  ],
+  "products": [
+   {
+    "name": "Marke bei Migros Online: barebells",
+    "ean": "",
+    "url": "https://www.migros.ch/de/brand/barebells",
+    "seen": "Migros-Sitemap 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Soft Protein Bar",
+    "ean": "7340001805116",
+    "url": "https://world.openfoodfacts.org/product/7340001805116",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Salty Peanut Protein Bar",
+    "ean": "7340001800999",
+    "url": "https://world.openfoodfacts.org/product/7340001800999",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Migros führt die Marke (Markenseite in der Sitemap); welche Sorten in Filialen liegen, ist nicht geprüft. Herkunft nicht angegeben. Tierart des Kollagens nicht genannt."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "brandLabel": "PowerBar Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Marke bei Migros Online: powerbar",
+   "40% PROTEIN caramel peanut butter",
+   "Powerbar 30% Protein+"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss, Vollmilchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/powerbar",
+   "https://world.openfoodfacts.org/product/4029679680142",
+   "https://world.openfoodfacts.org/product/4029679520028"
+  ],
+  "products": [
+   {
+    "name": "Marke bei Migros Online: powerbar",
+    "ean": "",
+    "url": "https://www.migros.ch/de/brand/powerbar",
+    "seen": "Migros-Sitemap 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "40% PROTEIN caramel peanut butter",
+    "ean": "4029679680142",
+    "url": "https://world.openfoodfacts.org/product/4029679680142",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Powerbar 30% Protein+",
+    "ean": "4029679520028",
+    "url": "https://world.openfoodfacts.org/product/4029679520028",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar",
+    "ean": "05395907",
+    "url": "https://world.openfoodfacts.org/product/05395907",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Soft Layer",
+    "ean": "4029679675766",
+    "url": "https://world.openfoodfacts.org/product/4029679675766",
+    "seen": "Open Food Facts, Foto 2023-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Proteinnut2,Milk Chocolate Peanut Flavour",
+    "ean": "4029679996267",
+    "url": "https://world.openfoodfacts.org/product/4029679996267",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "True organic protein hazelnut cocoa",
+    "ean": "4029679675940",
+    "url": "https://world.openfoodfacts.org/product/4029679675940",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "30% PROTEIN+ Whey + Casein",
+    "ean": "4029679520011",
+    "url": "https://world.openfoodfacts.org/product/4029679520011",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "33% Protein+ Peanut Chocolate",
+    "ean": "97592723",
+    "url": "https://world.openfoodfacts.org/product/97592723",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Deluxe protein",
+    "ean": "4029679997141",
+    "url": "https://world.openfoodfacts.org/product/4029679997141",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein soft layer",
+    "ean": "4029679675797",
+    "url": "https://world.openfoodfacts.org/product/4029679675797",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Migros führt die Marke (Markenseite in der Sitemap); welche Sorten in Filialen liegen, ist nicht geprüft. Herkunft nicht angegeben."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "brandLabel": "Sponser Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Marke bei Migros Online: sponser",
+   "Protein 50 (bar)",
+   "Sponser Crunchy Protein Bar"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molken- und Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Speisegelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/sponser",
+   "https://world.openfoodfacts.org/product/7611174440627",
+   "https://world.openfoodfacts.org/product/7611174107568"
+  ],
+  "products": [
+   {
+    "name": "Marke bei Migros Online: sponser",
+    "ean": "",
+    "url": "https://www.migros.ch/de/brand/sponser",
+    "seen": "Migros-Sitemap 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein 50 (bar)",
+    "ean": "7611174440627",
+    "url": "https://world.openfoodfacts.org/product/7611174440627",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Sponser Crunchy Protein Bar",
+    "ean": "7611174107568",
+    "url": "https://world.openfoodfacts.org/product/7611174107568",
+    "seen": "Open Food Facts, Foto 2024-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Low Carb Choco Brownie",
+    "ean": "7611174451180",
+    "url": "https://world.openfoodfacts.org/product/7611174451180",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Crunchy Protein Rasperry",
+    "ean": "7611174107513",
+    "url": "https://world.openfoodfacts.org/product/7611174107513",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein choco almonds",
+    "ean": "7611174107476",
+    "url": "https://world.openfoodfacts.org/product/7611174107476",
+    "seen": "Open Food Facts, Foto 2023-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Low Carb",
+    "ean": "7611174015931",
+    "url": "https://world.openfoodfacts.org/product/7611174015931",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Migros führt die Marke (Markenseite in der Sitemap); welche Sorten in Filialen liegen, ist nicht geprüft. Herkunft nicht angegeben. Zutaten von Protein 50: Speisegelatine (Tierart nicht genannt)."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "brandLabel": "Isostar High Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Isostar High Protein Bar Toffee Crunchy 55 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/en/isostar-high-protein-bar-toffee-crunchy-proteinriegel-00-knu"
+  ],
+  "products": [
+   {
+    "name": "Isostar High Protein Bar Toffee Crunchy 55 g",
+    "ean": "",
+    "url": "https://migipedia.migros.ch/en/isostar-high-protein-bar-toffee-crunchy-proteinriegel-00-knu",
+    "seen": "Migipedia",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Migipedia-Produktseite; Zutatenliste nicht gesehen."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "brandLabel": "yfood Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Marke bei Migros Online: yfood",
+   "White Coconut Protein Bar",
+   "Dark Brownie Riegel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/yfood",
+   "https://world.openfoodfacts.org/product/4260556631950",
+   "https://world.openfoodfacts.org/product/4260556633565"
+  ],
+  "products": [
+   {
+    "name": "Marke bei Migros Online: yfood",
+    "ean": "",
+    "url": "https://www.migros.ch/de/brand/yfood",
+    "seen": "Migros-Sitemap 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "White Coconut Protein Bar",
+    "ean": "4260556631950",
+    "url": "https://world.openfoodfacts.org/product/4260556631950",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Dark Brownie Riegel",
+    "ean": "4260556633565",
+    "url": "https://world.openfoodfacts.org/product/4260556633565",
+    "seen": "Open Food Facts, Foto 2023-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Migros führt die Marke (Markenseite in der Sitemap); welche Sorten in Filialen liegen, ist nicht geprüft. Herkunft nicht angegeben."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "brandLabel": "Sponser Whey Proteinpulver",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "examples": [
+   "Marke bei Migros Online: sponser",
+   "Whey Isolate 94",
+   "Swiss Whey"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/sponser",
+   "https://world.openfoodfacts.org/product/7611174071623",
+   "https://world.openfoodfacts.org/product/7611174440412"
+  ],
+  "products": [
+   {
+    "name": "Marke bei Migros Online: sponser",
+    "ean": "",
+    "url": "https://www.migros.ch/de/brand/sponser",
+    "seen": "Migros-Sitemap 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Clear ISO Whey",
+    "ean": "7611174071623",
+    "url": "https://world.openfoodfacts.org/product/7611174071623",
+    "seen": "Open Food Facts, Foto 2026-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Prot clean whey - Sponser - Sponser",
+    "ean": "7611174071609",
+    "url": "https://world.openfoodfacts.org/product/7611174071609",
+    "seen": "Open Food Facts, Foto 2026-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Isolate 94",
+    "ean": "7611174071050",
+    "url": "https://world.openfoodfacts.org/product/7611174071050",
+    "seen": "Open Food Facts, Foto 2025-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Isolate 94 Vanille",
+    "ean": "7611174440184",
+    "url": "https://world.openfoodfacts.org/product/7611174440184",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Isolate 94 (Unflavored)",
+    "ean": "7611174071500",
+    "url": "https://world.openfoodfacts.org/product/7611174071500",
+    "seen": "Open Food Facts, Foto 2022-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Isolate 94",
+    "ean": "7611174071586",
+    "url": "https://world.openfoodfacts.org/product/7611174071586",
+    "seen": "Open Food Facts, Foto 2022-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey isolate 94 Caffe Latte",
+    "ean": "7611174071142",
+    "url": "https://world.openfoodfacts.org/product/7611174071142",
+    "seen": "Open Food Facts, Foto 2022-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Triple Source Protein Swiss Chocolate",
+    "ean": "7611174431014",
+    "url": "https://world.openfoodfacts.org/product/7611174431014",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Triple Source Protein",
+    "ean": "7611174431007",
+    "url": "https://world.openfoodfacts.org/product/7611174431007",
+    "seen": "Open Food Facts, Foto 2024-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Casein",
+    "ean": "7611174440412",
+    "url": "https://world.openfoodfacts.org/product/7611174440412",
+    "seen": "Open Food Facts, Foto 2022-06",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Migros führt die Marke (Markenseite in der Sitemap); Sorten in Filialen nicht geprüft. Übrige Pulver ohne gelesene Herkunft; Isolate 94 (Irland) und Whey Concentrate (Swiss Origin) haben eigene Zeilen."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "retailerRule": null,
+  "replaces": [],
+  "brandLabel": "Sponser Whey Concentrate (Swiss Whey)",
+  "examples": [
+   "Sponser Swiss Whey Concentrate",
+   "Sponser Whey Concentrate Vanilla"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenprotein",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Swiss Origin» auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/sponser",
+   "https://world.openfoodfacts.org/product/7611174073405",
+   "https://world.openfoodfacts.org/product/7611174073412"
+  ],
+  "products": [
+   {
+    "name": "Swiss Whey",
+    "ean": "7611174073412",
+    "url": "https://world.openfoodfacts.org/product/7611174073412",
+    "seen": "Open Food Facts, Foto 2024-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Concentrate",
+    "ean": "7611174073405",
+    "url": "https://world.openfoodfacts.org/product/7611174073405",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Fotos (2022 und 2024): «Swiss Origin», bei Swiss Whey mit Schweizer Kreuz. Migros führt die Marke (Sitemap); Sorten in Filialen nicht geprüft."
+ },
+ {
+  "store": "migros",
+  "category": "protein",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "retailerRule": null,
+  "replaces": [],
+  "brandLabel": "Sponser Whey Isolate 94",
+  "examples": [
+   "Sponser Whey Isolate 94 Chocolate",
+   "Sponser Whey Isolate 94 Vanilla"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenprotein",
+    "species": "milk",
+    "standard": "EU ohne Label",
+    "origin": "Irland («IE» bzw. «Irland» in der Zutatenliste)"
+   }
+  ],
+  "producedIn": null,
+  "evidence": [
+   "https://www.migros.ch/de/brand/sponser",
+   "https://world.openfoodfacts.org/product/7611174071104",
+   "https://world.openfoodfacts.org/product/7611174071111",
+   "https://world.openfoodfacts.org/product/7611174699605"
+  ],
+  "products": [
+   {
+    "name": "Whey Isolate 94",
+    "ean": "7611174071111",
+    "url": "https://world.openfoodfacts.org/product/7611174071111",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Isolate 94",
+    "ean": "7611174071104",
+    "url": "https://world.openfoodfacts.org/product/7611174071104",
+    "seen": "Open Food Facts, Foto 2024-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey isolate 94",
+    "ean": "7611174699605",
+    "url": "https://world.openfoodfacts.org/product/7611174699605",
+    "seen": "Open Food Facts, Foto 2024-06",
+    "checked": "2026-12-22"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Zutatenfotos (Schokolade und Vanille): Molkenproteinisolat aus Irland. Nur die gelesenen Sorten sind hier aufgeführt. Migros führt die Marke (Sitemap)."
+ },
+ {
+  "store": "migros",
+  "category": "yogurt_quark",
+  "brandLabel": "Migros High Protein Quark (früher Oh!)",
+  "sorts": [
+   "quark",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "HIGH PROTEIN QUARK NATURE",
+   "High Protein Quark Lime",
+   "Quark choco high Protein"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magerquark",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Magermilch (CH)» bzw. Schweizer Kreuz auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186190322",
+   "https://world.openfoodfacts.org/product/7613404573464",
+   "https://world.openfoodfacts.org/product/7613404573440",
+   "https://world.openfoodfacts.org/product/7613404573471"
+  ],
+  "products": [
+   {
+    "name": "HIGH PROTEIN QUARK NATURE",
+    "ean": "7623186190322",
+    "url": "https://world.openfoodfacts.org/product/7623186190322",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Quark Lime",
+    "ean": "7613404573464",
+    "url": "https://world.openfoodfacts.org/product/7613404573464",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Quark choco high Protein",
+    "ean": "7613404573440",
+    "url": "https://world.openfoodfacts.org/product/7613404573440",
+    "seen": "Open Food Facts, Foto 2026-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Banane Quark",
+    "ean": "7613404573471",
+    "url": "https://world.openfoodfacts.org/product/7613404573471",
+    "seen": "Open Food Facts, Foto 2024-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "mif7f54d1c"
+  ],
+  "confidence": "high",
+  "note": "Schweizer Kreuz auf den Bechern, Zutatenlisten «Magermilch (CH)»."
+ },
+ {
+  "store": "migros",
+  "category": "yogurt_quark",
+  "brandLabel": "Migros High Protein Whey Joghurt (früher Oh!)",
+  "sorts": [
+   "joghurt",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "Whey Protein Crunchy Vanilla",
+   "WHEY PROTEIN CRUNCHY VANILLE",
+   "Migros High Protein Whey Joghurt Vanille"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchjoghurt",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Magermilch (CH)» bzw. Schweizer Kreuz auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186682926",
+   "https://world.openfoodfacts.org/product/7623186500824",
+   "https://migipedia.migros.ch/en/oh-high-protein-yoghurt-vanilla",
+   "https://migipedia.migros.ch/en/oh-whey-protein-mango-joghurt",
+   "https://world.openfoodfacts.org/product/7613404655818",
+   "https://world.openfoodfacts.org/product/7613404655757"
+  ],
+  "products": [
+   {
+    "name": "Whey Protein Crunchy Vanilla",
+    "ean": "7623186682926",
+    "url": "https://world.openfoodfacts.org/product/7623186682926",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "WHEY PROTEIN CRUNCHY VANILLE",
+    "ean": "7623186500824",
+    "url": "https://world.openfoodfacts.org/product/7623186500824",
+    "seen": "Open Food Facts, Foto 2025-12",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Protein Yogurt Mango",
+    "ean": "7613404655818",
+    "url": "https://world.openfoodfacts.org/product/7613404655818",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Protein Yogurt Vanille",
+    "ean": "7613404655757",
+    "url": "https://world.openfoodfacts.org/product/7613404655757",
+    "seen": "Open Food Facts, Foto 2025-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "mif7f54d1c"
+  ],
+  "confidence": "high",
+  "note": "Crunchy-Becher: «Magermilch (CH)». Mango und Vanille wie in der bisherigen Sammelzeile (Schweizer Milch)."
+ },
+ {
+  "store": "migros",
+  "category": "yogurt_quark",
+  "brandLabel": "Migros High Protein Flan Caramel (früher Oh!)",
+  "sorts": [
+   "pudding",
+   "protein-dessert"
+  ],
+  "examples": [
+   "high protein flan caramel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («lait écrémé sans lactose (CH)»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7623186154379",
+   "https://world.openfoodfacts.org/product/7613404414828"
+  ],
+  "products": [
+   {
+    "name": "high protein flan caramel",
+    "ean": "7623186154379",
+    "url": "https://world.openfoodfacts.org/product/7623186154379",
+    "seen": "Open Food Facts, Foto 2024-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Oh! High Protein Flan Caramel",
+    "ean": "7613404414828",
+    "url": "https://world.openfoodfacts.org/product/7613404414828",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "mif7f54d1c"
+  ],
+  "confidence": "high",
+  "note": "Zutatenliste mit Schweizer Magermilch."
+ },
+ {
+  "store": "coop",
+  "category": "bakery",
+  "brandLabel": "Coop High Protein Pancake Backmischung",
+  "sorts": [
+   "pancakes",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Backmischung Pancakes 180 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eipulver, Eiklarpulver",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Molkenproteinkonzentrat",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/pantry/baking-ingredients/baking-dessert-mixes/baking-mixes/high-protein-pancake-mix/p/7497494"
+  ],
+  "products": [
+   {
+    "name": "High Protein Backmischung Pancakes",
+    "ean": "",
+    "url": "https://www.coop.ch/en/food/pantry/baking-ingredients/baking-dessert-mixes/baking-mixes/high-protein-pancake-mix/p/7497494",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut coop.ch (Treffer der Websuche): Weizenmehl, Eipulver, Molkenproteinkonzentrat, Eiklarpulver. Herkunft nicht genannt."
+ },
+ {
+  "store": "coop",
+  "category": "cheese",
+  "brandLabel": "Coop High Protein Reibkäse",
+  "sorts": [
+   "reibkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Reibkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («MILCH (Schweiz)» auf coop.ch)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/reibkaese/high-protein-reibkaese/p/7499224"
+  ],
+  "products": [
+   {
+    "name": "High Protein Reibkäse",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/reibkaese/high-protein-reibkaese/p/7499224",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut coop.ch (Treffer der Websuche): «Milch (Schweiz), Kochsalz»."
+ },
+ {
+  "store": "coop",
+  "category": "cheese",
+  "brandLabel": "Fol Epi High Protein Scheiben",
+  "sorts": [
+   "halbhartkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "Fol Epi High Protein Scheiben"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/hartkaese-halbhartkaese/kaesescheiben/fol-epi-high-protein-scheiben/p/7429539"
+  ],
+  "products": [
+   {
+    "name": "Fol Epi High Protein Scheiben",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/hartkaese-halbhartkaese/kaesescheiben/fol-epi-high-protein-scheiben/p/7429539",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Herkunft der Milch nicht gelesen."
+ },
+ {
+  "store": "coop",
+  "category": "cheese",
+  "brandLabel": "Quäse Protein Käsesnack",
+  "sorts": [
+   "snackkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "Quäse Protein Käsesnack Mini"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Sauermilchquark",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/kaesesnack-apero/quaese-protein-kaesesnack-mini/p/7562723"
+  ],
+  "products": [
+   {
+    "name": "Quäse Protein Käsesnack Mini",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/kaesesnack-apero/quaese-protein-kaesesnack-mini/p/7562723",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Herkunft nicht gelesen."
+ },
+ {
+  "store": "coop",
+  "category": "cheese",
+  "brandLabel": "Quäse Protein Weichkäse",
+  "sorts": [
+   "weichkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "Quäse Protein Weichkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Sauermilchquark",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/weichkaese/weissschimmelkaese/quaese-protein-weichkaese/p/7562724"
+  ],
+  "products": [
+   {
+    "name": "Quäse Protein Weichkäse",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/weichkaese/weissschimmelkaese/quaese-protein-weichkaese/p/7562724",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Herkunft nicht gelesen."
+ },
+ {
+  "store": "coop",
+  "category": "chocolate",
+  "brandLabel": "More Protein Satisbites",
+  "sorts": [
+   "pralinen",
+   "protein-snack"
+  ],
+  "examples": [
+   "More Protein Satisbites Dark Cookie Crumble",
+   "Protein Satisbites White Chocolate Strawberry Cream"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/guetzli-suessgebaeck/guetzli-mit-schokolade/schokolade-als-zutat/more-protein-satisbites-dark-cookie-crumble/p/7559198",
+   "https://world.openfoodfacts.org/product/4255719312333"
+  ],
+  "products": [
+   {
+    "name": "More Protein Satisbites Dark Cookie Crumble",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/guetzli-suessgebaeck/guetzli-mit-schokolade/schokolade-als-zutat/more-protein-satisbites-dark-cookie-crumble/p/7559198",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Satisbites White Chocolate Strawberry Cream",
+    "ean": "4255719312333",
+    "url": "https://world.openfoodfacts.org/product/4255719312333",
+    "seen": "Open Food Facts, Foto 2026-06",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Zutatenliste nicht gesehen."
+ },
+ {
+  "store": "coop",
+  "category": "cream_butter",
+  "brandLabel": "Coop High Protein Spread",
+  "sorts": [
+   "butter",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Spread",
+   "Halbfettbutter mit Molkenprotein"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Molkenprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/butter-margarine/butter/high-protein-spread/p/7577948"
+  ],
+  "products": [
+   {
+    "name": "High Protein Spread",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/butter-margarine/butter/high-protein-spread/p/7577948",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Halbfettbutter-Aufstrich laut coop.ch-Rubrik Butter; Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "coop",
+  "category": "cream_cheese",
+  "brandLabel": "Tartare High Protein Kräuter Knoblauch",
+  "sorts": [
+   "streichfrischkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "Tartare High Protein Kräuter Knoblauch",
+   "Kräuter & Knoblauch HIGH PROTEIN"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-high-protein-kraeuter-knoblauch/p/7292403"
+  ],
+  "products": [
+   {
+    "name": "Tartare High Protein Kräuter Knoblauch",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/frischkaese-aufstrich/tartare-high-protein-kraeuter-knoblauch/p/7292403",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Herkunft nicht gelesen."
+ },
+ {
+  "store": "coop",
+  "category": "egg_products",
+  "brandLabel": "Coop High Protein Spätzli",
+  "sorts": [
+   "spaetzli",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Spätzli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/high-protein-spaetzli/p/7517040"
+  ],
+  "products": [
+   {
+    "name": "High Protein Spätzli",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/beilagen/high-protein-spaetzli/p/7517040",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur Name aus der coop.ch-Liste; Eier als Zutat angenommen, Zutatenliste nicht gesehen."
+ },
+ {
+  "store": "coop",
+  "category": "fish_seafood",
+  "brandLabel": "Findus MSC Schlemmerfilets Protein",
+  "sorts": [
+   "fischstaebchen",
+   "protein-snack"
+  ],
+  "examples": [
+   "Findus MSC Schlemmerfilets Protein"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fisch (MSC)",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Fanggebiet nicht gelesen"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/findus-msc-schlemmerfilets-protein/p/7585358"
+  ],
+  "products": [
+   {
+    "name": "Findus MSC Schlemmerfilets Protein",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/findus-msc-schlemmerfilets-protein/p/7585358",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "MSC laut Produktname: Wildfang. Art und Fanggebiet nicht gelesen.",
+  "fishKind": "wild"
+ },
+ {
+  "store": "coop",
+  "category": "ice_cream",
+  "brandLabel": "Chiefs Protein Glace",
+  "sorts": [
+   "glace-becher",
+   "protein-dessert"
+  ],
+  "examples": [
+   "Chiefs Ice Salted Caramel",
+   "Chiefs Ice Cream Schokolade",
+   "Chiefs - Protein Ice Cream (Chocolate)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/glace-dessert/glace-in-dosen/spezialitaeten/chiefs-ice-salted-caramel/p/6362583",
+   "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/glace-dessert/glace-in-portionen/glace-becher/chiefs-ice-cream-schokolade/p/7484937",
+   "https://world.openfoodfacts.org/product/7640151716639"
+  ],
+  "products": [
+   {
+    "name": "Chiefs Ice Salted Caramel",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/glace-dessert/glace-in-dosen/spezialitaeten/chiefs-ice-salted-caramel/p/6362583",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chiefs Ice Cream Schokolade",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/glace-dessert/glace-in-portionen/glace-becher/chiefs-ice-cream-schokolade/p/7484937",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chiefs - Protein Ice Cream (Chocolate)",
+    "ean": "7640151716639",
+    "url": "https://world.openfoodfacts.org/product/7640151716639",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Zutatenliste nicht gelesen; Glace mit Milchprotein."
+ },
+ {
+  "store": "coop",
+  "category": "milk_drinks",
+  "brandLabel": "Coop High Protein Drink",
+  "sorts": [
+   "protein-drink"
+  ],
+  "examples": [
+   "Coop High Protein Choco Drink",
+   "Coop High Protein Vanilla Drink Double Zero",
+   "Coop High Protein Nature Drink"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Magermilch (Schweiz), Milchprotein (Schweiz)», Schweizer Kreuz)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627536694478",
+   "https://world.openfoodfacts.org/product/7627537428782",
+   "https://world.openfoodfacts.org/product/7627536694409",
+   "https://world.openfoodfacts.org/product/7627536590060",
+   "https://world.openfoodfacts.org/product/7627536694539",
+   "https://world.openfoodfacts.org/product/7627538022378",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/spezialmilch/high-protein-drink-nature/p/7364450",
+   "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/milchshakes-lassi/high-protein-double-zero-vanille/p/7449157"
+  ],
+  "products": [
+   {
+    "name": "High Protein Choco Drink",
+    "ean": "7627536694478",
+    "url": "https://world.openfoodfacts.org/product/7627536694478",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HIGH PROTEIN NATURE DRINK",
+    "ean": "7627537428782",
+    "url": "https://world.openfoodfacts.org/product/7627537428782",
+    "seen": "Open Food Facts, Foto 2025-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Strawberry Drink",
+    "ean": "7627536694409",
+    "url": "https://world.openfoodfacts.org/product/7627536694409",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Banana Drink",
+    "ean": "7627536590060",
+    "url": "https://world.openfoodfacts.org/product/7627536590060",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HiGH PROTEIN CHOCO MACCHIATO DRINK",
+    "ean": "7627536694539",
+    "url": "https://world.openfoodfacts.org/product/7627536694539",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HIGH PROTEIN VANILLA DRINK DOUBLE ZERO",
+    "ean": "7627538022378",
+    "url": "https://world.openfoodfacts.org/product/7627538022378",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Double Zero Banana-Choco Drink",
+    "ean": "7627538025515",
+    "url": "https://world.openfoodfacts.org/product/7627538025515",
+    "seen": "Open Food Facts, Foto 2026-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Choco-clCoco Taste Drink Double Zero",
+    "ean": "7627538458375",
+    "url": "https://world.openfoodfacts.org/product/7627538458375",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HiGH PROTEiN TROPICAL TASTE DRINK",
+    "ean": "7627536694416",
+    "url": "https://world.openfoodfacts.org/product/7627536694416",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HIGH PROTEIN PISTACHIO TASTE DRINK",
+    "ean": "7627536745330",
+    "url": "https://world.openfoodfacts.org/product/7627536745330",
+    "seen": "Open Food Facts, Foto 2025-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Walnut Caramel",
+    "ean": "7627536745354",
+    "url": "https://world.openfoodfacts.org/product/7627536745354",
+    "seen": "Open Food Facts, Foto 2024-12",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High protein",
+    "ean": "7627534916824",
+    "url": "https://world.openfoodfacts.org/product/7627534916824",
+    "seen": "Open Food Facts, Foto 2023-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Hight protein drink cookie taste et cream",
+    "ean": "7627534918538",
+    "url": "https://world.openfoodfacts.org/product/7627534918538",
+    "seen": "Open Food Facts, Foto 2025-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Drink",
+    "ean": "7627536694270",
+    "url": "https://world.openfoodfacts.org/product/7627536694270",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Double Zero Vanille",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/milchshakes-lassi/high-protein-double-zero-vanille/p/7449157",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Drink Nature",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/spezialmilch/high-protein-drink-nature/p/7364450",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Choco Drink",
+    "ean": "7627535291739",
+    "url": "https://world.openfoodfacts.org/product/7627535291739",
+    "seen": "Open Food Facts, Foto 2024-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High protein tropical drink",
+    "ean": "7627534907266",
+    "url": "https://world.openfoodfacts.org/product/7627534907266",
+    "seen": "Open Food Facts, Foto 2023-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein strawberry drink",
+    "ean": "7627535292859",
+    "url": "https://world.openfoodfacts.org/product/7627535292859",
+    "seen": "Open Food Facts, Foto 2023-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Choco Macchiato Drink",
+    "ean": "7627534916862",
+    "url": "https://world.openfoodfacts.org/product/7627534916862",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Vanilla Taste Drink",
+    "ean": "7627535291746",
+    "url": "https://world.openfoodfacts.org/product/7627535291746",
+    "seen": "Open Food Facts, Foto 2023-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Highprotein ice coffee Drink",
+    "ean": "7627534916848",
+    "url": "https://world.openfoodfacts.org/product/7627534916848",
+    "seen": "Open Food Facts, Foto 2022-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Strawberey Drink",
+    "ean": "7627534907242",
+    "url": "https://world.openfoodfacts.org/product/7627534907242",
+    "seen": "Open Food Facts, Foto 2022-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HiGHPROTEiN",
+    "ean": "7627534907228",
+    "url": "https://world.openfoodfacts.org/product/7627534907228",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Choco Drink",
+    "ean": "7627534907280",
+    "url": "https://world.openfoodfacts.org/product/7627534907280",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "co9b910e3c",
+   "cof8e96499"
+  ],
+  "confidence": "high",
+  "note": "Packungen mit Schweizer Kreuz, Zutatenlisten mit «Magermilch (Schweiz)». Alle Sorten inkl. Double Zero und Limited Editions; einzelne davon sind nicht mehr auf coop.ch. Der Drink Choco-Nuts ist rein pflanzlich und fehlt hier."
+ },
+ {
+  "store": "coop",
+  "category": "milk_drinks",
+  "brandLabel": "Coop High Protein Milchdrink",
+  "sorts": [
+   "protein-drink"
+  ],
+  "examples": [
+   "High Protein Milchdrink",
+   "High Protein Milk"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/vegane-alternativen-zu-milchgetraenken/high-protein-milchdrink/p/7522464",
+   "https://world.openfoodfacts.org/product/7627538272193"
+  ],
+  "products": [
+   {
+    "name": "High Protein Milchdrink",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/vegane-alternativen-zu-milchgetraenken/high-protein-milchdrink/p/7522464",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Milk",
+    "ean": "7627538272193",
+    "url": "https://world.openfoodfacts.org/product/7627538272193",
+    "seen": "Open Food Facts, Foto ",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "coop.ch führt «High Protein Milchdrink»; keine Zutatenliste gelesen, Herkunft nicht geprüft."
+ },
+ {
+  "store": "coop",
+  "category": "milk_drinks",
+  "brandLabel": "Emmi Energy Milk High Protein",
+  "sorts": [
+   "protein-drink"
+  ],
+  "examples": [
+   "Emmi Energy Milk High Protein Erdbeer",
+   "Emmi Energy Milk High Protein Vanille",
+   "Emmi Energy Milk High Protein Schokolade"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Teilentrahmte Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («teilentrahmte Schweizer Milch» in der Zutatenliste)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/drinks/frozen-milk-drinks/milkshakes-lassi/emmi-vanilla-high-protein-energy-milk-drink/p/5694766",
+   "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/milchshakes-lassi/emmi-energy-milk-high-protein-erdbeer/p/5694769",
+   "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/milchshakes-lassi/emmi-energy-milk-high-protein-vanille/p/5694766",
+   "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/milchshakes-lassi/emmi-energy-milk-high-protein-schokolade/p/5876778",
+   "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/kaffeegetraenke-chai-latte/emmi-energy-milk-high-protein-coffee/p/6041974",
+   "https://world.openfoodfacts.org/product/7610900217731"
+  ],
+  "products": [
+   {
+    "name": "Emmi Energy Milk High Protein Erdbeer",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/milchshakes-lassi/emmi-energy-milk-high-protein-erdbeer/p/5694769",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Emmi Energy Milk High Protein Vanille",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/milchshakes-lassi/emmi-energy-milk-high-protein-vanille/p/5694766",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Emmi Energy Milk High Protein Schokolade",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/milchshakes-lassi/emmi-energy-milk-high-protein-schokolade/p/5876778",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Emmi Energy Milk High Protein Coffee",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/kaffeegetraenke-chai-latte/emmi-energy-milk-high-protein-coffee/p/6041974",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Energy Milk High Protein Vanilla Flavour",
+    "ean": "7610900217731",
+    "url": "https://world.openfoodfacts.org/product/7610900217731",
+    "seen": "Open Food Facts, Foto 2026-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "ENERGY MILK",
+    "ean": "7610900872060",
+    "url": "https://world.openfoodfacts.org/product/7610900872060",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "ENERGY MILK STRAWBERRY BANANA",
+    "ean": "7610900311576",
+    "url": "https://world.openfoodfacts.org/product/7610900311576",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Energy Milk High Protein Double Zero Choco",
+    "ean": "7610900878949",
+    "url": "https://world.openfoodfacts.org/product/7610900878949",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "ENERGY MILK HIGH PROTEIN COFFEE",
+    "ean": "7610900217885",
+    "url": "https://world.openfoodfacts.org/product/7610900217885",
+    "seen": "Open Food Facts, Foto 2025-12",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenlisten (Fotos 2025/2026) mit Schweizer Milch."
+ },
+ {
+  "store": "coop",
+  "category": "milk_drinks",
+  "brandLabel": "Emmi Caffè Latte High Protein",
+  "sorts": [
+   "caffe-latte",
+   "protein-drink"
+  ],
+  "examples": [
+   "Emmi Caffè Latte High Protein",
+   "Caffè Latte High Protein",
+   "Emmi Caffe Late 26g Protein"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein, Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/kaffeegetraenke-chai-latte/emmi-caffe-latte-high-protein/p/6548560",
+   "https://world.openfoodfacts.org/product/7610900237654",
+   "https://world.openfoodfacts.org/product/7610900876969",
+   "https://world.openfoodfacts.org/product/7610900876907"
+  ],
+  "products": [
+   {
+    "name": "Emmi Caffè Latte High Protein",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/kaffeegetraenke-chai-latte/emmi-caffe-latte-high-protein/p/6548560",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Caffè Latte High Protein",
+    "ean": "7610900237654",
+    "url": "https://world.openfoodfacts.org/product/7610900237654",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Emmi Caffe Late 26g Protein",
+    "ean": "7610900876969",
+    "url": "https://world.openfoodfacts.org/product/7610900876969",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Coffee - Chocolate Cappuccino",
+    "ean": "7610900876907",
+    "url": "https://world.openfoodfacts.org/product/7610900876907",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenlisten ohne Herkunft der Milch."
+ },
+ {
+  "store": "coop",
+  "category": "milk_drinks",
+  "brandLabel": "Emmi good day High Protein Milch",
+  "sorts": [
+   "protein-drink"
+  ],
+  "examples": [
+   "Emmi good day High Protein pasteurisierte Milch",
+   "Emmi good day Protein Milk UHT",
+   "High Protein"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch, Milchprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/emmi-good-day-high-protein-pasteurisierte-milch/p/7565053",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/spezialmilch/emmi-good-day-protein-milk-uht/p/6747812",
+   "https://world.openfoodfacts.org/product/7610900259922"
+  ],
+  "products": [
+   {
+    "name": "Emmi good day High Protein pasteurisierte Milch",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/frische-milch/emmi-good-day-high-protein-pasteurisierte-milch/p/7565053",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Emmi good day Protein Milk UHT",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/milch/spezialmilch/emmi-good-day-protein-milk-uht/p/6747812",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein",
+    "ean": "7610900259922",
+    "url": "https://world.openfoodfacts.org/product/7610900259922",
+    "seen": "Open Food Facts, Foto 2025-12",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung (Foto 2025): Magermilch und Milchprotein ohne Herkunftsangabe, «Hergestellt in der Schweiz»; das Schweizer Kreuz gehört zum Emmi-Logo."
+ },
+ {
+  "store": "coop",
+  "category": "protein",
+  "brandLabel": "Coop High Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Coop High Protein Riegel Choco Brownie",
+   "Coop High Protein Riegel Cookies & Cream",
+   "Coop High Protein Riegel Caramel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein, Molkenprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Kollagenhydrolysat",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/en/food/specific-diets/sports-nutrition-proteins/bars/coop-high-protein-riegel-choco-brownie/p/7342950",
+   "https://www.coop.ch/en/food/specific-diets/sports-nutrition-proteins/bars/high-protein-riegel-cookies-cream/p/7342949",
+   "https://coop.ch/en/food/specific-diets/sports-nutrition-proteins/bars/coop-high-protein-riegel-caramel/p/7220623",
+   "https://world.openfoodfacts.org/product/7627536468987",
+   "https://world.openfoodfacts.org/product/7627537480834",
+   "https://world.openfoodfacts.org/product/7627537266858"
+  ],
+  "products": [
+   {
+    "name": "Coop High Protein Riegel Choco Brownie",
+    "ean": "",
+    "url": "https://www.coop.ch/en/food/specific-diets/sports-nutrition-proteins/bars/coop-high-protein-riegel-choco-brownie/p/7342950",
+    "seen": "coop.ch, Treffer der Websuche",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Coop High Protein Riegel Cookies & Cream",
+    "ean": "",
+    "url": "https://www.coop.ch/en/food/specific-diets/sports-nutrition-proteins/bars/high-protein-riegel-cookies-cream/p/7342949",
+    "seen": "coop.ch, Treffer der Websuche",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Coop High Protein Riegel Caramel",
+    "ean": "",
+    "url": "https://coop.ch/en/food/specific-diets/sports-nutrition-proteins/bars/coop-high-protein-riegel-caramel/p/7220623",
+    "seen": "coop.ch, Treffer der Websuche",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Bar Caramel",
+    "ean": "7627536468987",
+    "url": "https://world.openfoodfacts.org/product/7627536468987",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Cocoa Peanut Bar",
+    "ean": "7627537480834",
+    "url": "https://world.openfoodfacts.org/product/7627537480834",
+    "seen": "Open Food Facts, Foto 2025-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HiGH PROTEiN CRISPY COOKIE BAR",
+    "ean": "7627537266858",
+    "url": "https://world.openfoodfacts.org/product/7627537266858",
+    "seen": "Open Food Facts, Foto 2025-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HIGH PROTEIN Crunch Choco Brownie BAR",
+    "ean": "7627537266889",
+    "url": "https://world.openfoodfacts.org/product/7627537266889",
+    "seen": "Open Food Facts, Foto 2025-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HIGH PROTEIN DOUBLE CHOCOLATE BAR",
+    "ean": "7627536468963",
+    "url": "https://world.openfoodfacts.org/product/7627536468963",
+    "seen": "Open Food Facts, Foto ",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Coop-Riegel auf coop.ch; Milchprotein und bei mehreren Sorten Kollagenhydrolysat vom Rind laut Zutatenliste (Cocoa Peanut, Cookies & Cream). Herkunft der Rohstoffe nicht angegeben. Crispy Cookie: «Hergestellt in Deutschland» auf der Packung."
+ },
+ {
+  "store": "coop",
+  "category": "protein",
+  "brandLabel": "Coop High Protein Whey Protein",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "examples": [
+   "Whey Protein",
+   "HIGH PROTEIN VANILLA FLAVOUR WHEY PROTEIN",
+   "Whey Protein_Cappuccino"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "variabel («Herkunft: siehe Datierungsfeld»)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627536595133",
+   "https://world.openfoodfacts.org/product/7627537939479",
+   "https://world.openfoodfacts.org/product/7627537960374",
+   "https://world.openfoodfacts.org/product/7627535076015",
+   "https://world.openfoodfacts.org/product/7627536595119",
+   "https://world.openfoodfacts.org/product/7627537070042"
+  ],
+  "products": [
+   {
+    "name": "Whey Protein",
+    "ean": "7627536595133",
+    "url": "https://world.openfoodfacts.org/product/7627536595133",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HIGH PROTEIN VANILLA FLAVOUR WHEY PROTEIN",
+    "ean": "7627537939479",
+    "url": "https://world.openfoodfacts.org/product/7627537939479",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Protein_Cappuccino",
+    "ean": "7627537960374",
+    "url": "https://world.openfoodfacts.org/product/7627537960374",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HIGHPROTEIN",
+    "ean": "7627535076015",
+    "url": "https://world.openfoodfacts.org/product/7627535076015",
+    "seen": "Open Food Facts, Foto 2022-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Cocoa Whey Protein",
+    "ean": "7627536595119",
+    "url": "https://world.openfoodfacts.org/product/7627536595119",
+    "seen": "Open Food Facts, Foto 2025-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Powder Strawberry",
+    "ean": "7627537070042",
+    "url": "https://world.openfoodfacts.org/product/7627537070042",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Strawberry Whey 750 g",
+    "ean": "",
+    "url": "https://www.coop.ch/en/food/specific-diets/sports-nutrition-proteins/powder/high-protein-strawberry-whey/p/7303162",
+    "seen": "coop.ch, Treffer der Websuche",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packungsfotos (Vanille und Kakao): Molkenprotein «Herkunft: siehe Datierungsfeld», Herkunft also wechselnd. Auf der Packung steht «Hergestellt in der Schweiz»; producedIn bewusst leer, weil die App daraus Schweizer Recht für die Molke ableiten würde."
+ },
+ {
+  "store": "coop",
+  "category": "protein",
+  "brandLabel": "Chiefs Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Chiefs Protein Bar Crispy Cookie 3x55g",
+   "Chiefs Protein Bar Double Choc 3x55g",
+   "Double Choc Protein Bar"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein, Vollmilchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/riegel/chiefs-protein-bar-crispy-cookie-3x55g/p/6807847",
+   "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/riegel/chiefs-protein-bar-double-choc-3x55g/p/7111703",
+   "https://world.openfoodfacts.org/product/7640151713591",
+   "https://world.openfoodfacts.org/product/7640151712969",
+   "https://world.openfoodfacts.org/product/7640151715304"
+  ],
+  "products": [
+   {
+    "name": "Chiefs Protein Bar Crispy Cookie 3x55g",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/riegel/chiefs-protein-bar-crispy-cookie-3x55g/p/6807847",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chiefs Protein Bar Double Choc 3x55g",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/riegel/chiefs-protein-bar-double-choc-3x55g/p/7111703",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Double Choc Protein Bar",
+    "ean": "7640151713591",
+    "url": "https://world.openfoodfacts.org/product/7640151713591",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar Strawberry",
+    "ean": "7640151712969",
+    "url": "https://world.openfoodfacts.org/product/7640151712969",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "PROTEIN SOFT BAR",
+    "ean": "7640151715304",
+    "url": "https://world.openfoodfacts.org/product/7640151715304",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar Birthday Cake",
+    "ean": "7640151714802",
+    "url": "https://world.openfoodfacts.org/product/7640151714802",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar Double Choc",
+    "ean": "7640151713645",
+    "url": "https://world.openfoodfacts.org/product/7640151713645",
+    "seen": "Open Food Facts, Foto 2024-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "White Mocca Protein Bar",
+    "ean": "7640151710095",
+    "url": "https://world.openfoodfacts.org/product/7640151710095",
+    "seen": "Open Food Facts, Foto 2024-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chiefs protein bar",
+    "ean": "7640151710071",
+    "url": "https://world.openfoodfacts.org/product/7640151710071",
+    "seen": "Open Food Facts, Foto 2024-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "chiefs protein bar crispy cookie",
+    "ean": "2068147090009",
+    "url": "https://world.openfoodfacts.org/product/2068147090009",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "protein bar crispy cookie",
+    "ean": "2786151710071",
+    "url": "https://world.openfoodfacts.org/product/2786151710071",
+    "seen": "Open Food Facts, Foto 2022-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "chiefs protein bar",
+    "ean": "7950151710071",
+    "url": "https://world.openfoodfacts.org/product/7950151710071",
+    "seen": "Open Food Facts, Foto 2022-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenlisten: Milchprotein und Milchschokolade, Herkunft nicht angegeben."
+ },
+ {
+  "store": "coop",
+  "category": "protein",
+  "brandLabel": "Chiefs Whey Valley Proteinpulver",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "examples": [
+   "Chiefs Whey Valley Cacao",
+   "Chiefs Whey Valley Vanille",
+   "Whey Protein Vanilla"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/pulver/chiefs-whey-valley-cacao/p/6118625",
+   "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/pulver/chiefs-whey-valley-vanille/p/6118623",
+   "https://world.openfoodfacts.org/product/7640151710323"
+  ],
+  "products": [
+   {
+    "name": "Chiefs Whey Valley Cacao",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/pulver/chiefs-whey-valley-cacao/p/6118625",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chiefs Whey Valley Vanille",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/pulver/chiefs-whey-valley-vanille/p/6118623",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Whey Protein Vanilla",
+    "ean": "7640151710323",
+    "url": "https://world.openfoodfacts.org/product/7640151710323",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft der Molke nicht angegeben."
+ },
+ {
+  "store": "coop",
+  "category": "protein",
+  "brandLabel": "Barebells Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Barebells Bar Cinnamon Bun",
+   "Barebells Bar Chocolate Spread",
+   "Barebells Protein Bar Coco Choco"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Kollagen-Hydrolysat",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/barebells-bar-cinnamon-bun/p/7574924",
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/barebells-bar-chocolate-spread/p/7533569",
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/barebells-protein-bar-coco-choco/p/7324404",
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-ohne-schokolade/barebells-protein-bar-banana-dream/p/7324408",
+   "https://world.openfoodfacts.org/product/7340001805116",
+   "https://world.openfoodfacts.org/product/7340001800999"
+  ],
+  "products": [
+   {
+    "name": "Barebells Bar Cinnamon Bun",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/barebells-bar-cinnamon-bun/p/7574924",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Barebells Bar Chocolate Spread",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/barebells-bar-chocolate-spread/p/7533569",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Barebells Protein Bar Coco Choco",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/barebells-protein-bar-coco-choco/p/7324404",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Barebells Protein Bar Banana Dream",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-ohne-schokolade/barebells-protein-bar-banana-dream/p/7324408",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Soft Protein Bar",
+    "ean": "7340001805116",
+    "url": "https://world.openfoodfacts.org/product/7340001805116",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Salty Peanut Protein Bar",
+    "ean": "7340001800999",
+    "url": "https://world.openfoodfacts.org/product/7340001800999",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenlisten: Milcheiweiss und Kollagen-Hydrolysat (Tierart nicht genannt); Herkunft nicht angegeben."
+ },
+ {
+  "store": "coop",
+  "category": "protein",
+  "brandLabel": "PowerBar Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Powerbar 40 protein strawberry white chocolate",
+   "PowerBar 40% Protein Choco Coco",
+   "PowerBar 40% Protein Caramel Peanut"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss, Vollmilchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/powerbar-40-protein-strawberry-white-chocolate/p/7333770",
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/powerbar-40-protein-choco-coco/p/7290845",
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-ohne-schokolade/powerbar-40-protein-caramel-peanut/p/7290842",
+   "https://world.openfoodfacts.org/product/4029679680142",
+   "https://world.openfoodfacts.org/product/4029679520028"
+  ],
+  "products": [
+   {
+    "name": "Powerbar 40 protein strawberry white chocolate",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/powerbar-40-protein-strawberry-white-chocolate/p/7333770",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "PowerBar 40% Protein Choco Coco",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/powerbar-40-protein-choco-coco/p/7290845",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "PowerBar 40% Protein Caramel Peanut",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-ohne-schokolade/powerbar-40-protein-caramel-peanut/p/7290842",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "40% PROTEIN caramel peanut butter",
+    "ean": "4029679680142",
+    "url": "https://world.openfoodfacts.org/product/4029679680142",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Powerbar 30% Protein+",
+    "ean": "4029679520028",
+    "url": "https://world.openfoodfacts.org/product/4029679520028",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar",
+    "ean": "05395907",
+    "url": "https://world.openfoodfacts.org/product/05395907",
+    "seen": "Open Food Facts, Foto 2023-06",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Soft Layer",
+    "ean": "4029679675766",
+    "url": "https://world.openfoodfacts.org/product/4029679675766",
+    "seen": "Open Food Facts, Foto 2023-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Proteinnut2,Milk Chocolate Peanut Flavour",
+    "ean": "4029679996267",
+    "url": "https://world.openfoodfacts.org/product/4029679996267",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "True organic protein hazelnut cocoa",
+    "ean": "4029679675940",
+    "url": "https://world.openfoodfacts.org/product/4029679675940",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "30% PROTEIN+ Whey + Casein",
+    "ean": "4029679520011",
+    "url": "https://world.openfoodfacts.org/product/4029679520011",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "33% Protein+ Peanut Chocolate",
+    "ean": "97592723",
+    "url": "https://world.openfoodfacts.org/product/97592723",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Deluxe protein",
+    "ean": "4029679997141",
+    "url": "https://world.openfoodfacts.org/product/4029679997141",
+    "seen": "Open Food Facts, Foto 2022-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein soft layer",
+    "ean": "4029679675797",
+    "url": "https://world.openfoodfacts.org/product/4029679675797",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft nicht angegeben."
+ },
+ {
+  "store": "coop",
+  "category": "protein",
+  "brandLabel": "YFood Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "YFood Protein Riegel Brownie & Nuts",
+   "YFood Riegel Caramel & Chocolate",
+   "YFood Riegel Chocolate & Hazelnut"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/yfood-protein-riegel-brownie-nuts/p/7043275",
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/yfood-riegel-caramel-chocolate/p/6999406",
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/yfood-riegel-chocolate-hazelnut/p/6999404",
+   "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/yfood-riegel-coconut-white-choco/p/6999403",
+   "https://world.openfoodfacts.org/product/4260556631950"
+  ],
+  "products": [
+   {
+    "name": "YFood Protein Riegel Brownie & Nuts",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/yfood-protein-riegel-brownie-nuts/p/7043275",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "YFood Riegel Caramel & Chocolate",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/yfood-riegel-caramel-chocolate/p/6999406",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "YFood Riegel Chocolate & Hazelnut",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/yfood-riegel-chocolate-hazelnut/p/6999404",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "YFood Riegel Coconut & White Choco",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-mit-schokolade/yfood-riegel-coconut-white-choco/p/6999403",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "White Coconut Protein Bar",
+    "ean": "4260556631950",
+    "url": "https://world.openfoodfacts.org/product/4260556631950",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft nicht angegeben."
+ },
+ {
+  "store": "coop",
+  "category": "protein",
+  "brandLabel": "PowerBar und Isostar Whey Proteinpulver",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "examples": [
+   "PowerBar ProteinPlus Whey Vanilla 570 g",
+   "Isostar Whey Protein Vanille 570 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/pulver/powerbar-proteinplus-whey-vanilla/p/5968590",
+   "https://www.coop.ch/de/kosmetik-gesundheit/gesundheit-hausapotheke/sportnahrung/shakes/isostar-whey-protein-vanille/p/6442122"
+  ],
+  "products": [
+   {
+    "name": "PowerBar ProteinPlus Whey Vanilla 570 g",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/pulver/powerbar-proteinplus-whey-vanilla/p/5968590",
+    "seen": "coop.ch, Treffer der Websuche",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Isostar Whey Protein Vanille 570 g",
+    "ean": "",
+    "url": "https://www.coop.ch/de/kosmetik-gesundheit/gesundheit-hausapotheke/sportnahrung/shakes/isostar-whey-protein-vanille/p/6442122",
+    "seen": "coop.ch, Treffer der Websuche",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "coop.ch (Treffer der Websuche); Herkunft nicht angegeben."
+ },
+ {
+  "store": "coop",
+  "category": "protein",
+  "brandLabel": "More Protein Milchreis",
+  "sorts": [
+   "protein-pulver",
+   "protein-dessert"
+  ],
+  "examples": [
+   "More Protein Milchreis"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/pulver/more-protein-milchreis/p/7511055"
+  ],
+  "products": [
+   {
+    "name": "More Protein Milchreis",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/spezielle-ernaehrung/sportnahrung-proteine/pulver/more-protein-milchreis/p/7511055",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Pulver für Milchreis; Zutatenliste nicht gesehen."
+ },
+ {
+  "store": "coop",
+  "category": "ready_meal",
+  "brandLabel": "Coop High Protein Ravioli Cottage Cheese",
+  "sorts": [
+   "ravioli",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Ravioli Cottage Cheese",
+   "PROTEIN COTTAGE CHEESE SPINACH RAVIOLI"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Frischkäsezubereitung (Magermilch), Rahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («lait écrémé [Suisse]», «crème [Suisse]»)"
+   },
+   {
+    "ingredient": "Mozzarella, Ricotta, Hartkäse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier (Freiland)",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/pasta-gefuellt/high-protein-ravioli-cottage-cheese/p/7548530",
+   "https://world.openfoodfacts.org/product/7627538407984"
+  ],
+  "products": [
+   {
+    "name": "High Protein Ravioli Cottage Cheese",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/pasta-gefuellt/high-protein-ravioli-cottage-cheese/p/7548530",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "PROTEIN COTTAGE CHEESE SPINACH RAVIOLI",
+    "ean": "7627538407984",
+    "url": "https://world.openfoodfacts.org/product/7627538407984",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packung: Milch und Rahm aus der Schweiz, Eier aus Freilandhaltung ohne Herkunftsangabe, «Hergestellt in der Schweiz»."
+ },
+ {
+  "store": "coop",
+  "category": "ready_meal",
+  "brandLabel": "Coop High Protein Tortelli Chicken",
+  "sorts": [
+   "tortellini",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Tortelli Chicken"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Pouletfleisch",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "Europa (laut coop.ch)"
+   },
+   {
+    "ingredient": "Mozzarella, Ricotta, Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/pasta-gefuellt/high-protein-tortelli-chicken/p/7548527"
+  ],
+  "products": [
+   {
+    "name": "High Protein Tortelli Chicken",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/pasta-gefuellt/high-protein-tortelli-chicken/p/7548527",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "coop.ch (Treffer der Websuche): Poulet aus «Europa», darum unbekannt. Produktionsland Schweiz laut coop.ch (Websuche). Der Suchtreffer nennt für den Mozzarella (7%) Schweizer Milch; nicht am Text geprüft, darum nicht übernommen."
+ },
+ {
+  "store": "coop",
+  "category": "ready_meal",
+  "brandLabel": "Coop High Protein Chicken Alfredo",
+  "sorts": [
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Chicken Alfredo"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Pouletfleisch",
+    "species": "chicken",
+    "standard": "EU ohne Label",
+    "origin": "EU (laut coop.ch)"
+   },
+   {
+    "ingredient": "Käse, Rahm, Milchprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Liechtenstein",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/high-protein-chicken-alfredo/p/7577325"
+  ],
+  "products": [
+   {
+    "name": "High Protein Chicken Alfredo",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/high-protein-chicken-alfredo/p/7577325",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "coop.ch (Treffer der Websuche): Poulet aus der EU. Zweite Prüfung (Websuche, coop.ch p/7577325): Poulet 22% [EU], Produktionsland Liechtenstein."
+ },
+ {
+  "store": "coop",
+  "category": "ready_meal",
+  "brandLabel": "Coop High Protein Chili con Carne",
+  "sorts": [
+   "gulasch",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Chili con Carne",
+   "High Protein Chili con Carne"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Rindfleisch 23% (Schweiz)»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/high-protein-chili-con-carne/p/7577326",
+   "https://world.openfoodfacts.org/product/7627538488266"
+  ],
+  "products": [
+   {
+    "name": "High Protein Chili con Carne",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/high-protein-chili-con-carne/p/7577326",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Chili con Carne",
+    "ean": "7627538488266",
+    "url": "https://world.openfoodfacts.org/product/7627538488266",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenliste (Foto 2026) mit Schweizer Rindfleisch. Die Sammelzeile «Coop Fertiggerichte ohne Submarke» bleibt für die übrigen Gerichte."
+ },
+ {
+  "store": "coop",
+  "category": "ready_meal",
+  "brandLabel": "Coop High Protein Oriental Chicken",
+  "sorts": [
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Oriental Chicken",
+   "High Protein Oriental Chicken"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Pouletfleisch",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/high-protein-oriental-chicken/p/7572724",
+   "https://world.openfoodfacts.org/product/7627538482981"
+  ],
+  "products": [
+   {
+    "name": "High Protein Oriental Chicken",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/high-protein-oriental-chicken/p/7572724",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Oriental Chicken",
+    "ean": "7627538482981",
+    "url": "https://world.openfoodfacts.org/product/7627538482981",
+    "seen": "Open Food Facts, Foto ",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Herkunft nicht gelesen."
+ },
+ {
+  "store": "coop",
+  "category": "salad",
+  "brandLabel": "Coop High Protein Nordic Salmon Bowl",
+  "sorts": [
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Nordic Salmon Bowl"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs geräuchert",
+    "species": "fish",
+    "standard": "Import ohne Label",
+    "origin": "Norwegen, Zucht (Etikett)"
+   },
+   {
+    "ingredient": "Eier (Freiland)",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Halbrahm, Molkenprotein-Quark",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627538510554"
+  ],
+  "products": [
+   {
+    "name": "High Protein Nordic Salmon Bowl",
+    "ean": "7627538510554",
+    "url": "https://world.openfoodfacts.org/product/7627538510554",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Etikett (Foto 2026): Lachs «gewonnen in Aquakultur in Norwegen», kein ASC genannt; Eier aus Freilandhaltung ohne Herkunft. Nicht in der coop.ch-Liste vom 22.12.2026; Verfügbarkeit ist separat zu entscheiden."
+ },
+ {
+  "store": "coop",
+  "category": "sandwich",
+  "brandLabel": "Coop High Protein Bagel Pastrami",
+  "sorts": [
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Bagel Pastrami"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Rindfleisch [Schweiz]»)"
+   },
+   {
+    "ingredient": "Eigelb",
+    "species": "eggs",
+    "standard": "EU ohne Label",
+    "origin": "Frankreich (Stern im Etikett)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627538259552"
+  ],
+  "products": [
+   {
+    "name": "High Protein Bagel Pastrami",
+    "ean": "7627538259552",
+    "url": "https://world.openfoodfacts.org/product/7627538259552",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Etikett (Foto 2026): Rindfleisch Schweiz, Eigelb Frankreich, «Hergestellt in der Schweiz». Nicht in der coop.ch-Liste vom 22.12.2026; Verfügbarkeit ist separat zu entscheiden."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Coop High Protein Jogurt",
+  "sorts": [
+   "joghurt",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "Qualité & Prix High Protein Nature Jogurt",
+   "Qualité & Prix High Protein Jogurt Erdbeere",
+   "High Protein Jogurt Heidelbeere"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Schweizer Kreuz auf der Packung bzw. «Schweiz» in der Zutatenliste)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627534868406",
+   "https://world.openfoodfacts.org/product/7624841912211",
+   "https://world.openfoodfacts.org/product/7624841912235",
+   "https://world.openfoodfacts.org/product/7624841912259"
+  ],
+  "products": [
+   {
+    "name": "Qualité & Prix High Protein Nature Jogurt",
+    "ean": "7627534868406",
+    "url": "https://world.openfoodfacts.org/product/7627534868406",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Qualité & Prix High Protein Jogurt Erdbeere",
+    "ean": "7624841912211",
+    "url": "https://world.openfoodfacts.org/product/7624841912211",
+    "seen": "Open Food Facts, Foto 2021-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Jogurt Heidelbeere",
+    "ean": "7624841912235",
+    "url": "https://world.openfoodfacts.org/product/7624841912235",
+    "seen": "Open Food Facts, Foto 2021-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Jogurt Mocca",
+    "ean": "7624841912259",
+    "url": "https://world.openfoodfacts.org/product/7624841912259",
+    "seen": "Open Food Facts, Foto 2021-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "cof8e96499"
+  ],
+  "confidence": "medium",
+  "note": "Schweizer Kreuz auf den Bechern Nature und Erdbeere (Foto 2021/2022). Die Sorten stehen nicht mehr in der coop.ch-Liste vom 22.12.2026, vermutlich ausgelistet oder nur in Filialen. Stammt aus der Sammelzeile «High Protein Jogurt und Drink». Zweite Prüfung: Schweizer Kreuz auf den Fotos von Nature, Erdbeere und Heidelbeere gesehen (ersetzt die alte Zeile mit «Herkunft unklar»); von Mocca gibt es kein Foto. Verfügbarkeit ist separat zu entscheiden."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Coop High Protein Quark (Frucht, Mocca, Crunchy)",
+  "sorts": [
+   "quark",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "Qualité & Prix High Protein Banane",
+   "Qualité & Prix High Protein Mocca",
+   "Qualité & Prix High Protein Strawberry"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magerquark",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Magerquark (Schweiz)», Schweizer Kreuz)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7627535130342",
+   "https://world.openfoodfacts.org/product/7627535130304",
+   "https://world.openfoodfacts.org/product/7627535130328",
+   "https://world.openfoodfacts.org/product/7627535655074",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/high-protein-crunchy-banana-choco/p/7102193"
+  ],
+  "products": [
+   {
+    "name": "Qualité & Prix High Protein Banane",
+    "ean": "7627535130342",
+    "url": "https://world.openfoodfacts.org/product/7627535130342",
+    "seen": "Open Food Facts, Foto 2023-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Qualité & Prix High Protein Mocca",
+    "ean": "7627535130304",
+    "url": "https://world.openfoodfacts.org/product/7627535130304",
+    "seen": "Open Food Facts, Foto 2022-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Qualité & Prix High Protein Strawberry",
+    "ean": "7627535130328",
+    "url": "https://world.openfoodfacts.org/product/7627535130328",
+    "seen": "Open Food Facts, Foto 2022-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Coop High Protein Banana Choco Crunchy",
+    "ean": "7627535655074",
+    "url": "https://world.openfoodfacts.org/product/7627535655074",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Crunchy Banana Choco",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/high-protein-crunchy-banana-choco/p/7102193",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zubereitung aus Magerquark (Schweiz), Zutatenliste Banane und Crunchy. Die Frucht- und Mocca-Becher 150 g stehen nicht mehr in der coop.ch-Liste, Crunchy Banana Choco schon. Die 150-g-Becher fehlen in der aktuellen coop.ch-Liste; Verfügbarkeit ist separat zu entscheiden. Schweizer Kreuz auf dem Mocca-Becher gesehen."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Coop Skyr High Protein (Qualité & Prix)",
+  "sorts": [
+   "skyr",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "Coop Skyr Nature",
+   "Coop Skyr Himbeere",
+   "Coop Skyr Choco"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Magermilch (pasteurisiert [Schweiz])»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/skyr-nature/p/7584456",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/himbeer/skyr-himbeere/p/6622072",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/skyr-choco/p/6803939",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/skyr-amarena/p/7167946",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/erdbeer/skyr-erdbeere-2x100g/p/7507304",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/skyr-apfel-2x100g/p/7507302"
+  ],
+  "products": [
+   {
+    "name": "Skyr Nature",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-nature/skyr-nature/p/7584456",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Himbeere",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/himbeer/skyr-himbeere/p/6622072",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Choco",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/schokolade-stracciatella/skyr-choco/p/6803939",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Amarena",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/quark/quark-mit-geschmack/skyr-amarena/p/7167946",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Erdbeere 2x100g",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/erdbeer/skyr-erdbeere-2x100g/p/7507304",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Apfel 2x100g",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/skyr-apfel-2x100g/p/7507302",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Nature",
+    "ean": "7624841842280",
+    "url": "https://world.openfoodfacts.org/product/7624841842280",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "SKYR Framboise",
+    "ean": "7624841841429",
+    "url": "https://world.openfoodfacts.org/product/7624841841429",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Choco",
+    "ean": "7624841842242",
+    "url": "https://world.openfoodfacts.org/product/7624841842242",
+    "seen": "Open Food Facts, Foto 2021-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Amarena",
+    "ean": "7627536114327",
+    "url": "https://world.openfoodfacts.org/product/7627536114327",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Erdbeere/Fraise/Fragola",
+    "ean": "7627538234719",
+    "url": "https://world.openfoodfacts.org/product/7627538234719",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "SKYR Apfel/Pomme/Mele",
+    "ean": "7627538234597",
+    "url": "https://world.openfoodfacts.org/product/7627538234597",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Apfel-Zimt",
+    "ean": "7627538407243",
+    "url": "https://world.openfoodfacts.org/product/7627538407243",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Choco",
+    "ean": "7627534518899",
+    "url": "https://world.openfoodfacts.org/product/7627534518899",
+    "seen": "Open Food Facts, Foto 2026-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "co2ed69f8e"
+  ],
+  "confidence": "high",
+  "note": "Die Becher tragen das Zeichen «High Protein», Zutatenlisten mit Schweizer Magermilch. Sorten Nature, Himbeere, Choco, Amarena, Erdbeere, Apfel, Apfel-Zimt. Erdbeere 2x100g: coop.ch (Websuche) nennt Magermilch aus der Schweiz. Für Apfel 2x100g und Apfel-Zimt wurde keine eigene Zutatenliste gelesen; Herkunft wie im übrigen Sortiment angenommen."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Coop High Protein Crème",
+  "sorts": [
+   "pudding",
+   "protein-dessert"
+  ],
+  "examples": [
+   "High Protein Crème Choco",
+   "High Protein Crème Vanille",
+   "High Protein Crème weisse Schokolade"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Teilentrahmte Milch (Schweiz)», Schweizer Kreuz)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/high-protein-creme-choco/p/6660422",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/high-protein-creme-vanille/p/6660452",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/high-protein-creme-weisse-schokolade/p/7243038",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/high-protein-creme-tropical/p/7459716",
+   "https://world.openfoodfacts.org/product/7624841907651",
+   "https://world.openfoodfacts.org/product/7624841907712"
+  ],
+  "products": [
+   {
+    "name": "High Protein Crème Choco",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/high-protein-creme-choco/p/6660422",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Crème Vanille",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/high-protein-creme-vanille/p/6660452",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Crème weisse Schokolade",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/high-protein-creme-weisse-schokolade/p/7243038",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Crème Tropical",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/high-protein-creme-tropical/p/7459716",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Coop High Protein Choco Crème",
+    "ean": "7624841907651",
+    "url": "https://world.openfoodfacts.org/product/7624841907651",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Qualité & Prix High Protein Vanilla Crème",
+    "ean": "7624841907712",
+    "url": "https://world.openfoodfacts.org/product/7624841907712",
+    "seen": "Open Food Facts, Foto 2025-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Banana Crème",
+    "ean": "7627537959927",
+    "url": "https://world.openfoodfacts.org/product/7627537959927",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HiGH PROTEIN CHOCO COCO CRÈME",
+    "ean": "7627537448858",
+    "url": "https://world.openfoodfacts.org/product/7627537448858",
+    "seen": "Open Food Facts, Foto 2025-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Qualité & Prix High Protein Crème Cookies",
+    "ean": "7627534824303",
+    "url": "https://world.openfoodfacts.org/product/7627534824303",
+    "seen": "Open Food Facts, Foto 2022-12",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Coop High Protein Crème Maple Walnut",
+    "ean": "4168883689005",
+    "url": "https://world.openfoodfacts.org/product/4168883689005",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Peanutbutter Crème",
+    "ean": "7627536114341",
+    "url": "https://world.openfoodfacts.org/product/7627536114341",
+    "seen": "Open Food Facts, Foto 2023-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Highprotein ChocoCrème",
+    "ean": "7627534968021",
+    "url": "https://world.openfoodfacts.org/product/7627534968021",
+    "seen": "Open Food Facts, Foto 2023-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "coadbfb928"
+  ],
+  "confidence": "high",
+  "note": "Schweizer Milch laut Zutatenliste (u.a. Maple Walnut, Peanutbutter). Einzelne Sorten sind nicht mehr auf coop.ch. Zusammen mit «Coop High Protein Pudding» ersetzt dies die Sammelzeile «High Protein Desserts»."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Coop High Protein Pudding",
+  "sorts": [
+   "pudding",
+   "protein-dessert"
+  ],
+  "examples": [
+   "High Protein Pudding Choco",
+   "High protein pudding choco"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Teilentrahmte Milch (Schweiz)»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/high-protein-pudding-choco/p/6856075",
+   "https://world.openfoodfacts.org/product/7627534824327"
+  ],
+  "products": [
+   {
+    "name": "High Protein Pudding Choco",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/high-protein-pudding-choco/p/6856075",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High protein pudding choco",
+    "ean": "7627534824327",
+    "url": "https://world.openfoodfacts.org/product/7627534824327",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "coadbfb928"
+  ],
+  "confidence": "high",
+  "note": "Zutatenliste und Becher mit Schweizer Milch."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Coop High Protein Flan Caramel",
+  "sorts": [
+   "pudding",
+   "protein-dessert"
+  ],
+  "examples": [
+   "High Protein Flan Caramel 2x150g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/high-protein-flan-caramel/p/7103643"
+  ],
+  "products": [
+   {
+    "name": "High Protein Flan Caramel 2x150g",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/vanille-caramel-honig/high-protein-flan-caramel/p/7103643",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Neu in der coop.ch-Liste vom 22.12.2026. Packung und Zutatenliste nicht gesehen."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Coop High Protein Griessbrei",
+  "sorts": [
+   "pudding",
+   "protein-dessert"
+  ],
+  "examples": [
+   "High Protein Griessbrei",
+   "HIGH PROTEIN Griessbrei"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Teilentrahmte Milch (Schweiz)», Schweizer Kreuz)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/milchreis-griess/high-protein-griessbrei/p/7232670",
+   "https://world.openfoodfacts.org/product/7627536572783"
+  ],
+  "products": [
+   {
+    "name": "High Protein Griessbrei",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/milchreis-griess/high-protein-griessbrei/p/7232670",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HIGH PROTEIN Griessbrei",
+    "ean": "7627536572783",
+    "url": "https://world.openfoodfacts.org/product/7627536572783",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenliste (Foto 2025) und Becher mit Schweizer Kreuz."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Coop High Protein Porridge",
+  "sorts": [
+   "protein-dessert"
+  ],
+  "examples": [
+   "High Protein Porridge",
+   "HIGH PROTEIN PORRIDGE"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Schweizer Kreuz auf dem Becher)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/high-protein-porridge/p/6834838",
+   "https://world.openfoodfacts.org/product/7627534655174"
+  ],
+  "products": [
+   {
+    "name": "High Protein Porridge",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/spezialjoghurt-mueesli/high-protein-porridge/p/6834838",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HIGH PROTEIN PORRIDGE",
+    "ean": "7627534655174",
+    "url": "https://world.openfoodfacts.org/product/7627534655174",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Haferbrei mit Milch und Milchprotein; Schweizer Kreuz auf dem Becher."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Yaos High Protein Joghurt",
+  "sorts": [
+   "joghurt-griechisch",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "Nestlé Yaos High Protein Joghurt Pfirsich & Passionsfrucht",
+   "Nestlé Yaos High Protein Jogurt Heidelbeere",
+   "Yaos High Protein Passion Fruit"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/nestle-yaos-high-protein-joghurt-pfirsich-passionsfrucht/p/7501621",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/nestle-yaos-high-protein-jogurt-heidelbeere/p/7501622",
+   "https://world.openfoodfacts.org/product/7613196018662"
+  ],
+  "products": [
+   {
+    "name": "Nestlé Yaos High Protein Joghurt Pfirsich & Passionsfrucht",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/exoten-zitrusfruechte/nestle-yaos-high-protein-joghurt-pfirsich-passionsfrucht/p/7501621",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Nestlé Yaos High Protein Jogurt Heidelbeere",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/wald-gartenbeeren/nestle-yaos-high-protein-jogurt-heidelbeere/p/7501622",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Yaos High Protein Passion Fruit",
+    "ean": "7613196018662",
+    "url": "https://world.openfoodfacts.org/product/7613196018662",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft der Milch nicht angegeben."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Chiefs Protein-Desserts",
+  "sorts": [
+   "pudding",
+   "protein-dessert"
+  ],
+  "examples": [
+   "Chiefs HP Millionaires Dream",
+   "Chiefs High Protein Coupe Chantilly",
+   "Chiefs High Protein Panna Cotta"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/chiefs-hp-millionaires-dream/p/7608605",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/chiefs-high-protein-coupe-chantilly/p/7500167",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/chiefs-high-protein-panna-cotta/p/7500485",
+   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/milchsnacks/chiefs-protein-schnitte-3x28g/p/7515964",
+   "https://world.openfoodfacts.org/product/7640151710743",
+   "https://world.openfoodfacts.org/product/7640151714765"
+  ],
+  "products": [
+   {
+    "name": "Chiefs HP Millionaires Dream",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/chiefs-hp-millionaires-dream/p/7608605",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chiefs High Protein Coupe Chantilly",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/chiefs-high-protein-coupe-chantilly/p/7500167",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chiefs High Protein Panna Cotta",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/chiefs-high-protein-panna-cotta/p/7500485",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chiefs Protein Schnitte 3x28g",
+    "ean": "",
+    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/milchsnacks/chiefs-protein-schnitte-3x28g/p/7515964",
+    "seen": "coop.ch Sortimentsliste 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein pudding choco mountain",
+    "ean": "7640151710743",
+    "url": "https://world.openfoodfacts.org/product/7640151710743",
+    "seen": "Open Food Facts, Foto 2025-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Pudding Salty Caramel",
+    "ean": "7640151714765",
+    "url": "https://world.openfoodfacts.org/product/7640151714765",
+    "seen": "Open Food Facts, Foto 2024-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein pudding stracciatella",
+    "ean": "7640151713010",
+    "url": "https://world.openfoodfacts.org/product/7640151713010",
+    "seen": "Open Food Facts, Foto 2023-02",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Dessert Panna Cotta",
+    "ean": "7640151716691",
+    "url": "https://world.openfoodfacts.org/product/7640151716691",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "coa3304dd8"
+  ],
+  "confidence": "medium",
+  "note": "Pudding, Coupe, Panna Cotta, Schnitte. Milchherkunft nicht angegeben; Pudding laut Kennzeichen DE SN-10683 aus Deutschland. Ersetzt mit «Chiefs Protein Joghurt» die Sammelzeile."
+ },
+ {
+  "store": "coop",
+  "category": "yogurt_quark",
+  "brandLabel": "Chiefs Protein Joghurt",
+  "sorts": [
+   "joghurt",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "Protein yogurt strawberry"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7640151711351"
+  ],
+  "products": [
+   {
+    "name": "Protein yogurt strawberry",
+    "ean": "7640151711351",
+    "url": "https://world.openfoodfacts.org/product/7640151711351",
+    "seen": "Open Food Facts, Foto 2019-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "coa3304dd8"
+  ],
+  "confidence": "low",
+  "note": "Nur ältere OFF-Aufnahme (2019); nicht in der coop.ch-Liste vom 22.12.2026."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Milsani High Protein Salatkäse",
+  "sorts": [
+   "salatkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "MILSANI High-Protein-Salatkäse 150 g",
+   "Crane High Protein Salatkäse (Vorgänger)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/milsani-high-protein-salatkaese-000000000000578237",
+   "https://world.openfoodfacts.org/product/4099200427126"
+  ],
+  "products": [
+   {
+    "name": "MILSANI High-Protein-Salatkäse 150 g",
+    "ean": "",
+    "url": "https://www.aldi-suisse.ch/de/produkt/milsani-high-protein-salatkaese-000000000000578237",
+    "seen": "aldi-suisse.ch, Treffer der Websuche",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Crane High Protein Salatkäse (Vorgänger)",
+    "ean": "4099200427126",
+    "url": "https://world.openfoodfacts.org/product/4099200427126",
+    "seen": "Open Food Facts, Foto 2023-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft nicht belegt: das Suchergebnis zeigt «Suisse Garantie» nur auf der Kategorienseite, nicht sicher für dieses Produkt."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Fol Epi High Protein",
+  "sorts": [
+   "halbhartkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "Fol Epi High Protein"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/fol-epi-high-protein-000000000000714041"
+  ],
+  "products": [
+   {
+    "name": "Fol Epi High Protein",
+    "ean": "",
+    "url": "https://www.aldi-suisse.ch/de/produkt/fol-epi-high-protein-000000000000714041",
+    "seen": "aldi-suisse.ch, Treffer der Websuche",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Herkunft nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "cream_cheese",
+  "brandLabel": "Crane High Protein Hüttenkäse",
+  "sorts": [
+   "huettenkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Hüttenkäse Crane"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "swissmilk green",
+    "origin": "Schweiz (swissmilk green auf dem Deckel)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200427959"
+  ],
+  "products": [
+   {
+    "name": "High Protein Hüttenkäse Crane",
+    "ean": "4099200427959",
+    "url": "https://world.openfoodfacts.org/product/4099200427959",
+    "seen": "Open Food Facts, Foto 2022-06",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Logo swissmilk green teilweise auf dem Deckel sichtbar (Foto 2022). Am 2026-12-22 nicht im Online-Sortiment von Aldi gelesen, evtl. ausgelistet."
+ },
+ {
+  "store": "aldi",
+  "category": "milk_drinks",
+  "brandLabel": "Crane High Protein Milk Drink",
+  "sorts": [
+   "protein-drink"
+  ],
+  "examples": [
+   "High Protein Milk Drink"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "swissmilk green",
+    "origin": "Schweiz (swissmilk green und Suisse Garantie auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200428796"
+  ],
+  "products": [
+   {
+    "name": "High Protein Milk Drink",
+    "ean": "4099200428796",
+    "url": "https://world.openfoodfacts.org/product/4099200428796",
+    "seen": "Open Food Facts, Foto 2024-08",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Logos «swissmilk green» und «Suisse Garantie» auf der Packung (Foto 2024)."
+ },
+ {
+  "store": "aldi",
+  "category": "milk_drinks",
+  "brandLabel": "Crane 35 High Protein Drink",
+  "sorts": [
+   "protein-drink"
+  ],
+  "examples": [
+   "Crane 35 High Protein Drink Vanille"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061461513641"
+  ],
+  "products": [
+   {
+    "name": "Crane 35 High Protein Drink Vanille",
+    "ean": "4061461513641",
+    "url": "https://world.openfoodfacts.org/product/4061461513641",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Herkunft nicht angegeben. Foto 2022."
+ },
+ {
+  "store": "aldi",
+  "category": "protein",
+  "brandLabel": "Crane Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Protein Riegel Vanille-Geschmack",
+   "Protein Bar"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss, Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Gelatine (Rind)",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4099200236476",
+   "https://world.openfoodfacts.org/product/4061461816384"
+  ],
+  "products": [
+   {
+    "name": "Protein Riegel Vanille-Geschmack",
+    "ean": "4099200236476",
+    "url": "https://world.openfoodfacts.org/product/4099200236476",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar",
+    "ean": "4061461816384",
+    "url": "https://world.openfoodfacts.org/product/4061461816384",
+    "seen": "Open Food Facts, Foto 2022-08",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Vanille: Gelatine vom Rind laut Zutatenliste; Herkunft nicht angegeben. Am 2026-12-22 nicht im vollständig gelesenen Online-Sortiment von Aldi; Beleg nur Open Food Facts zur Aldi-Marke."
+ },
+ {
+  "store": "aldi",
+  "category": "protein",
+  "brandLabel": "Aldi Sports Premium High Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Premium High Protein Riegel Choco Caramel",
+   "Premium High Protein Riegel Stracciatella"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/aldi-sports-premium-high-protein-rieg-choco-caramel-000000000727624001",
+   "https://www.aldi-suisse.ch/de/produkt/aldi-sports-premium-high-protein-rieg-stracciatella-000000000727624002",
+   "https://world.openfoodfacts.org/product/4069365773741"
+  ],
+  "products": [
+   {
+    "name": "ALDI SPORTS Premium High Protein Riegel Choco Caramel",
+    "ean": "",
+    "url": "https://www.aldi-suisse.ch/de/produkt/aldi-sports-premium-high-protein-rieg-choco-caramel-000000000727624001",
+    "seen": "aldi-suisse.ch 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "ALDI SPORTS Premium High Protein Riegel Stracciatella",
+    "ean": "",
+    "url": "https://www.aldi-suisse.ch/de/produkt/aldi-sports-premium-high-protein-rieg-stracciatella-000000000727624002",
+    "seen": "aldi-suisse.ch 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Riegel",
+    "ean": "4069365773741",
+    "url": "https://world.openfoodfacts.org/product/4069365773741",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste nicht gesehen, Milchprotein angenommen; Herkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "protein",
+  "brandLabel": "Multinorm Protein Bar",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Protein Bar Stracciatella"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061462206054"
+  ],
+  "products": [
+   {
+    "name": "Protein Bar Stracciatella",
+    "ean": "4061462206054",
+    "url": "https://world.openfoodfacts.org/product/4061462206054",
+    "seen": "Open Food Facts, Foto 2025-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Zutatenliste nicht gesehen. Am 2026-12-22 nicht im vollständig gelesenen Online-Sortiment von Aldi; Beleg nur Open Food Facts zur Aldi-Marke."
+ },
+ {
+  "store": "aldi",
+  "category": "protein",
+  "brandLabel": "Multinorm Whey Protein Pulver",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "examples": [
+   "Whey Protein Powder - Salted Caramel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061461077570"
+  ],
+  "products": [
+   {
+    "name": "Whey Protein Powder - Salted Caramel",
+    "ean": "4061461077570",
+    "url": "https://world.openfoodfacts.org/product/4061461077570",
+    "seen": "Open Food Facts, Foto 2025-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Herkunft nicht angegeben. Am 2026-12-22 nicht im vollständig gelesenen Online-Sortiment von Aldi; Beleg nur Open Food Facts zur Aldi-Marke."
+ },
+ {
+  "store": "aldi",
+  "category": "protein",
+  "brandLabel": "Barebells Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "BAREBELLS High Protein Riegel White Chocolate 55 g",
+   "Soft Protein Bar"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Kollagen-Hydrolysat",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/barebells-high-protein-riegel-white-chocolate-000000000741367003",
+   "https://world.openfoodfacts.org/product/7340001805116"
+  ],
+  "products": [
+   {
+    "name": "BAREBELLS High Protein Riegel White Chocolate 55 g",
+    "ean": "",
+    "url": "https://www.aldi-suisse.ch/de/produkt/barebells-high-protein-riegel-white-chocolate-000000000741367003",
+    "seen": "aldi-suisse.ch, Treffer der Websuche",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Soft Protein Bar",
+    "ean": "7340001805116",
+    "url": "https://world.openfoodfacts.org/product/7340001805116",
+    "seen": "Open Food Facts, Foto 2026-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Herkunft nicht angegeben. Am 2026-12-22 nicht im vollständig gelesenen Online-Sortiment von Aldi; Beleg nur ein Treffer der Websuche und Open Food Facts."
+ },
+ {
+  "store": "aldi",
+  "category": "yogurt_quark",
+  "brandLabel": "Milsani High Protein Joghurterzeugnis",
+  "sorts": [
+   "joghurt",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "High Protein Joghurt"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Entrahmte Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061459754759"
+  ],
+  "products": [
+   {
+    "name": "High Protein Joghurt",
+    "ean": "4061459754759",
+    "url": "https://world.openfoodfacts.org/product/4061459754759",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packung (2025): hergestellt von Zima, Günzburg (DE BY 77721); Milchherkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "yogurt_quark",
+  "brandLabel": "Milsani Protein Quarkcreme",
+  "sorts": [
+   "quark",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "Protein Quarkcreme Pêche-Fruit de la passion",
+   "Milsani Protein Pfirsich Maracuja"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch, Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061461760823",
+   "https://world.openfoodfacts.org/product/4061459025613"
+  ],
+  "products": [
+   {
+    "name": "Protein Quarkcreme Pêche-Fruit de la passion",
+    "ean": "4061461760823",
+    "url": "https://world.openfoodfacts.org/product/4061461760823",
+    "seen": "Open Food Facts, Foto 2025-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Milsani Protein Pfirsich Maracuja",
+    "ean": "4061459025613",
+    "url": "https://world.openfoodfacts.org/product/4061459025613",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Milchherkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "yogurt_quark",
+  "brandLabel": "Milsani High Protein Crunchy (Quark mit Cerealien)",
+  "sorts": [
+   "quark",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "High Protein Raspberry Crunchy"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magerquark",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061461074500"
+  ],
+  "products": [
+   {
+    "name": "High Protein Raspberry Crunchy",
+    "ean": "4061461074500",
+    "url": "https://world.openfoodfacts.org/product/4061461074500",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Milchherkunft in der Zutatenliste nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "yogurt_quark",
+  "brandLabel": "Crane High Protein Yogurt",
+  "sorts": [
+   "joghurt",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "High Protein Joghurt",
+   "High Protein Yogurt",
+   "High Protein Yogurt strawberry"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchjoghurt",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061459429350",
+   "https://world.openfoodfacts.org/product/4061459429312",
+   "https://world.openfoodfacts.org/product/4061461981549"
+  ],
+  "products": [
+   {
+    "name": "High Protein Joghurt",
+    "ean": "4061459429350",
+    "url": "https://world.openfoodfacts.org/product/4061459429350",
+    "seen": "Open Food Facts, Foto 2024-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Yogurt",
+    "ean": "4061459429312",
+    "url": "https://world.openfoodfacts.org/product/4061459429312",
+    "seen": "Open Food Facts, Foto 2023-03",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Yogurt strawberry",
+    "ean": "4061461981549",
+    "url": "https://world.openfoodfacts.org/product/4061461981549",
+    "seen": "Open Food Facts, Foto 2022-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Mehrsprachige Packung mit CH-Text, keine Herkunft. Fotos 2022/2023, evtl. ausgelistet."
+ },
+ {
+  "store": "aldi",
+  "category": "yogurt_quark",
+  "brandLabel": "Crane Protein Pudding",
+  "sorts": [
+   "pudding",
+   "protein-dessert"
+  ],
+  "examples": [
+   "Crane High Protein Pudding Chocolate"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4061458153799"
+  ],
+  "products": [
+   {
+    "name": "Crane High Protein Pudding Chocolate",
+    "ean": "4061458153799",
+    "url": "https://world.openfoodfacts.org/product/4061458153799",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "OFF führt den Code als «Topfencreme Erdbeere», das Foto zeigt Schoko-Pudding. Herkunft nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Milbona/Lidl Protein Pancakes Caramel",
+  "sorts": [
+   "pancakes",
+   "protein-snack"
+  ],
+  "examples": [
+   "Protein Pancakes Caramel and salted butter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Magermilchpulver, Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4056489891901"
+  ],
+  "products": [
+   {
+    "name": "Protein Pancakes Caramel and salted butter",
+    "ean": "4056489891901",
+    "url": "https://world.openfoodfacts.org/product/4056489891901",
+    "seen": "Open Food Facts, Foto 2026-12",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste 2026; Herkunft nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl High Protein Cookie",
+  "sorts": [
+   "guetzli",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Cookie"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/4056489350842"
+  ],
+  "products": [
+   {
+    "name": "High Protein Cookie",
+    "ean": "4056489350842",
+    "url": "https://world.openfoodfacts.org/product/4056489350842",
+    "seen": "Open Food Facts, Foto 2024-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste mit Milchpulver; Foto 2024."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl High Protein Brötli mit Skyr",
+  "sorts": [
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Brötli mit Skyr (Art. 176789)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Frischkäse aus Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15688/s/high-protein-broetli-mit-skyr-0176789/category/55/"
+  ],
+  "products": [
+   {
+    "name": "High Protein Brötli mit Skyr (Art. 176789)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15688/s/high-protein-broetli-mit-skyr-0176789/category/55/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lidl-Produktseite: «Hergestellt in Deutschland». Zutaten: magerer Frischkäse, Sojaerzeugnisse, Saaten; Milchherkunft nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "charcuterie",
+  "brandLabel": "Maestade High Protein Sticks",
+  "sorts": [
+   "landjaeger",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Sticks (Art. 5113078)",
+   "HIGH PROTEIN BEEF STICKS",
+   "High Protein Chicken Sticks"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Schweizerkreuz auf der Packung)"
+   },
+   {
+    "ingredient": "Pouletfleisch",
+    "species": "chicken",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Schweizerkreuz auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18897/s/high-protein-sticks-5113078/category/58/",
+   "https://world.openfoodfacts.org/product/4335619078871",
+   "https://world.openfoodfacts.org/product/4335619078888",
+   "https://www.ige.ch/fileadmin/user_upload/recht/national/d/swissness/Swissness_Die_wichtigsten_Neuerungen-Maerz_2026-de.pdf"
+  ],
+  "products": [
+   {
+    "name": "High Protein Sticks (Art. 5113078)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18897/s/high-protein-sticks-5113078/category/58/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HIGH PROTEIN BEEF STICKS",
+    "ean": "4335619078871",
+    "url": "https://world.openfoodfacts.org/product/4335619078871",
+    "seen": "Open Food Facts, Foto 2025-08",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Chicken Sticks",
+    "ean": "4335619078888",
+    "url": "https://world.openfoodfacts.org/product/4335619078888",
+    "seen": "Open Food Facts, Foto 2025-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Beef und Chicken Sticks, Albert Spiess AG (Schiers). Herkunft des Fleisches aus dem Schweizerkreuz auf der Packung (Fotos 2025) abgeleitet, kein Tierwohllabel."
+ },
+ {
+  "store": "lidl",
+  "category": "cheese",
+  "brandLabel": "Qualité Suisse High Protein Käsescheiben",
+  "sorts": [
+   "halbhartkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Käsescheiben (Art. 5110822)",
+   "High Protein Cheese"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse Garantie auf der Lidl-Produktseite)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15678/s/high-protein-kaesescheiben-5110822/category/62/",
+   "https://world.openfoodfacts.org/product/4056489674016"
+  ],
+  "products": [
+   {
+    "name": "High Protein Käsescheiben (Art. 5110822)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15678/s/high-protein-kaesescheiben-5110822/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Cheese",
+    "ean": "4056489674016",
+    "url": "https://world.openfoodfacts.org/product/4056489674016",
+    "seen": "Open Food Facts, Foto 2026-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "li30811c7b"
+  ],
+  "confidence": "high",
+  "note": "Suisse Garantie steht als Zeichen auf der Lidl-Produktseite. Auch auf der Rückseite der Packung (Foto, Strähl Käse AG)."
+ },
+ {
+  "store": "lidl",
+  "category": "cheese",
+  "brandLabel": "Qualité Suisse High Protein Mozzarella",
+  "sorts": [
+   "mozzarella",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Mozzarella (Art. 5110134)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse Garantie auf der Lidl-Produktseite)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16002/s/high-protein-mozzarella-5110134/category/62/",
+   "https://world.openfoodfacts.org/product/4056489551973"
+  ],
+  "products": [
+   {
+    "name": "High Protein Mozzarella (Art. 5110134)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16002/s/high-protein-mozzarella-5110134/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Milbona High Protein Mozzarella 4 x 40 g",
+    "ean": "4056489551973",
+    "url": "https://world.openfoodfacts.org/product/4056489551973",
+    "seen": "Open Food Facts, Foto 2025-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "li30811c7b"
+  ],
+  "confidence": "high",
+  "note": "Suisse Garantie steht als Zeichen auf der Lidl-Produktseite."
+ },
+ {
+  "store": "lidl",
+  "category": "cheese",
+  "brandLabel": "Qualité Suisse High Protein Salatkäse",
+  "sorts": [
+   "salatkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Salatkäse (Art. 5110133)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse Garantie auf der Lidl-Produktseite)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16001/s/high-protein-salatkaese-5110133/category/62/",
+   "https://world.openfoodfacts.org/product/4056489551966"
+  ],
+  "products": [
+   {
+    "name": "High Protein Salatkäse (Art. 5110133)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16001/s/high-protein-salatkaese-5110133/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Milbona High Protein Salatkäse 150 g",
+    "ean": "4056489551966",
+    "url": "https://world.openfoodfacts.org/product/4056489551966",
+    "seen": "Open Food Facts, Foto 2024-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "li30811c7b"
+  ],
+  "confidence": "high",
+  "note": "Suisse Garantie steht als Zeichen auf der Lidl-Produktseite."
+ },
+ {
+  "store": "lidl",
+  "category": "cheese",
+  "brandLabel": "Milbona High Protein Reibkäse",
+  "sorts": [
+   "reibkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Reibkäse (Art. 194555)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16524/s/high-protein-reibkaese-0194555/category/62/"
+  ],
+  "products": [
+   {
+    "name": "High Protein Reibkäse (Art. 194555)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16524/s/high-protein-reibkaese-0194555/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "cream_cheese",
+  "brandLabel": "Qualité Suisse High Protein Cottage Cheese",
+  "sorts": [
+   "huettenkaese",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Cottage Cheese (Art. 5107538)",
+   "High Protein Cottage cheese"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse Garantie auf der Lidl-Produktseite)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16000/s/high-protein-cottage-cheese-5107538/category/62/",
+   "https://world.openfoodfacts.org/product/4056489078050"
+  ],
+  "products": [
+   {
+    "name": "High Protein Cottage Cheese (Art. 5107538)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16000/s/high-protein-cottage-cheese-5107538/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Cottage cheese",
+    "ean": "4056489078050",
+    "url": "https://world.openfoodfacts.org/product/4056489078050",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Suisse Garantie steht als Zeichen auf der Lidl-Produktseite."
+ },
+ {
+  "store": "lidl",
+  "category": "egg_products",
+  "brandLabel": "Natural Protein Flüssig-Eiweiss",
+  "sorts": [
+   "protein-snack"
+  ],
+  "examples": [
+   "Natural Protein Flüssig Eiweiss (Art. 5114449)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eiklar",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21444/s/natural-protein-fluessig-eiweiss-5114449/category/62/"
+  ],
+  "products": [
+   {
+    "name": "Natural Protein Flüssig Eiweiss (Art. 5114449)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21444/s/natural-protein-fluessig-eiweiss-5114449/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Produktbild fehlt, Herkunft nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "ice_cream",
+  "brandLabel": "Gelatelli High Protein Eisbecher",
+  "sorts": [
+   "glace-becher",
+   "protein-dessert"
+  ],
+  "examples": [
+   "High Protein Eisbecher (Art. 219400)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21173/s/high-protein-eisbecher-0219400/category/67/"
+  ],
+  "products": [
+   {
+    "name": "High Protein Eisbecher (Art. 219400)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21173/s/high-protein-eisbecher-0219400/category/67/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft der Milch nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "ice_cream",
+  "brandLabel": "Gelatelli Protein Ice Bar",
+  "sorts": [
+   "glace-stengel",
+   "protein-dessert"
+  ],
+  "examples": [
+   "Protein Ice Bar (Art. 160941)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15850/s/protein-ice-bar-0160941/category/67/"
+  ],
+  "products": [
+   {
+    "name": "Protein Ice Bar (Art. 160941)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15850/s/protein-ice-bar-0160941/category/67/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft der Milch nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "milk_drinks",
+  "brandLabel": "Qualité Suisse High Protein Milch Drink",
+  "sorts": [
+   "protein-drink"
+  ],
+  "examples": [
+   "High Protein Milk Drink (Art. 5108469)",
+   "MILCH DRINK HIGH PROTEIN"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse Garantie auf der Lidl-Produktseite)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14374/s/high-protein-milk-drink-5108469/category/62/",
+   "https://world.openfoodfacts.org/product/4056489426219"
+  ],
+  "products": [
+   {
+    "name": "High Protein Milk Drink (Art. 5108469)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14374/s/high-protein-milk-drink-5108469/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "MILCH DRINK HIGH PROTEIN",
+    "ean": "4056489426219",
+    "url": "https://world.openfoodfacts.org/product/4056489426219",
+    "seen": "Open Food Facts, Foto 2026-11",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Suisse Garantie steht als Zeichen auf der Lidl-Produktseite."
+ },
+ {
+  "store": "lidl",
+  "category": "milk_drinks",
+  "brandLabel": "Emmi Energy Milk High Protein",
+  "sorts": [
+   "protein-drink"
+  ],
+  "examples": [
+   "Energy Milk High Protein (Art. 5114596)",
+   "Emmi Energy Milk High Protein (Art. 5112971)",
+   "Emmi Energy Milk High Protein Drink (Art. 5107289)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Teilentrahmte Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («teilentrahmte Schweizer Milch» in der Zutatenliste)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21945/s/energy-milk-high-protein-5114596/category/62/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18285/s/emmi-energy-milk-high-protein-5112971/category/62/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13081/s/emmi-energy-milk-high-protein-drink-5107289/category/62/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13080/s/emmi-energy-milk-high-protein-drink-5107288/category/62/",
+   "https://world.openfoodfacts.org/product/7610900217731"
+  ],
+  "products": [
+   {
+    "name": "Energy Milk High Protein (Art. 5114596)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21945/s/energy-milk-high-protein-5114596/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Emmi Energy Milk High Protein (Art. 5112971)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18285/s/emmi-energy-milk-high-protein-5112971/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Emmi Energy Milk High Protein Drink (Art. 5107289)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13081/s/emmi-energy-milk-high-protein-drink-5107289/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Emmi Energy Milk High Protein Drink (Art. 5107288)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13080/s/emmi-energy-milk-high-protein-drink-5107288/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Energy Milk High Protein Vanilla Flavour",
+    "ean": "7610900217731",
+    "url": "https://world.openfoodfacts.org/product/7610900217731",
+    "seen": "Open Food Facts, Foto 2026-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenlisten mit Schweizer Milch."
+ },
+ {
+  "store": "lidl",
+  "category": "milk_drinks",
+  "brandLabel": "Sportyfeel High Protein Clear Whey Drink",
+  "sorts": [
+   "protein-drink"
+  ],
+  "examples": [
+   "High Protein Clear Whey Drink (Art. 219666)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20502/s/high-protein-clear-whey-drink-0219666/category/68/"
+  ],
+  "products": [
+   {
+    "name": "High Protein Clear Whey Drink (Art. 219666)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20502/s/high-protein-clear-whey-drink-0219666/category/68/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "protein",
+  "brandLabel": "Sportyfeel Protein Bar",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Protein Bar 50% Protein (Art. 188213)",
+   "Protein Bar 50% Protein (Art. 185837)",
+   "Protein Bar Multilayer (Art. 208380)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22456/s/protein-bar-50-protein-0188213/category/201/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22441/s/protein-bar-50-protein-0185837/category/201/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19268/s/protein-bar-multilayer-0208380/category/201/",
+   "https://world.openfoodfacts.org/product/4056489130758"
+  ],
+  "products": [
+   {
+    "name": "Protein Bar 50% Protein (Art. 188213)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22456/s/protein-bar-50-protein-0188213/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar 50% Protein (Art. 185837)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22441/s/protein-bar-50-protein-0185837/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar Multilayer (Art. 208380)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19268/s/protein-bar-multilayer-0208380/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein Bar Kokos Geschmack",
+    "ean": "4056489130758",
+    "url": "https://world.openfoodfacts.org/product/4056489130758",
+    "seen": "Open Food Facts, Foto 2025-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "protein",
+  "brandLabel": "Lidl Protein- und Nussriegel (ohne Marke im Sortiment)",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Protein Nut Bar (Art. 1010646)",
+   "Creamy Protein Bar (Art. 1002231)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22156/s/protein-nut-bar-1010646/category/201/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21942/s/creamy-protein-bar-1002231/category/201/"
+  ],
+  "products": [
+   {
+    "name": "Protein Nut Bar (Art. 1010646)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22156/s/protein-nut-bar-1010646/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Creamy Protein Bar (Art. 1002231)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21942/s/creamy-protein-bar-1002231/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Creamy Protein Bar Milk Chocolate Cookie Dough",
+    "ean": "4335619398344",
+    "url": "https://world.openfoodfacts.org/product/4335619398344",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Protein Nut Bar: nur der Name im Lidl-Sortiment. Creamy Protein Bar: laut Packungsfoto von Sportyfeel. Milchprotein angenommen."
+ },
+ {
+  "store": "lidl",
+  "category": "protein",
+  "brandLabel": "Barebells Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Barebells Coco Choco (Art. 5114908)",
+   "Barebells Cookies &amp; Cream (Art. 5114084)",
+   "Barebells Salty Peanut (Art. 5114083)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Kollagen-Hydrolysat",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22455/s/barebells-coco-choco-5114908/category/201/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20747/s/barebells-cookies-cream-5114084/category/201/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20737/s/barebells-salty-peanut-5114083/category/201/",
+   "https://world.openfoodfacts.org/product/7340001800999"
+  ],
+  "products": [
+   {
+    "name": "Barebells Coco Choco (Art. 5114908)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22455/s/barebells-coco-choco-5114908/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Barebells Cookies &amp; Cream (Art. 5114084)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20747/s/barebells-cookies-cream-5114084/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Barebells Salty Peanut (Art. 5114083)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20737/s/barebells-salty-peanut-5114083/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Salty Peanut Protein Bar",
+    "ean": "7340001800999",
+    "url": "https://world.openfoodfacts.org/product/7340001800999",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "protein",
+  "brandLabel": "IronMaxx Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "IronMaxx Lava Bar 32% / 33% Protein (Art. 7717840)",
+   "Protein & Nut Peanut Caramel Flavour"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss, Vollmilchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Kollagenhydrolysat",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20535/s/ironmaxx-lava-bar-32-33-protein-7717840/category/201/",
+   "https://world.openfoodfacts.org/product/4260639151092"
+  ],
+  "products": [
+   {
+    "name": "IronMaxx Lava Bar 32% / 33% Protein (Art. 7717840)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20535/s/ironmaxx-lava-bar-32-33-protein-7717840/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Protein & Nut Peanut Caramel Flavour",
+    "ean": "4260639151092",
+    "url": "https://world.openfoodfacts.org/product/4260639151092",
+    "seen": "Open Food Facts, Foto 2022-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Kollagen laut Zutaten (Protein & Nut), Tierart nicht genannt; Zutaten der Lava Bar nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "protein",
+  "brandLabel": "Healthy Fit Protein Bar",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Healthy Fit Protein Bar Cookies &amp; Cream (Art. 6612542)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19534/s/healthy-fit-protein-bar-cookies-cream-6612542/category/201/"
+  ],
+  "products": [
+   {
+    "name": "Healthy Fit Protein Bar Cookies &amp; Cream (Art. 6612542)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19534/s/healthy-fit-protein-bar-cookies-cream-6612542/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "protein",
+  "brandLabel": "Sportyfeel Whey Protein",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "examples": [
+   "Whey Protein mit 39% Isolat (Art. 1001902)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21317/s/whey-protein-mit-39-isolat-1001902/category/201/"
+  ],
+  "products": [
+   {
+    "name": "Whey Protein mit 39% Isolat (Art. 1001902)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21317/s/whey-protein-mit-39-isolat-1001902/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "protein",
+  "brandLabel": "90 Protein Neutral (Lidl)",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "examples": [
+   "90 Protein Neutral (Art. 1013146)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21978/s/90-protein-neutral-1013146/category/201/"
+  ],
+  "products": [
+   {
+    "name": "90 Protein Neutral (Art. 1013146)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21978/s/90-protein-neutral-1013146/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur Name im Lidl-Sortiment; Milchprotein angenommen."
+ },
+ {
+  "store": "lidl",
+  "category": "protein",
+  "brandLabel": "IronMaxx Collagen Bar",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Kollagen Protein Bar (Art. 7716274)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss, Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Kollagenhydrolysat",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20469/s/kollagen-protein-bar-7716274/category/201/"
+  ],
+  "products": [
+   {
+    "name": "Kollagen Protein Bar (Art. 7716274)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20469/s/kollagen-protein-bar-7716274/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung: Kollagen von «grass-fed cows» (Werbeaussage, ohne geprüften Standard und ohne Herkunftsland)."
+ },
+ {
+  "store": "lidl",
+  "category": "protein",
+  "brandLabel": "Healthy Fit Proteinpulver Ice Tea Peach",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "examples": [
+   "Healthy Fit Proteinpulver Ice Tea Peach"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Protein (Molke angenommen)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19537/s/healthy-fit-proteinpulver-ice-tea-peach-6613512/category/201/"
+  ],
+  "products": [
+   {
+    "name": "Healthy Fit Proteinpulver Ice Tea Peach",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19537/s/healthy-fit-proteinpulver-ice-tea-peach-6613512/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Packung: V-Label «vegetarisch», 26 g Protein pro Portion. Zutatenliste nicht gesehen, Molkenprotein angenommen."
+ },
+ {
+  "store": "lidl",
+  "category": "protein",
+  "brandLabel": "IronMaxx Proteinpulver Vanille",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "examples": [
+   "IronMaxx Proteinpulver Vanilla"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Protein (Milch angenommen)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16380/s/ironmaxx-proteinpulver-7714657/category/201/"
+  ],
+  "products": [
+   {
+    "name": "IronMaxx Proteinpulver Vanilla",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16380/s/ironmaxx-proteinpulver-7714657/category/201/",
+    "seen": "sortiment.lidl.ch 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Lidl nennt «Vanilla / Vegan Cookies and Cream»; abgebildet ist nur die vegane Sorte. Für Vanilla Milchprotein angenommen, Zutatenliste nicht gesehen."
+ },
+ {
+  "store": "lidl",
+  "category": "yogurt_quark",
+  "brandLabel": "Milbona High Protein Joghurt",
+  "sorts": [
+   "joghurt",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "High Protein Joghurt (Art. 150828)",
+   "High Protein Milk Product Peach-Orange",
+   "High Protein Sour Cherry"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14095/s/high-protein-joghurt-0150828/category/62/",
+   "https://world.openfoodfacts.org/product/4056489258360",
+   "https://world.openfoodfacts.org/product/4056489258377"
+  ],
+  "products": [
+   {
+    "name": "High Protein Joghurt (Art. 150828)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14095/s/high-protein-joghurt-0150828/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Milk Product Peach-Orange",
+    "ean": "4056489258360",
+    "url": "https://world.openfoodfacts.org/product/4056489258360",
+    "seen": "Open Food Facts, Foto 2022-11",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Sour Cherry",
+    "ean": "4056489258377",
+    "url": "https://world.openfoodfacts.org/product/4056489258377",
+    "seen": "Open Food Facts, Foto 2022-01",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "li35c7593b"
+  ],
+  "confidence": "medium",
+  "note": "Packung: DE BY 77721; Milchherkunft nicht angegeben. Teil der aufgeteilten Sammelzeile «Milbona High Protein»."
+ },
+ {
+  "store": "lidl",
+  "category": "yogurt_quark",
+  "brandLabel": "Milbona High Protein Quark (Fruchtquark, Quarkcreme)",
+  "sorts": [
+   "quark",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "High Protein Fruchtquark (Art. 150835)",
+   "High Protein Quarkjoghurt Creme (Art. 187248)",
+   "High Protein Quark Based"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14264/s/high-protein-fruchtquark-0150835/category/62/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18628/s/high-protein-quarkjoghurt-creme-0187248/category/62/",
+   "https://world.openfoodfacts.org/product/4056489016007",
+   "https://world.openfoodfacts.org/product/4056489216223",
+   "https://world.openfoodfacts.org/product/4056489779001"
+  ],
+  "products": [
+   {
+    "name": "High Protein Fruchtquark (Art. 150835)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14264/s/high-protein-fruchtquark-0150835/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Quarkjoghurt Creme (Art. 187248)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18628/s/high-protein-quarkjoghurt-creme-0187248/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Quark Based",
+    "ean": "4056489016007",
+    "url": "https://world.openfoodfacts.org/product/4056489016007",
+    "seen": "Open Food Facts, Foto 2024-01",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Quark Dessert Raspberry",
+    "ean": "4056489216223",
+    "url": "https://world.openfoodfacts.org/product/4056489216223",
+    "seen": "Open Food Facts, Foto 2026-05",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein minis",
+    "ean": "4056489779001",
+    "url": "https://world.openfoodfacts.org/product/4056489779001",
+    "seen": "Open Food Facts, Foto 2023-05",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "li35c7593b"
+  ],
+  "confidence": "medium",
+  "note": "Packung (EAN 4056489216223): Elsdorfer Molkerei, DE NI 33000; Milchherkunft nicht angegeben. Teil der aufgeteilten Sammelzeile «Milbona High Protein»."
+ },
+ {
+  "store": "lidl",
+  "category": "yogurt_quark",
+  "brandLabel": "Milbona High Protein Pudding",
+  "sorts": [
+   "pudding",
+   "protein-dessert"
+  ],
+  "examples": [
+   "High Protein Pudding (Art. 150741)",
+   "High Protein Pudding (Art. 172111)",
+   "High Protein Pudding mit Sahne (Art. 196817)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13983/s/high-protein-pudding-0150741/category/62/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15509/s/high-protein-pudding-0172111/category/62/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19164/s/high-protein-pudding-mit-sahne-0196817/category/62/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18629/s/high-protein-pudding-2-in-1-0196898/category/62/",
+   "https://world.openfoodfacts.org/product/4056489216162",
+   "https://world.openfoodfacts.org/product/4056489273264"
+  ],
+  "products": [
+   {
+    "name": "High Protein Pudding (Art. 150741)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13983/s/high-protein-pudding-0150741/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Pudding (Art. 172111)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15509/s/high-protein-pudding-0172111/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Pudding mit Sahne (Art. 196817)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19164/s/high-protein-pudding-mit-sahne-0196817/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Pudding 2-in-1 (Art. 196898)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18629/s/high-protein-pudding-2-in-1-0196898/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Pudding Schoko",
+    "ean": "4056489216162",
+    "url": "https://world.openfoodfacts.org/product/4056489216162",
+    "seen": "Open Food Facts, Foto 2026-09",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Caramel Pudding",
+    "ean": "4056489273264",
+    "url": "https://world.openfoodfacts.org/product/4056489273264",
+    "seen": "Open Food Facts, Foto 2026-02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "li35c7593b"
+  ],
+  "confidence": "medium",
+  "note": "Kennzeichen DE NW 85511 laut Open Food Facts (EAN 4056489216162, 4056489273264); Milchherkunft nicht angegeben. Teil der aufgeteilten Sammelzeile «Milbona High Protein»."
+ },
+ {
+  "store": "lidl",
+  "category": "yogurt_quark",
+  "brandLabel": "Milbona High Protein Milchreis",
+  "sorts": [
+   "milchreis",
+   "protein-dessert"
+  ],
+  "examples": [
+   "High Protein Milchreis (Art. 191691)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16250/s/high-protein-milchreis-0191691/category/62/"
+  ],
+  "products": [
+   {
+    "name": "High Protein Milchreis (Art. 191691)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16250/s/high-protein-milchreis-0191691/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "li35c7593b"
+  ],
+  "confidence": "medium",
+  "note": "Herstellort und Milchherkunft nicht angegeben. Teil der aufgeteilten Sammelzeile «Milbona High Protein»."
+ },
+ {
+  "store": "lidl",
+  "category": "yogurt_quark",
+  "brandLabel": "Milbona High Protein Griesspudding",
+  "sorts": [
+   "pudding",
+   "protein-dessert"
+  ],
+  "examples": [
+   "High Protein Griesspudding (Art. 160550)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14268/s/high-protein-griesspudding-0160550/category/62/",
+   "https://world.openfoodfacts.org/product/4056489406563"
+  ],
+  "products": [
+   {
+    "name": "High Protein Griesspudding (Art. 160550)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14268/s/high-protein-griesspudding-0160550/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "li35c7593b"
+  ],
+  "confidence": "medium",
+  "note": "Deutschland laut Kennzeichen DE TH 601 auf der früheren Packung (Open Food Facts, 2021); Milchherkunft nicht angegeben. Teil der aufgeteilten Sammelzeile «Milbona High Protein»."
+ },
+ {
+  "store": "lidl",
+  "category": "yogurt_quark",
+  "brandLabel": "Milbona High Protein Quarkriegel",
+  "sorts": [
+   "quark",
+   "protein-snack"
+  ],
+  "examples": [
+   "High Protein Quarkriegel (Art. 7606090)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Quark",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19471/s/high-protein-quarkriegel-7606090/category/62/"
+  ],
+  "products": [
+   {
+    "name": "High Protein Quarkriegel (Art. 7606090)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19471/s/high-protein-quarkriegel-7606090/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Schokoüberzogener Quarkriegel; Milchherkunft nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "yogurt_quark",
+  "brandLabel": "Qualité Suisse High Protein Naturjoghurt",
+  "sorts": [
+   "joghurt",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "High Protein Naturjoghurt (Art. 5113710)"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse Garantie auf der Lidl-Produktseite)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20572/s/high-protein-naturjoghurt-5113710/category/62/"
+  ],
+  "products": [
+   {
+    "name": "High Protein Naturjoghurt (Art. 5113710)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20572/s/high-protein-naturjoghurt-5113710/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Suisse Garantie steht als Zeichen auf der Lidl-Produktseite. Hergestellt von der Forster AG, Herisau (CH 5765)."
+ },
+ {
+  "store": "lidl",
+  "category": "yogurt_quark",
+  "brandLabel": "Qualité Suisse Skyr laktosefrei",
+  "sorts": [
+   "skyr",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "Schweizer Skyr laktosefrei (Art. 5113702)",
+   "Skyr Natur"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Schweizerkreuz auf der Packung, Marke Qualité Suisse)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21282/s/schweizer-skyr-laktosefrei-5113702/category/62/",
+   "https://world.openfoodfacts.org/product/4335619255425",
+   "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483",
+   "https://www.ige.ch/fileadmin/user_upload/recht/national/d/swissness/Swissness_Die_wichtigsten_Neuerungen-Maerz_2026-de.pdf"
+  ],
+  "products": [
+   {
+    "name": "Schweizer Skyr laktosefrei (Art. 5113702)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21282/s/schweizer-skyr-laktosefrei-5113702/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Skyr Natur",
+    "ean": "4335619255425",
+    "url": "https://world.openfoodfacts.org/product/4335619255425",
+    "seen": "Open Food Facts, Foto 2026-06",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [
+   "li79332b36"
+  ],
+  "confidence": "medium",
+  "note": "Milchherkunft aus dem Schweizerkreuz auf der Packung: für Milchprodukte verlangt es Schweizer Milch. Zutaten: Magermilch, Laktase; Mopro Luzern. «55 g Protein» auf dem Becher. Die bisherige Sammelzeile nannte Suisse Garantie; für diesen Skyr zeigen Produktseite und Becher das Zeichen nicht."
+ },
+ {
+  "store": "lidl",
+  "category": "yogurt_quark",
+  "brandLabel": "Qualité Suisse High Protein Porridge",
+  "sorts": [
+   "protein-dessert"
+  ],
+  "examples": [
+   "High Protein Porridge (Art. 5113701)",
+   "High Protein Porridge"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Teilentrahmte Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Schweizerkreuz auf der Packung, Marke Qualité Suisse)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20945/s/high-protein-porridge-5113701/category/62/",
+   "https://world.openfoodfacts.org/product/4335619255418",
+   "https://www.lidl.ch/c/de-CH/qualite-suisse/s10070483",
+   "https://www.ige.ch/fileadmin/user_upload/recht/national/d/swissness/Swissness_Die_wichtigsten_Neuerungen-Maerz_2026-de.pdf"
+  ],
+  "products": [
+   {
+    "name": "High Protein Porridge (Art. 5113701)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20945/s/high-protein-porridge-5113701/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Porridge",
+    "ean": "4335619255418",
+    "url": "https://world.openfoodfacts.org/product/4335619255418",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Milchherkunft aus dem Schweizerkreuz auf der Packung: für Milchprodukte verlangt es Schweizer Milch."
+ },
+ {
+  "store": "lidl",
+  "category": "yogurt_quark",
+  "brandLabel": "Yaos High Protein Joghurt",
+  "sorts": [
+   "joghurt-griechisch",
+   "protein-joghurt"
+  ],
+  "examples": [
+   "Yaos Joghurt High Protein (Art. 1801914)",
+   "Yaos High Protein Passion Fruit"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22319/s/yaos-joghurt-high-protein-1801914/category/62/",
+   "https://world.openfoodfacts.org/product/7613196018662"
+  ],
+  "products": [
+   {
+    "name": "Yaos Joghurt High Protein (Art. 1801914)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22319/s/yaos-joghurt-high-protein-1801914/category/62/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Yaos High Protein Passion Fruit",
+    "ean": "7613196018662",
+    "url": "https://world.openfoodfacts.org/product/7613196018662",
+    "seen": "Open Food Facts, Foto 2026-04",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft der Milch nicht angegeben."
+ },
+ {
+  "store": "lidl",
+  "category": "yogurt_quark",
+  "brandLabel": "Belbake High Protein Puddingpulver",
+  "sorts": [
+   "pudding",
+   "protein-dessert"
+  ],
+  "examples": [
+   "High Protein Pudding (Art. 183676)",
+   "High Protein Pudding Vanilla flavor"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Süssmolkenpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19047/s/high-protein-pudding-0183676/category/55/",
+   "https://world.openfoodfacts.org/product/4056489754558"
+  ],
+  "products": [
+   {
+    "name": "High Protein Pudding (Art. 183676)",
+    "ean": "",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19047/s/high-protein-pudding-0183676/category/55/",
+    "seen": "sortiment.lidl.ch 2026-12-17",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "High Protein Pudding Vanilla flavor",
+    "ean": "4056489754558",
+    "url": "https://world.openfoodfacts.org/product/4056489754558",
+    "seen": "Open Food Facts, Foto 2026-08",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Pulver zum Anrühren; Herkunft nicht angegeben."
+ },
+ {
+  "store": "denner",
+  "category": "milk_drinks",
+  "brandLabel": "Denner High Protein Milk",
+  "sorts": [
+   "protein-drink"
+  ],
+  "examples": [
+   "High protein Milk"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Hergestellt in der Schweiz aus Schweizer Milch»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/7610029196641"
+  ],
+  "products": [
+   {
+    "name": "High protein Milk",
+    "ean": "7610029196641",
+    "url": "https://world.openfoodfacts.org/product/7610029196641",
+    "seen": "Open Food Facts, Foto 2024-03",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung (Foto 2024): «Hergestellt in der Schweiz aus Schweizer Milch»."
+ },
+ {
+  "store": "denner",
+  "category": "protein",
+  "brandLabel": "Chiefs Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Chiefs Protein Softbar Peanut Caramel 55 g",
+   "Chiefs Protein Softbar Choco Caramel",
+   "Chiefs Proteinriegel Salty Caramel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchprotein, Vollmilchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.denner.ch/de/aktionen/chiefs-protein-softbar-peanut-caramel~p1102918",
+   "https://www.denner.ch/de/aktionen/chiefs-protein-softbar-choco-caramel~p1102919",
+   "https://www.denner.ch/de/aktionen/chiefs-proteinriegel-salty-caramel~p1034906",
+   "https://world.openfoodfacts.org/product/7640151715304"
+  ],
+  "products": [
+   {
+    "name": "Chiefs Protein Softbar Peanut Caramel 55 g",
+    "ean": "",
+    "url": "https://www.denner.ch/de/aktionen/chiefs-protein-softbar-peanut-caramel~p1102918",
+    "seen": "denner.ch Produktseite 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chiefs Protein Softbar Choco Caramel",
+    "ean": "",
+    "url": "https://www.denner.ch/de/aktionen/chiefs-protein-softbar-choco-caramel~p1102919",
+    "seen": "denner.ch Produktseite 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chiefs Proteinriegel Salty Caramel",
+    "ean": "",
+    "url": "https://www.denner.ch/de/aktionen/chiefs-proteinriegel-salty-caramel~p1034906",
+    "seen": "denner.ch Produktseite 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "PROTEIN SOFT BAR",
+    "ean": "7640151715304",
+    "url": "https://world.openfoodfacts.org/product/7640151715304",
+    "seen": "Open Food Facts, Foto 2026-07",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft nicht angegeben. Denner-Produktseiten nennen nur Name und Preis, keine Zutaten."
+ },
+ {
+  "store": "denner",
+  "category": "protein",
+  "brandLabel": "Barebells Protein Riegel",
+  "sorts": [
+   "protein-riegel",
+   "protein-snack"
+  ],
+  "examples": [
+   "Barebells Soft Proteinriegel Peanut Caramel",
+   "Barebells Proteinriegel Banana Dream",
+   "Barebells Proteinriegel Salty Peanut"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Kollagen-Hydrolysat",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.denner.ch/de/aktionen/barebells-soft-proteinriegel~p1104023",
+   "https://www.denner.ch/de/aktionen/barebells-proteinriegel~p1107742",
+   "https://www.denner.ch/de/aktionen/barebells-proteinriegel~p1104018",
+   "https://world.openfoodfacts.org/product/7340001800999"
+  ],
+  "products": [
+   {
+    "name": "Barebells Soft Proteinriegel Peanut Caramel",
+    "ean": "",
+    "url": "https://www.denner.ch/de/aktionen/barebells-soft-proteinriegel~p1104023",
+    "seen": "denner.ch Produktseite 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Barebells Proteinriegel Banana Dream",
+    "ean": "",
+    "url": "https://www.denner.ch/de/aktionen/barebells-proteinriegel~p1107742",
+    "seen": "denner.ch Produktseite 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Barebells Proteinriegel Salty Peanut",
+    "ean": "",
+    "url": "https://www.denner.ch/de/aktionen/barebells-proteinriegel~p1104018",
+    "seen": "denner.ch Produktseite 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Salty Peanut Protein Bar",
+    "ean": "7340001800999",
+    "url": "https://world.openfoodfacts.org/product/7340001800999",
+    "seen": "Open Food Facts, Foto 2025-10",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft nicht angegeben. Denner-Produktseiten nennen nur Name und Preis, keine Zutaten."
+ },
+ {
+  "store": "denner",
+  "category": "protein",
+  "brandLabel": "Max Balance Whey Proteinpulver",
+  "sorts": [
+   "protein-pulver",
+   "protein-drink"
+  ],
+  "examples": [
+   "Max Balance Whey Proteinpulver Schokolade 300 g",
+   "Max Balance Clear Whey Proteinpulver Eistee Pfirsich 300 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenprotein",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.denner.ch/de/aktionen/max-balance-whey-proteinpulver~p1127422",
+   "https://www.denner.ch/de/aktionen/max-balance-clear-whey-proteinpulver~p1124715"
+  ],
+  "products": [
+   {
+    "name": "Max Balance Whey Proteinpulver Schokolade 300 g",
+    "ean": "",
+    "url": "https://www.denner.ch/de/aktionen/max-balance-whey-proteinpulver~p1127422",
+    "seen": "denner.ch Produktseite 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Max Balance Clear Whey Proteinpulver Eistee Pfirsich 300 g",
+    "ean": "",
+    "url": "https://www.denner.ch/de/aktionen/max-balance-clear-whey-proteinpulver~p1124715",
+    "seen": "denner.ch Produktseite 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Herkunft nicht angegeben. Denner-Produktseiten nennen nur Name und Preis, keine Zutaten."
+ }
+]

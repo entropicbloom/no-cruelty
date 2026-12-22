@@ -1,0 +1,4365 @@
+[
+ {
+  "store": "aldi",
+  "category": "baby",
+  "brandLabel": "Aptamil Pronutra",
+  "sorts": [
+   "babymilch"
+  ],
+  "examples": [
+   "APTAMIL Pronutra"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch, Molke",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/aptamil-pronutra-000000000000588924",
+   "https://world.openfoodfacts.org/product/7611471005505"
+  ],
+  "products": [
+   {
+    "name": "APTAMIL Pronutra",
+    "url": "https://www.aldi-suisse.ch/de/produkt/aptamil-pronutra-000000000000588924",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Aptamil Pronutra): Milchbestandteile; Herkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Cookies mit Mars, Bounty oder M&M's",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Cookies, Mars",
+   "Cookies, Bounty",
+   "Cookies, M&M's Minis"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/no-brand-cookies-mars-000000000191879001",
+   "https://www.aldi-suisse.ch/de/produkt/no-brand-cookies-bounty-000000000191879002",
+   "https://www.aldi-suisse.ch/de/produkt/no-brand-cookies-m-m-s-minis-000000000191879005"
+  ],
+  "products": [
+   {
+    "name": "Cookies, Mars",
+    "url": "https://www.aldi-suisse.ch/de/produkt/no-brand-cookies-mars-000000000191879001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Cookies, Bounty",
+    "url": "https://www.aldi-suisse.ch/de/produkt/no-brand-cookies-bounty-000000000191879002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Cookies, M&M's Minis",
+    "url": "https://www.aldi-suisse.ch/de/produkt/no-brand-cookies-m-m-s-minis-000000000191879005",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Mars, Bounty und M&M's sind Milchschokolade-Marken. Zutatenliste nicht gelesen, Marke der Guetzli in der Liste nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Schwedische Gebäckspezialitäten Double Choc Hafertaler",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Schwedische Gebäckspezialitäten, Double Choc Hafertaler"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Volleipulver",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/no-brand-schwedische-gebaeckspezialitaeten-double-choc-hafertaler-000000000113337004",
+   "https://world.openfoodfacts.org/product/4099200053226"
+  ],
+  "products": [
+   {
+    "name": "Schwedische Gebäckspezialitäten, Double Choc Hafertaler",
+    "url": "https://www.aldi-suisse.ch/de/produkt/no-brand-schwedische-gebaeckspezialitaeten-double-choc-hafertaler-000000000113337004",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "4099200053226"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste auf Open Food Facts (Foto 2026-03): dunkle Schokolade, Margarine, Volleipulver; Milch nur als Spur. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Almondy Toblerone-Torte",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "ALMONDY Torte, glutenfrei, Toblerone"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade, Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eiweiss und Eigelb",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/almondy-torte-glutenfrei-toblerone-000000000100197004",
+   "https://world.openfoodfacts.org/product/7312930002201"
+  ],
+  "products": [
+   {
+    "name": "ALMONDY Torte, glutenfrei, Toblerone",
+    "url": "https://www.aldi-suisse.ch/de/produkt/almondy-torte-glutenfrei-toblerone-000000000100197004",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste auf Open Food Facts (Schokoladentorte Toblerone, 400 g, Foto 2025-08): Eiweiss, Eigelb, Milchschokolade, Rahm, Buttermilchpulver. Grösse bei Aldi nicht angegeben. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "BBQ Brioche-Burger-Brötchen",
+  "sorts": [
+   "brioche"
+  ],
+  "examples": [
+   "BBQ Brioche-Burger-Brötchen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter, Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier (Bodenhaltung)",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Bodenhaltung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/bbq-brioche-burger-broetchen-000000000000309002",
+   "https://world.openfoodfacts.org/product/4061462875960"
+  ],
+  "products": [
+   {
+    "name": "BBQ Brioche-Burger-Brötchen",
+    "url": "https://www.aldi-suisse.ch/de/produkt/bbq-brioche-burger-broetchen-000000000000309002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste auf Open Food Facts (Foto 2025-10): Butterfett, Vollmilchpulver, Eier aus Bodenhaltung. Land der Eier und der Milch nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "BIO Knusperscheiben mit Käse",
+  "sorts": [],
+  "examples": [
+   "BIO Knusperscheiben, Käse-Kürbiskerne",
+   "BIO Knusperscheiben, Tomate-Käse-Sesam"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse (Bio)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/bio-knusperscheiben-kaese-kuerbiskerne-000000000721691001",
+   "https://www.aldi-suisse.ch/de/produkt/bio-knusperscheiben-tomate-kaese-sesam-000000000721691004"
+  ],
+  "products": [
+   {
+    "name": "BIO Knusperscheiben, Käse-Kürbiskerne",
+    "url": "https://www.aldi-suisse.ch/de/produkt/bio-knusperscheiben-kaese-kuerbiskerne-000000000721691001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "BIO Knusperscheiben, Tomate-Käse-Sesam",
+    "url": "https://www.aldi-suisse.ch/de/produkt/bio-knusperscheiben-tomate-kaese-sesam-000000000721691004",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Käse, Produkt als «Bio» verkauft. Zutatenliste und Herstellland nicht gelesen, darum kein Bio-Standard für die Milch gesetzt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Cucina Ciambella Joghurt",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "CUCINA Ciambella, Joghurt"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Joghurt",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/cucina-ciambella-joghurt-000000000271052001"
+  ],
+  "products": [
+   {
+    "name": "CUCINA Ciambella, Joghurt",
+    "url": "https://www.aldi-suisse.ch/de/produkt/cucina-ciambella-joghurt-000000000271052001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Joghurt. Zutatenliste nicht gelesen (Eier wahrscheinlich, nicht belegt)."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Finest Bakery Croissant Milk Cream",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "FINEST BAKERY Croissant gefüllt, Milk Cream"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchcreme",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/finest-bakery-croissant-gefuellt-milk-cream-000000000663815001"
+  ],
+  "products": [
+   {
+    "name": "FINEST BAKERY Croissant gefüllt, Milk Cream",
+    "url": "https://www.aldi-suisse.ch/de/produkt/finest-bakery-croissant-gefuellt-milk-cream-000000000663815001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Milchcreme. Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Finest Bakery Frischeiwaffeln unbezuckert",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "FINEST BAKERY Frischeiwaffeln, unbezuckert"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Frischei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/finest-bakery-frischeiwaffeln-unbezuckert-000000000102750002"
+  ],
+  "products": [
+   {
+    "name": "FINEST BAKERY Frischeiwaffeln, unbezuckert",
+    "url": "https://www.aldi-suisse.ch/de/produkt/finest-bakery-frischeiwaffeln-unbezuckert-000000000102750002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Frischei. Zutatenliste dieser Sorte nicht gelesen (die gezuckerte Frischei-Waffel auf Open Food Facts enthält auch Magermilchpulver). Herkunft und Haltung nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Finest Bakery Soft Cake",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "FINEST BAKERY Soft Cake, Orange"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Ei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/finest-bakery-soft-cake-orange-000000000534325002",
+   "https://world.openfoodfacts.org/product/4061459541045"
+  ],
+  "products": [
+   {
+    "name": "FINEST BAKERY Soft Cake, Orange",
+    "url": "https://www.aldi-suisse.ch/de/produkt/finest-bakery-soft-cake-orange-000000000534325002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Zutatenliste der Sorte Orange auf Open Food Facts (Soft Cake Mini, 150 g, Foto 2023-09): Vollei, Zartbitterschokolade. Grösse bei Aldi nicht angegeben. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Finest Bakery Süsser Strudel mit Quark",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "FINEST BAKERY Süsser Strudel, Blaubeer-Quark-Topfen",
+   "FINEST BAKERY Süsser Strudel, Quark-Topfen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Quark",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/finest-bakery-suesser-strudel-blaubeer-quark-topfen-000000000557452003",
+   "https://www.aldi-suisse.ch/de/produkt/finest-bakery-suesser-strudel-quark-topfen-000000000557452004"
+  ],
+  "products": [
+   {
+    "name": "FINEST BAKERY Süsser Strudel, Blaubeer-Quark-Topfen",
+    "url": "https://www.aldi-suisse.ch/de/produkt/finest-bakery-suesser-strudel-blaubeer-quark-topfen-000000000557452003",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "FINEST BAKERY Süsser Strudel, Quark-Topfen",
+    "url": "https://www.aldi-suisse.ch/de/produkt/finest-bakery-suesser-strudel-quark-topfen-000000000557452004",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Quark. Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Good Choice Kräuter-Baguette",
+  "sorts": [],
+  "examples": [
+   "GOOD CHOICE Baguette, Kräuter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Kräuterbutter, Buttermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/good-choice-baguette-kraeuter-000000000111481001",
+   "https://world.openfoodfacts.org/product/4061459593594"
+  ],
+  "products": [
+   {
+    "name": "GOOD CHOICE Baguette, Kräuter",
+    "url": "https://www.aldi-suisse.ch/de/produkt/good-choice-baguette-kraeuter-000000000111481001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste auf Open Food Facts (Foto 2025-08): 15 % Butter, Buttermilchpulver. Herkunft der Milch nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Gourmet Finest Cuisine Mini Cream Puffs",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "GOURMET FINEST CUISINE Mini Cream Puffs"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-mini-cream-puffs-000000000639502001"
+  ],
+  "products": [
+   {
+    "name": "GOURMET FINEST CUISINE Mini Cream Puffs",
+    "url": "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-mini-cream-puffs-000000000639502001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Cream (Rahm). Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Kambly Mini Twist Salz-Butter",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "KAMBLY Mini Twist, Salz-Butter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter, Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/kambly-mini-twist-salz-butter-000000000661376001",
+   "https://world.openfoodfacts.org/product/7614800030032"
+  ],
+  "products": [
+   {
+    "name": "KAMBLY Mini Twist, Salz-Butter",
+    "url": "https://www.aldi-suisse.ch/de/produkt/kambly-mini-twist-salz-butter-000000000661376001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste auf Open Food Facts (Mini-Twist, Foto 2021): 28 % Butter, Magermilchpulver. Die Aldi-Liste zeigt das Zeichen «Swiss Made»: in der Schweiz hergestellt. Herkunft der Zutaten nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Kinder Crunchy Cookies",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "KINDER Kinder Crunchy Cookies"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/kinder-kinder-crunchy-cookies-000000000000757993"
+  ],
+  "products": [
+   {
+    "name": "KINDER Kinder Crunchy Cookies",
+    "url": "https://www.aldi-suisse.ch/de/produkt/kinder-kinder-crunchy-cookies-000000000000757993",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus der Marke: Kinder-Schokolade ist Milchschokolade. Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "La Conditoria Sedrun Bündner Nusstörtli",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "LA CONDITORIA SEDRUN Bündner-Nusstörtli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm, Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (laut Zutatenliste)"
+   },
+   {
+    "ingredient": "Eier (Freilandhaltung)",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Freilandhaltung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/la-conditoria-sedrun-buendner-nusstoertli-000000000000583421",
+   "https://world.openfoodfacts.org/product/7640165030028"
+  ],
+  "products": [
+   {
+    "name": "LA CONDITORIA SEDRUN Bündner-Nusstörtli",
+    "url": "https://www.aldi-suisse.ch/de/produkt/la-conditoria-sedrun-buendner-nusstoertli-000000000000583421",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste auf dem Packungsfoto bei Open Food Facts (La Conditoria Bündner Nusstörtli 75 g, Foto 2024-12): Rahm (Schweiz), Butter 9.5 % (Schweiz), Eier aus Freilandhaltung ohne Land. Grösse bei Aldi nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Lotus Lütticher Waffeln",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "LOTUS Lütticher Waffeln"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Ei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Bodenhaltung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/lotus-luetticher-waffeln-000000000000586746",
+   "https://world.openfoodfacts.org/product/5410126002003"
+  ],
+  "products": [
+   {
+    "name": "LOTUS Lütticher Waffeln",
+    "url": "https://www.aldi-suisse.ch/de/produkt/lotus-luetticher-waffeln-000000000000586746",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste auf Open Food Facts (Lotus Lütticher Waffeln, Foto 2025-01): Eier, keine Milch. Herkunft und Haltung nicht genannt. Packungsbild im Onlineshop: «mit Eiern aus Bodenhaltung»."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Meine Kuchenwelt Cupcakes Vanille mit Vollmilch-Glasur",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "MEINE KUCHENWELT Cupcakes, Vanille mit Vollmilch-Glasur"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilch-Glasur",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/meine-kuchenwelt-cupcakes-vanille-mit-vollmilch-glasur-000000000187289001"
+  ],
+  "products": [
+   {
+    "name": "MEINE KUCHENWELT Cupcakes, Vanille mit Vollmilch-Glasur",
+    "url": "https://www.aldi-suisse.ch/de/produkt/meine-kuchenwelt-cupcakes-vanille-mit-vollmilch-glasur-000000000187289001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Vollmilch-Glasur. Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Ovomaltine Crunchy-Biscuits",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "OVOMALTINE Ovomaltine Crunchy-Biscuits"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch (Magermilch, Milchzucker)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Volleipulver",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/ovomaltine-ovomaltine-crunchy-biscuits-000000000000287849",
+   "https://world.openfoodfacts.org/product/7612100908525"
+  ],
+  "products": [
+   {
+    "name": "OVOMALTINE Ovomaltine Crunchy-Biscuits",
+    "url": "https://www.aldi-suisse.ch/de/produkt/ovomaltine-ovomaltine-crunchy-biscuits-000000000000287849",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenliste auf Open Food Facts (Foto 2026-12): kondensierte Magermilch, Magermilchpulver, Volleipulver. Die Aldi-Liste zeigt das Zeichen «Swiss Made»: in der Schweiz hergestellt. Herkunft der Zutaten nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Panetteria Buttergipfel",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "PANETTERIA Buttergipfel",
+   "PANETTERIA Jumbo-Laugenbuttergipfel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/panetteria-buttergipfel-000000000000492109",
+   "https://www.aldi-suisse.ch/de/produkt/panetteria-jumbo-laugenbuttergipfel-000000000000288366"
+  ],
+  "products": [
+   {
+    "name": "PANETTERIA Buttergipfel",
+    "url": "https://www.aldi-suisse.ch/de/produkt/panetteria-buttergipfel-000000000000492109",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "PANETTERIA Jumbo-Laugenbuttergipfel",
+    "url": "https://www.aldi-suisse.ch/de/produkt/panetteria-jumbo-laugenbuttergipfel-000000000000288366",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Butter. Die Aldi-Liste zeigt das Zeichen «Swiss Made»: in der Schweiz hergestellt. Herkunft der Zutaten nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Panetteria Butterzopf",
+  "sorts": [
+   "zopf"
+  ],
+  "examples": [
+   "PANETTERIA Butterzopf"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/panetteria-butterzopf-000000000000288218"
+  ],
+  "products": [
+   {
+    "name": "PANETTERIA Butterzopf",
+    "url": "https://www.aldi-suisse.ch/de/produkt/panetteria-butterzopf-000000000000288218",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Butter. Die Aldi-Liste zeigt das Zeichen «Swiss Made»: in der Schweiz hergestellt. Herkunft der Zutaten nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Panetteria Butterweggli",
+  "sorts": [
+   "brioche"
+  ],
+  "examples": [
+   "PANETTERIA Butterweggli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/panetteria-butterweggli-000000000000288166"
+  ],
+  "products": [
+   {
+    "name": "PANETTERIA Butterweggli",
+    "url": "https://www.aldi-suisse.ch/de/produkt/panetteria-butterweggli-000000000000288166",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Butter. Die Aldi-Liste zeigt das Zeichen «Swiss Made»: in der Schweiz hergestellt. Herkunft der Zutaten nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Panetteria Butterbrezel",
+  "sorts": [],
+  "examples": [
+   "PANETTERIA Butterbrezel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/panetteria-butterbrezel-000000000000469172"
+  ],
+  "products": [
+   {
+    "name": "PANETTERIA Butterbrezel",
+    "url": "https://www.aldi-suisse.ch/de/produkt/panetteria-butterbrezel-000000000000469172",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Butter. Die Aldi-Liste zeigt das Zeichen «Swiss Made»: in der Schweiz hergestellt. Herkunft der Zutaten nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Panetteria Quarkini",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "PANETTERIA Quarkini"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Quark",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/panetteria-quarkini-000000000000188021"
+  ],
+  "products": [
+   {
+    "name": "PANETTERIA Quarkini",
+    "url": "https://www.aldi-suisse.ch/de/produkt/panetteria-quarkini-000000000000188021",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Quark. Zutatenliste nicht gelesen, Herstellland nicht belegt."
+ },
+ {
+  "store": "aldi",
+  "category": "bakery",
+  "brandLabel": "Almondy Torte Daim und Milka",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "ALMONDY Torte, glutenfrei, Daim",
+   "ALMONDY Torte, glutenfrei, Milka"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade (Daim, Milka)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/almondy-torte-glutenfrei-daim-000000000100197001",
+   "https://www.aldi-suisse.ch/de/produkt/almondy-torte-glutenfrei-milka-000000000100197002"
+  ],
+  "products": [
+   {
+    "name": "ALMONDY Torte, glutenfrei, Daim",
+    "url": "https://www.aldi-suisse.ch/de/produkt/almondy-torte-glutenfrei-daim-000000000100197001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "ALMONDY Torte, glutenfrei, Milka",
+    "url": "https://www.aldi-suisse.ch/de/produkt/almondy-torte-glutenfrei-milka-000000000100197002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Daim und Milka sind Milchschokolade-Marken. Zutatenliste nicht gelesen, Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "breaded",
+  "brandLabel": "Saveurs Suisses Cevapcici",
+  "sorts": [
+   "hackbaellchen"
+  ],
+  "examples": [
+   "Cevapcici"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch (Tierart nicht gelesen)",
+    "species": "other",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse-Garantie-Zeichen im Onlinesortiment)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-cevapcici-000000000000290141"
+  ],
+  "products": [
+   {
+    "name": "Cevapcici",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-cevapcici-000000000000290141",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Suisse-Garantie-Zeichen auf der Kachel im Onlinesortiment Aldi Suisse. Zutaten und Tierart nicht gelesen. Ein Packungsfoto von 2019 (Marke Country's Best, 4099200408767) zeigte Rind."
+ },
+ {
+  "store": "aldi",
+  "category": "breaded",
+  "brandLabel": "Saveurs Suisses Poulet-Cordon-Bleu",
+  "sorts": [
+   "cordon-bleu"
+  ],
+  "examples": [
+   "Poulet-Cordon-Bleu"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Pouletfleisch",
+    "species": "chicken",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse-Garantie-Zeichen im Onlinesortiment)"
+   },
+   {
+    "ingredient": "Käse (Milch)",
+    "species": "milk",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse-Garantie-Zeichen im Onlinesortiment)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-poulet-cordon-bleu-000000000000527094"
+  ],
+  "products": [
+   {
+    "name": "Poulet-Cordon-Bleu",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-poulet-cordon-bleu-000000000000527094",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Suisse-Garantie-Zeichen auf der Kachel im Onlinesortiment Aldi Suisse. Zutaten nicht gelesen; Füllung nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "charcuterie",
+  "brandLabel": "Saveurs Suisses Geflügel-Bratwürste und -Cipollata",
+  "sorts": [
+   "bratwurst",
+   "cipollata"
+  ],
+  "examples": [
+   "Geflügel-Bratwürste",
+   "Geflügel-Cipollata"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Geflügelfleisch",
+    "species": "other",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse-Garantie-Zeichen im Onlinesortiment)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-gefluegel-bratwuerste-000000000000289695",
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-gefluegel-cipollata-000000000000735820"
+  ],
+  "products": [
+   {
+    "name": "Geflügel-Bratwürste",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-gefluegel-bratwuerste-000000000000289695",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Geflügel-Cipollata",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-gefluegel-cipollata-000000000000735820",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Suisse-Garantie-Zeichen auf der Kachel im Onlinesortiment Aldi Suisse. Zutaten nicht gelesen; Geflügelart (Poulet, Truthahn) nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "charcuterie",
+  "brandLabel": "Saveurs Suisses Geflügelfleischkäse",
+  "sorts": [
+   "fleischkaese"
+  ],
+  "examples": [
+   "Geflügelfleischkäse zum Backen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Geflügelfleisch",
+    "species": "other",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse-Garantie-Zeichen im Onlinesortiment)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-gefluegelfleischkaese-zum-backen-000000000000778315"
+  ],
+  "products": [
+   {
+    "name": "Geflügelfleischkäse zum Backen",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-gefluegelfleischkaese-zum-backen-000000000000778315",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Suisse-Garantie-Zeichen auf der Kachel im Onlinesortiment Aldi Suisse. Zutaten nicht gelesen; Geflügelart (Poulet, Truthahn) nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Aldi Schweizer Hartkäse",
+  "sorts": [
+   "halbhartkaese"
+  ],
+  "examples": [
+   "Schweizer Hartkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Name «Schweizer Hartkäse»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/no-brand-schweizer-hartkaese-000000000000287915"
+  ],
+  "products": [
+   {
+    "name": "Schweizer Hartkäse",
+    "url": "https://www.aldi-suisse.ch/de/produkt/no-brand-schweizer-hartkaese-000000000000287915",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Herkunft Schweiz laut Produktname «Schweizer Hartkäse»."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Leerdammer Käsescheiben",
+  "sorts": [
+   "halbhartkaese"
+  ],
+  "examples": [
+   "Käsescheiben"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/leerdammer-kaesescheiben-000000000000288576"
+  ],
+  "products": [
+   {
+    "name": "Käsescheiben",
+    "url": "https://www.aldi-suisse.ch/de/produkt/leerdammer-kaesescheiben-000000000000288576",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft. Herstellland und Herkunft der Milch nicht belegt."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Saveurs Suisses Sbrinz",
+  "sorts": [
+   "sbrinz",
+   "reibkaese"
+  ],
+  "examples": [
+   "Sbrinz",
+   "Sbrinz, gerieben",
+   "Sbrinz"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Sbrinz AOP, Schweizer Milch nach Pflichtenheft)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-sbrinz-000000000000289564",
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-sbrinz-gerieben-000000000000519613",
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-sbrinz-000000000710869002"
+  ],
+  "products": [
+   {
+    "name": "Sbrinz",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-sbrinz-000000000000289564",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Sbrinz, gerieben",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-sbrinz-gerieben-000000000000519613",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Sbrinz",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-sbrinz-000000000710869002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft. Sbrinz ist eine geschützte Ursprungsbezeichnung (AOP), Milch aus der Schweiz."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Saveurs Suisses Tête de Moine",
+  "sorts": [
+   "tete-de-moine"
+  ],
+  "examples": [
+   "Tête Moine"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Tête de Moine AOP)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-tete-moine-000000000710869001"
+  ],
+  "products": [
+   {
+    "name": "Tête Moine",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-tete-moine-000000000710869001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft. Tête de Moine ist eine AOP, Milch aus der Schweiz."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Saveurs Suisses Schmelzkäsescheiben AOP",
+  "sorts": [
+   "schmelzkaese"
+  ],
+  "examples": [
+   "Schmelzkäsescheiben, Le Gruyère AOP",
+   "Schmelzkäsescheiben, Emmentaler AOP"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (hergestellt mit Le Gruyère AOP bzw. Emmentaler AOP)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-schmelzkaesescheiben-le-gruyere-aop-000000000289971001",
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-schmelzkaesescheiben-emmentaler-aop-000000000289971003"
+  ],
+  "products": [
+   {
+    "name": "Schmelzkäsescheiben, Le Gruyère AOP",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-schmelzkaesescheiben-le-gruyere-aop-000000000289971001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Schmelzkäsescheiben, Emmentaler AOP",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-schmelzkaesescheiben-emmentaler-aop-000000000289971003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft. Schweizer Herkunft nur für den namengebenden AOP-Käse belegt (Name); übrige Milchzutaten nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Saveurs Suisses Walliser Frischfondue",
+  "sorts": [
+   "fondue"
+  ],
+  "examples": [
+   "Walliser Frischfondue"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse (Milch)",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Packung: «aus Walliser Bergmilch»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-walliser-frischfondue-000000000000294273"
+  ],
+  "products": [
+   {
+    "name": "Walliser Frischfondue",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-walliser-frischfondue-000000000000294273",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft. «Walliser» im Namen belegt die Herkunft der Milch nicht. Packungsbild im Onlineshop: «Fertigkäsemischung aus Walliser Bergmilch», «Aus dem Wallis», Saveurs Suisses."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Saveurs Suisses Raclettescheiben aromatisiert",
+  "sorts": [
+   "raclette"
+  ],
+  "examples": [
+   "Raclettescheiben, aromatisiert, Pfeffer",
+   "Raclettescheiben, aromatisiert, Paprika",
+   "Raclettescheiben, aromatisiert, Knoblauch"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse-Garantie-Zeichen im Onlinesortiment)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-raclettescheiben-aromatisiert-pfeffer-000000000746037001",
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-raclettescheiben-aromatisiert-paprika-000000000746037002",
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-raclettescheiben-aromatisiert-knoblauch-000000000746037003"
+  ],
+  "products": [
+   {
+    "name": "Raclettescheiben, aromatisiert, Pfeffer",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-raclettescheiben-aromatisiert-pfeffer-000000000746037001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Raclettescheiben, aromatisiert, Paprika",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-raclettescheiben-aromatisiert-paprika-000000000746037002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Raclettescheiben, aromatisiert, Knoblauch",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-raclettescheiben-aromatisiert-knoblauch-000000000746037003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Suisse-Garantie-Zeichen auf der Produktkachel im Onlinesortiment Aldi Suisse (Pfeffer, Paprika, Knoblauch)."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Milsani Raclette Viertellaib",
+  "sorts": [
+   "raclette"
+  ],
+  "examples": [
+   "Raclette viertel Laib"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "swissmilk green",
+    "origin": "Schweiz (swissmilk green und Suisse Garantie auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/milsani-raclette-viertel-laib-000000000000744467"
+  ],
+  "products": [
+   {
+    "name": "Raclette viertel Laib",
+    "url": "https://www.aldi-suisse.ch/de/produkt/milsani-raclette-viertel-laib-000000000000744467",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; kein Herkunftsnachweis gefunden. Packungsbild im Onlineshop: swissmilk green, Suisse Garantie, Schweizerkreuz."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Gourmet Finest Cuisine Gmundner Berg Premium",
+  "sorts": [
+   "bergkaese",
+   "halbhartkaese"
+  ],
+  "examples": [
+   "AWARD WINNING CHEESE, Gmundner Berg P"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "EU ohne Label",
+    "origin": "Österreich (Packung: «aus österreichischer Milch»)"
+   }
+  ],
+  "producedIn": "Österreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-award-winning-cheese-gmundner-berg-p-000000000754481001",
+   "https://world.openfoodfacts.org/product/2310794003049"
+  ],
+  "products": [
+   {
+    "name": "AWARD WINNING CHEESE, Gmundner Berg P",
+    "url": "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-award-winning-cheese-gmundner-berg-p-000000000754481001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsfoto (Open Food Facts, frühere Marke Milfina): «aus österreichischer Milch»."
+ },
+ {
+  "store": "aldi",
+  "category": "cheese",
+  "brandLabel": "Gourmet Finest Cuisine Erzherzog Johann",
+  "sorts": [
+   "halbhartkaese"
+  ],
+  "examples": [
+   "AWARD WINNING CHEESE, Erzherzog Johan"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Österreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-award-winning-cheese-erzherzog-johan-000000000754481002",
+   "https://world.openfoodfacts.org/product/2804466003128",
+   "https://lko.at/ama-käsekaiser-2025-die-besten-käse-des-landes-wurden-ausgezeichnet+2400+4113407"
+  ],
+  "products": [
+   {
+    "name": "AWARD WINNING CHEESE, Erzherzog Johan",
+    "url": "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-award-winning-cheese-erzherzog-johan-000000000754481002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Erzherzog Johann ist ein Käse der Obersteirischen Molkerei in Knittelfeld, Österreich (AMA-Käsekaiser 2025, lko.at); Herkunft der Milch nicht genannt. Älteres Packungsfoto (Milfina) ohne Herkunftsangabe."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Back Family Backschokolade (Vollmilch und weiss)",
+  "sorts": [
+   "milchschokolade",
+   "weisse-schokolade"
+  ],
+  "examples": [
+   "BACK FAMILY Raspelschokolade, Vollmilch",
+   "BACK FAMILY Schokotröpfchen, Vollmilch",
+   "BACK FAMILY Kuvertüre, Weisse Schokolade"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/back-family-raspelschokolade-vollmilch-000000000187133002",
+   "https://www.aldi-suisse.ch/de/produkt/back-family-schokotroepfchen-vollmilch-000000000683235002",
+   "https://www.aldi-suisse.ch/de/produkt/back-family-kuvertuere-weisse-schokolade-000000000435156001",
+   "https://www.aldi-suisse.ch/de/produkt/back-family-kuvertuere-vollmilch-000000000435156002"
+  ],
+  "products": [
+   {
+    "name": "BACK FAMILY Raspelschokolade, Vollmilch",
+    "url": "https://www.aldi-suisse.ch/de/produkt/back-family-raspelschokolade-vollmilch-000000000187133002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "BACK FAMILY Schokotröpfchen, Vollmilch",
+    "url": "https://www.aldi-suisse.ch/de/produkt/back-family-schokotroepfchen-vollmilch-000000000683235002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "BACK FAMILY Kuvertüre, Weisse Schokolade",
+    "url": "https://www.aldi-suisse.ch/de/produkt/back-family-kuvertuere-weisse-schokolade-000000000435156001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "BACK FAMILY Kuvertüre, Vollmilch",
+    "url": "https://www.aldi-suisse.ch/de/produkt/back-family-kuvertuere-vollmilch-000000000435156002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Vollmilch- und weisse Schokolade. Zutatenliste der heutigen Packungen nicht gelesen, Herkunft der Milch nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Choceur Grosstafeln",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "CHOCEUR Grosstafeln, Cookie & Cream",
+   "CHOCEUR Grosstafeln, Crispy Joghurt"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/choceur-grosstafeln-cookie-cream-000000000169570002",
+   "https://www.aldi-suisse.ch/de/produkt/choceur-grosstafeln-crispy-joghurt-000000000169570003",
+   "https://world.openfoodfacts.org/product/4061462759741"
+  ],
+  "products": [
+   {
+    "name": "CHOCEUR Grosstafeln, Cookie & Cream",
+    "url": "https://www.aldi-suisse.ch/de/produkt/choceur-grosstafeln-cookie-cream-000000000169570002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "CHOCEUR Grosstafeln, Crispy Joghurt",
+    "url": "https://www.aldi-suisse.ch/de/produkt/choceur-grosstafeln-crispy-joghurt-000000000169570003",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Cookie & Cream laut Open Food Facts (Choceur Cookies & Cream 185 g: Milchschokolade, Rahmpulver), Crispy Joghurt aus dem Namen. Herkunft der Milch nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Choceur Jumbo-Riegel",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "CHOCEUR Jumbo-Riegel, Kokos",
+   "CHOCEUR Jumbo-Riegel, Haselnuss",
+   "CHOCEUR Jumbo-Riegel, Nuss-Nugat"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/choceur-jumbo-riegel-kokos-000000000155841001",
+   "https://www.aldi-suisse.ch/de/produkt/choceur-jumbo-riegel-haselnuss-000000000155841002",
+   "https://www.aldi-suisse.ch/de/produkt/choceur-jumbo-riegel-nuss-nugat-000000000155841003",
+   "https://world.openfoodfacts.org/product/4099200110578"
+  ],
+  "products": [
+   {
+    "name": "CHOCEUR Jumbo-Riegel, Kokos",
+    "url": "https://www.aldi-suisse.ch/de/produkt/choceur-jumbo-riegel-kokos-000000000155841001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "CHOCEUR Jumbo-Riegel, Haselnuss",
+    "url": "https://www.aldi-suisse.ch/de/produkt/choceur-jumbo-riegel-haselnuss-000000000155841002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "CHOCEUR Jumbo-Riegel, Nuss-Nugat",
+    "url": "https://www.aldi-suisse.ch/de/produkt/choceur-jumbo-riegel-nuss-nugat-000000000155841003",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenlisten von Choceur Milk Jumbo auf Open Food Facts (2024/2025): Milchschokolade, Buttermilchpulver. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Choceur Choco-Changer Weisse Schoko-Pistazie",
+  "sorts": [
+   "weisse-schokolade"
+  ],
+  "examples": [
+   "CHOCEUR Choco-Changer, Weisse Schoko-Pistazie"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "weisse Schokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/choceur-choco-changer-weisse-schoko-pistazie-000000000198407004"
+  ],
+  "products": [
+   {
+    "name": "CHOCEUR Choco-Changer, Weisse Schoko-Pistazie",
+    "url": "https://www.aldi-suisse.ch/de/produkt/choceur-choco-changer-weisse-schoko-pistazie-000000000198407004",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: weisse Schokolade enthält Milch. Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Daim Minis",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "DAIM Minis"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade, Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/daim-minis-000000000000613578",
+   "https://world.openfoodfacts.org/product/7622210678058"
+  ],
+  "products": [
+   {
+    "name": "DAIM Minis",
+    "url": "https://www.aldi-suisse.ch/de/produkt/daim-minis-000000000000613578",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenlisten von Daim auf Open Food Facts: Magermilchpulver, Butterfett. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Ferrero Pralinen (Collection, Pyramide)",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "FERRERO Collection",
+   "FERRERO Ferrero Collection",
+   "FERRERO Pyramide"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade, Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/ferrero-collection-000000000000269113",
+   "https://www.aldi-suisse.ch/de/produkt/ferrero-ferrero-collection-000000000000153002",
+   "https://www.aldi-suisse.ch/de/produkt/ferrero-pyramide-000000000000775108",
+   "https://world.openfoodfacts.org/product/8000500247143"
+  ],
+  "products": [
+   {
+    "name": "FERRERO Collection",
+    "url": "https://www.aldi-suisse.ch/de/produkt/ferrero-collection-000000000000269113",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "FERRERO Ferrero Collection",
+    "url": "https://www.aldi-suisse.ch/de/produkt/ferrero-ferrero-collection-000000000000153002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "FERRERO Pyramide",
+    "url": "https://www.aldi-suisse.ch/de/produkt/ferrero-pyramide-000000000000775108",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste der Ferrero Collection auf Open Food Facts (Foto 2025-04): Magermilchpulver, Butterfett. Pyramide nicht gelesen. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Nutella",
+  "sorts": [
+   "nussaufstrich"
+  ],
+  "examples": [
+   "FERRERO Nutella"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/ferrero-nutella-000000000000155064",
+   "https://world.openfoodfacts.org/product/80135463"
+  ],
+  "products": [
+   {
+    "name": "FERRERO Nutella",
+    "url": "https://www.aldi-suisse.ch/de/produkt/ferrero-nutella-000000000000155064",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenliste auf Open Food Facts (2025/2026): Magermilchpulver 8.7 %. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Nutoka Haselnuss Nugat Crème",
+  "sorts": [
+   "nussaufstrich"
+  ],
+  "examples": [
+   "NUTOKA Haselnuss Nugat Crème"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/nutoka-haselnuss-nugat-creme-000000000000650130",
+   "https://world.openfoodfacts.org/product/4061459424768"
+  ],
+  "products": [
+   {
+    "name": "NUTOKA Haselnuss Nugat Crème",
+    "url": "https://www.aldi-suisse.ch/de/produkt/nutoka-haselnuss-nugat-creme-000000000000650130",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste auf Open Food Facts (Foto 2021): Magermilchpulver. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Kinder Überraschung",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "KINDER Kinder Überraschungs-Eier"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchpulver, Butterfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/kinder-kinder-ueberraschungs-eier-000000000000152886",
+   "https://world.openfoodfacts.org/product/8000500035184"
+  ],
+  "products": [
+   {
+    "name": "KINDER Kinder Überraschungs-Eier",
+    "url": "https://www.aldi-suisse.ch/de/produkt/kinder-kinder-ueberraschungs-eier-000000000000152886",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste auf Open Food Facts (2026): Vollmilchpulver, Magermilchpulver, Butterfett. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Kägi Fret",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "KÄGI Kägi Fret, Classic",
+   "KÄGI Kägi Fret, Hazelnut",
+   "KÄGI Fret mini, Classic"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilchpulver, Butterfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eigelbpulver",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/kaegi-kaegi-fret-classic-000000000288771001",
+   "https://www.aldi-suisse.ch/de/produkt/kaegi-kaegi-fret-hazelnut-000000000288771002",
+   "https://www.aldi-suisse.ch/de/produkt/kaegi-fret-mini-classic-000000000597823001",
+   "https://www.aldi-suisse.ch/de/produkt/kaegi-fret-mini-dark-000000000597823002",
+   "https://world.openfoodfacts.org/product/7610046115014",
+   "https://world.openfoodfacts.org/product/7610046115304"
+  ],
+  "products": [
+   {
+    "name": "KÄGI Kägi Fret, Classic",
+    "url": "https://www.aldi-suisse.ch/de/produkt/kaegi-kaegi-fret-classic-000000000288771001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "KÄGI Kägi Fret, Hazelnut",
+    "url": "https://www.aldi-suisse.ch/de/produkt/kaegi-kaegi-fret-hazelnut-000000000288771002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "KÄGI Fret mini, Classic",
+    "url": "https://www.aldi-suisse.ch/de/produkt/kaegi-fret-mini-classic-000000000597823001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "KÄGI Fret mini, Dark",
+    "url": "https://www.aldi-suisse.ch/de/produkt/kaegi-fret-mini-dark-000000000597823002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutatenlisten von Kägi fret Classic und Dark auf Open Food Facts: Vollmilchpulver, Butterfett, Eigelbpulver (auch in Dark). Hazelnut nicht gelesen. Die Aldi-Liste zeigt das Zeichen «Swiss Made»: in der Schweiz hergestellt. Herkunft der Zutaten nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Maltesers",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "MALTESERS Maxi-Pack"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchpulver, Milchfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/maltesers-maxi-pack-000000000000778579",
+   "https://world.openfoodfacts.org/product/5000159361323"
+  ],
+  "products": [
+   {
+    "name": "MALTESERS Maxi-Pack",
+    "url": "https://www.aldi-suisse.ch/de/produkt/maltesers-maxi-pack-000000000000778579",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste auf Open Food Facts (Maltesers maxi pack): Magermilchpulver, Butterfett. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Moser Roth Helle Schokolade",
+  "sorts": [
+   "weisse-schokolade",
+   "milchschokolade"
+  ],
+  "examples": [
+   "MOSER ROTH Helle Schokolade, Bourbon-Vanille",
+   "MOSER ROTH Helle Schokolade, Caramel-Meersalz"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilchpulver, Butterfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/moser-roth-helle-schokolade-bourbon-vanille-000000000304077001",
+   "https://www.aldi-suisse.ch/de/produkt/moser-roth-helle-schokolade-caramel-meersalz-000000000304077005",
+   "https://world.openfoodfacts.org/product/4099200063591",
+   "https://world.openfoodfacts.org/product/4099200063584"
+  ],
+  "products": [
+   {
+    "name": "MOSER ROTH Helle Schokolade, Bourbon-Vanille",
+    "url": "https://www.aldi-suisse.ch/de/produkt/moser-roth-helle-schokolade-bourbon-vanille-000000000304077001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "MOSER ROTH Helle Schokolade, Caramel-Meersalz",
+    "url": "https://www.aldi-suisse.ch/de/produkt/moser-roth-helle-schokolade-caramel-meersalz-000000000304077005",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenlisten auf Open Food Facts: Vaniglia Bourbon (weiss, Foto 2025-01) und Karamell (Milchschokolade, Foto 2025-04) mit Vollmilchpulver und Butterfett. Herkunft der Milch nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Ovomaltine Schokoladentafeln",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "OVOMALTINE Schokoladentafeln"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch, Vollmilchpulver, Butterfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/ovomaltine-schokoladentafeln-000000000000287867",
+   "https://world.openfoodfacts.org/product/7612100908341",
+   "https://world.openfoodfacts.org/product/7612100908303"
+  ],
+  "products": [
+   {
+    "name": "OVOMALTINE Schokoladentafeln",
+    "url": "https://www.aldi-suisse.ch/de/produkt/ovomaltine-schokoladentafeln-000000000000287867",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenlisten auf Open Food Facts (Milchschokolade und dunkle Schokolade) mit kondensierter Magermilch und weiteren Milchbestandteilen. Die Aldi-Liste zeigt das Zeichen «Swiss Made»: in der Schweiz hergestellt. Herkunft der Zutaten nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Storck Knoppers NussRiegel",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "STORCK Knoppers NussRiegel Big Pack"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Voll- und Magermilchpulver, Butterfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/storck-knoppers-nussriegel-big-pack-000000000000609588",
+   "https://world.openfoodfacts.org/product/4014400920444"
+  ],
+  "products": [
+   {
+    "name": "STORCK Knoppers NussRiegel Big Pack",
+    "url": "https://www.aldi-suisse.ch/de/produkt/storck-knoppers-nussriegel-big-pack-000000000000609588",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste auf Open Food Facts (Foto 2019): Vollmilchpulver, Magermilchpulver, Butterreinfett. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "chocolate",
+  "brandLabel": "Storck Merci",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "STORCK Merci Grosse Vielfalt",
+   "STORCK Merci Mix Sortiment, Helle Vielfalt",
+   "STORCK Merci Mix Sortiment, Grosse Vielfalt"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchpulver, Rahm, Butterfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/storck-merci-grosse-vielfalt-000000000000170629",
+   "https://www.aldi-suisse.ch/de/produkt/storck-merci-mix-sortiment-helle-vielfalt-000000000157888001",
+   "https://www.aldi-suisse.ch/de/produkt/storck-merci-mix-sortiment-grosse-vielfalt-000000000157888002",
+   "https://www.aldi-suisse.ch/de/produkt/storck-merci-mix-sortiment-mandel-knusper-vielfalt-000000000157888003",
+   "https://www.aldi-suisse.ch/de/produkt/storck-merci-mix-sortiment-mousse-vielfalt-000000000157888004",
+   "https://world.openfoodfacts.org/product/4014400921243"
+  ],
+  "products": [
+   {
+    "name": "STORCK Merci Grosse Vielfalt",
+    "url": "https://www.aldi-suisse.ch/de/produkt/storck-merci-grosse-vielfalt-000000000000170629",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "STORCK Merci Mix Sortiment, Helle Vielfalt",
+    "url": "https://www.aldi-suisse.ch/de/produkt/storck-merci-mix-sortiment-helle-vielfalt-000000000157888001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "STORCK Merci Mix Sortiment, Grosse Vielfalt",
+    "url": "https://www.aldi-suisse.ch/de/produkt/storck-merci-mix-sortiment-grosse-vielfalt-000000000157888002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "STORCK Merci Mix Sortiment, Mandel-Knusper Vielfalt",
+    "url": "https://www.aldi-suisse.ch/de/produkt/storck-merci-mix-sortiment-mandel-knusper-vielfalt-000000000157888003",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "STORCK Merci Mix Sortiment, Mousse Vielfalt",
+    "url": "https://www.aldi-suisse.ch/de/produkt/storck-merci-mix-sortiment-mousse-vielfalt-000000000157888004",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenlisten von Merci auf Open Food Facts: Vollmilchpulver, Rahmpulver, Butterfett. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "cream_butter",
+  "brandLabel": "Züger Rapsölbutter",
+  "sorts": [
+   "butter"
+  ],
+  "examples": [
+   "ZÜGER FRISCHKÄSE Rapsölbutter , Original",
+   "ZÜGER FRISCHKÄSE Rapsölbutter , Gesalzen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Schweizerkreuz, «SwissFamily Milk»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/zueger-frischkaese-rapsoelbutter-original-000000000629964001",
+   "https://www.aldi-suisse.ch/de/produkt/zueger-frischkaese-rapsoelbutter-gesalzen-000000000629964002",
+   "https://world.openfoodfacts.org/product/7640166791232"
+  ],
+  "products": [
+   {
+    "name": "ZÜGER FRISCHKÄSE Rapsölbutter , Original",
+    "url": "https://www.aldi-suisse.ch/de/produkt/zueger-frischkaese-rapsoelbutter-original-000000000629964001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "ZÜGER FRISCHKÄSE Rapsölbutter , Gesalzen",
+    "url": "https://www.aldi-suisse.ch/de/produkt/zueger-frischkaese-rapsoelbutter-gesalzen-000000000629964002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Butter mit Rapsöl. Züger Frischkäse stellt in Oberbüren (SG) her; Herkunft der Butter nicht belegt. Packungsbild im Onlineshop: Schweizerkreuz-Band, Zeichen «SwissFamily Milk»."
+ },
+ {
+  "store": "aldi",
+  "category": "egg_products",
+  "brandLabel": "Cucina Eier Tagliatelle",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "CUCINA Eier Tagliatelle"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Bodenhaltung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/cucina-eier-tagliatelle-000000000000180302"
+  ],
+  "products": [
+   {
+    "name": "CUCINA Eier Tagliatelle",
+    "url": "https://www.aldi-suisse.ch/de/produkt/cucina-eier-tagliatelle-000000000000180302",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Haltung und Herkunft der Eier unbekannt. Packungsbild im Onlineshop: «mit Eiern aus Bodenhaltung»."
+ },
+ {
+  "store": "aldi",
+  "category": "egg_products",
+  "brandLabel": "Le Gusto Frischei-Nudeln",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "LE GUSTO Frischei-Nudeln, Maccronelli",
+   "LE GUSTO Frischei-Nudeln, Zöpfli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Frischei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/le-gusto-frischei-nudeln-maccronelli-000000000636199001",
+   "https://www.aldi-suisse.ch/de/produkt/le-gusto-frischei-nudeln-zoepfli-000000000636199002"
+  ],
+  "products": [
+   {
+    "name": "LE GUSTO Frischei-Nudeln, Maccronelli",
+    "url": "https://www.aldi-suisse.ch/de/produkt/le-gusto-frischei-nudeln-maccronelli-000000000636199001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "LE GUSTO Frischei-Nudeln, Zöpfli",
+    "url": "https://www.aldi-suisse.ch/de/produkt/le-gusto-frischei-nudeln-zoepfli-000000000636199002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Haltung und Herkunft der Eier unbekannt."
+ },
+ {
+  "store": "aldi",
+  "category": "egg_products",
+  "brandLabel": "Le Gusto Schwäbische Spätzli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "LE GUSTO Schwäbische Spätzli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/le-gusto-schwaebische-spaetzli-000000000000481635"
+  ],
+  "products": [
+   {
+    "name": "LE GUSTO Schwäbische Spätzli",
+    "url": "https://www.aldi-suisse.ch/de/produkt/le-gusto-schwaebische-spaetzli-000000000000481635",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Haltung und Herkunft der Eier unbekannt."
+ },
+ {
+  "store": "aldi",
+  "category": "egg_products",
+  "brandLabel": "AMI Spätzli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "AMI Teigwaren, Spätzli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/ami-teigwaren-spaetzli-000000000288191002"
+  ],
+  "products": [
+   {
+    "name": "AMI Teigwaren, Spätzli",
+    "url": "https://www.aldi-suisse.ch/de/produkt/ami-teigwaren-spaetzli-000000000288191002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "«Swiss Made» auf der Kachel im Onlinesortiment; Herkunft der Eier nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "fish_seafood",
+  "brandLabel": "Gourmet Finest Cuisine Norwegische Lachsfiletseite",
+  "sorts": [
+   "lachs"
+  ],
+  "examples": [
+   "Norwegische Lachsfiletseite"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "GLOBALG.A.P.",
+    "origin": "Norwegen (Produktname)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-norwegische-lachsfiletseite-000000000000484618",
+   "https://world.openfoodfacts.org/product/4061459526547"
+  ],
+  "products": [
+   {
+    "name": "Norwegische Lachsfiletseite",
+    "url": "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-norwegische-lachsfiletseite-000000000000484618",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Herkunft Norwegen laut Name, Zucht oder Wildfang und Zertifikat nicht gelesen. Packungsbild im Onlineshop: GGN-Zeichen (GLOBALG.A.P.).",
+  "fishKind": "farmed"
+ },
+ {
+  "store": "aldi",
+  "category": "fish_seafood",
+  "brandLabel": "Gourmet Finest Cuisine Lachsseite mariniert (tiefgekühlt)",
+  "sorts": [
+   "lachs"
+  ],
+  "examples": [
+   "Lachsseite, Bourbon-Whiskey",
+   "Lachsseite, Zitrone-Dill"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "GLOBALG.A.P.",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-lachsseite-bourbon-whiskey-000000000444521001",
+   "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-lachsseite-zitrone-dill-000000000444521002"
+  ],
+  "products": [
+   {
+    "name": "Lachsseite, Bourbon-Whiskey",
+    "url": "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-lachsseite-bourbon-whiskey-000000000444521001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Lachsseite, Zitrone-Dill",
+    "url": "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-lachsseite-zitrone-dill-000000000444521002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Herkunft, Zucht oder Wildfang und Zertifikat nicht gelesen. Packungsbild im Onlineshop: GGN-Zeichen (GLOBALG.A.P.).",
+  "fishKind": "farmed"
+ },
+ {
+  "store": "aldi",
+  "category": "fish_seafood",
+  "brandLabel": "Golden Seafood Kabeljaufilets",
+  "sorts": [
+   "kabeljau"
+  ],
+  "examples": [
+   "Kabeljaufilets"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Kabeljau",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/golden-seafood-kabeljaufilets-000000000000689996"
+  ],
+  "products": [
+   {
+    "name": "Kabeljaufilets",
+    "url": "https://www.aldi-suisse.ch/de/produkt/golden-seafood-kabeljaufilets-000000000000689996",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Fanggebiet und Zertifikat nicht gelesen. Packungsbild im Onlineshop: MSC-Siegel.",
+  "fishKind": "wild"
+ },
+ {
+  "store": "aldi",
+  "category": "fish_seafood",
+  "brandLabel": "Cucina Nobile Antipasti di Mare",
+  "sorts": [
+   "muscheln"
+  ],
+  "examples": [
+   "Antipasti di Mare, Meeresfrüchtesalat",
+   "Antipasti di Mare, Meeresfrüchte nach venezianischer Art",
+   "Antipasti di Mare, Tintenfisch-Tentakel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Meeresfrüchte, Tintenfisch",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/cucina-nobile-antipasti-di-mare-meeresfruechtesalat-000000000656820001",
+   "https://www.aldi-suisse.ch/de/produkt/cucina-nobile-antipasti-di-mare-meeresfruechte-nach-venezianischer-art-000000000656820002",
+   "https://www.aldi-suisse.ch/de/produkt/cucina-nobile-antipasti-di-mare-tintenfisch-tentakel-000000000656820003"
+  ],
+  "products": [
+   {
+    "name": "Antipasti di Mare, Meeresfrüchtesalat",
+    "url": "https://www.aldi-suisse.ch/de/produkt/cucina-nobile-antipasti-di-mare-meeresfruechtesalat-000000000656820001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Antipasti di Mare, Meeresfrüchte nach venezianischer Art",
+    "url": "https://www.aldi-suisse.ch/de/produkt/cucina-nobile-antipasti-di-mare-meeresfruechte-nach-venezianischer-art-000000000656820002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Antipasti di Mare, Tintenfisch-Tentakel",
+    "url": "https://www.aldi-suisse.ch/de/produkt/cucina-nobile-antipasti-di-mare-tintenfisch-tentakel-000000000656820003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Arten, Herkunft und Fangart nicht gelesen.",
+  "fishKind": "unbekannt"
+ },
+ {
+  "store": "aldi",
+  "category": "fish_seafood",
+  "brandLabel": "BBQ Grill- und Ofenlachs",
+  "sorts": [
+   "lachs"
+  ],
+  "examples": [
+   "Grill-/Ofenlachs, Pfeffer",
+   "Grill-/Ofenlachs, Honig-Balsamico"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lachs",
+    "species": "fish",
+    "standard": "GLOBALG.A.P.",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/bbq-grill-ofenlachs-pfeffer-000000000729478001",
+   "https://www.aldi-suisse.ch/de/produkt/bbq-grill-ofenlachs-honig-balsamico-000000000729478002"
+  ],
+  "products": [
+   {
+    "name": "Grill-/Ofenlachs, Pfeffer",
+    "url": "https://www.aldi-suisse.ch/de/produkt/bbq-grill-ofenlachs-pfeffer-000000000729478001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Grill-/Ofenlachs, Honig-Balsamico",
+    "url": "https://www.aldi-suisse.ch/de/produkt/bbq-grill-ofenlachs-honig-balsamico-000000000729478002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Herkunft, Zucht oder Wildfang und Zertifikat nicht gelesen. Packungsbild im Onlineshop: GGN-Zeichen (GLOBALG.A.P.).",
+  "fishKind": "farmed"
+ },
+ {
+  "store": "aldi",
+  "category": "fish_seafood",
+  "brandLabel": "Almare Thunfischsteak",
+  "sorts": [
+   "thunfisch"
+  ],
+  "examples": [
+   "Almare Thunfischsteak"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thunfisch",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsteak-000000000000530945"
+  ],
+  "products": [
+   {
+    "name": "Thunfischsteak",
+    "url": "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsteak-000000000000530945",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Angaben; ob diese Packung ein MSC-Logo trägt, ist offen (auf Packungsfotos gibt es beides).",
+  "fishKind": "unbekannt"
+ },
+ {
+  "store": "aldi",
+  "category": "ice_cream",
+  "brandLabel": "Mövenpick Glacé",
+  "sorts": [
+   "glace-becher"
+  ],
+  "examples": [
+   "MÖVENPICK Glacé, Swiss Chocolate",
+   "MÖVENPICK Glacé, Stracciatella"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm, Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eigelb",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/moevenpick-glace-swiss-chocolate-000000000289660002",
+   "https://www.aldi-suisse.ch/de/produkt/moevenpick-glace-stracciatella-000000000289660004",
+   "https://world.openfoodfacts.org/product/7613030864004",
+   "https://world.openfoodfacts.org/product/7613030837664",
+   "https://www.moevenpick-icecream.com/perfect-match"
+  ],
+  "products": [
+   {
+    "name": "MÖVENPICK Glacé, Swiss Chocolate",
+    "url": "https://www.aldi-suisse.ch/de/produkt/moevenpick-glace-swiss-chocolate-000000000289660002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "MÖVENPICK Glacé, Stracciatella",
+    "url": "https://www.aldi-suisse.ch/de/produkt/moevenpick-glace-stracciatella-000000000289660004",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenlisten auf Open Food Facts (Stracciatella, Swiss Chocolat, Meringue-Sorten): Rahm, Milch, Eigelb. The Perfect Match laut Mövenpick-Seite aus Vanilla Dream (Rahmeis) und Swiss Chocolate, Liste nicht gelesen. Herkunft für diese Sorten nicht belegt."
+ },
+ {
+  "store": "aldi",
+  "category": "ice_cream",
+  "brandLabel": "Mövenpick Glacé mit Schweizer Milch",
+  "sorts": [
+   "glace-becher"
+  ],
+  "examples": [
+   "Mövenpick The Perfect Match",
+   "Mövenpick Panna Meringue Blueberry"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm, Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Siegel «Swiss Milk & Cream»)"
+   },
+   {
+    "ingredient": "Eigelb",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/moevenpick-glace-the-perfect-match-000000000289660008",
+   "https://www.aldi-suisse.ch/de/produkt/moevenpick-glace-panna-meringue-blueberry-000000000289660009"
+  ],
+  "products": [
+   {
+    "name": "MÖVENPICK Glacé, The Perfect Match",
+    "url": "https://www.aldi-suisse.ch/de/produkt/moevenpick-glace-the-perfect-match-000000000289660008",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "MÖVENPICK Glacé, Panna-Meringue-Blueberry",
+    "url": "https://www.aldi-suisse.ch/de/produkt/moevenpick-glace-panna-meringue-blueberry-000000000289660009",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsbild im Onlineshop: Siegel «Swiss Milk & Cream» mit Schweizerkreuz."
+ },
+ {
+  "store": "aldi",
+  "category": "mayonnaise",
+  "brandLabel": "Hellmann's Mayonnaise",
+  "sorts": [],
+  "examples": [
+   "HELLMANN'S Saucen, Mayonnaise"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Ei, Eigelb",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/hellmann-s-saucen-mayonnaise-000000000583641001",
+   "https://world.openfoodfacts.org/product/8712100839139"
+  ],
+  "products": [
+   {
+    "name": "HELLMANN'S Saucen, Mayonnaise",
+    "url": "https://www.aldi-suisse.ch/de/produkt/hellmann-s-saucen-mayonnaise-000000000583641001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse nennt nur «Mayonnaise». Hellmann's Real Mayonnaise enthält laut Open Food Facts Ei und Eigelb; welche Sorte Aldi führt und wie die Hennen gehalten werden, ist nicht belegt."
+ },
+ {
+  "store": "aldi",
+  "category": "milk_drinks",
+  "brandLabel": "Nescafé Instant-Cappuccino",
+  "sorts": [
+   "caffe-latte"
+  ],
+  "examples": [
+   "NESCAFÉ Instantkaffee, Cappuccino",
+   "NESCAFÉ Instantkaffee, Cappuccino Chocolate Mocha"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/nescafe-instantkaffee-cappuccino-000000000287821001",
+   "https://www.aldi-suisse.ch/de/produkt/nescafe-instantkaffee-cappuccino-chocolate-mocha-000000000287821003",
+   "https://world.openfoodfacts.org/product/7613032569556"
+  ],
+  "products": [
+   {
+    "name": "NESCAFÉ Instantkaffee, Cappuccino",
+    "url": "https://www.aldi-suisse.ch/de/produkt/nescafe-instantkaffee-cappuccino-000000000287821001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "NESCAFÉ Instantkaffee, Cappuccino Chocolate Mocha",
+    "url": "https://www.aldi-suisse.ch/de/produkt/nescafe-instantkaffee-cappuccino-chocolate-mocha-000000000287821003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft. Instant-Cappuccino von Nescafé enthält laut Open Food Facts (ähnliche Sorten) Magermilchpulver."
+ },
+ {
+  "store": "aldi",
+  "category": "milk_drinks",
+  "brandLabel": "Barissimo Cappuccino (Pulver)",
+  "sorts": [
+   "caffe-latte"
+  ],
+  "examples": [
+   "BARISSIMO Cappuccino, Classic",
+   "BARISSIMO Cappuccino, weniger süss",
+   "BARISSIMO Cappuccino, Latte Macchiato"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/barissimo-cappuccino-classic-000000000664094001",
+   "https://www.aldi-suisse.ch/de/produkt/barissimo-cappuccino-weniger-suess-000000000664094002",
+   "https://www.aldi-suisse.ch/de/produkt/barissimo-cappuccino-latte-macchiato-000000000664094003"
+  ],
+  "products": [
+   {
+    "name": "BARISSIMO Cappuccino, Classic",
+    "url": "https://www.aldi-suisse.ch/de/produkt/barissimo-cappuccino-classic-000000000664094001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "BARISSIMO Cappuccino, weniger süss",
+    "url": "https://www.aldi-suisse.ch/de/produkt/barissimo-cappuccino-weniger-suess-000000000664094002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "BARISSIMO Cappuccino, Latte Macchiato",
+    "url": "https://www.aldi-suisse.ch/de/produkt/barissimo-cappuccino-latte-macchiato-000000000664094003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Milch wegen der Produktart (Cappuccino, Latte Macchiato) angenommen."
+ },
+ {
+  "store": "aldi",
+  "category": "milk_drinks",
+  "brandLabel": "Nescafé Dolce Gusto Kapseln mit Milch",
+  "sorts": [
+   "caffe-latte"
+  ],
+  "examples": [
+   "NESCAFE DOLCE GUSTO Kaffeekapseln, Latte Macchiato",
+   "NESCAFE DOLCE GUSTO Kaffeekapseln, Cappuccino",
+   "NESCAFE DOLCE GUSTO Kaffeekapseln, Café au Lait"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/nescafe-dolce-gusto-kaffeekapseln-latte-macchiato-000000000311228007",
+   "https://www.aldi-suisse.ch/de/produkt/nescafe-dolce-gusto-kaffeekapseln-cappuccino-000000000311228011",
+   "https://www.aldi-suisse.ch/de/produkt/nescafe-dolce-gusto-kaffeekapseln-cafe-au-lait-000000000750580003",
+   "https://world.openfoodfacts.org/product/5011546498386",
+   "https://world.openfoodfacts.org/product/7613033174667"
+  ],
+  "products": [
+   {
+    "name": "NESCAFE DOLCE GUSTO Kaffeekapseln, Latte Macchiato",
+    "url": "https://www.aldi-suisse.ch/de/produkt/nescafe-dolce-gusto-kaffeekapseln-latte-macchiato-000000000311228007",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "NESCAFE DOLCE GUSTO Kaffeekapseln, Cappuccino",
+    "url": "https://www.aldi-suisse.ch/de/produkt/nescafe-dolce-gusto-kaffeekapseln-cappuccino-000000000311228011",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "NESCAFE DOLCE GUSTO Kaffeekapseln, Café au Lait",
+    "url": "https://www.aldi-suisse.ch/de/produkt/nescafe-dolce-gusto-kaffeekapseln-cafe-au-lait-000000000750580003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Kapseln Latte Macchiato, Cappuccino und Café au Lait enthalten laut Zutatenlisten auf Open Food Facts Vollmilchpulver; Herkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "milk_drinks",
+  "brandLabel": "Barissimo Kaffeekapseln Café au lait",
+  "sorts": [
+   "caffe-latte"
+  ],
+  "examples": [
+   "BARISSIMO Kaffeekapseln Café au lait"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/barissimo-kaffeekapseln-cafe-au-lait-000000000000581462"
+  ],
+  "products": [
+   {
+    "name": "BARISSIMO Kaffeekapseln Café au lait",
+    "url": "https://www.aldi-suisse.ch/de/produkt/barissimo-kaffeekapseln-cafe-au-lait-000000000000581462",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Milch wegen «Café au lait» angenommen."
+ },
+ {
+  "store": "aldi",
+  "category": "other_meat",
+  "brandLabel": "Saveurs Suisses Hackbraten",
+  "sorts": [],
+  "examples": [
+   "Hackbraten zum Backen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch (Tierart nicht gelesen)",
+    "species": "other",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse-Garantie-Zeichen im Onlinesortiment)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackbraten-zum-backen-000000000000290634"
+  ],
+  "products": [
+   {
+    "name": "Hackbraten zum Backen",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackbraten-zum-backen-000000000000290634",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Suisse-Garantie-Zeichen auf der Kachel im Onlinesortiment Aldi Suisse. Zutaten und Tierart nicht gelesen. Ein Packungsfoto von 2021 (Marke Country's Best, 4099200404493) zeigte Rind und Schwein."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Findus Plätzli Champignons",
+  "sorts": [],
+  "examples": [
+   "FINDUS Plätzli, Champignons"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Bodenhaltung laut Zutatenliste)"
+   },
+   {
+    "ingredient": "Butter, Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/findus-plaetzli-champignons-000000000531459001",
+   "https://world.openfoodfacts.org/product/7613030013648"
+  ],
+  "products": [
+   {
+    "name": "FINDUS Plätzli, Champignons",
+    "url": "https://www.aldi-suisse.ch/de/produkt/findus-plaetzli-champignons-000000000531459001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "7613030013648"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (2026): Eier aus Bodenhaltung, Butter, Magermilchpulver; Herkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Findus Plätzli Spinat",
+  "sorts": [],
+  "examples": [
+   "FINDUS Plätzli, Spinat"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Käse, Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/findus-plaetzli-spinat-000000000531459002",
+   "https://world.openfoodfacts.org/product/7613030013600"
+  ],
+  "products": [
+   {
+    "name": "FINDUS Plätzli, Spinat",
+    "url": "https://www.aldi-suisse.ch/de/produkt/findus-plaetzli-spinat-000000000531459002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "7613030013600"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (2023): Eier, Hartkäse, Butter; Herkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "La Finesse Gefüllte Plätzli Käse",
+  "sorts": [],
+  "examples": [
+   "LA FINESSE Gefüllte Plätzli, Käse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse (Milch)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/la-finesse-gefuellte-plaetzli-kaese-000000000287832003"
+  ],
+  "products": [
+   {
+    "name": "LA FINESSE Gefüllte Plätzli, Käse",
+    "url": "https://www.aldi-suisse.ch/de/produkt/la-finesse-gefuellte-plaetzli-kaese-000000000287832003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "«Swiss Made» auf der Kachel; Zutaten nicht gelesen, Herkunft der Milch nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "La Finesse Gefüllte Plätzli Bolognese",
+  "sorts": [],
+  "examples": [
+   "LA FINESSE Gefüllte Plätzli, Bolognese"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hackfleisch (Tierart nicht angegeben)",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/la-finesse-gefuellte-plaetzli-bolognese-000000000287832004"
+  ],
+  "products": [
+   {
+    "name": "LA FINESSE Gefüllte Plätzli, Bolognese",
+    "url": "https://www.aldi-suisse.ch/de/produkt/la-finesse-gefuellte-plaetzli-bolognese-000000000287832004",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "«Swiss Made» auf der Kachel; Zutaten nicht gelesen, Tierart und Herkunft des Fleischs nicht angegeben. Ein älteres Foto auf Open Food Facts (4099200404905) zeigt Bolognese-Plätzli der Marke «Gusto Gold», nicht La Finesse; nicht übernommen."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Italpizza Numero Uno Margherita",
+  "sorts": [
+   "pizza"
+  ],
+  "examples": [
+   "11ER NumeroUno, Margherita"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse (Milch)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/11er-numerouno-margherita-000000000598255002"
+  ],
+  "products": [
+   {
+    "name": "11ER NumeroUno, Margherita",
+    "url": "https://www.aldi-suisse.ch/de/produkt/11er-numerouno-margherita-000000000598255002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft. Packungsbild im Onlineshop: Marke Italpizza."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Buitoni Minipizzas Mozzarella",
+  "sorts": [
+   "pizza"
+  ],
+  "examples": [
+   "BUITONI Minipizzas, Mozzarella"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Mozzarella",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/buitoni-minipizzas-mozzarella-000000000708782001"
+  ],
+  "products": [
+   {
+    "name": "BUITONI Minipizzas, Mozzarella",
+    "url": "https://www.aldi-suisse.ch/de/produkt/buitoni-minipizzas-mozzarella-000000000708782001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Buitoni Minipizzas Prosciutto",
+  "sorts": [
+   "pizza"
+  ],
+  "examples": [
+   "BUITONI Minipizzas, Prosciutto"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schinken",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Käse (Milch)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/buitoni-minipizzas-prosciutto-000000000708782002"
+  ],
+  "products": [
+   {
+    "name": "BUITONI Minipizzas, Prosciutto",
+    "url": "https://www.aldi-suisse.ch/de/produkt/buitoni-minipizzas-prosciutto-000000000708782002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "All Seasons Rösti Toast Käse",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "ALL SEASONS Rösti Toast, Bergkäse-Zwiebeln",
+   "ALL SEASONS Rösti Toast, Camembert-Preiselbeeren"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse (Milch)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/all-seasons-roesti-toast-bergkaese-zwiebeln-000000000684239001",
+   "https://www.aldi-suisse.ch/de/produkt/all-seasons-roesti-toast-camembert-preiselbeeren-000000000684239003"
+  ],
+  "products": [
+   {
+    "name": "ALL SEASONS Rösti Toast, Bergkäse-Zwiebeln",
+    "url": "https://www.aldi-suisse.ch/de/produkt/all-seasons-roesti-toast-bergkaese-zwiebeln-000000000684239001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "ALL SEASONS Rösti Toast, Camembert-Preiselbeeren",
+    "url": "https://www.aldi-suisse.ch/de/produkt/all-seasons-roesti-toast-camembert-preiselbeeren-000000000684239003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "All Seasons Rösti Toast Schinken-Käse",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "ALL SEASONS Rösti Toast, Schinken-Käse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schinken",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Käse (Milch)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/all-seasons-roesti-toast-schinken-kaese-000000000684239002"
+  ],
+  "products": [
+   {
+    "name": "ALL SEASONS Rösti Toast, Schinken-Käse",
+    "url": "https://www.aldi-suisse.ch/de/produkt/all-seasons-roesti-toast-schinken-kaese-000000000684239002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft. Die Kachel nennt «Vegetarisch», der Name Schinken."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Nature's Gold Kartoffeltaschen",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "NATURE'S GOLD Kartoffeltaschen, Frischkäse-Kräuter",
+   "NATURE'S GOLD Kartoffeltaschen, Spinat-Mozzarella"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Frischkäse, Mozzarella, Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/nature-s-gold-kartoffeltaschen-frischkaese-kraeuter-000000000100006001",
+   "https://www.aldi-suisse.ch/de/produkt/nature-s-gold-kartoffeltaschen-spinat-mozzarella-000000000100006002",
+   "https://world.openfoodfacts.org/product/4099200016528"
+  ],
+  "products": [
+   {
+    "name": "NATURE'S GOLD Kartoffeltaschen, Frischkäse-Kräuter",
+    "url": "https://www.aldi-suisse.ch/de/produkt/nature-s-gold-kartoffeltaschen-frischkaese-kraeuter-000000000100006001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "NATURE'S GOLD Kartoffeltaschen, Spinat-Mozzarella",
+    "url": "https://www.aldi-suisse.ch/de/produkt/nature-s-gold-kartoffeltaschen-spinat-mozzarella-000000000100006002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (2023, österreichische Packung): Frischkäse, Sahne; Herkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "All Seasons Rahmspinat",
+  "sorts": [],
+  "examples": [
+   "ALL SEASONS Rahmspinat"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm",
+    "species": "milk",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse-Garantie-Zeichen im Onlinesortiment)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/all-seasons-rahmspinat-000000000000664674"
+  ],
+  "products": [
+   {
+    "name": "ALL SEASONS Rahmspinat",
+    "url": "https://www.aldi-suisse.ch/de/produkt/all-seasons-rahmspinat-000000000000664674",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Suisse-Garantie-Zeichen auf der Kachel im Onlinesortiment."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Nature's Gold Rösti mit Bacon",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "NATURE'S GOLD Rösti, Bacon"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Bacon",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Österreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/nature-s-gold-roesti-bacon-000000000734714003"
+  ],
+  "products": [
+   {
+    "name": "NATURE'S GOLD Rösti, Bacon",
+    "url": "https://www.aldi-suisse.ch/de/produkt/nature-s-gold-roesti-bacon-000000000734714003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft. Packungsbild im Onlineshop: «Hergestellt in Österreich»."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Gourmet Finest Cuisine Sauerkraut mit Speck",
+  "sorts": [],
+  "examples": [
+   "GOURMET FINEST CUISINE Krautspezialitäten, Sauerkraut mit Speck verfeinert"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Speck",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-krautspezialitaeten-sauerkraut-mit-speck-verfeinert-000000000269131001"
+  ],
+  "products": [
+   {
+    "name": "GOURMET FINEST CUISINE Krautspezialitäten, Sauerkraut mit Speck verfeinert",
+    "url": "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-krautspezialitaeten-sauerkraut-mit-speck-verfeinert-000000000269131001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Primana Chili con Carne",
+  "sorts": [
+   "gulasch"
+  ],
+  "examples": [
+   "PRIMANA Chili con Carne"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch (Tierart nicht angegeben)",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/primana-chili-con-carne-000000000279331001"
+  ],
+  "products": [
+   {
+    "name": "PRIMANA Chili con Carne",
+    "url": "https://www.aldi-suisse.ch/de/produkt/primana-chili-con-carne-000000000279331001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Tierart und Herkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Primana Rösti mit Speck",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "PRIMANA Rösti, Speck"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Speck",
+    "species": "pork",
+    "standard": "Suisse Garantie",
+    "origin": "Schweiz (Suisse-Garantie-Zeichen im Onlinesortiment)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/primana-roesti-speck-000000000288064001"
+  ],
+  "products": [
+   {
+    "name": "PRIMANA Rösti, Speck",
+    "url": "https://www.aldi-suisse.ch/de/produkt/primana-roesti-speck-000000000288064001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Suisse-Garantie-Zeichen auf der Kachel im Onlinesortiment."
+ },
+ {
+  "store": "aldi",
+  "category": "ready_meal",
+  "brandLabel": "Argeta Poulet-Aufstrich",
+  "sorts": [],
+  "examples": [
+   "ARGETA Aufstriche, Huhn",
+   "ARGETA Aufstriche, Huhn pikant",
+   "ARGETA Aufstriche, Huhn Halal"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Pouletfleisch",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/argeta-aufstriche-huhn-000000000741043001",
+   "https://www.aldi-suisse.ch/de/produkt/argeta-aufstriche-huhn-pikant-000000000741043002",
+   "https://www.aldi-suisse.ch/de/produkt/argeta-aufstriche-huhn-halal-000000000741043003",
+   "https://world.openfoodfacts.org/product/3838471037839"
+  ],
+  "products": [
+   {
+    "name": "ARGETA Aufstriche, Huhn",
+    "url": "https://www.aldi-suisse.ch/de/produkt/argeta-aufstriche-huhn-000000000741043001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "ARGETA Aufstriche, Huhn pikant",
+    "url": "https://www.aldi-suisse.ch/de/produkt/argeta-aufstriche-huhn-pikant-000000000741043002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "ARGETA Aufstriche, Huhn Halal",
+    "url": "https://www.aldi-suisse.ch/de/produkt/argeta-aufstriche-huhn-halal-000000000741043003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts: Pouletfleisch, Milcheiweiss; Herkunft nicht angegeben. Auch als Halal-Sorte (Schlachtung nicht bewertet)."
+ },
+ {
+  "store": "aldi",
+  "category": "salad",
+  "brandLabel": "Almare MSC Thunfischsalat",
+  "sorts": [
+   "thonsalat"
+  ],
+  "examples": [
+   "Thunfischsalate, Linse",
+   "Thunfischsalate, Pasta",
+   "Thunfischsalate, Couscous"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thunfisch",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsalate-linse-000000000591612001",
+   "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsalate-pasta-000000000591612002",
+   "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsalate-couscous-000000000591612004"
+  ],
+  "products": [
+   {
+    "name": "Thunfischsalate, Linse",
+    "url": "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsalate-linse-000000000591612001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Thunfischsalate, Pasta",
+    "url": "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsalate-pasta-000000000591612002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Thunfischsalate, Couscous",
+    "url": "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsalate-couscous-000000000591612004",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Thunfischsalate, Mexikanisch",
+    "url": "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsalate-mexikanisch-000000000591612003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Art, Fanggebiet, Fangmethode und Zertifikat dieser drei Sorten nicht gelesen. Packungsbild im Onlineshop: MSC-Siegel.",
+  "fishKind": "wild"
+ },
+ {
+  "store": "aldi",
+  "category": "snack",
+  "brandLabel": "Wonnemeyer Antipasti mit Käse",
+  "sorts": [],
+  "examples": [
+   "WONNEMEYER Mediterrane Antipasti, Paprika-Käse",
+   "WONNEMEYER Kirschpaprika, Frischkäse",
+   "WONNEMEYER Kirschpaprika, gelbe Kirschpaprika mit Frischkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Frischkäse/Käse (Milch)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/wonnemeyer-mediterrane-antipasti-paprika-kaese-000000000204229007",
+   "https://www.aldi-suisse.ch/de/produkt/wonnemeyer-kirschpaprika-frischkaese-000000000204376002",
+   "https://www.aldi-suisse.ch/de/produkt/wonnemeyer-kirschpaprika-gelbe-kirschpaprika-mit-frischkaese-000000000204376004"
+  ],
+  "products": [
+   {
+    "name": "WONNEMEYER Mediterrane Antipasti, Paprika-Käse",
+    "url": "https://www.aldi-suisse.ch/de/produkt/wonnemeyer-mediterrane-antipasti-paprika-kaese-000000000204229007",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "WONNEMEYER Kirschpaprika, Frischkäse",
+    "url": "https://www.aldi-suisse.ch/de/produkt/wonnemeyer-kirschpaprika-frischkaese-000000000204376002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "WONNEMEYER Kirschpaprika, gelbe Kirschpaprika mit Frischkäse",
+    "url": "https://www.aldi-suisse.ch/de/produkt/wonnemeyer-kirschpaprika-gelbe-kirschpaprika-mit-frischkaese-000000000204376004",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Käse laut Produktname."
+ },
+ {
+  "store": "aldi",
+  "category": "snack",
+  "brandLabel": "Aldi Rösti-Snack Gruyère",
+  "sorts": [],
+  "examples": [
+   "Rösti-Snack, Gruyére"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Le Gruyère AOP laut Name)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/no-brand-roesti-snack-gruyere-000000000000680274"
+  ],
+  "products": [
+   {
+    "name": "Rösti-Snack, Gruyére",
+    "url": "https://www.aldi-suisse.ch/de/produkt/no-brand-roesti-snack-gruyere-000000000000680274",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft. Schweizer Herkunft nur für den Gruyère (AOP) belegt; übrige Milchzutaten nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "snack",
+  "brandLabel": "Mais-Snacks mit Käse (Snack Fun, Fonzies)",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "SNACK FUN Maisflips mit Käse",
+   "FONZIES Mais-Snack mit Käse, Original"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkepulver, Käsepulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/snack-fun-maisflips-mit-kaese-000000000000299858",
+   "https://www.aldi-suisse.ch/de/produkt/fonzies-mais-snack-mit-kaese-original-000000000000519217",
+   "https://world.openfoodfacts.org/product/4009267003409"
+  ],
+  "products": [
+   {
+    "name": "SNACK FUN Maisflips mit Käse",
+    "url": "https://www.aldi-suisse.ch/de/produkt/snack-fun-maisflips-mit-kaese-000000000000299858",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "FONZIES Mais-Snack mit Käse, Original",
+    "url": "https://www.aldi-suisse.ch/de/produkt/fonzies-mais-snack-mit-kaese-original-000000000000519217",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Fonzies: Molkepulver und Schmelzkäsepulver laut Open Food Facts; Snack Fun Maisflips mit Käse laut Name."
+ },
+ {
+  "store": "aldi",
+  "category": "snack",
+  "brandLabel": "Snack Fun Sour-Cream-Snacks",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Snack Fun Stapelchips Sour Cream",
+   "Snack Fun Hummus-Chips Sauerrahm und Kräuter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkepulver, Sauerrahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/snack-fun-stapelchips-sour-cream-000000000155741003",
+   "https://www.aldi-suisse.ch/de/produkt/snack-fun-kartoffelsticks-sour-cream-000000000156292002",
+   "https://world.openfoodfacts.org/product/4099200047430",
+   "https://www.aldi-suisse.ch/de/produkt/snack-fun-hummus-chips-sauerrahm-und-kraeuter-000000000155876002"
+  ],
+  "products": [
+   {
+    "name": "SNACK FUN Stapelchips, Sour Cream",
+    "url": "https://www.aldi-suisse.ch/de/produkt/snack-fun-stapelchips-sour-cream-000000000155741003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "SNACK FUN Kartoffelsticks, Sour Cream",
+    "url": "https://www.aldi-suisse.ch/de/produkt/snack-fun-kartoffelsticks-sour-cream-000000000156292002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "SNACK FUN Hummus-Chips, Sauerrahm und Kräuter",
+    "url": "https://www.aldi-suisse.ch/de/produkt/snack-fun-hummus-chips-sauerrahm-und-kraeuter-000000000155876002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Molkepulver laut Open Food Facts eines ähnlichen Snack-Fun-Produkts (Sour Cream, 2019); bei den Hummus-Chips Milch wegen «Sauerrahm» im Namen. Herkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "snack",
+  "brandLabel": "Snack Fun Cracker Käse",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "SNACK FUN Cracker, Käse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse, Schmelzkäsepulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/snack-fun-cracker-kaese-000000000317026002",
+   "https://world.openfoodfacts.org/product/4099200420844"
+  ],
+  "products": [
+   {
+    "name": "SNACK FUN Cracker, Käse",
+    "url": "https://www.aldi-suisse.ch/de/produkt/snack-fun-cracker-kaese-000000000317026002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (2025): 12 % Käse. «Swiss Made» auf der Kachel; Herkunft der Milch nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "snack",
+  "brandLabel": "Dar-Vida Cracker Käse",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "DAR VIDA Cracker, Käse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Le Gruyère AOP",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Le Gruyère AOP)"
+   },
+   {
+    "ingredient": "Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/dar-vida-cracker-kaese-000000000482754002",
+   "https://world.openfoodfacts.org/product/7610032003882"
+  ],
+  "products": [
+   {
+    "name": "DAR VIDA Cracker, Käse",
+    "url": "https://www.aldi-suisse.ch/de/produkt/dar-vida-cracker-kaese-000000000482754002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Dar-Vida mit Käse enthält laut Zutatenliste auf Open Food Facts (7610032003882) 12 % Le Gruyère AOP und Magermilchpulver. «Swiss Made» auf der Kachel. Zuordnung über Marke und Sorte, EAN bei Aldi unbekannt."
+ },
+ {
+  "store": "aldi",
+  "category": "snack",
+  "brandLabel": "Kambly Mini Twist Le Gruyère",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "KAMBLY Mini Twist, Le Gruyère"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Le Gruyère AOP",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (AOP laut Name)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/kambly-mini-twist-le-gruyere-000000000661376002",
+   "https://kambly.com/en/product/twist-fromage/"
+  ],
+  "products": [
+   {
+    "name": "KAMBLY Mini Twist, Le Gruyère",
+    "url": "https://www.aldi-suisse.ch/de/produkt/kambly-mini-twist-le-gruyere-000000000661376002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "«Swiss Made» auf der Kachel. Schweizer Herkunft nur für den namengebenden Le Gruyère AOP; übrige Zutaten (auch ob Butter enthalten ist) nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "snack",
+  "brandLabel": "Sun Snacks Spicy Rollitos Cheese",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "SUN SNACKS Spicy-Rollitos, Cheese"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse (Milch)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/sun-snacks-spicy-rollitos-cheese-000000000695026002"
+  ],
+  "products": [
+   {
+    "name": "SUN SNACKS Spicy-Rollitos, Cheese",
+    "url": "https://www.aldi-suisse.ch/de/produkt/sun-snacks-spicy-rollitos-cheese-000000000695026002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft."
+ },
+ {
+  "store": "aldi",
+  "category": "snack",
+  "brandLabel": "Multinorm Protein Chips Sour Cream & Onion",
+  "sorts": [
+   "chips",
+   "protein-snack"
+  ],
+  "examples": [
+   "MULTINORM Protein Chips, Sour Cream & Onion"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/multinorm-protein-chips-sour-cream-onion-000000000758524002"
+  ],
+  "products": [
+   {
+    "name": "MULTINORM Protein Chips, Sour Cream & Onion",
+    "url": "https://www.aldi-suisse.ch/de/produkt/multinorm-protein-chips-sour-cream-onion-000000000758524002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Milch wegen «Sour Cream» und Protein angenommen."
+ },
+ {
+  "store": "aldi",
+  "category": "soup_sauce",
+  "brandLabel": "Knorr Beutelsuppen Creme-Suppen",
+  "sorts": [
+   "suppen"
+  ],
+  "examples": [
+   "Knorr Spargelcreme",
+   "Knorr Kürbis-Creme"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss, Laktose",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/knorr-beutelsuppen-spargelcreme-000000000288274003",
+   "https://world.openfoodfacts.org/product/7611100088572",
+   "https://www.aldi-suisse.ch/de/produkt/knorr-beutelsuppen-trio-kuerbis-creme-000000000534925004",
+   "https://world.openfoodfacts.org/product/7611100439015"
+  ],
+  "products": [
+   {
+    "name": "KNORR Beutelsuppen, Spargelcreme",
+    "url": "https://www.aldi-suisse.ch/de/produkt/knorr-beutelsuppen-spargelcreme-000000000288274003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "KNORR Beutelsuppen Trio, Kürbis-Creme",
+    "url": "https://www.aldi-suisse.ch/de/produkt/knorr-beutelsuppen-trio-kuerbis-creme-000000000534925004",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts: Spargelcreme (2025) Milcheiweiss und Milch im Aroma, Kürbis-Crèmesuppe (2018) Milcheiweiss und Laktose. Herkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "soup_sauce",
+  "brandLabel": "Knorr Beutelsuppen Trio Bündner Gerste",
+  "sorts": [
+   "suppen"
+  ],
+  "examples": [
+   "KNORR Beutelsuppen Trio, Bündner Gerste"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rauchspeck",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/knorr-beutelsuppen-trio-buendner-gerste-000000000534925003",
+   "https://world.openfoodfacts.org/product/7611100047425"
+  ],
+  "products": [
+   {
+    "name": "KNORR Beutelsuppen Trio, Bündner Gerste",
+    "url": "https://www.aldi-suisse.ch/de/produkt/knorr-beutelsuppen-trio-buendner-gerste-000000000534925003",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Knorr Bündner Gerstensuppe, 2022): 1 % Rauchspeck, Milcheiweiss; Herkunft nicht angegeben."
+ },
+ {
+  "store": "aldi",
+  "category": "soup_sauce",
+  "brandLabel": "Le Gusto Tassensuppe mit Flädli",
+  "sorts": [
+   "suppen"
+  ],
+  "examples": [
+   "LE GUSTO Instant Tassensuppen, Klare Suppe mit Flädli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Ei (Flädli)",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/le-gusto-instant-tassensuppen-klare-suppe-mit-flaedli-000000000724752001"
+  ],
+  "products": [
+   {
+    "name": "LE GUSTO Instant Tassensuppen, Klare Suppe mit Flädli",
+    "url": "https://www.aldi-suisse.ch/de/produkt/le-gusto-instant-tassensuppen-klare-suppe-mit-flaedli-000000000724752001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Ei wegen der Flädli angenommen."
+ },
+ {
+  "store": "aldi",
+  "category": "soup_sauce",
+  "brandLabel": "Cucina Pesto Genovese",
+  "sorts": [
+   "pesto"
+  ],
+  "examples": [
+   "CUCINA Pesto-Genovese, Cream",
+   "CUCINA Pesto-Genovese, ohne Knoblauch"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hartkäse (Milch)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/cucina-pesto-genovese-cream-000000000690920001",
+   "https://www.aldi-suisse.ch/de/produkt/cucina-pesto-genovese-ohne-knoblauch-000000000690920002",
+   "https://world.openfoodfacts.org/product/4061459759150"
+  ],
+  "products": [
+   {
+    "name": "CUCINA Pesto-Genovese, Cream",
+    "url": "https://www.aldi-suisse.ch/de/produkt/cucina-pesto-genovese-cream-000000000690920001",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "CUCINA Pesto-Genovese, ohne Knoblauch",
+    "url": "https://www.aldi-suisse.ch/de/produkt/cucina-pesto-genovese-ohne-knoblauch-000000000690920002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Käse wegen der Rezeptur «Genovese» angenommen."
+ },
+ {
+  "store": "aldi",
+  "category": "soup_sauce",
+  "brandLabel": "Snack Fun Käse-Salsa-Dip",
+  "sorts": [
+   "kaesesauce"
+  ],
+  "examples": [
+   "SNACK FUN Salsa-Dip, Käse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse (Milch)",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/snack-fun-salsa-dip-kaese-000000000609074004"
+  ],
+  "products": [
+   {
+    "name": "SNACK FUN Salsa-Dip, Käse",
+    "url": "https://www.aldi-suisse.ch/de/produkt/snack-fun-salsa-dip-kaese-000000000609074004",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Käse laut Produktname."
+ },
+ {
+  "store": "aldi",
+  "category": "soup_sauce",
+  "brandLabel": "BBQ Saucen Sour Cream und Joghurt-Kräuter",
+  "sorts": [
+   "salatsauce"
+  ],
+  "examples": [
+   "BBQ Sour Cream",
+   "BBQ Joghurt Kräuter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Sauerrahm, Joghurt",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/bbq-saucen-sour-cream-000000000488222004",
+   "https://www.aldi-suisse.ch/de/produkt/bbq-grillzeit-saucen-joghurt-kraeuter-000000000497132002"
+  ],
+  "products": [
+   {
+    "name": "BBQ Saucen, Sour Cream",
+    "url": "https://www.aldi-suisse.ch/de/produkt/bbq-saucen-sour-cream-000000000488222004",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "BBQ Grillzeit Saucen, Joghurt Kräuter",
+    "url": "https://www.aldi-suisse.ch/de/produkt/bbq-grillzeit-saucen-joghurt-kraeuter-000000000497132002",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft; Sauerrahm beziehungsweise Joghurt laut Produktname."
+ },
+ {
+  "store": "aldi",
+  "category": "sweets",
+  "brandLabel": "Haribo Fruchtgummi",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "HARIBO Fruchtgummis, Goldbären",
+   "HARIBO Fruchtgummis, Happy Cola",
+   "HARIBO Fruchtgummis, Tropifrutti"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/haribo-fruchtgummis-goldbaeren-000000000673573003",
+   "https://www.aldi-suisse.ch/de/produkt/haribo-fruchtgummis-happy-cola-000000000673573001",
+   "https://www.aldi-suisse.ch/de/produkt/haribo-fruchtgummis-tropifrutti-000000000673573002",
+   "https://world.openfoodfacts.org/product/4001686011225",
+   "https://world.openfoodfacts.org/product/9002975323321",
+   "https://world.openfoodfacts.org/product/4001686322963"
+  ],
+  "products": [
+   {
+    "name": "HARIBO Fruchtgummis, Goldbären",
+    "url": "https://www.aldi-suisse.ch/de/produkt/haribo-fruchtgummis-goldbaeren-000000000673573003",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HARIBO Fruchtgummis, Happy Cola",
+    "url": "https://www.aldi-suisse.ch/de/produkt/haribo-fruchtgummis-happy-cola-000000000673573001",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HARIBO Fruchtgummis, Tropifrutti",
+    "url": "https://www.aldi-suisse.ch/de/produkt/haribo-fruchtgummis-tropifrutti-000000000673573002",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Zutatenlisten von Goldbären, Happy Cola und Tropifrutti auf Open Food Facts nennen Gelatine ohne Tierart. Herkunft nicht genannt."
+ },
+ {
+  "store": "aldi",
+  "category": "sweets",
+  "brandLabel": "Sweet Land Fruchtgummi Joghurt-Früchtchen (vegetarisch)",
+  "sorts": [
+   "gummibaerli"
+  ],
+  "examples": [
+   "SWEET LAND Vegetarischer Fruchtgummi, Joghurt-Früchtchen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Joghurt",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/sweet-land-vegetarischer-fruchtgummi-joghurt-fruechtchen-000000000111839006"
+  ],
+  "products": [
+   {
+    "name": "SWEET LAND Vegetarischer Fruchtgummi, Joghurt-Früchtchen",
+    "url": "https://www.aldi-suisse.ch/de/produkt/sweet-land-vegetarischer-fruchtgummi-joghurt-fruechtchen-000000000111839006",
+    "seen": "aldi-suisse.ch (Sortimentsliste), 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Aus dem Namen: Joghurt; laut Liste vegetarisch, also ohne Gelatine. Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "aldi",
+  "category": "yogurt_quark",
+  "brandLabel": "Danone Danonino",
+  "sorts": [
+   "petit-suisse"
+  ],
+  "examples": [
+   "DANONE Danonino Weniger süss"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/danone-danonino-weniger-suess-000000000000584619"
+  ],
+  "products": [
+   {
+    "name": "DANONE Danonino Weniger süss",
+    "url": "https://www.aldi-suisse.ch/de/produkt/danone-danonino-weniger-suess-000000000000584619",
+    "seen": "Aldi Suisse Onlinesortiment, gelesen 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft."
+ }
+]

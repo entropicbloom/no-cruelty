@@ -26,6 +26,7 @@ try {
   const shop = await load("shop");
   const index = Object.fromEntries(shop.STORES.map((s) => [s.id, shop.searchIndex(s.id)]));
   const find = (store, q) => search(index[store], q);
+  const text = (i) => (i ? shop.norm(`${i.label} ${i.t}`) : ""); // everything the search reads of an entry
   const label = (r, rx) => r.items.some((i) => rx.test(i.label) || rx.test(i.t));
   const sort = (r, id) => r.sorts.some((s) => s.sort.id === id);
   const cat = (r, id) => r.cats.some((c) => c.id === id);
@@ -39,7 +40,7 @@ try {
   // the searches reported as missing on 2026-12-17
   ok(sort(find("coop", "Brie"), "brie"), "Coop: Brie has its own ranking");
   ok(label(find("coop", "Prix Garantie Brie"), /brie/i), "Coop: Prix Garantie Brie is found");
-  ok(find("coop", "Prix Garantie Brie").items[0]?.t.includes("brie"), "Coop: Prix Garantie Brie comes first");
+  ok(text(find("coop", "Prix Garantie Brie").items[0]).includes("brie"), "Coop: Prix Garantie Brie comes first");
   ok(sort(find("coop", "Gorgonzola"), "gorgonzola"), "Coop: Gorgonzola");
   for (const s of ["migros", "coop"]) {
     ok(label(find(s, "Citterio"), /citterio/i), `${s}: Citterio`);
@@ -47,6 +48,24 @@ try {
     for (const [q, id] of [["ramen", "ramen"], ["Ramyun", "ramen"], ["Sushi", "sushi"], ["Onigiri", "onigiri"], ["Pizza", "pizza"], ["Tortellini", "tortellini"]])
       ok(sort(find(s, q), id), `${s}: ${q} has its own ranking`);
   }
+
+  // reported on 2026-12-22: sorts and protein lines hidden inside collective tiles
+  const page = (store, id) => shop.itemsOf(store, shop.getView(id));
+  for (const s of ["migros", "coop", "lidl"]) {
+    ok(cat(find(s, "High Protein"), "protein") && cat(find(s, ""), "protein"), `${s}: High Protein is a group of its own`);
+    const all = page(s, "protein");
+    ok(new Set(all.map((i) => i.category)).size > 1 && new Set(all.map((i) => i.id)).size === all.length, `${s}: the protein group collects items of other groups, each once`);
+    ok(index[s].cats.protein === all.length, `${s}: the search counts what the protein page shows`);
+    for (const id of ["protein-drink", "protein-joghurt", "protein-dessert"]) ok(page(s, id).length > 0, `${s}: ${id} has entries`);
+  }
+  for (const s of ["migros", "coop", "lidl"]) ok(sort(find(s, "Bifidus"), "bifidus"), `${s}: Bifidus has its own ranking`);
+  for (const s of ["migros", "coop"]) {
+    // Coop's listing of 2026-12-22 has Demeter quark, but no Demeter yogurt
+    const q = s === "coop" ? "Demeter Quark" : "Demeter Joghurt";
+    ok(label(find(s, q), /demeter/i), `${s}: ${q}`);
+    ok(page(s, "bifidus").some((i) => /\bbio\b/i.test(i.label)), `${s}: organic bifidus`);
+  }
+  ok(shop.relatedSorts("coop", "milk_drinks").some((x) => x.view.id === "protein-drink"), "milk drinks link to the protein drinks");
 
   // behaviour
   ok(cat(find("coop", "käse"), "cheese") && cat(find("coop", "Kaese"), "cheese"), "Käse and Kaese find the group");
@@ -63,7 +82,7 @@ try {
     ok(!(find(st, q).corrected ?? "").includes(wrong), `${st}: «${q}» is not corrected to «${wrong}»`);
   ok(find("coop", "xqzwv").items.length === 0 && !find("coop", "xqzwv").corrected, "nonsense finds nothing and is not corrected");
   ok(find("coop", "Mozarella").corrected === undefined ? sort(find("coop", "Mozarella"), "mozzarella") : /mozzarella/.test(find("coop", "Mozarella").corrected), "Mozarella finds Mozzarella");
-  ok(!find("coop", "Reh").items.some((i) => /\breh/.test(i.t) === false), "a short word only matches word starts");
+  ok(!find("coop", "Reh").items.some((i) => !/\breh/.test(text(i))), "a short word only matches word starts");
   ok(distance("citerio", "citterio", 1) === 1 && distance("ramne", "ramen", 1) === 1 && distance("brie", "butter", 1) > 1, "edit distance with swapped letters");
 
   // estimates never win
@@ -78,6 +97,19 @@ try {
   ok(true, "estimates and wild fish are kept apart, every item is shown once on every ranking");
   const size = Object.values(index).map((i) => Math.round(JSON.stringify(i).length / 1024));
   ok(Math.max(...size) < 250, `search index per store stays small (${size.join(", ")} KB)`);
+  // links from the shops' own listings
+  const all = JSON.parse(readFileSync(join(root, "data/shop-catalog.json"), "utf8")).items;
+  const linked = all.filter((i) => i.links?.length);
+  ok(!linked.some((i) => i.links.some((l) => l.url.includes("/mo/"))), "no partner offer of migros.ch counts as assortment");
+  ok(!linked.some((i) => /Verfügbarkeit (unklar|nicht bestätigt)/.test(i.note ?? "")), "no listed entry says its availability is unclear");
+  for (const st of ["coop", "migros"]) {
+    const urls = linked.filter((i) => i.store === st).flatMap((i) => i.links.map((l) => l.url));
+    ok(new Set(urls).size === urls.length, `${st}: an article belongs to one entry (${urls.filter((u, n) => urls.indexOf(u) !== n).join(" ")})`);
+  }
+  ok(["M-Budget Milch", "Anna's Best MSC Kliesche Müllerinnenart"].every((l) => all.some((i) => i.store === "migros" && i.label === l)), "display names also apply to entries from research lines");
+  // the photo scanner knows the milk and egg lines of the shops
+  const scan = JSON.parse(readFileSync(join(root, "data/sources/sts-label-kompass.json"), "utf8")).entries.map((e) => e.label);
+  for (const l of ["Migros Bio Milch", "Denner Milch"]) ok(scan.includes(l), `the scanner knows «${l}»`);
 } finally {
   rmSync(dir, { recursive: true, force: true });
 }

@@ -39,7 +39,8 @@ const CONFIDENCE = {
 const sourceById = Object.fromEntries(catalog.sources.map((s) => [s.id, s]));
 const fmt = (d) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
 const date = fmt(catalog.generated);
-const standOf = (cat) => fmt(catalog.categoryStand?.[cat] ?? catalog.generated);
+// as standDate() in lib/shop.ts
+const standOf = (store, cat) => fmt(catalog.listings?.[store] ?? catalog.categoryStand?.[cat] ?? catalog.generated);
 // Groups checked later than the catalog date, as in laterStands() in lib/shop.ts: «, für A, B sowie C am <Datum>»
 const listDe = (n) => (n.length < 2 ? n.join("") : `${n.slice(0, -1).join(", ")} sowie ${n.at(-1)}`);
 const laterByDate = {};
@@ -50,6 +51,15 @@ for (const c of categories) {
 const laterList = Object.entries(laterByDate).sort(([a], [b]) => a.localeCompare(b));
 const later = laterList.map(([d, n]) => `, für ${listDe(n)} am ${fmt(d)}`).join("");
 const laterParen = laterList.length ? ` (${laterList.map(([d, n]) => `${listDe(n)}: ${fmt(d)}`).join("; ")})` : "";
+
+// Same text as listingText() in lib/shop.ts
+const names = (l) => l.map((s) => s.name).join(", ").replace(/, ([^,]*)$/, " und $1");
+const read = stores.filter((s) => catalog.listings?.[s.id]);
+const unread = stores.filter((s) => !catalog.listings?.[s.id]);
+const listingText =
+  `Bei ${names(read)} haben wir die Einträge am ${fmt(Object.values(catalog.listings ?? {}).sort().at(-1) ?? catalog.generated)} mit dem Online-Sortiment des Ladens verglichen. Was dort fehlt, zeigen wir nicht. ` +
+  `Wo wir es nicht sicher entscheiden konnten oder das Online-Sortiment eine Gruppe nur lückenhaft oder gar nicht führt, etwa Sandwiches, bleiben die Einträge stehen.` +
+  (unread.length ? ` Für ${names(unread)} gibt es diesen Vergleich nicht.` : "");
 
 // Same ordering as rank() in lib/shop.ts
 const key = (i) =>
@@ -97,7 +107,8 @@ function itemMd(i, place) {
   add("Weitere Produktnamen", i.search?.replaceAll(" | ", ", "));
   add("Hinweis", i.note);
   add("Sicherheit der Sortimentsangabe", CONFIDENCE[i.confidence]);
-  if (i.evidence?.length) lines.push(`- Im Sortiment laut: ${i.evidence.join(", ")}`);
+  if (i.links?.length) lines.push(`- Im Online-Sortiment des Ladens: ${i.links.map((l) => `[${l.name}](${l.url})`).join(", ")}`);
+  if (i.evidence?.length) lines.push(`- ${i.links?.length ? "Belege" : "Im Sortiment laut"}: ${i.evidence.join(", ")}`);
   lines.push(`- Eintrag in der App: ${SITE}/${i.store}/${i.category}#${i.id}`);
   return lines.join("\n");
 }
@@ -149,7 +160,7 @@ function writeRanking(s, c, x, list, sorts) {
   const parts = [
     `# ${x.name} bei ${s.name}: Labels nach Tierwohl`,
     "",
-    `${items.length} Labels und Marken. Sortiment Stand ${standOf(c.id)}, kann je nach Filiale abweichen. Webseite: ${SITE}/${s.id}/${x.id}. Methode und alle Quellen: ${SITE}/quellen.md`,
+    `${items.length} Labels und Marken. Sortiment Stand ${standOf(s.id, c.id)}, kann je nach Filiale abweichen. Webseite: ${SITE}/${s.id}/${x.id}. Methode und alle Quellen: ${SITE}/quellen.md`,
   ];
   if (x !== c) parts.push("", `Teil der Produktgruppe ${c.name}: ${SITE}/${s.id}/${c.id}.md`);
   if (sorts.length) parts.push("", `Eigene Ranglisten für: ${sorts.map(([y]) => `[${y.name}](${SITE}/${s.id}/${y.id}.md)`).join(", ")}`);
@@ -170,16 +181,20 @@ function writeRanking(s, c, x, list, sorts) {
   return items;
 }
 
+/** Sorts of other categories linked from this one, as relatedSorts() in lib/shop.ts */
+const related = (s, c) =>
+  categories.flatMap((o) => (o === c ? [] : (o.sorts ?? []).filter((x) => x.alsoIn?.includes(c.id)))).filter((x) => catalog.items.some((i) => i.store === s.id && i.sorts?.includes(x.id))).map((x) => [x]);
+
 for (const s of stores) {
   const storeParts = [
     `# Tierwohl-Rangliste bei ${s.name}`,
     "",
-    `Alle Produktgruppen mit tierischen Produkten bei ${s.name}, Labels und Marken nach Tierwohl sortiert. Sortiment Stand ${date}${laterParen}. Details pro Gruppe in der verlinkten Datei. Methode: ${SITE}/quellen.md`,
+    `Alle Produktgruppen mit tierischen Produkten bei ${s.name}, Labels und Marken nach Tierwohl sortiert. Sortiment Stand ${read.includes(s) ? standOf(s.id) : date + laterParen}. Details pro Gruppe in der verlinkten Datei. Methode: ${SITE}/quellen.md`,
   ];
   for (const c of categories) {
     const ofStore = catalog.items.filter((i) => i.store === s.id);
     const sorts = (c.sorts ?? []).map((x) => [x, ofStore.filter((i) => i.sorts?.includes(x.id))]).filter(([, list]) => list.length);
-    const items = writeRanking(s, c, c, ofStore.filter((i) => i.category === c.id), sorts);
+    const items = writeRanking(s, c, c, ofStore.filter((i) => i.category === c.id || (c.collects && c.sorts.some((x) => i.sorts?.includes(x.id)))), [...sorts, ...related(s, c)]);
     for (const [x, list] of sorts) writeRanking(s, c, x, list, []);
     if (items.length) {
       const { sts, ali, plant, est, rest } = split(items);
@@ -225,6 +240,12 @@ ${sourcesMd}
 ## Sortiment
 
 Welche Labels ein Laden führt, wurde am ${date} aus Online-Shops, Produktseiten und Berichten der Händler erhoben${later}. Jeder Eintrag nennt seine Belege. Das Angebot wechselt und unterscheidet sich zwischen Filialen.
+
+${listingText}
+
+## Fotos
+
+Die Packungsfotos der Website stammen von Open Food Facts (https://ch.openfoodfacts.org/), Lizenz CC BY-SA 3.0, verkleinert und wo nötig gedreht; die kleinen Fassungen stehen unter derselben Lizenz.
 
 Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner oder dem STS. Quellcode, Build-Skripte und alle Korrekturen: ${REPO}`,
 );

@@ -98,7 +98,8 @@ SOURCES = [
 # Assortment date of the groups researched later than the rest (`meta.date`)
 CATEGORY_STAND = {**dict.fromkeys(("salad", "snack", "soup_sauce"), "2026-12-16"),
                   **dict.fromkeys(("cheese", "charcuterie", "asia", "ready_meal", "breaded", "baby", "milk_drinks", "yogurt_quark", "ice_cream",
-                                   "chocolate", "sweets", "bakery"), "2026-12-17")}
+                                   "chocolate", "sweets", "bakery"), "2026-12-17"),
+                  **dict.fromkeys(("protein",), "2026-12-22")}
 
 CATEGORY_NOTES = {
     "sandwich": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
@@ -110,6 +111,7 @@ CATEGORY_NOTES = {
     "breaded": "Bewertet nur nach dem Fleisch. Käse oder Milch in Füllung und Panade zählen nicht. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "baby": "Bewertet nach dem Fleisch, ohne Fleisch nach der Milch; bei mehreren Zutaten zählt die schlechteste.",
     "milk_drinks": "Milchgetränke übernehmen die Milch-Bewertung des Labels, ohne Label gilt das Gesetz des Landes, aus dem die Milch kommt.",
+    "protein": "Hier stehen auch Produkte aus anderen Gruppen, zum Beispiel Joghurt, Drinks und Käse mit viel Protein. Bewertet nach der Milch, beim Fleisch nach dem Fleisch. «High Protein» sagt nichts über das Tierwohl.",
     "ice_cream": "Bewertet nach Milch und Rahm. Ei zählt nur, wenn seine Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "chocolate": "Bewertet nach der Milch. Dunkle Schokolade ohne Milch ist nicht aufgeführt. «Hergestellt in der Schweiz» sagt nichts über die Herkunft der Milch. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "sweets": "Bewertet nach der Gelatine (meist vom Schwein) oder der Milch. Sorten ohne Gelatine sind nicht aufgeführt. Die Herkunft der Gelatine steht fast nie auf der Packung.",
@@ -193,24 +195,25 @@ def corrected_entries():
     by_id = {}
     for e in mapping["entries"]:
         by_id[make_id(e)] = dict(e)
-    unknown = [i for i in list(C.SET) + list(C.APPEND) + list(C.REMOVE) + list(C.LABELS) + list(C.MERGE_EVIDENCE) if i not in by_id]
+    added = [(make_id(a), dict(a)) for a in C.ADD]
+    entry = {**dict(added), **by_id}  # corrections reach the entries made from the research lines too
+    unknown = [i for i in [*C.SET, *C.APPEND] if i not in entry] + [i for i in [*C.REMOVE, *C.LABELS, *C.MERGE_EVIDENCE] if i not in by_id]
     if unknown:
         sys.exit(f"corrections reference unknown ids: {unknown}")
     for i, src in C.MERGE_EVIDENCE.items():
         by_id[i]["evidence"] = list(dict.fromkeys(by_id[i].get("evidence", []) + by_id[src].get("evidence", [])))
     for i, fields in C.SET.items():
-        by_id[i].update(fields)
+        entry[i].update(fields)
     for i, (extra, urls) in C.APPEND.items():
         if extra:
-            by_id[i]["noteDe"] = f"{by_id[i].get('noteDe') or ''} {extra}".strip()
-        by_id[i]["evidence"] = list(dict.fromkeys(by_id[i].get("evidence", []) + urls))
-    added = [(make_id(a), dict(a)) for a in C.ADD]
+            entry[i]["noteDe"] = f"{entry[i].get('noteDe') or ''} {extra}".strip()
+        entry[i]["evidence"] = list(dict.fromkeys(entry[i].get("evidence", []) + urls))
     unknown = C.REPLACED - set(by_id) - {i for i, _ in added}
     if unknown:
         sys.exit(f"replaced ids that do not exist: {sorted(unknown)}")
     for i in C.REMOVE:
         del by_id[i]
-    out = [(i, e, C.LABELS.get(i)) for i, e in by_id.items() if i not in C.REPLACED]
+    out = [(i, e, C.LABELS.get(i)) for i, e in by_id.items() if i not in C.REPLACED | C.RENEWED]
     for i, a in added:
         if i in C.REPLACED:
             continue
@@ -335,6 +338,11 @@ for iid, e, label_fix in corrected_entries():
 # Wild fish: catch method and what is known about it (research/wild-fish.json). No points on our scales;
 # the fair-fish score is shown only where it exists for that species and the stated method.
 _by_id = {i["id"]: i for i in items}
+for iid, (label, examples) in C.NAMES.items():
+    if iid in _by_id:
+        _by_id[iid].update(label=label, examples=examples)
+    elif iid not in C.REPLACED:
+        problems.append(f"corrections.NAMES: {iid} is not in the catalog")
 for w in json.loads((R / "wild-fish.json").read_text()):
     it = _by_id.get(w["id"])
     if it is None:
@@ -350,6 +358,48 @@ for w in json.loads((R / "wild-fish.json").read_text()):
         it["catchUrl"] = w["url"]
     if w["fairFish"]:
         it.update(fairFish=w["fairFish"], sourceId="fair-fish-catch", sourceUrl=w["fairFish"]["url"])
+
+# Availability (research/availability.json, matched entry by entry against the shops' own listings): the listing is the
+# authority for what a shop sells. Listed entries get the links; entries it does not contain are kept in the research
+# data but left out of the catalog. `store_only` (sandwiches, sushi: the online shop does not carry the group) and
+# `unsure` stay visible. Only groups whose listing was read completely may hide anything.
+AVAIL = json.loads((R / "availability.json").read_text())
+_DOUBT = re.compile(r"(Verfügbarkeit nicht bestätigt|Nur alte Belege; aktuelle Verfügbarkeit unklar|(Aktuelle )?Verfügbarkeit unklar)\.")
+hidden = []
+for sid, a in AVAIL["stores"].items():
+    complete = set(a["completeCategories"])
+    for iid, x in a["entries"].items():
+        it = _by_id.get(iid)
+        if it is None:
+            if iid not in C.REPLACED:
+                problems.append(f"availability.json: {iid} is not in the catalog")
+            continue
+        if it["store"] != sid:
+            sys.exit(f"availability.json: {iid} belongs to {it['store']}, not {sid}")
+        if x["status"] not in ("listed", "not_listed", "store_only", "unsure"):
+            sys.exit(f"availability.json: unknown status {x['status']} of {iid}")
+        if x["status"] == "listed":
+            it["links"] = x["links"]
+            if it.get("note"):  # written before the listing was read
+                it["note"] = _DOUBT.sub("", it["note"]).strip() or None
+        elif x["status"] == "not_listed":
+            if it["category"] not in complete:
+                problems.append(f"{iid} {it['label']}: not listed, but the {sid} listing of {it['category']} is incomplete; still shown")
+            else:
+                hidden.append(iid)
+_h = set(hidden)
+researched = items  # the photo scanner also knows packs that a shop no longer lists
+items = [i for i in items if i["id"] not in _h]
+print(f"{len(hidden)} entries hidden: not in the shop's listing")
+
+# Pack photos (research/images.json, made by hand-checked selection): entry id -> photo in public/products, from Open Food Facts
+if (R / "images.json").exists():
+    _img = json.loads((R / "images.json").read_text())["entries"]
+    for i in items:
+        if g := _img.get(i["id"]):
+            if not (ROOT / "public" / "products" / f"{g['ean']}.webp").exists():
+                sys.exit(f"images.json: public/products/{g['ean']}.webp is missing")
+            i["image"] = {k: g[k] for k in ("ean", "name", "w", "h")}
 
 ids = Counter(i["id"] for i in items)
 dupes = [k for k, v in ids.items() if v > 1]
@@ -372,6 +422,8 @@ catalog = {
     "categoryNotes": CATEGORY_NOTES,
     # assortment checked later than `generated` (research/store-salad.md, store-snack.md, store-soup-sauce.md)
     "categoryStand": CATEGORY_STAND,
+    # shops whose own online listing was compared entry by entry, with the date it was read
+    "listings": {sid: a["read"] for sid, a in AVAIL["stores"].items()},
     "items": items,
 }
 (ROOT / "data" / "shop-catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")
@@ -409,9 +461,10 @@ def norm_key(s):
 for r in kompass_src["ratings"]:
     add_scan(r["category"], r["label"].replace("CH- Tierwohl", "CH-Tierwohl"), GRADE_KEY[r["grade"]], r["points"],
              citations=[{"title": f"STS-Label-Kompass: {r['label']}", "url": r["url"]}])
-for i in items:
+for i in researched:
     if i["category"] not in SCAN_TYPES or not i.get("grade") or i["kind"] not in ("direct", "mapped", "floor"):
-        continue
+        if not (i["kind"] == "derived" and i.get("grade") and i["category"] in ("milk", "eggs")):  # plain milk and eggs: the ingredient is the product
+            continue
     if i["kind"] == "direct" and norm_key(i["label"]) == norm_key(i.get("ratedAs") or ""):
         continue
     notes = f"Bewertet als {i['ratedAs']}." if i.get("ratedAs") else None

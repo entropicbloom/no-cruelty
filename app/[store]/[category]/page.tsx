@@ -21,6 +21,7 @@ import {
   getView,
   itemsOf,
   ranking,
+  relatedSorts,
   sortsWithItems,
   standDate,
   welfareScore,
@@ -63,7 +64,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
   const { cat } = view;
 
   const { ranked: items, sts, ali, plant, estimated, wild, unrated, best, rest } = ranking(itemsOf(store.id, view));
-  const sorts = view.sort ? [] : sortsWithItems(store.id, cat.id);
+  const sorts = view.sort ? [] : [...sortsWithItems(store.id, cat.id), ...relatedSorts(store.id, cat.id)];
   const note = catalog.categoryNotes[cat.id];
   const usedSources = [...new Set(items.map((i) => i.sourceId).filter(Boolean))] as string[];
   const law = CH_LAW_POINTS[cat.id];
@@ -175,7 +176,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
         {note && <p>{note}</p>}
         <p>
           Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Sortiment Stand{" "}
-          {new Date(standDate(cat.id)).toLocaleDateString("de-CH")}, kann je nach Filiale abweichen.
+          {new Date(standDate(store.id, cat.id)).toLocaleDateString("de-CH")}, kann je nach Filiale abweichen.
         </p>
         {usedSources.length > 0 && (
           <p>
@@ -212,7 +213,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
             name: `${view.name} bei ${store.name}, nach Tierwohl sortiert`,
             url: `${SITE}/${store.id}/${view.id}`,
             inLanguage: "de-CH",
-            dateModified: standDate(cat.id),
+            dateModified: standDate(store.id, cat.id),
             itemListOrder: "https://schema.org/ItemListOrderDescending",
             numberOfItems: items.length,
             itemListElement: [...best, ...rest, ...(sts.length ? ali : []), ...plant, ...estimated, ...wild, ...unrated].map((it, i) => ({
@@ -432,8 +433,31 @@ function Body({ it }: { it: ShopItem }) {
   const src = it.sourceId ? sourceById.get(it.sourceId) : undefined;
   const meta = [it.origin, kindLine(it)].filter(Boolean).join(", ");
   return (
-    <div className="space-y-2 border-t border-line px-4 pb-4 pt-3 text-[14.5px] leading-snug">
-      {it.examples && <p>{it.examples}</p>}
+    <div className="flow-root space-y-2 border-t border-line px-4 pb-4 pt-3 text-[14.5px] leading-snug">
+      {it.image && (
+        <figure className="float-right ml-3 mb-1 w-24">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={`/products/${it.image.ean}.webp`}
+            alt={`Packung: ${it.image.name}`}
+            width={it.image.w}
+            height={it.image.h}
+            loading="lazy"
+            className="h-auto w-full rounded-md"
+          />
+          <figcaption className="mt-1 text-[11px] leading-tight text-muted">
+            Foto:{" "}
+            <a href={`https://world.openfoodfacts.org/product/${it.image.ean}`} target="_blank" rel="noreferrer" className={A}>
+              Open Food Facts
+            </a>
+            ,{" "}
+            <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de" target="_blank" rel="noreferrer" className={A}>
+              CC BY-SA
+            </a>
+          </figcaption>
+        </figure>
+      )}
+      {it.examples && !it.links?.length && <p>{it.examples}</p>}
       {meta && <p className="text-muted">{meta}</p>}
       <Explanation it={it} srcName={src?.name} srcUrl={it.sourceUrl ?? src?.url} />
       {it.basis && (
@@ -463,9 +487,22 @@ function Body({ it }: { it: ShopItem }) {
           {it.confidence === "low" ? "Unsicher: Label oder Herkunft auf der Packung nicht eindeutig belegt." : "Teilweise belegt: bitte Packung prüfen."}
         </p>
       )}
+      {it.links && it.links.length > 0 && (
+        <p>
+          Bei {getStore(it.store)?.name}:{" "}
+          {it.links.map((l, i) => (
+            <span key={l.url}>
+              {i > 0 && ", "}
+              <a href={l.url} target="_blank" rel="noreferrer" className={A}>
+                {l.name}
+              </a>
+            </span>
+          ))}
+        </p>
+      )}
       {it.evidence.length > 0 && (
         <p className="text-[13px] text-muted">
-          Im Sortiment laut{" "}
+          {it.links?.length ? "Belege: " : "Im Sortiment laut "}
           {byHost(it.evidence.slice(0, 4)).map(([h, urls], i) => (
             <span key={h}>
               {i > 0 && ", "}

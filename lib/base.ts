@@ -4,7 +4,7 @@ import taxonomy from "./taxonomy.json";
 export type StoreId = "migros" | "coop" | "aldi" | "lidl" | "denner";
 export type Grade = "SEHR_GUT" | "GUT" | "AUSREICHEND" | "UNBEFRIEDIGEND";
 export type AnimalKey = "cow" | "calf" | "pig" | "hen" | "turkey" | "sheep" | "rabbit" | "fish";
-export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "sausage" | "noodle" | "mayo" | "creamcheese" | "sandwich" | "meal" | "salad" | "snack" | "soup" | "sushi" | "ramen" | "pizza" | "burger" | "ice" | "drink" | "chocolate" | "gummy" | "croissant" | "baby";
+export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "sausage" | "noodle" | "mayo" | "creamcheese" | "sandwich" | "meal" | "salad" | "snack" | "soup" | "sushi" | "ramen" | "pizza" | "burger" | "ice" | "drink" | "chocolate" | "gummy" | "croissant" | "baby" | "protein";
 
 /**
  * direct  : the pack carries a label the source rates for this product type
@@ -42,6 +42,10 @@ export interface ShopItem {
   basisUrl?: string | null;
   note?: string | null;
   evidence: string[];
+  /** Product pages in the shop's own listing (research/availability.json) */
+  links?: { name: string; url: string }[];
+  /** Photo of a pack from Open Food Facts (CC BY-SA 3.0): public/products/<ean>.webp, size in pixels */
+  image?: { ean: string; name: string; w: number; h: number };
   confidence: "high" | "medium" | "low";
   /** Wild fish: stated catch method */
   catch?: string | null;
@@ -64,6 +68,8 @@ export interface Category {
   animal: AnimalKey;
   product?: ProductKey;
   keywords: string[];
+  /** Its page also shows the items of other categories that carry one of its sorts (a protein yogurt under High Protein) */
+  collects?: boolean;
   sorts?: Sort[];
 }
 
@@ -73,6 +79,8 @@ export interface Sort {
   name: string;
   keywords?: string[];
   product?: ProductKey;
+  /** Further categories whose page links to this sort */
+  alsoIn?: string[];
 }
 
 export const CATEGORIES = taxonomy.categories as Category[];
@@ -83,8 +91,6 @@ export const GRADE_NAMES: Record<Grade, string> = {
   AUSREICHEND: "Ausreichend",
   UNBEFRIEDIGEND: "Unbefriedigend",
 };
-
-export const GRADE_ORDER: Grade[] = ["SEHR_GUT", "GUT", "AUSREICHEND", "UNBEFRIEDIGEND"];
 
 export const GRADE_COLOR: Record<Grade, string> = {
   SEHR_GUT: "#3b7a3a",
@@ -167,7 +173,7 @@ export function bestTitle(points: number | null | undefined): string {
 export const CH_LAW_POINTS: Record<string, number> = {
   beef: 36, veal: 36, pork: 35, chicken: 42, turkey: 42, lamb: 35, charcuterie: 35,
   milk: 39, cream_butter: 39, cheese: 39, cream_cheese: 39, yogurt_quark: 39, eggs: 40, egg_products: 40, mayonnaise: 40,
-  milk_drinks: 39, ice_cream: 39, chocolate: 39,
+  milk_drinks: 39, protein: 39, ice_cream: 39, chocolate: 39,
 };
 
 /**

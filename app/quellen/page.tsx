@@ -1,7 +1,7 @@
 import { AnimalGlyph } from "../../components/Animals";
 import BackLink from "../../components/BackLink";
 import { JsonLd } from "../../components/JsonLd";
-import { catalog, laterStands, listDe } from "../../lib/shop";
+import { catalog, laterStands, listDe, listingText } from "../../lib/shop";
 import { SITE, SITE_NAME, pageMetadata } from "../../lib/seo";
 
 const dateDe = (d: string) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
@@ -188,6 +188,23 @@ export default function Quellen() {
           {dateDe(catalog.generated)} aus Online-Shops, Produktseiten und Berichten der Händler erhoben
           {laterStands().map(([d, names]) => `, für ${listDe(names)} am ${dateDe(d)}`).join("")}. Jeder Eintrag verlinkt seine Belege. Das Angebot
           wechselt und unterscheidet sich zwischen Filialen. Unsichere Einträge sind beim Aufklappen markiert.
+        </p>
+        <p>{listingText()}</p>
+      </section>
+
+      <section className="mt-9 space-y-3">
+        <h2 className="text-[20px] font-semibold tracking-[-0.01em]">Fotos</h2>
+        <p>
+          Die Packungsfotos stammen von{" "}
+          <a className={A} href="https://ch.openfoodfacts.org/" target="_blank" rel="noreferrer">
+            Open Food Facts
+          </a>
+          , einer offenen Datenbank, und stehen unter der Lizenz{" "}
+          <a className={A} href="https://creativecommons.org/licenses/by-sa/3.0/deed.de" target="_blank" rel="noreferrer">
+            CC BY-SA 3.0
+          </a>
+          . Wir haben sie verkleinert und wo nötig gedreht, die kleinen Fassungen stehen unter derselben Lizenz. Bei jedem
+          Foto ist das Produkt verlinkt. Es zeigt ein Beispiel aus dem Eintrag, die Packung kann inzwischen anders aussehen.
         </p>
       </section>
 

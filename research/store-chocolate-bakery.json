@@ -1015,13 +1015,15 @@
    {
     "ingredient": "Milch",
     "species": "milk",
-    "standard": "CH-Bio ohne Knospe",
-    "origin": "Schweizer Bio-Produktion"
+    "standard": "Knospe",
+    "origin": "Schweiz (Label «Bio Suisse Knospe» auf Migipedia)"
    }
   ],
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
+   "https://migipedia.migros.ch/de/100167900000",
+   "https://migipedia.migros.ch/de/100168000000",
    "https://world.openfoodfacts.org/product/7613312389157"
   ],
   "products": [
@@ -1034,8 +1036,8 @@
    }
   ],
   "replaces": [],
-  "confidence": "medium",
-  "note": "Zutaten: Vollmilchpulver «Aus Schweizer Bio-Produktion». Vorne auf der Packung (2023) keine Knospe."
+  "confidence": "high",
+  "note": "Migipedia (2026-12-22): Label «Bio Knospe», Vollmilchpulver aus der Schweiz. Zutaten: Vollmilchpulver «Aus Schweizer Bio-Produktion». Vorne auf der Packung (2023) keine Knospe."
  },
  {
   "store": "migros",

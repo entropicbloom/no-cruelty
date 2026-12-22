@@ -54,11 +54,13 @@ RX = {
     "bouillon": r"bouillon|brühe|\bfond\b", "bratensauce": r"bratensauce|\bjus\b|sauce brune|demi.?glace", "suppen": r"suppe|soup", "bolognese": r"bolognese|rag[uù]",
     "pesto": r"pesto", "carbonara": r"carbonara|rahmsauce|formaggi|cream ?sauce|sauce[^,]*cr[eè]me", "kaesesauce": r"käsesauce|cheddar|cheese|nacho",
     # Milchprodukte
-    "joghurt": r"joghurt|jogurt|yog[h]?urt|activia|\blc1\b|hirz", "skyr": r"skyr", "quark": r"quark", "joghurtdrink": r"actimel|kefir|trinkjog|jog[h]?urt ?drink|drink|yakult",
+    "joghurt": r"joghurt|jogurt|yog[h]?urt|activia|\blc1\b|hirz", "skyr": r"skyr", "quark": r"quark", "bifidus": r"bifidus|\blc1\b|activia", "kefir": r"kefir", "joghurt-griechisch": r"griech|greek|yaos|fage|oikos", "joghurt-schaf-ziege": r"schaf|ziege|büffel",
+    "birchermuesli": r"bircherm", "petit-suisse": r"petit suisse|fruchtzwerge|jamadu", "joghurtdrink": r"actimel|trinkjog|jog[h]?urt ?drink|drink|yakult",
     "tiramisu": r"tiramis", "panna-cotta": r"panna ?cotta", "pudding": r"pudding|crème|creme|flan|danette|köpfli|dessert", "mousse": r"mousse", "creme-brulee": r"cr[eè]me br[uû]l[eé]e", "milchreis": r"milchreis|griess|reisdessert",
-    "mascarpone": r"mascarpone|ricotta", "huettenkaese": r"hüttenkäse|cottage", "butter": r"butter", "rahm": r"rahm|crème fraîche|creme fraiche|sahne",
+    "mascarpone": r"mascarpone|ricotta", "huettenkaese": r"hüttenkäse|cottage", "streichfrischkaese": r"philadelphia|cantadou|boursin|st\.? môret|gala\b|frischkäse", "butter": r"butter", "kaffeerahm": r"kaffeerahm", "sauerrahm": r"sauerrahm|sauerhalbrahm|crème fraîche|creme fraiche", "rahm": r"(?<!sauer)(?<!kaffee)rahm|sahne",
     "spaetzli": r"spätzl|spätzle|chnöpfli|knöpfli", "eierteigwaren": r"teigwaren|nudeln|eiernudel|hörnli|lasagneblätter|pasta",
-    "freilandeier": r"freiland|free.?range", "bodenhaltung": r"boden",
+    "vollmilch": r"vollmilch", "drinkmilch": r"milchdrink|drink|magermilch", "laktosefreie-milch": r"laktosefrei|free from|aha!", "buttermilch": r"buttermilch", "ziegenmilch": r"ziege|schaf",
+    "gekochte-eier": r"gekocht|picknick", "freilandeier": r"freiland|free.?range", "bodenhaltung": r"boden",
     # Fisch
     "lachs": r"(?<!see)lachs(?!forelle)|salmon", "thunfisch": r"thunfisch|thon\b|tonno|tuna|rio mare", "crevetten": r"crevette|garnele|shrimp|scampi", "forelle": r"forelle",
     "fischstaebchen": r"stäbchen|knusperli|paniert|schlemmerfilet|filets? gourmet|fish ?&? ?chips", "kabeljau": r"kabeljau|dorsch|seelachs|pollock|\bcod\b",

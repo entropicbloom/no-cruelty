@@ -357,6 +357,17 @@ export const DrinkBig = (p: P) => (
   </Svg>
 );
 
+export const ProteinBig = (p: P) => (
+  <Svg {...p}>
+    <path d="M15.500 13h17l-1.800 19.500a1.800 1.800 0 0 1-1.800 1.600h-9.800a1.800 1.800 0 0 1-1.800-1.600Z" fill="#fbfcf8" />
+    <path d="M16.300 21.500h15.400l-1 11a1.800 1.800 0 0 1-1.800 1.600h-9.800a1.800 1.800 0 0 1-1.800-1.600Z" fill="#d9b48c" />
+    <path d="M15.500 13h17l-1.800 19.500a1.800 1.800 0 0 1-1.800 1.600h-9.800a1.800 1.800 0 0 1-1.800-1.600Z" {...S} />
+    <path d="M14.500 7.500h19V13h-19Z" fill="#8fb3c9" {...S} />
+    <path d="M26.500 7.500V3h5v4.500" fill="#fbfcf8" {...S} />
+    <path d="M21.500 27.500h5M20.500 25v5M27.500 25v5" {...S} />
+  </Svg>
+);
+
 export const ChocolateBig = (p: P) => (
   <Svg {...p}>
     <g transform="rotate(-12 24 18)">
@@ -420,7 +431,7 @@ export const BookIcon = ({ size = 28 }: { size?: number }) => (
 // ---------- lookup by key ----------
 
 const ANIMALS = { cow: Cow, calf: Calf, pig: Pig, hen: Hen, turkey: Turkey, sheep: Sheep, rabbit: Rabbit, fish: Fish };
-const PRODUCTS_BIG = { milk: MilkBig, cheese: CheeseBig, butter: ButterBig, yogurt: YogurtBig, egg: EggsBig, sausage: SausageBig, noodle: NoodleBig, mayo: MayoBig, creamcheese: CreamCheeseBig, sandwich: SandwichBig, meal: MealBig, salad: SaladBig, snack: SnackBig, soup: SoupBig, sushi: SushiBig, ramen: RamenBig, pizza: PizzaBig, burger: BurgerBig, ice: IceBig, drink: DrinkBig, chocolate: ChocolateBig, gummy: GummyBig, croissant: CroissantBig, baby: BabyBig };
+const PRODUCTS_BIG = { milk: MilkBig, cheese: CheeseBig, butter: ButterBig, yogurt: YogurtBig, egg: EggsBig, sausage: SausageBig, noodle: NoodleBig, mayo: MayoBig, creamcheese: CreamCheeseBig, sandwich: SandwichBig, meal: MealBig, salad: SaladBig, snack: SnackBig, soup: SoupBig, sushi: SushiBig, ramen: RamenBig, pizza: PizzaBig, burger: BurgerBig, ice: IceBig, drink: DrinkBig, chocolate: ChocolateBig, gummy: GummyBig, croissant: CroissantBig, baby: BabyBig, protein: ProteinBig };
 
 export function AnimalGlyph({ animal, size = 48, className, style }: { animal: keyof typeof ANIMALS; size?: number; className?: string; style?: React.CSSProperties }) {
   const C = ANIMALS[animal];

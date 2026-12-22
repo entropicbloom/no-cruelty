@@ -1128,22 +1128,6 @@
    ]
   },
   {
-   "productType": "beef",
-   "label": "Rindfleisch Uruguay",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 51
-   },
-   "notes": "Bewertet als Weltweit ohne geprüfte Standards.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-weltweit-ohne-gepruefte-standards/"
-    }
-   ],
-   "caveat": "Nur als Aktion; Verfügbarkeit 2026 nicht bestätigt."
-  },
-  {
    "productType": "veal",
    "label": "IP-SUISSE Kalb",
    "tier": "GUT",
@@ -1365,8 +1349,7 @@
      "title": "STS-Label-Kompass",
      "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-weltweit-ohne-gepruefte-standards/"
     }
-   ],
-   "caveat": "Nur alte Belege; aktuelle Verfügbarkeit unklar."
+   ]
   },
   {
    "productType": "eggs",
@@ -1427,8 +1410,7 @@
      "title": "STS-Label-Kompass",
      "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-demeter/"
     }
-   ],
-   "caveat": "Verfügbarkeit nicht bestätigt."
+   ]
   },
   {
    "productType": "eggs",
@@ -1464,40 +1446,6 @@
   },
   {
    "productType": "milk",
-   "label": "Aus der Region IP-SUISSE Wiesenmilch",
-   "tier": "GUT",
-   "metrics": {
-    "points": 18
-   },
-   "notes": "Bewertet als IP-Suisse Wiesenmilch.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
-    }
-   ]
-  },
-  {
-   "productType": "milk",
-   "label": "Migros Bio Milch",
-   "tier": "GUT",
-   "metrics": {
-    "points": 19
-   },
-   "notes": "Bewertet als Knospe (Bio-Suisse). Zuordnung: Migros: In der Schweiz verarbeitete Migros-Bio-Produkte tragen die Bio-Suisse-Knospe (15.08.2024).",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
-    },
-    {
-     "title": "Beleg für die Zuordnung",
-     "url": "https://corporate.migros.ch/en/news/migros-focuses-on-swiss-organic-farming"
-    }
-   ]
-  },
-  {
-   "productType": "milk",
    "label": "Demeter Vollmilch",
    "tier": "GUT",
    "metrics": {
@@ -1510,46 +1458,6 @@
      "url": "https://sts-label-kompass.ch/label-produkt/milch-demeter/"
     }
    ]
-  },
-  {
-   "productType": "milk",
-   "label": "M-Budget Milch",
-   "tier": "GUT",
-   "metrics": {
-    "points": 18
-   },
-   "notes": "Bewertet als IP-Suisse Wiesenmilch. Zuordnung: Migros: Seit 2022 ist IP-Suisse Wiesenmilch Mindeststandard für Migros-Trinkmilch; die Packung trägt das IP-SUISSE-Label.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
-    },
-    {
-     "title": "Beleg für die Zuordnung",
-     "url": "https://corporate.migros.ch/en/story/minimum-standards-meadow-milk"
-    }
-   ],
-   "caveat": "Die Packung trägt IP-SUISSE; die alte M-Budget-Bewertung ist überholt."
-  },
-  {
-   "productType": "milk",
-   "label": "Heidi Milch",
-   "tier": "GUT",
-   "metrics": {
-    "points": 18
-   },
-   "notes": "Bewertet als IP-Suisse Wiesenmilch. Zuordnung: Migros: Seit 2022 ist IP-Suisse Wiesenmilch Mindeststandard für Migros-Trinkmilch; die Packung trägt das IP-SUISSE-Label.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
-    },
-    {
-     "title": "Beleg für die Zuordnung",
-     "url": "https://corporate.migros.ch/en/story/minimum-standards-meadow-milk"
-    }
-   ],
-   "caveat": "Die Packung trägt IP-SUISSE; die alte Heidi-Bewertung ist überholt."
   },
   {
    "productType": "beef",
@@ -2176,25 +2084,6 @@
   },
   {
    "productType": "milk",
-   "label": "Naturaplan Bio Milch",
-   "tier": "GUT",
-   "metrics": {
-    "points": 19
-   },
-   "notes": "Bewertet als Knospe (Bio-Suisse). Zuordnung: Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
-    },
-    {
-     "title": "Beleg für die Zuordnung",
-     "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
-    }
-   ]
-  },
-  {
-   "productType": "milk",
    "label": "Naturaplan Demeter Bio Milch",
    "tier": "GUT",
    "metrics": {
@@ -2207,22 +2096,6 @@
      "url": "https://sts-label-kompass.ch/label-produkt/milch-demeter/"
     }
    ]
-  },
-  {
-   "productType": "milk",
-   "label": "Coop Milch IP-SUISSE",
-   "tier": "GUT",
-   "metrics": {
-    "points": 18
-   },
-   "notes": "Bewertet als IP-Suisse Wiesenmilch.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
-    }
-   ],
-   "caveat": "Nicht für jede Packung geprüft."
   },
   {
    "productType": "milk",
@@ -2445,21 +2318,6 @@
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Laut Aldi von IP-Suisse-Höfen, Wiesenmilch aber nicht angegeben. Falls IP-Suisse Wiesenmilch: Gut."
   },
   {
-   "productType": "milk",
-   "label": "Saveurs Suisses Milch",
-   "tier": "AUSREICHEND",
-   "metrics": {
-    "points": 38
-   },
-   "notes": "Bewertet als Suisse Garantie.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/"
-    }
-   ]
-  },
-  {
    "productType": "beef",
    "label": "Qualité Suisse Bio-Weiderind",
    "tier": "SEHR_GUT",
@@ -2669,57 +2527,6 @@
     }
    ],
    "caveat": "Terra Natura ist nicht separat bewertet. Laut Packung stammen die Eier von IP-Suisse-Höfen."
-  },
-  {
-   "productType": "eggs",
-   "label": "Qualité Suisse Eier Bodenhaltung",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 40
-   },
-   "notes": "Bewertet als CH-Gesetzgebung.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
-    }
-   ],
-   "caveat": "Suisse Garantie nicht bestätigt; falls vorhanden: Ausreichend."
-  },
-  {
-   "productType": "milk",
-   "label": "Terra Natura Milch",
-   "tier": "GUT",
-   "metrics": {
-    "points": 18
-   },
-   "notes": "Bewertet als IP-Suisse Wiesenmilch. Zuordnung: Lidl Terra Natura Milchprodukte stammen laut Packung von IP-SUISSE ('IP-SUISSE mit Mengenausgleich').",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
-    },
-    {
-     "title": "Beleg für die Zuordnung",
-     "url": "https://gesagt-getan.lidl.ch/de/stories/terra-natura-schweizer-produkte-mit-gutem-gewissen-geniessen"
-    }
-   ],
-   "caveat": "Mit Mengenausgleich: Die Milch in der Packung stammt nicht zwingend von IP-Suisse-Höfen."
-  },
-  {
-   "productType": "milk",
-   "label": "Qualité Suisse Milch",
-   "tier": "AUSREICHEND",
-   "metrics": {
-    "points": 38
-   },
-   "notes": "Bewertet als Suisse Garantie.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/"
-    }
-   ]
   },
   {
    "productType": "beef",
@@ -3018,18 +2825,403 @@
   },
   {
    "productType": "milk",
-   "label": "Denner Milch",
+   "label": "Migros Bio Milch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse), Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Knospe). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Aus der Region Gruyère Bio Milchdrink",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse), Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Knospe). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Aus der Region IP-SUISSE Milch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (IP-Suisse). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Aus der Region Diemtigtaler Bergmilch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (IP-Suisse). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Valflora Milch",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "M-Budget Milch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (IP-Suisse). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Heidi Bergmilch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (IP-Suisse). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "aha! Milch laktosefrei",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "TerraSuisse Wiesenmilch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (IP-Suisse). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Aus der Region Beerenmix Buttermilch",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Aus der Region Vollmilch Past",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Naturaplan Bio Vollmilch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse), Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Knospe). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Naturaplan Bio Milchdrink",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse), Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Knospe). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Free From Bio Milchdrink laktosefrei",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse), Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Knospe). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Free From Milch laktosefrei",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Coop Vollmilch IP-Suisse",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (IP-Suisse). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Coop Milchdrink IP-Suisse",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (IP-Suisse). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Naturaplan Bio Buttermilch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse), Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Knospe). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Milfina Milch Suisse Garantie",
    "tier": "AUSREICHEND",
    "metrics": {
     "points": 38
    },
-   "notes": "Bewertet als Suisse Garantie.",
+   "notes": "Bewertet als Suisse Garantie, Milch.",
    "citations": [
     {
      "title": "STS-Label-Kompass",
      "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/"
     }
-   ]
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Suisse Garantie). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Saveurs Suisses Drinkmilch 2.5 %",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 38
+   },
+   "notes": "Bewertet als Suisse Garantie, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Suisse Garantie). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Qualité Suisse Milch mit Terra-Natura-Logo",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (IP-Suisse). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Qualité Suisse Milch UHT, Magermilch und laktosefrei",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 38
+   },
+   "notes": "Bewertet als Suisse Garantie, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Suisse Garantie). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Qualité Suisse Vollmilch pasteurisiert",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Denner Milch laktosefrei",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 38
+   },
+   "notes": "Bewertet als Suisse Garantie, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Suisse Garantie). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Denner Milch",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 38
+   },
+   "notes": "Bewertet als Suisse Garantie, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-suisse-garantie/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Suisse Garantie). Übernommen von dieser Zutat."
   },
   {
    "productType": "milk",
@@ -3038,13 +3230,330 @@
    "metrics": {
     "points": 19
    },
-   "notes": "Bewertet als Knospe (Bio-Suisse).",
+   "notes": "Bewertet als Knospe (Bio-Suisse), Milch.",
    "citations": [
     {
      "title": "STS-Label-Kompass",
      "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
     }
-   ]
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Knospe). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "eggs",
+   "label": "Migros Picknick-Eier Schweiz Freiland",
+   "tier": "GUT",
+   "metrics": {
+    "points": 21
+   },
+   "notes": "Bewertet als IP-Suisse, Eier.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ip-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Eier (IP-Suisse). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "eggs",
+   "label": "Migros Bio Schweizer Picknick-Eier",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 6
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse), Eier.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Eier (Knospe). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "eggs",
+   "label": "Naturaplan Bio Pic-Nic Eier",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 6
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse), Eier.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Eier (Knospe). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "eggs",
+   "label": "Naturafarm Pic-Nic Eier und Ostereier",
+   "tier": "SEHR_GUT",
+   "metrics": {
+    "points": 13
+   },
+   "notes": "Bewertet als Coop Naturafarm, Eier.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-coop-naturafarm/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Eier (Coop Naturafarm). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "eggs",
+   "label": "Coop Salat-Ei Pic-Nic Schweiz Bodenhaltung",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Eier.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "eggs",
+   "label": "Aldi Schweizer Eier Bodenhaltung",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 34
+   },
+   "notes": "Bewertet als Suisse Garantie Bodenhaltung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-suisse-garantie-bodenhaltung/"
+    }
+   ],
+   "floor": true,
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Laut Produktangaben: Eier (Suisse Garantie). Übernommen von dieser Zutat. Das Label ist für diese Tierart nicht bewertet, gezeigt ist der Mindestwert."
+  },
+  {
+   "productType": "eggs",
+   "label": "Qualité Suisse Schweizer Eier Bodenhaltung",
+   "tier": "AUSREICHEND",
+   "metrics": {
+    "points": 34
+   },
+   "notes": "Bewertet als Suisse Garantie Bodenhaltung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-suisse-garantie-bodenhaltung/"
+    }
+   ],
+   "floor": true,
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Laut Produktangaben: Eier (Suisse Garantie). Übernommen von dieser Zutat. Das Label ist für diese Tierart nicht bewertet, gezeigt ist der Mindestwert."
+  },
+  {
+   "productType": "chicken",
+   "label": "Deluxe Maispoulet",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 42
+   },
+   "notes": "Bewertet als CH-Gesetzgebung. Zuordnung: Lidl Schweiz, Medienmitteilung vom 16.03.2023: Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://www.presseportal.ch/de/pm/100016795/100904467"
+    }
+   ],
+   "floor": true,
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Herkunft nicht gelesen. Lidl gibt an, dass alles frische Geflügel, auch aus Import, seit 2023 mindestens das STS-Tierwohlrating C erreicht. Gezeigt ist deshalb das Schweizer Gesetz als Mindestwert. Das ist eine Angabe von Lidl, vom STS nicht geprüft."
+  },
+  {
+   "productType": "chicken",
+   "label": "Deluxe und Carnesi Maispoulet",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 42
+   },
+   "notes": "Bewertet als CH-Gesetzgebung. Zuordnung: Lidl Schweiz, Medienmitteilung vom 16.03.2023: Frischgeflügel inklusive Import mindestens STS-Tierwohlrating C.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://www.presseportal.ch/de/pm/100016795/100904467"
+    }
+   ],
+   "floor": true,
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Fleisch aus Österreich laut Packung, die das STS-Tierwohlrating C zeigt. Lidl gibt an, dass alles frische Geflügel, auch aus Import, seit 2023 mindestens das STS-Tierwohlrating C erreicht. Gezeigt ist deshalb das Schweizer Gesetz als Mindestwert. Das ist eine Angabe von Lidl, vom STS nicht geprüft."
+  },
+  {
+   "productType": "eggs",
+   "label": "Eier aus dem Wallis",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Eier.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "eggs",
+   "label": "Cocor Schweizer Freilandeier",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Eier.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "eggs",
+   "label": "Golden Egg Freilandeier CH",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Eier.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "eggs",
+   "label": "Country Thomy Snack-Box Eier CH",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 40
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Eier.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Emmi good day laktosefreie Milch",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "natürli Milch",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Aus der Region Züribieter Milchdrink",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "M-Classic Vita Milch Calcium",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Emmi Good Day Milk Drink laktosefrei",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
+   "label": "Valflora Milch pasteurisiert und Magermilch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 18
+   },
+   "notes": "Bewertet als IP-Suisse Wiesenmilch, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (IP-Suisse). Übernommen von dieser Zutat."
   },
   {
    "productType": "beef",

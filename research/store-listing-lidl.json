@@ -1,0 +1,4791 @@
+[
+ {
+  "store": "lidl",
+  "category": "baby",
+  "brandLabel": "HiPP Bio Menü Tomate-Mozzarella",
+  "sorts": [
+   "babybrei"
+  ],
+  "examples": [
+   "HiPP Bio Pasta Bambini Spaghetti"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Mozzarella",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Bio-Produkt)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19776/s/hipp-bio-pasta-bambini-spaghetti-5113574/category/73/"
+  ],
+  "products": [
+   {
+    "name": "HiPP Bio Pasta Bambini Spaghetti",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19776/s/hipp-bio-pasta-bambini-spaghetti-5113574/category/73/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Lidl nennt «Tomate, Mozzarella»; das Foto zeigt HiPP Bio Rigatoni Napoli mit neuer Rezeptur. Zutatenliste nicht gelesen. Herstellland nicht belegt."
+ },
+ {
+  "store": "lidl",
+  "category": "baby",
+  "brandLabel": "HiPP Bio Kinderriegel mit Milchzutat",
+  "sorts": [
+   "babysnack"
+  ],
+  "examples": [
+   "HiPP Bio Elefanten-Riegel",
+   "HiPP Bio Leoparden Riegel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter, Joghurt",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Bio-Produkt)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19773/s/hipp-bio-elefanten-riegel-5113564/category/73/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19772/s/hipp-bio-leoparden-riegel-5113563/category/73/",
+   "https://www.dm.de/p/d/1533501/",
+   "https://www.dm.de/p/d/1706662/hipp-fruchtriegel-joghurt-kirsch-in-banane-ab-1-jahr"
+  ],
+  "products": [
+   {
+    "name": "HiPP Bio Elefanten-Riegel",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19773/s/hipp-bio-elefanten-riegel-5113564/category/73/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "HiPP Bio Leoparden Riegel",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19772/s/hipp-bio-leoparden-riegel-5113563/category/73/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Elefanten-Riegel mit Butterkeks (Butter), Leoparden Riegel mit Magermilchjoghurtpulver, gelesen in Suchauszügen der Produktseiten von dm (2026-12-22); beim Leoparden Riegel dort «Hergestellt in Deutschland». Für den Elefanten-Riegel ist das Herstellland nicht belegt. Herkunft der Milch nicht genannt. Bio-Logo auf der Packung."
+ },
+ {
+  "store": "lidl",
+  "category": "baby",
+  "brandLabel": "HiPP Bio Quetschbeutel mit Joghurt",
+  "sorts": [
+   "babybrei"
+  ],
+  "examples": [
+   "HiPP Bio Quetschbeutel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Joghurt",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Bio-Produkt)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19759/s/hipp-bio-quetschbeutel-5113557/category/73/"
+  ],
+  "products": [
+   {
+    "name": "HiPP Bio Quetschbeutel",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19759/s/hipp-bio-quetschbeutel-5113557/category/73/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Packungsfoto: Bircher Müesli, «mit Joghurt verfeinert», Bio-Logo. Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Confiserie Firenze Cheesecake",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Apfelkuchen Cheesecake"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Frischkäse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19421/s/apfelkuchen-cheesecake-0058566/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Apfelkuchen Cheesecake",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19421/s/apfelkuchen-cheesecake-0058566/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Verpackung trägt «Cheesecake» (Foto bei Lidl). Die gleiche Lidl-Seite führt auch einen Apfelkuchen, für den nichts belegt ist. Zutatenliste nicht gelesen, Ei nicht belegt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Stabinger Ricottatorten",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Stabinger Ricottatorten"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Ricotta",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/17800/s/stabinger-ricottatorten-5012111/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Stabinger Ricottatorten",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/17800/s/stabinger-ricottatorten-5012111/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Ricotta aus dem Namen und der Packung (Tortina); Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Tastino Buttercroissants und Pains au Chocolat",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "Croissants"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21548/s/croissants-1014598/category/67/"
+  ],
+  "products": [
+   {
+    "name": "Croissants",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21548/s/croissants-1014598/category/67/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Untertitel bei Lidl: «Pain au Chocolat / Buttercroissant». Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Confiserie Firenze Mini Windbeutel",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Mini Windbeutel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm, Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Eier aus Bodenhaltung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/17478/s/mini-windbeutel-0218811/category/67/",
+   "https://world.openfoodfacts.org/product/20316655"
+  ],
+  "products": [
+   {
+    "name": "Mini Windbeutel",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/17478/s/mini-windbeutel-0218811/category/67/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "20316655"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Foto 2025): Rahm, Magermilch, Ei aus Bodenhaltung. Die Haltungsangabe zum Ei ist keine Herkunftsangabe."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Berliner gefüllt (Offenbackwaren)",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Nuss-Nougat Berliner",
+   "Berliner mit Mehrfruchtfüllung",
+   "Pistazienberliner"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch-, Molken- und Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Eier aus Bodenhaltung)"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18973/s/nuss-nougat-berliner-0215518/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11585/s/berliner-mit-mehrfruchtfuellung-0114732/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21923/s/pistazienberliner-1006472/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Nuss-Nougat Berliner",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18973/s/nuss-nougat-berliner-0215518/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Berliner mit Mehrfruchtfüllung",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11585/s/berliner-mit-mehrfruchtfuellung-0114732/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Pistazienberliner",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21923/s/pistazienberliner-1006472/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Nuss-Nougat-, Mehrfrucht- und Pistazienberliner. Zutaten und Herstellland auf der Seite von sortiment.lidl.ch gelesen (2026-12-22). Herkunft von Milch, Butter und Ei nicht genannt. Die Haltungsangabe zum Ei ist keine Herkunftsangabe."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Donuts (Offenbackwaren)",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Schoko-Donut",
+   "Mini Donut Zimt-Zucker",
+   "Vanille Donut gefüllt"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilch-, Magermilch- und Molkenpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland oder Belgien",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15616/s/schoko-donut-0182155/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13863/s/mini-donut-zimt-zucker-0108692/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16323/s/vanille-donut-gefuellt-0207509/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Schoko-Donut",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15616/s/schoko-donut-0182155/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Mini Donut Zimt-Zucker",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13863/s/mini-donut-zimt-zucker-0108692/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Vanille Donut gefüllt",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16323/s/vanille-donut-gefuellt-0207509/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten und Herstellland auf der Seite von sortiment.lidl.ch gelesen (2026-12-22). Herkunft von Milch, Butter und Ei nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Mandeltasche und Pistazienhupf",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Mandel Tasche",
+   "Gefüllter Pistazienhupf"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter, Molke, Milchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Eier aus Bodenhaltung)"
+   }
+  ],
+  "producedIn": "Frankreich oder Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21850/s/mandel-tasche-1021790/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21174/s/gefuellter-pistazienhupf-0213095/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Mandel Tasche",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21850/s/mandel-tasche-1021790/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Gefüllter Pistazienhupf",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21174/s/gefuellter-pistazienhupf-0213095/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten und Herstellland auf der Seite von sortiment.lidl.ch gelesen (2026-12-22). Herkunft von Milch, Butter und Ei nicht genannt. Die Haltungsangabe zum Ei ist keine Herkunftsangabe."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Pastel de Nata",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Pastel de Nata"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Eier aus Bodenhaltung)"
+   }
+  ],
+  "producedIn": "Portugal",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18539/s/pastel-de-nata-0128974/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Pastel de Nata",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18539/s/pastel-de-nata-0128974/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten und Herstellland auf der Seite von sortiment.lidl.ch gelesen (2026-12-22). Herkunft von Milch, Butter und Ei nicht genannt. Die Haltungsangabe zum Ei ist keine Herkunftsangabe."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Vanillestange",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Vanillestange"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch- und Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11588/s/vanillestange-5104962/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Vanillestange",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11588/s/vanillestange-5104962/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten und Herstellland auf der Seite von sortiment.lidl.ch gelesen (2026-12-22). Herkunft von Milch, Butter und Ei nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Schoggi-Gipfeli mit Branchli und Rustico Gipfeli",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "Schoggi-Gipfeli mit Branchli",
+   "Rustico Gipfeli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter, Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Eier aus Freiland- und Bodenhaltung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21491/s/schoggi-gipfeli-mit-branchli-1021949/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21206/s/rustico-gipfeli-1017991/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Schoggi-Gipfeli mit Branchli",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21491/s/schoggi-gipfeli-mit-branchli-1021949/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Rustico Gipfeli",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21206/s/rustico-gipfeli-1017991/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten und Herstellland auf der Seite von sortiment.lidl.ch gelesen (2026-12-22). Herkunft von Milch, Butter und Ei nicht genannt. Die Haltungsangabe zum Ei ist keine Herkunftsangabe."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Jumbo Laugencroissant",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "Jumbo Laugencroissant"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter, Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21171/s/jumbo-laugencroissant-1017840/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Jumbo Laugencroissant",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21171/s/jumbo-laugencroissant-1017840/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten und Herstellland auf der Seite von sortiment.lidl.ch gelesen (2026-12-22). Herkunft von Milch, Butter und Ei nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Himbeer Croissant und Schoggibrötli",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "Himbeer Croissant",
+   "Schoggibrötli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Eier aus Bodenhaltung)"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22409/s/himbeer-croissant-0214232/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11583/s/schoggibroetli-0057732/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Himbeer Croissant",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22409/s/himbeer-croissant-0214232/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Schoggibrötli",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11583/s/schoggibroetli-0057732/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten und Herstellland auf der Seite von sortiment.lidl.ch gelesen (2026-12-22). Herkunft von Milch, Butter und Ei nicht genannt. Die Haltungsangabe zum Ei ist keine Herkunftsangabe."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Brioche Croissant gefüllt",
+  "sorts": [
+   "gipfeli",
+   "brioche"
+  ],
+  "examples": [
+   "Brioche Croissant Cremefüllung",
+   "Brioche Croissant Schokolade"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molkenpulver, Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Portugal",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20463/s/brioche-croissant-cremefuellung-0229747/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19052/s/brioche-croissant-schokolade-0230002/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Brioche Croissant Cremefüllung",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20463/s/brioche-croissant-cremefuellung-0229747/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Brioche Croissant Schokolade",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19052/s/brioche-croissant-schokolade-0230002/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten und Herstellland auf der Seite von sortiment.lidl.ch gelesen (2026-12-22). Herkunft von Milch, Butter und Ei nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Grittibänz",
+  "sorts": [
+   "zopf"
+  ],
+  "examples": [
+   "Grittibänz mit Hagelzucker"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter, Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Eier aus Freilandhaltung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18022/s/grittibaenz-mit-hagelzucker-5111043/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Grittibänz mit Hagelzucker",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18022/s/grittibaenz-mit-hagelzucker-5111043/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten und Herstellland auf der Seite von sortiment.lidl.ch gelesen (2026-12-22). Herkunft von Milch, Butter und Ei nicht genannt. Die Haltungsangabe zum Ei ist keine Herkunftsangabe."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Butterweggli",
+  "sorts": [
+   "brioche"
+  ],
+  "examples": [
+   "Butterweggli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter, Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Eier aus Freilandhaltung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11555/s/butterweggli-0133204/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Butterweggli",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11555/s/butterweggli-0133204/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten und Herstellland auf der Seite von sortiment.lidl.ch gelesen (2026-12-22). Herkunft von Milch, Butter und Ei nicht genannt. Die Haltungsangabe zum Ei ist keine Herkunftsangabe. IPS gilt laut Liste nur für Mehl und Zucker."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Terra Natura Butterbrezel",
+  "sorts": [],
+  "examples": [
+   "Terra Natura Butterbrezel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15724/s/terra-natura-butterbrezel-5110979/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Terra Natura Butterbrezel",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15724/s/terra-natura-butterbrezel-5110979/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Butter aus dem Namen; die Seite verweist auf die Verpackung. Kein Label für die Butter belegt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Maître Jean-Pierre gefüllte Croissants",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "Gefüllte Croissants"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20363/s/gefuellte-croissants-0115217/category/55/",
+   "https://world.openfoodfacts.org/product/20399412"
+  ],
+  "products": [
+   {
+    "name": "Gefüllte Croissants",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20363/s/gefuellte-croissants-0115217/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten der Sorte Cacao-Noisette laut Open Food Facts (Foto 2024): Magermilch, Ei. Packung bei Lidl 5er, Open Food Facts 240 g."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Maître Jean-Pierre Milchbrötchen",
+  "sorts": [
+   "brioche"
+  ],
+  "examples": [
+   "Milchbrötchen mit Schokolade",
+   "Milch-Brötchen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22611/s/milchbroetchen-mit-schokolade-1018587/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14604/s/milch-broetchen-0124645/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Milchbrötchen mit Schokolade",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22611/s/milchbroetchen-mit-schokolade-1018587/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Milch-Brötchen",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14604/s/milch-broetchen-0124645/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Milch aus dem Namen; Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Dolcezze quotidiane Croissant",
+  "sorts": [
+   "gipfeli"
+  ],
+  "examples": [
+   "Dolcezze quotidiane Croissant"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Frische Milch",
+    "species": "milk",
+    "standard": "EU ohne Label",
+    "origin": "Italien (Packung: «con latte fresco italiano»)"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Eier aus Bodenhaltung laut Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16793/s/dolcezze-quotidiane-croissant-6009678/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Dolcezze quotidiane Croissant",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16793/s/dolcezze-quotidiane-croissant-6009678/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsfoto bei Lidl: frische italienische Milch, Eier aus Bodenhaltung. Ob Butter enthalten ist, nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "HUG Zwieback Original",
+  "sorts": [],
+  "examples": [
+   "HUG Zwieback Original"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11973/s/hug-zwieback-original-5104523/category/55/",
+   "https://world.openfoodfacts.org/product/7610032000010"
+  ],
+  "products": [
+   {
+    "name": "HUG Zwieback Original",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11973/s/hug-zwieback-original-5104523/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "7610032000010"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Foto 2023). Schweizerkreuz auf der Packung; Milchherkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Pågen Gifflar Zimtröllchen",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Gifflar Zimtröllchen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweden",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20331/s/gifflar-zimtroellchen-5113870/category/55/",
+   "https://world.openfoodfacts.org/product/7311070019780",
+   "https://www.pagen.com/about-pagen"
+  ],
+  "products": [
+   {
+    "name": "Gifflar Zimtröllchen",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20331/s/gifflar-zimtroellchen-5113870/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (spanische Liste, Foto 2026). Herstellland: Pågen nennt als Backstandorte nur Malmö und Göteborg; schwedische Flagge auf der Packung."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Ölz Nuss Schnecken",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Ölz Nuss Schnecken"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19880/s/oelz-nuss-schnecken-1004943/category/55/",
+   "https://world.openfoodfacts.org/product/9005300004513"
+  ],
+  "products": [
+   {
+    "name": "Ölz Nuss Schnecken",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19880/s/oelz-nuss-schnecken-1004943/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Foto 2022, italienische Liste): Vollei und Eiweisspulver, keine Milch genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Confiserie Firenze Frischei-Waffeln",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Frischei-Waffeln"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22440/s/frischei-waffeln-0206423/category/55/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11998/s/frischei-waffeln-0018972/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Frischei-Waffeln",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22440/s/frischei-waffeln-0206423/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Frischei-Waffeln",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11998/s/frischei-waffeln-0018972/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Ei aus dem Namen «Frischei-Waffeln»; Zutatenliste nicht gelesen, Milch nicht belegt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Lidl Wafer Sandwich Milk & Hazelnut / Black & White",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Wafer Sandwich"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22579/s/wafer-sandwich-0199755/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Wafer Sandwich",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22579/s/wafer-sandwich-0199755/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Milch aus der Sortenbezeichnung; keine Packung und keine Zutatenliste gesehen."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Storck Knoppers",
+  "sorts": [
+   "waffeln"
+  ],
+  "examples": [
+   "Knoppers",
+   "Storck Knoppers",
+   "Storck Knoppers 5x Nussriegel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchpulver, Butterfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21453/s/knoppers-5114463/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16061/s/storck-knoppers-5111789/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12640/s/storck-knoppers-5x-nussriegel-5107957/category/66/",
+   "https://world.openfoodfacts.org/product/4014400928976",
+   "https://world.openfoodfacts.org/product/4014400920444",
+   "https://cms.storck.com/fileadmin/static/Sustainability/Homepage/downloads/Nachhaltigkeitsbericht2023-DE.pdf"
+  ],
+  "products": [
+   {
+    "name": "Knoppers",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21453/s/knoppers-5114463/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Storck Knoppers",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16061/s/storck-knoppers-5111789/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Storck Knoppers 5x Nussriegel",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12640/s/storck-knoppers-5x-nussriegel-5107957/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "4014400920444"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Schnitte Foto 2025/2026, Nussriegel Foto 2019). Milchherkunft nicht genannt. Herstellland: laut Storck-Nachhaltigkeitsbericht 2023 entstehen Knoppers und Knoppers Riegel im Werk Ohrdruf (Deutschland)."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Leibniz Pick Up!",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Pick up!"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilchpulver, Kondensmilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21636/s/pick-up--0196402/category/66/",
+   "https://world.openfoodfacts.org/product/4017100242014"
+  ],
+  "products": [
+   {
+    "name": "Pick up!",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21636/s/pick-up--0196402/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Sorte Choco & Caramel, Foto 2019)."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Kambly Biscuits mit Schokolade (Petit Beurre, Chocolait)",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Kambly Biscuits"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade, Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20343/s/kambly-biscuits-5113928/category/66/",
+   "https://world.openfoodfacts.org/product/7614800104009"
+  ],
+  "products": [
+   {
+    "name": "Kambly Biscuits",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20343/s/kambly-biscuits-5113928/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Cailler Petit Beurre Lait, Foto 2026). Milchherkunft in der Liste nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Kambly Butterfly und Feingebäck",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Kambly Feingebäck"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter, Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20328/s/kambly-feingebaeck-5113927/category/66/",
+   "https://world.openfoodfacts.org/product/7614800170004",
+   "https://world.openfoodfacts.org/product/7614800994242"
+  ],
+  "products": [
+   {
+    "name": "Kambly Feingebäck",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20328/s/kambly-feingebaeck-5113927/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Butterfly laut Open Food Facts (Foto 2025) mit Butter und Rahm ohne Herkunft; eine ältere Liste (Foto 2019) nennt «CH beurre». Lidl führt «diverse Sorten»."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Milka Cookies und Mini Stars",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Milka Cookies / Mini Stars"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12646/s/milka-cookies-mini-stars-0079463/category/66/",
+   "https://world.openfoodfacts.org/product/7622210419972"
+  ],
+  "products": [
+   {
+    "name": "Milka Cookies / Mini Stars",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12646/s/milka-cookies-mini-stars-0079463/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Milka-Schokolade; Zutaten der Sorte Sensations laut Open Food Facts (Foto 2025) mit Vollmilchpulver. Genaue Sorten nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Ovomaltine Biscuit (Crunchy und Petit Beurre)",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Ovomaltine Crunchy Biscuit / Petit beurre"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch, Vollmilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/17739/s/ovomaltine-crunchy-biscuit-petit-beurre-5112946/category/66/",
+   "https://world.openfoodfacts.org/product/7612100908525",
+   "https://world.openfoodfacts.org/product/7612100916179"
+  ],
+  "products": [
+   {
+    "name": "Ovomaltine Crunchy Biscuit / Petit beurre",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/17739/s/ovomaltine-crunchy-biscuit-petit-beurre-5112946/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Foto 2025/2026). Petit Beurre: «chocolat au lait suisse»; Crunchy Biscuit ohne Herkunftsangabe, mit Volleipulver (Ei nur dort)."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Sondey Fior di Panna",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Fior di Panna"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20075/s/fior-di-panna-6008223/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Fior di Panna",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20075/s/fior-di-panna-6008223/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "«Panna» (Rahm) aus dem Namen; Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Realforno Fior di Riso e Latte",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Mürbeteigkekse mit Milch und Reismehl"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16975/s/muerbeteigkekse-mit-milch-und-reismehl-6008309/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Mürbeteigkekse mit Milch und Reismehl",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16975/s/muerbeteigkekse-mit-milch-und-reismehl-6008309/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Milch aus dem Namen und der Packung; Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Sondey Butterkekse und Petit Beurre",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Petit Beurre Schokolade",
+   "Petit Beurre"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter, Milchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16421/s/petit-beurre-schokolade-0148303/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12653/s/petit-beurre-0012903/category/66/",
+   "https://world.openfoodfacts.org/product/20084134"
+  ],
+  "products": [
+   {
+    "name": "Petit Beurre Schokolade",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16421/s/petit-beurre-schokolade-0148303/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Petit Beurre",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12653/s/petit-beurre-0012903/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungen: Butterkekse bzw. «with 13% butter». Zutaten der Schokoladensorte laut Open Food Facts (Foto 2026). Milchherkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Sondey Barquettes Erdbeer",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Barquettes Erdbeer"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Eier aus Bodenhaltung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18034/s/barquettes-erdbeer-0176873/category/66/",
+   "https://world.openfoodfacts.org/product/4056489201946"
+  ],
+  "products": [
+   {
+    "name": "Barquettes Erdbeer",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18034/s/barquettes-erdbeer-0176873/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Foto 2023): Ei aus Bodenhaltung, Milch nur als Spur."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Deluxe Cantuccini",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Cantuccini"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19883/s/cantuccini-0139432/category/66/",
+   "https://world.openfoodfacts.org/product/20203467"
+  ],
+  "products": [
+   {
+    "name": "Cantuccini",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19883/s/cantuccini-0139432/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten der Haselnuss-Sorte laut Open Food Facts (Foto 2025): Ei, Butter."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Sondey Envitas Frühstückskekse",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Envitas"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Joghurt-, Magermilch- und Molkenpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15934/s/envitas-6600940/category/66/",
+   "https://world.openfoodfacts.org/product/20774226"
+  ],
+  "products": [
+   {
+    "name": "Envitas",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15934/s/envitas-6600940/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten der Sorte mit Joghurtfüllung laut Open Food Facts (Foto 2025)."
+ },
+ {
+  "store": "lidl",
+  "category": "bakery",
+  "brandLabel": "Meier Meringues de la Gruyère",
+  "sorts": [
+   "meringues"
+  ],
+  "examples": [
+   "Meringues de la Gruyère"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12637/s/meringues-de-la-gruyere-5104633/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Meringues de la Gruyère",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12637/s/meringues-de-la-gruyere-5104633/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Meringues bestehen aus Eiweiss; Zutatenliste und Herstellort nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "charcuterie",
+  "brandLabel": "Lidl Salami Perlen",
+  "sorts": [
+   "salami"
+  ],
+  "examples": [
+   "Salami Perlen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22054/s/salami-perlen-5114708/category/58/"
+  ],
+  "products": [
+   {
+    "name": "Salami Perlen",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22054/s/salami-perlen-5114708/category/58/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur Name und Bild (Natur, Chorizo). Tierart und Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "charcuterie",
+  "brandLabel": "Deluxe Chorizo extra sarta",
+  "sorts": [
+   "chorizo"
+  ],
+  "examples": [
+   "Chorizo extra sarta"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21492/s/chorizo-extra-sarta-5704672/category/58/"
+  ],
+  "products": [
+   {
+    "name": "Chorizo extra sarta",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21492/s/chorizo-extra-sarta-5704672/category/58/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Kein Bild, keine Zutaten. Tierart und Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "charcuterie",
+  "brandLabel": "Lidl Leberwurst und Blutwurst",
+  "sorts": [],
+  "examples": [
+   "Leberwurst / Blutwurst"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch, Leber und Blut",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15414/s/leberwurst-blutwurst-0001893/category/58/"
+  ],
+  "products": [
+   {
+    "name": "Leberwurst / Blutwurst",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15414/s/leberwurst-blutwurst-0001893/category/58/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur Name und Serviervorschlag. Tierart und Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "charcuterie",
+  "brandLabel": "Qualité Suisse Nierstückbraten",
+  "sorts": [
+   "lyoner"
+  ],
+  "examples": [
+   "Delikatess Nierstückbraten"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Lidl-Marke Qualité Suisse, Schweizerkreuz im Logo)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13286/s/delikatess-nierstueckbraten-5103611/category/58/"
+  ],
+  "products": [
+   {
+    "name": "Delikatess Nierstückbraten",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13286/s/delikatess-nierstueckbraten-5103611/category/58/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsfoto der Lidl-Seite: Qualité Suisse, Schwein. Die Schweizer Herkunft beruht auf der Lidl-Marke Qualité Suisse."
+ },
+ {
+  "store": "lidl",
+  "category": "charcuterie",
+  "brandLabel": "Chef Select Pouletbrust-Filetstücke",
+  "sorts": [
+   "poulet-aufschnitt"
+  ],
+  "examples": [
+   "Pouletbrust Filetstücke"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Pouletbrust",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13278/s/pouletbrust-filetstuecke-0060474/category/58/"
+  ],
+  "products": [
+   {
+    "name": "Pouletbrust Filetstücke",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13278/s/pouletbrust-filetstuecke-0060474/category/58/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsfront (Natur, Sweet Chili) ohne Angabe zur Herkunft."
+ },
+ {
+  "store": "lidl",
+  "category": "charcuterie",
+  "brandLabel": "Deluxe Rindscarpaccio und Vitello Tonnato",
+  "sorts": [],
+  "examples": [
+   "Rindscarpaccio / Vitello Tonato"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Kalbfleisch",
+    "species": "veal",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13258/s/rindscarpaccio-vitello-tonato-5106720/category/58/"
+  ],
+  "products": [
+   {
+    "name": "Rindscarpaccio / Vitello Tonato",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13258/s/rindscarpaccio-vitello-tonato-5106720/category/58/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur Name und Serviervorschlag, Zutaten und Herkunft nicht genannt. Das Carpaccio hat Käsehobel, das Vitello eine Sauce."
+ },
+ {
+  "store": "lidl",
+  "category": "charcuterie",
+  "brandLabel": "Le Parfait Original",
+  "sorts": [],
+  "examples": [
+   "Le Parfait Original"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweineleber",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11511/s/le-parfait-original-0001120/category/58/",
+   "https://world.openfoodfacts.org/product/7610100016691",
+   "https://world.openfoodfacts.org/product/7610100166853"
+  ],
+  "products": [
+   {
+    "name": "Le Parfait Original",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11511/s/le-parfait-original-0001120/category/58/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts: 12 % Schweineleber, Herkunft nicht genannt. In der Schweiz hergestellt laut Packungstext bei Open Food Facts."
+ },
+ {
+  "store": "lidl",
+  "category": "charcuterie",
+  "brandLabel": "Le Patron Apéro Teller Hauspastete",
+  "sorts": [],
+  "examples": [
+   "Le Patron Apéro Teller Hauspastete"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch",
+    "species": "other",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («mit Schweizer Fleisch» auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21109/s/le-patron-apero-teller-hauspastete-5113009/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Le Patron Apéro Teller Hauspastete",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21109/s/le-patron-apero-teller-hauspastete-5113009/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung: «Nach traditionellem Rezept mit Schweizer Fleisch». Tierarten nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Minor Branche und Riegel",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Minor Original Branch",
+   "Minor Original Riegel / Mini's"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15883/s/minor-original-branch-5111553/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21855/s/minor-original-riegel-mini-s-5114509/category/66/",
+   "https://world.openfoodfacts.org/product/7610041071803"
+  ],
+  "products": [
+   {
+    "name": "Minor Original Branch",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15883/s/minor-original-branch-5111553/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Minor Original Riegel / Mini's",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21855/s/minor-original-riegel-mini-s-5114509/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Foto 2023). Schweizerkreuz auf der Packung; Milchherkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Twix, Snickers und Mars",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Twix / Snickers",
+   "Mars/Snickers/Twix Minis"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/5000159560061",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21811/s/twix-snickers-1801728/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21549/s/mars-snickers-twix-minis-1081729/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Twix / Snickers",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21811/s/twix-snickers-1801728/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Mars/Snickers/Twix Minis",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21549/s/mars-snickers-twix-minis-1081729/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Snickers laut Open Food Facts (Foto 2026) mit Magermilchpulver und Hühnerei-Eiweisspulver; die Lidl-Seiten führen Snickers zusammen mit Twix bzw. Mars und Twix. Milchherkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "M&M's und Maltesers",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "M&M's Peanut",
+   "M&M's",
+   "Maltesers"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21454/s/m-m-s-peanut-1801726/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21420/s/m-m-s-1801712/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21419/s/maltesers-1801710/category/66/",
+   "https://world.openfoodfacts.org/product/5000159492737",
+   "https://world.openfoodfacts.org/product/5000159555500"
+  ],
+  "products": [
+   {
+    "name": "M&M's Peanut",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21454/s/m-m-s-peanut-1801726/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "M&M's",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21420/s/m-m-s-1801712/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Maltesers",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21419/s/maltesers-1801710/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Fotos 2025/2026)."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Nestlé Smarties, KitKat Chunky und Lion",
+  "sorts": [
+   "schokoriegel",
+   "pralinen"
+  ],
+  "examples": [
+   "Nestlé Smarties Minis",
+   "Kitkat Chunky / Lion"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21790/s/nestle-smarties-minis-1801824/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21221/s/kitkat-chunky-lion-1801607/category/66/",
+   "https://world.openfoodfacts.org/product/7613033139338",
+   "https://world.openfoodfacts.org/product/3800020420003"
+  ],
+  "products": [
+   {
+    "name": "Nestlé Smarties Minis",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21790/s/nestle-smarties-minis-1801824/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Kitkat Chunky / Lion",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21221/s/kitkat-chunky-lion-1801607/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten von Smarties Mini und KitKat Chunky laut Open Food Facts; Lion nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Deluxe Dubai Style Pralinen",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "Dubai Style Pralinen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21279/s/dubai-style-pralinen-1001524/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Dubai Style Pralinen",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21279/s/dubai-style-pralinen-1001524/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Packung: «Fine Milk Chocolate»; Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Mister Choc Milchschokolade-Riegel und Bonbons",
+  "sorts": [
+   "schokoriegel",
+   "pralinen"
+  ],
+  "examples": [
+   "Schokoladestäbchen",
+   "Milk & Hazelnut Bars",
+   "Chocolate&Cookies Milk"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20815/s/schokoladestaebchen-1017003/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20653/s/milk-hazelnut-bars-0065607/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21638/s/chocolate-cookies-milk-0013071/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20339/s/milk-friends-0117963/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12581/s/schokoriegel-0031683/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12495/s/milchcreme-bons-0133499/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22536/s/big-hit-5583875/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Schokoladestäbchen",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20815/s/schokoladestaebchen-1017003/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Milk & Hazelnut Bars",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20653/s/milk-hazelnut-bars-0065607/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Chocolate&Cookies Milk",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21638/s/chocolate-cookies-milk-0013071/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Milk-Friends",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20339/s/milk-friends-0117963/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Schokoriegel",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12581/s/schokoriegel-0031683/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Milchcreme Bons",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12495/s/milchcreme-bons-0133499/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "BIG HIT",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22536/s/big-hit-5583875/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Milchschokolade bzw. Milchfüllung laut Packungsfotos und Namen bei Lidl (Schoko & Milch, Milk & Hazelnut, Chocolate & Cookies, Milk & Caramel, Yogurt, Choco Bonbons, Peanuts in Milk Chocolate). Zutatenlisten nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Alesto Nuts & Fruits Chocolate Mix",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Nuts & Fruits Chocolate mix"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20797/s/nuts-fruits-chocolate-mix-0163315/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Nuts & Fruits Chocolate mix",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20797/s/nuts-fruits-chocolate-mix-0163315/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Packung: Erdnüsse und Flakes in Milchschokolade. Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Belbake Schokoladen-Späne Vollmilch",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Schokoladen-Späne"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20814/s/schokoladen-spaene-0138288/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Schokoladen-Späne",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20814/s/schokoladen-spaene-0138288/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Lidl führt Vollmilch und Zartbitter; nur Vollmilch enthält sicher Milch. Zutatenliste nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Villars Schoko-Köpfli",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "Villars Schoko-Köpfli zartbitter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Voll- und Magermilchpulver, Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20540/s/villars-schoko-koepfli-zartbitter-5113944/category/66/",
+   "https://world.openfoodfacts.org/product/7610036004724",
+   "https://world.openfoodfacts.org/product/7610036004311"
+  ],
+  "products": [
+   {
+    "name": "Villars Schoko-Köpfli zartbitter",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20540/s/villars-schoko-koepfli-zartbitter-5113944/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten der Zartbitter-Köpfli 4x30 g laut Open Food Facts (Foto 2024): Eiweiss, Milchpulver. Die Liste der Mini-Köpfli (7610036004311) kennzeichnet die Milch als schweizerisch, für die 4er-Packung nicht belegt."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Ovomaltine Schokolade und Branche",
+  "sorts": [
+   "milchschokolade",
+   "schokoriegel"
+  ],
+  "examples": [
+   "Ovomaltine Crunchy Tafelschokolade",
+   "Ovomaltine Branchli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilch- und Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/17740/s/ovomaltine-crunchy-tafelschokolade-5112888/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14569/s/ovomaltine-branchli-5108709/category/66/",
+   "https://world.openfoodfacts.org/product/7612100908235",
+   "https://world.openfoodfacts.org/product/7612100908150"
+  ],
+  "products": [
+   {
+    "name": "Ovomaltine Crunchy Tafelschokolade",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/17740/s/ovomaltine-crunchy-tafelschokolade-5112888/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Ovomaltine Branchli",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14569/s/ovomaltine-branchli-5108709/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Fotos 2023/2024). «Schweizer Milchschokolade» sagt nichts Sicheres zur Milchherkunft. Lidl führt auch die noir-Tafel; deren Zutatenliste nicht gelesen (Ovomaltine-Pulver enthält Magermilch)."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Ovomaltine Crunchy Cream",
+  "sorts": [
+   "nussaufstrich"
+  ],
+  "examples": [
+   "Wander Ovomaltine Crunchy Cream"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch, Milchserum",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15686/s/wander-ovomaltine-crunchy-cream-5111291/category/63/",
+   "https://world.openfoodfacts.org/product/7612100907603"
+  ],
+  "products": [
+   {
+    "name": "Wander Ovomaltine Crunchy Cream",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15686/s/wander-ovomaltine-crunchy-cream-5111291/category/63/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Foto 2026). Schweizerkreuz auf der Packung; Milchherkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Camille Bloch Tafeln Kirsch und Williams",
+  "sorts": [
+   "milchschokolade"
+  ],
+  "examples": [
+   "Camille Bloch Tafeln Kirsch / Williams"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilch- und Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16192/s/camille-bloch-tafeln-kirsch-williams-5112268/category/66/",
+   "https://world.openfoodfacts.org/product/7610008631002",
+   "https://world.openfoodfacts.org/product/7610008631507"
+  ],
+  "products": [
+   {
+    "name": "Camille Bloch Tafeln Kirsch / Williams",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16192/s/camille-bloch-tafeln-kirsch-williams-5112268/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Foto 2024). «Schweizer Milchschokolade», Milchherkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Kinder Überraschung und Schoko-Bons",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "Kinder Überraschung",
+   "Ferrero Kinder Schoko-Bons"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilch- und Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15697/s/kinder-ueberraschung-0144872/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12496/s/ferrero-kinder-schoko-bons-0002842/category/66/",
+   "https://world.openfoodfacts.org/product/4008400240329",
+   "https://world.openfoodfacts.org/product/4008400280127"
+  ],
+  "products": [
+   {
+    "name": "Kinder Überraschung",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15697/s/kinder-ueberraschung-0144872/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "4008400240329"
+   },
+   {
+    "name": "Ferrero Kinder Schoko-Bons",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12496/s/ferrero-kinder-schoko-bons-0002842/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Fotos 2022/2025). Milchherkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Ferrero Hanuta, Giotto und Raffaello",
+  "sorts": [
+   "pralinen",
+   "schokoriegel"
+  ],
+  "examples": [
+   "Ferrero Hanuta",
+   "Ferrero Giotto",
+   "Ferrero Raffaello"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch- und Molkenpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12642/s/ferrero-hanuta-0002675/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12549/s/ferrero-giotto-0001189/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12546/s/ferrero-raffaello-0002485/category/66/",
+   "https://world.openfoodfacts.org/product/8000500272442",
+   "https://world.openfoodfacts.org/product/4008400122625",
+   "https://world.openfoodfacts.org/product/8000500330074"
+  ],
+  "products": [
+   {
+    "name": "Ferrero Hanuta",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12642/s/ferrero-hanuta-0002675/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "8000500272442"
+   },
+   {
+    "name": "Ferrero Giotto",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12549/s/ferrero-giotto-0001189/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "4008400122625"
+   },
+   {
+    "name": "Ferrero Raffaello",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12546/s/ferrero-raffaello-0002485/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Fotos 2025/2026)."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Storck Merci und Toffifee",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "Storck Merci Finest Selection",
+   "Storck Toffifee"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchpulver, Butterreinfett",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12545/s/storck-merci-finest-selection-5105952/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12544/s/storck-toffifee-5106354/category/66/",
+   "https://world.openfoodfacts.org/product/4014400921243",
+   "https://world.openfoodfacts.org/product/4014400400007",
+   "https://cms.storck.com/fileadmin/static/Sustainability/Homepage/downloads/Nachhaltigkeitsbericht2023-DE.pdf"
+  ],
+  "products": [
+   {
+    "name": "Storck Merci Finest Selection",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12545/s/storck-merci-finest-selection-5105952/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Storck Toffifee",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12544/s/storck-toffifee-5106354/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "4014400400007"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Merci Foto 2020, Toffifee 2026). Toffifee-Packung: «Made in Germany». Merci: Storck-Nachhaltigkeitsbericht 2023 (deutsche Werke)."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Munz Schoko-Bananen",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "Munz Schoko-Bananen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butterfett, Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12491/s/munz-schoko-bananen-5103065/category/66/",
+   "https://world.openfoodfacts.org/product/7613900003960"
+  ],
+  "products": [
+   {
+    "name": "Munz Schoko-Bananen",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12491/s/munz-schoko-bananen-5103065/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Foto 2024): Speisegelatine ohne Tierart. Schweizerkreuz auf der Packung."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Hosta Nippon Häppchen",
+  "sorts": [
+   "pralinen"
+  ],
+  "examples": [
+   "Hosta Nippon Häppchen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14574/s/hosta-nippon-haeppchen-0003234/category/66/",
+   "https://world.openfoodfacts.org/product/4021700900021"
+  ],
+  "products": [
+   {
+    "name": "Hosta Nippon Häppchen",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14574/s/hosta-nippon-haeppchen-0003234/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Packung: «Puffreis mit Milchschokolade»."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Lidl Nuss-Nougat-Creme und Choco Duo (Choco Nussa, Mister Choc)",
+  "sorts": [
+   "nussaufstrich"
+  ],
+  "examples": [
+   "Choco Duo Creme",
+   "Nuss-Nougat-Creme"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch- und Molkenpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20304/s/choco-duo-creme-0022856/category/63/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19291/s/nuss-nougat-creme-6003961/category/63/",
+   "https://world.openfoodfacts.org/product/20003555",
+   "https://world.openfoodfacts.org/product/4056489207634"
+  ],
+  "products": [
+   {
+    "name": "Choco Duo Creme",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20304/s/choco-duo-creme-0022856/category/63/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "20003555"
+   },
+   {
+    "name": "Nuss-Nougat-Creme",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19291/s/nuss-nougat-creme-6003961/category/63/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Fotos 2021 und 2025). Milchherkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Deluxe Pistazien-Haselnuss-Creme mit Schokolade",
+  "sorts": [
+   "nussaufstrich"
+  ],
+  "examples": [
+   "Pistaziencreme mit Schokolade"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss, Molken- und Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20070/s/pistaziencreme-mit-schokolade-0213033/category/63/",
+   "https://world.openfoodfacts.org/product/4335619082250"
+  ],
+  "products": [
+   {
+    "name": "Pistaziencreme mit Schokolade",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20070/s/pistaziencreme-mit-schokolade-0213033/category/63/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22",
+    "ean": "4335619082250"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Foto 2026)."
+ },
+ {
+  "store": "lidl",
+  "category": "chocolate",
+  "brandLabel": "Bounty und Balisto",
+  "sorts": [
+   "schokoriegel"
+  ],
+  "examples": [
+   "Bounty",
+   "Balisto"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://world.openfoodfacts.org/product/5000159557771",
+   "https://world.openfoodfacts.org/product/5000159418546",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21640/s/bounty-4x2-1801727/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12514/s/bounty-0002743/category/66/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21418/s/balisto-1801711/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Bounty 4x2",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21640/s/bounty-4x2-1801727/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Bounty",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12514/s/bounty-0002743/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Balisto",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21418/s/balisto-1801711/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Fotos 2025/2026): Magermilchpulver, Butterreinfett bzw. Milchfett, kein Ei. Milchherkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "cream_butter",
+  "brandLabel": "Rama mit Butter",
+  "sorts": [],
+  "examples": [
+   "Rama mit Butter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Buttermilch",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21121/s/rama-mit-butter-1801580/category/59/",
+   "https://world.openfoodfacts.org/product/8719200053939"
+  ],
+  "products": [
+   {
+    "name": "Rama mit Butter",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21121/s/rama-mit-butter-1801580/category/59/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Streichfett mit etwa 10 % Butter und Buttermilch (Open Food Facts 2020), Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "egg_products",
+  "brandLabel": "Nonna Mia Bigoli und Tagliolini",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "Tagliolini / Bigoli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16841/s/tagliolini-bigoli-6000204/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Tagliolini / Bigoli",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16841/s/tagliolini-bigoli-6000204/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung: «Con uova da allevamento a terra» (Eier aus Bodenhaltung). Herkunft der Eier und Herstellland nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "egg_products",
+  "brandLabel": "Alpenfest Schwäbische Spätzle g.g.A.",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Alpenfest Schwäbische Spätzle 500 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22493/s/spaetzli-4-eier-7701151/category/65/"
+  ],
+  "products": [
+   {
+    "name": "Spätzli 4-Eier",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22493/s/spaetzli-4-eier-7701151/category/65/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsfront: «Schwäbische Spätzle» mit g.g.A.-Zeichen, damit in Deutschland hergestellt. Herkunft und Haltung der Eier nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "egg_products",
+  "brandLabel": "Lidl Bandnudeln 2 Ei",
+  "sorts": [
+   "eierteigwaren"
+  ],
+  "examples": [
+   "Bandnudeln 2 Ei HW"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22363/s/bandnudeln-2-ei-hw-0019595/category/65/"
+  ],
+  "products": [
+   {
+    "name": "Bandnudeln 2 Ei HW",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22363/s/bandnudeln-2-ei-hw-0019595/category/65/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur der Name («2 Ei»), kein Bild. Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "eggs",
+  "brandLabel": "Eier aus dem Wallis (Freiland)",
+  "sorts": [
+   "freilandeier"
+  ],
+  "examples": [
+   "Eier aus dem Wallis"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Wallis, laut Name)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/17870/s/eier-aus-dem-wallis-5111071/category/62/"
+  ],
+  "products": [
+   {
+    "name": "Eier aus dem Wallis",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/17870/s/eier-aus-dem-wallis-5111071/category/62/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Lidl-Seite: «Eier aus dem Wallis», Freilandhaltung. Kein Bild, kein Label genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "milk_drinks",
+  "brandLabel": "Tasty Food in a bottle",
+  "sorts": [
+   "trinkmahlzeit"
+  ],
+  "examples": [
+   "Tasty Food in a bottle Choco Heaven",
+   "Tasty Food in a bottle Vanilla Dream"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch",
+    "species": "milk",
+    "standard": "EU ohne Label",
+    "origin": "Deutschland (Magermilch laut Zutatenliste)"
+   },
+   {
+    "ingredient": "Milcheiweiss",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/17308/s/food-in-a-bottle-0196805/category/62/",
+   "https://world.openfoodfacts.org/product/4335619113381"
+  ],
+  "products": [
+   {
+    "name": "Food in a bottle",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/17308/s/food-in-a-bottle-0196805/category/62/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutatenliste (Open Food Facts 2026, eine Sorte): Milcheiweiss und 30 % Magermilch, Herkunft Deutschland nur für die Magermilch genannt. Die anderen Sorten sind nicht einzeln gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "milk_drinks",
+  "brandLabel": "Ovomaltine Original Pulver",
+  "sorts": [
+   "schokodrink"
+  ],
+  "examples": [
+   "Ovomaltine Original"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilch kondensiert",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20706/s/ovomaltine-original-5114063/category/70/",
+   "https://world.openfoodfacts.org/product/7612100010464"
+  ],
+  "products": [
+   {
+    "name": "Ovomaltine Original",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20706/s/ovomaltine-original-5114063/category/70/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Wander): kondensierte Magermilch. Schweizerkreuz auf der Packung, Herkunft der Milch nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "milk_drinks",
+  "brandLabel": "Nescafé Dolce Gusto Cappuccino und Café au Lait",
+  "sorts": [
+   "caffe-latte"
+  ],
+  "examples": [
+   "Nescafé Dolce Gusto Cappuccino",
+   "Nescafé Dolce Gusto Café au Lait"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20633/s/nescafe-dolce-gusto-2x30-kapseln-1801346/category/70/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20632/s/nescafe-dolce-gusto-2x30-kapseln-1801347/category/70/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11506/s/nescafe-dolce-gusto-cappuccino-5106502/category/70/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11505/s/nescafe-dolce-gusto-cafe-au-lait-5106501/category/70/",
+   "https://world.openfoodfacts.org/product/7613033174667",
+   "https://world.openfoodfacts.org/product/7613036271905"
+  ],
+  "products": [
+   {
+    "name": "Nescafé Dolce Gusto 2x30 Kapseln",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20633/s/nescafe-dolce-gusto-2x30-kapseln-1801346/category/70/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Nescafé Dolce Gusto 2x30 Kapseln",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20632/s/nescafe-dolce-gusto-2x30-kapseln-1801347/category/70/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Nescafé Dolce Gusto Cappuccino",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11506/s/nescafe-dolce-gusto-cappuccino-5106502/category/70/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Nescafé Dolce Gusto Café au Lait",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11505/s/nescafe-dolce-gusto-cafe-au-lait-5106501/category/70/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Kapseln mit Vollmilchpulver (Open Food Facts 2026), Herkunft nicht genannt. Die Big Packs gibt es auch als Espresso oder Lungo ohne Milch."
+ },
+ {
+  "store": "lidl",
+  "category": "milk_drinks",
+  "brandLabel": "Bellarom Café au lait Kapseln",
+  "sorts": [
+   "caffe-latte"
+  ],
+  "examples": [
+   "Kaffekapseln Café au lait"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15494/s/kaffekapseln-cafe-au-lait-0155510/category/70/"
+  ],
+  "products": [
+   {
+    "name": "Kaffekapseln Café au lait",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15494/s/kaffekapseln-cafe-au-lait-0155510/category/70/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsfront: löslicher Kaffee mit Milchpulver. Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Chef Select Familienpizza Margherita",
+  "sorts": [
+   "pizza"
+  ],
+  "examples": [
+   "Chef Select Familienpizza Margherita"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21877/s/familienpizza-1011328/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Familienpizza",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21877/s/familienpizza-1011328/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Kein Bild, keine Zutaten. Käse nach Name Margherita angenommen."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Chef Select Tortilla",
+  "sorts": [],
+  "examples": [
+   "Tortilla"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21622/s/tortilla-5721640/category/170/",
+   "https://world.openfoodfacts.org/product/4335619209480",
+   "https://world.openfoodfacts.org/product/4335619209497"
+  ],
+  "products": [
+   {
+    "name": "Tortilla",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21622/s/tortilla-5721640/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Kartoffel-Tortilla, 500 g, ohne Bild. Zwei Chef-Select-Varianten bei Open Food Facts mit etwa 28 % Flüssigei: eine ohne Angabe zur Haltung, eine mit Bodenhaltung und 12,5 % geräuchertem Schweinefleisch. Welche Lidl führt, zeigt die Seite nicht."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Bürger Schwäbische Maultaschen traditionell",
+  "sorts": [],
+  "examples": [
+   "Bürger Schwäbische Maultaschen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch und Speck",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Vollei",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16479/s/buerger-schwaebische-maultaschen-7701090/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Bürger Schwäbische Maultaschen",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16479/s/buerger-schwaebische-maultaschen-7701090/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten auf der Packung: 28 % Schweinefleisch, Speck, Vollei. Hergestellt in Deutschland (DE BW 01188 EG). g.g.A. legt die Herkunft des Fleischs nicht fest."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Chef Select Älpler Magronen",
+  "sorts": [],
+  "examples": [
+   "Chef Select Älpler Magronen 350 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Speck",
+    "species": "pork",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Signet «CH Fleisch» auf der Packung)"
+   },
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13516/s/traditionelle-fertiggerichte-0085644/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Traditionelle Fertiggerichte",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13516/s/traditionelle-fertiggerichte-0085644/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packungsfoto: geräucherter Speck und Käse, «CH Fleisch». Herkunft der Milch nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Qualité Suisse Berner Rösti",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "Berner Rösti"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Speck",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11517/s/berner-roesti-0031774/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Berner Rösti",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11517/s/berner-roesti-0031774/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Packungsfront mit Speck im Bild, Zutaten und Herkunft nicht gelesen. Kein «CH Fleisch» sichtbar; das Logo Qualité Suisse belegt bei einem Mischprodukt die Herkunft nicht."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Buitoni La Classica Due Formaggi",
+  "sorts": [
+   "pizza"
+  ],
+  "examples": [
+   "Buitoni La Classica Due Formaggi 2 x 320 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22661/s/buitoni-la-classica-1801927/category/67/"
+  ],
+  "products": [
+   {
+    "name": "Buitoni La Classica",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22661/s/buitoni-la-classica-1801927/category/67/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsfront, Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Buitoni La Classica Prosciutto e Formaggio",
+  "sorts": [
+   "pizza"
+  ],
+  "examples": [
+   "Buitoni La Classica Prosciutto e Formaggio 2 x 350 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Kochschinken",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22659/s/buitoni-la-classica-1801926/category/67/"
+  ],
+  "products": [
+   {
+    "name": "Buitoni La Classica",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22659/s/buitoni-la-classica-1801926/category/67/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsfront, Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Freshona Gemüsemischungen mit Speck oder Butter",
+  "sorts": [],
+  "examples": [
+   "Freshona Grüne Bohnen mit Speck"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Speck",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19646/s/gemuesemischungen-bohnen-mit-speck-0204530/category/67/"
+  ],
+  "products": [
+   {
+    "name": "Gemüsemischungen / Bohnen mit Speck",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19646/s/gemuesemischungen-bohnen-mit-speck-0204530/category/67/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Sorte Grüne Bohnen mit Speck und Butter; Kürbis-Süsskartoffel mit Chili-Limetten-Butter. Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Harvest Basket Gefüllte Kartoffeltaschen",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "Harvest Basket Kartoffeltaschen Käse & Schinken"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Frischkäse, Käse, Mozzarella",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Schinken (Sorte Käse & Schinken)",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/17283/s/gefuellte-kartoffeltaschen-5112461/category/67/"
+  ],
+  "products": [
+   {
+    "name": "Gefüllte Kartoffeltaschen",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/17283/s/gefuellte-kartoffeltaschen-5112461/category/67/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Sorten laut Packungsfront: Frischkäse & Kräuter, Käse & Schinken, Spinat & Mozzarella. Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Culinea Bami und Nasi Goreng",
+  "sorts": [],
+  "examples": [
+   "Culinea Bami Goreng",
+   "Culinea Nasi Goreng"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14786/s/pfannengerichte-0012045/category/67/"
+  ],
+  "products": [
+   {
+    "name": "Pfannengerichte",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14786/s/pfannengerichte-0012045/category/67/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsfront: mit Poulet. Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Culinea Paella",
+  "sorts": [],
+  "examples": [
+   "Culinea Paella"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Poulet",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Alaska-Seelachs, Crevetten, Miesmuscheln",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14786/s/pfannengerichte-0012045/category/67/"
+  ],
+  "products": [
+   {
+    "name": "Pfannengerichte",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14786/s/pfannengerichte-0012045/category/67/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsfront: Alaska-Seelachs, Pouletbrust, Miesmuscheln und Crevetten, dazu ASC- und MSC-Logo (Zuordnung nicht ablesbar). Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Culinea Plätzli Champignons und Spinat",
+  "sorts": [],
+  "examples": [
+   "Culinea Plätzli Champignons",
+   "Culinea Plätzli Spinat"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13853/s/plaetzli-champignons-5106784/category/67/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13852/s/plaetzli-spinat-5106783/category/67/"
+  ],
+  "products": [
+   {
+    "name": "Plätzli Champignons",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13853/s/plaetzli-champignons-5106784/category/67/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Plätzli Spinat",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13852/s/plaetzli-spinat-5106783/category/67/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungssiegel «Eier aus Freilandhaltung», Land der Eier nicht genannt. Schweizerkreuz auf der Packung (Herstellung). Zutatenliste nicht gelesen, Milch oder Käse möglich."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Kania Risotto mit Käse",
+  "sorts": [],
+  "examples": [
+   "Kania Risotto mit Käse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15577/s/risotto-6001161/category/61/"
+  ],
+  "products": [
+   {
+    "name": "Risotto",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15577/s/risotto-6001161/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Die Lidl-Seite zeigt auch Champignons und Steinpilze sowie Spargel; bei diesen ist Käse nicht belegt. Zutaten nicht gelesen, Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Kania Fertignudeln Carbonara und Käse",
+  "sorts": [],
+  "examples": [
+   "Kania Fusilli Carbonara",
+   "Kania Maccheroncini with Cheese"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Speck oder Schinken (Carbonara)",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14200/s/fertignudeln-6001772/category/61/"
+  ],
+  "products": [
+   {
+    "name": "Fertignudeln",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14200/s/fertignudeln-6001772/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Sorten Fusilli Carbonara und Maccheroncini with Cheese. Die Lidl-Seite zeigt auch Penne with Mushrooms (nicht belegt). Nur Packungsfronten, Zutaten nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "salad",
+  "brandLabel": "Chef Select & You Antipasti mit Käse",
+  "sorts": [],
+  "examples": [
+   "Halbgetrocknete Kirschtomaten & Mozzarella",
+   "Grüne Peperoni gefüllt"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Mozzarella und Frischkäse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15721/s/antipasti-0166211/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Antipasti",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15721/s/antipasti-0166211/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Sorten mit Käse: Kirschtomaten mit Mozzarella, gefüllte Peperoni mit Frischkäsecreme. Herkunft nicht genannt. Gegrillte Artischocken und Peperoni ohne Käse."
+ },
+ {
+  "store": "lidl",
+  "category": "salad",
+  "brandLabel": "Chef Select Kartoffelsalat mit Mayonnaise",
+  "sorts": [
+   "kartoffelsalat"
+  ],
+  "examples": [
+   "Kartoffelsalat"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Ei (in der Mayonnaise)",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13932/s/kartoffelsalat-5107422/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Kartoffelsalat",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13932/s/kartoffelsalat-5107422/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Packung: «mit Mayonnaise», V-Label vegetarisch. Zutatenliste nicht gelesen, Ei wegen der Mayonnaise angenommen."
+ },
+ {
+  "store": "lidl",
+  "category": "salad",
+  "brandLabel": "Chef Select Cole Slaw",
+  "sorts": [],
+  "examples": [
+   "Chef Select Cole Slaw"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eigelb aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13488/s/frische-beilagensalate-5107420/category/170/",
+   "https://world.openfoodfacts.org/product/4056489078371"
+  ],
+  "products": [
+   {
+    "name": "Frische Beilagensalate",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13488/s/frische-beilagensalate-5107420/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten Cole Slaw laut Open Food Facts (2023): Eigelb aus Freilandhaltung, Land nicht genannt. Auf derselben Lidl-Seite: Selleriesalat (Zutaten nicht gelesen) und Karottensalat (laut Packung vegan)."
+ },
+ {
+  "store": "lidl",
+  "category": "sandwich",
+  "brandLabel": "Chef Select Weggli Lyoner",
+  "sorts": [],
+  "examples": [
+   "Chef Select Weggli Lyoner"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Lyoner (Schwein)",
+    "species": "pork",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Signet «CH Fleisch» auf der Packung)"
+   },
+   {
+    "ingredient": "Lyoner (Rind)",
+    "species": "beef",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Signet «CH Fleisch» auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13513/s/weggli-0002491/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Weggli",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13513/s/weggli-0002491/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Packungsfoto der Lidl-Seite: Schwein und Rind, «CH Fleisch»."
+ },
+ {
+  "store": "lidl",
+  "category": "sandwich",
+  "brandLabel": "Chef Select Weggli Thon",
+  "sorts": [
+   "thonsandwich"
+  ],
+  "examples": [
+   "Chef Select Weggli Thon"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thon",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13513/s/weggli-0002491/category/170/"
+  ],
+  "products": [
+   {
+    "name": "Weggli",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13513/s/weggli-0002491/category/170/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung mit MSC-Logo: Wildfang, Art und Fanggebiet nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Lidl Schinken-Käse-Croissant",
+  "sorts": [
+   "schinkengipfeli"
+  ],
+  "examples": [
+   "Schinken-Käse-Croissant"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Gouda",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18793/s/schinken-kaese-croissant-0227544/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Schinken-Käse-Croissant",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18793/s/schinken-kaese-croissant-0227544/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten und Herstellland auf sortiment.lidl.ch gelesen. Herkunft von Fleisch und Käsemilch nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Lidl Cheese Twist",
+  "sorts": [],
+  "examples": [
+   "Cheese Twist"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse, Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben (Eier aus Bodenhaltung)"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18385/s/cheese-twist-0207369/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Cheese Twist",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18385/s/cheese-twist-0207369/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten auf sortiment.lidl.ch gelesen (2026-12-22): Butter, Cheddar, Béchamel mit Milchpulver, Vollei (Bodenhaltung). Hergestellt in Frankreich. Herkunft von Milch und Ei nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Lidl Käse-Laugenstange",
+  "sorts": [],
+  "examples": [
+   "Käse-Laugenstange"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/11550/s/kaese-laugenstange-0072938/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Käse-Laugenstange",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/11550/s/kaese-laugenstange-0072938/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Zutaten auf sortiment.lidl.ch gelesen (2026-12-22): 11% geriebener Käse, kein Ei, keine Butter. Hergestellt in Deutschland. Milchherkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Snack Day Chips mit Crevetten",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Chips mit Crevetten"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Crevetten",
+    "species": "fish",
+    "standard": "ASC",
+    "origin": "Land nicht genannt (ASC-Logo auf der Packung)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21276/s/chips-mit-crevetten-0191508/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Chips mit Crevetten",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21276/s/chips-mit-crevetten-0191508/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "ASC-Logo auf der Packungsfront. Aus Zucht, Land nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Snack Day Tortilla Chips Käse",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Snack Day Tortilla Käse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20468/s/tortilla-chips-kaese-bbq-0029055/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Tortilla Chips Käse / BBQ",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20468/s/tortilla-chips-kaese-bbq-0029055/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Packungsfront «Käse». Zutaten nicht gelesen. Die Sorte Barbecue ist nicht geprüft."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Fonzies Mais-Snack mit Käse",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Fonzies The Original Käse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schmelzkäsepulver und Molkenpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19659/s/fonzies-the-original-kaese-1801112/category/66/",
+   "https://world.openfoodfacts.org/product/4009267003409"
+  ],
+  "products": [
+   {
+    "name": "Fonzies The Original Käse",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19659/s/fonzies-the-original-kaese-1801112/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts: Molkenpulver, 4 % Schmelzkäsepulver, Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Snack Day Maissnack Formaggio",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Maissnack mit Käse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/19465/s/maissnack-mit-kaese-6000881/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Maissnack mit Käse",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/19465/s/maissnack-mit-kaese-6000881/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Packungsfront «Formaggio», Zutaten nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Snack Day Flûtes mit Butter und Käse",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Flûtes mit Käse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18006/s/flutes-mit-kaese-0031459/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Flûtes mit Käse",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18006/s/flutes-mit-kaese-0031459/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packungsfront: mit Butter und Cheddar. Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Dar-Vida Fromage",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Dar-Vida Fromage Family Pack"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gruyère AOP",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Le Gruyère AOP)"
+   },
+   {
+    "ingredient": "Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21867/s/dar-vida-fromage-family-pack-5114529/category/55/",
+   "https://world.openfoodfacts.org/product/7610032003882"
+  ],
+  "products": [
+   {
+    "name": "Dar-Vida Fromage Family Pack",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21867/s/dar-vida-fromage-family-pack-5114529/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "12 % Le Gruyère AOP (Packung und Open Food Facts), dazu Magermilchpulver ohne Herkunftsangabe."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Lidl Mini Pizza Donut",
+  "sorts": [],
+  "examples": [
+   "Gefüllter Mini Pizza Donut"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Frischkäse, Käse, Joghurt",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Deutschland",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20889/s/gefuellter-mini-pizza-donut-0198610/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Gefüllter Mini Pizza Donut",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20889/s/gefuellter-mini-pizza-donut-0198610/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Lidl-Seite: Zutaten gelesen, hergestellt in Deutschland. Herkunft der Milch nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Lidl Pizzasnack Pancetta, Provola und Zwiebel",
+  "sorts": [],
+  "examples": [
+   "Pancetta, Provola und  Zwiebel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch geräuchert",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Mozzarella und Provolone",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Italien",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/20869/s/pancetta-provola-und-zwiebel-1015165/category/55/"
+  ],
+  "products": [
+   {
+    "name": "Pancetta, Provola und  Zwiebel",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/20869/s/pancetta-provola-und-zwiebel-1015165/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "high",
+  "note": "Lidl-Seite: Zutaten gelesen, hergestellt in Italien. Herkunft von Fleisch und Milch nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "snack",
+  "brandLabel": "Snack Day und Qualité Suisse Käse-Cracker",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Snack Day Cracker mit Käse",
+   "Qualité Suisse Fromage Cracker"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse und Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18018/s/cracker-mit-kaese-5112249/category/55/",
+   "https://world.openfoodfacts.org/product/4056489974154"
+  ],
+  "products": [
+   {
+    "name": "Cracker mit Käse",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18018/s/cracker-mit-kaese-5112249/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Snack Day Cracker mit Käse (Open Food Facts): 12 % Käse, Magermilchpulver, hergestellt in der Schweiz. Die Lidl-Seite zeigt auch Qualité Suisse Fromage Cracker. Herkunft der Milch nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "soup_sauce",
+  "brandLabel": "Knorr Crèmesuppen",
+  "sorts": [
+   "suppen"
+  ],
+  "examples": [
+   "Knorr Kürbis-Crème Trockensuppe",
+   "Knorr Spargel-Créme Suppe",
+   "Knorr Steinpilz-Créme Suppe"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milcheiweiss und Milchzucker",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15543/s/knorr-kuerbis-creme-trockensuppe-0003879/category/61/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13791/s/knorr-spargel-creme-suppe-0003880/category/61/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13790/s/knorr-steinpilz-creme-suppe-0003878/category/61/",
+   "https://world.openfoodfacts.org/product/7611100439015",
+   "https://world.openfoodfacts.org/product/7611100088572",
+   "https://world.openfoodfacts.org/product/7611100088640"
+  ],
+  "products": [
+   {
+    "name": "Knorr Kürbis-Crème Trockensuppe",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15543/s/knorr-kuerbis-creme-trockensuppe-0003879/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Knorr Spargel-Créme Suppe",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13791/s/knorr-spargel-creme-suppe-0003880/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Knorr Steinpilz-Créme Suppe",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13790/s/knorr-steinpilz-creme-suppe-0003878/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (Kürbis, Spargel, Steinpilz): Milcheiweiss, teils Milchzucker. Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "soup_sauce",
+  "brandLabel": "Knorr Rahm Sauce",
+  "sorts": [
+   "carbonara"
+  ],
+  "examples": [
+   "Knorr Rahm Sauce"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahmpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/22225/s/knorr-rahm-sauce-1801913/category/61/",
+   "https://world.openfoodfacts.org/product/7611100064750"
+  ],
+  "products": [
+   {
+    "name": "Knorr Rahm Sauce",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22225/s/knorr-rahm-sauce-1801913/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts: 23 % Rahmpulver, dazu etwas Rindfleischextrakt. Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "soup_sauce",
+  "brandLabel": "Knorr Carbonara Sauce",
+  "sorts": [
+   "carbonara"
+  ],
+  "examples": [
+   "Knorr Carbonara Sauce",
+   "Knorr Saucen Trio Carbonara / Jäger"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Speck",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eigelb",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Rahm- und Käsepulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13953/s/knorr-carbonara-sauce-0003888/category/61/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16936/s/knorr-saucen-trio-0005825/category/61/",
+   "https://world.openfoodfacts.org/product/7611100051569"
+  ],
+  "products": [
+   {
+    "name": "Knorr Carbonara Sauce",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13953/s/knorr-carbonara-sauce-0003888/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Knorr Saucen Trio",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16936/s/knorr-saucen-trio-0005825/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (2019): 6,7 % Speck, 4,8 % Eigelb, Rahm- und Käsepulver, Herkunft nicht genannt. Das Trio enthält auch die Jägersauce ohne tierische Hauptzutat."
+ },
+ {
+  "store": "lidl",
+  "category": "soup_sauce",
+  "brandLabel": "Knorr Suprême Morchel Sauce mit Schweizer Rahm",
+  "sorts": [],
+  "examples": [
+   "Knorr Suprême Morchel Sauce"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Mit Schweizer Rahm» auf der Packung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21272/s/knorr-supreme-morchel-sauce-1800725/category/61/"
+  ],
+  "products": [
+   {
+    "name": "Knorr Suprême Morchel Sauce",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21272/s/knorr-supreme-morchel-sauce-1800725/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Packung: «Hergestellt in der Schweiz», «Mit Schweizer Rahm». Die vollständige Zutatenliste wurde nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "soup_sauce",
+  "brandLabel": "Knorr Morchel Sauce Trio",
+  "sorts": [],
+  "examples": [
+   "Knorr Morchel Sauce Trio"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchbestandteile",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16935/s/knorr-morchel-sauce-trio-0005638/category/61/",
+   "https://www.galaxus.ch/en/s7/product/knorr-supreme-morel-sauce-warm-sauces-10147114"
+  ],
+  "products": [
+   {
+    "name": "Knorr Morchel Sauce Trio",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16935/s/knorr-morchel-sauce-trio-0005638/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Packungsfront ohne Angabe zum Rahm. Milch nach der Allergenangabe eines Händlers (Galaxus, Suchtreffer) zur Knorr Suprême Morchelsauce; Zutaten dieser Packung nicht gelesen. Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "soup_sauce",
+  "brandLabel": "Knorr Saucen Béarnaise, Curry, Hollandaise, Rahm, Béchamel",
+  "sorts": [],
+  "examples": [
+   "Knorr Saucen Trio"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch und Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Ei (Hollandaise)",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/16934/s/knorr-saucen-trio-0005824/category/61/",
+   "https://world.openfoodfacts.org/product/7611100061438",
+   "https://world.openfoodfacts.org/product/7611100052979"
+  ],
+  "products": [
+   {
+    "name": "Knorr Saucen Trio",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16934/s/knorr-saucen-trio-0005824/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Trio mit verschiedenen Sorten. Zutaten laut Open Food Facts: Magermilchpulver in Béarnaise, Curry und Hollandaise, Ei in der Hollandaise. Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "soup_sauce",
+  "brandLabel": "Knorr Sauce Curry",
+  "sorts": [],
+  "examples": [
+   "Knorr Curry Sauce"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Magermilchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13939/s/knorr-curry-sauce-0003885/category/61/",
+   "https://world.openfoodfacts.org/product/7611100064743"
+  ],
+  "products": [
+   {
+    "name": "Knorr Curry Sauce",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13939/s/knorr-curry-sauce-0003885/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Zutaten laut Open Food Facts (2025): Magermilchpulver, Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "soup_sauce",
+  "brandLabel": "Knorr Suprême Saucen",
+  "sorts": [],
+  "examples": [
+   "Knorr Suprême Sauce Eierschwämmli",
+   "Knorr Suprême Sauce Rosa Pfeffer"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchbestandteile",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14446/s/knorr-supreme-sauce-0003432/category/61/",
+   "https://world.openfoodfacts.org/product/7611100171861",
+   "https://world.openfoodfacts.org/product/7611100179751"
+  ],
+  "products": [
+   {
+    "name": "Knorr Suprême Sauce",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14446/s/knorr-supreme-sauce-0003432/category/61/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Sorten wie Eierschwämmli, Rosa Pfeffer, Rotwein, Steinpilz, Wildrahm: Milchzucker, Milcheiweiss oder Aroma mit Milch (Open Food Facts). Herkunft nicht genannt. Die Lidl-Seite zeigt auch ein Rinds-Bouillon-Granulat."
+ },
+ {
+  "store": "lidl",
+  "category": "soup_sauce",
+  "brandLabel": "Italiamo Sugo alla Bolognese",
+  "sorts": [
+   "bolognese"
+  ],
+  "examples": [
+   "Bolognese Sauce"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21266/s/bolognese-sauce-6006049/category/59/"
+  ],
+  "products": [
+   {
+    "name": "Bolognese Sauce",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21266/s/bolognese-sauce-6006049/category/59/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Nur Name (Bolognese), Zutaten nicht gelesen, Tierart und Herkunft nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "soup_sauce",
+  "brandLabel": "Combino Sauce Bolognese",
+  "sorts": [
+   "bolognese"
+  ],
+  "examples": [
+   "Combino Pasta Sauce Bolognese"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13599/s/pastasauce-0029787/category/59/",
+   "https://world.openfoodfacts.org/product/20003937"
+  ],
+  "products": [
+   {
+    "name": "Pastasauce",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13599/s/pastasauce-0029787/category/59/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Glas 420 g. Zutatenfoto bei Open Food Facts (Combino Bolognese, 400 g): 21 % Rindfleisch, Herkunft nicht genannt. Die Sorten Arrabbiata und Basilikum auf derselben Seite sind ohne sichtbare tierische Zutat."
+ },
+ {
+  "store": "lidl",
+  "category": "soup_sauce",
+  "brandLabel": "Italiamo Pesto",
+  "sorts": [
+   "pesto"
+  ],
+  "examples": [
+   "Italiamo Pesto alla Genovese",
+   "Italiamo Pesto Rosso"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Italien",
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/18307/s/pesto-genovese-0079804/category/59/",
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/13588/s/pesto-0011624/category/59/"
+  ],
+  "products": [
+   {
+    "name": "Pesto Genovese",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/18307/s/pesto-genovese-0079804/category/59/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Pesto",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13588/s/pesto-0011624/category/59/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Genovese, Rosso, Calabrese. Etiketten teilweise gelesen: Käse bzw. Molkenpermeat, beim Rosso und beim Calabrese auch Schafkäse (Pecorino), beim Calabrese Ricotta. Hergestellt in Italien (F.lli Polli). Herkunft der Milch nicht genannt."
+ },
+ {
+  "store": "lidl",
+  "category": "sweets",
+  "brandLabel": "Crownfield Müesliriegel Schoko-Banane",
+  "sorts": [],
+  "examples": [
+   "Müesli Riegel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milchschokolade",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/12535/s/mueesli-riegel-0019902/category/66/"
+  ],
+  "products": [
+   {
+    "name": "Müesli Riegel",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/12535/s/mueesli-riegel-0019902/category/66/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Packung: «mit 24% Milchschokolade». Lidl listet 200 g als «Müesli Riegel»; andere Sorten nicht geprüft."
+ },
+ {
+  "store": "lidl",
+  "category": "sweets",
+  "brandLabel": "Belbake Blattgelatine",
+  "sorts": [],
+  "examples": [
+   "Blattgelatine"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gelatine",
+    "species": "other",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/14425/s/blattgelatine-0048330/category/55/",
+   "https://world.openfoodfacts.org/product/20271442"
+  ],
+  "products": [
+   {
+    "name": "Blattgelatine",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14425/s/blattgelatine-0048330/category/55/",
+    "seen": "sortiment.lidl.ch, 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Open Food Facts (Foto 2025): «100% Gelatine», Tierart nicht gelesen."
+ }
+]

@@ -1,5 +1,5 @@
 import catalogJson from "../data/shop-catalog.json";
-import { CATEGORIES, getView, norm, type Grade, type ShopItem, type StoreId, type View } from "./base";
+import { STORES, CATEGORIES, getView, norm, type Grade, type ShopItem, type StoreId, type View } from "./base";
 import type { SearchIndex } from "./search";
 
 export * from "./base";
@@ -22,6 +22,8 @@ export interface ShopCatalog {
   categoryNotes: Record<string, string>;
   /** Date of the assortment check where it differs from `generated` (ISO date) */
   categoryStand?: Record<string, string>;
+  /** store id -> date its own online listing was read */
+  listings?: Record<string, string>;
   items: ShopItem[];
 }
 
@@ -33,8 +35,11 @@ export function itemsFor(store: StoreId, category?: string) {
 
 /** Items of a ranking page: a category, or a sort (which may include items of other categories, e.g. burgers under beef). */
 export function itemsOf(store: StoreId, view: View) {
-  const { sort } = view;
-  return sort ? catalog.items.filter((i) => i.store === store && i.sorts?.includes(sort.id)) : itemsFor(store, view.id);
+  const { sort, cat } = view;
+  if (sort) return catalog.items.filter((i) => i.store === store && i.sorts?.includes(sort.id));
+  if (!cat.collects) return itemsFor(store, cat.id);
+  const own = new Set((cat.sorts ?? []).map((s) => s.id));
+  return catalog.items.filter((i) => i.store === store && (i.category === cat.id || i.sorts?.some((s) => own.has(s))));
 }
 
 /** Sorts of a category with entries in this store, with their number. */
@@ -42,6 +47,13 @@ export function sortsWithItems(store: StoreId, categoryId: string): { view: View
   return (CATEGORIES.find((c) => c.id === categoryId)?.sorts ?? [])
     .map((s) => ({ view: getView(s.id)!, count: catalog.items.filter((i) => i.store === store && i.sorts?.includes(s.id)).length }))
     .filter((x) => x.count > 0);
+}
+
+/** Sorts of other categories the page of this category links to (protein drinks under milk drinks). */
+export function relatedSorts(store: StoreId, categoryId: string) {
+  return CATEGORIES.filter((c) => c.id !== categoryId).flatMap((c) =>
+    sortsWithItems(store, c.id).filter((x) => x.view.sort?.alsoIn?.includes(categoryId)),
+  );
 }
 
 /** A sort page with fewer entries than this is no real ranking: reachable, but not for search engines. */
@@ -86,9 +98,12 @@ export function searchIndex(store: StoreId): SearchIndex {
     cats[i.category] = (cats[i.category] ?? 0) + 1;
     for (const s of i.sorts ?? []) sorts[s] = (sorts[s] ?? 0) + 1;
     const names = (i.sorts ?? []).map((s) => getView(s)?.name ?? "");
-    const t = [...new Set(norm([i.label, i.examples, i.search, ...names].filter(Boolean).join(" ")).split(" "))].join(" ");
+    // without the words of the label, which the search reads from the label itself: keeps the index small
+    const label = new Set(norm(i.label).split(" "));
+    const t = [...new Set(norm([i.examples, i.search, ...names].filter(Boolean).join(" ")).split(" "))].filter((w) => w && !label.has(w)).join(" ");
     return { id: i.id, cat: i.category, label: i.label, t, k: i.kind, g: i.grade ?? undefined, p: i.points ?? undefined, a: i.aliScore ?? undefined };
   });
+  for (const c of CATEGORIES) if (c.collects) cats[c.id] = itemsOf(store, getView(c.id)!).length;
   return { cats, sorts, items };
 }
 
@@ -107,8 +122,22 @@ export function listDe(names: string[]): string {
   return names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} sowie ${names.at(-1)}`;
 }
 
-/** Date of the assortment check for a category. */
-export function standDate(categoryId: string): string {
-  return catalog.categoryStand?.[categoryId] ?? catalog.generated;
+/** How the shops' own online listings decide what is shown (/quellen; scripts/build_agent_docs.mjs has the same text). */
+export function listingText(): string {
+  const read = STORES.filter((s) => catalog.listings?.[s.id]);
+  const rest = STORES.filter((s) => !catalog.listings?.[s.id]);
+  const day = new Date(Object.values(catalog.listings ?? {}).sort().at(-1) ?? catalog.generated);
+  const date = day.toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
+  const names = (l: { name: string }[]) => l.map((s) => s.name).join(", ").replace(/, ([^,]*)$/, " und $1");
+  return (
+    `Bei ${names(read)} haben wir die Einträge am ${date} mit dem Online-Sortiment des Ladens verglichen. Was dort fehlt, zeigen wir nicht. ` +
+    `Wo wir es nicht sicher entscheiden konnten oder das Online-Sortiment eine Gruppe nur lückenhaft oder gar nicht führt, etwa Sandwiches, bleiben die Einträge stehen.` +
+    (rest.length ? ` Für ${names(rest)} gibt es diesen Vergleich nicht.` : "")
+  );
+}
+
+/** Date of the assortment check for a category: the shop's own listing where it was compared, else the research of the group. */
+export function standDate(store: StoreId, categoryId: string): string {
+  return catalog.listings?.[store] ?? catalog.categoryStand?.[categoryId] ?? catalog.generated;
 }
 

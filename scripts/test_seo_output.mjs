@@ -64,7 +64,7 @@ for (const p of pages) {
       continue;
     }
     check(`${rel} no doubled word`, () => {
-      const m = JSON.stringify(data).match(/\b(\p{L}+) \1\b/u);
+      const m = JSON.stringify(data).match(/(?<!\p{L})(\p{L}+) \1(?!\p{L})/u);
       assert.ok(!m, m && `«${m[0]}»`);
     });
     check(`${rel} no empty text`, () => assert.ok(!/"description":""/.test(JSON.stringify(data))));
@@ -80,7 +80,7 @@ for (const p of pages) {
   }
 }
 
-const dates = [catalog.generated, ...Object.values(catalog.categoryStand ?? {})].map(fmt);
+const dates = [catalog.generated, ...Object.values(catalog.categoryStand ?? {}), ...Object.values(catalog.listings ?? {})].map(fmt);
 const quellenText = readFileSync(join(app, "quellen.html"), "utf8").replace(/<!-- -->/g, "");
 for (const [name, text] of [
   ["/quellen", quellenText],

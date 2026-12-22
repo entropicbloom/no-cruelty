@@ -1709,19 +1709,20 @@
    {
     "ingredient": "Schweinefleisch",
     "species": "pork",
-    "standard": "CH-Bio ohne Knospe",
-    "origin": "Schweiz (Bio)"
+    "standard": "Knospe",
+    "origin": "Schweiz (Label «Bio Suisse Knospe» auf Migipedia)"
    },
    {
     "ingredient": "Rindfleisch",
     "species": "beef",
-    "standard": "CH-Bio ohne Knospe",
-    "origin": "Schweiz (Bio)"
+    "standard": "Knospe",
+    "origin": "Schweiz (Label «Bio Suisse Knospe» auf Migipedia)"
    }
   ],
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
+   "https://migipedia.migros.ch/de/230500151220",
    "https://world.openfoodfacts.org/product/7613269462682"
   ],
   "products": [
@@ -1734,8 +1735,8 @@
    }
   ],
   "replaces": [],
-  "confidence": "medium",
-  "note": "Packung: Fleisch «aus Schweizer Bio-Produktion», ohne Knospe. Im aktuellen Online-Sortiment nicht gefunden."
+  "confidence": "high",
+  "note": "Migipedia (2026-12-22) zeigt das Label «Bio Suisse Knospe», Zutaten aus der Schweiz. Packung: Fleisch «aus Schweizer Bio-Produktion», ohne Knospe. Im aktuellen Online-Sortiment nicht gefunden."
  },
  {
   "store": "migros",
@@ -2450,13 +2451,14 @@
    {
     "ingredient": "Pouletfleisch",
     "species": "chicken",
-    "standard": "CH ohne Label",
-    "origin": "Schweiz (Schweizer Kreuz auf der Etikette)"
+    "standard": "Import ohne Label",
+    "origin": "Schweiz, Brasilien (die schlechtere Herkunft zählt)"
    }
   ],
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
+   "https://migipedia.migros.ch/de/231040974002",
    "https://world.openfoodfacts.org/product/7613404571255"
   ],
   "products": [
@@ -2469,8 +2471,8 @@
    }
   ],
   "replaces": [],
-  "confidence": "medium",
-  "note": "Etikette von 2023 mit Schweizer Kreuz. Im aktuellen Online-Sortiment nicht gefunden."
+  "confidence": "high",
+  "note": "Migipedia (2026-12-22): «Pouletfleisch (Schweiz, Brasilien) 32%», Haut und Fett aus der Schweiz."
  },
  {
   "store": "migros",

@@ -18,6 +18,20 @@ def line(label, *ingredients, made=None):
 
 
 class MixEntry(unittest.TestCase):
+    def test_eu_eggs_with_a_stated_housing_use_its_own_row(self):
+        # EU eggs whose housing is stated have their own STS value of 2023, better than the bare EU law for free-range
+        free = C._mix_entry(line("Tagliatelle", ("Freilandeier", "eggs", "EU ohne Label", "Frankreich, Freilandhaltung")), "egg_products")
+        self.assertEqual((free["ratingKind"], free["matrix"]), ("derived", {"category": "eggs", "label": "EU Freilandhaltung"}))
+        barn = C._mix_entry(line("Tagliatelle", ("Eier aus Bodenhaltung", "eggs", "EU ohne Label", "Italien")), "egg_products")
+        self.assertEqual(barn["matrix"], {"category": "eggs", "label": "EU Bodenhaltung"})
+        self.assertIn("Bodenhaltung", barn["noteDe"])
+        bare = C._mix_entry(line("Tagliatelle", ("Eier", "eggs", "EU ohne Label", "Italien")), "egg_products")
+        self.assertEqual(bare["derivedFrom"]["label"], "EU Gesetzgebung")
+
+    def test_fish_kind_reaches_the_catalog(self):
+        r = {**line("Lachsfilet", ("Lachs", "fish", "unbekannt", "Alaska")), "fishKind": "wild"}
+        self.assertEqual(C._mix_entry(r, "fish_seafood")["fishType"], "wild")
+
     def test_egg_salad_needs_the_egg_origin(self):
         # «Eiersalat» is one word: it is an egg dish, so a yogurt dressing of known origin must not
         # rate it while the origin of the eggs is unknown; it is estimated by the eggs
@@ -315,6 +329,13 @@ class MixEntry(unittest.TestCase):
         e = C._mix_entry({**line("Knoblauchwurst", ("Schweinefleisch", "pork", "IP-Suisse", "Schweiz")), "caveat": "Die Tierart ist angenommen."}, "charcuterie")
         self.assertTrue(e["noteDe"].endswith("Die Tierart ist angenommen."))
 
+    def test_natura_veal_keeps_its_own_rating(self):
+        e = C._mix_entry(line("Natura-Veal Kalbsplätzli paniert", ("Kalbfleisch", "veal", "Natura-Veal", "Schweiz")), "breaded")
+        self.assertEqual(e["derivedFrom"]["label"], "Natura-Veal")
+        self.assertFalse(e.get("floor"))
+        e = C._mix_entry(line("Bell Natura-Beef Bacon", ("Rindfleisch", "beef", "Natura-Beef", "Schweiz")), "charcuterie")
+        self.assertEqual(e["derivedFrom"]["label"], "Natura-Beef")
+
     def test_examples_are_listed_once(self):
         e = C._mix_entry({**line("Cervelas", ("Schweinefleisch", "pork", "CH ohne Label", "Schweiz")), "examples": ["Alpina Cervelas (200 g)", "Alpina Cervelas (400 g)", "Bell Cervelas"]}, "charcuterie")
         self.assertEqual(e["_label"][1], "Alpina Cervelas, Bell Cervelas")
@@ -322,6 +343,27 @@ class MixEntry(unittest.TestCase):
     def test_zone(self):
         self.assertEqual([C._zone(x) for x in ("Schweiz", "Italien", "Deutschland oder Polen", "EU", "Südkorea", "Grossbritannien", None, "Schweiz oder Deutschland")],
                          ["CH", "EU", "EU", "EU", "WORLD", "WORLD", None, "EU"])
+
+    def test_snails_get_no_meat_estimate(self):
+        # found on 2026-12-22: snails were taken for meat of an unstated species
+        e = C._mix_entry(line("Weinbergschnecken", ("Weinbergschnecken 50 %", "other", "unbekannt", None), ("Butter", "milk", "unbekannt", None), made="Frankreich"), "ready_meal")
+        C.estimate_entry("x", e)
+        self.assertEqual(e["ratingKind"], "none")
+
+    def test_a_line_that_replaces_its_own_older_version_stays(self):
+        # found on 2026-12-22: a new line with the same label has the same id as the line it replaces, and both were dropped
+        import collections, json
+        ids = collections.Counter(C.entry_id(e) for e in C.ADD)
+        replaced_by, lines = {}, {}
+        for f in C.PER_SORT:
+            for r in json.loads((C._R / f).read_text()) if (C._R / f).exists() else []:
+                i = C.line_id(r)
+                lines[i] = r["brandLabel"]
+                for x in r.get("replaces") or []:
+                    replaced_by.setdefault(x, set()).add(i)
+        merged = set(C.DOUBLES)
+        lost = [f"{i} {n}" for i, n in lines.items() if ids[i] != 1 or (i in C.REPLACED and i not in merged and replaced_by.get(i, set()) <= {i})]
+        self.assertEqual(lost, [])
 
 
 if __name__ == "__main__":
