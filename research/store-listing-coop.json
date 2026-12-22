@@ -39421,45 +39421,5 @@
   "replaces": [],
   "confidence": "medium",
   "note": "Coop führt das Getränk unter der Marke Emmi Energy Milk. Emmi-FAQ: für Produkte der Marke Emmi nur Rohmilch aus der Schweiz. Kein Label belegt."
- },
- {
-  "store": "coop",
-  "category": "yogurt_quark",
-  "brandLabel": "Coop Fine Food Crème Caramel Beurre Salé",
-  "sorts": [
-   "pudding"
-  ],
-  "examples": [
-   "Fine Food Crème Caramel Beurre Salé 2x120g"
-  ],
-  "ingredients": [
-   {
-    "ingredient": "Milch und Rahm",
-    "species": "milk",
-    "standard": "EU ohne Label",
-    "origin": "Frankreich («Milch (Frankreich), Rahm (Frankreich)»)"
-   },
-   {
-    "ingredient": "Eier",
-    "species": "eggs",
-    "standard": "unbekannt",
-    "origin": "Frankreich («Eier* (Frankreich)»)"
-   }
-  ],
-  "producedIn": "Frankreich",
-  "evidence": [
-   "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/fine-food-creme-caramel-beurre-sale-2x120g/p/6433069"
-  ],
-  "products": [
-   {
-    "name": "Fine Food Crème Caramel Beurre Salé 2x120g",
-    "ean": "7624841036528",
-    "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/fine-food-creme-caramel-beurre-sale-2x120g/p/6433069",
-    "seen": "Coop-Onlinesortiment 2026-12-22",
-    "checked": "2026-12-22"
-   }
-  ],
-  "confidence": "high",
-  "note": "Zutaten und Herkunft laut Produktseite coop.ch vom 22.12.2026."
  }
 ]

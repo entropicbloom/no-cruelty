@@ -164914,40 +164914,6 @@
    ]
   },
   {
-   "id": "coc8e9dae2",
-   "store": "coop",
-   "category": "yogurt_quark",
-   "fishType": null,
-   "label": "Coop Fine Food Crème Caramel Beurre Salé",
-   "examples": "Fine Food Crème Caramel Beurre Salé 2x120g",
-   "packName": "Coop Fine Food Crème Caramel Beurre Salé",
-   "origin": "EU",
-   "kind": "derived",
-   "grade": "UNBEFRIEDIGEND",
-   "points": 47,
-   "aliScore": null,
-   "ratedAs": "EU Gesetzgebung, Milch",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (EU, ohne Label). Übernommen von dieser Zutat. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
-   "evidence": [
-    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/fine-food-creme-caramel-beurre-sale-2x120g/p/6433069"
-   ],
-   "confidence": "high",
-   "sorts": [
-    "pudding"
-   ],
-   "search": null,
-   "links": [
-    {
-     "name": "Fine Food Crème Caramel Beurre Salé 2x120g",
-     "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/fine-food-creme-caramel-beurre-sale-2x120g/p/6433069"
-    }
-   ]
-  },
-  {
    "id": "miff34038c",
    "store": "migros",
    "category": "asia",
