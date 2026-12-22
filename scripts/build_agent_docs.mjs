@@ -253,7 +253,8 @@ Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner oder d
 // Raw data and research
 mkdirSync(join(out, "daten"), { recursive: true });
 cpSync(join(root, "data/shop-catalog.json"), join(out, "daten/katalog.json"));
-const research = readdirSync(join(root, "research")).filter((f) => /\.(md|json)$/.test(f)).sort();
+const research = readdirSync(join(root, "research")).filter((f) => /\.(md|json)$/.test(f) && f !== "sources.json") // dates of access are for the repository only
+  .sort();
 for (const f of research) cpSync(join(root, "research", f), join(out, "recherche", f));
 
 write(
