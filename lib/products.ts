@@ -13,6 +13,9 @@ export interface ScanProduct {
   p?: number;
   a?: number;
   /** no longer in the shop's listing: no page of its own */ gone?: boolean;
+  /** only with `gone`: what it is rated as, note and source, shown on the card */ r?: string;
+  t?: string;
+  u?: string;
   /** names of its articles */ n?: string[];
   /** barcodes */ e?: string[];
 }
@@ -37,6 +40,8 @@ export interface ProductHit {
   article: string;
   /** 0 to 1 */
   score: number;
+  /** The brand on the pack is that of the article, or the barcode is */
+  brand: boolean;
 }
 
 export interface ProductResult {
@@ -60,9 +65,11 @@ export function byBarcode(index: ScanProduct[], code: string): ScanProduct[] {
   const c = code.replace(/\D/g, "");
   if (!validBarcode(c)) return [];
   const key = c.replace(/^0+/, "");
+  const exact = index.filter((p) => p.e?.includes(key));
+  if (exact.length) return exact;
   // 13 digits starting with 2: made by the shop for goods sold by weight, the last ones hold the price
   if (key.length === 13 && key[0] === "2") return index.filter((p) => p.e?.some((e) => e.length === 13 && e.startsWith(key.slice(0, 7))));
-  return index.filter((p) => p.e?.includes(key));
+  return [];
 }
 
 /** Spellings and languages that mean the same on Swiss packs. */
@@ -124,11 +131,15 @@ function prepare(index: ScanProduct[], others: OtherArticles): Prepared {
   return p;
 }
 
+/** Among equals: what the shop still lists, then the worse rating. */
+const byRating = (a: ScanProduct, b: ScanProduct) => Number(!!a.gone) - Number(!!b.gone) || (b.p ?? 0) - (a.p ?? 0);
+
 /** How well a word on the pack fits a word of an article: the same, or one inside the other («erdbeer» in «erdbeerjoghurt»). */
 function fit(q: string, t: string): number {
   if (q === t) return 1;
   const [a, b] = q.length < t.length ? [q, t] : [t, q];
   if (a.length < 4 || SHOPS.has(a)) return 0;
+  if (a.length === 4 && b.length < 7) return 0; // «Gala» is not «Galak», but «Rind» is in «Rindfleisch»
   if (b.startsWith(a) || b.endsWith(a)) return a.length / b.length > 0.6 ? 0.9 : 0.7;
   if (a.length >= 5 && b.includes(a)) return 0.6;
   // one wrong letter in a long word
@@ -205,9 +216,9 @@ export function byName(index: ScanProduct[], others: OtherArticles, pack: PackTe
       continue;
     }
     const old = byProduct.get(v.product.id);
-    if (!old || score > old.score) byProduct.set(v.product.id, { product: v.product, article: v.article, score });
+    if (!old || score > old.score) byProduct.set(v.product.id, { product: v.product, article: v.article, score, brand: hasBrand });
   }
-  return { hits: [...byProduct.values()].sort((a, b) => Math.round(50 * (b.score - a.score)) || (b.product.p ?? 0) - (a.product.p ?? 0)).slice(0, max), other };
+  return { hits: [...byProduct.values()].sort((a, b) => Math.round(50 * (b.score - a.score)) || byRating(a.product, b.product)).slice(0, max), other };
 }
 
 /** Below this the pack text fits no known article well enough. */
@@ -218,8 +229,8 @@ export function findProducts(index: ScanProduct[], others: OtherArticles, pack: 
   const code = pack.barcode ? byBarcode(index, pack.barcode) : [];
   if (code.length) {
     // the same barcode in several shops: the one the pack names first
-    const hits = code.map((product) => ({ product, article: product.l, score: 1 }));
-    hits.sort((a, b) => Number(b.product.s === pack.shop) - Number(a.product.s === pack.shop) || Number(!!a.product.gone) - Number(!!b.product.gone));
+    const hits = code.map((product) => ({ product, article: product.l, score: 1, brand: true }));
+    hits.sort((a, b) => Number(b.product.s === pack.shop) - Number(a.product.s === pack.shop) || byRating(a.product, b.product));
     return { by: "barcode", hits };
   }
   const { hits, other } = byName(index, others, pack);

@@ -46,9 +46,10 @@ export default function Scanner() {
       const dataUrl = await fileToDataUrl(file);
       const { url: resized } = await resizeImage(dataUrl, 1280);
       setPreview(resized);
-      const { products, others } = await loadIndex();
+      // without the index (bad connection) the labels on the pack still give a rating
+      const { products, others } = await loadIndex().catch(() => ({ products: [], others: {} }));
       // a barcode we know settles it on the phone, the photo is not sent anywhere
-      const barcode = await readBarcode((await resizeImage(dataUrl, 2000)).pixels);
+      const barcode = products.length > 0 && (await readBarcode((await resizeImage(dataUrl, 2000)).pixels));
       if (barcode && byBarcode(products, barcode).length) {
         setResult({ products: findProducts(products, others, { barcode }), photo: null });
         return;
@@ -58,8 +59,8 @@ export default function Scanner() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ image: resized }),
       });
-      const json = await res.json();
-      if (!res.ok) throw new Error(json.error ?? "Das Foto konnte nicht ausgewertet werden.");
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok || !json.pack) throw new Error(json.error ?? "Das Foto konnte nicht ausgewertet werden.");
       const photo = json as IdentifyResult;
       setResult({ products: findProducts(products, others, photo.pack), photo });
     } catch (e) {
@@ -202,9 +203,22 @@ function ProductCard({ hit, big, sure }: { hit: ProductHit; big?: boolean; sure?
             <Rail animal={cat.animal} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />
           </span>
         )}
-        {big && !sure && hit.score < 0.6 && <span className="mt-1 block text-[13px] text-muted">Ungefährer Treffer. Bitte mit der Packung vergleichen.</span>}
+        {big && !sure && (hit.score < 0.6 || !hit.brand) && <span className="mt-1 block text-[13px] text-muted">Ungefährer Treffer. Bitte mit der Packung vergleichen.</span>}
         <span className="mt-1 block text-[13px] text-muted">
-          {p.gone ? "Zurzeit nicht im Online-Sortiment des Ladens gefunden" : <span className="underline decoration-line underline-offset-2">Begründung und Quellen</span>}
+          {p.gone ? (
+            <>
+              Zurzeit nicht im Online-Sortiment des Ladens gefunden.
+              {value != null && p.r && ` Bewertet als ${p.r}.`} {big && p.t}
+              {p.u && (
+                <>
+                  {" "}
+                  <a href={p.u} target="_blank" rel="noreferrer" className={A}>
+                    Quelle
+                  </a>
+                </>
+              )}
+            </>
+          ) : <span className="underline decoration-line underline-offset-2">Begründung und Quellen</span>}
         </span>
       </span>
       <LabelLogo item={{ label: p.l }} size={big ? 40 : 34} />

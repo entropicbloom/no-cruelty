@@ -49,6 +49,20 @@ try {
   const rice = find({ shop: "migros", brand: "Migros", name: "Basmati Duftreis", nameDe: "Basmatireis", words: [] });
   assert.equal(rice.hits.length, 0);
   assert.match(rice.other.article, /Basmati/);
+  // a short word is not the start of another one: an apple is no Galak
+  for (const pack of [{ shop: "coop", name: "Gala", nameDe: "Gala Äpfel", words: ["Schweiz"] }, { name: "Apfel Gala" }])
+    assert(!find(pack).hits.some((h) => /galak/i.test(h.product.l)), "Gala is not Galak");
+  // without a brand that fits, a hit is marked as approximate
+  assert(find({ name: "Meersalz" }).hits.every((h) => !h.brand));
+  assert(find(cases[1][0]).hits[0].brand);
+  // barcodes: the full code before the first digits, the worse rating first among equals
+  assert.deepEqual(find({ barcode: "2131085003704" }).hits.map((h) => h.product.l), ["Qualité & Prix MSC Crevetten"]);
+  for (const code of new Set(index.flatMap((p) => p.e ?? []).filter(validBarcode))) {
+    const hits = find({ barcode: code }).hits.filter((h) => !h.product.gone);
+    for (let i = 1; i < hits.length; i++) assert((hits[i - 1].product.p ?? 0) >= (hits[i].product.p ?? 0), `${code}: worse rating first`);
+  }
+  // entries without a page of their own carry their basis and source with them
+  for (const p of index) if (p.gone && p.p != null) assert(p.u && (p.r || p.t), `${p.id} ${p.l}: basis and source`);
   // nothing legible, nothing found
   assert.deepEqual(find({ brand: null, name: null, nameDe: null, words: [] }), { by: null, hits: [] });
   assert.equal(find({ name: "Xyzzy Quux" }).hits.length, 0);
