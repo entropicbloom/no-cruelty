@@ -1,0 +1,63 @@
+// Tests of the photo scanner's product search on the real index: node scripts/test_products.mjs
+import assert from "node:assert/strict";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { pathToFileURL } from "node:url";
+import { gzipSync } from "node:zlib";
+import ts from "typescript";
+
+const tmp = mkdtempSync(join(tmpdir(), "tierwohl-products-"));
+try {
+  writeFileSync(join(tmp, "taxonomy.json"), readFileSync("lib/taxonomy.json"));
+  for (const f of ["base", "products"]) {
+    const js = ts.transpileModule(readFileSync(`lib/${f}.ts`, "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
+    writeFileSync(join(tmp, `${f}.mjs`), js.replace('from "./base"', 'from "./base.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
+  }
+  const { findProducts, byBarcode, validBarcode } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
+  const raw = readFileSync("data/scan-products.json"), rawOthers = readFileSync("data/scan-others.json");
+  const index = JSON.parse(raw), others = JSON.parse(rawOthers);
+  const find = (pack) => findProducts(index, others, pack);
+
+  // barcodes
+  assert(validBarcode("4006381333931") && validBarcode("96385074") && !validBarcode("4006381333932"));
+  assert(!validBarcode("123"), "too short");
+  const withCode = index.filter((p) => p.e?.some((e) => e.length === 13 && e[0] !== "2" && validBarcode(e)));
+  assert(withCode.length > 1500, "entries with a barcode");
+  for (const p of withCode.slice(0, 300)) {
+    const code = p.e.find((e) => e.length === 13 && e[0] !== "2" && validBarcode(e));
+    const r = find({ barcode: code });
+    assert.equal(r.by, "barcode");
+    assert(r.hits.some((h) => h.product.id === p.id), `${code} finds ${p.l}`);
+    const wrong = code.slice(0, 12) + ((Number(code[12]) + 1) % 10);
+    assert.equal(byBarcode(index, wrong).length, 0, "wrong check digit");
+  }
+
+  // front of the pack: [what was read, shop and part of the label of the first hit]
+  const cases = [
+    [{ shop: "coop", brand: "Naturaplan", name: "Bio Skyr Heidelbeere", nameDe: "Bio-Skyr Heidelbeere", words: ["Bio", "Skyr"] }, "coop", "Naturaplan Bio Skyr"],
+    [{ shop: "aldi", brand: "Crane", name: "High Protein Milk Drink", nameDe: "Proteinmilchgetränk", words: ["laktosefrei"] }, "aldi", "Crane High Protein Milk Drink"],
+    [{ shop: "migros", brand: "M-Classic", name: "Kalbfleischwurst", nameDe: "Kalbfleischwurst geschnitten", words: [] }, "migros", "Kalbfleischwurst"],
+    [{ shop: "denner", brand: "Denner", name: "Pappardelle", nameDe: "Eier-Pappardelle", words: [] }, "denner", "Pappardelle"],
+    [{ shop: null, brand: "Hellmann's", name: "Real", nameDe: "Mayonnaise", words: [] }, null, "Hellmann's"],
+  ];
+  for (const [pack, shop, label] of cases) {
+    const h = find(pack).hits[0];
+    assert(h && h.product.l.includes(label) && (!shop || h.product.s === shop), `${pack.name}: ${h?.product.s} ${h?.product.l}`);
+  }
+  // an article without a rating is named, not swapped for a neighbour
+  const rice = find({ shop: "migros", brand: "Migros", name: "Basmati Duftreis", nameDe: "Basmatireis", words: [] });
+  assert.equal(rice.hits.length, 0);
+  assert.match(rice.other.article, /Basmati/);
+  // nothing legible, nothing found
+  assert.deepEqual(find({ brand: null, name: null, nameDe: null, words: [] }), { by: null, hits: [] });
+  assert.equal(find({ name: "Xyzzy Quux" }).hits.length, 0);
+
+  const t = performance.now();
+  for (let i = 0; i < 20; i++) find(cases[i % cases.length][0]);
+  const kb = Math.round((gzipSync(raw).length + gzipSync(rawOthers).length) / 1024);
+  assert(kb < 600, `index ${kb} KB compressed`);
+  console.log(`ok: product search, index ${kb} KB compressed, ${Math.round((performance.now() - t) / 20)} ms per search`);
+} finally {
+  rmSync(tmp, { recursive: true, force: true });
+}

@@ -1,0 +1,7045 @@
+{
+ "about": "Barcodes (GTIN) per shop article, for the photo scanner. Migros: product pages on migipedia.migros.ch.",
+ "checked": "2026-12-22",
+ "articles": {
+  "https://www.migros.ch/de/product/103011000000": [
+   "7617300701525",
+   "7613269192329"
+  ],
+  "https://www.migros.ch/de/product/104464400000": [
+   "42267980",
+   "7613312047873"
+  ],
+  "https://www.migros.ch/de/product/104477200000": [
+   "7616800490298"
+  ],
+  "https://www.migros.ch/de/product/106605300000": [
+   "7613036762779",
+   "7610100011252",
+   "7617027869560"
+  ],
+  "https://www.migros.ch/de/product/113724900000": [
+   "7613269479994"
+  ],
+  "https://www.migros.ch/de/product/130360000000": [
+   "7613404100479",
+   "7613269763611"
+  ],
+  "https://www.migros.ch/de/product/130512000000": [
+   "7613269259961",
+   "7616800812687"
+  ],
+  "https://www.migros.ch/de/product/130524500000": [
+   "4000503830001",
+   "4000503280004"
+  ],
+  "https://www.migros.ch/de/product/130564200000": [
+   "7613404564912",
+   "7613269260264",
+   "7641079001586"
+  ],
+  "https://www.migros.ch/de/product/130611000000": [
+   "7613269260493",
+   "7616600709941"
+  ],
+  "https://www.migros.ch/de/product/130611100000": [
+   "7613269260509",
+   "7616600709958"
+  ],
+  "https://www.migros.ch/de/product/130611200000": [
+   "7613269260516",
+   "7616600709965"
+  ],
+  "https://www.migros.ch/de/product/130641200000": [
+   "7613404584873"
+  ],
+  "https://www.migros.ch/de/product/130641300000": [
+   "7613404585047"
+  ],
+  "https://www.migros.ch/de/product/130900400000": [
+   "7623186734625",
+   "7610745652179",
+   "7613404824993",
+   "7623186016165"
+  ],
+  "https://www.migros.ch/de/product/130902100000": [
+   "7610745612128",
+   "7613404059319"
+  ],
+  "https://www.migros.ch/de/product/130903800000": [
+   "7613404825211",
+   "7610745662659",
+   "7623186780677"
+  ],
+  "https://www.migros.ch/de/product/130904800000": [
+   "7613404620113",
+   "7613269395782",
+   "7613404396544"
+  ],
+  "https://www.migros.ch/de/product/130904900000": [
+   "7613269396123",
+   "7613404396483"
+  ],
+  "https://www.migros.ch/de/product/130908100000": [
+   "7623186258343",
+   "7613269639435"
+  ],
+  "https://www.migros.ch/de/product/130915000000": [
+   "7613404178935"
+  ],
+  "https://www.migros.ch/de/product/130921000000": [
+   "7613404099094"
+  ],
+  "https://www.migros.ch/de/product/130921100000": [
+   "7613404099216"
+  ],
+  "https://www.migros.ch/de/product/130921200000": [
+   "7613404099070"
+  ],
+  "https://www.migros.ch/de/product/130921400000": [
+   "7613404094167"
+  ],
+  "https://www.migros.ch/de/product/130921500000": [
+   "7613404094181",
+   "7623187064318"
+  ],
+  "https://www.migros.ch/de/product/130921600000": [
+   "7613404093993"
+  ],
+  "https://www.migros.ch/de/product/130927800000": [
+   "7613404877968"
+  ],
+  "https://www.migros.ch/de/product/130930700000": [
+   "4000405002445"
+  ],
+  "https://www.migros.ch/de/product/130930800000": [
+   "4000405002452",
+   "4000405004593"
+  ],
+  "https://www.migros.ch/de/product/130933400000": [
+   "7623186343674",
+   "7623186734618"
+  ],
+  "https://www.migros.ch/de/product/130937900000": [
+   "7623186683688"
+  ],
+  "https://www.migros.ch/de/product/130996900000": [
+   "4000405005026"
+  ],
+  "https://www.migros.ch/de/product/131128900000": [
+   "7623186581090",
+   "7613404693650",
+   "7623186272868"
+  ],
+  "https://www.migros.ch/de/product/131181500000": [
+   "7613404230626"
+  ],
+  "https://www.migros.ch/de/product/131182500000": [
+   "7613404288641",
+   "7613269511144",
+   "7613404608548"
+  ],
+  "https://www.migros.ch/de/product/131190100000": [
+   "7613404808559"
+  ],
+  "https://www.migros.ch/de/product/150111000000": [
+   "7610200010070"
+  ],
+  "https://www.migros.ch/de/product/150141000000": [
+   "7610200017598"
+  ],
+  "https://www.migros.ch/de/product/160101300000": [
+   "7623186901782"
+  ],
+  "https://www.migros.ch/de/product/160102000000": [
+   "7610200095497"
+  ],
+  "https://www.migros.ch/de/product/160102900000": [
+   "7613312522974"
+  ],
+  "https://www.migros.ch/de/product/160103900000": [
+   "7613312462157"
+  ],
+  "https://www.migros.ch/de/product/160106500000": [
+   "7616700011463"
+  ],
+  "https://www.migros.ch/de/product/160139100000": [
+   "7613312452073",
+   "7623186873188"
+  ],
+  "https://www.migros.ch/de/product/160139200000": [
+   "7613312467350",
+   "7623186873195"
+  ],
+  "https://www.migros.ch/de/product/160152700000": [
+   "7613312254196",
+   "7613312477168",
+   "7623186926709"
+  ],
+  "https://www.migros.ch/de/product/160180200000": [
+   "7611350300103",
+   "7613269301592"
+  ],
+  "https://www.migros.ch/de/product/160304400000": [
+   "4007993036975"
+  ],
+  "https://www.migros.ch/de/product/160315800000": [
+   "7613312201008"
+  ],
+  "https://www.migros.ch/de/product/160318800000": [
+   "7613312308523"
+  ],
+  "https://www.migros.ch/de/product/160371800000": [
+   "5600241424082",
+   "5600241424327"
+  ],
+  "https://www.migros.ch/de/product/160372800000": [
+   "7623186841064",
+   "7613312429099"
+  ],
+  "https://www.migros.ch/de/product/160373100000": [
+   "7613312431924"
+  ],
+  "https://www.migros.ch/de/product/160373200000": [
+   "7613312431139"
+  ],
+  "https://www.migros.ch/de/product/160373300000": [
+   "7613312467831"
+  ],
+  "https://www.migros.ch/de/product/160378500000": [
+   "8437020396028"
+  ],
+  "https://www.migros.ch/de/product/160384000000": [
+   "8000500425183"
+  ],
+  "https://www.migros.ch/de/product/160401400000": [
+   "7617400041576"
+  ],
+  "https://www.migros.ch/de/product/160559300000": [
+   "7629999025776"
+  ],
+  "https://www.migros.ch/de/product/160572100000": [
+   "7613312278345"
+  ],
+  "https://www.migros.ch/de/product/162050300000": [
+   "7616800214061",
+   "7613312470633"
+  ],
+  "https://www.migros.ch/de/product/162050500000": [
+   "7613312473757"
+  ],
+  "https://www.migros.ch/de/product/162051000000": [
+   "7613312231982",
+   "7616800559063"
+  ],
+  "https://www.migros.ch/de/product/162510400000": [
+   "7613312036877",
+   "7623186885648"
+  ],
+  "https://www.migros.ch/de/product/162540000000": [
+   "7613312240465",
+   "7623186885655"
+  ],
+  "https://www.migros.ch/de/product/162540100000": [
+   "7613312240489",
+   "7623186885679"
+  ],
+  "https://www.migros.ch/de/product/162540300000": [
+   "7613312240533",
+   "7623186885754"
+  ],
+  "https://www.migros.ch/de/product/162540400000": [
+   "7613312240557",
+   "7623186885778"
+  ],
+  "https://www.migros.ch/de/product/162556000000": [
+   "7623186885860",
+   "7613312240441"
+  ],
+  "https://www.migros.ch/de/product/162558000000": [
+   "7613312339350",
+   "7623186885624"
+  ],
+  "https://www.migros.ch/de/product/164001200000": [
+   "7623186875748"
+  ],
+  "https://www.migros.ch/de/product/164006100000": [
+   "7611427700041",
+   "7613269183389",
+   "7613312209882"
+  ],
+  "https://www.migros.ch/de/product/164010600000": [
+   "7617100228741",
+   "7613269183006"
+  ],
+  "https://www.migros.ch/de/product/165001100000": [
+   "4008467055263",
+   "4008467055096"
+  ],
+  "https://www.migros.ch/de/product/165004200000": [
+   "7613269184645",
+   "4007764552703",
+   "5700001001741",
+   "7613312241929",
+   "7613312271667",
+   "7623186818615"
+  ],
+  "https://www.migros.ch/de/product/165011700000": [
+   "5601809013342",
+   "5601809350669"
+  ],
+  "https://www.migros.ch/de/product/165013600000": [
+   "4104420230460"
+  ],
+  "https://www.migros.ch/de/product/165013800000": [
+   "4008467055355"
+  ],
+  "https://www.migros.ch/de/product/165013900000": [
+   "4008467055669"
+  ],
+  "https://www.migros.ch/de/product/165014000000": [
+   "4008467055829"
+  ],
+  "https://www.migros.ch/de/product/165032410000": [
+   "7613312526231",
+   "7628886141278"
+  ],
+  "https://www.migros.ch/de/product/165032500000": [
+   "7613312352717",
+   "7613312267004",
+   "7613312528259",
+   "7623186827846",
+   "7628886044975"
+  ],
+  "https://www.migros.ch/de/product/165032600000": [
+   "7613312256350"
+  ],
+  "https://www.migros.ch/de/product/165033200000": [
+   "7613312311622"
+  ],
+  "https://www.migros.ch/de/product/165033400000": [
+   "7613312313107"
+  ],
+  "https://www.migros.ch/de/product/165040700000": [
+   "7623186818622",
+   "5700001005992",
+   "7613269178729",
+   "7613312241936",
+   "7613312353431",
+   "7613312438701"
+  ],
+  "https://www.migros.ch/de/product/165041100000": [
+   "7613312267424",
+   "5700001006630",
+   "7613269291589"
+  ],
+  "https://www.migros.ch/de/product/165041500000": [
+   "7613312267455",
+   "7613312010396"
+  ],
+  "https://www.migros.ch/de/product/165042200000": [
+   "7613312181041",
+   "7613312262344",
+   "7613312466384",
+   "7613312488836"
+  ],
+  "https://www.migros.ch/de/product/165042500000": [
+   "4104420217188"
+  ],
+  "https://www.migros.ch/de/product/165042900000": [
+   "7623186873447",
+   "7613312311936",
+   "7613312406977"
+  ],
+  "https://www.migros.ch/de/product/165052700000": [
+   "7613312316634",
+   "7613269226383",
+   "7613269268949",
+   "7613312250167"
+  ],
+  "https://www.migros.ch/de/product/165053000000": [
+   "7613269373155",
+   "7613312246597"
+  ],
+  "https://www.migros.ch/de/product/165053300000": [
+   "7613312303993",
+   "7613312051399",
+   "7613312252611",
+   "7613312267141"
+  ],
+  "https://www.migros.ch/de/product/165054400000": [
+   "7613312259658",
+   "7613312200605",
+   "7613312350102"
+  ],
+  "https://www.migros.ch/de/product/165055500000": [
+   "7613312253489"
+  ],
+  "https://www.migros.ch/de/product/165055600000": [
+   "7613312304587"
+  ],
+  "https://www.migros.ch/de/product/165061200000": [
+   "7613312271704",
+   "7613312042847",
+   "7623186873393"
+  ],
+  "https://www.migros.ch/de/product/165061900000": [
+   "8007245401205"
+  ],
+  "https://www.migros.ch/de/product/165062000000": [
+   "8007245400970"
+  ],
+  "https://www.migros.ch/de/product/165062200000": [
+   "4008467055836"
+  ],
+  "https://www.migros.ch/de/product/166000700000": [
+   "7617023003968",
+   "7613269182702"
+  ],
+  "https://www.migros.ch/de/product/166000800000": [
+   "7617023003982",
+   "7613269182689"
+  ],
+  "https://www.migros.ch/de/product/166001900000": [
+   "7617023007195",
+   "7613269182740",
+   "7613312318997"
+  ],
+  "https://www.migros.ch/de/product/166002000000": [
+   "7613269181057",
+   "7610745450249",
+   "7613312290774",
+   "7613312528860"
+  ],
+  "https://www.migros.ch/de/product/166002700000": [
+   "7617023005122",
+   "7613269182481"
+  ],
+  "https://www.migros.ch/de/product/166005000000": [
+   "7617100219756",
+   "7613269182641"
+  ],
+  "https://www.migros.ch/de/product/166005100000": [
+   "7617100219763",
+   "7613269182726"
+  ],
+  "https://www.migros.ch/de/product/166005200000": [
+   "7617100219770",
+   "7613269182764"
+  ],
+  "https://www.migros.ch/de/product/166010601000": [
+   "7613269167792"
+  ],
+  "https://www.migros.ch/de/product/166062400000": [
+   "7613312486702",
+   "7623186956942"
+  ],
+  "https://www.migros.ch/de/product/200601300000": [
+   "7623186196782",
+   "7613404323885"
+  ],
+  "https://www.migros.ch/de/product/200603200000": [
+   "7613404154922"
+  ],
+  "https://www.migros.ch/de/product/200604900000": [
+   "7622202843686"
+  ],
+  "https://www.migros.ch/de/product/200606000000": [
+   "7613269407560"
+  ],
+  "https://www.migros.ch/de/product/200704500000": [
+   "7623186312335",
+   "7613404678312",
+   "7623187061560"
+  ],
+  "https://www.migros.ch/de/product/200705200000": [
+   "7623186312847",
+   "7623186778223"
+  ],
+  "https://www.migros.ch/de/product/200705700000": [
+   "7613404862810",
+   "7623186778148"
+  ],
+  "https://www.migros.ch/de/product/204001900000": [
+   "7610900259953"
+  ],
+  "https://www.migros.ch/de/product/204004700000": [
+   "7617027153584"
+  ],
+  "https://www.migros.ch/de/product/204023800000": [
+   "7623186313028",
+   "7613404162842"
+  ],
+  "https://www.migros.ch/de/product/204080600000": [
+   "7623186090226"
+  ],
+  "https://www.migros.ch/de/product/204105300000": [
+   "7613404449042",
+   "7623186730726"
+  ],
+  "https://www.migros.ch/de/product/204105400000": [
+   "7613404536421",
+   "7623186730740"
+  ],
+  "https://www.migros.ch/de/product/204105600000": [
+   "7610200380180",
+   "22088758"
+  ],
+  "https://www.migros.ch/de/product/204105700000": [
+   "7610200383129"
+  ],
+  "https://www.migros.ch/de/product/204116400000": [
+   "7613404278451"
+  ],
+  "https://www.migros.ch/de/product/204126900000": [
+   "7623186685538",
+   "7613404536599",
+   "7623186747557"
+  ],
+  "https://www.migros.ch/de/product/204150000000": [
+   "22136169",
+   "7613269780328"
+  ],
+  "https://www.migros.ch/de/product/204207700000": [
+   "7610200374400",
+   "7612300010233"
+  ],
+  "https://www.migros.ch/de/product/204209200000": [
+   "7610434011416",
+   "7617027984232"
+  ],
+  "https://www.migros.ch/de/product/204243000000": [
+   "7623186317675",
+   "7623186730580"
+  ],
+  "https://www.migros.ch/de/product/204243100000": [
+   "7623186734397"
+  ],
+  "https://www.migros.ch/de/product/204273300000": [
+   "7623186246227"
+  ],
+  "https://www.migros.ch/de/product/204280000000": [
+   "7623186371684",
+   "7623187008176",
+   "7617300529013",
+   "76173387",
+   "7617012374857"
+  ],
+  "https://www.migros.ch/de/product/204511400000": [
+   "7610900292752",
+   "7610900251759"
+  ],
+  "https://www.migros.ch/de/product/204511600000": [
+   "7610900292820",
+   "7610900073900"
+  ],
+  "https://www.migros.ch/de/product/204511900000": [
+   "7610900292806",
+   "7610900042562"
+  ],
+  "https://www.migros.ch/de/product/204512200000": [
+   "7610900292813",
+   "7610900138890"
+  ],
+  "https://www.migros.ch/de/product/204512500000": [
+   "7610900292882",
+   "7610900041237"
+  ],
+  "https://www.migros.ch/de/product/204512700000": [
+   "7610900292776",
+   "7610900205165"
+  ],
+  "https://www.migros.ch/de/product/204512800000": [
+   "7610900292844",
+   "7610900041640",
+   "7610900248889"
+  ],
+  "https://www.migros.ch/de/product/204516300000": [
+   "7610900309368"
+  ],
+  "https://www.migros.ch/de/product/204516400000": [
+   "7610900309375"
+  ],
+  "https://www.migros.ch/de/product/204517100000": [
+   "7610900291458"
+  ],
+  "https://www.migros.ch/de/product/204517200000": [
+   "7610900031931"
+  ],
+  "https://www.migros.ch/de/product/204517300000": [
+   "7610900031948"
+  ],
+  "https://www.migros.ch/de/product/204517900000": [
+   "7610900871230"
+  ],
+  "https://www.migros.ch/de/product/204519300000": [
+   "7610900884940"
+  ],
+  "https://www.migros.ch/de/product/204523000000": [
+   "7610900311774"
+  ],
+  "https://www.migros.ch/de/product/204555800000": [
+   "7623186571114",
+   "7623187065186",
+   "7610200385031",
+   "7613404556054"
+  ],
+  "https://www.migros.ch/de/product/204560000000": [
+   "7610900101702",
+   "7610900053742",
+   "7610900101900",
+   "7613269221142"
+  ],
+  "https://www.migros.ch/de/product/204560200000": [
+   "7610900101733",
+   "7610900101924",
+   "7613269534877"
+  ],
+  "https://www.migros.ch/de/product/204560600000": [
+   "7610900255825"
+  ],
+  "https://www.migros.ch/de/product/204586800000": [
+   "7610900128877",
+   "7617027913836",
+   "7617027907064"
+  ],
+  "https://www.migros.ch/de/product/204586900000": [
+   "7610900128860",
+   "7617027913850",
+   "7617027907088"
+  ],
+  "https://www.migros.ch/de/product/205002100000": [
+   "7613404639450"
+  ],
+  "https://www.migros.ch/de/product/205030200000": [
+   "7623186192678"
+  ],
+  "https://www.migros.ch/de/product/205059900000": [
+   "7610900063734"
+  ],
+  "https://www.migros.ch/de/product/205210600000": [
+   "4009700033765"
+  ],
+  "https://www.migros.ch/de/product/205210700000": [
+   "4009700075024"
+  ],
+  "https://www.migros.ch/de/product/205214100000": [
+   "7613404541128",
+   "7613404120743",
+   "7613404310892",
+   "7616600710442",
+   "7616600712941"
+  ],
+  "https://www.migros.ch/de/product/205214200000": [
+   "7613404541135",
+   "7613404120811",
+   "7613404311363",
+   "7616600710459"
+  ],
+  "https://www.migros.ch/de/product/205302600000": [
+   "3023290051726",
+   "3023290007310"
+  ],
+  "https://www.migros.ch/de/product/205334800000": [
+   "7623187016799",
+   "7613404416785",
+   "22137982",
+   "7617027577588"
+  ],
+  "https://www.migros.ch/de/product/205335900000": [
+   "7623186312496",
+   "7613404877005"
+  ],
+  "https://www.migros.ch/de/product/205360900000": [
+   "7623186248528"
+  ],
+  "https://www.migros.ch/de/product/205370000000": [
+   "40084794",
+   "7610200370921",
+   "3017627540502",
+   "7617004001860"
+  ],
+  "https://www.migros.ch/de/product/205370100000": [
+   "4008400290423",
+   "4008400291321",
+   "7610200370914",
+   "8000500119716",
+   "4008400815022"
+  ],
+  "https://www.migros.ch/de/product/205370700000": [
+   "8000500309469",
+   "4008400370521"
+  ],
+  "https://www.migros.ch/de/product/205370800000": [
+   "4008400551920"
+  ],
+  "https://www.migros.ch/de/product/205372100000": [
+   "7623187027450",
+   "7616600704823"
+  ],
+  "https://www.migros.ch/de/product/205373400000": [
+   "4270000780813",
+   "7623186667060"
+  ],
+  "https://www.migros.ch/de/product/210153100000": [
+   "7640119462141"
+  ],
+  "https://www.migros.ch/de/product/210170000000": [
+   "7613404876718"
+  ],
+  "https://www.migros.ch/de/product/210170124000": [
+   "2181119000000",
+   "7617067009711"
+  ],
+  "https://www.migros.ch/de/product/210170224000": [
+   "2181117000000",
+   "7617067009728"
+  ],
+  "https://www.migros.ch/de/product/210184100000": [
+   "7613404038406"
+  ],
+  "https://www.migros.ch/de/product/210416024000": [
+   "2110580000000",
+   "7617067002934",
+   "2181812000000"
+  ],
+  "https://www.migros.ch/de/product/210416042000": [
+   "2152465000000",
+   "7617067019086"
+  ],
+  "https://www.migros.ch/de/product/210452400000": [
+   "2174483000000",
+   "2168374000000",
+   "7613404843772"
+  ],
+  "https://www.migros.ch/de/product/210502300000": [
+   "7610028001212",
+   "7610028091213"
+  ],
+  "https://www.migros.ch/de/product/210503300000": [
+   "7610028005067",
+   "7610028001700",
+   "7610028095068"
+  ],
+  "https://www.migros.ch/de/product/210510900000": [
+   "7610200370464"
+  ],
+  "https://www.migros.ch/de/product/210542942000": [
+   "2153563000000",
+   "7611357010425",
+   "7617067021003"
+  ],
+  "https://www.migros.ch/de/product/210553300000": [
+   "7623186085574"
+  ],
+  "https://www.migros.ch/de/product/210556732000": [
+   "7623186563072"
+  ],
+  "https://www.migros.ch/de/product/210596600000": [
+   "7610028017527"
+  ],
+  "https://www.migros.ch/de/product/210615124000": [
+   "2164892000000",
+   "7613404173961"
+  ],
+  "https://www.migros.ch/de/product/210632026000": [
+   "2167430000000",
+   "7613404602690"
+  ],
+  "https://www.migros.ch/de/product/210635726000": [
+   "2171989000000",
+   "7623186537790"
+  ],
+  "https://www.migros.ch/de/product/210650124000": [
+   "2168405000000",
+   "2163193000000",
+   "2168404000000",
+   "2200227000000",
+   "7613269986355",
+   "2200226000000",
+   "7610900263226"
+  ],
+  "https://www.migros.ch/de/product/210696922000": [
+   "2174252000000",
+   "7623187045942"
+  ],
+  "https://www.migros.ch/de/product/210710300000": [
+   "7610900044214"
+  ],
+  "https://www.migros.ch/de/product/210710400000": [
+   "7611700004217"
+  ],
+  "https://www.migros.ch/de/product/210710500000": [
+   "7610900892518"
+  ],
+  "https://www.migros.ch/de/product/210710600000": [
+   "7610900046751"
+  ],
+  "https://www.migros.ch/de/product/210710822000": [
+   "2172171000000",
+   "7623186582257"
+  ],
+  "https://www.migros.ch/de/product/210712000000": [
+   "7613404587201",
+   "7617067006673",
+   "76226076",
+   "7610200017291"
+  ],
+  "https://www.migros.ch/de/product/210717000000": [
+   "7623186774652",
+   "7613269539827"
+  ],
+  "https://www.migros.ch/de/product/210903100000": [
+   "7610207740284",
+   "7617027153188",
+   "7612300280087"
+  ],
+  "https://www.migros.ch/de/product/210903300000": [
+   "7610207740024",
+   "7610207740017",
+   "7610207744015"
+  ],
+  "https://www.migros.ch/de/product/212358924000": [
+   "2171791000000",
+   "7623186505072",
+   "2171402000000",
+   "7623186360053"
+  ],
+  "https://www.migros.ch/de/product/212379614000": [
+   "7613404014752"
+  ],
+  "https://www.migros.ch/de/product/212412500000": [
+   "7613404572214",
+   "7623187012845"
+  ],
+  "https://www.migros.ch/de/product/212413100000": [
+   "4014500509747"
+  ],
+  "https://www.migros.ch/de/product/212416000000": [
+   "5701638144054"
+  ],
+  "https://www.migros.ch/de/product/212434322000": [
+   "2153297000000",
+   "7617067020563"
+  ],
+  "https://www.migros.ch/de/product/212434524000": [
+   "2168073000000",
+   "7613404740699"
+  ],
+  "https://www.migros.ch/de/product/212484500000": [
+   "7613269932093",
+   "7623187043825"
+  ],
+  "https://www.migros.ch/de/product/212504500000": [
+   "5740200001012",
+   "5760466876872"
+  ],
+  "https://www.migros.ch/de/product/212510400000": [
+   "3529380011705",
+   "3529380010623"
+  ],
+  "https://www.migros.ch/de/product/212511700000": [
+   "7613269191612"
+  ],
+  "https://www.migros.ch/de/product/212524000000": [
+   "7613404661031",
+   "7623186154386",
+   "7623187061546"
+  ],
+  "https://www.migros.ch/de/product/212526500000": [
+   "3153126826003"
+  ],
+  "https://www.migros.ch/de/product/212563400000": [
+   "3341500006008",
+   "3222110002669",
+   "3222110024043"
+  ],
+  "https://www.migros.ch/de/product/212569600000": [
+   "7623186464409"
+  ],
+  "https://www.migros.ch/de/product/212570442000": [
+   "2153565000000",
+   "7617067021010"
+  ],
+  "https://www.migros.ch/de/product/212577000000": [
+   "7617027149556"
+  ],
+  "https://www.migros.ch/de/product/212584600000": [
+   "7617027168694"
+  ],
+  "https://www.migros.ch/de/product/212587742000": [
+   "2157114000000",
+   "7617067029511"
+  ],
+  "https://www.migros.ch/de/product/212589200000": [
+   "3336660000461",
+   "2150086000000",
+   "7617067015941",
+   "2110031000000"
+  ],
+  "https://www.migros.ch/de/product/212603100000": [
+   "5760466872102",
+   "5740200029122",
+   "5760466872096",
+   "5760466872119"
+  ],
+  "https://www.migros.ch/de/product/212610100000": [
+   "3175460000017"
+  ],
+  "https://www.migros.ch/de/product/212712300000": [
+   "3073781095135",
+   "3073781160741"
+  ],
+  "https://www.migros.ch/de/product/212714400000": [
+   "3073781170269"
+  ],
+  "https://www.migros.ch/de/product/212714500000": [
+   "3073781135879",
+   "3073781087277",
+   "3073781055917",
+   "7613269473800",
+   "3073780968997"
+  ],
+  "https://www.migros.ch/de/product/212714800000": [
+   "3073781179613"
+  ],
+  "https://www.migros.ch/de/product/212715800000": [
+   "9000133260006"
+  ],
+  "https://www.migros.ch/de/product/212716700000": [
+   "7613404360354",
+   "7623186773488"
+  ],
+  "https://www.migros.ch/de/product/212716800000": [
+   "7613404569160",
+   "7623186773440"
+  ],
+  "https://www.migros.ch/de/product/212800100000": [
+   "3073781124644"
+  ],
+  "https://www.migros.ch/de/product/212800200000": [
+   "3073781124682"
+  ],
+  "https://www.migros.ch/de/product/212800300000": [
+   "3073781124668"
+  ],
+  "https://www.migros.ch/de/product/212800700000": [
+   "3073781123524"
+  ],
+  "https://www.migros.ch/de/product/212802100000": [
+   "3073781131888"
+  ],
+  "https://www.migros.ch/de/product/212803700000": [
+   "7609999000898"
+  ],
+  "https://www.migros.ch/de/product/220220030210": [
+   "2153712000009",
+   "7613269160069"
+  ],
+  "https://www.migros.ch/de/product/220220032000": [
+   "7623186778520"
+  ],
+  "https://www.migros.ch/de/product/220220085000": [
+   "2185390000002",
+   "7617100198853"
+  ],
+  "https://www.migros.ch/de/product/220221000110": [
+   "2164759000006",
+   "7613404161616"
+  ],
+  "https://www.migros.ch/de/product/220221037000": [
+   "2173492000006",
+   "7623186755644"
+  ],
+  "https://www.migros.ch/de/product/220221530000": [
+   "7613404587300",
+   "7617100217752"
+  ],
+  "https://www.migros.ch/de/product/220222040010": [
+   "2182073000007",
+   "7617027582902"
+  ],
+  "https://www.migros.ch/de/product/220224010500": [
+   "2164740000008",
+   "7613404161487"
+  ],
+  "https://www.migros.ch/de/product/220224020010": [
+   "2182088000009",
+   "7617027583206"
+  ],
+  "https://www.migros.ch/de/product/220231040010": [
+   "2173365000003",
+   "7623186743931"
+  ],
+  "https://www.migros.ch/de/product/220232050000": [
+   "2167140000005",
+   "7613404550564"
+  ],
+  "https://www.migros.ch/de/product/220232080010": [
+   "2182140000008",
+   "7617027584302"
+  ],
+  "https://www.migros.ch/de/product/220234010092": [
+   "2185421000001",
+   "7617100198723"
+  ],
+  "https://www.migros.ch/de/product/220234010810": [
+   "2150369000000",
+   "7617027889094"
+  ],
+  "https://www.migros.ch/de/product/220250000810": [
+   "2160759000008",
+   "7613269779377"
+  ],
+  "https://www.migros.ch/de/product/220250085000": [
+   "2185462000008",
+   "7617027751612"
+  ],
+  "https://www.migros.ch/de/product/220250344110": [
+   "2168679000009",
+   "7623186000171"
+  ],
+  "https://www.migros.ch/de/product/220252020810": [
+   "2151002000005",
+   "7617027915205"
+  ],
+  "https://www.migros.ch/de/product/220256010992": [
+   "2164769000003",
+   "7613404161579"
+  ],
+  "https://www.migros.ch/de/product/220260010092": [
+   "2185531000007",
+   "7617100198716"
+  ],
+  "https://www.migros.ch/de/product/220260010810": [
+   "2150372000004",
+   "7617027889155"
+  ],
+  "https://www.migros.ch/de/product/220260010992": [
+   "2164891000001",
+   "7613404173664"
+  ],
+  "https://www.migros.ch/de/product/220262010092": [
+   "2185594000006",
+   "7617100198495"
+  ],
+  "https://www.migros.ch/de/product/220262010992": [
+   "2164767000005",
+   "7613404161531"
+  ],
+  "https://www.migros.ch/de/product/220262017092": [
+   "2174488000000",
+   "7623187076489"
+  ],
+  "https://www.migros.ch/de/product/220262019092": [
+   "2174501000000",
+   "7623187076311"
+  ],
+  "https://www.migros.ch/de/product/220424027000": [
+   "2171922000008",
+   "7623186532948"
+  ],
+  "https://www.migros.ch/de/product/220450030000": [
+   "2184983000009",
+   "7617027732703"
+  ],
+  "https://www.migros.ch/de/product/220622040010": [
+   "2182601000004",
+   "7617027593694"
+  ],
+  "https://www.migros.ch/de/product/220622085000": [
+   "2185893000004",
+   "7617027755955"
+  ],
+  "https://www.migros.ch/de/product/220624020010": [
+   "2182614000008",
+   "7617027593960"
+  ],
+  "https://www.migros.ch/de/product/220624085000": [
+   "2185878000005",
+   "7617027755757"
+  ],
+  "https://www.migros.ch/de/product/220626010010": [
+   "2182645000008",
+   "7617027594585"
+  ],
+  "https://www.migros.ch/de/product/220632036000": [
+   "2167119000005",
+   "7613404550540"
+  ],
+  "https://www.migros.ch/de/product/220632099000": [
+   "2185922000005",
+   "7617100199959"
+  ],
+  "https://www.migros.ch/de/product/220632599000": [
+   "2185895000002",
+   "7617100199867"
+  ],
+  "https://www.migros.ch/de/product/220633540010": [
+   "2182716000005",
+   "7617027596008"
+  ],
+  "https://www.migros.ch/de/product/220633555510": [
+   "2161281000009",
+   "7613269840107"
+  ],
+  "https://www.migros.ch/de/product/220634001200": [
+   "2163465000003",
+   "7613404026847"
+  ],
+  "https://www.migros.ch/de/product/220636010210": [
+   "2173567000009",
+   "7623186767609"
+  ],
+  "https://www.migros.ch/de/product/220636310510": [
+   "2182752000007",
+   "7617027596749"
+  ],
+  "https://www.migros.ch/de/product/220650020810": [
+   "2150374000002",
+   "7617027889193"
+  ],
+  "https://www.migros.ch/de/product/220650085000": [
+   "2185957000001",
+   "7617027756938"
+  ],
+  "https://www.migros.ch/de/product/220654010010": [
+   "2182826000001",
+   "7617027598125"
+  ],
+  "https://www.migros.ch/de/product/220654085000": [
+   "2186009000000",
+   "7617027757850"
+  ],
+  "https://www.migros.ch/de/product/220655020010": [
+   "2182852000006",
+   "7617027598644"
+  ],
+  "https://www.migros.ch/de/product/220655085000": [
+   "2186014000002",
+   "7617027757935"
+  ],
+  "https://www.migros.ch/de/product/220658020010": [
+   "2182877000005",
+   "7617027599139"
+  ],
+  "https://www.migros.ch/de/product/220658218110": [
+   "2172166000007",
+   "7623186582486"
+  ],
+  "https://www.migros.ch/de/product/220660020810": [
+   "2150368000001",
+   "7617027889070"
+  ],
+  "https://www.migros.ch/de/product/220660080000": [
+   "2167751000005",
+   "7613404656709"
+  ],
+  "https://www.migros.ch/de/product/220660085000": [
+   "2186052000002",
+   "7617027758499"
+  ],
+  "https://www.migros.ch/de/product/220662040810": [
+   "2150376000000",
+   "7617027889230"
+  ],
+  "https://www.migros.ch/de/product/220662055010": [
+   "2156965000000",
+   "7613269449058"
+  ],
+  "https://www.migros.ch/de/product/220662085500": [
+   "2152317000001",
+   "7617100230171"
+  ],
+  "https://www.migros.ch/de/product/221933440000": [
+   "7610200088864"
+  ],
+  "https://www.migros.ch/de/product/227215011600": [
+   "2186259000003",
+   "7617027761741"
+  ],
+  "https://www.migros.ch/de/product/227221030000": [
+   "2173667000008",
+   "7623186781339"
+  ],
+  "https://www.migros.ch/de/product/227221550010": [
+   "2168144000008",
+   "7613404763681"
+  ],
+  "https://www.migros.ch/de/product/227222250000": [
+   "2186370000005",
+   "7617027763868"
+  ],
+  "https://www.migros.ch/de/product/227291010000": [
+   "7617027582193",
+   "7623187035547"
+  ],
+  "https://www.migros.ch/de/product/230103170000": [
+   "7613404636084"
+  ],
+  "https://www.migros.ch/de/product/230111690110": [
+   "7623186280740"
+  ],
+  "https://www.migros.ch/de/product/230113851000": [
+   "7623186001871"
+  ],
+  "https://www.migros.ch/de/product/230114186010": [
+   "2168166000000",
+   "7613404785614"
+  ],
+  "https://www.migros.ch/de/product/230140081000": [
+   "2130968000007",
+   "7610352050658",
+   "7617027145589"
+  ],
+  "https://www.migros.ch/de/product/230500700000": [
+   "7610200279712",
+   "7617200008168"
+  ],
+  "https://www.migros.ch/de/product/230502021000": [
+   "7623186001918"
+  ],
+  "https://www.migros.ch/de/product/230502030000": [
+   "7613404238660"
+  ],
+  "https://www.migros.ch/de/product/230510051220": [
+   "7623186551451"
+  ],
+  "https://www.migros.ch/de/product/230510051510": [
+   "7623186106224"
+  ],
+  "https://www.migros.ch/de/product/230520150010": [
+   "7623186213809"
+  ],
+  "https://www.migros.ch/de/product/230560052002": [
+   "7613269786962"
+  ],
+  "https://www.migros.ch/de/product/231037838010": [
+   "7623186089312"
+  ],
+  "https://www.migros.ch/de/product/231500189610": [
+   "7617027962728"
+  ],
+  "https://www.migros.ch/de/product/231502094010": [
+   "7623187038074"
+  ],
+  "https://www.migros.ch/de/product/231502691300": [
+   "7610352501167"
+  ],
+  "https://www.migros.ch/de/product/231502691500": [
+   "2140811000009",
+   "7617027148122"
+  ],
+  "https://www.migros.ch/de/product/231503282810": [
+   "7623186105982"
+  ],
+  "https://www.migros.ch/de/product/231505280910": [
+   "7623186105838"
+  ],
+  "https://www.migros.ch/de/product/231506081110": [
+   "7613269340386"
+  ],
+  "https://www.migros.ch/de/product/231525583602": [
+   "7613269837336"
+  ],
+  "https://www.migros.ch/de/product/231525586100": [
+   "7613404570647"
+  ],
+  "https://www.migros.ch/de/product/232102084000": [
+   "7613404761892"
+  ],
+  "https://www.migros.ch/de/product/232103009500": [
+   "7610502127773"
+  ],
+  "https://www.migros.ch/de/product/232103030000": [
+   "7610200427342"
+  ],
+  "https://www.migros.ch/de/product/232104260000": [
+   "7623187061188",
+   "7613269551560"
+  ],
+  "https://www.migros.ch/de/product/232301120000": [
+   "7623187055828"
+  ],
+  "https://www.migros.ch/de/product/232302122000": [
+   "7623187044976"
+  ],
+  "https://www.migros.ch/de/product/232303187000": [
+   "8008410596351"
+  ],
+  "https://www.migros.ch/de/product/232359301200": [
+   "7613269422556"
+  ],
+  "https://www.migros.ch/de/product/232359301400": [
+   "7613269422983"
+  ],
+  "https://www.migros.ch/de/product/232362604100": [
+   "7617027945721"
+  ],
+  "https://www.migros.ch/de/product/232362910000": [
+   "7623186781452",
+   "7613404093191"
+  ],
+  "https://www.migros.ch/de/product/232363702100": [
+   "7617027945783"
+  ],
+  "https://www.migros.ch/de/product/233000671010": [
+   "7623186157882"
+  ],
+  "https://www.migros.ch/de/product/233001582800": [
+   "7623187055019",
+   "8007660019283"
+  ],
+  "https://www.migros.ch/de/product/233011082000": [
+   "2114819000002",
+   "7617027555401"
+  ],
+  "https://www.migros.ch/de/product/233011095110": [
+   "7623186746475",
+   "7623187100931"
+  ],
+  "https://www.migros.ch/de/product/233014092000": [
+   "7623186671487"
+  ],
+  "https://www.migros.ch/de/product/233020500000": [
+   "7623186029189"
+  ],
+  "https://www.migros.ch/de/product/233021096010": [
+   "7613404740880"
+  ],
+  "https://www.migros.ch/de/product/233030087610": [
+   "7623187028044",
+   "7623187044341"
+  ],
+  "https://www.migros.ch/de/product/233031088700": [
+   "2164956000007",
+   "7613404178812"
+  ],
+  "https://www.migros.ch/de/product/233032082100": [
+   "2173908000002",
+   "2170630000003",
+   "7623186227967",
+   "7623186781551"
+  ],
+  "https://www.migros.ch/de/product/233110166800": [
+   "7623186208805"
+  ],
+  "https://www.migros.ch/de/product/233520184510": [
+   "7613269021711"
+  ],
+  "https://www.migros.ch/de/product/233520695510": [
+   "2150137000003",
+   "7617100217370"
+  ],
+  "https://www.migros.ch/de/product/233561000010": [
+   "2168325000001",
+   "7613404830192"
+  ],
+  "https://www.migros.ch/de/product/233600211020": [
+   "2168657000007",
+   "7613404905944"
+  ],
+  "https://www.migros.ch/de/product/235300282000": [
+   "2168609000000",
+   "7613404894101"
+  ],
+  "https://www.migros.ch/de/product/235320183010": [
+   "2170229000001",
+   "7623186157059"
+  ],
+  "https://www.migros.ch/de/product/236700455000": [
+   "7623187035158",
+   "7613269820222"
+  ],
+  "https://www.migros.ch/de/product/236711802910": [
+   "7610582685545"
+  ],
+  "https://www.migros.ch/de/product/236711874100": [
+   "7610582685873"
+  ],
+  "https://www.migros.ch/de/product/236712408100": [
+   "7610582687280"
+  ],
+  "https://www.migros.ch/de/product/236714504300": [
+   "7610582685811"
+  ],
+  "https://www.migros.ch/de/product/236715401100": [
+   "7610582685798"
+  ],
+  "https://www.migros.ch/de/product/236717774100": [
+   "7610582685835"
+  ],
+  "https://www.migros.ch/de/product/236794371100": [
+   "7610582685729"
+  ],
+  "https://www.migros.ch/de/product/236795071000": [
+   "7610582685743"
+  ],
+  "https://www.migros.ch/de/product/241000250000": [
+   "2147120000003",
+   "7617023012038"
+  ],
+  "https://www.migros.ch/de/product/241002200000": [
+   "2131654000004",
+   "7617023010140"
+  ],
+  "https://www.migros.ch/de/product/241100408000": [
+   "2164830000000",
+   "7613404166109"
+  ],
+  "https://www.migros.ch/de/product/241100409000": [
+   "2166875000007",
+   "7613404492734"
+  ],
+  "https://www.migros.ch/de/product/241100500000": [
+   "2159575000002",
+   "7613269658238"
+  ],
+  "https://www.migros.ch/de/product/241100940000": [
+   "2160630000004",
+   "7613269765318"
+  ],
+  "https://www.migros.ch/de/product/241102056000": [
+   "2170604000008",
+   "7623186225697"
+  ],
+  "https://www.migros.ch/de/product/241102057000": [
+   "2170591000005",
+   "7623186225093"
+  ],
+  "https://www.migros.ch/de/product/241102110000": [
+   "2148701000009",
+   "7617023006266"
+  ],
+  "https://www.migros.ch/de/product/241102200000": [
+   "2121306000001",
+   "7617023010270"
+  ],
+  "https://www.migros.ch/de/product/241102700100": [
+   "2164861000000",
+   "7613404166062"
+  ],
+  "https://www.migros.ch/de/product/241103000700": [
+   "2147085000001",
+   "7617023011826"
+  ],
+  "https://www.migros.ch/de/product/241104732000": [
+   "2165038000007",
+   "7613404187876"
+  ],
+  "https://www.migros.ch/de/product/241110100049": [
+   "2158488000000",
+   "7613269561095"
+  ],
+  "https://www.migros.ch/de/product/241131500000": [
+   "2184104000000",
+   "7617100083302"
+  ],
+  "https://www.migros.ch/de/product/243100550000": [
+   "7623186629594"
+  ],
+  "https://www.migros.ch/de/product/243100935000": [
+   "7623186629617"
+  ],
+  "https://www.migros.ch/de/product/243120750000": [
+   "7623186629693"
+  ],
+  "https://www.migros.ch/de/product/243126761000": [
+   "2170974000004",
+   "7623186272592"
+  ],
+  "https://www.migros.ch/de/product/243150600000": [
+   "2164855000009",
+   "7613404166857"
+  ],
+  "https://www.migros.ch/de/product/243430700000": [
+   "7613312526279"
+  ],
+  "https://www.migros.ch/de/product/250406002000": [
+   "7623186727184"
+  ],
+  "https://www.migros.ch/de/product/250406003000": [
+   "7623186727832"
+  ],
+  "https://www.migros.ch/de/product/251100330000": [
+   "2188543000003",
+   "7617100214805"
+  ],
+  "https://www.migros.ch/de/product/251104940100": [
+   "7623186270291"
+  ],
+  "https://www.migros.ch/de/product/251105330200": [
+   "2172191000003",
+   "7623186592034"
+  ],
+  "https://www.migros.ch/de/product/251114300000": [
+   "2128469000008",
+   "7610200505941",
+   "7617100046505"
+  ],
+  "https://www.migros.ch/de/product/251200300000": [
+   "2121946000003",
+   "7617100046673"
+  ],
+  "https://www.migros.ch/de/product/251200350100": [
+   "7623186269929"
+  ],
+  "https://www.migros.ch/de/product/251200400000": [
+   "2165206000006",
+   "7613404165911"
+  ],
+  "https://www.migros.ch/de/product/251305600000": [
+   "7613404843819"
+  ],
+  "https://www.migros.ch/de/product/251317100100": [
+   "7613404163641",
+   "7613269341772"
+  ],
+  "https://www.migros.ch/de/product/251317110000": [
+   "7613404030028"
+  ],
+  "https://www.migros.ch/de/product/251322500000": [
+   "7623186372599"
+  ],
+  "https://www.migros.ch/de/product/251339950000": [
+   "7613404310038",
+   "3492500057269",
+   "7623187022721"
+  ],
+  "https://www.migros.ch/de/product/251360202400": [
+   "7613404843932"
+  ],
+  "https://www.migros.ch/de/product/251360600200": [
+   "7623186773273"
+  ],
+  "https://www.migros.ch/de/product/251361340100": [
+   "7623186786815"
+  ],
+  "https://www.migros.ch/de/product/251362220000": [
+   "7613269978824"
+  ],
+  "https://www.migros.ch/de/product/251362231000": [
+   "7623186778568"
+  ],
+  "https://www.migros.ch/de/product/251363200600": [
+   "7623186753633"
+  ],
+  "https://www.migros.ch/de/product/251364100100": [
+   "7623186773082"
+  ],
+  "https://www.migros.ch/de/product/251364130000": [
+   "7623186745232"
+  ],
+  "https://www.migros.ch/de/product/251400834000": [
+   "2168135000000",
+   "7613404764091"
+  ],
+  "https://www.migros.ch/de/product/251442710000": [
+   "7613404246641",
+   "7613404363775"
+  ],
+  "https://www.migros.ch/de/product/251446003000": [
+   "7623186655845"
+  ],
+  "https://www.migros.ch/de/product/251455101100": [
+   "7623186748523"
+  ],
+  "https://www.migros.ch/de/product/251455201100": [
+   "7623186749407"
+  ],
+  "https://www.migros.ch/de/product/251455910000": [
+   "7613404064115"
+  ],
+  "https://www.migros.ch/de/product/251505211000": [
+   "7623186785665"
+  ],
+  "https://www.migros.ch/de/product/251514201000": [
+   "7623186785641"
+  ],
+  "https://www.migros.ch/de/product/251621200000": [
+   "7613404309766",
+   "3492500057276",
+   "7623187022738"
+  ],
+  "https://www.migros.ch/de/product/252201700000": [
+   "7613269302834",
+   "7613312271728",
+   "8410019511022"
+  ],
+  "https://www.migros.ch/de/product/252204700000": [
+   "7613312271735",
+   "3268270000299",
+   "7610200071750",
+   "7613269296683"
+  ],
+  "https://www.migros.ch/de/product/100103900000": [
+   "4000539200281"
+  ],
+  "https://www.migros.ch/de/product/100104200000": [
+   "7610400010047"
+  ],
+  "https://www.migros.ch/de/product/100110500000": [
+   "7616500923393"
+  ],
+  "https://www.migros.ch/de/product/100126000000": [
+   "7616500012608"
+  ],
+  "https://www.migros.ch/de/product/100126400000": [
+   "7616500012646"
+  ],
+  "https://www.migros.ch/de/product/100130000000": [
+   "7613269195405",
+   "7610209058806",
+   "7616500635869"
+  ],
+  "https://www.migros.ch/de/product/100137600000": [
+   "7613312465554"
+  ],
+  "https://www.migros.ch/de/product/100137900000": [
+   "7613312486238"
+  ],
+  "https://www.migros.ch/de/product/100138000000": [
+   "7613312486252"
+  ],
+  "https://www.migros.ch/de/product/100156000000": [
+   "7616500015609"
+  ],
+  "https://www.migros.ch/de/product/100167900000": [
+   "7613312389157"
+  ],
+  "https://www.migros.ch/de/product/100168000000": [
+   "7613312389171"
+  ],
+  "https://www.migros.ch/de/product/100176800000": [
+   "7613312386279",
+   "7613312051412"
+  ],
+  "https://www.migros.ch/de/product/100178800000": [
+   "7613312386217",
+   "7613312051443",
+   "7616500634343"
+  ],
+  "https://www.migros.ch/de/product/100188400000": [
+   "7610400077378"
+  ],
+  "https://www.migros.ch/de/product/100188700000": [
+   "7610400066198"
+  ],
+  "https://www.migros.ch/de/product/100190300000": [
+   "3046920022071"
+  ],
+  "https://www.migros.ch/de/product/100200300000": [
+   "7616500663978",
+   "7616500020030"
+  ],
+  "https://www.migros.ch/de/product/100202900000": [
+   "7616500020290"
+  ],
+  "https://www.migros.ch/de/product/100203300000": [
+   "7612100908235",
+   "76121043"
+  ],
+  "https://www.migros.ch/de/product/100203900000": [
+   "7612100908303"
+  ],
+  "https://www.migros.ch/de/product/100204400000": [
+   "7612100908341"
+  ],
+  "https://www.migros.ch/de/product/100206200000": [
+   "7616500666665"
+  ],
+  "https://www.migros.ch/de/product/100224700000": [
+   "7610008700807"
+  ],
+  "https://www.migros.ch/de/product/100224900000": [
+   "7610008005346"
+  ],
+  "https://www.migros.ch/de/product/100225000000": [
+   "7610008621508"
+  ],
+  "https://www.migros.ch/de/product/100225100000": [
+   "7610008622000"
+  ],
+  "https://www.migros.ch/de/product/100225200000": [
+   "7610008630005",
+   "7613312375648"
+  ],
+  "https://www.migros.ch/de/product/100225300000": [
+   "7610008631002"
+  ],
+  "https://www.migros.ch/de/product/100225400000": [
+   "7610008633006"
+  ],
+  "https://www.migros.ch/de/product/100225500000": [
+   "7610008631507"
+  ],
+  "https://www.migros.ch/de/product/100225700000": [
+   "7610008641001"
+  ],
+  "https://www.migros.ch/de/product/100226400000": [
+   "7610400010078"
+  ],
+  "https://www.migros.ch/de/product/100226500000": [
+   "7610400084727"
+  ],
+  "https://www.migros.ch/de/product/100226600000": [
+   "7610400072878"
+  ],
+  "https://www.migros.ch/de/product/100900400000": [
+   "4003164132910"
+  ],
+  "https://www.migros.ch/de/product/100905000000": [
+   "4000539103780"
+  ],
+  "https://www.migros.ch/de/product/100911000000": [
+   "7610400096508"
+  ],
+  "https://www.migros.ch/de/product/100911100000": [
+   "7610400096522"
+  ],
+  "https://www.migros.ch/de/product/100926400000": [
+   "7616500937017"
+  ],
+  "https://www.migros.ch/de/product/100926500000": [
+   "7616500937031"
+  ],
+  "https://www.migros.ch/de/product/100926600000": [
+   "7616500944831"
+  ],
+  "https://www.migros.ch/de/product/100931200000": [
+   "7610400061063"
+  ],
+  "https://www.migros.ch/de/product/100952900000": [
+   "4014400932959",
+   "7613312417447"
+  ],
+  "https://www.migros.ch/de/product/100953000000": [
+   "4014400400007"
+  ],
+  "https://www.migros.ch/de/product/100953200000": [
+   "4014400900576"
+  ],
+  "https://www.migros.ch/de/product/100954100000": [
+   "4014400901191",
+   "4014400923827"
+  ],
+  "https://www.migros.ch/de/product/100954200000": [
+   "4014400900217"
+  ],
+  "https://www.migros.ch/de/product/100955000000": [
+   "7610008010012"
+  ],
+  "https://www.migros.ch/de/product/100955100000": [
+   "7610008009979"
+  ],
+  "https://www.migros.ch/de/product/100955900000": [
+   "7610046153016"
+  ],
+  "https://www.migros.ch/de/product/100956000000": [
+   "7610046153023"
+  ],
+  "https://www.migros.ch/de/product/100958000000": [
+   "5400265043753"
+  ],
+  "https://www.migros.ch/de/product/100959100000": [
+   "4008400181523"
+  ],
+  "https://www.migros.ch/de/product/100960900000": [
+   "7613312305867"
+  ],
+  "https://www.migros.ch/de/product/100961000000": [
+   "7613312342718"
+  ],
+  "https://www.migros.ch/de/product/100961200000": [
+   "7613312343647"
+  ],
+  "https://www.migros.ch/de/product/100975200000": [
+   "4104420247215",
+   "4104420056862",
+   "7613269430483"
+  ],
+  "https://www.migros.ch/de/product/101000100000": [
+   "4001686583388"
+  ],
+  "https://www.migros.ch/de/product/101000200000": [
+   "4001686536025"
+  ],
+  "https://www.migros.ch/de/product/101002400000": [
+   "4001686327517"
+  ],
+  "https://www.migros.ch/de/product/101003000000": [
+   "8013399113994"
+  ],
+  "https://www.migros.ch/de/product/101003600000": [
+   "7613312241172"
+  ],
+  "https://www.migros.ch/de/product/101004300000": [
+   "9002975002516"
+  ],
+  "https://www.migros.ch/de/product/101023000000": [
+   "4601798030055"
+  ],
+  "https://www.migros.ch/de/product/101036600000": [
+   "5411178001907"
+  ],
+  "https://www.migros.ch/de/product/101040300000": [
+   "4001686003015",
+   "4001686753040"
+  ],
+  "https://www.migros.ch/de/product/101041100000": [
+   "9002975002110",
+   "7613312396513",
+   "9002975380522"
+  ],
+  "https://www.migros.ch/de/product/101042600000": [
+   "4001686725504"
+  ],
+  "https://www.migros.ch/de/product/101042900000": [
+   "4001686329870",
+   "7613312495070"
+  ],
+  "https://www.migros.ch/de/product/101043000000": [
+   "4001686322932"
+  ],
+  "https://www.migros.ch/de/product/101043100000": [
+   "4001686322963",
+   "7613312495087"
+  ],
+  "https://www.migros.ch/de/product/101043200000": [
+   "4001686327609"
+  ],
+  "https://www.migros.ch/de/product/101043300000": [
+   "4001686322536",
+   "7613312495094"
+  ],
+  "https://www.migros.ch/de/product/101051300000": [
+   "7613269334323"
+  ],
+  "https://www.migros.ch/de/product/101052500000": [
+   "7613312506080",
+   "7623186964497"
+  ],
+  "https://www.migros.ch/de/product/101052800000": [
+   "7613312470015",
+   "7623186964404"
+  ],
+  "https://www.migros.ch/de/product/101053000000": [
+   "7613312362846",
+   "7623186964503"
+  ],
+  "https://www.migros.ch/de/product/101053200000": [
+   "7613312374757"
+  ],
+  "https://www.migros.ch/de/product/101058900000": [
+   "7613312294109",
+   "7617027956819",
+   "7623186964510"
+  ],
+  "https://www.migros.ch/de/product/101080000000": [
+   "8013399180019"
+  ],
+  "https://www.migros.ch/de/product/101088700000": [
+   "7613269332664",
+   "7613312294680"
+  ],
+  "https://www.migros.ch/de/product/101218000000": [
+   "3664346300780",
+   "3048281237255",
+   "7622210104526"
+  ],
+  "https://www.migros.ch/de/product/101220100000": [
+   "7610200040749"
+  ],
+  "https://www.migros.ch/de/product/101220600000": [
+   "7613312241134"
+  ],
+  "https://www.migros.ch/de/product/101300200000": [
+   "7616500130029"
+  ],
+  "https://www.migros.ch/de/product/101300300000": [
+   "7616500130036"
+  ],
+  "https://www.migros.ch/de/product/101300700000": [
+   "7616500667143"
+  ],
+  "https://www.migros.ch/de/product/101301200000": [
+   "5000159608664"
+  ],
+  "https://www.migros.ch/de/product/101301500000": [
+   "4000415358303"
+  ],
+  "https://www.migros.ch/de/product/101301600000": [
+   "4000415358105",
+   "4000415440701"
+  ],
+  "https://www.migros.ch/de/product/101302800000": [
+   "5000159608053"
+  ],
+  "https://www.migros.ch/de/product/101303100000": [
+   "7616500130319"
+  ],
+  "https://www.migros.ch/de/product/101303300000": [
+   "5000159555777"
+  ],
+  "https://www.migros.ch/de/product/101303500000": [
+   "7616500130357"
+  ],
+  "https://www.migros.ch/de/product/101303800000": [
+   "5000159386821"
+  ],
+  "https://www.migros.ch/de/product/101304500000": [
+   "5900951357473"
+  ],
+  "https://www.migros.ch/de/product/101305400000": [
+   "4014400929065"
+  ],
+  "https://www.migros.ch/de/product/101305800000": [
+   "4014400929355"
+  ],
+  "https://www.migros.ch/de/product/101305900000": [
+   "4014400929379"
+  ],
+  "https://www.migros.ch/de/product/101306400000": [
+   "7612100908716",
+   "7612100922033"
+  ],
+  "https://www.migros.ch/de/product/101308000000": [
+   "7613269193876",
+   "7613312504994",
+   "7616500130807",
+   "7623186864582"
+  ],
+  "https://www.migros.ch/de/product/101310600000": [
+   "42143956",
+   "7613312096505"
+  ],
+  "https://www.migros.ch/de/product/101311000000": [
+   "42247104",
+   "7613269430544"
+  ],
+  "https://www.migros.ch/de/product/101311300000": [
+   "42215165",
+   "7613269430704"
+  ],
+  "https://www.migros.ch/de/product/101311400000": [
+   "42100522",
+   "7613269430728"
+  ],
+  "https://www.migros.ch/de/product/101311500000": [
+   "42214458",
+   "7613269430742"
+  ],
+  "https://www.migros.ch/de/product/101312800000": [
+   "7612100921388",
+   "7612100019856",
+   "7612100908006"
+  ],
+  "https://www.migros.ch/de/product/101313000000": [
+   "7612100908679",
+   "7612100012550"
+  ],
+  "https://www.migros.ch/de/product/101313100000": [
+   "7612100921555",
+   "7612100803899",
+   "7612100908174"
+  ],
+  "https://www.migros.ch/de/product/101315000000": [
+   "5400265022796",
+   "5400265023250"
+  ],
+  "https://www.migros.ch/de/product/101315100000": [
+   "7612100917220"
+  ],
+  "https://www.migros.ch/de/product/101315200000": [
+   "5400265022826",
+   "5400265023274"
+  ],
+  "https://www.migros.ch/de/product/101315500000": [
+   "4014400934045"
+  ],
+  "https://www.migros.ch/de/product/101323700000": [
+   "7616500944602"
+  ],
+  "https://www.migros.ch/de/product/101323800000": [
+   "7616500947924"
+  ],
+  "https://www.migros.ch/de/product/101339000000": [
+   "7613039788646"
+  ],
+  "https://www.migros.ch/de/product/101340000000": [
+   "7613287121974",
+   "4005500003816"
+  ],
+  "https://www.migros.ch/de/product/101341000000": [
+   "40345512"
+  ],
+  "https://www.migros.ch/de/product/101352600000": [
+   "034000939848"
+  ],
+  "https://www.migros.ch/de/product/101352700000": [
+   "034000702459"
+  ],
+  "https://www.migros.ch/de/product/101353100000": [
+   "7610400020701"
+  ],
+  "https://www.migros.ch/de/product/101353200000": [
+   "7610400020718"
+  ],
+  "https://www.migros.ch/de/product/101500100000": [
+   "7610036416237"
+  ],
+  "https://www.migros.ch/de/product/101500200000": [
+   "7610036416244"
+  ],
+  "https://www.migros.ch/de/product/101502700000": [
+   "7613312377055",
+   "7613312334003",
+   "7613312372678"
+  ],
+  "https://www.migros.ch/de/product/101506300000": [
+   "7616500648388"
+  ],
+  "https://www.migros.ch/de/product/101506700000": [
+   "7616500648395"
+  ],
+  "https://www.migros.ch/de/product/101506800000": [
+   "9000331972442"
+  ],
+  "https://www.migros.ch/de/product/101507600000": [
+   "7616500665057"
+  ],
+  "https://www.migros.ch/de/product/101514200000": [
+   "7613312331057",
+   "7616500151420"
+  ],
+  "https://www.migros.ch/de/product/101514900000": [
+   "7613269198161",
+   "7616500913967"
+  ],
+  "https://www.migros.ch/de/product/101516500000": [
+   "7613312362624",
+   "7616500651609"
+  ],
+  "https://www.migros.ch/de/product/101517900000": [
+   "7610036004724"
+  ],
+  "https://www.migros.ch/de/product/101518000000": [
+   "7610036004311"
+  ],
+  "https://www.migros.ch/de/product/101523000000": [
+   "7613312331095",
+   "7616500152304"
+  ],
+  "https://www.migros.ch/de/product/101523200000": [
+   "7613312331156",
+   "7616500152328"
+  ],
+  "https://www.migros.ch/de/product/101523400000": [
+   "7613312331125",
+   "7616500152342"
+  ],
+  "https://www.migros.ch/de/product/101523600000": [
+   "7613312331187",
+   "7616500152366"
+  ],
+  "https://www.migros.ch/de/product/101526800000": [
+   "7610008005377"
+  ],
+  "https://www.migros.ch/de/product/101527300000": [
+   "7610008715306"
+  ],
+  "https://www.migros.ch/de/product/101527800000": [
+   "7610008719007"
+  ],
+  "https://www.migros.ch/de/product/101528100000": [
+   "7610008709008"
+  ],
+  "https://www.migros.ch/de/product/101528400000": [
+   "7610008701002"
+  ],
+  "https://www.migros.ch/de/product/101531100000": [
+   "7610008067405"
+  ],
+  "https://www.migros.ch/de/product/101553200000": [
+   "7616500667235"
+  ],
+  "https://www.migros.ch/de/product/101553300000": [
+   "7616500667242"
+  ],
+  "https://www.migros.ch/de/product/101553400000": [
+   "7616500668430"
+  ],
+  "https://www.migros.ch/de/product/101553500000": [
+   "7616500668423"
+  ],
+  "https://www.migros.ch/de/product/101558200000": [
+   "7613312524244"
+  ],
+  "https://www.migros.ch/de/product/101558600000": [
+   "7616500940543"
+  ],
+  "https://www.migros.ch/de/product/101558700000": [
+   "7616500670587",
+   "7616500155879"
+  ],
+  "https://www.migros.ch/de/product/101558800000": [
+   "7616500670594",
+   "7616500155886"
+  ],
+  "https://www.migros.ch/de/product/101559400000": [
+   "7616500661707",
+   "7616500155947"
+  ],
+  "https://www.migros.ch/de/product/101559800000": [
+   "5413548283128"
+  ],
+  "https://www.migros.ch/de/product/101560700000": [
+   "7616500940581"
+  ],
+  "https://www.migros.ch/de/product/101561100000": [
+   "7616500665378"
+  ],
+  "https://www.migros.ch/de/product/101567400000": [
+   "8000500032237",
+   "7617027917742",
+   "8000500167113"
+  ],
+  "https://www.migros.ch/de/product/101572600000": [
+   "7617027055567"
+  ],
+  "https://www.migros.ch/de/product/101575000000": [
+   "8000500003787"
+  ],
+  "https://www.migros.ch/de/product/101579000000": [
+   "4008400240329",
+   "8000500026731"
+  ],
+  "https://www.migros.ch/de/product/101581200000": [
+   "5413548280189"
+  ],
+  "https://www.migros.ch/de/product/101582200000": [
+   "4008400122625"
+  ],
+  "https://www.migros.ch/de/product/101583200000": [
+   "8000500289877"
+  ],
+  "https://www.migros.ch/de/product/101583900000": [
+   "8000500034743"
+  ],
+  "https://www.migros.ch/de/product/101584000000": [
+   "8000500408162",
+   "40084091",
+   "80050582"
+  ],
+  "https://www.migros.ch/de/product/101588000000": [
+   "9002859034725"
+  ],
+  "https://www.migros.ch/de/product/101588600000": [
+   "7616500670648",
+   "7616500636743"
+  ],
+  "https://www.migros.ch/de/product/101588900000": [
+   "7613312034583",
+   "7613312325254",
+   "7616500637191"
+  ],
+  "https://www.migros.ch/de/product/101589000000": [
+   "4008400183022",
+   "4008400182827"
+  ],
+  "https://www.migros.ch/de/product/101590600000": [
+   "40084527"
+  ],
+  "https://www.migros.ch/de/product/101592000000": [
+   "7613269199519",
+   "8002309000486"
+  ],
+  "https://www.migros.ch/de/product/101597100000": [
+   "7616500670693",
+   "7616500638075"
+  ],
+  "https://www.migros.ch/de/product/101597300000": [
+   "7616500670723",
+   "7616500648098"
+  ],
+  "https://www.migros.ch/de/product/101703900000": [
+   "7616500663596"
+  ],
+  "https://www.migros.ch/de/product/101715600000": [
+   "7613312381915"
+  ],
+  "https://www.migros.ch/de/product/101728900000": [
+   "7616500935884"
+  ],
+  "https://www.migros.ch/de/product/101735200000": [
+   "7616500944367"
+  ],
+  "https://www.migros.ch/de/product/101740800000": [
+   "8013399162831",
+   "7617027865425",
+   "8004190351944"
+  ],
+  "https://www.migros.ch/de/product/101747500000": [
+   "4000539732928"
+  ],
+  "https://www.migros.ch/de/product/101772500000": [
+   "7610329039105"
+  ],
+  "https://www.migros.ch/de/product/101778700000": [
+   "4014400918663"
+  ],
+  "https://www.migros.ch/de/product/101778800000": [
+   "4014400902662",
+   "4014400919417"
+  ],
+  "https://www.migros.ch/de/product/101787800000": [
+   "7616500936393",
+   "7623186745225"
+  ],
+  "https://www.migros.ch/de/product/101790100000": [
+   "8000500129364",
+   "8000500050842"
+  ],
+  "https://www.migros.ch/de/product/101791100000": [
+   "7613312302019"
+  ],
+  "https://www.migros.ch/de/product/101794700000": [
+   "8410317211174",
+   "8410317211112"
+  ],
+  "https://www.migros.ch/de/product/101903400000": [
+   "5053990167531"
+  ],
+  "https://www.migros.ch/de/product/101916000000": [
+   "4104420135222",
+   "7613269433767"
+  ],
+  "https://www.migros.ch/de/product/101951000000": [
+   "7610095126009"
+  ],
+  "https://www.migros.ch/de/product/101951900000": [
+   "7610095116000"
+  ],
+  "https://www.migros.ch/de/product/101954000000": [
+   "7610095073006"
+  ],
+  "https://www.migros.ch/de/product/101973200000": [
+   "7610095011886"
+  ],
+  "https://www.migros.ch/de/product/101975700000": [
+   "7610095128805"
+  ],
+  "https://www.migros.ch/de/product/101980100000": [
+   "5053990167883",
+   "7613312453865"
+  ],
+  "https://www.migros.ch/de/product/101990200000": [
+   "5053990167845",
+   "7613312453872"
+  ],
+  "https://www.migros.ch/de/product/102501400000": [
+   "7613312523018"
+  ],
+  "https://www.migros.ch/de/product/102502800000": [
+   "7623186865237",
+   "7613312339671",
+   "7613312409305"
+  ],
+  "https://www.migros.ch/de/product/102502900000": [
+   "7623186865145",
+   "7613312339657",
+   "7613312409312"
+  ],
+  "https://www.migros.ch/de/product/102504000000": [
+   "7623186833281"
+  ],
+  "https://www.migros.ch/de/product/102504100000": [
+   "7623186833250"
+  ],
+  "https://www.migros.ch/de/product/102504200000": [
+   "7623186833168"
+  ],
+  "https://www.migros.ch/de/product/102504300000": [
+   "7623186832635"
+  ],
+  "https://www.migros.ch/de/product/102504400000": [
+   "7623186832581"
+  ],
+  "https://www.migros.ch/de/product/102504600000": [
+   "7623186832185"
+  ],
+  "https://www.migros.ch/de/product/102504900000": [
+   "7623186894510"
+  ],
+  "https://www.migros.ch/de/product/102520500000": [
+   "7613312420010"
+  ],
+  "https://www.migros.ch/de/product/102525700000": [
+   "7617400020847"
+  ],
+  "https://www.migros.ch/de/product/102530400000": [
+   "7613312442289"
+  ],
+  "https://www.migros.ch/de/product/102535100000": [
+   "7613312066676"
+  ],
+  "https://www.migros.ch/de/product/102535200000": [
+   "7613312037300"
+  ],
+  "https://www.migros.ch/de/product/102593600000": [
+   "7610042070508"
+  ],
+  "https://www.migros.ch/de/product/102593700000": [
+   "7610100024665",
+   "7610042061766"
+  ],
+  "https://www.migros.ch/de/product/102593800000": [
+   "7610042061704",
+   "7610100023583"
+  ],
+  "https://www.migros.ch/de/product/102602000000": [
+   "7613312295779",
+   "7613312345313",
+   "7616500260207"
+  ],
+  "https://www.migros.ch/de/product/102704500000": [
+   "7613312447178",
+   "7613312351475",
+   "7613312511190"
+  ],
+  "https://www.migros.ch/de/product/102709400000": [
+   "7613312295786",
+   "7613312345337",
+   "7616500270947"
+  ],
+  "https://www.migros.ch/de/product/102709500000": [
+   "7613312295793",
+   "7613312345375",
+   "7616500270954"
+  ],
+  "https://www.migros.ch/de/product/102709600000": [
+   "7613312295809",
+   "7613312345351",
+   "7616500170964",
+   "7616500270961"
+  ],
+  "https://www.migros.ch/de/product/102710000000": [
+   "7613312503447"
+  ],
+  "https://www.migros.ch/de/product/102710500000": [
+   "7613312295823",
+   "7613312345412",
+   "7616500631403"
+  ],
+  "https://www.migros.ch/de/product/102711100000": [
+   "7613312407554",
+   "7613312352298"
+  ],
+  "https://www.migros.ch/de/product/102734600000": [
+   "7613312384473"
+  ],
+  "https://www.migros.ch/de/product/102790200000": [
+   "7613312282908",
+   "7613312345450"
+  ],
+  "https://www.migros.ch/de/product/103001300000": [
+   "7613312330524"
+  ],
+  "https://www.migros.ch/de/product/104045100000": [
+   "7613312314661",
+   "7610200019639",
+   "7613269182931",
+   "7613312513514",
+   "7616700014778"
+  ],
+  "https://www.migros.ch/de/product/104046100000": [
+   "7613269182979",
+   "7613312513538",
+   "7616700016345"
+  ],
+  "https://www.migros.ch/de/product/104048100000": [
+   "7613312314746",
+   "7610200019660",
+   "7613269182283",
+   "7613312513590"
+  ],
+  "https://www.migros.ch/de/product/104049100000": [
+   "7613312314708",
+   "4000398172019",
+   "7613269182597",
+   "7613312513637",
+   "7616700016079"
+  ],
+  "https://www.migros.ch/de/product/104052100000": [
+   "7613312314692",
+   "7610200019691",
+   "7613269182573",
+   "7613312513668"
+  ],
+  "https://www.migros.ch/de/product/104058100000": [
+   "7613312314715",
+   "7610200019745",
+   "7613269182504",
+   "7613312513767"
+  ],
+  "https://www.migros.ch/de/product/104066600000": [
+   "8001200027967",
+   "7610200290885"
+  ],
+  "https://www.migros.ch/de/product/104095500000": [
+   "7613312499863"
+  ],
+  "https://www.migros.ch/de/product/104095600000": [
+   "7613312499344"
+  ],
+  "https://www.migros.ch/de/product/104095700000": [
+   "7613312499368"
+  ],
+  "https://www.migros.ch/de/product/104095800000": [
+   "7613312499382"
+  ],
+  "https://www.migros.ch/de/product/104204100000": [
+   "5000159527118",
+   "5000159528696"
+  ],
+  "https://www.migros.ch/de/product/104204400000": [
+   "7613312324011"
+  ],
+  "https://www.migros.ch/de/product/104214500000": [
+   "5053827153935"
+  ],
+  "https://www.migros.ch/de/product/104215700000": [
+   "7610200284426",
+   "7613312426708"
+  ],
+  "https://www.migros.ch/de/product/104215800000": [
+   "7610200217998",
+   "7613312426685"
+  ],
+  "https://www.migros.ch/de/product/104216200000": [
+   "4104420232884",
+   "4104420054400",
+   "7613312095164"
+  ],
+  "https://www.migros.ch/de/product/104218300000": [
+   "4104420053069",
+   "7613312095225"
+  ],
+  "https://www.migros.ch/de/product/104221600000": [
+   "7612100908389",
+   "7612100017142"
+  ],
+  "https://www.migros.ch/de/product/104222700000": [
+   "7640114820472"
+  ],
+  "https://www.migros.ch/de/product/104224200000": [
+   "7640114820458"
+  ],
+  "https://www.migros.ch/de/product/104225700000": [
+   "5053827188517",
+   "4003994153000",
+   "5050083535017",
+   "5053827151795"
+  ],
+  "https://www.migros.ch/de/product/104226300000": [
+   "7640114821608"
+  ],
+  "https://www.migros.ch/de/product/104231100000": [
+   "3387390321067"
+  ],
+  "https://www.migros.ch/de/product/104232300000": [
+   "5053827156189"
+  ],
+  "https://www.migros.ch/de/product/104239800000": [
+   "9120107220291"
+  ],
+  "https://www.migros.ch/de/product/104240600000": [
+   "7613312284797"
+  ],
+  "https://www.migros.ch/de/product/104240700000": [
+   "7613312285756"
+  ],
+  "https://www.migros.ch/de/product/104240800000": [
+   "7613312285770"
+  ],
+  "https://www.migros.ch/de/product/104240900000": [
+   "7613312285794"
+  ],
+  "https://www.migros.ch/de/product/104241000000": [
+   "7613312285817"
+  ],
+  "https://www.migros.ch/de/product/104241100000": [
+   "7613312285879"
+  ],
+  "https://www.migros.ch/de/product/104241200000": [
+   "7613312285893"
+  ],
+  "https://www.migros.ch/de/product/104241500000": [
+   "7613312285978"
+  ],
+  "https://www.migros.ch/de/product/104242100000": [
+   "7613312286111"
+  ],
+  "https://www.migros.ch/de/product/104242200000": [
+   "7613312358696",
+   "7613312283493"
+  ],
+  "https://www.migros.ch/de/product/104243400000": [
+   "7613312400692"
+  ],
+  "https://www.migros.ch/de/product/104247500000": [
+   "7613312341902"
+  ],
+  "https://www.migros.ch/de/product/104250000000": [
+   "5059319025650",
+   "5053827169851"
+  ],
+  "https://www.migros.ch/de/product/104254600000": [
+   "722252387578",
+   "722252130099"
+  ],
+  "https://www.migros.ch/de/product/104263700000": [
+   "7623186834769"
+  ],
+  "https://www.migros.ch/de/product/104267800000": [
+   "4029679996953"
+  ],
+  "https://www.migros.ch/de/product/104268300000": [
+   "5059319031286"
+  ],
+  "https://www.migros.ch/de/product/104268400000": [
+   "5059319031521"
+  ],
+  "https://www.migros.ch/de/product/104280200000": [
+   "4104420017849",
+   "7613312439876"
+  ],
+  "https://www.migros.ch/de/product/104281500000": [
+   "8445290728791"
+  ],
+  "https://www.migros.ch/de/product/104282900000": [
+   "4104420232846",
+   "4104420053489",
+   "7613269431848"
+  ],
+  "https://www.migros.ch/de/product/104283000000": [
+   "4104420054363",
+   "7613269431862"
+  ],
+  "https://www.migros.ch/de/product/104283100000": [
+   "4104420222878",
+   "4104420053762",
+   "7613269431886"
+  ],
+  "https://www.migros.ch/de/product/104286100000": [
+   "4104420238244"
+  ],
+  "https://www.migros.ch/de/product/104287400000": [
+   "5059319035987"
+  ],
+  "https://www.migros.ch/de/product/104289100000": [
+   "7613312501108"
+  ],
+  "https://www.migros.ch/de/product/104289900000": [
+   "5010029229110"
+  ],
+  "https://www.migros.ch/de/product/104290200000": [
+   "4255719309487"
+  ],
+  "https://www.migros.ch/de/product/104290300000": [
+   "4260644048806"
+  ],
+  "https://www.migros.ch/de/product/104292100000": [
+   "7613312481646"
+  ],
+  "https://www.migros.ch/de/product/104292200000": [
+   "7613312481677"
+  ],
+  "https://www.migros.ch/de/product/104293000000": [
+   "7613312480168"
+  ],
+  "https://www.migros.ch/de/product/104293500000": [
+   "7613312494479"
+  ],
+  "https://www.migros.ch/de/product/104294600000": [
+   "7612100908464"
+  ],
+  "https://www.migros.ch/de/product/104294700000": [
+   "7613312524343"
+  ],
+  "https://www.migros.ch/de/product/104297100000": [
+   "4104420265455"
+  ],
+  "https://www.migros.ch/de/product/104298700000": [
+   "7613312523780"
+  ],
+  "https://www.migros.ch/de/product/104299100000": [
+   "4250519647890"
+  ],
+  "https://www.migros.ch/de/product/104299200000": [
+   "4250519646527"
+  ],
+  "https://www.migros.ch/de/product/104299400000": [
+   "4250519646510"
+  ],
+  "https://www.migros.ch/de/product/104299600000": [
+   "4255719321311",
+   "4260644046963"
+  ],
+  "https://www.migros.ch/de/product/104400900000": [
+   "7623186899263"
+  ],
+  "https://www.migros.ch/de/product/104446300000": [
+   "7613312377352"
+  ],
+  "https://www.migros.ch/de/product/104446400000": [
+   "7613312377383"
+  ],
+  "https://www.migros.ch/de/product/104446500000": [
+   "7613312377406"
+  ],
+  "https://www.migros.ch/de/product/104475700000": [
+   "7616800822532",
+   "7613269176398"
+  ],
+  "https://www.migros.ch/de/product/104480200000": [
+   "7616800460383"
+  ],
+  "https://www.migros.ch/de/product/104480800000": [
+   "7616800460147"
+  ],
+  "https://www.migros.ch/de/product/104488000000": [
+   "7613312389942"
+  ],
+  "https://www.migros.ch/de/product/104612900000": [
+   "7613312518410",
+   "7610177004300"
+  ],
+  "https://www.migros.ch/de/product/104700400000": [
+   "5000159605083"
+  ],
+  "https://www.migros.ch/de/product/104700800000": [
+   "4260644044068"
+  ],
+  "https://www.migros.ch/de/product/104701200000": [
+   "4255719312326"
+  ],
+  "https://www.migros.ch/de/product/104702100000": [
+   "7611174150359"
+  ],
+  "https://www.migros.ch/de/product/105255000000": [
+   "7613312294895"
+  ],
+  "https://www.migros.ch/de/product/106003400000": [
+   "7623186834806"
+  ],
+  "https://www.migros.ch/de/product/106003900000": [
+   "7623186873225"
+  ],
+  "https://www.migros.ch/de/product/106004400000": [
+   "7623186873171"
+  ],
+  "https://www.migros.ch/de/product/106004600000": [
+   "7613312284070"
+  ],
+  "https://www.migros.ch/de/product/106004800000": [
+   "7613312284155"
+  ],
+  "https://www.migros.ch/de/product/106005600000": [
+   "7613312284261"
+  ],
+  "https://www.migros.ch/de/product/106006800000": [
+   "7613312337783"
+  ],
+  "https://www.migros.ch/de/product/106051200000": [
+   "7613269297253",
+   "7610121301349"
+  ],
+  "https://www.migros.ch/de/product/106052000000": [
+   "7610121300144",
+   "7613269297291"
+  ],
+  "https://www.migros.ch/de/product/106057000000": [
+   "7613269297352",
+   "7610121300199",
+   "7613312421406"
+  ],
+  "https://www.migros.ch/de/product/106079000000": [
+   "7613269297512",
+   "7610121300427"
+  ],
+  "https://www.migros.ch/de/product/106086100000": [
+   "4104420020467",
+   "7613269434856"
+  ],
+  "https://www.migros.ch/de/product/106090400000": [
+   "7611100107860"
+  ],
+  "https://www.migros.ch/de/product/106090500000": [
+   "7611100149600",
+   "7611100047142"
+  ],
+  "https://www.migros.ch/de/product/106090600000": [
+   "7611100047289",
+   "7617027924078"
+  ],
+  "https://www.migros.ch/de/product/106092000000": [
+   "7611100088640"
+  ],
+  "https://www.migros.ch/de/product/106092100000": [
+   "7611100088015"
+  ],
+  "https://www.migros.ch/de/product/106092200000": [
+   "7611100088572"
+  ],
+  "https://www.migros.ch/de/product/106092400000": [
+   "7611100047425"
+  ],
+  "https://www.migros.ch/de/product/106092600000": [
+   "7611100439015"
+  ],
+  "https://www.migros.ch/de/product/106092800000": [
+   "7611100149617"
+  ],
+  "https://www.migros.ch/de/product/106101200000": [
+   "4104420032927",
+   "7613312362556"
+  ],
+  "https://www.migros.ch/de/product/106190500000": [
+   "4104420030947",
+   "7613312048023"
+  ],
+  "https://www.migros.ch/de/product/106506900000": [
+   "7613312430583"
+  ],
+  "https://www.migros.ch/de/product/106507200000": [
+   "7613312430620"
+  ],
+  "https://www.migros.ch/de/product/106507400000": [
+   "7613312430668"
+  ],
+  "https://www.migros.ch/de/product/106541900000": [
+   "7613312430217"
+  ],
+  "https://www.migros.ch/de/product/106542000000": [
+   "7613312430231"
+  ],
+  "https://www.migros.ch/de/product/106542500000": [
+   "7613312430958"
+  ],
+  "https://www.migros.ch/de/product/106542900000": [
+   "7613312431016"
+  ],
+  "https://www.migros.ch/de/product/106543000000": [
+   "7613312431030"
+  ],
+  "https://www.migros.ch/de/product/106550400000": [
+   "7613312517444"
+  ],
+  "https://www.migros.ch/de/product/106600100000": [
+   "5900783010881"
+  ],
+  "https://www.migros.ch/de/product/106600800000": [
+   "8445291966321"
+  ],
+  "https://www.migros.ch/de/product/106601100000": [
+   "8715700128399"
+  ],
+  "https://www.migros.ch/de/product/106601300000": [
+   "8445291748781"
+  ],
+  "https://www.migros.ch/de/product/106604500000": [
+   "8445290686015"
+  ],
+  "https://www.migros.ch/de/product/106605100000": [
+   "7610100059308",
+   "7617027873628"
+  ],
+  "https://www.migros.ch/de/product/106606400000": [
+   "8445291404335"
+  ],
+  "https://www.migros.ch/de/product/106606700000": [
+   "7610100011023"
+  ],
+  "https://www.migros.ch/de/product/106611300000": [
+   "7617027018944"
+  ],
+  "https://www.migros.ch/de/product/106615600000": [
+   "7616600380461",
+   "7613269180258"
+  ],
+  "https://www.migros.ch/de/product/106616100000": [
+   "7613312287866",
+   "7613312526095"
+  ],
+  "https://www.migros.ch/de/product/106617200000": [
+   "7613312526118",
+   "7613312312490"
+  ],
+  "https://www.migros.ch/de/product/106620100000": [
+   "7613312188675"
+  ],
+  "https://www.migros.ch/de/product/106622600000": [
+   "7613312368008"
+  ],
+  "https://www.migros.ch/de/product/106622700000": [
+   "7613312368022"
+  ],
+  "https://www.migros.ch/de/product/106622900000": [
+   "7613312368077"
+  ],
+  "https://www.migros.ch/de/product/106630300000": [
+   "5000111041010",
+   "5000111040983",
+   "5000111045421"
+  ],
+  "https://www.migros.ch/de/product/106655200000": [
+   "7613312344057",
+   "7623186938498"
+  ],
+  "https://www.migros.ch/de/product/106655300000": [
+   "7613312344071",
+   "7623186938504"
+  ],
+  "https://www.migros.ch/de/product/106656600000": [
+   "8445290560889"
+  ],
+  "https://www.migros.ch/de/product/106656800000": [
+   "8715700128702"
+  ],
+  "https://www.migros.ch/de/product/106657000000": [
+   "8715700110288",
+   "8715700115801",
+   "8715700411187"
+  ],
+  "https://www.migros.ch/de/product/106657100000": [
+   "8410066145577",
+   "8715700110264",
+   "8715700411231"
+  ],
+  "https://www.migros.ch/de/product/106657300000": [
+   "8410066145331",
+   "8715700110271",
+   "8715700411224"
+  ],
+  "https://www.migros.ch/de/product/106657700000": [
+   "8410066122783"
+  ],
+  "https://www.migros.ch/de/product/106663100000": [
+   "7613312449523",
+   "7623186938627"
+  ],
+  "https://www.migros.ch/de/product/106663200000": [
+   "7613312449547",
+   "7623186938535"
+  ],
+  "https://www.migros.ch/de/product/106663800000": [
+   "5000157140722"
+  ],
+  "https://www.migros.ch/de/product/106668500000": [
+   "5900783007966"
+  ],
+  "https://www.migros.ch/de/product/106694000000": [
+   "7628886115217",
+   "7613312419366",
+   "7623186963995"
+  ],
+  "https://www.migros.ch/de/product/106694100000": [
+   "7628886115132",
+   "7613312419380",
+   "7623186964206"
+  ],
+  "https://www.migros.ch/de/product/106694200000": [
+   "7628886114999",
+   "7613312419403",
+   "7623186964312"
+  ],
+  "https://www.migros.ch/de/product/106694400000": [
+   "7628886115187",
+   "7613312419441",
+   "7623186964244"
+  ],
+  "https://www.migros.ch/de/product/106694500000": [
+   "7628886115200",
+   "7613312419465",
+   "7623186964251"
+  ],
+  "https://www.migros.ch/de/product/106694600000": [
+   "7628886115163",
+   "7613312419489",
+   "7623186964275"
+  ],
+  "https://www.migros.ch/de/product/106694700000": [
+   "7628886115002",
+   "7613312419502",
+   "7623186964343"
+  ],
+  "https://www.migros.ch/de/product/109701000000": [
+   "76102622"
+  ],
+  "https://www.migros.ch/de/product/110100200000": [
+   "7613312303764",
+   "7617400038842"
+  ],
+  "https://www.migros.ch/de/product/110100300000": [
+   "7617400030020"
+  ],
+  "https://www.migros.ch/de/product/110100600000": [
+   "7617400030044"
+  ],
+  "https://www.migros.ch/de/product/110101700000": [
+   "7617400030129"
+  ],
+  "https://www.migros.ch/de/product/110102200000": [
+   "7617400030150"
+  ],
+  "https://www.migros.ch/de/product/110102600000": [
+   "7617400030174"
+  ],
+  "https://www.migros.ch/de/product/110102800000": [
+   "7617400030181",
+   "7623186937897"
+  ],
+  "https://www.migros.ch/de/product/110103000000": [
+   "7617400030198"
+  ],
+  "https://www.migros.ch/de/product/110104100000": [
+   "7617400030235",
+   "7623186937958"
+  ],
+  "https://www.migros.ch/de/product/110104300000": [
+   "7617400034967"
+  ],
+  "https://www.migros.ch/de/product/110104600000": [
+   "7623186871559"
+  ],
+  "https://www.migros.ch/de/product/110104700000": [
+   "7617400034974",
+   "7617400031263"
+  ],
+  "https://www.migros.ch/de/product/110107900000": [
+   "7617400035841"
+  ],
+  "https://www.migros.ch/de/product/110108900000": [
+   "7613269457985"
+  ],
+  "https://www.migros.ch/de/product/110109200000": [
+   "7613269458906"
+  ],
+  "https://www.migros.ch/de/product/110109500000": [
+   "7613269458838"
+  ],
+  "https://www.migros.ch/de/product/110109800000": [
+   "7613269458463"
+  ],
+  "https://www.migros.ch/de/product/110110400000": [
+   "7617400030327"
+  ],
+  "https://www.migros.ch/de/product/110110600000": [
+   "7613269457886"
+  ],
+  "https://www.migros.ch/de/product/110112300000": [
+   "7617400038903"
+  ],
+  "https://www.migros.ch/de/product/110112400000": [
+   "7617400038910"
+  ],
+  "https://www.migros.ch/de/product/110114700000": [
+   "7617400034103"
+  ],
+  "https://www.migros.ch/de/product/110114800000": [
+   "7617400034110"
+  ],
+  "https://www.migros.ch/de/product/110115300000": [
+   "7617400038538"
+  ],
+  "https://www.migros.ch/de/product/110119200000": [
+   "7617400039122"
+  ],
+  "https://www.migros.ch/de/product/110119700000": [
+   "4104420053786",
+   "7613269432500"
+  ],
+  "https://www.migros.ch/de/product/110121300000": [
+   "3023470001015"
+  ],
+  "https://www.migros.ch/de/product/110121700000": [
+   "7613269376668",
+   "7610062083120",
+   "7623186963520"
+  ],
+  "https://www.migros.ch/de/product/110121800000": [
+   "7613312476383",
+   "7610062083137",
+   "7613269376682",
+   "7623186963513"
+  ],
+  "https://www.migros.ch/de/product/110126600000": [
+   "7613312083703"
+  ],
+  "https://www.migros.ch/de/product/110129900000": [
+   "4104420175112"
+  ],
+  "https://www.migros.ch/de/product/110130400000": [
+   "7617400030389",
+   "7623186938030"
+  ],
+  "https://www.migros.ch/de/product/110132500000": [
+   "798190099842"
+  ],
+  "https://www.migros.ch/de/product/110136000000": [
+   "7617400038064"
+  ],
+  "https://www.migros.ch/de/product/110136400000": [
+   "4104420053922",
+   "7613269435174"
+  ],
+  "https://www.migros.ch/de/product/110138900000": [
+   "4104420240742",
+   "4104420132306",
+   "4104420175624",
+   "4104420209114",
+   "7613269435198"
+  ],
+  "https://www.migros.ch/de/product/110141100000": [
+   "7613312280669"
+  ],
+  "https://www.migros.ch/de/product/110148100000": [
+   "039047001442",
+   "5010293001443"
+  ],
+  "https://www.migros.ch/de/product/110148200000": [
+   "039047001824"
+  ],
+  "https://www.migros.ch/de/product/110148400000": [
+   "039047031449"
+  ],
+  "https://www.migros.ch/de/product/110151600000": [
+   "039047001152"
+  ],
+  "https://www.migros.ch/de/product/110152100000": [
+   "5410126002003",
+   "7617027004022"
+  ],
+  "https://www.migros.ch/de/product/110155500000": [
+   "7617400036039"
+  ],
+  "https://www.migros.ch/de/product/110155600000": [
+   "7613312267684"
+  ],
+  "https://www.migros.ch/de/product/110160700000": [
+   "7617400030501"
+  ],
+  "https://www.migros.ch/de/product/110160800000": [
+   "7610200335050"
+  ],
+  "https://www.migros.ch/de/product/110161300000": [
+   "7617400031171"
+  ],
+  "https://www.migros.ch/de/product/110165700000": [
+   "4260546673007",
+   "42328629"
+  ],
+  "https://www.migros.ch/de/product/110169300000": [
+   "7617400036381"
+  ],
+  "https://www.migros.ch/de/product/110173700000": [
+   "7612100908525",
+   "7612100034194"
+  ],
+  "https://www.migros.ch/de/product/110174000000": [
+   "7617027617321"
+  ],
+  "https://www.migros.ch/de/product/110177300000": [
+   "7617027788717"
+  ],
+  "https://www.migros.ch/de/product/110180500000": [
+   "7613312074312"
+  ],
+  "https://www.migros.ch/de/product/110180700000": [
+   "7617400032505"
+  ],
+  "https://www.migros.ch/de/product/110185400000": [
+   "8000500227848"
+  ],
+  "https://www.migros.ch/de/product/110187900000": [
+   "7613312303733",
+   "7617400037401"
+  ],
+  "https://www.migros.ch/de/product/110188200000": [
+   "7640110770030"
+  ],
+  "https://www.migros.ch/de/product/110201900000": [
+   "7617400010336"
+  ],
+  "https://www.migros.ch/de/product/110215700000": [
+   "7610200021120",
+   "7613312333112",
+   "7613312343128"
+  ],
+  "https://www.migros.ch/de/product/110216300000": [
+   "7613312358733"
+  ],
+  "https://www.migros.ch/de/product/110216700000": [
+   "7613312491898",
+   "7613312434727"
+  ],
+  "https://www.migros.ch/de/product/110220000000": [
+   "7613312277393",
+   "7616700028805"
+  ],
+  "https://www.migros.ch/de/product/110220200000": [
+   "7613312277409",
+   "7616700028829"
+  ],
+  "https://www.migros.ch/de/product/110230800000": [
+   "7617400031942"
+  ],
+  "https://www.migros.ch/de/product/110250300000": [
+   "7613312277287"
+  ],
+  "https://www.migros.ch/de/product/110267200000": [
+   "7613312277423",
+   "7616700013535"
+  ],
+  "https://www.migros.ch/de/product/110301000000": [
+   "7617400033342"
+  ],
+  "https://www.migros.ch/de/product/110500300000": [
+   "7612100916179"
+  ],
+  "https://www.migros.ch/de/product/110500500000": [
+   "7623186800603"
+  ],
+  "https://www.migros.ch/de/product/110500600000": [
+   "8000500385807"
+  ],
+  "https://www.migros.ch/de/product/110500900000": [
+   "4104420261525",
+   "4104420247031"
+  ],
+  "https://www.migros.ch/de/product/110501000000": [
+   "4104420261488",
+   "4104420252608"
+  ],
+  "https://www.migros.ch/de/product/110501200000": [
+   "7623186800740",
+   "7623186875557"
+  ],
+  "https://www.migros.ch/de/product/110501900000": [
+   "7623186801013"
+  ],
+  "https://www.migros.ch/de/product/110502400000": [
+   "7623186802928"
+  ],
+  "https://www.migros.ch/de/product/110502600000": [
+   "7623186815225"
+  ],
+  "https://www.migros.ch/de/product/110503100000": [
+   "7623186834554"
+  ],
+  "https://www.migros.ch/de/product/110503400000": [
+   "7623186881893"
+  ],
+  "https://www.migros.ch/de/product/110503500000": [
+   "7623186881886"
+  ],
+  "https://www.migros.ch/de/product/110503600000": [
+   "7623186842375"
+  ],
+  "https://www.migros.ch/de/product/110503800000": [
+   "7623186842450"
+  ],
+  "https://www.migros.ch/de/product/110503900000": [
+   "7623186842405"
+  ],
+  "https://www.migros.ch/de/product/110504000000": [
+   "7623186842474"
+  ],
+  "https://www.migros.ch/de/product/110504100000": [
+   "7623186842528"
+  ],
+  "https://www.migros.ch/de/product/110504300000": [
+   "7623186842559"
+  ],
+  "https://www.migros.ch/de/product/110504700000": [
+   "7623186858727"
+  ],
+  "https://www.migros.ch/de/product/110504800000": [
+   "7623186858741"
+  ],
+  "https://www.migros.ch/de/product/110505400000": [
+   "7613312403969",
+   "7613269192732",
+   "7617400037616",
+   "7623186882142"
+  ],
+  "https://www.migros.ch/de/product/110505600000": [
+   "8076809579568"
+  ],
+  "https://www.migros.ch/de/product/110515500000": [
+   "7613312408407"
+  ],
+  "https://www.migros.ch/de/product/110516200000": [
+   "7613312442418"
+  ],
+  "https://www.migros.ch/de/product/110516500000": [
+   "7613312477007"
+  ],
+  "https://www.migros.ch/de/product/110516700000": [
+   "7613312495216"
+  ],
+  "https://www.migros.ch/de/product/110518200000": [
+   "7613312274408",
+   "7623186875519"
+  ],
+  "https://www.migros.ch/de/product/110518300000": [
+   "7613312274385",
+   "7613312350720",
+   "7623186875441"
+  ],
+  "https://www.migros.ch/de/product/110518400000": [
+   "7613312274422",
+   "7623186875458"
+  ],
+  "https://www.migros.ch/de/product/110520200000": [
+   "7613312315576"
+  ],
+  "https://www.migros.ch/de/product/110521200000": [
+   "7613312347744"
+  ],
+  "https://www.migros.ch/de/product/110521300000": [
+   "7613312347768"
+  ],
+  "https://www.migros.ch/de/product/110521800000": [
+   "7613312361757"
+  ],
+  "https://www.migros.ch/de/product/110522500000": [
+   "7613312388044"
+  ],
+  "https://www.migros.ch/de/product/110540300000": [
+   "7613312398982"
+  ],
+  "https://www.migros.ch/de/product/110540500000": [
+   "7613312419847"
+  ],
+  "https://www.migros.ch/de/product/110540600000": [
+   "7613312419861"
+  ],
+  "https://www.migros.ch/de/product/110540700000": [
+   "7613312419885"
+  ],
+  "https://www.migros.ch/de/product/110540800000": [
+   "7613312419922"
+  ],
+  "https://www.migros.ch/de/product/110540900000": [
+   "7613312462652"
+  ],
+  "https://www.migros.ch/de/product/110541700000": [
+   "7613312442395"
+  ],
+  "https://www.migros.ch/de/product/110555100000": [
+   "7613312420683",
+   "7613312348178",
+   "7623186875489"
+  ],
+  "https://www.migros.ch/de/product/110555200000": [
+   "7623186875571",
+   "7613312348192"
+  ],
+  "https://www.migros.ch/de/product/110555400000": [
+   "7623186875618",
+   "7613312348291"
+  ],
+  "https://www.migros.ch/de/product/110556000000": [
+   "7613312451779",
+   "7623186875625"
+  ],
+  "https://www.migros.ch/de/product/110556100000": [
+   "7623186800597",
+   "7613312451755",
+   "7623186875649"
+  ],
+  "https://www.migros.ch/de/product/110556200000": [
+   "7613312454145"
+  ],
+  "https://www.migros.ch/de/product/110563500000": [
+   "5410126466423",
+   "5410126006377"
+  ],
+  "https://www.migros.ch/de/product/110568700000": [
+   "7613312433850",
+   "7623186938054"
+  ],
+  "https://www.migros.ch/de/product/110569000000": [
+   "7613312433911",
+   "7623186938009"
+  ],
+  "https://www.migros.ch/de/product/110569100000": [
+   "7613312433935"
+  ],
+  "https://www.migros.ch/de/product/110569200000": [
+   "7613312433959"
+  ],
+  "https://www.migros.ch/de/product/110569300000": [
+   "7613312436899"
+  ],
+  "https://www.migros.ch/de/product/110570800000": [
+   "7613312368800"
+  ],
+  "https://www.migros.ch/de/product/110570900000": [
+   "7613312368824",
+   "7623186937972"
+  ],
+  "https://www.migros.ch/de/product/110573200000": [
+   "7622300476144",
+   "7613312388020"
+  ],
+  "https://www.migros.ch/de/product/110573600000": [
+   "5410126296402",
+   "5410126006353",
+   "7613312388006"
+  ],
+  "https://www.migros.ch/de/product/110573800000": [
+   "8000500390306"
+  ],
+  "https://www.migros.ch/de/product/110575700000": [
+   "5410126682359"
+  ],
+  "https://www.migros.ch/de/product/110577000000": [
+   "5410126456417",
+   "5410126006360"
+  ],
+  "https://www.migros.ch/de/product/110577500000": [
+   "7613312466094",
+   "7623186937903"
+  ],
+  "https://www.migros.ch/de/product/110578000000": [
+   "7613312469644"
+  ],
+  "https://www.migros.ch/de/product/110594000000": [
+   "7613312488331"
+  ],
+  "https://www.migros.ch/de/product/110594100000": [
+   "7613312488355"
+  ],
+  "https://www.migros.ch/de/product/110594200000": [
+   "7613312488379"
+  ],
+  "https://www.migros.ch/de/product/111200500000": [
+   "7623186778582"
+  ],
+  "https://www.migros.ch/de/product/111701300000": [
+   "7613404551684"
+  ],
+  "https://www.migros.ch/de/product/111709700000": [
+   "7623186756887"
+  ],
+  "https://www.migros.ch/de/product/111711700000": [
+   "7613404601242"
+  ],
+  "https://www.migros.ch/de/product/111742800000": [
+   "7613404142257"
+  ],
+  "https://www.migros.ch/de/product/111742900000": [
+   "7613404142387"
+  ],
+  "https://www.migros.ch/de/product/111744000000": [
+   "7613404016633",
+   "7616700003703"
+  ],
+  "https://www.migros.ch/de/product/111763040000": [
+   "7613404016794",
+   "7616700192056"
+  ],
+  "https://www.migros.ch/de/product/111763240000": [
+   "7623186332883",
+   "7623187082350"
+  ],
+  "https://www.migros.ch/de/product/111903700000": [
+   "7623187044129"
+  ],
+  "https://www.migros.ch/de/product/111922900000": [
+   "7623186244179"
+  ],
+  "https://www.migros.ch/de/product/111924100000": [
+   "7623186151392"
+  ],
+  "https://www.migros.ch/de/product/111931500000": [
+   "7623186359033"
+  ],
+  "https://www.migros.ch/de/product/111933500000": [
+   "7623186654862",
+   "7613404016701",
+   "7616700001167"
+  ],
+  "https://www.migros.ch/de/product/111961200000": [
+   "4034900036810"
+  ],
+  "https://www.migros.ch/de/product/113102700000": [
+   "7311070019780"
+  ],
+  "https://www.migros.ch/de/product/113106900000": [
+   "7623186104107"
+  ],
+  "https://www.migros.ch/de/product/113119400000": [
+   "7617027807074"
+  ],
+  "https://www.migros.ch/de/product/113122700000": [
+   "7613269762621"
+  ],
+  "https://www.migros.ch/de/product/113127000000": [
+   "7623186103711"
+  ],
+  "https://www.migros.ch/de/product/113132400000": [
+   "7610200294395"
+  ],
+  "https://www.migros.ch/de/product/113137500000": [
+   "7617027000215"
+  ],
+  "https://www.migros.ch/de/product/113146200000": [
+   "7623186519321"
+  ],
+  "https://www.migros.ch/de/product/113181400000": [
+   "7617027068093",
+   "8007380000035"
+  ],
+  "https://www.migros.ch/de/product/113181600000": [
+   "7617027068116",
+   "7617002706811",
+   "8007380000066"
+  ],
+  "https://www.migros.ch/de/product/113204300000": [
+   "7623187043962"
+  ],
+  "https://www.migros.ch/de/product/113206700000": [
+   "7613269738657"
+  ],
+  "https://www.migros.ch/de/product/113208900000": [
+   "7613404660591"
+  ],
+  "https://www.migros.ch/de/product/113222400000": [
+   "3322680009065"
+  ],
+  "https://www.migros.ch/de/product/113240500000": [
+   "7613404413951",
+   "7616700001280"
+  ],
+  "https://www.migros.ch/de/product/113252000000": [
+   "7623186103858"
+  ],
+  "https://www.migros.ch/de/product/113253600000": [
+   "7613404587683"
+  ],
+  "https://www.migros.ch/de/product/113264800000": [
+   "7623186104039"
+  ],
+  "https://www.migros.ch/de/product/113270000000": [
+   "7623186104046"
+  ],
+  "https://www.migros.ch/de/product/113272000000": [
+   "7623186104114"
+  ],
+  "https://www.migros.ch/de/product/113301100000": [
+   "7623186103889"
+  ],
+  "https://www.migros.ch/de/product/113309500000": [
+   "7616700196078"
+  ],
+  "https://www.migros.ch/de/product/113345500000": [
+   "7613269762607"
+  ],
+  "https://www.migros.ch/de/product/113346300000": [
+   "7613269217732"
+  ],
+  "https://www.migros.ch/de/product/113544000000": [
+   "7623186103742"
+  ],
+  "https://www.migros.ch/de/product/113546000000": [
+   "7613269715573"
+  ],
+  "https://www.migros.ch/de/product/113549500000": [
+   "7623186103803"
+  ],
+  "https://www.migros.ch/de/product/113609800000": [
+   "8001100068862"
+  ],
+  "https://www.migros.ch/de/product/113610200000": [
+   "7613404323274"
+  ],
+  "https://www.migros.ch/de/product/113615700000": [
+   "8001100051062"
+  ],
+  "https://www.migros.ch/de/product/113636000000": [
+   "7613269179818",
+   "7613404356135"
+  ],
+  "https://www.migros.ch/de/product/113642000000": [
+   "7623186103841"
+  ],
+  "https://www.migros.ch/de/product/113651500000": [
+   "7623186174445",
+   "7616700013931"
+  ],
+  "https://www.migros.ch/de/product/113652300000": [
+   "7623186174377",
+   "7616700006766"
+  ],
+  "https://www.migros.ch/de/product/113652500000": [
+   "7623186174384",
+   "7616700006773"
+  ],
+  "https://www.migros.ch/de/product/113653000000": [
+   "8005190402636"
+  ],
+  "https://www.migros.ch/de/product/113654900000": [
+   "8005190404500",
+   "8005190401127"
+  ],
+  "https://www.migros.ch/de/product/113656700000": [
+   "8005190401455"
+  ],
+  "https://www.migros.ch/de/product/113657300000": [
+   "7623186174391",
+   "7616700132212"
+  ],
+  "https://www.migros.ch/de/product/113665700000": [
+   "7613404356142",
+   "7616700158670"
+  ],
+  "https://www.migros.ch/de/product/113667300000": [
+   "7623186359064"
+  ],
+  "https://www.migros.ch/de/product/113803000000": [
+   "7616700034868"
+  ],
+  "https://www.migros.ch/de/product/113804300000": [
+   "7613404492314"
+  ],
+  "https://www.migros.ch/de/product/113809100000": [
+   "7613269339359"
+  ],
+  "https://www.migros.ch/de/product/113818500000": [
+   "7613269767862"
+  ],
+  "https://www.migros.ch/de/product/113819100000": [
+   "7616700035148"
+  ],
+  "https://www.migros.ch/de/product/113819200000": [
+   "7613269767886"
+  ],
+  "https://www.migros.ch/de/product/113837200000": [
+   "7613269884088"
+  ],
+  "https://www.migros.ch/de/product/114013500000": [
+   "7623186103926"
+  ],
+  "https://www.migros.ch/de/product/115001100000": [
+   "4262360451212"
+  ],
+  "https://www.migros.ch/de/product/115001200000": [
+   "4262360451236"
+  ],
+  "https://www.migros.ch/de/product/115015100000": [
+   "7613404200827"
+  ],
+  "https://www.migros.ch/de/product/115024400000": [
+   "7613404053683"
+  ],
+  "https://www.migros.ch/de/product/115024500000": [
+   "7613404053492"
+  ],
+  "https://www.migros.ch/de/product/115071100000": [
+   "7613269211167",
+   "7613404201015"
+  ],
+  "https://www.migros.ch/de/product/115092000000": [
+   "7613404201503",
+   "7613269525547"
+  ],
+  "https://www.migros.ch/de/product/115092400000": [
+   "7613404201183",
+   "7613269524397"
+  ],
+  "https://www.migros.ch/de/product/115092500000": [
+   "7613404201169",
+   "7613269524472"
+  ],
+  "https://www.migros.ch/de/product/115093800000": [
+   "7613404393512"
+  ],
+  "https://www.migros.ch/de/product/115094600000": [
+   "7623186206948"
+  ],
+  "https://www.migros.ch/de/product/130102600000": [
+   "7623186686283",
+   "7613269737209",
+   "7623186175459"
+  ],
+  "https://www.migros.ch/de/product/130103900000": [
+   "7613269528838",
+   "8013873000031"
+  ],
+  "https://www.migros.ch/de/product/130122300000": [
+   "7623186686399",
+   "7623186172229"
+  ],
+  "https://www.migros.ch/de/product/130207000000": [
+   "7613404378687"
+  ],
+  "https://www.migros.ch/de/product/130207300000": [
+   "7613404378908"
+  ],
+  "https://www.migros.ch/de/product/130207800000": [
+   "7613404378847"
+  ],
+  "https://www.migros.ch/de/product/130208100000": [
+   "7613404656976"
+  ],
+  "https://www.migros.ch/de/product/130208400000": [
+   "7613404656730"
+  ],
+  "https://www.migros.ch/de/product/130210900000": [
+   "7613269841197"
+  ],
+  "https://www.migros.ch/de/product/130308400000": [
+   "7613269287483",
+   "7623186654565"
+  ],
+  "https://www.migros.ch/de/product/130510100000": [
+   "7623186029998",
+   "7613269259930",
+   "7616800908380"
+  ],
+  "https://www.migros.ch/de/product/130511200000": [
+   "7623186153099",
+   "7623187017802"
+  ],
+  "https://www.migros.ch/de/product/130511400000": [
+   "7623186371547"
+  ],
+  "https://www.migros.ch/de/product/130531500000": [
+   "7613404859193",
+   "7610200421869",
+   "7613404393918"
+  ],
+  "https://www.migros.ch/de/product/130536800000": [
+   "7613269900030"
+  ],
+  "https://www.migros.ch/de/product/130540800000": [
+   "7613404622858"
+  ],
+  "https://www.migros.ch/de/product/130540900000": [
+   "7613404622742"
+  ],
+  "https://www.migros.ch/de/product/130563900000": [
+   "7623186461750",
+   "7617027144926"
+  ],
+  "https://www.migros.ch/de/product/130568500000": [
+   "7623186372339",
+   "7613404601990",
+   "7617027743785"
+  ],
+  "https://www.migros.ch/de/product/130569700000": [
+   "7623186372346",
+   "7613269026358"
+  ],
+  "https://www.migros.ch/de/product/130577600000": [
+   "7623186030222",
+   "7613269635451",
+   "7613404174845"
+  ],
+  "https://www.migros.ch/de/product/130603100000": [
+   "7613269260417",
+   "27002216"
+  ],
+  "https://www.migros.ch/de/product/130604000000": [
+   "7613269260424",
+   "27004074"
+  ],
+  "https://www.migros.ch/de/product/130811800000": [
+   "7613269305262"
+  ],
+  "https://www.migros.ch/de/product/130902000000": [
+   "7623186123528",
+   "7610745625920"
+  ],
+  "https://www.migros.ch/de/product/138150200000": [
+   "7623186790980",
+   "7623186169366"
+  ],
+  "https://www.migros.ch/de/product/138150500000": [
+   "7623186791116",
+   "7623186169182"
+  ],
+  "https://www.migros.ch/de/product/138150600000": [
+   "7623186790997",
+   "7623186169144"
+  ],
+  "https://www.migros.ch/de/product/151200500000": [
+   "4104420037366",
+   "7613312447659"
+  ],
+  "https://www.migros.ch/de/product/151200700000": [
+   "7613312453797",
+   "7613312496237",
+   "7623186913594"
+  ],
+  "https://www.migros.ch/de/product/151200800000": [
+   "7613312522653",
+   "7613312453773",
+   "7623186913808"
+  ],
+  "https://www.migros.ch/de/product/151200900000": [
+   "7613312463369",
+   "7623186913822"
+  ],
+  "https://www.migros.ch/de/product/151201000000": [
+   "7613312463451"
+  ],
+  "https://www.migros.ch/de/product/151201100000": [
+   "046476800379",
+   "043647680037"
+  ],
+  "https://www.migros.ch/de/product/151201600000": [
+   "7612100924242"
+  ],
+  "https://www.migros.ch/de/product/151204600000": [
+   "7612100918326",
+   "7612100805183"
+  ],
+  "https://www.migros.ch/de/product/151204800000": [
+   "7612100907603",
+   "7612100804032"
+  ],
+  "https://www.migros.ch/de/product/151206700000": [
+   "8052575091237"
+  ],
+  "https://www.migros.ch/de/product/151207000000": [
+   "8052575091008",
+   "8052575091268"
+  ],
+  "https://www.migros.ch/de/product/151209500000": [
+   "8710496976940",
+   "8710496503986",
+   "8710496976964"
+  ],
+  "https://www.migros.ch/de/product/153200500000": [
+   "8004690950258",
+   "8004690950098"
+  ],
+  "https://www.migros.ch/de/product/153200600000": [
+   "8004690950265",
+   "8004690950081"
+  ],
+  "https://www.migros.ch/de/product/153221800000": [
+   "80525271"
+  ],
+  "https://www.migros.ch/de/product/153223300000": [
+   "80525493",
+   "8001200038215"
+  ],
+  "https://www.migros.ch/de/product/153224800000": [
+   "7613312377147"
+  ],
+  "https://www.migros.ch/de/product/153225800000": [
+   "80525448"
+  ],
+  "https://www.migros.ch/de/product/153226600000": [
+   "7613312381137"
+  ],
+  "https://www.migros.ch/de/product/153236610000": [
+   "7613312470169",
+   "7623186872396"
+  ],
+  "https://www.migros.ch/de/product/153270200000": [
+   "42270980",
+   "4104420129801",
+   "7613269436348"
+  ],
+  "https://www.migros.ch/de/product/153271200000": [
+   "42270997",
+   "4104420131163",
+   "7613269435952"
+  ],
+  "https://www.migros.ch/de/product/153272900000": [
+   "7623186872518",
+   "7613312516133"
+  ],
+  "https://www.migros.ch/de/product/153975000000": [
+   "7623186892622",
+   "7613269197560",
+   "7616800304250"
+  ],
+  "https://www.migros.ch/de/product/153976000000": [
+   "7623186892714",
+   "7613269197485",
+   "7616800304304"
+  ],
+  "https://www.migros.ch/de/product/153976500000": [
+   "7623186892745",
+   "7613269197621",
+   "7616800304359"
+  ],
+  "https://www.migros.ch/de/product/154000500000": [
+   "7613292331719",
+   "7610475646998",
+   "7617027121644"
+  ],
+  "https://www.migros.ch/de/product/154000700000": [
+   "7613292040222",
+   "7613292105174"
+  ],
+  "https://www.migros.ch/de/product/154001200000": [
+   "7613312451212"
+  ],
+  "https://www.migros.ch/de/product/154001300000": [
+   "7613312451250"
+  ],
+  "https://www.migros.ch/de/product/154002000000": [
+   "8004030905092",
+   "8001070057507"
+  ],
+  "https://www.migros.ch/de/product/154010200000": [
+   "7613312491638"
+  ],
+  "https://www.migros.ch/de/product/154021200000": [
+   "7610475616021",
+   "76168659"
+  ],
+  "https://www.migros.ch/de/product/154022000000": [
+   "7610475606015",
+   "22087034",
+   "7610200040237",
+   "7613292106010"
+  ],
+  "https://www.migros.ch/de/product/154023000000": [
+   "7610475606039",
+   "22087041",
+   "7610200040244",
+   "7613292106034"
+  ],
+  "https://www.migros.ch/de/product/154321300000": [
+   "7613312259832"
+  ],
+  "https://www.migros.ch/de/product/154321600000": [
+   "7613312483183"
+  ],
+  "https://www.migros.ch/de/product/155011200000": [
+   "3263670806427",
+   "3263670297713"
+  ],
+  "https://www.migros.ch/de/product/155011300000": [
+   "3263670001488"
+  ],
+  "https://www.migros.ch/de/product/155011400000": [
+   "3263670793819"
+  ],
+  "https://www.migros.ch/de/product/155011500000": [
+   "3263670793543"
+  ],
+  "https://www.migros.ch/de/product/155011600000": [
+   "3263670016420"
+  ],
+  "https://www.migros.ch/de/product/155011700000": [
+   "3263670162219"
+  ],
+  "https://www.migros.ch/de/product/155011800000": [
+   "3263670123517"
+  ],
+  "https://www.migros.ch/de/product/155012500000": [
+   "3263670127010"
+  ],
+  "https://www.migros.ch/de/product/155023700000": [
+   "4020500956412",
+   "4020500966015"
+  ],
+  "https://www.migros.ch/de/product/155023900000": [
+   "4020500956498"
+  ],
+  "https://www.migros.ch/de/product/155192100000": [
+   "7613312490082",
+   "7613312231951",
+   "7613312448595"
+  ],
+  "https://www.migros.ch/de/product/155919300000": [
+   "3263670806410",
+   "3263670297911"
+  ],
+  "https://www.migros.ch/de/product/155919400000": [
+   "3263670806403",
+   "3263670297812"
+  ],
+  "https://www.migros.ch/de/product/155951900000": [
+   "7617027876414"
+  ],
+  "https://www.migros.ch/de/product/155959200000": [
+   "8410032004600",
+   "8411773740444"
+  ],
+  "https://www.migros.ch/de/product/155994400000": [
+   "8410032004280"
+  ],
+  "https://www.migros.ch/de/product/156025900000": [
+   "7613312330050",
+   "7613312520437"
+  ],
+  "https://www.migros.ch/de/product/157001800000": [
+   "7613312410561"
+  ],
+  "https://www.migros.ch/de/product/157004000000": [
+   "7613312435434",
+   "7610227348842",
+   "7616800907543"
+  ],
+  "https://www.migros.ch/de/product/157050000000": [
+   "7613312435427",
+   "7610227347241",
+   "7616800907529"
+  ],
+  "https://www.migros.ch/de/product/157050600000": [
+   "7613312435410",
+   "7616800907536",
+   "7617027009874"
+  ],
+  "https://www.migros.ch/de/product/157136200000": [
+   "7613312495100"
+  ],
+  "https://www.migros.ch/de/product/157201700000": [
+   "7623186835377"
+  ],
+  "https://www.migros.ch/de/product/157201800000": [
+   "7623186834998"
+  ],
+  "https://www.migros.ch/de/product/157201900000": [
+   "7623186835384"
+  ],
+  "https://www.migros.ch/de/product/157202000000": [
+   "7623186835407"
+  ],
+  "https://www.migros.ch/de/product/157202200000": [
+   "7623186835469"
+  ],
+  "https://www.migros.ch/de/product/157202300000": [
+   "7623186835544"
+  ],
+  "https://www.migros.ch/de/product/157202400000": [
+   "7623186835551"
+  ],
+  "https://www.migros.ch/de/product/157202500000": [
+   "7623186835490"
+  ],
+  "https://www.migros.ch/de/product/157202800000": [
+   "7623186841378"
+  ],
+  "https://www.migros.ch/de/product/157212700000": [
+   "7613312393338",
+   "7613312341063",
+   "7628886133440"
+  ],
+  "https://www.migros.ch/de/product/157216600000": [
+   "7613312491553"
+  ],
+  "https://www.migros.ch/de/product/157216900000": [
+   "7613312491614"
+  ],
+  "https://www.migros.ch/de/product/157217200000": [
+   "7613312500507"
+  ],
+  "https://www.migros.ch/de/product/157230000000": [
+   "7616800800172",
+   "7613269196600",
+   "7616600201001"
+  ],
+  "https://www.migros.ch/de/product/157232000000": [
+   "7616800800165",
+   "7613269186038",
+   "7616600201506"
+  ],
+  "https://www.migros.ch/de/product/157233700000": [
+   "7613312498309"
+  ],
+  "https://www.migros.ch/de/product/157235100000": [
+   "7616800811604",
+   "7613269196662"
+  ],
+  "https://www.migros.ch/de/product/157241100000": [
+   "7613269300700",
+   "7610121501282"
+  ],
+  "https://www.migros.ch/de/product/157241200000": [
+   "7613269300724",
+   "7610121501299"
+  ],
+  "https://www.migros.ch/de/product/157241300000": [
+   "7613269300748",
+   "7610121501305"
+  ],
+  "https://www.migros.ch/de/product/157241400000": [
+   "7613269300762",
+   "7610121501275"
+  ],
+  "https://www.migros.ch/de/product/157241700000": [
+   "7613269300823",
+   "7610121501336"
+  ],
+  "https://www.migros.ch/de/product/157241800000": [
+   "7613312009369"
+  ],
+  "https://www.migros.ch/de/product/157242000000": [
+   "8714100396575",
+   "7611100470216"
+  ],
+  "https://www.migros.ch/de/product/157242600000": [
+   "8712100407079"
+  ],
+  "https://www.migros.ch/de/product/157242900000": [
+   "8710522627471",
+   "8710908972034"
+  ],
+  "https://www.migros.ch/de/product/157254000000": [
+   "7613269300847",
+   "7610121501213",
+   "7623186872570"
+  ],
+  "https://www.migros.ch/de/product/157273100000": [
+   "7613312280720"
+  ],
+  "https://www.migros.ch/de/product/158504600000": [
+   "5997523324278"
+  ],
+  "https://www.migros.ch/de/product/158509300000": [
+   "7613312434123"
+  ],
+  "https://www.migros.ch/de/product/158511100000": [
+   "7613312065983"
+  ],
+  "https://www.migros.ch/de/product/158511200000": [
+   "7613312066089"
+  ],
+  "https://www.migros.ch/de/product/158511400000": [
+   "7613312071038"
+  ],
+  "https://www.migros.ch/de/product/158515400000": [
+   "3760278207194"
+  ],
+  "https://www.migros.ch/de/product/158516800000": [
+   "3850104235795"
+  ],
+  "https://www.migros.ch/de/product/158518300000": [
+   "4901515008306",
+   "4901515359026",
+   "4901515359040"
+  ],
+  "https://www.migros.ch/de/product/158520200000": [
+   "7622201679040"
+  ],
+  "https://www.migros.ch/de/product/158520800000": [
+   "7622202814426"
+  ],
+  "https://www.migros.ch/de/product/158537000000": [
+   "3838975566507"
+  ],
+  "https://www.migros.ch/de/product/158538800000": [
+   "3838471026208"
+  ],
+  "https://www.migros.ch/de/product/158548500000": [
+   "8690526200347",
+   "8690526633572"
+  ],
+  "https://www.migros.ch/de/product/158560400000": [
+   "7613312425640"
+  ],
+  "https://www.migros.ch/de/product/158560500000": [
+   "7613312425664"
+  ],
+  "https://www.migros.ch/de/product/158560600000": [
+   "7613312425688"
+  ],
+  "https://www.migros.ch/de/product/158569500000": [
+   "5021047104433",
+   "7610200309860"
+  ],
+  "https://www.migros.ch/de/product/158571400000": [
+   "50312351"
+  ],
+  "https://www.migros.ch/de/product/158571600000": [
+   "7622300743574",
+   "7613312401071"
+  ],
+  "https://www.migros.ch/de/product/158576100000": [
+   "5021047104853"
+  ],
+  "https://www.migros.ch/de/product/158579500000": [
+   "5021047000292"
+  ],
+  "https://www.migros.ch/de/product/158586300000": [
+   "7613312485200"
+  ],
+  "https://www.migros.ch/de/product/158610900000": [
+   "3770008133907",
+   "3770008133778"
+  ],
+  "https://www.migros.ch/de/product/158690200000": [
+   "4104420212794",
+   "4104420135345",
+   "4104420183889",
+   "7613269433606"
+  ],
+  "https://www.migros.ch/de/product/160102400000": [
+   "7629999770386"
+  ],
+  "https://www.migros.ch/de/product/160105000000": [
+   "7616700012774"
+  ],
+  "https://www.migros.ch/de/product/160123700000": [
+   "7613312253090"
+  ],
+  "https://www.migros.ch/de/product/160139600000": [
+   "7616700010602"
+  ],
+  "https://www.migros.ch/de/product/160170500000": [
+   "4104420244160",
+   "4104420112308"
+  ],
+  "https://www.migros.ch/de/product/160170600000": [
+   "4104420244191",
+   "4104420112322"
+  ],
+  "https://www.migros.ch/de/product/160171500000": [
+   "7616700007718",
+   "7613269181361"
+  ],
+  "https://www.migros.ch/de/product/160171600000": [
+   "7613312519783"
+  ],
+  "https://www.migros.ch/de/product/160171700000": [
+   "7613312519806"
+  ],
+  "https://www.migros.ch/de/product/160171800000": [
+   "7613312519844"
+  ],
+  "https://www.migros.ch/de/product/160172100000": [
+   "7613312520536"
+  ],
+  "https://www.migros.ch/de/product/160175600000": [
+   "7616700013061",
+   "7613269181293"
+  ],
+  "https://www.migros.ch/de/product/160200600000": [
+   "4104420112209"
+  ],
+  "https://www.migros.ch/de/product/160302200000": [
+   "5027324001174"
+  ],
+  "https://www.migros.ch/de/product/160349100000": [
+   "7613312110263"
+  ],
+  "https://www.migros.ch/de/product/160349300000": [
+   "7613312110287"
+  ],
+  "https://www.migros.ch/de/product/160349700000": [
+   "7613312110423"
+  ],
+  "https://www.migros.ch/de/product/160350200000": [
+   "7613312110386"
+  ],
+  "https://www.migros.ch/de/product/160351000000": [
+   "7613312110621"
+  ],
+  "https://www.migros.ch/de/product/160353500000": [
+   "7613312402498"
+  ],
+  "https://www.migros.ch/de/product/160355300000": [
+   "7613312528174",
+   "7613312438275"
+  ],
+  "https://www.migros.ch/de/product/160359800000": [
+   "7613312211083"
+  ],
+  "https://www.migros.ch/de/product/160359900000": [
+   "7613312211069"
+  ],
+  "https://www.migros.ch/de/product/160360600000": [
+   "7617400041347"
+  ],
+  "https://www.migros.ch/de/product/160360900000": [
+   "7613312404881",
+   "7617400043310"
+  ],
+  "https://www.migros.ch/de/product/160361100000": [
+   "7617400034592"
+  ],
+  "https://www.migros.ch/de/product/160366700000": [
+   "7617400044003"
+  ],
+  "https://www.migros.ch/de/product/160366800000": [
+   "7617400044010"
+  ],
+  "https://www.migros.ch/de/product/160368300000": [
+   "7617400041385"
+  ],
+  "https://www.migros.ch/de/product/160368600000": [
+   "7617400041606"
+  ],
+  "https://www.migros.ch/de/product/160368900000": [
+   "7617400041590"
+  ],
+  "https://www.migros.ch/de/product/160370800000": [
+   "7613312474570"
+  ],
+  "https://www.migros.ch/de/product/160378000000": [
+   "5027324001181"
+  ],
+  "https://www.migros.ch/de/product/160383600000": [
+   "7613312486078"
+  ],
+  "https://www.migros.ch/de/product/160385300000": [
+   "7613312511282"
+  ],
+  "https://www.migros.ch/de/product/160385400000": [
+   "7613312511305"
+  ],
+  "https://www.migros.ch/de/product/160391000000": [
+   "7613312521861"
+  ],
+  "https://www.migros.ch/de/product/160916300000": [
+   "7613312402269"
+  ],
+  "https://www.migros.ch/de/product/162005000000": [
+   "4104420232167",
+   "4104420176911",
+   "4104420209930"
+  ],
+  "https://www.migros.ch/de/product/162542200000": [
+   "7613312384633"
+  ],
+  "https://www.migros.ch/de/product/164000400000": [
+   "7623186827341"
+  ],
+  "https://www.migros.ch/de/product/164001100000": [
+   "7623186876110"
+  ],
+  "https://www.migros.ch/de/product/164001300000": [
+   "7640176195044"
+  ],
+  "https://www.migros.ch/de/product/164020200000": [
+   "7617100200334",
+   "7613269183020",
+   "7613312247839"
+  ],
+  "https://www.migros.ch/de/product/164021200000": [
+   "7613312320884"
+  ],
+  "https://www.migros.ch/de/product/164021700000": [
+   "7613312047576"
+  ],
+  "https://www.migros.ch/de/product/164023600000": [
+   "7613312247297"
+  ],
+  "https://www.migros.ch/de/product/164023700000": [
+   "7613312247358"
+  ],
+  "https://www.migros.ch/de/product/164052400000": [
+   "7613312259061"
+  ],
+  "https://www.migros.ch/de/product/164052800000": [
+   "7613312259245"
+  ],
+  "https://www.migros.ch/de/product/164053000000": [
+   "7613312259283"
+  ],
+  "https://www.migros.ch/de/product/164053300000": [
+   "7613312307762"
+  ],
+  "https://www.migros.ch/de/product/164060100000": [
+   "7613312397930"
+  ],
+  "https://www.migros.ch/de/product/165000600000": [
+   "7613312267417",
+   "5700001001116",
+   "7613269291343"
+  ],
+  "https://www.migros.ch/de/product/165030400000": [
+   "7629999902541"
+  ],
+  "https://www.migros.ch/de/product/165031300000": [
+   "7623186827860",
+   "7613269181118",
+   "7613312286166",
+   "8936058490048"
+  ],
+  "https://www.migros.ch/de/product/165040500000": [
+   "7613312526255"
+  ],
+  "https://www.migros.ch/de/product/165054300000": [
+   "7613312323311",
+   "7613312180532",
+   "7613312247952",
+   "7628886093850"
+  ],
+  "https://www.migros.ch/de/product/165054900000": [
+   "7613312443934",
+   "7613312240991"
+  ],
+  "https://www.migros.ch/de/product/165055100000": [
+   "7613312248768",
+   "7613312373347"
+  ],
+  "https://www.migros.ch/de/product/165055900000": [
+   "7613312323328"
+  ],
+  "https://www.migros.ch/de/product/166001300000": [
+   "7613312291047",
+   "7611521031393",
+   "7613269302292",
+   "7613312233665",
+   "7623186825484"
+  ],
+  "https://www.migros.ch/de/product/166001400000": [
+   "7613269162056",
+   "7613312318980",
+   "7617023004149"
+  ],
+  "https://www.migros.ch/de/product/166001600000": [
+   "7613312290972",
+   "7611521031416",
+   "7613269302537"
+  ],
+  "https://www.migros.ch/de/product/166002100000": [
+   "7613312290958",
+   "7610745121125",
+   "7613269296690"
+  ],
+  "https://www.migros.ch/de/product/166003900000": [
+   "7613269181095",
+   "7610745582810",
+   "7628886010000"
+  ],
+  "https://www.migros.ch/de/product/166010000000": [
+   "7613312217658",
+   "7611521038965",
+   "7613269181033",
+   "7613312245613"
+  ],
+  "https://www.migros.ch/de/product/166059600000": [
+   "7613312318805"
+  ],
+  "https://www.migros.ch/de/product/166059700000": [
+   "7613312318782"
+  ],
+  "https://www.migros.ch/de/product/166059800000": [
+   "7613312318768"
+  ],
+  "https://www.migros.ch/de/product/166060400000": [
+   "7613312290996",
+   "7613312122037"
+  ],
+  "https://www.migros.ch/de/product/166062200000": [
+   "7613312247334"
+  ],
+  "https://www.migros.ch/de/product/196025001000": [
+   "7613269850038"
+  ],
+  "https://www.migros.ch/de/product/196042200600": [
+   "7610200307729"
+  ],
+  "https://www.migros.ch/de/product/196045000400": [
+   "7613404859124",
+   "22137258",
+   "7613269773580",
+   "7613404858691",
+   "7617027576604"
+  ],
+  "https://www.migros.ch/de/product/196045000600": [
+   "7613404859117",
+   "7610200313737",
+   "7613404858585"
+  ],
+  "https://www.migros.ch/de/product/196045501000": [
+   "7613404859063",
+   "7613404415146",
+   "7613404859049"
+  ],
+  "https://www.migros.ch/de/product/196045700600": [
+   "7613269880974",
+   "7640102510521"
+  ],
+  "https://www.migros.ch/de/product/196070800400": [
+   "7613404859070",
+   "7610200312075",
+   "7613404858592"
+  ],
+  "https://www.migros.ch/de/product/196072000600": [
+   "7613269850113"
+  ],
+  "https://www.migros.ch/de/product/196560001000": [
+   "7613269850052"
+  ],
+  "https://www.migros.ch/de/product/196570001000": [
+   "7623186485398"
+  ],
+  "https://www.migros.ch/de/product/196590000000": [
+   "7613404181263"
+  ],
+  "https://www.migros.ch/de/product/200600700000": [
+   "7613404759806",
+   "22139108",
+   "7613269779452",
+   "7613404725740"
+  ],
+  "https://www.migros.ch/de/product/200603000000": [
+   "7613404759813",
+   "7613269311409",
+   "7613404725924"
+  ],
+  "https://www.migros.ch/de/product/200603300000": [
+   "7613404412930",
+   "7613269771586",
+   "7623186685293",
+   "22052933"
+  ],
+  "https://www.migros.ch/de/product/200604100000": [
+   "7623186685170",
+   "7613404831168",
+   "22089519",
+   "7613269771593",
+   "7613404412978"
+  ],
+  "https://www.migros.ch/de/product/200604310000": [
+   "7623186746055"
+  ],
+  "https://www.migros.ch/de/product/200604600000": [
+   "7623186685323",
+   "7616600708111",
+   "7613404013526",
+   "7613404412923",
+   "7623186154539"
+  ],
+  "https://www.migros.ch/de/product/200604800000": [
+   "7623186685156",
+   "7613404831137",
+   "7610200373304",
+   "7613404412916"
+  ],
+  "https://www.migros.ch/de/product/200605400000": [
+   "7613269311522"
+  ],
+  "https://www.migros.ch/de/product/200608600000": [
+   "7623187021052",
+   "22137920",
+   "7613269772934",
+   "7613404825259",
+   "7617027576734"
+  ],
+  "https://www.migros.ch/de/product/200609000000": [
+   "7610200011534",
+   "4031510011534"
+  ],
+  "https://www.migros.ch/de/product/200609600000": [
+   "7613269772958",
+   "22139030",
+   "7623187061997"
+  ],
+  "https://www.migros.ch/de/product/200609700000": [
+   "7613269772941",
+   "22121080",
+   "7610900017508"
+  ],
+  "https://www.migros.ch/de/product/200610000000": [
+   "7610200044433"
+  ],
+  "https://www.migros.ch/de/product/200610100000": [
+   "7613269773030",
+   "22135919"
+  ],
+  "https://www.migros.ch/de/product/200616100000": [
+   "7617027909631"
+  ],
+  "https://www.migros.ch/de/product/200616700000": [
+   "7613269505747"
+  ],
+  "https://www.migros.ch/de/product/200620200000": [
+   "7613404555903",
+   "7613404028087"
+  ],
+  "https://www.migros.ch/de/product/200620700000": [
+   "7610900021994",
+   "7610900058587"
+  ],
+  "https://www.migros.ch/de/product/200626200000": [
+   "7623186463709"
+  ],
+  "https://www.migros.ch/de/product/200629900000": [
+   "7613404517840",
+   "7623187061973"
+  ],
+  "https://www.migros.ch/de/product/200633700000": [
+   "7613404174371"
+  ],
+  "https://www.migros.ch/de/product/200655100000": [
+   "7613404862841",
+   "7613404194355"
+  ],
+  "https://www.migros.ch/de/product/200703500000": [
+   "7613404831175",
+   "7613404464069"
+  ],
+  "https://www.migros.ch/de/product/200703910000": [
+   "7623186745966"
+  ],
+  "https://www.migros.ch/de/product/200704100000": [
+   "7623186057236",
+   "7613404621929"
+  ],
+  "https://www.migros.ch/de/product/200705300000": [
+   "7623186207976"
+  ],
+  "https://www.migros.ch/de/product/200705500000": [
+   "4104420076945"
+  ],
+  "https://www.migros.ch/de/product/200705880000": [
+   "7623186746031"
+  ],
+  "https://www.migros.ch/de/product/200740500000": [
+   "7613404831212"
+  ],
+  "https://www.migros.ch/de/product/200800100000": [
+   "7623186570650",
+   "7613404278970"
+  ],
+  "https://www.migros.ch/de/product/200801200000": [
+   "7623186106354",
+   "7616600709866",
+   "7613404875520"
+  ],
+  "https://www.migros.ch/de/product/200802000000": [
+   "7623186258404",
+   "7610200011183"
+  ],
+  "https://www.migros.ch/de/product/200802400000": [
+   "7623186279911",
+   "7613404831205",
+   "7613269189121",
+   "7616600711609"
+  ],
+  "https://www.migros.ch/de/product/200802600000": [
+   "7623186259630"
+  ],
+  "https://www.migros.ch/de/product/200803100000": [
+   "7613404013465",
+   "7616600709873"
+  ],
+  "https://www.migros.ch/de/product/200803300000": [
+   "7613404892411",
+   "7623186532818"
+  ],
+  "https://www.migros.ch/de/product/200803800000": [
+   "7623186321191"
+  ],
+  "https://www.migros.ch/de/product/200809200000": [
+   "7623186177934",
+   "7610200371034"
+  ],
+  "https://www.migros.ch/de/product/200809300000": [
+   "7623186178047",
+   "7610200371027"
+  ],
+  "https://www.migros.ch/de/product/200809500000": [
+   "7623186177743",
+   "7610200371003"
+  ],
+  "https://www.migros.ch/de/product/200830000000": [
+   "7623186786082",
+   "7623186371875",
+   "22125194",
+   "7613404675359",
+   "7617027576840"
+  ],
+  "https://www.migros.ch/de/product/200830600000": [
+   "7623186786303",
+   "7623186371851",
+   "7623187069276",
+   "7613404140062",
+   "7613404675335",
+   "76245015"
+  ],
+  "https://www.migros.ch/de/product/200838000000": [
+   "7623186743580"
+  ],
+  "https://www.migros.ch/de/product/204003200000": [
+   "7613404894064",
+   "7610200313980",
+   "7613404587140"
+  ],
+  "https://www.migros.ch/de/product/204003400000": [
+   "7617012070261"
+  ],
+  "https://www.migros.ch/de/product/204008000000": [
+   "7610200390998",
+   "7617012374253"
+  ],
+  "https://www.migros.ch/de/product/204008500000": [
+   "7610200390981",
+   "7617012374390"
+  ],
+  "https://www.migros.ch/de/product/204009000000": [
+   "7623186734991"
+  ],
+  "https://www.migros.ch/de/product/204010800000": [
+   "7613404894040",
+   "7610200376909",
+   "7613404586983"
+  ],
+  "https://www.migros.ch/de/product/204012900000": [
+   "7623186735097"
+  ],
+  "https://www.migros.ch/de/product/204015000000": [
+   "7613404845424",
+   "7610200362735",
+   "7613404535400",
+   "7617012374567"
+  ],
+  "https://www.migros.ch/de/product/204016100000": [
+   "7613404535318",
+   "22125880",
+   "23001343",
+   "7610200035196",
+   "7613269779858",
+   "7610553510760"
+  ],
+  "https://www.migros.ch/de/product/204016200000": [
+   "7613269779841",
+   "22129574",
+   "7610200035202"
+  ],
+  "https://www.migros.ch/de/product/204016300000": [
+   "7613269880431",
+   "76102844"
+  ],
+  "https://www.migros.ch/de/product/204016500000": [
+   "7610200380265",
+   "7623187070982"
+  ],
+  "https://www.migros.ch/de/product/204016818000": [
+   "7613404322956"
+  ],
+  "https://www.migros.ch/de/product/204016900000": [
+   "7613404008416"
+  ],
+  "https://www.migros.ch/de/product/204019500000": [
+   "7613404845196",
+   "7610200362759",
+   "7613404535271",
+   "7617012374314"
+  ],
+  "https://www.migros.ch/de/product/204020100000": [
+   "7623186629037",
+   "22129581",
+   "7610200035226",
+   "7613269780212",
+   "7613404535301",
+   "7612300001064"
+  ],
+  "https://www.migros.ch/de/product/204020200000": [
+   "7623186628863",
+   "22129598",
+   "7610200035233",
+   "7613269779896"
+  ],
+  "https://www.migros.ch/de/product/204020818000": [
+   "7623186628771",
+   "7613404323205"
+  ],
+  "https://www.migros.ch/de/product/204022000000": [
+   "7623187049704"
+  ],
+  "https://www.migros.ch/de/product/204022800000": [
+   "7613404451922",
+   "7623186712371"
+  ],
+  "https://www.migros.ch/de/product/204100800000": [
+   "7613269872221",
+   "22139795"
+  ],
+  "https://www.migros.ch/de/product/204101500000": [
+   "7613404845097",
+   "7616600709002"
+  ],
+  "https://www.migros.ch/de/product/204102100000": [
+   "7623186273551"
+  ],
+  "https://www.migros.ch/de/product/204104000000": [
+   "7623186695575",
+   "7623186787133"
+  ],
+  "https://www.migros.ch/de/product/204107000000": [
+   "7613404219379"
+  ],
+  "https://www.migros.ch/de/product/204107500000": [
+   "7613404615638"
+  ],
+  "https://www.migros.ch/de/product/204111200000": [
+   "7613269780113",
+   "22129932",
+   "7610200035295"
+  ],
+  "https://www.migros.ch/de/product/204111300000": [
+   "7613269880585",
+   "76102653"
+  ],
+  "https://www.migros.ch/de/product/204111400000": [
+   "7613269780106",
+   "22139634"
+  ],
+  "https://www.migros.ch/de/product/204115000000": [
+   "7613269779995",
+   "22129956",
+   "7610200035301"
+  ],
+  "https://www.migros.ch/de/product/204115100000": [
+   "7613269880622",
+   "76102660"
+  ],
+  "https://www.migros.ch/de/product/204115500000": [
+   "7610200391186"
+  ],
+  "https://www.migros.ch/de/product/204116300000": [
+   "7613404278215"
+  ],
+  "https://www.migros.ch/de/product/204123800000": [
+   "7617027577014",
+   "22118110",
+   "20600679"
+  ],
+  "https://www.migros.ch/de/product/204124100000": [
+   "7613269480600",
+   "7610849386628"
+  ],
+  "https://www.migros.ch/de/product/204126000000": [
+   "7623186780004",
+   "22139733",
+   "7613269872283"
+  ],
+  "https://www.migros.ch/de/product/204126100000": [
+   "7623186779893",
+   "22140579",
+   "7613269779988"
+  ],
+  "https://www.migros.ch/de/product/204126400000": [
+   "7623186685514",
+   "7623187071217",
+   "7613404845172",
+   "7616600709170"
+  ],
+  "https://www.migros.ch/de/product/204141000000": [
+   "7623186016332",
+   "7616600590105"
+  ],
+  "https://www.migros.ch/de/product/204141200000": [
+   "7613404577738",
+   "7623187019899",
+   "7613269402299"
+  ],
+  "https://www.migros.ch/de/product/204141300000": [
+   "7613404492635"
+  ],
+  "https://www.migros.ch/de/product/204142000000": [
+   "7613269780045",
+   "7623187019875",
+   "22095480"
+  ],
+  "https://www.migros.ch/de/product/204142900000": [
+   "7613404585139",
+   "7617027885157"
+  ],
+  "https://www.migros.ch/de/product/204205400000": [
+   "7612300010165",
+   "7617006083697",
+   "7617004026252"
+  ],
+  "https://www.migros.ch/de/product/204205800000": [
+   "7612300011223",
+   "7610200369604",
+   "7612300010158"
+  ],
+  "https://www.migros.ch/de/product/204205900000": [
+   "7612300010189",
+   "7610200312105",
+   "7610200369369"
+  ],
+  "https://www.migros.ch/de/product/204206200000": [
+   "7617027159111",
+   "7613404659847",
+   "7623186730702",
+   "7617027165006",
+   "7617006039113"
+  ],
+  "https://www.migros.ch/de/product/204212000000": [
+   "7613404831724",
+   "7613269445104"
+  ],
+  "https://www.migros.ch/de/product/204212500000": [
+   "7623186122842",
+   "7613404786000",
+   "7613404894491",
+   "7617027889728"
+  ],
+  "https://www.migros.ch/de/product/204212600000": [
+   "7613404905791"
+  ],
+  "https://www.migros.ch/de/product/204213500000": [
+   "7623186726408"
+  ],
+  "https://www.migros.ch/de/product/204225000000": [
+   "7623186486524",
+   "7617300725231",
+   "7617012374956"
+  ],
+  "https://www.migros.ch/de/product/204240600000": [
+   "7610128737165"
+  ],
+  "https://www.migros.ch/de/product/204241600000": [
+   "7623186133176",
+   "7617027159074",
+   "7617027165051",
+   "7617004045208"
+  ],
+  "https://www.migros.ch/de/product/204241700000": [
+   "7610128737127",
+   "7617027794503",
+   "7610434011461"
+  ],
+  "https://www.migros.ch/de/product/204250000000": [
+   "7613404846681",
+   "7613269145684"
+  ],
+  "https://www.migros.ch/de/product/204500200000": [
+   "7623186071416",
+   "7623187064578",
+   "22129321",
+   "7610200035264",
+   "7613269779575"
+  ],
+  "https://www.migros.ch/de/product/204500500000": [
+   "7623186090387",
+   "7623187064592",
+   "7613269693727"
+  ],
+  "https://www.migros.ch/de/product/204500600000": [
+   "7613269891215"
+  ],
+  "https://www.migros.ch/de/product/204502300000": [
+   "7623186570292",
+   "7623187064516",
+   "22139740",
+   "7613269779780"
+  ],
+  "https://www.migros.ch/de/product/204502500000": [
+   "7623186570278",
+   "7623187064493",
+   "22139320",
+   "7613269779919"
+  ],
+  "https://www.migros.ch/de/product/204504900000": [
+   "7613404536476",
+   "7623186747397"
+  ],
+  "https://www.migros.ch/de/product/204506000000": [
+   "7610900117857",
+   "7613269385004",
+   "7610900118137"
+  ],
+  "https://www.migros.ch/de/product/204506100000": [
+   "7610900117871",
+   "7613269384397"
+  ],
+  "https://www.migros.ch/de/product/204506400000": [
+   "7610900217656",
+   "7610900204328",
+   "7610900218110",
+   "7613269809562"
+  ],
+  "https://www.migros.ch/de/product/204506500000": [
+   "7610900217731",
+   "7610900204304",
+   "7610900218035",
+   "7613269809586"
+  ],
+  "https://www.migros.ch/de/product/204508800000": [
+   "7610900217816"
+  ],
+  "https://www.migros.ch/de/product/204508900000": [
+   "7610900217885"
+  ],
+  "https://www.migros.ch/de/product/204510800000": [
+   "7623186271434",
+   "7623186684265"
+  ],
+  "https://www.migros.ch/de/product/204511000000": [
+   "7623186245220",
+   "7623186684289"
+  ],
+  "https://www.migros.ch/de/product/204511500000": [
+   "7610900292875",
+   "7610900239139"
+  ],
+  "https://www.migros.ch/de/product/204514000000": [
+   "7623186716485",
+   "7613404550595",
+   "7613404132357"
+  ],
+  "https://www.migros.ch/de/product/204514100000": [
+   "7623186726514",
+   "7613404132449",
+   "7613404550588"
+  ],
+  "https://www.migros.ch/de/product/204514500000": [
+   "7623186716447",
+   "7613404355893"
+  ],
+  "https://www.migros.ch/de/product/204514800000": [
+   "7623186530432",
+   "7623186794063"
+  ],
+  "https://www.migros.ch/de/product/204514900000": [
+   "7623186529986",
+   "7623186716423"
+  ],
+  "https://www.migros.ch/de/product/204515400000": [
+   "7623186787300"
+  ],
+  "https://www.migros.ch/de/product/204515500000": [
+   "7623186787195"
+  ],
+  "https://www.migros.ch/de/product/204517700000": [
+   "7610900863273"
+  ],
+  "https://www.migros.ch/de/product/204517800000": [
+   "7610900863303"
+  ],
+  "https://www.migros.ch/de/product/204518100000": [
+   "7623186531101"
+  ],
+  "https://www.migros.ch/de/product/204518200000": [
+   "7623186530883"
+  ],
+  "https://www.migros.ch/de/product/204521800000": [
+   "7623186656057"
+  ],
+  "https://www.migros.ch/de/product/204521900000": [
+   "7610900889556"
+  ],
+  "https://www.migros.ch/de/product/204522200000": [
+   "7610900889532"
+  ],
+  "https://www.migros.ch/de/product/204540400000": [
+   "7623186016233",
+   "7616600711104"
+  ],
+  "https://www.migros.ch/de/product/204540500000": [
+   "7623186016301",
+   "7616600711111"
+  ],
+  "https://www.migros.ch/de/product/204541300000": [
+   "7623186194917",
+   "7613269445739"
+  ],
+  "https://www.migros.ch/de/product/204542400000": [
+   "7623186684401",
+   "7623186155406"
+  ],
+  "https://www.migros.ch/de/product/204542500000": [
+   "7623186684272",
+   "7623186190636"
+  ],
+  "https://www.migros.ch/de/product/204546700000": [
+   "7610900876969"
+  ],
+  "https://www.migros.ch/de/product/204546800000": [
+   "7610900876938"
+  ],
+  "https://www.migros.ch/de/product/204553800000": [
+   "7640145770494",
+   "7640145770715"
+  ],
+  "https://www.migros.ch/de/product/204556400000": [
+   "7623186672354"
+  ],
+  "https://www.migros.ch/de/product/204556500000": [
+   "7610900878772"
+  ],
+  "https://www.migros.ch/de/product/204556600000": [
+   "7623186793707"
+  ],
+  "https://www.migros.ch/de/product/204556800000": [
+   "7623187012623"
+  ],
+  "https://www.migros.ch/de/product/204564000000": [
+   "7610900878949"
+  ],
+  "https://www.migros.ch/de/product/204570300000": [
+   "7613404763445",
+   "7623186092060"
+  ],
+  "https://www.migros.ch/de/product/204572000000": [
+   "7610900893393"
+  ],
+  "https://www.migros.ch/de/product/204574000000": [
+   "7610900888856"
+  ],
+  "https://www.migros.ch/de/product/205000500000": [
+   "7623187078377",
+   "7613269872290",
+   "22135926"
+  ],
+  "https://www.migros.ch/de/product/205001100000": [
+   "22138705",
+   "7613269779476",
+   "7613404507025"
+  ],
+  "https://www.migros.ch/de/product/205001400000": [
+   "7613404847022",
+   "22138910",
+   "22213891",
+   "7613269779612",
+   "7613404449363"
+  ],
+  "https://www.migros.ch/de/product/205001800000": [
+   "22140609",
+   "7613269779483"
+  ],
+  "https://www.migros.ch/de/product/205001900000": [
+   "22140616",
+   "7613269779469",
+   "7613404381519"
+  ],
+  "https://www.migros.ch/de/product/205002500000": [
+   "22138026",
+   "7613269872504",
+   "7613404555965",
+   "7623186002038"
+  ],
+  "https://www.migros.ch/de/product/205002700000": [
+   "7613404050415"
+  ],
+  "https://www.migros.ch/de/product/205002900000": [
+   "22136671",
+   "7613269872511",
+   "7623186002021"
+  ],
+  "https://www.migros.ch/de/product/205003000000": [
+   "7613269287124",
+   "7613404555972"
+  ],
+  "https://www.migros.ch/de/product/205006000000": [
+   "7613269360773",
+   "7613404381526"
+  ],
+  "https://www.migros.ch/de/product/205006400000": [
+   "7613404038420",
+   "7613404412190"
+  ],
+  "https://www.migros.ch/de/product/205008000000": [
+   "7613404311400",
+   "7616600709736"
+  ],
+  "https://www.migros.ch/de/product/205011800000": [
+   "7623186780028"
+  ],
+  "https://www.migros.ch/de/product/205018500000": [
+   "7623187078308",
+   "7613404249055",
+   "7613404311356",
+   "7616600710169"
+  ],
+  "https://www.migros.ch/de/product/205018900000": [
+   "7610200369994",
+   "7613404555835"
+  ],
+  "https://www.migros.ch/de/product/205019000000": [
+   "7613269878186",
+   "7613404555910"
+  ],
+  "https://www.migros.ch/de/product/205019200000": [
+   "22139580",
+   "7613269780120",
+   "7613404555927",
+   "7616600591010"
+  ],
+  "https://www.migros.ch/de/product/205019300000": [
+   "22140623",
+   "7613269779889",
+   "7613404555934",
+   "7616600591027"
+  ],
+  "https://www.migros.ch/de/product/205019500000": [
+   "7613404555941",
+   "7623187097507"
+  ],
+  "https://www.migros.ch/de/product/205019600000": [
+   "22140135",
+   "7613269779759",
+   "7613404555958"
+  ],
+  "https://www.migros.ch/de/product/205021600000": [
+   "7613269604877",
+   "7613404449387",
+   "7613404845295",
+   "7623186487545"
+  ],
+  "https://www.migros.ch/de/product/205021700000": [
+   "7623186015359",
+   "7613269605331",
+   "7613404449509"
+  ],
+  "https://www.migros.ch/de/product/205021800000": [
+   "7623187036926",
+   "7623186194108",
+   "7613269466949",
+   "7613404449370"
+  ],
+  "https://www.migros.ch/de/product/205021900000": [
+   "7623186001222",
+   "7613404449523",
+   "7616600711302"
+  ],
+  "https://www.migros.ch/de/product/205022000000": [
+   "7613404845806",
+   "7613404449516",
+   "7616600711319"
+  ],
+  "https://www.migros.ch/de/product/205023700000": [
+   "7613404906996",
+   "7610200379351",
+   "7613404449554"
+  ],
+  "https://www.migros.ch/de/product/205024200000": [
+   "7623186789434",
+   "7623186069505",
+   "7613404449417",
+   "7616600703468"
+  ],
+  "https://www.migros.ch/de/product/205024800000": [
+   "7613404894750",
+   "7613269908289",
+   "7613404449578"
+  ],
+  "https://www.migros.ch/de/product/205024900000": [
+   "7613269908692",
+   "7613404449561",
+   "7623186087523"
+  ],
+  "https://www.migros.ch/de/product/205025000000": [
+   "7613404121528",
+   "7613404449547",
+   "7623186246296"
+  ],
+  "https://www.migros.ch/de/product/205032100000": [
+   "22138774",
+   "7613269779735",
+   "7613404507001"
+  ],
+  "https://www.migros.ch/de/product/205045800000": [
+   "7613269476368"
+  ],
+  "https://www.migros.ch/de/product/205049900000": [
+   "7613404674123",
+   "7613404845844"
+  ],
+  "https://www.migros.ch/de/product/205050100000": [
+   "22137555",
+   "7613269779629",
+   "7613404449592",
+   "7613404845820"
+  ],
+  "https://www.migros.ch/de/product/205050200000": [
+   "7623186004230",
+   "7613404449264",
+   "7616600706285"
+  ],
+  "https://www.migros.ch/de/product/205050500000": [
+   "7613404906989",
+   "7613404449394",
+   "7616600706315"
+  ],
+  "https://www.migros.ch/de/product/205050800000": [
+   "7613404489970",
+   "7613404845837"
+  ],
+  "https://www.migros.ch/de/product/205051000000": [
+   "7613404845851",
+   "7613404674895"
+  ],
+  "https://www.migros.ch/de/product/205054500000": [
+   "7613404674062",
+   "7613404845813"
+  ],
+  "https://www.migros.ch/de/product/205055600000": [
+   "7623186193958",
+   "7613404520826"
+  ],
+  "https://www.migros.ch/de/product/205058500000": [
+   "7610900045976",
+   "7610900085309"
+  ],
+  "https://www.migros.ch/de/product/205058600000": [
+   "7610900043149",
+   "7610900085323"
+  ],
+  "https://www.migros.ch/de/product/205058700000": [
+   "7610900010752",
+   "7610900085347"
+  ],
+  "https://www.migros.ch/de/product/205059700000": [
+   "7610900047215"
+  ],
+  "https://www.migros.ch/de/product/205073200000": [
+   "7623186788840"
+  ],
+  "https://www.migros.ch/de/product/205077000000": [
+   "7613404162507"
+  ],
+  "https://www.migros.ch/de/product/205077400000": [
+   "7613404162439"
+  ],
+  "https://www.migros.ch/de/product/205077500000": [
+   "7613404162545",
+   "7613404539064"
+  ],
+  "https://www.migros.ch/de/product/205077700000": [
+   "7613404162453",
+   "7613404539040"
+  ],
+  "https://www.migros.ch/de/product/205077800000": [
+   "7613404162583",
+   "7613404539026"
+  ],
+  "https://www.migros.ch/de/product/205078300000": [
+   "7613404162392",
+   "7613404538968"
+  ],
+  "https://www.migros.ch/de/product/205080000000": [
+   "7613404538951",
+   "7613404174166"
+  ],
+  "https://www.migros.ch/de/product/205081100000": [
+   "7613404179598",
+   "7613404538746"
+  ],
+  "https://www.migros.ch/de/product/205081200000": [
+   "7613404179727",
+   "7613404538777"
+  ],
+  "https://www.migros.ch/de/product/205083100000": [
+   "7610100529399",
+   "7613196016804"
+  ],
+  "https://www.migros.ch/de/product/205083300000": [
+   "7613196013179",
+   "7613196016644"
+  ],
+  "https://www.migros.ch/de/product/205202700000": [
+   "7623186767852",
+   "7613404065044",
+   "7623186682728"
+  ],
+  "https://www.migros.ch/de/product/205203400000": [
+   "7623186767838",
+   "7613404311332",
+   "7623186682568",
+   "7616600711357"
+  ],
+  "https://www.migros.ch/de/product/205203500000": [
+   "7623187036261",
+   "7623186682711",
+   "7613404311226",
+   "7616600711364",
+   "7623186767814"
+  ],
+  "https://www.migros.ch/de/product/205203600000": [
+   "7623186767692",
+   "7613404311240",
+   "7623186682629",
+   "7616600711371"
+  ],
+  "https://www.migros.ch/de/product/205203800000": [
+   "7623186767678",
+   "7613404311219",
+   "7623186682704",
+   "7616600711395"
+  ],
+  "https://www.migros.ch/de/product/205210100000": [
+   "7623186571442",
+   "7613404551547",
+   "7613404154663"
+  ],
+  "https://www.migros.ch/de/product/205210200000": [
+   "7623186318412",
+   "7613404154892",
+   "7613404541098"
+  ],
+  "https://www.migros.ch/de/product/205210300000": [
+   "7613404541104",
+   "7613404154687"
+  ],
+  "https://www.migros.ch/de/product/205211700000": [
+   "7623186500824",
+   "7623186682926",
+   "7623186685576"
+  ],
+  "https://www.migros.ch/de/product/205220000000": [
+   "7623186004346",
+   "7613404288207",
+   "76166860"
+  ],
+  "https://www.migros.ch/de/product/205223000000": [
+   "7613269879398"
+  ],
+  "https://www.migros.ch/de/product/205223100000": [
+   "7613269880813"
+  ],
+  "https://www.migros.ch/de/product/205223200000": [
+   "7613269878919"
+  ],
+  "https://www.migros.ch/de/product/205223900000": [
+   "7613269879060"
+  ],
+  "https://www.migros.ch/de/product/205224400000": [
+   "7623186757082"
+  ],
+  "https://www.migros.ch/de/product/205224600000": [
+   "7623186752339"
+  ],
+  "https://www.migros.ch/de/product/205224900000": [
+   "7623186752247"
+  ],
+  "https://www.migros.ch/de/product/205226000000": [
+   "7613404573433",
+   "7613404024560"
+  ],
+  "https://www.migros.ch/de/product/205226100000": [
+   "7613404573471",
+   "7613404024294"
+  ],
+  "https://www.migros.ch/de/product/205226200000": [
+   "7613404573440",
+   "7613404015711"
+  ],
+  "https://www.migros.ch/de/product/205226300000": [
+   "7613404573457",
+   "7613404133231"
+  ],
+  "https://www.migros.ch/de/product/205226400000": [
+   "7613404573464",
+   "7613404181669"
+  ],
+  "https://www.migros.ch/de/product/205226800000": [
+   "7623186190322"
+  ],
+  "https://www.migros.ch/de/product/205227000000": [
+   "7613404655757"
+  ],
+  "https://www.migros.ch/de/product/205230000000": [
+   "7610900888344"
+  ],
+  "https://www.migros.ch/de/product/205251000000": [
+   "7623186779831",
+   "7613269420019",
+   "7623186169410"
+  ],
+  "https://www.migros.ch/de/product/205251100000": [
+   "7623186779855",
+   "7613269420200",
+   "7623186169137"
+  ],
+  "https://www.migros.ch/de/product/205260000000": [
+   "7610900888269"
+  ],
+  "https://www.migros.ch/de/product/205301000000": [
+   "7623186789908",
+   "7610200371140"
+  ],
+  "https://www.migros.ch/de/product/205301200000": [
+   "7613404265000",
+   "7610200371126"
+  ],
+  "https://www.migros.ch/de/product/205302700000": [
+   "7613404114018",
+   "7613404311301",
+   "7616600710473"
+  ],
+  "https://www.migros.ch/de/product/205302800000": [
+   "7613404113929",
+   "7623187028747",
+   "7613404310878",
+   "7616600710480"
+  ],
+  "https://www.migros.ch/de/product/205303100000": [
+   "7613404113868",
+   "7613269381433"
+  ],
+  "https://www.migros.ch/de/product/205331900000": [
+   "7613404122600",
+   "7616600708616"
+  ],
+  "https://www.migros.ch/de/product/205332500000": [
+   "7623186789892",
+   "7613404122556",
+   "22133076",
+   "7613269826095",
+   "22133007"
+  ],
+  "https://www.migros.ch/de/product/205334700000": [
+   "7623186652158",
+   "7613404229194",
+   "7613269633440",
+   "7613404212561"
+  ],
+  "https://www.migros.ch/de/product/205343200000": [
+   "7623186652165",
+   "7613269363873",
+   "7613404212554",
+   "7613404894170"
+  ],
+  "https://www.migros.ch/de/product/205343300000": [
+   "7623187060891",
+   "7613404431627",
+   "7616600703239",
+   "7623186208072"
+  ],
+  "https://www.migros.ch/de/product/205363000000": [
+   "7613404463833",
+   "7613269547907"
+  ],
+  "https://www.migros.ch/de/product/205365000000": [
+   "7623187006455",
+   "7613404416792",
+   "22036667",
+   "7610200213976"
+  ],
+  "https://www.migros.ch/de/product/205372600000": [
+   "7623186682957",
+   "7623186304002",
+   "7623186685637",
+   "7613404144985",
+   "7623186154331"
+  ],
+  "https://www.migros.ch/de/product/205372700000": [
+   "7623186682902",
+   "7623186297304",
+   "7613404146002",
+   "7623186154348",
+   "7623186685590"
+  ],
+  "https://www.migros.ch/de/product/205372800000": [
+   "7623186682933",
+   "7623186154355",
+   "7613404213094",
+   "7623186685613"
+  ],
+  "https://www.migros.ch/de/product/205372900000": [
+   "7623186682964",
+   "7623186297311",
+   "7613404414828",
+   "7623186154379",
+   "7623186685781"
+  ],
+  "https://www.migros.ch/de/product/210100124000": [
+   "2110012000000",
+   "7617067004235"
+  ],
+  "https://www.migros.ch/de/product/210100224000": [
+   "2110021000000",
+   "7617067004198",
+   "7623187044150"
+  ],
+  "https://www.migros.ch/de/product/210100824000": [
+   "2170377000000",
+   "7623186190070",
+   "2138057000000",
+   "7617067004037"
+  ],
+  "https://www.migros.ch/de/product/210102024000": [
+   "2153282000000",
+   "7617067020518"
+  ],
+  "https://www.migros.ch/de/product/210110024000": [
+   "2153317000000",
+   "7617067020525"
+  ],
+  "https://www.migros.ch/de/product/210117600000": [
+   "7613404398258",
+   "7623186682407"
+  ],
+  "https://www.migros.ch/de/product/210117700000": [
+   "7610900880911"
+  ],
+  "https://www.migros.ch/de/product/210118000000": [
+   "7623186155109",
+   "7613404411889"
+  ],
+  "https://www.migros.ch/de/product/210118800000": [
+   "7623187070579",
+   "7623186280801",
+   "7617009130527"
+  ],
+  "https://www.migros.ch/de/product/210119700000": [
+   "7613404639306"
+  ],
+  "https://www.migros.ch/de/product/210121024000": [
+   "2110085000000",
+   "7610200422644",
+   "7617015056712",
+   "7617067004013",
+   "7623187037954"
+  ],
+  "https://www.migros.ch/de/product/210121026000": [
+   "2110086000000",
+   "7617067003924"
+  ],
+  "https://www.migros.ch/de/product/210122524000": [
+   "2138297000000",
+   "2170376000000",
+   "7617067003993",
+   "7623186190063"
+  ],
+  "https://www.migros.ch/de/product/210122824000": [
+   "2164198000000",
+   "2170246000000",
+   "7613404103401",
+   "7623186156762"
+  ],
+  "https://www.migros.ch/de/product/210123024000": [
+   "2110103000000",
+   "7617067003887",
+   "7623187037930",
+   "2110101000000",
+   "2120104000000"
+  ],
+  "https://www.migros.ch/de/product/210123026000": [
+   "2110104000000",
+   "7617067003894"
+  ],
+  "https://www.migros.ch/de/product/210124700000": [
+   "7613404847787",
+   "7623186682421"
+  ],
+  "https://www.migros.ch/de/product/210127724000": [
+   "2147535000000",
+   "7617067005157"
+  ],
+  "https://www.migros.ch/de/product/210134100000": [
+   "7617067012841"
+  ],
+  "https://www.migros.ch/de/product/210134900000": [
+   "7623186519567"
+  ],
+  "https://www.migros.ch/de/product/210135000000": [
+   "7623186519192"
+  ],
+  "https://www.migros.ch/de/product/210140024000": [
+   "2110171000000",
+   "7617067003702"
+  ],
+  "https://www.migros.ch/de/product/210140028000": [
+   "2174108000000",
+   "7623187029713"
+  ],
+  "https://www.migros.ch/de/product/210150024000": [
+   "2110187000000",
+   "7617067003603"
+  ],
+  "https://www.migros.ch/de/product/210150524000": [
+   "2171912000000",
+   "7623186532474"
+  ],
+  "https://www.migros.ch/de/product/210151500000": [
+   "7610200277633",
+   "7610200059192"
+  ],
+  "https://www.migros.ch/de/product/210154000000": [
+   "7613269680451"
+  ],
+  "https://www.migros.ch/de/product/210156000000": [
+   "7623186668043"
+  ],
+  "https://www.migros.ch/de/product/210160900000": [
+   "7610200232830",
+   "7623186682445"
+  ],
+  "https://www.migros.ch/de/product/210161000000": [
+   "7610200204073",
+   "7623186682506"
+  ],
+  "https://www.migros.ch/de/product/210170800000": [
+   "7610200279934"
+  ],
+  "https://www.migros.ch/de/product/210172300000": [
+   "7613404082812"
+  ],
+  "https://www.migros.ch/de/product/210401024000": [
+   "2174480000000",
+   "2110241000000",
+   "7617067004976"
+  ],
+  "https://www.migros.ch/de/product/210401124000": [
+   "2170624000000",
+   "7623186226809"
+  ],
+  "https://www.migros.ch/de/product/210401724000": [
+   "2122726000000",
+   "7617067004969",
+   "2130806000000",
+   "7630046954314"
+  ],
+  "https://www.migros.ch/de/product/210401824000": [
+   "2138209000000",
+   "7617067004440"
+  ],
+  "https://www.migros.ch/de/product/210404024000": [
+   "2170249000000",
+   "2132675000000",
+   "7617067004549",
+   "7623186156793"
+  ],
+  "https://www.migros.ch/de/product/210404124000": [
+   "2155962000000",
+   "2170248000000",
+   "7613269359005",
+   "7623186156786"
+  ],
+  "https://www.migros.ch/de/product/210405024000": [
+   "2174491000000",
+   "2167394000000",
+   "7613404593127"
+  ],
+  "https://www.migros.ch/de/product/210406024000": [
+   "2110345000000",
+   "2174475000000",
+   "7617067003412"
+  ],
+  "https://www.migros.ch/de/product/210406400000": [
+   "7610900006144",
+   "7610900016730",
+   "7617027915731"
+  ],
+  "https://www.migros.ch/de/product/210407424000": [
+   "2138098000000",
+   "2170391000000",
+   "7617067003283",
+   "7623186191046"
+  ],
+  "https://www.migros.ch/de/product/210408224000": [
+   "2141870000000",
+   "7617067005010"
+  ],
+  "https://www.migros.ch/de/product/210409924000": [
+   "2174482000000",
+   "2138218000000",
+   "7617067003306",
+   "7623187071118"
+  ],
+  "https://www.migros.ch/de/product/210411326000": [
+   "2151661000000",
+   "7617027946117"
+  ],
+  "https://www.migros.ch/de/product/210411424000": [
+   "2174186000000",
+   "7623187042026"
+  ],
+  "https://www.migros.ch/de/product/210413024000": [
+   "2174473000000",
+   "2110503000000",
+   "7617067003061",
+   "7623187071989"
+  ],
+  "https://www.migros.ch/de/product/210414028000": [
+   "2110520000000",
+   "2170574000000",
+   "7610200422651",
+   "7617015056743",
+   "7617067005454",
+   "7623186215209"
+  ],
+  "https://www.migros.ch/de/product/210414029000": [
+   "2159110000000",
+   "2170575000000",
+   "7613269630814",
+   "7623186215223"
+  ],
+  "https://www.migros.ch/de/product/210418726000": [
+   "2170571000000",
+   "7623186214868",
+   "2156829000000",
+   "7613269438717"
+  ],
+  "https://www.migros.ch/de/product/210434124000": [
+   "2153061000000",
+   "7610552019806",
+   "7613269067436"
+  ],
+  "https://www.migros.ch/de/product/210434224000": [
+   "2170378000000",
+   "2150573000000",
+   "7617067016528",
+   "7623186190087"
+  ],
+  "https://www.migros.ch/de/product/210460000000": [
+   "7613269375821"
+  ],
+  "https://www.migros.ch/de/product/210460300000": [
+   "7613269012160"
+  ],
+  "https://www.migros.ch/de/product/210461700000": [
+   "7623186682681"
+  ],
+  "https://www.migros.ch/de/product/210462122000": [
+   "2174477000000",
+   "2158382000000",
+   "7613269548485"
+  ],
+  "https://www.migros.ch/de/product/210472400000": [
+   "7623186215124",
+   "7613404038109",
+   "7617067015347",
+   "7623186571428"
+  ],
+  "https://www.migros.ch/de/product/210474228000": [
+   "2155584000000",
+   "7613269321217",
+   "7623187044464"
+  ],
+  "https://www.migros.ch/de/product/210477324000": [
+   "2181236000000",
+   "7617067010519"
+  ],
+  "https://www.migros.ch/de/product/210488100000": [
+   "7623186695834",
+   "7623186189654",
+   "7613404845714"
+  ],
+  "https://www.migros.ch/de/product/210504603000": [
+   "2135495000000",
+   "7617067002293",
+   "2900094000000"
+  ],
+  "https://www.migros.ch/de/product/210509000000": [
+   "7610433434339"
+  ],
+  "https://www.migros.ch/de/product/210509800000": [
+   "7612464600066",
+   "7617027717182"
+  ],
+  "https://www.migros.ch/de/product/210516800000": [
+   "7613404038116",
+   "7610433434896",
+   "7610433435077"
+  ],
+  "https://www.migros.ch/de/product/210521200000": [
+   "7617027917315"
+  ],
+  "https://www.migros.ch/de/product/210526903000": [
+   "2170389000000",
+   "7623186191022",
+   "2157725000000",
+   "7613269499763"
+  ],
+  "https://www.migros.ch/de/product/210532542000": [
+   "2157111000000",
+   "7613269456186"
+  ],
+  "https://www.migros.ch/de/product/210551300000": [
+   "7612464601049"
+  ],
+  "https://www.migros.ch/de/product/210589800000": [
+   "7613404553527"
+  ],
+  "https://www.migros.ch/de/product/210610800000": [
+   "7610900206933",
+   "7610900081196"
+  ],
+  "https://www.migros.ch/de/product/210611500000": [
+   "7610900893201"
+  ],
+  "https://www.migros.ch/de/product/210629924000": [
+   "2174481000000",
+   "2167041000000",
+   "7613404520413"
+  ],
+  "https://www.migros.ch/de/product/210650000000": [
+   "7623187029065"
+  ],
+  "https://www.migros.ch/de/product/210650400000": [
+   "7623186214967",
+   "7613404181515"
+  ],
+  "https://www.migros.ch/de/product/210650500000": [
+   "7623186214943",
+   "7613404181607"
+  ],
+  "https://www.migros.ch/de/product/210650700000": [
+   "7623186215100",
+   "7613404181393"
+  ],
+  "https://www.migros.ch/de/product/210650800000": [
+   "7613404058954"
+  ],
+  "https://www.migros.ch/de/product/210651100000": [
+   "7613404214312"
+  ],
+  "https://www.migros.ch/de/product/210651500000": [
+   "7623186215544"
+  ],
+  "https://www.migros.ch/de/product/210652124000": [
+   "2170281000000",
+   "2168434000000",
+   "7613404858271",
+   "7623186168949"
+  ],
+  "https://www.migros.ch/de/product/210652826000": [
+   "2170357000000",
+   "7623186190247",
+   "2167412000000",
+   "7613404602799"
+  ],
+  "https://www.migros.ch/de/product/210653000000": [
+   "7623186681592"
+  ],
+  "https://www.migros.ch/de/product/210653200000": [
+   "7623186215063",
+   "7613404604403"
+  ],
+  "https://www.migros.ch/de/product/210653626000": [
+   "2171573000000",
+   "7623186483998"
+  ],
+  "https://www.migros.ch/de/product/210654700000": [
+   "2173384000000",
+   "7623186744143"
+  ],
+  "https://www.migros.ch/de/product/210655000000": [
+   "7623186681745"
+  ],
+  "https://www.migros.ch/de/product/210685104000": [
+   "2163366000000",
+   "7613404015148",
+   "7610552019721"
+  ],
+  "https://www.migros.ch/de/product/210698900000": [
+   "7610900284733"
+  ],
+  "https://www.migros.ch/de/product/210700500000": [
+   "7611700006204"
+  ],
+  "https://www.migros.ch/de/product/210700600000": [
+   "7611700006686"
+  ],
+  "https://www.migros.ch/de/product/210700900000": [
+   "7611700040017"
+  ],
+  "https://www.migros.ch/de/product/210705200000": [
+   "7610200248473"
+  ],
+  "https://www.migros.ch/de/product/210707000000": [
+   "7610200248527",
+   "7610068014067"
+  ],
+  "https://www.migros.ch/de/product/210707100000": [
+   "7610200248534",
+   "7610068014050"
+  ],
+  "https://www.migros.ch/de/product/210707200000": [
+   "7623186730016",
+   "7613404569245"
+  ],
+  "https://www.migros.ch/de/product/210714600000": [
+   "7610200107626",
+   "7610068023021",
+   "7640103588116"
+  ],
+  "https://www.migros.ch/de/product/210716000000": [
+   "7623186774676",
+   "7610200305428"
+  ],
+  "https://www.migros.ch/de/product/210716600000": [
+   "7613269000587",
+   "7623186774621",
+   "7610200327499"
+  ],
+  "https://www.migros.ch/de/product/212307526000": [
+   "2167126000000",
+   "7613404540428"
+  ],
+  "https://www.migros.ch/de/product/212378700000": [
+   "7617067016764",
+   "7623186355806"
+  ],
+  "https://www.migros.ch/de/product/212378900000": [
+   "7613269660903"
+  ],
+  "https://www.migros.ch/de/product/212380124000": [
+   "2110865000000",
+   "7617067002088"
+  ],
+  "https://www.migros.ch/de/product/212380324000": [
+   "2110870000000",
+   "7617067002125"
+  ],
+  "https://www.migros.ch/de/product/212380500000": [
+   "7610200041050",
+   "7610200028334"
+  ],
+  "https://www.migros.ch/de/product/212380700000": [
+   "7610200068323"
+  ],
+  "https://www.migros.ch/de/product/212380922000": [
+   "2135503000000",
+   "7617067002057",
+   "2129463000000"
+  ],
+  "https://www.migros.ch/de/product/212381000000": [
+   "7610200349057",
+   "22113580"
+  ],
+  "https://www.migros.ch/de/product/212384722000": [
+   "2158393000000",
+   "7613269549338"
+  ],
+  "https://www.migros.ch/de/product/212400700000": [
+   "3073781133943",
+   "3073781164732",
+   "3073780828642"
+  ],
+  "https://www.migros.ch/de/product/212406000000": [
+   "8721800081625"
+  ],
+  "https://www.migros.ch/de/product/212407500000": [
+   "3090291386690"
+  ],
+  "https://www.migros.ch/de/product/212411000000": [
+   "3090291124971"
+  ],
+  "https://www.migros.ch/de/product/212413626000": [
+   "2167392000000",
+   "7613404588932"
+  ],
+  "https://www.migros.ch/de/product/212421800000": [
+   "5000295146105",
+   "5000295146099"
+  ],
+  "https://www.migros.ch/de/product/212423200000": [
+   "3090291386041",
+   "3090291125404",
+   "3090291386218",
+   "3090291386362",
+   "3090291386058"
+  ],
+  "https://www.migros.ch/de/product/212430300000": [
+   "3073780656511"
+  ],
+  "https://www.migros.ch/de/product/212433000000": [
+   "3073781216486"
+  ],
+  "https://www.migros.ch/de/product/212450100000": [
+   "3760351340039"
+  ],
+  "https://www.migros.ch/de/product/212480424000": [
+   "2135508000000",
+   "7617067001838"
+  ],
+  "https://www.migros.ch/de/product/212480824000": [
+   "2126658000000",
+   "7617067001760"
+  ],
+  "https://www.migros.ch/de/product/212515200000": [
+   "3161710000135",
+   "3161710000067",
+   "3161420000135"
+  ],
+  "https://www.migros.ch/de/product/212515300000": [
+   "3161710000654"
+  ],
+  "https://www.migros.ch/de/product/212515700000": [
+   "3161712963223",
+   "7613404399279",
+   "3161711001971"
+  ],
+  "https://www.migros.ch/de/product/212515900000": [
+   "3161711000677",
+   "3161711002817",
+   "3161712996405",
+   "3161716090406",
+   "3161712890550"
+  ],
+  "https://www.migros.ch/de/product/212567600000": [
+   "3222110029475",
+   "3222110005646",
+   "3222110030884",
+   "3222110016628",
+   "3222110029994",
+   "3222110000580",
+   "3222110016642"
+  ],
+  "https://www.migros.ch/de/product/212580400000": [
+   "8000430058864",
+   "8000430058277",
+   "7617006080238"
+  ],
+  "https://www.migros.ch/de/product/212586100000": [
+   "7623186464362"
+  ],
+  "https://www.migros.ch/de/product/212602900000": [
+   "7617027783552",
+   "7623186778186"
+  ],
+  "https://www.migros.ch/de/product/212603000000": [
+   "7623186680847",
+   "7623186778117"
+  ],
+  "https://www.migros.ch/de/product/212610200000": [
+   "3272770094245",
+   "3272770093798",
+   "3272770003605",
+   "3272770088824",
+   "3272770087759",
+   "3872710003605",
+   "3272770003575"
+  ],
+  "https://www.migros.ch/de/product/212612600000": [
+   "3272770091640",
+   "3272770093927"
+  ],
+  "https://www.migros.ch/de/product/212613500000": [
+   "3480347120413",
+   "3175333021002",
+   "3480347120406"
+  ],
+  "https://www.migros.ch/de/product/212622300000": [
+   "7613404414293",
+   "8011613000105",
+   "7613269834021",
+   "7617006086292"
+  ],
+  "https://www.migros.ch/de/product/212623400000": [
+   "7609999001239"
+  ],
+  "https://www.migros.ch/de/product/212661200000": [
+   "8000430171525",
+   "8000430172218"
+  ],
+  "https://www.migros.ch/de/product/212680900000": [
+   "8000430135268"
+  ],
+  "https://www.migros.ch/de/product/212681200000": [
+   "8000430133257",
+   "8000430133035"
+  ],
+  "https://www.migros.ch/de/product/212681400000": [
+   "8000430132014",
+   "8000430132045"
+  ],
+  "https://www.migros.ch/de/product/212682800000": [
+   "8000430172010"
+  ],
+  "https://www.migros.ch/de/product/212683400000": [
+   "8000430171013"
+  ],
+  "https://www.migros.ch/de/product/212684200000": [
+   "8000430194012",
+   "8300430194013",
+   "9004130194012"
+  ],
+  "https://www.migros.ch/de/product/212688000000": [
+   "7622210230416",
+   "7613269436751"
+  ],
+  "https://www.migros.ch/de/product/212688600000": [
+   "7622400896170",
+   "7622300232702",
+   "7622300318178"
+  ],
+  "https://www.migros.ch/de/product/212689300000": [
+   "4000339035229",
+   "5410068237303"
+  ],
+  "https://www.migros.ch/de/product/212689400000": [
+   "4000339335428"
+  ],
+  "https://www.migros.ch/de/product/212805600000": [
+   "7622202289750"
+  ],
+  "https://www.migros.ch/de/product/220220030020": [
+   "2185339000001",
+   "7617100197771"
+  ],
+  "https://www.migros.ch/de/product/220220032092": [
+   "2173560000006",
+   "7623186767579"
+  ],
+  "https://www.migros.ch/de/product/220221085000": [
+   "2185353000001",
+   "7617100198860"
+  ],
+  "https://www.migros.ch/de/product/220222030040": [
+   "2162095000001",
+   "7613269914273"
+  ],
+  "https://www.migros.ch/de/product/220224020040": [
+   "2162096000000",
+   "7613269914297"
+  ],
+  "https://www.migros.ch/de/product/220250020040": [
+   "2162105000007",
+   "7613269914198"
+  ],
+  "https://www.migros.ch/de/product/220260010040": [
+   "2162094000002",
+   "7613269914259"
+  ],
+  "https://www.migros.ch/de/product/220624020020": [
+   "2185927000000",
+   "7617100197733"
+  ],
+  "https://www.migros.ch/de/product/220650036000": [
+   "2157404000001",
+   "7613269487005"
+  ],
+  "https://www.migros.ch/de/product/220650330020": [
+   "2186195000006",
+   "7617100197696"
+  ],
+  "https://www.migros.ch/de/product/220651510010": [
+   "2182814000006",
+   "7617027597883"
+  ],
+  "https://www.migros.ch/de/product/220654010020": [
+   "2185995000001",
+   "7617100197702"
+  ],
+  "https://www.migros.ch/de/product/220656522010": [
+   "2163696000001",
+   "7613404056905"
+  ],
+  "https://www.migros.ch/de/product/220659045000": [
+   "2167741000008",
+   "7613404656532"
+  ],
+  "https://www.migros.ch/de/product/220662000020": [
+   "2186053000001",
+   "7617100197726"
+  ],
+  "https://www.migros.ch/de/product/221932000000": [
+   "7610200272737"
+  ],
+  "https://www.migros.ch/de/product/221966270000": [
+   "7610200058560",
+   "7613312247853"
+  ],
+  "https://www.migros.ch/de/product/227220011520": [
+   "7623186032875"
+  ],
+  "https://www.migros.ch/de/product/227220020310": [
+   "7623187077134"
+  ],
+  "https://www.migros.ch/de/product/227220030100": [
+   "7623187063410"
+  ],
+  "https://www.migros.ch/de/product/227220040400": [
+   "7617027979726"
+  ],
+  "https://www.migros.ch/de/product/227220042900": [
+   "7623186794759"
+  ],
+  "https://www.migros.ch/de/product/227220620010": [
+   "7613404417911"
+  ],
+  "https://www.migros.ch/de/product/227222040200": [
+   "7623186230837"
+  ],
+  "https://www.migros.ch/de/product/227251530000": [
+   "2170406000008",
+   "7623186192562"
+  ],
+  "https://www.migros.ch/de/product/230100105303": [
+   "7623187028853"
+  ],
+  "https://www.migros.ch/de/product/230103084000": [
+   "7623186105852"
+  ],
+  "https://www.migros.ch/de/product/230104080000": [
+   "7613404728918"
+  ],
+  "https://www.migros.ch/de/product/230110008120": [
+   "7623186551765"
+  ],
+  "https://www.migros.ch/de/product/230110600920": [
+   "7623186611711"
+  ],
+  "https://www.migros.ch/de/product/230111251900": [
+   "7610200277664"
+  ],
+  "https://www.migros.ch/de/product/230112061000": [
+   "7623186001895"
+  ],
+  "https://www.migros.ch/de/product/230113963910": [
+   "7617100214355"
+  ],
+  "https://www.migros.ch/de/product/230114075910": [
+   "7617100219398"
+  ],
+  "https://www.migros.ch/de/product/230114080020": [
+   "7623186551550"
+  ],
+  "https://www.migros.ch/de/product/230120200000": [
+   "7613404639061"
+  ],
+  "https://www.migros.ch/de/product/230140540000": [
+   "7610352900540"
+  ],
+  "https://www.migros.ch/de/product/230500150000": [
+   "7610200012913"
+  ],
+  "https://www.migros.ch/de/product/230500151220": [
+   "7613404905821"
+  ],
+  "https://www.migros.ch/de/product/230500250120": [
+   "7623186551864"
+  ],
+  "https://www.migros.ch/de/product/230500251000": [
+   "7610200012968"
+  ],
+  "https://www.migros.ch/de/product/230533350110": [
+   "7617027960489"
+  ],
+  "https://www.migros.ch/de/product/230560051300": [
+   "7623186001789"
+  ],
+  "https://www.migros.ch/de/product/230640260000": [
+   "2148080000003",
+   "2114296000007",
+   "7617100016331"
+  ],
+  "https://www.migros.ch/de/product/230640341000": [
+   "2130270000009",
+   "7617100016386"
+  ],
+  "https://www.migros.ch/de/product/231000181400": [
+   "7623187036506"
+  ],
+  "https://www.migros.ch/de/product/231010085010": [
+   "7623186189265"
+  ],
+  "https://www.migros.ch/de/product/231011590000": [
+   "7613404679388"
+  ],
+  "https://www.migros.ch/de/product/231020886000": [
+   "7623187038319"
+  ],
+  "https://www.migros.ch/de/product/231031082000": [
+   "7613404675892"
+  ],
+  "https://www.migros.ch/de/product/231040080510": [
+   "2183813000004",
+   "7617027611923"
+  ],
+  "https://www.migros.ch/de/product/231040080610": [
+   "2167572000000",
+   "7613404621462"
+  ],
+  "https://www.migros.ch/de/product/231040882020": [
+   "7623186031908"
+  ],
+  "https://www.migros.ch/de/product/231040974002": [
+   "7613404571255"
+  ],
+  "https://www.migros.ch/de/product/231500182020": [
+   "7613404906026"
+  ],
+  "https://www.migros.ch/de/product/231500189602": [
+   "7617027962827"
+  ],
+  "https://www.migros.ch/de/product/231500191210": [
+   "7617100213341"
+  ],
+  "https://www.migros.ch/de/product/231500281202": [
+   "7617027948494"
+  ],
+  "https://www.migros.ch/de/product/231502082110": [
+   "7623186696190"
+  ],
+  "https://www.migros.ch/de/product/231502083000": [
+   "7623186504471"
+  ],
+  "https://www.migros.ch/de/product/231502083302": [
+   "7617027944526"
+  ],
+  "https://www.migros.ch/de/product/231502381210": [
+   "7623186106019"
+  ],
+  "https://www.migros.ch/de/product/231505280400": [
+   "7613404588239"
+  ],
+  "https://www.migros.ch/de/product/231505808120": [
+   "7623186105876"
+  ],
+  "https://www.migros.ch/de/product/231510582020": [
+   "7623186296536"
+  ],
+  "https://www.migros.ch/de/product/231513081410": [
+   "7623186106057"
+  ],
+  "https://www.migros.ch/de/product/231513581200": [
+   "2246647000005",
+   "7610475919863"
+  ],
+  "https://www.migros.ch/de/product/231513581900": [
+   "7623186520433"
+  ],
+  "https://www.migros.ch/de/product/231525083100": [
+   "7613404027929",
+   "7617100213327"
+  ],
+  "https://www.migros.ch/de/product/231525083200": [
+   "7623186552908"
+  ],
+  "https://www.migros.ch/de/product/231525186000": [
+   "7613404571040"
+  ],
+  "https://www.migros.ch/de/product/231525581400": [
+   "7613404178867"
+  ],
+  "https://www.migros.ch/de/product/231525584130": [
+   "7623186569210"
+  ],
+  "https://www.migros.ch/de/product/231525586000": [
+   "7613404571088"
+  ],
+  "https://www.migros.ch/de/product/231526014000": [
+   "7613404570579",
+   "7617100301628"
+  ],
+  "https://www.migros.ch/de/product/232100130100": [
+   "7623186246883"
+  ],
+  "https://www.migros.ch/de/product/232100152703": [
+   "7613404727850"
+  ],
+  "https://www.migros.ch/de/product/232100154000": [
+   "7613404728529"
+  ],
+  "https://www.migros.ch/de/product/232102084010": [
+   "7623186157929"
+  ],
+  "https://www.migros.ch/de/product/232102600000": [
+   "7610475001728"
+  ],
+  "https://www.migros.ch/de/product/232102800000": [
+   "7610475643812"
+  ],
+  "https://www.migros.ch/de/product/232103000500": [
+   "7610502646601",
+   "7610200016645"
+  ],
+  "https://www.migros.ch/de/product/232103040002": [
+   "7623186029875"
+  ],
+  "https://www.migros.ch/de/product/232106910000": [
+   "7623186794889"
+  ],
+  "https://www.migros.ch/de/product/232106920000": [
+   "7623186795039"
+  ],
+  "https://www.migros.ch/de/product/232107182100": [
+   "7623186625305"
+  ],
+  "https://www.migros.ch/de/product/232107182200": [
+   "7623186685484"
+  ],
+  "https://www.migros.ch/de/product/232300107000": [
+   "2114630000007",
+   "7617027551250"
+  ],
+  "https://www.migros.ch/de/product/232300183400": [
+   "8008410580176"
+  ],
+  "https://www.migros.ch/de/product/232300184400": [
+   "8008410635715"
+  ],
+  "https://www.migros.ch/de/product/232300184500": [
+   "8008410635746"
+  ],
+  "https://www.migros.ch/de/product/232300184600": [
+   "8008410635814"
+  ],
+  "https://www.migros.ch/de/product/232300185420": [
+   "7623186257483"
+  ],
+  "https://www.migros.ch/de/product/232300185500": [
+   "7613269495543"
+  ],
+  "https://www.migros.ch/de/product/232300191200": [
+   "8008410596733",
+   "7610352008154"
+  ],
+  "https://www.migros.ch/de/product/232300210000": [
+   "80571384",
+   "8008410690615"
+  ],
+  "https://www.migros.ch/de/product/232300210100": [
+   "80415916",
+   "8008410694217"
+  ],
+  "https://www.migros.ch/de/product/232302911100": [
+   "7623187055132",
+   "8007660019269"
+  ],
+  "https://www.migros.ch/de/product/232303204000": [
+   "2130293000000",
+   "7617027551779"
+  ],
+  "https://www.migros.ch/de/product/232317081200": [
+   "7610352600099"
+  ],
+  "https://www.migros.ch/de/product/232317088200": [
+   "7610352716004"
+  ],
+  "https://www.migros.ch/de/product/232317089210": [
+   "7610352700041"
+  ],
+  "https://www.migros.ch/de/product/232342189002": [
+   "7613269847700"
+  ],
+  "https://www.migros.ch/de/product/232343008100": [
+   "7623187027764"
+  ],
+  "https://www.migros.ch/de/product/232343082000": [
+   "7623187008596",
+   "7610200371706"
+  ],
+  "https://www.migros.ch/de/product/232358481602": [
+   "7613269009252"
+  ],
+  "https://www.migros.ch/de/product/232360051000": [
+   "7610352600181",
+   "7610200015860",
+   "7610352100094",
+   "7610352324582"
+  ],
+  "https://www.migros.ch/de/product/232360051703": [
+   "7623186369933",
+   "7623187075260"
+  ],
+  "https://www.migros.ch/de/product/232360053500": [
+   "7610352724580"
+  ],
+  "https://www.migros.ch/de/product/232360059000": [
+   "7613404741009"
+  ],
+  "https://www.migros.ch/de/product/232361591000": [
+   "7610352900106"
+  ],
+  "https://www.migros.ch/de/product/232361592000": [
+   "7610352700164"
+  ],
+  "https://www.migros.ch/de/product/232362900000": [
+   "7623186781490",
+   "7610200015945"
+  ],
+  "https://www.migros.ch/de/product/232363400100": [
+   "3449865423703"
+  ],
+  "https://www.migros.ch/de/product/232363400200": [
+   "3449865423826"
+  ],
+  "https://www.migros.ch/de/product/232363400300": [
+   "3449865423833"
+  ],
+  "https://www.migros.ch/de/product/233000182500": [
+   "7623186208447"
+  ],
+  "https://www.migros.ch/de/product/233000183010": [
+   "7623186107481"
+  ],
+  "https://www.migros.ch/de/product/233000183300": [
+   "7623186208270"
+  ],
+  "https://www.migros.ch/de/product/233000186300": [
+   "7623186754159"
+  ],
+  "https://www.migros.ch/de/product/233000581302": [
+   "7623186756641",
+   "7617027950015"
+  ],
+  "https://www.migros.ch/de/product/233000581400": [
+   "7623186212482"
+  ],
+  "https://www.migros.ch/de/product/233000890000": [
+   "7613404761281"
+  ],
+  "https://www.migros.ch/de/product/233001054400": [
+   "7623186208942"
+  ],
+  "https://www.migros.ch/de/product/233001083200": [
+   "7623186780684",
+   "7623186487446"
+  ],
+  "https://www.migros.ch/de/product/233001086200": [
+   "7613404490211"
+  ],
+  "https://www.migros.ch/de/product/233001086300": [
+   "7613404522479"
+  ],
+  "https://www.migros.ch/de/product/233001086400": [
+   "7613404522271"
+  ],
+  "https://www.migros.ch/de/product/233011010202": [
+   "7623186360572"
+  ],
+  "https://www.migros.ch/de/product/233011084300": [
+   "7623186728013"
+  ],
+  "https://www.migros.ch/de/product/233011184700": [
+   "7623186297229",
+   "7623187077110"
+  ],
+  "https://www.migros.ch/de/product/233011587000": [
+   "7623186173776"
+  ],
+  "https://www.migros.ch/de/product/233012258000": [
+   "7623187055194",
+   "8007660372906"
+  ],
+  "https://www.migros.ch/de/product/233012262000": [
+   "7623187055156",
+   "8007660019245"
+  ],
+  "https://www.migros.ch/de/product/233012881000": [
+   "7623187055217",
+   "8007660473023"
+  ],
+  "https://www.migros.ch/de/product/233013591000": [
+   "7623186625251"
+  ],
+  "https://www.migros.ch/de/product/233014087000": [
+   "7623186670657"
+  ],
+  "https://www.migros.ch/de/product/233022270400": [
+   "7623186208751"
+  ],
+  "https://www.migros.ch/de/product/233070076002": [
+   "7623186756658",
+   "7623186488726"
+  ],
+  "https://www.migros.ch/de/product/233091081300": [
+   "7623186772351",
+   "7623186694707"
+  ],
+  "https://www.migros.ch/de/product/233100280620": [
+   "7623186208591"
+  ],
+  "https://www.migros.ch/de/product/233100283000": [
+   "2140794000003",
+   "7617100023773"
+  ],
+  "https://www.migros.ch/de/product/233110281600": [
+   "7623187028242"
+  ],
+  "https://www.migros.ch/de/product/233120281302": [
+   "7623186681677",
+   "7617027944021"
+  ],
+  "https://www.migros.ch/de/product/233120291100": [
+   "7623186208683"
+  ],
+  "https://www.migros.ch/de/product/233520183000": [
+   "7613269477556"
+  ],
+  "https://www.migros.ch/de/product/233520611020": [
+   "2168660000001",
+   "7613404906170"
+  ],
+  "https://www.migros.ch/de/product/233520691202": [
+   "2184737000002",
+   "7617027720571"
+  ],
+  "https://www.migros.ch/de/product/233520695110": [
+   "2155075000009",
+   "7613269212317"
+  ],
+  "https://www.migros.ch/de/product/233527090010": [
+   "2183818000009",
+   "7617027612029"
+  ],
+  "https://www.migros.ch/de/product/233533260000": [
+   "2128808000003",
+   "7617100018700"
+  ],
+  "https://www.migros.ch/de/product/233600100900": [
+   "2135227000002",
+   "7617100018793"
+  ],
+  "https://www.migros.ch/de/product/233600111010": [
+   "2183891000002",
+   "7617027617727"
+  ],
+  "https://www.migros.ch/de/product/235300181700": [
+   "2151097000003",
+   "7617100223234"
+  ],
+  "https://www.migros.ch/de/product/241001013000": [
+   "2170317000005",
+   "7623186175473"
+  ],
+  "https://www.migros.ch/de/product/241060000000": [
+   "2158916000008",
+   "7613269594277"
+  ],
+  "https://www.migros.ch/de/product/241100402100": [
+   "2174214000007",
+   "7623187044624"
+  ],
+  "https://www.migros.ch/de/product/241100402200": [
+   "2174285000005",
+   "7623187056139"
+  ],
+  "https://www.migros.ch/de/product/241101600000": [
+   "2184252000006",
+   "7617100083968"
+  ],
+  "https://www.migros.ch/de/product/241102000100": [
+   "2174223000005",
+   "7623187044761"
+  ],
+  "https://www.migros.ch/de/product/241102400100": [
+   "2174222000006",
+   "7623187044747"
+  ],
+  "https://www.migros.ch/de/product/241102400200": [
+   "2174292000005",
+   "7623187056023"
+  ],
+  "https://www.migros.ch/de/product/241102409500": [
+   "2174224000004",
+   "7623187045041"
+  ],
+  "https://www.migros.ch/de/product/241102409600": [
+   "2174283000007",
+   "7623187055606"
+  ],
+  "https://www.migros.ch/de/product/241102550000": [
+   "2161739000001",
+   "7613269884019"
+  ],
+  "https://www.migros.ch/de/product/241102702300": [
+   "2174177000007",
+   "7623187044525"
+  ],
+  "https://www.migros.ch/de/product/241102730000": [
+   "2156192000002",
+   "7613269378457"
+  ],
+  "https://www.migros.ch/de/product/241102802500": [
+   "2174178000006",
+   "7623187044563"
+  ],
+  "https://www.migros.ch/de/product/241103300000": [
+   "2187567000006",
+   "7617100204523"
+  ],
+  "https://www.migros.ch/de/product/241104000000": [
+   "2160861000002",
+   "7613269784876"
+  ],
+  "https://www.migros.ch/de/product/241150300000": [
+   "7613404608302"
+  ],
+  "https://www.migros.ch/de/product/241150700000": [
+   "7613404608197"
+  ],
+  "https://www.migros.ch/de/product/241170155000": [
+   "2180949000007",
+   "7617100039248"
+  ],
+  "https://www.migros.ch/de/product/241170155100": [
+   "2170171000005",
+   "7623186137891"
+  ],
+  "https://www.migros.ch/de/product/241212400000": [
+   "2131196000005",
+   "7617100019721"
+  ],
+  "https://www.migros.ch/de/product/243413500000": [
+   "7613312291030",
+   "7610200074515"
+  ],
+  "https://www.migros.ch/de/product/243413600000": [
+   "7613312291054",
+   "7610200383266",
+   "7613312233689",
+   "7623186825507"
+  ],
+  "https://www.migros.ch/de/product/243911000100": [
+   "7623187019349"
+  ],
+  "https://www.migros.ch/de/product/243911500000": [
+   "7613269265610"
+  ],
+  "https://www.migros.ch/de/product/243912000100": [
+   "7623187019608"
+  ],
+  "https://www.migros.ch/de/product/243994130000": [
+   "7617027888677"
+  ],
+  "https://www.migros.ch/de/product/243996100000": [
+   "7610200052728"
+  ],
+  "https://www.migros.ch/de/product/243996215000": [
+   "2184994000005",
+   "7617027732949"
+  ],
+  "https://www.migros.ch/de/product/243996315000": [
+   "2173562000004",
+   "2185039000004",
+   "7617027734301"
+  ],
+  "https://www.migros.ch/de/product/243996540000": [
+   "7623186766770",
+   "7610200391124"
+  ],
+  "https://www.migros.ch/de/product/251400832000": [
+   "7613404165850"
+  ],
+  "https://www.migros.ch/de/product/251400833500": [
+   "7623186672002"
+  ],
+  "https://www.migros.ch/de/product/252008600000": [
+   "7613312489451",
+   "5700001400483",
+   "7023230005051",
+   "7023230005099",
+   "7613312263778",
+   "7613312270431",
+   "7613312270455",
+   "7613312352977",
+   "7613312451120"
+  ],
+  "https://www.migros.ch/de/product/252008604000": [
+   "7613312488294"
+  ],
+  "https://www.migros.ch/de/product/511890100000": [
+   "7614700002061"
+  ],
+  "https://www.migros.ch/de/product/511890400000": [
+   "7614700023141"
+  ],
+  "https://www.migros.ch/de/product/511890900000": [
+   "7614700036134"
+  ],
+  "https://www.migros.ch/de/product/511891000000": [
+   "7614700036110"
+  ],
+  "https://www.migros.ch/de/product/511891200000": [
+   "7614700036158"
+  ],
+  "https://www.migros.ch/de/product/511891400000": [
+   "7614700036141"
+  ],
+  "https://www.migros.ch/de/product/511891600000": [
+   "7614700040261"
+  ],
+  "https://www.migros.ch/de/product/521003700000": [
+   "4104420080768",
+   "4104420138544",
+   "7613269422341"
+  ],
+  "https://www.migros.ch/de/product/521010200000": [
+   "7614200116237"
+  ],
+  "https://www.migros.ch/de/product/521010400000": [
+   "4104420168794",
+   "4104420210097"
+  ],
+  "https://www.migros.ch/de/product/521011100000": [
+   "4104420137448",
+   "4104420210059"
+  ],
+  "https://www.migros.ch/de/product/521013300000": [
+   "8445290470744",
+   "7613031870219"
+  ],
+  "https://www.migros.ch/de/product/521016100000": [
+   "4104420253896",
+   "4104420216150"
+  ],
+  "https://www.migros.ch/de/product/521019300000": [
+   "4104420236097"
+  ],
+  "https://www.migros.ch/de/product/521029400000": [
+   "4104420240841"
+  ],
+  "https://www.migros.ch/de/product/521031700000": [
+   "7640230491082",
+   "7640161878754"
+  ],
+  "https://www.migros.ch/de/product/521031800000": [
+   "7640230491167",
+   "7640161877931"
+  ],
+  "https://www.migros.ch/de/product/521031900000": [
+   "7640230490030",
+   "7640161878471"
+  ],
+  "https://www.migros.ch/de/product/521032000000": [
+   "7640230491242",
+   "7640161878594"
+  ],
+  "https://www.migros.ch/de/product/521032300000": [
+   "7640230493437",
+   "7640104950370"
+  ],
+  "https://www.migros.ch/de/product/521032700000": [
+   "7640230491730",
+   "7640104957256"
+  ],
+  "https://www.migros.ch/de/product/521033000000": [
+   "7640104956273"
+  ],
+  "https://www.migros.ch/de/product/521034600000": [
+   "7640161875524"
+  ],
+  "https://www.migros.ch/de/product/521035200000": [
+   "7640161879867",
+   "7640161878716"
+  ],
+  "https://www.migros.ch/de/product/521040500000": [
+   "7611471005697",
+   "7611471006373"
+  ],
+  "https://www.migros.ch/de/product/521040600000": [
+   "7611471006397",
+   "7611471005710"
+  ],
+  "https://www.migros.ch/de/product/521041900000": [
+   "7611471006359",
+   "7611471005673"
+  ],
+  "https://www.migros.ch/de/product/521049200000": [
+   "7613287201362"
+  ],
+  "https://www.migros.ch/de/product/521049700000": [
+   "7613287391421"
+  ],
+  "https://www.migros.ch/de/product/521051000000": [
+   "4062300273498",
+   "4062300081444",
+   "4062300262652"
+  ],
+  "https://www.migros.ch/de/product/521052400000": [
+   "4062300415294"
+  ],
+  "https://www.migros.ch/de/product/521055100000": [
+   "7613037819861"
+  ],
+  "https://www.migros.ch/de/product/521056400000": [
+   "4062300274709",
+   "4062300150904"
+  ],
+  "https://www.migros.ch/de/product/521056800000": [
+   "4062300154506"
+  ],
+  "https://www.migros.ch/de/product/521072400000": [
+   "4062300375178",
+   "4062300381698"
+  ],
+  "https://www.migros.ch/de/product/521073200000": [
+   "4062300274730",
+   "4062300017009"
+  ],
+  "https://www.migros.ch/de/product/521073800000": [
+   "4062300375260",
+   "4062300230996"
+  ],
+  "https://www.migros.ch/de/product/521074200000": [
+   "4062300253728",
+   "22136299"
+  ],
+  "https://www.migros.ch/de/product/521075400000": [
+   "4062300333734",
+   "22136343"
+  ],
+  "https://www.migros.ch/de/product/521075600000": [
+   "4062300275713",
+   "4062300335738"
+  ],
+  "https://www.migros.ch/de/product/521077100000": [
+   "4062300408944",
+   "4062300024212",
+   "4062300026742",
+   "4062300084025",
+   "4062300242722",
+   "4062300273436"
+  ],
+  "https://www.migros.ch/de/product/521079400000": [
+   "4062300465329",
+   "4062300407725"
+  ],
+  "https://www.migros.ch/de/product/521082900000": [
+   "4062300362239",
+   "4062300319387",
+   "4062300365414"
+  ],
+  "https://www.migros.ch/de/product/521085100000": [
+   "4062300352759"
+  ],
+  "https://www.migros.ch/de/product/521089000000": [
+   "4062300319820",
+   "4062300340374"
+  ],
+  "https://www.migros.ch/de/product/521091700000": [
+   "4062300273337",
+   "4062300025011"
+  ],
+  "https://www.migros.ch/de/product/521094000000": [
+   "4062300273344"
+  ],
+  "https://www.migros.ch/de/product/521094400000": [
+   "4062300305670",
+   "4062300273375"
+  ],
+  "https://www.migros.ch/de/product/521094500000": [
+   "4062300264885"
+  ],
+  "https://www.migros.ch/de/product/521100100000": [
+   "7613287785398"
+  ],
+  "https://www.migros.ch/de/product/521100400000": [
+   "4062300432024"
+  ],
+  "https://www.migros.ch/de/product/521101200000": [
+   "4062300479463",
+   "4062300402416"
+  ],
+  "https://www.migros.ch/de/product/521101300000": [
+   "4062300479494",
+   "4062300402423"
+  ],
+  "https://www.migros.ch/de/product/521101400000": [
+   "4062300479524",
+   "4062300402430"
+  ],
+  "https://www.migros.ch/de/product/521101500000": [
+   "4062300402447"
+  ],
+  "https://www.migros.ch/de/product/521101600000": [
+   "4062300479401",
+   "4062300402409"
+  ],
+  "https://www.migros.ch/de/product/521101700000": [
+   "4062300452121",
+   "4062300406353"
+  ],
+  "https://www.migros.ch/de/product/521101800000": [
+   "4062300452251",
+   "4062300406384"
+  ],
+  "https://www.migros.ch/de/product/521101900000": [
+   "8445290258700"
+  ],
+  "https://www.migros.ch/de/product/521105900000": [
+   "8445290463807"
+  ],
+  "https://www.migros.ch/de/product/521106600000": [
+   "7623186825743"
+  ],
+  "https://www.migros.ch/de/product/521116600000": [
+   "4104420202962"
+  ],
+  "https://www.migros.ch/de/product/521116800000": [
+   "4104420182967"
+  ],
+  "https://www.migros.ch/de/product/521117100000": [
+   "8000300408096"
+  ],
+  "https://www.migros.ch/de/product/521117500000": [
+   "4062300456099"
+  ],
+  "https://www.migros.ch/de/product/521120700000": [
+   "7614200131100"
+  ],
+  "https://www.migros.ch/de/product/521122300000": [
+   "7613312460405"
+  ],
+  "https://www.migros.ch/de/product/521122400000": [
+   "7613312460429"
+  ],
+  "https://www.migros.ch/de/product/521122500000": [
+   "7613312460443"
+  ],
+  "https://www.migros.ch/de/product/521123600000": [
+   "7613312459843"
+  ],
+  "https://www.migros.ch/de/product/521126100000": [
+   "7613312460641"
+  ],
+  "https://www.migros.ch/de/product/521126200000": [
+   "7613312460665"
+  ],
+  "https://www.migros.ch/de/product/521126300000": [
+   "7613312460689"
+  ],
+  "https://www.migros.ch/de/product/521126600000": [
+   "7613312460740"
+  ],
+  "https://www.migros.ch/de/product/521126700000": [
+   "7613312460764"
+  ],
+  "https://www.migros.ch/de/product/521127200000": [
+   "7613312460863"
+  ],
+  "https://www.migros.ch/de/product/521127700000": [
+   "7613312461167"
+  ],
+  "https://www.migros.ch/de/product/521127900000": [
+   "8445291825796",
+   "8445290974754"
+  ],
+  "https://www.migros.ch/de/product/521131400000": [
+   "4260133232259"
+  ],
+  "https://www.migros.ch/de/product/521131700000": [
+   "4056631002469"
+  ],
+  "https://www.migros.ch/de/product/521142000000": [
+   "7613312457450"
+  ],
+  "https://www.migros.ch/de/product/521142600000": [
+   "4104420206366"
+  ],
+  "https://www.migros.ch/de/product/521142900000": [
+   "7611471006571"
+  ],
+  "https://www.migros.ch/de/product/521143100000": [
+   "7611471006557"
+  ],
+  "https://www.migros.ch/de/product/521143300000": [
+   "4062300467545"
+  ],
+  "https://www.migros.ch/de/product/521144400000": [
+   "4062300472266"
+  ],
+  "https://www.migros.ch/de/product/521144500000": [
+   "4062300471917"
+  ],
+  "https://www.migros.ch/de/product/521144700000": [
+   "4062300473829"
+  ],
+  "https://www.migros.ch/de/product/521147200000": [
+   "8445291259867"
+  ],
+  "https://www.migros.ch/de/product/521148400000": [
+   "4260133236455"
+  ]
+ }
+}

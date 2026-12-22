@@ -26,7 +26,9 @@ export async function POST(req: NextRequest): Promise<NextResponse<IdentifyResul
     });
 
     const types = allProductTypes();
+    const { barcode, shop, brand, name, nameDe, words, labels } = vision;
     const result: IdentifyResult = {
+      pack: { barcode, shop, brand, name, nameDe, words, labels },
       productType: vision.productType,
       productTypeDe: vision.productType ? types[vision.productType]?.de ?? null : vision.productTypeFreeText,
       detectedLabels: vision.labels,

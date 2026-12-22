@@ -4,7 +4,7 @@ import { SITE_NAME, pageMetadata } from "../../lib/seo";
 
 export const metadata = pageMetadata({
   title: `Packung scannen · ${SITE_NAME}`,
-  description: "Packung fotografieren und sehen, wie das Label darauf beim Tierwohl abschneidet. Bewertungen vom STS-Label-Kompass.",
+  description: "Packung oder Strichcode fotografieren und sehen, wie das Produkt beim Tierwohl abschneidet.",
   path: "/scan",
 });
 
@@ -15,7 +15,7 @@ export default function Page() {
       <h1 className="mb-5 mt-2 text-[32px] font-semibold leading-none tracking-[-0.02em]">Packung scannen</h1>
       <Scanner />
       <footer className="mt-auto pt-10 text-[11px] text-muted">
-        Bewertungen vom{" "}
+        Verglichen wird mit den Produkten der Ranglisten von Migros, Coop, Aldi, Lidl und Denner. Bewertungen vor allem vom{" "}
         <a
           href="https://sts-label-kompass.ch/label-produkt-suchen/"
           target="_blank"
@@ -24,7 +24,7 @@ export default function Page() {
         >
           STS-Label-Kompass
         </a>{" "}
-        des Schweizer Tierschutz STS. Eigenmarken sind wie in der Laden-Ansicht dem Label zugeordnet, das sie tragen.
+        des Schweizer Tierschutz STS. Jeder Treffer führt zu Begründung und Quellen.
       </footer>
     </main>
   );

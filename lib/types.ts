@@ -65,6 +65,8 @@ export interface LookupMatch {
 }
 
 export interface IdentifyResult {
+  /** What the pack says, for the product search on the phone (lib/products.ts) */
+  pack: { barcode: string | null; shop: string | null; brand: string | null; name: string | null; nameDe: string | null; words: string[]; labels: string[] };
   productType: string | null;
   productTypeDe: string | null;
   detectedLabels: string[];

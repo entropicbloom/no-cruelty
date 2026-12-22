@@ -512,3 +512,23 @@ scan_source = {
 }
 (ROOT / "data" / "sources" / "sts-label-kompass.json").write_text(json.dumps(scan_source, ensure_ascii=False, indent=1) + "\n")
 print(f"scanner source: {len(scan_entries)} entries")
+
+# ---------------------------------------------------------------------------
+# Product index for the photo scanner: every article name and barcode we know per entry, also of entries a shop no
+# longer lists (`gone`: a pack may still be at home). Barcodes: Open Food Facts pages cited as evidence, the pack
+# photo, research/article-eans.json (shop article -> barcodes).
+# ---------------------------------------------------------------------------
+_eans = json.loads((R / "article-eans.json").read_text())["articles"]
+_off = re.compile(r"openfoodfacts\.org/product/(\d{8,14})")
+products = []
+for i in researched:
+    names = [l["name"] for l in i.get("links") or []] + re.split(r" \| |, ", i.get("examples") or "") + (i.get("search") or "").split(" | ")
+    eans = _off.findall(" ".join(i["evidence"] or [])) + [e for l in i.get("links") or [] for e in _eans.get(l["url"], [])]
+    products.append({k: v for k, v in {
+        "id": i["id"], "s": i["store"], "c": i["category"], "l": i["label"], "k": i["kind"], "g": i.get("grade"), "p": i.get("points"),
+        "a": i.get("aliScore"), "gone": i["id"] in _h, "n": sorted({n.strip() for n in names if n.strip() and n.strip() != i["label"]}),
+        "e": sorted({e.lstrip("0") for e in eans}),
+    }.items() if v})
+(ROOT / "data" / "scan-products.json").write_text(json.dumps(products, ensure_ascii=False, separators=(",", ":")) + "\n")
+(ROOT / "data" / "scan-others.json").write_text(json.dumps(json.loads((R / "other-articles.json").read_text())["articles"], ensure_ascii=False, separators=(",", ":")) + "\n")
+print(f"scanner products: {len(products)} entries, {len({e for x in products for e in x.get('e', [])})} barcodes")

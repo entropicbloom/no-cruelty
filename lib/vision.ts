@@ -8,6 +8,17 @@ const client = new Anthropic({
 });
 
 export interface VisionIdentification {
+  /** Digits printed under a barcode, only when all are legible */
+  barcode: string | null;
+  /** Shop whose logo or own brand the pack shows */
+  shop: string | null;
+  brand: string | null;
+  /** Product name as printed */
+  name: string | null;
+  /** The product in everyday German, with variety */
+  nameDe: string | null;
+  /** Other printed words that tell this product from its siblings: variety, flavour, line, cut */
+  words: string[];
   productType: string | null;
   productTypeFreeText: string | null;
   labels: string[];
@@ -15,7 +26,7 @@ export interface VisionIdentification {
   reasoning: string;
 }
 
-function buildSystemPrompt(): string {
+export function buildSystemPrompt(): string {
   const types = allProductTypes();
   const labelsByType = allLabelsByProductType();
   const typeLines = Object.entries(types)
@@ -24,7 +35,15 @@ function buildSystemPrompt(): string {
   const labelLines = Object.entries(labelsByType)
     .map(([k, labels]) => `  ${k}: ${[...labels].sort().join(" | ")}`)
     .join("\n");
-  return `You analyze photos of food products to identify (a) the animal product type and (b) any welfare-relevant labels, certifications, or store-brand names visible on packaging.
+  return `You analyze photos of food packs sold in Swiss supermarkets (Migros, Coop, Aldi, Lidl, Denner). You identify (a) which product it is, so it can be looked up by name, (b) the animal product type and (c) any welfare-relevant labels, certifications, or store-brand names visible on packaging.
+
+PRODUCT (for any food, with or without animal ingredients; read, do not guess):
+- brand: the brand as printed, e.g. "M-Classic", "Emmi", "Milbona". null if none is visible.
+- name: the product name as printed. Swiss packs carry German, French and Italian: take the German text if it is there.
+- nameDe: what it is in everyday German, with variety, as a shop would list it, e.g. "Erdbeerjoghurt", "Rohschinken geschnitten", "Lasagne Bolognese". Always fill it when you recognise the food.
+- words: up to 8 other printed words that tell this product from its siblings, in German where printed: variety, flavour, cut, animal, line ("Bio", "High Protein", "laktosefrei", "geräuchert"). No slogans, weights or prices.
+- shop: "migros", "coop", "aldi", "lidl" or "denner" if the pack shows the shop's logo or one of its own brands, otherwise null.
+- barcode: the digits printed under a barcode, without spaces, only if every digit is legible. Otherwise null.
 
 PRODUCT TYPES (use the lowercase key):
 ${typeLines}
@@ -49,10 +68,16 @@ const IDENTIFY_TOOL = {
   // strict: the input always matches the schema. Sonnet 5.5 does not accept a forced
   // tool_choice, so the prompt asks for the tool and the response is checked below.
   strict: true,
-  description: "Return the identified animal product type and visible welfare/brand labels.",
+  description: "Return what the pack says: the product, its animal product type and visible welfare/brand labels.",
   input_schema: {
     type: "object" as const,
     properties: {
+      barcode: { type: ["string", "null"], description: "All digits under a visible barcode, or null." },
+      shop: { type: ["string", "null"], description: "migros, coop, aldi, lidl, denner or null." },
+      brand: { type: ["string", "null"], description: "Brand as printed." },
+      name: { type: ["string", "null"], description: "Product name as printed, German text preferred." },
+      nameDe: { type: ["string", "null"], description: "The product in everyday German, with variety." },
+      words: { type: "array", items: { type: "string" }, description: "Up to 8 other printed words that tell it from its siblings." },
       productType: {
         type: ["string", "null"],
         description: "Lowercase key from the known product types, or null.",
@@ -72,7 +97,7 @@ const IDENTIFY_TOOL = {
         description: "One short sentence on what you saw.",
       },
     },
-    required: ["productType", "productTypeFreeText", "labels", "confidence", "reasoning"],
+    required: ["barcode", "shop", "brand", "name", "nameDe", "words", "productType", "productTypeFreeText", "labels", "confidence", "reasoning"],
     additionalProperties: false,
   },
 };
@@ -94,7 +119,7 @@ export function visionRequest(image: Anthropic.ImageBlockParam) {
           image,
           {
             type: "text" as const,
-            text: "Identify the animal product type and any welfare-relevant labels you can see. Answer only by calling identify_product.",
+            text: "Identify the product, its animal product type and any welfare-relevant labels you can see. Answer only by calling identify_product.",
           },
         ],
       },
@@ -118,7 +143,14 @@ export async function identifyFromImage(opts: {
     throw new Error("Vision model did not call the tool.");
   }
   const input = toolUse.input as VisionIdentification;
+  const text = (v: unknown) => (typeof v === "string" && v.trim() ? v.trim() : null);
   return {
+    barcode: text(input.barcode),
+    shop: text(input.shop),
+    brand: text(input.brand),
+    name: text(input.name),
+    nameDe: text(input.nameDe),
+    words: Array.isArray(input.words) ? input.words.slice(0, 10) : [],
     productType: input.productType ?? null,
     productTypeFreeText: input.productTypeFreeText ?? null,
     labels: Array.isArray(input.labels) ? input.labels.slice(0, 8) : [],

@@ -2,26 +2,38 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { readBarcode } from "@/lib/barcode";
+import { byBarcode, findProducts, type OtherArticles, type ProductHit, type ProductResult, type ScanProduct } from "@/lib/products";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { CameraIcon } from "../components/Animals";
 import { LabelLogo } from "../components/LabelLogo";
 import { Rail } from "../components/Rail";
 import { ScoreBox } from "../components/ScoreBox";
-import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, welfareScore, type Grade } from "../lib/base";
+import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, getCategory, getStore, welfareScore, type Grade } from "../lib/base";
 
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
 const asGrade = (tier: string): Grade | null => (tier in GRADE_NAMES ? (tier as Grade) : null);
+/** All known articles, about 0.4 MB compressed: loaded with the first photo only. */
+const loadIndex = async () => {
+  const [products, others] = await Promise.all([import("@/data/scan-products.json"), import("@/data/scan-others.json")]);
+  return { products: products.default as unknown as ScanProduct[], others: others.default as OtherArticles };
+};
+interface Found {
+  products: ProductResult;
+  /** null when the barcode was enough and no photo was sent */
+  photo: IdentifyResult | null;
+}
 const categoryOf = (productType: string) => CATEGORIES.find((c) => c.id === productType);
 
 export default function Scanner() {
   const [busy, setBusy] = useState(false);
-  const [result, setResult] = useState<IdentifyResult | null>(null);
+  const [result, setResult] = useState<Found | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [preview, setPreview] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement | null>(null);
   const resultRef = useRef<HTMLDivElement | null>(null);
 
-  // the result sits below a long label list: bring it into view
+  // the result sits below the photo: bring it into view
   useEffect(() => {
     if (result) resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [result]);
@@ -32,8 +44,15 @@ export default function Scanner() {
     setResult(null);
     try {
       const dataUrl = await fileToDataUrl(file);
-      const resized = await resizeImage(dataUrl, 1280);
+      const { url: resized } = await resizeImage(dataUrl, 1280);
       setPreview(resized);
+      const { products, others } = await loadIndex();
+      // a barcode we know settles it on the phone, the photo is not sent anywhere
+      const barcode = await readBarcode((await resizeImage(dataUrl, 2000)).pixels);
+      if (barcode && byBarcode(products, barcode).length) {
+        setResult({ products: findProducts(products, others, { barcode }), photo: null });
+        return;
+      }
       const res = await fetch("/api/identify", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -41,7 +60,8 @@ export default function Scanner() {
       });
       const json = await res.json();
       if (!res.ok) throw new Error(json.error ?? "Das Foto konnte nicht ausgewertet werden.");
-      setResult(json);
+      const photo = json as IdentifyResult;
+      setResult({ products: findProducts(products, others, photo.pack), photo });
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
     } finally {
@@ -70,7 +90,7 @@ export default function Scanner() {
       {error && <Notice error>{error}</Notice>}
       {result && (
         <div ref={resultRef} className="scroll-mt-4">
-          <ResultPanel result={result} />
+          <FoundPanel found={result} />
         </div>
       )}
     </div>
@@ -93,7 +113,7 @@ function CameraPanel({ busy, preview, onPick }: { busy: boolean; preview: string
             <CameraIcon size={56} />
             Packung fotografieren
             <span className="max-w-[26ch] text-center text-[13px] font-normal text-muted">
-              Label und Produktname gut sichtbar
+              Vorderseite mit Produktname, oder den Strichcode
             </span>
           </>
         )}
@@ -124,6 +144,74 @@ function Notice({ children, error }: { children: React.ReactNode; error?: boolea
       {children}
     </div>
   );
+}
+
+function FoundPanel({ found: { products, photo } }: { found: Found }) {
+  const { hits, other, by } = products;
+  if (!hits.length && !other) return photo && <ResultPanel result={photo} />;
+  const [first, ...rest] = other ? [null, ...hits] : hits;
+  return (
+    <div className="flex flex-col gap-3">
+      {first ? (
+        <ProductCard hit={first} big sure={by === "barcode"} />
+      ) : (
+        <div className="flex flex-col gap-1 rounded-2xl border border-line bg-white p-4">
+          <h2 className="text-[17px] font-medium leading-snug">{other!.article}</h2>
+          <p className="text-[14px] text-muted">{getStore(other!.store)?.name}, keine Bewertung erfasst</p>
+        </div>
+      )}
+      {rest.length > 0 && (
+        <>
+          <h2 className="mt-2 text-[15px] font-medium text-muted">{by === "barcode" ? "Auch hier erfasst" : "Oder eines davon?"}</h2>
+          {rest.map((h) => h && <ProductCard key={h.product.id} hit={h} />)}
+        </>
+      )}
+      {other && photo && photo.matches.length > 0 && (
+        <>
+          <h2 className="mt-2 text-[15px] font-medium text-muted">Label auf der Packung</h2>
+          <MatchCard match={photo.matches[0]} />
+        </>
+      )}
+    </div>
+  );
+}
+
+/** A product of the rankings: leads to its place there, with sources and notes. */
+function ProductCard({ hit, big, sure }: { hit: ProductHit; big?: boolean; sure?: boolean }) {
+  const p = hit.product.k === "none" ? { ...hit.product, p: undefined, a: undefined, g: undefined } : hit.product;
+  const cat = getCategory(p.c);
+  const floor = p.k === "floor", estimate = p.k === "estimate";
+  const value = p.p != null ? welfareScore(p.p) / 100 : p.a != null ? p.a / 10 : null;
+  const word = p.g
+    ? `${floor ? "mindestens " : ""}${GRADE_NAMES[p.g]}`
+    : estimate ? "Schätzung" : p.k === "plant" ? "Ohne tierische Zutaten" : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
+  const body = (
+    <>
+      <ScoreBox grade={p.g} points={p.p} aliScore={p.a} floor={floor} estimate={estimate} big={big} />
+      <span className="min-w-0 flex-1">
+        <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{hit.article}</span>
+        {hit.article !== p.l && <span className="block text-[13px] leading-snug text-muted">{p.l}</span>}
+        <span className="mt-0.5 block text-[13.5px]">
+          {word && <span className="font-medium" style={{ color: p.g ? GRADE_TEXT[p.g] : undefined }}>{word}, </span>}
+          <span className="text-muted">
+            {getStore(p.s)?.name}, {cat?.name}
+          </span>
+        </span>
+        {value != null && cat && (
+          <span className="mt-1 block">
+            <Rail animal={cat.animal} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />
+          </span>
+        )}
+        {big && !sure && hit.score < 0.6 && <span className="mt-1 block text-[13px] text-muted">Ungefährer Treffer. Bitte mit der Packung vergleichen.</span>}
+        <span className="mt-1 block text-[13px] text-muted">
+          {p.gone ? "Zurzeit nicht im Online-Sortiment des Ladens gefunden" : <span className="underline decoration-line underline-offset-2">Begründung und Quellen</span>}
+        </span>
+      </span>
+      <LabelLogo item={{ label: p.l }} size={big ? 40 : 34} />
+    </>
+  );
+  const box = `flex items-center gap-3 rounded-2xl border bg-white p-3 shadow-[0_1px_0_#cdd4c6] ${big ? "border-ink/30" : "border-line"}`;
+  return p.gone ? <div className={box}>{body}</div> : <Link href={`/${p.s}/${p.c}#${p.id}`} className={box}>{body}</Link>;
 }
 
 function ResultPanel({ result }: { result: IdentifyResult }) {
@@ -231,7 +319,7 @@ function fileToDataUrl(file: File): Promise<string> {
   });
 }
 
-function resizeImage(dataUrl: string, maxDim: number): Promise<string> {
+function resizeImage(dataUrl: string, maxDim: number): Promise<{ url: string; pixels: ImageData }> {
   return new Promise((resolve, reject) => {
     const img = new Image();
     img.onload = () => {
@@ -245,7 +333,7 @@ function resizeImage(dataUrl: string, maxDim: number): Promise<string> {
       const ctx = canvas.getContext("2d");
       if (!ctx) return reject(new Error("Canvas not available"));
       ctx.drawImage(img, 0, 0, w, h);
-      resolve(canvas.toDataURL("image/jpeg", 0.85));
+      resolve({ url: canvas.toDataURL("image/jpeg", 0.85), pixels: ctx.getImageData(0, 0, w, h) });
     };
     img.onerror = () => reject(new Error("Image load failed"));
     img.src = dataUrl;
