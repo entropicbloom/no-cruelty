@@ -10,9 +10,11 @@ page shows at most 24 articles, so the script starts with TERMS and goes on with
 no new word is left. «Schweizer» finds nearly every regional article (1405 on 2026-12-23, 1401 were read through the
 other words): compare its number of hits with the articles found. The search does not know every page: seasonal articles can be missing in it, e.g.
 220660525011 «Grill mi Aus der Region Schweins Nierstück». An article counts as known when its number stands anywhere
-in research/, so also with the articles left open. Stops for good when the site refuses.
+in research/, so also with the articles left open. A page that does not load is tried once more and
+then left out. When the site refuses, the script stops and reports what it has read so far.
 """
 import argparse
+import http.client
 import json
 import re
 import sys
@@ -48,18 +50,26 @@ def known_numbers():
     return out
 
 
+class Refused(Exception):
+    """The site refuses or shows something else: no further page is read, what was read is still reported"""
+
+
 def search(term, label):
-    """(number of hits, the first 24 articles) of one search page"""
+    """(number of hits, the first 24 articles) of one search page, None when it did not load"""
     url = "https://migipedia.migros.ch/de/suche?term=" + quote(term) + (f"&label={label}" if label else "")
     req = urllib.request.Request(url, headers={"User-Agent": "tierwohl-research/1.0"})
     try:
         page = urllib.request.urlopen(req, timeout=40).read().decode()
     except urllib.error.HTTPError as e:
-        sys.exit(f"Migipedia answered {e.code} for «{term}»: stopped, do not go around it")
+        if e.code < 500 or e.code == 503:
+            raise Refused(f"Migipedia answered {e.code} for «{term}»: stopped, do not go around it")
+        return None
+    except (OSError, http.client.HTTPException):  # timeout, connection lost
+        return None
     data = "".join(json.loads(f'"{m}"') for m in re.findall(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)', page))
     n = re.search(r'"tab":"products","count":(\d+)', data)
     if not n:
-        sys.exit(f"no result count for «{term}»: the page changed or asks for a check, look at it in a browser")
+        raise Refused(f"no result count for «{term}»: the page changed or asks for a check, look at it in a browser")
     i = data.find('"products":[{"id"')
     return int(n[1]), json.JSONDecoder().raw_decode(data[i + len('"products":'):])[0] if i >= 0 else []
 
@@ -79,12 +89,29 @@ def main():
     a = ap.parse_args()
     label = None if a.all else REGIONAL
     queue, done, found, cut = list(TERMS), set(), {}, {}
+    failed, stopped, tried = [], None, []
     while queue and len(done) < a.max:
         term = queue.pop(0)
         if term.lower() in done:
             continue
         done.add(term.lower())
-        n, items = search(term, label)
+        try:
+            result = search(term, label)
+            if result is None:  # once more after a pause, then without this word
+                time.sleep(10)
+                result = search(term, label)
+        except Refused as e:
+            stopped = e
+            break
+        if result is None:
+            failed.append(term)
+            if len(failed) >= 5 and failed[-5:] == tried[-4:] + [term]:
+                stopped = "five words in a row did not load"
+                break
+            tried.append(term)
+            continue
+        tried.append(term)
+        n, items = result
         if n > len(items):
             cut[term] = n
         for x in items:
@@ -107,8 +134,14 @@ def main():
     if queue:
         print(f"{len({w.lower() for w in queue} - done)} words not searched: raise --max for a fuller list")
     print("more than 24 hits, the rest only seen through other words: " + ", ".join(f"{t} ({n})" for t, n in cut.items()))
+    if failed:
+        print("did not load, not searched: " + ", ".join(failed))
+    if stopped:
+        print(f"NOT COMPLETE: {stopped}")
     if a.json:
         a.json.write_text(json.dumps(gaps, ensure_ascii=False, indent=1) + "\n")
+    if stopped:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

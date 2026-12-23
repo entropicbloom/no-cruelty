@@ -3797,15 +3797,14 @@
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
-   "https://migipedia.migros.ch/de/230104080001",
    "https://world.openfoodfacts.org/product/7613404744482"
   ],
   "products": [
    {
     "name": "Aus der Region Schweinscipollata",
     "ean": "7613404744482",
-    "url": "https://migipedia.migros.ch/de/230104080001",
-    "seen": "migipedia.migros.ch, 2026-12-17",
+    "url": "https://world.openfoodfacts.org/product/7613404744482",
+    "seen": "Open Food Facts; Migipedia 230104080001 am 2026-12-23 ohne Preis",
     "checked": "2026-12-17"
    }
   ],

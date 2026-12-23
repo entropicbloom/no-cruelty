@@ -44285,11 +44285,6 @@
        "checked": "2026-12-23"
       },
       {
-       "name": "Aus der Region Raclette Tösstaler Schinken Scheiben",
-       "url": "https://migipedia.migros.ch/de/210625500800",
-       "checked": "2026-12-23"
-      },
-      {
        "name": "Aus der Region Raclette Helvetia geräuchert",
        "url": "https://migipedia.migros.ch/de/210626644400",
        "checked": "2026-12-23"
@@ -52581,11 +52576,6 @@
        "name": "Aus der Region M-Drink 2.5% Fett, pasteurisiert",
        "url": "https://migipedia.migros.ch/de/204011200300",
        "checked": "2026-12-23"
-      },
-      {
-       "name": "Aus der Region Wiesenmilch M-Drink 2.5% Fett, pasteurisiert",
-       "url": "https://migipedia.migros.ch/de/204000800400",
-       "checked": "2026-12-23"
       }
      ]
     },
@@ -55924,12 +55914,6 @@
        "name": "Aus der Region Raclette Le Maréchal",
        "url": "https://migipedia.migros.ch/de/210640224900",
        "checked": "2026-12-23"
-      },
-      {
-       "name": "Aus der Region Raclette Le Maréchal",
-       "url": "https://migipedia.migros.ch/de/210640226900",
-       "checked": "2026-12-23",
-       "unsure": true
       }
      ]
     },
@@ -56573,11 +56557,6 @@
        "checked": "2026-12-23"
       },
       {
-       "name": "Aus der Region Schwyzer Milchhuus Jogurt Nature",
-       "url": "https://migipedia.migros.ch/de/205001400200",
-       "checked": "2026-12-23"
-      },
-      {
        "name": "Aus der Region Joghurt Birne",
        "url": "https://migipedia.migros.ch/de/205001400300",
        "checked": "2026-12-23"
@@ -56588,38 +56567,8 @@
        "checked": "2026-12-23"
       },
       {
-       "name": "Aus der Region Schwyzer Jogurt Apfel",
-       "url": "https://migipedia.migros.ch/de/205017300200",
-       "checked": "2026-12-23"
-      },
-      {
-       "name": "Aus der Region Schwyzer Jogurt Himbeere-Vanille",
-       "url": "https://migipedia.migros.ch/de/205017400200",
-       "checked": "2026-12-23"
-      },
-      {
-       "name": "Aus der Region Schwyzer Jogurt Kirsche",
-       "url": "https://migipedia.migros.ch/de/205017500200",
-       "checked": "2026-12-23"
-      },
-      {
-       "name": "Aus der Region Joghurt Nature",
-       "url": "https://migipedia.migros.ch/de/205017700200",
-       "checked": "2026-12-23"
-      },
-      {
-       "name": "Aus der Region Joghurt Birchermüesli",
-       "url": "https://migipedia.migros.ch/de/205017900200",
-       "checked": "2026-12-23"
-      },
-      {
        "name": "Aus der Region Joghurt Zwetschge",
        "url": "https://migipedia.migros.ch/de/205018000400",
-       "checked": "2026-12-23"
-      },
-      {
-       "name": "Aus der Region Joghurt Erdbeere",
-       "url": "https://migipedia.migros.ch/de/205018100200",
        "checked": "2026-12-23"
       },
       {
@@ -61091,9 +61040,14 @@
       }
      ]
     },
-    "miac104fce": {
+    "mi15703243": {
      "status": "regional",
      "regional": [
+      {
+       "name": "Aus der Region Wiesenmilch M-Drink 2.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204000800400",
+       "checked": "2026-12-23"
+      },
       {
        "name": "Aus der Region Vollmilch 3.5% Fett, hochpasteurisiert",
        "url": "https://migipedia.migros.ch/de/204003700000",
@@ -61565,6 +61519,12 @@
        "name": "Aus der Region Le St.Etienne",
        "url": "https://migipedia.migros.ch/de/210529900000",
        "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Le Maréchal",
+       "url": "https://migipedia.migros.ch/de/210640226900",
+       "checked": "2026-12-23",
+       "unsure": true
       }
      ]
     },
@@ -61609,6 +61569,11 @@
       {
        "name": "Aus der Region Raclette Speck",
        "url": "https://migipedia.migros.ch/de/210473406500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Tösstaler Schinken Scheiben",
+       "url": "https://migipedia.migros.ch/de/210625500800",
        "checked": "2026-12-23"
       }
      ]
@@ -62311,6 +62276,46 @@
       }
      ]
     },
+    "mic7f798c7": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Schwyzer Milchhuus Jogurt Nature",
+       "url": "https://migipedia.migros.ch/de/205001400200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwyzer Jogurt Apfel",
+       "url": "https://migipedia.migros.ch/de/205017300200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwyzer Jogurt Himbeere-Vanille",
+       "url": "https://migipedia.migros.ch/de/205017400200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwyzer Jogurt Kirsche",
+       "url": "https://migipedia.migros.ch/de/205017500200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205017700200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Birchermüesli",
+       "url": "https://migipedia.migros.ch/de/205017900200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Erdbeere",
+       "url": "https://migipedia.migros.ch/de/205018100200",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
     "mi8a690e29": {
      "status": "regional",
      "regional": [
@@ -62655,6 +62660,11 @@
        "checked": "2026-12-23"
       },
       {
+       "name": "Blätterteig-Salzstengeli Käse",
+       "url": "https://migipedia.migros.ch/de/110297200000",
+       "checked": "2026-12-23"
+      },
+      {
        "name": "Aus der Region Flûtes au gruyère",
        "url": "https://migipedia.migros.ch/de/110298100000",
        "checked": "2026-12-23"
@@ -62667,8 +62677,8 @@
      ]
     },
     "mi833597d9": {
-     "status": "unsure",
-     "why": "Regionaler Artikel, auf Migipedia ohne aktuellen Preis.",
+     "status": "not_listed",
+     "why": "Regionaler Artikel, auf Migipedia ohne aktuellen Preis: nur der Foto-Scanner kennt ihn.",
      "regional": [
       {
        "name": "Aus der Region Aperoplättli",

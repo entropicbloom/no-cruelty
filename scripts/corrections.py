@@ -198,6 +198,7 @@ SET = {
 NAMES = {
     "mi4b514283": ("Anna's Best MSC Kliesche Müllerinnenart", "früher M-Classic Pazifische Kliesche Filets"),
     "mi5a1178bf": ("M-Budget Milch", None),
+    "mi3defe843": ("Aus der Region Raclette mit Speck oder Schinken", "Raclette Speck, Raclette Speck-Lauch, Raclette Tösstaler Schinken"),
 }
 
 # Display-label fixes that belong to the overrides
@@ -327,6 +328,9 @@ _LIDL_PM = "https://www.presseportal.ch/de/pm/100016795/100904467"
 
 # id -> (sentence appended to the note, or "", extra evidence urls)
 APPEND = {
+    "mi9fa9cf8c": ("IP-SUISSE steht hier nur mit Mengenausgleich oder nur als Zeichen: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen.", []),
+    "mi8f435d6c": ("IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen.", []),
+    "mi3bbc7018": ("Migipedia nennt IP-SUISSE im Text, zeigt aber das Zeichen nicht. Gezeigt ist darum vorsichtig das Schweizer Gesetz.", []),
     "mi2aff35a3": ("IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen.", []),
     **{i: (WILD, [_FAIRFISH, _EUROGROUP]) for i in [
         "mi506047d7", "mi9782b99a", "mi7d378b2f", "mi6fe98061", "mi69a6f1da", "co9d9533eb", "al0620a4bb", "al5d504932",

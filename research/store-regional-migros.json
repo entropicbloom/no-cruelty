@@ -3069,15 +3069,15 @@
  {
   "store": "migros",
   "category": "milk",
-  "brandLabel": "Aus der Region Milch hochpasteurisiert und UHT",
+  "brandLabel": "Aus der Region Milch mit IP-SUISSE-Zeichen",
   "sorts": [
    "vollmilch",
    "drinkmilch"
   ],
   "examples": [
+   "Aus der Region Wiesenmilch M-Drink 2.5% Fett, pasteurisiert",
    "Aus der Region Vollmilch 3.5% Fett, hochpasteurisiert",
-   "Aus der Region Vollmilch 3.5 % Fett, UHT",
-   "Aus der Region Milchdrink 2.5% Fett, Hochpasteurisiert"
+   "Aus der Region Vollmilch 3.5 % Fett, UHT"
   ],
   "ingredients": [
    {
@@ -3093,9 +3093,16 @@
    "https://migipedia.migros.ch/de/204003700000",
    "https://migipedia.migros.ch/de/204012200700",
    "https://migipedia.migros.ch/de/204012300700",
-   "https://migipedia.migros.ch/de/204003900000"
+   "https://migipedia.migros.ch/de/204000800400"
   ],
   "products": [
+   {
+    "name": "Aus der Region Wiesenmilch M-Drink 2.5% Fett, pasteurisiert",
+    "ean": "7613404193167",
+    "url": "https://migipedia.migros.ch/de/204000800400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
    {
     "name": "Aus der Region Vollmilch 3.5% Fett, hochpasteurisiert",
     "ean": "7613269738381",
@@ -3126,8 +3133,8 @@
    }
   ],
   "confidence": "medium",
-  "note": "Migipedia zeigt das Zeichen IP-SUISSE, die Zutatenliste nennt es aber nicht. Bei anderer Milch steht dasselbe Zeichen auch für blossen Mengenausgleich. Gezeigt ist darum das Schweizer Gesetz.",
-  "caveat": "Migipedia zeigt das Zeichen IP-SUISSE, die Zutatenliste nennt es nicht. Gezeigt ist darum vorsichtig das Schweizer Gesetz."
+  "note": "Migipedia zeigt das Zeichen IP-SUISSE, die Zutatenliste nennt es aber nicht oder fehlt. Bei anderer Milch steht dasselbe Zeichen auch für blossen Mengenausgleich. Gezeigt ist darum das Schweizer Gesetz.",
+  "caveat": "Migipedia zeigt das Zeichen IP-SUISSE, die Zutatenliste nennt es nicht oder fehlt. Gezeigt ist darum vorsichtig das Schweizer Gesetz."
  },
  {
   "store": "migros",
@@ -3329,7 +3336,10 @@
    }
   ],
   "confidence": "high",
-  "note": "Migipedia: Zeichen «Bio Suisse Knospe», Rahm aus der Schweiz, «aus biologischer Landwirtschaft und aus der Region»."
+  "note": "Migipedia: Zeichen «Bio Suisse Knospe», Rahm aus der Schweiz, «aus biologischer Landwirtschaft und aus der Region».",
+  "replaces": [
+   "mia3798585"
+  ]
  },
  {
   "store": "migros",
@@ -4477,7 +4487,7 @@
     "origin": "Schweiz (Aus der Region, Label Swissness)"
    },
    {
-    "ingredient": "Speck vom Schwein",
+    "ingredient": "Speck oder Schinken vom Schwein",
     "species": "pork",
     "standard": "CH ohne Label",
     "origin": "Schweiz (Aus der Region)"
@@ -4488,7 +4498,8 @@
   "evidence": [
    "https://migipedia.migros.ch/de/210412444400",
    "https://migipedia.migros.ch/de/210433322100",
-   "https://migipedia.migros.ch/de/210473406500"
+   "https://migipedia.migros.ch/de/210473406500",
+   "https://migipedia.migros.ch/de/210625500800"
   ],
   "products": [
    {
@@ -4511,10 +4522,17 @@
     "url": "https://migipedia.migros.ch/de/210473406500",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Raclette Tösstaler Schinken Scheiben",
+    "ean": "7623186000072",
+    "url": "https://migipedia.migros.ch/de/210625500800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
    }
   ],
   "confidence": "high",
-  "note": "Migipedia: Halbhartkäse und Speck aus der Region."
+  "note": "Migipedia: Halbhartkäse und Speck oder Schinken aus der Region."
  },
  {
   "store": "migros",
@@ -5860,6 +5878,89 @@
  {
   "store": "migros",
   "category": "yogurt_quark",
+  "brandLabel": "Aus der Region Schwyzer Joghurt",
+  "sorts": [
+   "joghurt"
+  ],
+  "examples": [
+   "Aus der Region Schwyzer Milchhuus Jogurt Nature",
+   "Aus der Region Schwyzer Jogurt Apfel",
+   "Aus der Region Schwyzer Jogurt Himbeere-Vanille"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/205001400200",
+   "https://migipedia.migros.ch/de/205017300200",
+   "https://migipedia.migros.ch/de/205017400200",
+   "https://migipedia.migros.ch/de/205017500200"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Schwyzer Milchhuus Jogurt Nature",
+    "ean": "7613269573142",
+    "url": "https://migipedia.migros.ch/de/205001400200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Schwyzer Jogurt Apfel",
+    "ean": "7613269523123",
+    "url": "https://migipedia.migros.ch/de/205017300200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Schwyzer Jogurt Himbeere-Vanille",
+    "ean": "7613269522980",
+    "url": "https://migipedia.migros.ch/de/205017400200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Schwyzer Jogurt Kirsche",
+    "ean": "7613269522966",
+    "url": "https://migipedia.migros.ch/de/205017500200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Joghurt Nature",
+    "ean": "7613269524410",
+    "url": "https://migipedia.migros.ch/de/205017700200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Joghurt Birchermüesli",
+    "ean": "7613269525318",
+    "url": "https://migipedia.migros.ch/de/205017900200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Joghurt Erdbeere",
+    "ean": "7613269525226",
+    "url": "https://migipedia.migros.ch/de/205018100200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Milch (CH) «in IP-SUISSE Qualität und aus der Region», das Zeichen IP-SUISSE fehlt auf der Seite.",
+  "caveat": "Migipedia nennt IP-SUISSE im Text, zeigt aber das Zeichen nicht. Gezeigt ist darum vorsichtig das Schweizer Gesetz."
+ },
+ {
+  "store": "migros",
+  "category": "yogurt_quark",
   "brandLabel": "Aus der Region Früchtequark und Quarkcrème",
   "sorts": [
    "quark"
@@ -6907,7 +7008,7 @@
   "examples": [
    "Aus der Region Biscuits au gruyère",
    "Adr rosettes Tête de moine AOP",
-   "Aus der Region Flûtes au gruyère"
+   "Blätterteig-Salzstengeli Käse"
   ],
   "ingredients": [
    {
@@ -6920,10 +7021,10 @@
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
+   "https://migipedia.migros.ch/de/110297200000",
    "https://migipedia.migros.ch/de/110202000000",
    "https://migipedia.migros.ch/de/110202800000",
-   "https://migipedia.migros.ch/de/110298100000",
-   "https://migipedia.migros.ch/de/113142900000"
+   "https://migipedia.migros.ch/de/110298100000"
   ],
   "products": [
    {
@@ -6937,6 +7038,13 @@
     "name": "Adr rosettes Tête de moine AOP",
     "ean": "7623186945953",
     "url": "https://migipedia.migros.ch/de/110202800000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Blätterteig-Salzstengeli Käse",
+    "ean": "7613312163566",
+    "url": "https://migipedia.migros.ch/de/110297200000",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
    },
@@ -6957,7 +7065,7 @@
   ],
   "confidence": "medium",
   "note": "Die Käsesorte steht im Namen, eine Zutatenliste fehlt auf Migipedia. Gruyère und Tête de Moine werden aus Schweizer Milch hergestellt.",
-  "caveat": "Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite."
+  "caveat": "Bei 4 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
  },
  {
   "store": "migros",

@@ -3573,7 +3573,7 @@
   },
   {
    "productType": "milk",
-   "label": "Aus der Region Milch hochpasteurisiert und UHT",
+   "label": "Aus der Region Milch mit IP-SUISSE-Zeichen",
    "tier": "UNBEFRIEDIGEND",
    "metrics": {
     "points": 39
@@ -3585,7 +3585,7 @@
      "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
     }
    ],
-   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Migipedia zeigt das Zeichen IP-SUISSE, die Zutatenliste nennt es nicht. Gezeigt ist darum vorsichtig das Schweizer Gesetz."
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Migipedia zeigt das Zeichen IP-SUISSE, die Zutatenliste nennt es nicht oder fehlt. Gezeigt ist darum vorsichtig das Schweizer Gesetz."
   },
   {
    "productType": "milk",

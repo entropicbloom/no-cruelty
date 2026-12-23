@@ -549,6 +549,24 @@ for i in researched:
         **({"r": i.get("ratedAs"), "t": i.get("note") or i.get("basis"), "u": i.get("sourceUrl") or i.get("basisUrl")} if i["id"] in _h else {}),
         "e": sorted({e.lstrip("0") for e in eans}),
     }.items() if v})
+# One barcode is one article: two entries of a shop must not rate it differently. Known cases, not decided yet; add none.
+SAME_CODE = {
+    "7610008711902",  # Coop: Torino, Koscher, Ragusa, Camille Bloch Pralinés
+    "7627538438292",  # Coop: ready meals without a line, Pesto Pasta & Chicken
+    "4056489451037",  # Lidl: Trattoria Alfredo pizzas
+    "7613312303733",  # Migros: Spitzbuben, Tradition Sablé
+    "7613404288207",  # Migros: Bio Kefir, Kefir
+    "7613404416785",  # Migros: Crème Dessert, Schokoladedessert mit Meringues
+    "7613404906989",  # Migros: Bio Joghurt, Bio Birchermüesli
+    "7617027159074",  # Migros: Die Butter, M-Classic Kochbutter
+}
+_codes = {}
+for p in products:
+    for e in p.get("e", []):
+        _codes.setdefault((p["s"], e), []).append(p)
+_clash = {k: v for k, v in _codes.items() if len({(p.get("p"), p.get("a")) for p in v}) > 1 and k[1] not in SAME_CODE}
+if _clash:
+    sys.exit("one barcode, two ratings: " + "; ".join(f"{s} {e}: " + ", ".join(f"{p['id']} {p['l']} ({p.get('p')})" for p in v) for (s, e), v in _clash.items()))
 (ROOT / "data" / "scan-products.json").write_text(json.dumps(products, ensure_ascii=False, separators=(",", ":")) + "\n")
 (ROOT / "data" / "scan-others.json").write_text(json.dumps(json.loads((R / "other-articles.json").read_text())["articles"], ensure_ascii=False, separators=(",", ":")) + "\n")
 print(f"scanner products: {len(products)} entries, {len({e for x in products for e in x.get('e', [])})} barcodes")

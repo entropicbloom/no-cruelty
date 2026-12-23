@@ -697,8 +697,8 @@
    {
     "ingredient": "Milch",
     "species": "milk",
-    "standard": "IP-Suisse",
-    "origin": "Schweiz (IP-SUISSE auf der Wiesenrahmbutter)"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region; IP-SUISSE-Zeichen auf der Packung, Zutatenliste nicht gelesen)"
    }
   ],
   "producedIn": "Schweiz",
@@ -719,7 +719,8 @@
    "mi2cbe67f2"
   ],
   "confidence": "medium",
-  "note": "Wiesenrahmbutter zeigt IP-SUISSE (Foto). Die gesalzene Butter und die Vorzugsbutter tragen laut Migipedia vom 2026-12-23 IP-SUISSE nur mit Mengenausgleich und stehen in store-regional-migros.json."
+  "note": "Wiesenrahmbutter zeigt IP-SUISSE (Foto 2022, gleicher Strichcode wie 204250200400 auf Migipedia, dort ohne Zutatenliste). Die gesalzene Butter und die Vorzugsbutter tragen laut Migipedia vom 2026-12-23 IP-SUISSE nur mit Mengenausgleich und stehen in store-regional-migros.json.",
+  "caveat": "Packung und Migipedia zeigen das Zeichen IP-SUISSE, eine Zutatenliste fehlt. Die anderen Butter der Regionallinie tragen es nur mit Mengenausgleich. Gezeigt ist darum vorsichtig das Schweizer Gesetz."
  },
  {
   "store": "migros",
@@ -4499,26 +4500,26 @@
     "ingredient": "Milch",
     "species": "milk",
     "standard": "Knospe",
-    "origin": "Schweiz (Aus der Region, Knospe auf der Packung)"
+    "origin": "Schweiz («aus biologischer Landwirtschaft und aus der Region», Bio Suisse Knospe)"
    }
   ],
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
-   "https://world.openfoodfacts.org/product/7623186652806"
+   "https://migipedia.migros.ch/de/200723500200"
   ],
   "products": [
    {
-    "name": "Magerquark Nature",
-    "ean": "7623186652806",
-    "url": "https://world.openfoodfacts.org/product/7623186652806",
-    "seen": "Open Food Facts, Foto 2025-07",
-    "checked": "2026-12-22"
+    "name": "Aus der Region Bio Magerquark",
+    "ean": "7623186070464",
+    "url": "https://migipedia.migros.ch/de/200723500200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
    }
   ],
   "replaces": [],
   "confidence": "high",
-  "note": "Becher «Aus der Region, Mager Quark» mit Bio-Suisse-Knospe (Foto)."
+  "note": "Migipedia: Zeichen «Bio Suisse Knospe». Das Foto auf Open Food Facts (7623186652806) zeigt den Becher mit Knospe, Migipedia führt diesen Strichcode aber beim Magerquark ohne Bio (200611500100). Er zählt darum dort."
  },
  {
   "store": "migros",

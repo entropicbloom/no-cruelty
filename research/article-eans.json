@@ -10147,6 +10147,9 @@
    "7623186214721",
    "7623186247965"
   ],
+  "https://migipedia.migros.ch/de/204000800400": [
+   "7613404193167"
+  ],
   "https://migipedia.migros.ch/de/204003700000": [
    "7612464760104",
    "7613269738381"
@@ -10237,9 +10240,6 @@
   "https://migipedia.migros.ch/de/204011200300": [
    "7623186504822",
    "7613404603307"
-  ],
-  "https://migipedia.migros.ch/de/204000800400": [
-   "7613404193167"
   ],
   "https://migipedia.migros.ch/de/204080300100": [
    "7617027657846"
@@ -10746,6 +10746,10 @@
    "7613269504146",
    "7612009201000"
   ],
+  "https://migipedia.migros.ch/de/210640226900": [
+   "2165990000000",
+   "7613404323182"
+  ],
   "https://migipedia.migros.ch/de/200625700100": [
    "7623186225178",
    "7617027957571",
@@ -10754,10 +10758,6 @@
   "https://migipedia.migros.ch/de/210640224900": [
    "2165208000000",
    "7613404204726"
-  ],
-  "https://migipedia.migros.ch/de/210640226900": [
-   "2165990000000",
-   "7613404323182"
   ],
   "https://migipedia.migros.ch/de/210690529700": [
    "2171675000000",
@@ -10786,6 +10786,9 @@
   "https://migipedia.migros.ch/de/210473406500": [
    "2158349000000",
    "7613269550570"
+  ],
+  "https://migipedia.migros.ch/de/210625500800": [
+   "7623186000072"
   ],
   "https://migipedia.migros.ch/de/210534600000": [
    "7623701710912"
@@ -11081,9 +11084,6 @@
   ],
   "https://migipedia.migros.ch/de/210624824200": [
    "7613404289785"
-  ],
-  "https://migipedia.migros.ch/de/210625500800": [
-   "7623186000072"
   ],
   "https://migipedia.migros.ch/de/210626644400": [
    "2170480000000",
@@ -12648,21 +12648,8 @@
   "https://migipedia.migros.ch/de/205071000800": [
    "7613269336327"
   ],
-  "https://migipedia.migros.ch/de/205001200900": [
-   "7613269216575",
-   "7623701421009"
-  ],
-  "https://migipedia.migros.ch/de/205001300300": [
-   "7613269213550"
-  ],
   "https://migipedia.migros.ch/de/205001400200": [
    "7613269573142"
-  ],
-  "https://migipedia.migros.ch/de/205001400300": [
-   "7613269604693"
-  ],
-  "https://migipedia.migros.ch/de/205017100300": [
-   "7613404360392"
   ],
   "https://migipedia.migros.ch/de/205017300200": [
    "7613269523123"
@@ -12679,11 +12666,24 @@
   "https://migipedia.migros.ch/de/205017900200": [
    "7613269525318"
   ],
-  "https://migipedia.migros.ch/de/205018000400": [
-   "7613404490327"
-  ],
   "https://migipedia.migros.ch/de/205018100200": [
    "7613269525226"
+  ],
+  "https://migipedia.migros.ch/de/205001200900": [
+   "7613269216575",
+   "7623701421009"
+  ],
+  "https://migipedia.migros.ch/de/205001300300": [
+   "7613269213550"
+  ],
+  "https://migipedia.migros.ch/de/205001400300": [
+   "7613269604693"
+  ],
+  "https://migipedia.migros.ch/de/205017100300": [
+   "7613404360392"
+  ],
+  "https://migipedia.migros.ch/de/205018000400": [
+   "7613404490327"
   ],
   "https://migipedia.migros.ch/de/205041700400": [
    "7613404490402"
@@ -12890,6 +12890,9 @@
   ],
   "https://migipedia.migros.ch/de/110202800000": [
    "7623186945953"
+  ],
+  "https://migipedia.migros.ch/de/110297200000": [
+   "7613312163566"
   ],
   "https://migipedia.migros.ch/de/110298100000": [
    "7610256100435"
