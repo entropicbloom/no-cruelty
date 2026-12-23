@@ -363,8 +363,14 @@ for w in json.loads((R / "wild-fish.json").read_text()):
 # authority for what a shop sells. Listed entries get the links; entries it does not contain are kept in the research
 # data but left out of the catalog. `store_only` (sandwiches, sushi: the online shop does not carry the group) and
 # `unsure` stay visible. Only groups whose listing was read completely may hide anything.
+# `regional`: Migros articles of the range «Aus der Region», read on Migipedia, because the listing shows those of one
+# region only. As a status: every article of the entry on sale is such a one. As a list: these articles, with a price on
+# Migipedia; `unsure` ones have none, that is no proof of sale: only the photo scanner knows them.
 AVAIL = json.loads((R / "availability.json").read_text())
 _DOUBT = re.compile(r"(Verfügbarkeit nicht bestätigt|Nur alte Belege; aktuelle Verfügbarkeit unklar|(Aktuelle )?Verfügbarkeit unklar)\.")
+REGIONAL = "Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich."
+REGIONAL_TOO = "Die Artikel «Aus der Region» gibt es nur in einem Teil der Migros-Filialen."
+unsold = {}  # entry id -> names and addresses of regional articles without a price
 hidden = []
 for sid, a in AVAIL["stores"].items():
     complete = set(a["completeCategories"])
@@ -376,12 +382,23 @@ for sid, a in AVAIL["stores"].items():
             continue
         if it["store"] != sid:
             sys.exit(f"availability.json: {iid} belongs to {it['store']}, not {sid}")
-        if x["status"] not in ("listed", "not_listed", "store_only", "unsure"):
+        if x["status"] not in ("listed", "regional", "not_listed", "store_only", "unsure"):
             sys.exit(f"availability.json: unknown status {x['status']} of {iid}")
-        if x["status"] == "listed":
-            it["links"] = x["links"]
+        # next to the articles of the listing, a regional one says so in its name
+        sold = [{"name": l["name"] if x["status"] == "regional" or "region" in l["name"].lower() else f"{l['name']} (Aus der Region)", "url": l["url"]}
+                for l in x.get("regional", []) if not l.get("unsure")]
+        unsold[iid] = [l for l in x.get("regional", []) if l.get("unsure")]
+        if (x["status"] == "regional") != bool(sold) and x["status"] != "listed":
+            sys.exit(f"availability.json: {iid} is regional exactly when a regional article with a price is named")
+        if x["status"] in ("listed", "regional"):
+            it["links"] = x["links"] + sold if x["status"] == "listed" else sold
             if it.get("note"):  # written before the listing was read
                 it["note"] = _DOUBT.sub("", it["note"]).strip() or None
+            if sold:
+                it["note"] = " ".join(filter(None, [it.get("note"), REGIONAL if x["status"] == "regional" else REGIONAL_TOO]))
+                # the search reads the names, not the links
+                have = f"{it['label']} {it['examples'] or ''} {it['search'] or ''}".lower()
+                it["search"] = " | ".join(filter(None, [it["search"], *dict.fromkeys(l["name"] for l in sold if l["name"].lower() not in have)])) or None
         elif x["status"] == "not_listed":
             if it["category"] not in complete:
                 problems.append(f"{iid} {it['label']}: not listed, but the {sid} listing of {it['category']} is incomplete; still shown")
@@ -477,8 +494,8 @@ for i in researched:
     if i["kind"] == "floor":
         extra["floor"] = True
         extra["caveat"] = "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein."
-    if i.get("note"):
-        extra["caveat"] = f"{extra.get('caveat', '')} {i['note']}".strip()
+    if note := (i.get("note") or "").replace(REGIONAL, "").replace(REGIONAL_TOO, "").strip():  # a label result names no shop's branches
+        extra["caveat"] = f"{extra.get('caveat', '')} {note}".strip()
     add_scan(i["category"], i["label"], i["grade"], i["points"], **{k: v for k, v in extra.items() if v})
 
 # Coop's organic line carries the Knospe (Bio Suisse) on Swiss products; a pack showing only "Naturaplan Bio"
@@ -522,8 +539,9 @@ _eans = json.loads((R / "article-eans.json").read_text())["articles"]
 _off = re.compile(r"openfoodfacts\.org/product/(\d{8,14})")
 products = []
 for i in researched:
-    names = [l["name"] for l in i.get("links") or []] + re.split(r" \| |, ", i.get("examples") or "") + (i.get("search") or "").split(" | ")
-    eans = _off.findall(" ".join(i["evidence"] or [])) + [e for l in i.get("links") or [] for e in _eans.get(l["url"], [])]
+    arts = (i.get("links") or []) + unsold.get(i["id"], [])
+    names = [l["name"] for l in arts] + re.split(r" \| |, ", i.get("examples") or "") + (i.get("search") or "").split(" | ")
+    eans = _off.findall(" ".join(i["evidence"] or [])) + [e for l in arts for e in _eans.get(l["url"], [])]
     products.append({k: v for k, v in {
         "id": i["id"], "s": i["store"], "c": i["category"], "l": i["label"], "k": i["kind"], "g": i.get("grade"), "p": i.get("points"),
         "a": i.get("aliScore"), "gone": i["id"] in _h, "n": sorted({n.strip() for n in names if n.strip() and n.strip() != i["label"]}),

@@ -57,7 +57,7 @@ const names = (l) => l.map((s) => s.name).join(", ").replace(/, ([^,]*)$/, " und
 const read = stores.filter((s) => catalog.listings?.[s.id]);
 const unread = stores.filter((s) => !catalog.listings?.[s.id]);
 const listingText =
-  `Bei ${names(read)} haben wir die Einträge am ${fmt(Object.values(catalog.listings ?? {}).sort().at(-1) ?? catalog.generated)} mit dem Online-Sortiment des Ladens verglichen. Was dort fehlt, zeigen wir nicht. ` +
+  `Bei ${names(read)} haben wir die Einträge am ${fmt(Object.values(catalog.listings ?? {}).sort().at(-1) ?? catalog.generated)} mit dem Online-Sortiment des Ladens verglichen. Was dort fehlt, zeigen wir nicht, ausser den regionalen Artikeln der Migros: Die stammen von Migipedia, weil das Online-Sortiment nur die einer Region zeigt. ` +
   `Wo wir es nicht sicher entscheiden konnten oder das Online-Sortiment eine Gruppe nur lückenhaft oder gar nicht führt, etwa Sandwiches, bleiben die Einträge stehen.` +
   (unread.length ? ` Für ${names(unread)} gibt es diesen Vergleich nicht.` : "");
 
@@ -107,7 +107,10 @@ function itemMd(i, place) {
   add("Weitere Produktnamen", i.search?.replaceAll(" | ", ", "));
   add("Hinweis", i.note);
   add("Sicherheit der Sortimentsangabe", CONFIDENCE[i.confidence]);
-  if (i.links?.length) lines.push(`- Im Online-Sortiment des Ladens: ${i.links.map((l) => `[${l.name}](${l.url})`).join(", ")}`);
+  // regional Migros articles are linked to Migipedia, the listing of migros.ch shows one region only
+  const [regional, listed] = [true, false].map((r) => (i.links ?? []).filter((l) => l.url.includes("//migipedia.migros.ch/") === r).map((l) => `[${l.name}](${l.url})`).join(", "));
+  add("Im Online-Sortiment des Ladens", listed);
+  add("Regional, nur in einem Teil der Filialen, laut Migipedia", regional);
   if (i.evidence?.length) lines.push(`- ${i.links?.length ? "Belege" : "Im Sortiment laut"}: ${i.evidence.join(", ")}`);
   lines.push(`- Eintrag in der App: ${SITE}/${i.store}/${i.category}#${i.id}`);
   return lines.join("\n");
