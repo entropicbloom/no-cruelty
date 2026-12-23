@@ -234,7 +234,7 @@ const value = (items) => {
   const own = i.grade && items.every((x) => x.kind === "direct");
   return `${number(i)}${own ? `, «${GRADE[i.grade]}» im STS-Label-Kompass` : basis ? `, bewertet nach ${basis}` : ""}`;
 };
-const hints = (i) => [isRegional(i) && "nur in einem Teil der Filialen", i.confidence === "low" && "im Sortiment unsicher belegt", i.kind === "floor" && "Mindestwert"].filter(Boolean).join(", ");
+const hints = (i) => [isRegional(i) && "nur in einem Teil der Filialen", i.confidence === "low" && "unsicher belegt", i.kind === "floor" && "Mindestwert"].filter(Boolean).join(", ");
 const overall = [];
 for (const c of categories) {
   if (c.collects) continue;
@@ -249,7 +249,7 @@ for (const c of categories) {
   const names = best.slice(0, best.length === 4 ? 4 : 3).map(named);
   const more = best.length - names.length;
   const list = more ? `${names.join(", ")} und ${more} weitere` : listUnd(names);
-  const unsure = best.every((i) => i.confidence === "low") ? " (im Sortiment unsicher belegt)" : "";
+  const unsure = best.every((i) => i.confidence === "low") ? " (unsicher belegt)" : "";
   const sentence = `${c.name} bei ${listUnd(here.map((s) => s.name))}: Den höchsten Tierwohl-Wert ${best.length > 1 ? "haben" : "hat"} ${list}, ${best.length > 1 ? "je " : ""}${value(best)}${unsure}.`;
   const slug = slugOf(c);
   overall.push({ c, slug, sentence });

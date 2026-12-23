@@ -55,19 +55,20 @@ export function valueText(items: ShopItem[]): string {
   const own = it.grade && items.every((i) => i.kind === "direct");
   return `${number(it)}${own ? `, «${GRADE_NAMES[it.grade!]}» im STS-Label-Kompass` : basis ? `, bewertet nach ${basis}` : ""}`;
 }
+/** Label or origin not clearly proven, as on the cards */
+const unsure = (best: ShopItem[]) => (best.every((i) => i.confidence === "low") ? " (unsicher belegt)" : "");
 /** The answer in one sentence, for people, search engines and language models. It names the shops, so that it stays true when quoted alone. */
 export function answer({ view, best, stores }: Overall): string {
   const names = best.slice(0, best.length === 4 ? 4 : 3).map(named);
   const more = best.length - names.length;
   const list = more ? `${names.join(", ")} und ${more} weitere` : listDe(names);
-  const unsure = best.every((i) => i.confidence === "low") ? " (im Sortiment unsicher belegt)" : "";
-  return `${view.name} bei ${listDe(stores.map((s) => s.name))}: Den höchsten Tierwohl-Wert ${best.length > 1 ? "haben" : "hat"} ${list}, ${best.length > 1 ? "je " : ""}${valueText(best)}${unsure}.`;
+  return `${view.name} bei ${listDe(stores.map((s) => s.name))}: Den höchsten Tierwohl-Wert ${best.length > 1 ? "haben" : "hat"} ${list}, ${best.length > 1 ? "je " : ""}${valueText(best)}${unsure(best)}.`;
 }
 /** The same for a search result: short */
 export function brief({ best }: Overall): string {
   const two = listDe(best.slice(0, 2).map(named));
   const list = best.length <= 2 && two.length < 90 ? two : `${named(best[0])}${best.length > 1 ? ` und ${others(best.length - 1)}` : ""}`;
-  return `Höchster Tierwohl-Wert: ${list}, ${number(best[0])}. Rangliste mit Quellen und Datum.`;
+  return `Höchster Tierwohl-Wert: ${list}, ${number(best[0])}${unsure(best)}. Rangliste mit Quellen und Datum.`;
 }
 /** «ein weiteres», «3 weitere» */
 export const others = (n: number) => (n === 1 ? "ein weiteres" : `${n} weitere`);
