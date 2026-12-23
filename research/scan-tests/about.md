@@ -17,5 +17,6 @@ Wiederholen: `node scripts/scan_measure.mjs <Ordner>` je Laden-Fall (`MODE=0`, `
 
 - **1-vorher:** Entscheidung der App bis zum 23. Dezember 2026, gerechnet mit den Daten von Lauf 2, damit nur der Code verschieden ist. Diese App zeigte den besten Treffer immer als Antwort.
 - **2-rueckfrage:** Sicher heisst nur noch, was Marke, Name und Zeichen auf der Packung tragen. Dadurch sinkt die falsche Bewertung stark, und die App fragt öfter nach. «Nicht erkannt» steigt aus demselben Grund: Ein Teil der früheren falschen und zufällig richtigen Antworten ist jetzt eine Frage, bei der der richtige Artikel nicht unter den Vorschlägen ist. Schwellen auf den Bildern zum Messen verglichen (früherer Stand desselben Tages, 320 Bilder, ohne Laden): streng 3 falsche Bewertungen und 84 Rückfragen mit dem richtigen Artikel, mittel 3 und 58, locker 8 und 45. Gewählt ist mittel.
+- **3-regional:** gleicher Code, dazu die übrigen regionalen Migros-Artikel (Milch, Käse, Eier, Fisch und weitere).
 
-Nach dem ersten Durchgang wurden Erwartungen auf neun Bildern zum Messen korrigiert, weil sie sichtbar etwas anderes zeigen (Kassenzettel, mehrere Preisschilder). Beide Läufe sind mit den korrigierten Erwartungen gerechnet.
+Nach dem ersten Durchgang wurden Erwartungen auf neun Bildern zum Messen korrigiert, weil sie sichtbar etwas anderes zeigen (Kassenzettel, mehrere Preisschilder). Alle Läufe sind mit den korrigierten Erwartungen gerechnet.
