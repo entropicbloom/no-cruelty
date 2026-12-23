@@ -481,10 +481,12 @@ const value = (p: ScanProduct) => p.k !== "none" && (p.p ?? p.a) != null;
 /** Labels that go beyond IP-SUISSE and the like: such an entry need not name the smaller sign too */
 const HIGHER = /\b(bio|demeter|knospe|naturaplan|naturafarm|natura beef|natura veal|kagfreiland|silvestri)\b/;
 const ABROAD = /\b(import|paraguay|uruguay|brasilien|argentin\w*|irish|irland|australien|deutschland|osterreich|ungarn|polen|frankreich|eu)\b/;
-/** The same article but for the sign: one name holds all words of the other, with one more at most. */
-function sameThing(a: ProductHit, b: ProductHit): boolean {
+/** The same article but for the sign: one name holds all words of the other, with one more at most, or `exact`ly the same words. */
+function sameThing(a: ProductHit, b: ProductHit, exact = false): boolean {
   const words = (h: ProductHit) => tokens((Object.values(SIGNS) as RegExp[]).reduce((t, re) => t.replace(re, " "), norm(h.article))).filter((t) => !SHOPS.has(t) && t !== "mclassic" && t !== "region");
   const [few, many] = [words(a), words(b)].sort((x, y) => x.length - y.length);
+  // exact: word for word, but for an ending («Koteletts», «Kotelette»)
+  if (exact) return few.length > 0 && few.length === many.length && few.every((q) => many.some((t) => Math.abs(q.length - t.length) <= 1 && fit(q, t) >= 0.8));
   return few.length > 0 && many.length - few.length <= 1 && few.every((q) => many.some((t) => fit(q, t) >= 0.8));
 }
 
@@ -554,7 +556,7 @@ export function verdict(index: ScanProduct[], others: OtherArticles, pack: PackT
     };
     const twin = twins.find(kin);
     // no sign, only an origin mark: the twin without the sign
-    if (twin && own && bare && !ask && twin.score >= LEVELS[level].min && carried(index, others, pack, twin))
+    if (twin && own && bare && !ask && sameThing(first, twin, true) && twin.score >= LEVELS[level].min && carried(index, others, pack, twin))
       return { sure: true, hits: [twin, ...result.hits.filter((h) => h !== first && h.product.id !== twin.product.id)], shop };
     if (twin && (own || !bare)) return { sure: false, hits: [first, twin], shop, sign: own ?? has(twin)[0] };
     if (own) return { sure: false, hits: result.hits.slice(0, 3), shop, ...(rest.length ? {} : { sign: own }) };

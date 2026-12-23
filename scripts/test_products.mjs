@@ -172,7 +172,7 @@ try {
     if (v.sign && v.hits.length > 1) assert(v.hits.length === 2 && v.hits[0].product.c === v.hits[1].product.c && !/Paraguay|Geflügel Bacon/.test(v.hits.map((h) => h.product.l + h.article).join()), `${name}: ${v.hits.map((h) => h.article)}`);
   }
   // no sign on the pack, only an origin mark: never an import, an organic article or another thing as the answer
-  for (const [brand, name, not] of [["Migros", "Rindsentrecôte", /Paraguay/], ["Migros", "Rindsbratwurst", /Bio/], ["Lidl", "Schweizer Eier Freilandhaltung", /Import/], ["Migros", "Hinterschinken", /Bio/], ["Migros", "Bratspeck", /Bio/], ["Migros", "Aus der Region Rindshuft", /Paraguay/], ["Migros", "Delikatess-Fleischkäse", /Kalb/]]) {
+  for (const [brand, name, not] of [["Migros", "Rindsentrecôte", /Paraguay/], ["Migros", "Rindsbratwurst", /Bio/], ["Lidl", "Schweizer Eier Freilandhaltung", /Import/], ["Migros", "Hinterschinken", /Bio/], ["Migros", "Bratspeck", /Bio/], ["Migros", "Aus der Region Rindshuft", /Paraguay/], ["Migros", "Delikatess-Fleischkäse", /Kalb/], ["Migros", "Fondue Chinoise Rind und Schwein", /Chinoise Schwein/]]) {
     const v = judge({ shop: brand.toLowerCase(), brand, name, nameDe: name, words: [], labels: ["CH-Gesetzgebung"] });
     assert(!v.sure || !not.test(`${v.hits[0].product.l} ${v.hits[0].article}`), `${name}: ${v.hits[0].product.l} [${v.hits[0].article}]`);
   }

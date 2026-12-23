@@ -31,21 +31,21 @@ Nach dem ersten Durchgang wurden Erwartungen auf neun Bildern zum Messen korrigi
 | | Bilder | richtig | unsicher, richtiger dabei | nicht erkannt | falsch, gleiche Bewertung | falsche Bewertung |
 |---|---|---|---|---|---|---|
 | 2026-12-23-1-vorher | 319 | 261 (81.8 %) | 6 (1.9 %) | 11 (3.4 %) | 23 (7.2 %) | 18 (5.6 %) |
-| 2026-12-23-2-rueckfrage | 319 | 225 (70.5 %) | 57 (17.9 %) | 20 (6.3 %) | 15 (4.7 %) | 2 (0.6 %) |
+| 2026-12-23-2-rueckfrage | 319 | 226 (70.8 %) | 56 (17.6 %) | 20 (6.3 %) | 15 (4.7 %) | 2 (0.6 %) |
 
 ### richtiger Laden
 
 | | Bilder | richtig | unsicher, richtiger dabei | nicht erkannt | falsch, gleiche Bewertung | falsche Bewertung |
 |---|---|---|---|---|---|---|
 | 2026-12-23-1-vorher | 319 | 281 (88.1 %) | 3 (0.9 %) | 9 (2.8 %) | 9 (2.8 %) | 17 (5.3 %) |
-| 2026-12-23-2-rueckfrage | 319 | 240 (75.2 %) | 53 (16.6 %) | 17 (5.3 %) | 7 (2.2 %) | 2 (0.6 %) |
+| 2026-12-23-2-rueckfrage | 319 | 241 (75.5 %) | 52 (16.3 %) | 17 (5.3 %) | 7 (2.2 %) | 2 (0.6 %) |
 
 ### falscher Laden
 
 | | Bilder | richtig | unsicher, richtiger dabei | nicht erkannt | falsch, gleiche Bewertung | falsche Bewertung |
 |---|---|---|---|---|---|---|
 | 2026-12-23-1-vorher | 319 | 169 (53 %) | 28 (8.8 %) | 21 (6.6 %) | 60 (18.8 %) | 41 (12.9 %) |
-| 2026-12-23-2-rueckfrage | 319 | 199 (62.4 %) | 63 (19.7 %) | 35 (11 %) | 19 (6 %) | 3 (0.9 %) |
+| 2026-12-23-2-rueckfrage | 319 | 200 (62.7 %) | 62 (19.4 %) | 35 (11 %) | 19 (6 %) | 3 (0.9 %) |
 
 ## Echte Handyfotos und Produktbilder getrennt, ohne Laden
 
@@ -75,7 +75,7 @@ Nach dem ersten Durchgang wurden Erwartungen auf neun Bildern zum Messen korrigi
 | | Bilder | richtig | unsicher, richtiger dabei | nicht erkannt | falsch, gleiche Bewertung | falsche Bewertung |
 |---|---|---|---|---|---|---|
 | 2026-12-23-1-vorher | 16 | 13 (81.3 %) | 0 (0 %) | 0 (0 %) | 0 (0 %) | 3 (18.8 %) |
-| 2026-12-23-2-rueckfrage | 16 | 7 (43.8 %) | 7 (43.8 %) | 1 (6.3 %) | 0 (0 %) | 1 (6.3 %) |
+| 2026-12-23-2-rueckfrage | 16 | 8 (50 %) | 6 (37.5 %) | 1 (6.3 %) | 0 (0 %) | 1 (6.3 %) |
 
 ## Bilder ohne richtige Antwort (Artikel fehlt in den Daten, Rückseite ohne Namen, Kassenzettel), ohne Laden
 
