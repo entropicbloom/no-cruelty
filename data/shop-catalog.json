@@ -34100,6 +34100,40 @@
    }
   },
   {
+   "id": "micf28d7a8",
+   "store": "migros",
+   "category": "cheese",
+   "fishType": null,
+   "label": "Le Maréchal Raclette",
+   "examples": "Le Maréchal Raclette 8 Scheiben",
+   "packName": "Le Maréchal Raclette",
+   "origin": null,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 18,
+   "aliScore": null,
+   "ratedAs": "IP-Suisse Wiesenmilch, Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ip-suisse/",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Laut Produktangaben: Milchprodukte (IP-Suisse). Übernommen von dieser Zutat. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "evidence": [
+    "https://world.openfoodfacts.org/product/2165177007158"
+   ],
+   "confidence": "medium",
+   "sorts": [
+    "raclette"
+   ],
+   "search": "Aus der Region Raclette Le Maréchal",
+   "links": [
+    {
+     "name": "Aus der Region Raclette Le Maréchal",
+     "url": "https://migipedia.migros.ch/de/210640224900"
+    }
+   ]
+  },
+  {
    "id": "mib743eeb3",
    "store": "migros",
    "category": "cheese",
@@ -35066,7 +35100,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Die Artikel «Aus der Region» gibt es nur in einem Teil der Migros-Filialen.",
    "evidence": [
     "https://migipedia.migros.ch/de/210477324000",
     "https://world.openfoodfacts.org/product/2181236005408"
@@ -35075,11 +35109,19 @@
    "sorts": [
     "halbhartkaese"
    ],
-   "search": null,
+   "search": "Der starke Maxx Aus der Region Halbhartkäse | Aus der Region Scharfer Maxx",
    "links": [
     {
      "name": "Der starke Maxx Halbhartkäse",
      "url": "https://www.migros.ch/de/product/210477324000"
+    },
+    {
+     "name": "Der starke Maxx Aus der Region Halbhartkäse",
+     "url": "https://migipedia.migros.ch/de/210477324100"
+    },
+    {
+     "name": "Aus der Region Scharfer Maxx",
+     "url": "https://migipedia.migros.ch/de/210477524100"
     }
    ]
   },
@@ -35267,7 +35309,7 @@
    "sorts": [
     "bergkaese"
    ],
-   "search": "Aus der Region Grindelwald Bergkäse | Aus der Region Rauchbergkäse Scheiben | Aus der Region Nidwaldner Bergkäse rezent | Aus der Region Wilde Bergfee | Aus der Region Langentannen Bergkäse würzig | Aus der Region Burg Gryfenberg | Aus der Region Freiberger Käse | Aus der Region Jura Bergkäse 13 Monate | Aus der Region Würzbrunnen Bergkäse | Aus der Region Säntisbergkäse in Scheiben | Aus der Region Kümmel Bergkäse | Aus der Region Walliser Bergkäse | Aus der Region Davoser Bergkäse | Aus der Region Bündner Bergkäse kräftig | Aus der Region Zugerbergkäse mild | Aus der Region Entlebucher Bergrahmkäse mit Kümmel | Aus der Region Jura Bergblumenkäse | Aus der Region Walgusto Bergkäse | Aus der Region Gstaader Bergkäse | Aus der Region Sternenberger Rahmkäse | Aus der Region Jurassischer Bergkäse | Aus der Region Sternenberger 1/4 fett | Aus der Region Disentiser Bergkäse mild | Aus der Region Jungfrau Bergkäse | Aus der Region Sensler Käse Bergknoblauch | Aus der Region Einsiedler Bergkäse | Aus der Region Sternenberger Chnoblichäse | Aus der Region Rossbergkäse mild | Aus der Region Seelisberger Bergkäse | Aus der Region Atzmännig Bergkäse | Aus der Region Sternenberger rezent | Aus der Region Sternenberger mild | Aus der Region Bergzauber | Aus der Region Schönengrunder Bergkäse | Aus der Region Napf-Bergkäse surchoix",
+   "search": "Aus der Region Grindelwald Bergkäse | Aus der Region Rauchbergkäse Scheiben | Aus der Region Nidwaldner Bergkäse rezent | Aus der Region Wilde Bergfee | Aus der Region Langentannen Bergkäse würzig | Aus der Region Schangnau Bergkönigin | Aus der Region Schangauer Bergkönigin | Aus der Region Schangnauer Bergkäse | Aus der Region Jura Bergkäse 13 Monate | Aus der Region Würzbrunnen Bergkäse | Aus der Region Säntisbergkäse in Scheiben | Aus der Region Säntisbergkäse | Aus der Region Kümmel Bergkäse | Aus der Region Walliser Bergkäse | Aus der Region Davoser Bergkäse | Aus der Region Bündner Bergkäse kräftig | Aus der Region Zugerbergkäse mild | Aus der Region Entlebucher Bergrahmkäse mit Kümmel | Aus der Region Jura Bergblumenkäse | Aus der Region Walgusto Bergkäse | Aus der Region Gstaader Bergkäse | Aus der Region Eiger Bergsteiger Käse | Aus der Region Jurassischer Bergkäse | Aus der Region Disentiser Bergkäse mild | Aus der Region Jungfrau Bergkäse | Aus der Region Sensler Käse Bergknoblauch | Aus der Region Einsiedler Bergkäse | Aus der Region Rossbergkäse mild | Aus der Region Seelisberger Bergkäse | Aus der Region Atzmännig Bergkäse | Aus der Region Bergzauber | Aus der Region Bergfichtenzauber Käse | Aus der Region Schönengrunder Bergkäse | Aus der Region Eiger Bergsteiger | Aus der Region Napf-Bergkäse surchoix",
    "links": [
     {
      "name": "Aus der Region Rauchbergkäse Scheiben",
@@ -35286,20 +35328,20 @@
      "url": "https://migipedia.migros.ch/de/210120142200"
     },
     {
-     "name": "Aus der Region Burg Gryfenberg",
-     "url": "https://migipedia.migros.ch/de/210129006500"
+     "name": "Aus der Region Schangnau Bergkönigin",
+     "url": "https://migipedia.migros.ch/de/210120242400"
+    },
+    {
+     "name": "Aus der Region Schangauer Bergkönigin",
+     "url": "https://migipedia.migros.ch/de/210120300400"
+    },
+    {
+     "name": "Aus der Region Schangnauer Bergkäse",
+     "url": "https://migipedia.migros.ch/de/210122422400"
     },
     {
      "name": "Aus der Region Wilde Bergfee",
      "url": "https://migipedia.migros.ch/de/210145934100"
-    },
-    {
-     "name": "Aus der Region Freiberger Käse",
-     "url": "https://migipedia.migros.ch/de/210163304500"
-    },
-    {
-     "name": "Aus der Region Freiberger Käse",
-     "url": "https://migipedia.migros.ch/de/210163324000"
     },
     {
      "name": "Aus der Region Jura Bergkäse 13 Monate",
@@ -35312,6 +35354,10 @@
     {
      "name": "Aus der Region Säntisbergkäse in Scheiben",
      "url": "https://migipedia.migros.ch/de/210411400100"
+    },
+    {
+     "name": "Aus der Region Säntisbergkäse",
+     "url": "https://migipedia.migros.ch/de/210411406500"
     },
     {
      "name": "Aus der Region Säntis Bergkäse",
@@ -35362,16 +35408,12 @@
      "url": "https://migipedia.migros.ch/de/210445304500"
     },
     {
-     "name": "Aus der Region Sternenberger Rahmkäse",
-     "url": "https://migipedia.migros.ch/de/210445422800"
+     "name": "Aus der Region Eiger Bergsteiger Käse",
+     "url": "https://migipedia.migros.ch/de/210445704500"
     },
     {
      "name": "Aus der Region Jurassischer Bergkäse",
      "url": "https://migipedia.migros.ch/de/210450304500"
-    },
-    {
-     "name": "Aus der Region Sternenberger 1/4 fett",
-     "url": "https://migipedia.migros.ch/de/210450906500"
     },
     {
      "name": "Aus der Region Disentiser Bergkäse mild",
@@ -35388,10 +35430,6 @@
     {
      "name": "Aus der Region Einsiedler Bergkäse",
      "url": "https://migipedia.migros.ch/de/210468906500"
-    },
-    {
-     "name": "Aus der Region Sternenberger Chnoblichäse",
-     "url": "https://migipedia.migros.ch/de/210479006500"
     },
     {
      "name": "Aus der Region Rossbergkäse mild",
@@ -35414,28 +35452,12 @@
      "url": "https://migipedia.migros.ch/de/210498204500"
     },
     {
-     "name": "Aus der Region Sternenberger rezent",
-     "url": "https://migipedia.migros.ch/de/210498406500"
-    },
-    {
-     "name": "Aus der Region Sternenberger rezent",
-     "url": "https://migipedia.migros.ch/de/210498424100"
-    },
-    {
-     "name": "Aus der Region Sternenberger rezent",
-     "url": "https://migipedia.migros.ch/de/210498424800"
-    },
-    {
-     "name": "Aus der Region Sternenberger mild",
-     "url": "https://migipedia.migros.ch/de/210498624100"
-    },
-    {
-     "name": "Aus der Region Sternenberger mild",
-     "url": "https://migipedia.migros.ch/de/210498624800"
-    },
-    {
      "name": "Aus der Region Bergzauber",
      "url": "https://migipedia.migros.ch/de/210534944000"
+    },
+    {
+     "name": "Aus der Region Bergfichtenzauber Käse",
+     "url": "https://migipedia.migros.ch/de/210609042200"
     },
     {
      "name": "Aus der Region Gstaader Bergkäse",
@@ -35444,6 +35466,10 @@
     {
      "name": "Aus der Region Schönengrunder Bergkäse",
      "url": "https://migipedia.migros.ch/de/210616726000"
+    },
+    {
+     "name": "Aus der Region Eiger Bergsteiger",
+     "url": "https://migipedia.migros.ch/de/210621044400"
     },
     {
      "name": "Aus der Region Napf-Bergkäse surchoix",
@@ -35491,7 +35517,7 @@
    "sorts": [
     "halbhartkaese"
    ],
-   "search": "Aus der Region Müller-Thurgau würzig | Aus der Region Küssnachter Käse mittelreif | Aus der Region Altendörfler Käse | Aus der Region Chuscht Redli | Aus der Region Aargauer Traum | Aus der Region Mont Vully | Aus der Region Baselbieter mild | Aus der Region Stockhornmutschli | Aus der Region Kuhkäse Bruschetta | Aus der Region Kuhkäse Botzi Birne | Aus der Region Chasseral Granit | Aus der Region Höhlenkäse | Aus der Region Berner Bauernkäse | Aus der Region Schwyzer surchoix | Aus der Region Rêve du Chasseral | Aus der Region Müetis Chäs Würfeli | Aus der Region Müetis Hartkäse | Aus der Region Flösser höhlengereift | Aus der Region Toggenburger Lust Classic | Aus der Region Eberle Käse | Aus der Region Züri Oberseekäse | Aus der Region Le Jura | Aus der Region Innerschweizer | Aus der Region Züri Grand Cru | Aus der Region Bachtel-Spalt | Aus der Region Der kleine Berner | Aus der Region Chäsitroum | Aus der Region Üse Chäsitroum | Aus der Region Wildmaa Chäs mild | Aus der Region Thurgauer Rahmkäse | Aus der Region Thurgauer Wällechäs | Aus der Region Teufelskerl | Aus der Region Zürioberland Hörnlichäs | Aus der Region Jurakäse Erguel | Aus der Region Entlebucher Rahmkäse | Aus der Region Baselbieter surchoix | Aus der Region Wildbachkäse | Aus der Region L'Armailli | Aus der Region Aletsch grand cru | Aus der Region Jura Rebell | Aus der Region Gotteron Käse | Aus der Region Königskäse reif | Aus der Region Zürcher Rahmkäse | Aus der Region Baselbieter rezent | Aus der Region Holzmichlkäse würzig & cremig | Aus der Region Holzmichl Käse Scheiben | Aus der Region Änneli's Rahmchäs | Aus der Region Noirmont Käse | Der starke Maxx Aus der Region Halbhartkäse | Aus der Region Simmentaler | Aus der Region Tösstaler Räbchäs | Aus der Region A1652 Käse | Aus der Region Gallus Grand Cru | Aus der Region Hochmoor rezent rezent | Aus der Region Napfgenuss | Aus der Region Luthertaler Käse mittelreif | Aus der Region Seeländer 1/2 Fett | Aus der Region Habsburger Ritterkäse | Aus der Region Joggeli Chäs | Aus der Region Die Appenzellerin | Aus der Region St. Galler Rahmkäse | Aus der Region St.Galler Käse | Aus der Region Bündner Steinbock | Aus der Region Steinmandli Käse | Aus der Region Blüemli Chäs | Aus der Region Chilikäse | Aus der Region Kräuterkäse | Aus der Region Frauenkäse | Aus der Region Engelkäse | Aus der Region Toggenburger Vollmilch rezent | Aus der Region Seiler Bratkäse | Aus der Region Le Cremeux Moleson | Aus der Region Mühlibach-Creme",
+   "search": "Aus der Region Müller-Thurgau würzig | Aus der Region Küssnachter Käse mittelreif | Aus der Region Altendörfler Käse | Aus der Region Chuscht Redli | Aus der Region Aargauer Traum | Aus der Region Mont Vully | Aus der Region Baselbieter mild | Aus der Region Stockhornmutschli | Aus der Region Kuhkäse Bruschetta | Aus der Region Kuhkäse Botzi Birne | Aus der Region Alter Schweizer Käse | Aus der Region Chasseral Granit | Aus der Region Höhlenkäse | Aus der Region Berner Bauernkäse | Aus der Region Schwyzer surchoix | Aus der Region Rêve du Chasseral | Aus der Region Müetis Chäs Würfeli | Aus der Region Müetis Hartkäse | Aus der Region Flösser höhlengereift | Aus der Region Toggenburger Lust Classic | Aus der Region Eberle Käse | Aus der Region Züri Oberseekäse | Aus der Region Bischofszeller Nachtwächter | Aus der Region Burg Gryfenberg | Aus der Region Tösstaler | Aus der Region Le Jura | Aus der Region Innerschweizer | Aus der Region Züri Grand Cru | Aus der Region Freiberger Käse | Aus der Region Bachtel-Spalt | Aus der Region Bachtelspalt | Aus der Region Der kleine Berner | Aus der Region Chäsitroum | Aus der Region Üse Chäsitroum | Aus der Region Wildmaa Chäs mild | Aus der Region Thurgauer Rahmkäse | Aus der Region Thurgauer Wällechäs | Aus der Region Teufelskerl | Aus der Region Züri Oberländer | Aus der Region Liechtensteiner nussig | Aus der Region Schangnauer Nusskäse | Aus der Region Zürioberland Hörnlichäs | Aus der Region Jurakäse Erguel | Aus der Region Entlebucher Rahmkäse | Aus der Region Baselbieter surchoix | Aus der Region Wildbachkäse | Aus der Region Roc-Montes | Aus der Region L'Armailli | Aus der Region Aletsch grand cru | Aus der Region Jura Rebell | Aus der Region Gotteron Käse | Aus der Region Hot Chili Käse | Aus der Region Königskäse reif | Aus der Region Ittinger Vesper | Aus der Region Zürcher Rahmkäse | Aus der Region Baselbieter rezent | Aus der Region Sternenberger Rahmkäse | Aus der Region Holzmichlkäse würzig & cremig | Aus der Region Holzmichl Käse Scheiben | Aus der Region Baum-Nussi | Aus der Region Lenker Kräuterkäse | Aus der Region Sternenberger 1/4 fett | Aus der Region Bachtelstein | Aus der Region Bachtelstei | Aus der Region Atzmännig surchoix | Aus der Region Änneli's Rahmchäs | Aus der Region Nonnenstolz | Aus der Region Noirmont Käse | Aus der Region Bachtelsteinkäse | Aus der Region Aletsch Carnotzet | Aus der Region Kleiner Schweizer | Aus der Region Sternenberger Chnoblichäse | Aus der Region Mont Soleil | Aus der Region Simmentaler | Aus der Region Tösstaler Räbchäs | Aus der Region Mt Vully Reserve | Aus der Region Bärlauchkäse | Aus der Region Sternenberger rezent | Aus der Region Sternenberger mild | Aus der Region A1652 Käse | Aus der Region Gallus Grand Cru | Aus der Region Rauchiger Schangnauer | Aus der Region Montchic Creamy | Aus der Region L'Armailli Trueffel | Aus der Region Sternenberger viertelfett | Aus der Region Sternenberger Viertelfett | Aus der Region Trüffelkönigin | Aus der Region Hochmoor rezent rezent | Aus der Region Napfgenuss | Aus der Region Luthertaler Käse mittelreif | Aus der Region Seeländer 1/2 Fett | Aus der Region Franches Montagnes | Aus der Region Le petit Prince | Aus der Region Habsburger Ritterkäse | Aus der Region Grindelwalder Kräuterkäse | Aus der Region Joggeli Chäs | Aus der Region Pfeffer-Thymiankäse | Aus der Region Altendörfler Weinkäse | Aus der Region Die Appenzellerin | Aus der Region Rote Hexe | Aus der Region St. Galler Rahmkäse | Aus der Region St.Galler Käse | Aus der Region Bündner Steinbock | Aus der Region Steinmandli Käse | Aus der Region Blüemli Chäs | Aus der Region Chilikäse | Aus der Region Kräuterkäse | Aus der Region Eberle Junior | Aus der Region Frauenkäse | Aus der Region Engelkäse | Aus der Region Einsiedler Madonna | Aus der Region Rosmarinkäse Schweizer Hartkäse, vollfett, thermisierter Milch | Aus der Region Toggenburger Vollmilch rezent | Aus der Region Weingestein | Aus der Region Seiler Bratkäse | Aus der Region Le Cremeux Moleson | Aus der Region Mühlibach-Creme",
    "links": [
     {
      "name": "Aus der Region Kuhkäse Bruschetta",
@@ -35500,6 +35526,10 @@
     {
      "name": "Aus der Region Kuhkäse Botzi Birne",
      "url": "https://migipedia.migros.ch/de/200733400000"
+    },
+    {
+     "name": "Aus der Region Alter Schweizer Käse",
+     "url": "https://migipedia.migros.ch/de/210102806500"
     },
     {
      "name": "Aus der Region Chasseral Granit",
@@ -35554,6 +35584,18 @@
      "url": "https://migipedia.migros.ch/de/210124322800"
     },
     {
+     "name": "Aus der Region Bischofszeller Nachtwächter",
+     "url": "https://migipedia.migros.ch/de/210124506500"
+    },
+    {
+     "name": "Aus der Region Burg Gryfenberg",
+     "url": "https://migipedia.migros.ch/de/210129006500"
+    },
+    {
+     "name": "Aus der Region Tösstaler",
+     "url": "https://migipedia.migros.ch/de/210136648000"
+    },
+    {
      "name": "Aus der Region Le Jura",
      "url": "https://migipedia.migros.ch/de/210145724300"
     },
@@ -35566,8 +35608,20 @@
      "url": "https://migipedia.migros.ch/de/210153806500"
     },
     {
+     "name": "Aus der Region Freiberger Käse",
+     "url": "https://migipedia.migros.ch/de/210163304500"
+    },
+    {
+     "name": "Aus der Region Freiberger Käse",
+     "url": "https://migipedia.migros.ch/de/210163324000"
+    },
+    {
      "name": "Aus der Region Bachtel-Spalt",
      "url": "https://migipedia.migros.ch/de/210163722100"
+    },
+    {
+     "name": "Aus der Region Bachtelspalt",
+     "url": "https://migipedia.migros.ch/de/210163742800"
     },
     {
      "name": "Aus der Region Der kleine Berner",
@@ -35618,12 +35672,28 @@
      "url": "https://migipedia.migros.ch/de/210414524200"
     },
     {
+     "name": "Aus der Region Züri Oberländer",
+     "url": "https://migipedia.migros.ch/de/210414622100"
+    },
+    {
+     "name": "Aus der Region Züri Oberländer",
+     "url": "https://migipedia.migros.ch/de/210414722800"
+    },
+    {
      "name": "Aus der Region Altendörfler Käse",
      "url": "https://migipedia.migros.ch/de/210417322800"
     },
     {
+     "name": "Aus der Region Liechtensteiner nussig",
+     "url": "https://migipedia.migros.ch/de/210417422100"
+    },
+    {
      "name": "Aus der Region Aare Chäs",
      "url": "https://migipedia.migros.ch/de/210418222400"
+    },
+    {
+     "name": "Aus der Region Schangnauer Nusskäse",
+     "url": "https://migipedia.migros.ch/de/210420704500"
     },
     {
      "name": "Aus der Region Zürioberland Hörnlichäs",
@@ -35663,7 +35733,15 @@
     },
     {
      "name": "Aus der Region Wildbachkäse",
+     "url": "https://migipedia.migros.ch/de/210426106500"
+    },
+    {
+     "name": "Aus der Region Wildbachkäse",
      "url": "https://migipedia.migros.ch/de/210426224800"
+    },
+    {
+     "name": "Aus der Region Roc-Montes",
+     "url": "https://migipedia.migros.ch/de/210428202500"
     },
     {
      "name": "Aus der Region Mont Vully",
@@ -35690,8 +35768,20 @@
      "url": "https://migipedia.migros.ch/de/210434402500"
     },
     {
+     "name": "Aus der Region Hot Chili Käse",
+     "url": "https://migipedia.migros.ch/de/210436602500"
+    },
+    {
      "name": "Aus der Region Königskäse reif",
      "url": "https://migipedia.migros.ch/de/210437824200"
+    },
+    {
+     "name": "Aus der Region Ittinger Vesper",
+     "url": "https://migipedia.migros.ch/de/210439602500"
+    },
+    {
+     "name": "Aus der Region Schangnauer Nusskäse",
+     "url": "https://migipedia.migros.ch/de/210440132400"
     },
     {
      "name": "Aus der Region Zürcher Rahmkäse",
@@ -35722,6 +35812,10 @@
      "url": "https://migipedia.migros.ch/de/210442026300"
     },
     {
+     "name": "Aus der Region Sternenberger Rahmkäse",
+     "url": "https://migipedia.migros.ch/de/210445422800"
+    },
+    {
      "name": "Aus der Region Holzmichlkäse würzig & cremig",
      "url": "https://migipedia.migros.ch/de/210448224200"
     },
@@ -35730,8 +35824,40 @@
      "url": "https://migipedia.migros.ch/de/210448500200"
     },
     {
+     "name": "Aus der Region Baum-Nussi",
+     "url": "https://migipedia.migros.ch/de/210448706500"
+    },
+    {
+     "name": "Aus der Region Lenker Kräuterkäse",
+     "url": "https://migipedia.migros.ch/de/210450502500"
+    },
+    {
+     "name": "Aus der Region Lenker Kräuterkäse",
+     "url": "https://migipedia.migros.ch/de/210450542400"
+    },
+    {
+     "name": "Aus der Region Sternenberger 1/4 fett",
+     "url": "https://migipedia.migros.ch/de/210450906500"
+    },
+    {
+     "name": "Aus der Region Bachtelstein",
+     "url": "https://migipedia.migros.ch/de/210459909500"
+    },
+    {
+     "name": "Aus der Region Bachtelstei",
+     "url": "https://migipedia.migros.ch/de/210459942000"
+    },
+    {
+     "name": "Aus der Region Atzmännig surchoix",
+     "url": "https://migipedia.migros.ch/de/210460442000"
+    },
+    {
      "name": "Aus der Region Änneli's Rahmchäs",
      "url": "https://migipedia.migros.ch/de/210463542400"
+    },
+    {
+     "name": "Aus der Region Nonnenstolz",
+     "url": "https://migipedia.migros.ch/de/210467242400"
     },
     {
      "name": "Aus der Region Der kleine Berner",
@@ -35742,8 +35868,24 @@
      "url": "https://migipedia.migros.ch/de/210472824300"
     },
     {
-     "name": "Der starke Maxx Aus der Region Halbhartkäse",
-     "url": "https://migipedia.migros.ch/de/210477324100"
+     "name": "Aus der Region Bachtelsteinkäse",
+     "url": "https://migipedia.migros.ch/de/210473904500"
+    },
+    {
+     "name": "Aus der Region Aletsch Carnotzet",
+     "url": "https://migipedia.migros.ch/de/210476002500"
+    },
+    {
+     "name": "Aus der Region Kleiner Schweizer",
+     "url": "https://migipedia.migros.ch/de/210477102500"
+    },
+    {
+     "name": "Aus der Region Sternenberger Chnoblichäse",
+     "url": "https://migipedia.migros.ch/de/210479006500"
+    },
+    {
+     "name": "Aus der Region Mont Soleil",
+     "url": "https://migipedia.migros.ch/de/210482924300"
     },
     {
      "name": "Aus der Region Simmentaler",
@@ -35754,12 +35896,68 @@
      "url": "https://migipedia.migros.ch/de/210489244800"
     },
     {
+     "name": "Aus der Region Mt Vully Reserve",
+     "url": "https://migipedia.migros.ch/de/210490902500"
+    },
+    {
+     "name": "Aus der Region Bärlauchkäse",
+     "url": "https://migipedia.migros.ch/de/210495604500"
+    },
+    {
+     "name": "Aus der Region Sternenberger rezent",
+     "url": "https://migipedia.migros.ch/de/210498406500"
+    },
+    {
+     "name": "Aus der Region Sternenberger rezent",
+     "url": "https://migipedia.migros.ch/de/210498424100"
+    },
+    {
+     "name": "Aus der Region Sternenberger rezent",
+     "url": "https://migipedia.migros.ch/de/210498424800"
+    },
+    {
+     "name": "Aus der Region Sternenberger mild",
+     "url": "https://migipedia.migros.ch/de/210498624100"
+    },
+    {
+     "name": "Aus der Region Sternenberger mild",
+     "url": "https://migipedia.migros.ch/de/210498624800"
+    },
+    {
      "name": "Aus der Region A1652 Käse",
      "url": "https://migipedia.migros.ch/de/210520304500"
     },
     {
      "name": "Aus der Region Gallus Grand Cru",
      "url": "https://migipedia.migros.ch/de/210600106500"
+    },
+    {
+     "name": "Aus der Region Liechtensteiner nussig",
+     "url": "https://migipedia.migros.ch/de/210601106500"
+    },
+    {
+     "name": "Aus der Region Rauchiger Schangnauer",
+     "url": "https://migipedia.migros.ch/de/210609742400"
+    },
+    {
+     "name": "Aus der Region Montchic Creamy",
+     "url": "https://migipedia.migros.ch/de/210612222100"
+    },
+    {
+     "name": "Aus der Region L'Armailli Trueffel",
+     "url": "https://migipedia.migros.ch/de/210612300700"
+    },
+    {
+     "name": "Aus der Region Sternenberger viertelfett",
+     "url": "https://migipedia.migros.ch/de/210612322100"
+    },
+    {
+     "name": "Aus der Region Sternenberger Viertelfett",
+     "url": "https://migipedia.migros.ch/de/210621706500"
+    },
+    {
+     "name": "Aus der Region Trüffelkönigin",
+     "url": "https://migipedia.migros.ch/de/210623104400"
     },
     {
      "name": "Aus der Region Hochmoor rezent rezent",
@@ -35782,16 +35980,48 @@
      "url": "https://migipedia.migros.ch/de/210624202500"
     },
     {
+     "name": "Aus der Region Franches Montagnes",
+     "url": "https://migipedia.migros.ch/de/210624326300"
+    },
+    {
+     "name": "Aus der Region Le petit Prince",
+     "url": "https://migipedia.migros.ch/de/210624926300"
+    },
+    {
      "name": "Aus der Region Habsburger Ritterkäse",
      "url": "https://migipedia.migros.ch/de/210625622400"
+    },
+    {
+     "name": "Aus der Region Grindelwalder Kräuterkäse",
+     "url": "https://migipedia.migros.ch/de/210625642400"
     },
     {
      "name": "Aus der Region Joggeli Chäs",
      "url": "https://migipedia.migros.ch/de/210626744400"
     },
     {
+     "name": "Aus der Region Pfeffer-Thymiankäse",
+     "url": "https://migipedia.migros.ch/de/210626944400"
+    },
+    {
+     "name": "Aus der Region Franches Montagnes",
+     "url": "https://migipedia.migros.ch/de/210629722700"
+    },
+    {
+     "name": "Aus der Region Altendörfler Weinkäse",
+     "url": "https://migipedia.migros.ch/de/210629806500"
+    },
+    {
      "name": "Aus der Region Die Appenzellerin",
      "url": "https://migipedia.migros.ch/de/210630006500"
+    },
+    {
+     "name": "Aus der Region Roc-Montes",
+     "url": "https://migipedia.migros.ch/de/210630222700"
+    },
+    {
+     "name": "Aus der Region Rote Hexe",
+     "url": "https://migipedia.migros.ch/de/210630324100"
     },
     {
      "name": "Aus der Region St. Galler Rahmkäse",
@@ -35814,12 +36044,24 @@
      "url": "https://migipedia.migros.ch/de/210632524200"
     },
     {
+     "name": "Aus der Region Trüffelkönigin",
+     "url": "https://migipedia.migros.ch/de/210632644400"
+    },
+    {
+     "name": "Aus der Region Wildbachkäse",
+     "url": "https://migipedia.migros.ch/de/210633306500"
+    },
+    {
      "name": "Aus der Region Chilikäse",
      "url": "https://migipedia.migros.ch/de/210634422100"
     },
     {
      "name": "Aus der Region Kräuterkäse",
      "url": "https://migipedia.migros.ch/de/210635522100"
+    },
+    {
+     "name": "Aus der Region Eberle Junior",
+     "url": "https://migipedia.migros.ch/de/210644306500"
     },
     {
      "name": "Aus der Region Frauenkäse",
@@ -35830,8 +36072,28 @@
      "url": "https://migipedia.migros.ch/de/210652722800"
     },
     {
+     "name": "Aus der Region Einsiedler Madonna",
+     "url": "https://migipedia.migros.ch/de/210654424800"
+    },
+    {
+     "name": "Aus der Region Mont Soleil",
+     "url": "https://migipedia.migros.ch/de/210656142400"
+    },
+    {
+     "name": "Aus der Region Rosmarinkäse Schweizer Hartkäse, vollfett, thermisierter Milch",
+     "url": "https://migipedia.migros.ch/de/210656806500"
+    },
+    {
+     "name": "Aus der Region Gallus Grand Cru",
+     "url": "https://migipedia.migros.ch/de/210656822100"
+    },
+    {
      "name": "Aus der Region Toggenburger Vollmilch rezent",
      "url": "https://migipedia.migros.ch/de/210662306500"
+    },
+    {
+     "name": "Aus der Region Weingestein",
+     "url": "https://migipedia.migros.ch/de/210665906500"
     },
     {
      "name": "Aus der Region Seiler Bratkäse",
@@ -35908,7 +36170,7 @@
    "sorts": [
     "raclette"
    ],
-   "search": "Aus der Region Raclette geräuchert | Aus der Region Raclette Teufelskralle | Aus der Region Raclette du Valais | Aus der Region Raclette Valdor Scheiben | Aus der Region Raclette Nature | Aus der Region Raclette Pfeffer | Aus der Region Zentralwalliser Valdor Raclette | Aus der Region Raclette nature | Aus der Region Aargauer Raclette | Aus der Region Eiger Raclette Pfeffer | Aus der Region Diemtigtaler Raclette | Aus der Region Raclette Paprika | Aus der Region Raclette Urnerboden Scheiben | Aus der Region Raclette Fenchelsamen | Aus der Region Raclette Scheiben Muetis | Aus der Region Raclette Chili, Scheiben | Aus der Region Raclette Scheiben | Aus der Region Raclette Scheiben, Knoblauch | Aus der Region Baselbieter Raclette Scheiben | Aus der Region Baselbieter Raclette | Aus der Region Appenzeller Raclette | Aus der Region Raclette Scheiben, Pfeffer | Aus der Region Raclette Corbier Scheiben | Aus der Region Raclette geräuchert, Scheiben | Aus der Region Raclette Scheiben, Bärlauch | Aus der Region Raclette Tösstaler Schinken Scheiben | Aus der Region Raclette Helvetia geräuchert | Aus der Region Raclette Scheiben, assortiert | Aus der Region Raclette Jalapeno | Aus der Region Bergraclette Paprika | Aus der Region Raclette Chili",
+   "search": "Aus der Region Raclette geräuchert | Aus der Region Raclette Teufelskralle | Aus der Region Raclette du Valais | Aus der Region Raclette Valdor Scheiben | Aus der Region Raclette Nature | Aus der Region Raclette Pfeffer | Aus der Region Raclette Valdor | Aus der Region Valdor Raclette | Aus der Region Zentralwalliser Valdor Raclette | Aus der Region Raclette nature | Aus der Region Raclette Corbier | Aus der Region Raclette Chili | Aus der Region Aargauer Raclette | Aus der Region Trüffelraclette | Aus der Region Seiler Raclettekäse assortiert | Aus der Region Eiger Raclette Pfeffer | Aus der Region Diemtigtaler Raclette | Aus der Region Raclette Paprika | Aus der Region Raclette Urnerboden Scheiben | Aus der Region Raclette Fenchelsamen | Aus der Region Raclette Platte | Aus der Region Raclette Scheiben Muetis | Aus der Region Raclette Chili, Scheiben | Aus der Region Raclette Scheiben | Aus der Region Raclette Scheiben, Knoblauch | Aus der Region Baselbieter Raclette Scheiben | Aus der Region Baselbieter Raclette | Aus der Region Appenzeller Raclette | Aus der Region Raclette Scheiben, Pfeffer | Aus der Region Raclette Corbier Scheiben | Aus der Region Raclette geräuchert, Scheiben | Aus der Region Raclette Scheiben, Bärlauch | Aus der Region Raclette Tösstaler Schinken Scheiben | Aus der Region Raclette Helvetia geräuchert | Aus der Region Raclette Helvetia | Aus der Region Raclette Scheiben, assortiert | Aus der Region Raclette Weisswein | Aus der Region Gourmet Raclette | Aus der Region Raclette Kräuter | Aus der Region Raclette Jalapeno | Aus der Region Bergraclette Paprika | Aus der Region Aus der Region Kräuter Raclette 200g",
    "links": [
     {
      "name": "Aus der Region Raclette du Valais",
@@ -35939,8 +36201,16 @@
      "url": "https://migipedia.migros.ch/de/210413906500"
     },
     {
+     "name": "Aus der Region Raclette Valdor",
+     "url": "https://migipedia.migros.ch/de/210416104000"
+    },
+    {
      "name": "Aus der Region Raclette Block",
      "url": "https://migipedia.migros.ch/de/210418428200"
+    },
+    {
+     "name": "Aus der Region Valdor Raclette",
+     "url": "https://migipedia.migros.ch/de/210427002500"
     },
     {
      "name": "Aus der Region Zentralwalliser Valdor Raclette",
@@ -35951,8 +36221,28 @@
      "url": "https://migipedia.migros.ch/de/210427728400"
     },
     {
+     "name": "Aus der Region Raclette Corbier",
+     "url": "https://migipedia.migros.ch/de/210432628700"
+    },
+    {
+     "name": "Aus der Region Raclette Corbier",
+     "url": "https://migipedia.migros.ch/de/210432728900"
+    },
+    {
+     "name": "Aus der Region Raclette Chili",
+     "url": "https://migipedia.migros.ch/de/210433322400"
+    },
+    {
      "name": "Aus der Region Aargauer Raclette",
      "url": "https://migipedia.migros.ch/de/210448222400"
+    },
+    {
+     "name": "Aus der Region Trüffelraclette",
+     "url": "https://migipedia.migros.ch/de/210449544000"
+    },
+    {
+     "name": "Aus der Region Seiler Raclettekäse assortiert",
+     "url": "https://migipedia.migros.ch/de/210453626200"
     },
     {
      "name": "Aus der Region Raclette geräuchert",
@@ -35981,6 +36271,10 @@
     {
      "name": "Aus der Region Raclette Pfeffer",
      "url": "https://migipedia.migros.ch/de/210474206500"
+    },
+    {
+     "name": "Aus der Region Raclette Platte",
+     "url": "https://migipedia.migros.ch/de/210474400900"
     },
     {
      "name": "Aus der Region Raclette Scheiben Muetis",
@@ -36047,6 +36341,10 @@
      "url": "https://migipedia.migros.ch/de/210626644400"
     },
     {
+     "name": "Aus der Region Raclette Helvetia",
+     "url": "https://migipedia.migros.ch/de/210626844400"
+    },
+    {
      "name": "Aus der Region Raclette Scheiben, assortiert",
      "url": "https://migipedia.migros.ch/de/210642526800"
     },
@@ -36055,12 +36353,28 @@
      "url": "https://migipedia.migros.ch/de/210645100100"
     },
     {
+     "name": "Aus der Region Raclette Weisswein",
+     "url": "https://migipedia.migros.ch/de/210645722200"
+    },
+    {
+     "name": "Aus der Region Gourmet Raclette",
+     "url": "https://migipedia.migros.ch/de/210645822200"
+    },
+    {
+     "name": "Aus der Region Raclette Kräuter",
+     "url": "https://migipedia.migros.ch/de/210650006500"
+    },
+    {
      "name": "Aus der Region Raclette Knoblauch",
      "url": "https://migipedia.migros.ch/de/210662944000"
     },
     {
      "name": "Aus der Region Raclette geräuchert",
      "url": "https://migipedia.migros.ch/de/210663044000"
+    },
+    {
+     "name": "Aus der Region Raclette Paprika",
+     "url": "https://migipedia.migros.ch/de/210663144000"
     },
     {
      "name": "Aus der Region Raclette Pfeffer",
@@ -36073,6 +36387,10 @@
     {
      "name": "Aus der Region Bergraclette Paprika",
      "url": "https://migipedia.migros.ch/de/210665706500"
+    },
+    {
+     "name": "Aus der Region Aus der Region Kräuter Raclette 200g",
+     "url": "https://migipedia.migros.ch/de/210686200100"
     },
     {
      "name": "Aus der Region Raclette Chili",
@@ -36282,6 +36600,10 @@
     },
     {
      "name": "Aus der Region Geisse Walti",
+     "url": "https://migipedia.migros.ch/de/210440702500"
+    },
+    {
+     "name": "Aus der Region Geisse Walti",
      "url": "https://migipedia.migros.ch/de/210458742000"
     },
     {
@@ -36376,7 +36698,7 @@
    "sorts": [
     "pecorino"
    ],
-   "search": "Aus der Region Pecoretta | Aus der Region Faya Käse | Aus der Region Schafrahmli | Aus der Region Schafchäsli Weissschimmel | Aus der Region Schafgenuss",
+   "search": "Aus der Region Pecoretta | Aus der Region Faya Käse | Aus der Region Raclette Schaf | Aus der Region Schafrahmli | Aus der Region Schafchäsli Weissschimmel | Aus der Region Schafgenuss",
    "links": [
     {
      "name": "Aus der Region Pecoretta",
@@ -36389,6 +36711,10 @@
     {
      "name": "Aus der Region Faya Käse",
      "url": "https://migipedia.migros.ch/de/210173444900"
+    },
+    {
+     "name": "Aus der Region Raclette Schaf",
+     "url": "https://migipedia.migros.ch/de/210483024700"
     },
     {
      "name": "Aus der Region Schafrahmli",
@@ -51390,7 +51716,7 @@
    "sorts": [
     "bratwurst"
    ],
-   "search": "Del Maître Aus der Region Schweinsbratwurst | Schweinswurst 80erli | Aus der Region Kräuterbratwürste",
+   "search": "Del Maître Aus der Region Schweinsbratwurst | Aus der Region Würstli 81er Chili | Schweinswurst 80erli | Aus der Region Kräuterbratwürste",
    "links": [
     {
      "name": "Aus der Region Bauernbratwurst",
@@ -51399,6 +51725,10 @@
     {
      "name": "Del Maître Aus der Region Schweinsbratwurst",
      "url": "https://migipedia.migros.ch/de/230100133000"
+    },
+    {
+     "name": "Aus der Region Würstli 81er Chili",
+     "url": "https://migipedia.migros.ch/de/230100133101"
     },
     {
      "name": "Schweinswurst 80erli",
@@ -98448,7 +98778,7 @@
    "sorts": [
     "joghurt"
    ],
-   "search": "Aus der Region Joghurt Himbeer Vanille | Aus der Region Joghurt Erdbeere | Aus der Region Joghurt Nature | Aus der Region Joghurt Apfel & Birne | Aus der Region Joghurt Rhabarber & Vanille | Aus der Region Joghurt Birchermüesli | Aus der Region Joghurt Heidelbeeren",
+   "search": "Aus der Region Joghurt Himbeer Vanille | Aus der Region Joghurt Erdbeere | Aus der Region Joghurt Nature | Aus der Region Joghurt Apfel & Birne | Aus der Region Joghurt Rhabarber & Vanille | Aus der Region Joghurt Beerenmix | Aus der Region Joghurt Birchermüesli | Aus der Region Joghurt Maroni | Aus der Region Joghurt Heidelbeeren",
    "links": [
     {
      "name": "Aus der Region Joghurt Himbeer Vanille",
@@ -98487,8 +98817,20 @@
      "url": "https://migipedia.migros.ch/de/205062100100"
     },
     {
+     "name": "Aus der Region Joghurt Baumnuss",
+     "url": "https://migipedia.migros.ch/de/205064000100"
+    },
+    {
+     "name": "Aus der Region Joghurt Beerenmix",
+     "url": "https://migipedia.migros.ch/de/205070000100"
+    },
+    {
      "name": "Aus der Region Joghurt Birchermüesli",
      "url": "https://migipedia.migros.ch/de/205070100100"
+    },
+    {
+     "name": "Aus der Region Joghurt Maroni",
+     "url": "https://migipedia.migros.ch/de/205080000100"
     },
     {
      "name": "Aus der Region Joghurt Heidelbeeren",
@@ -175460,7 +175802,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Die Artikel «Aus der Region» gibt es nur in einem Teil der Migros-Filialen.",
    "evidence": [
     "https://migipedia.migros.ch/de/210632026000",
     "https://www.migros.ch/de/product/210632026000"
@@ -175469,11 +175811,23 @@
    "sorts": [
     "raclette"
    ],
-   "search": null,
+   "search": "Aus der Region Raclette Aletsch",
    "links": [
     {
      "name": "Raclette Aletsch",
      "url": "https://www.migros.ch/de/product/210632026000"
+    },
+    {
+     "name": "Aus der Region Raclette Aletsch",
+     "url": "https://migipedia.migros.ch/de/210423603000"
+    },
+    {
+     "name": "Aus der Region Raclette Aletsch",
+     "url": "https://migipedia.migros.ch/de/210423604000"
+    },
+    {
+     "name": "Aus der Region Raclette Aletsch",
+     "url": "https://migipedia.migros.ch/de/210423628000"
     }
    ]
   },
@@ -176118,7 +176472,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Die Artikel «Aus der Region» gibt es nur in einem Teil der Migros-Filialen.",
    "evidence": [
     "https://migipedia.migros.ch/de/210503300000",
     "https://www.migros.ch/de/product/210503300000",
@@ -176128,11 +176482,15 @@
    "sorts": [
     "weichkaese"
    ],
-   "search": null,
+   "search": "Baer Aus der Region Baer Hohle Gasse",
    "links": [
     {
      "name": "Baer Hohle Gasse Rahmweichkäse",
      "url": "https://www.migros.ch/de/product/210503300000"
+    },
+    {
+     "name": "Baer Aus der Region Baer Hohle Gasse",
+     "url": "https://migipedia.migros.ch/de/210503500200"
     }
    ],
    "image": {
@@ -190348,7 +190706,7 @@
    "sorts": [
     "salami"
    ],
-   "search": null,
+   "search": "Aus der Region Schwarzwurst | Aus der Region Knoblauchwurst",
    "links": [
     {
      "name": "Aus der Region Kloster Rauchwurst",
@@ -190365,6 +190723,14 @@
     {
      "name": "Aus der Region Bauernwurst",
      "url": "https://migipedia.migros.ch/de/232108000101"
+    },
+    {
+     "name": "Aus der Region Schwarzwurst",
+     "url": "https://migipedia.migros.ch/de/232362840000"
+    },
+    {
+     "name": "Aus der Region Knoblauchwurst",
+     "url": "https://migipedia.migros.ch/de/232363703200"
     }
    ]
   },
@@ -190431,18 +190797,18 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei einem von 19 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei einem von 22 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/232101785800",
     "https://migipedia.migros.ch/de/232320581800",
     "https://migipedia.migros.ch/de/232359301401",
-    "https://migipedia.migros.ch/de/232360022001"
+    "https://migipedia.migros.ch/de/232359302100"
    ],
    "confidence": "medium",
    "sorts": [
     "salami"
    ],
-   "search": "Aus der Region Trockenwurst nature les grands crus | Aus der Region Trockenwurst Kräuter | Aus der Region Pfeffer-Trockenwurst | Spécialité Suisse Aus der Region Marschallstab | Aus der Region Marschallstab geschnitten | Aus der Region Dauerwurst Jura | Spécialité Suisse Aus der Region Greyerzer Knoblauchwurst | Aus der Region Greyerzer Knoblauchwurst | Spécialité Suisse Aus der Region Greyerzer Wurst Josephine | Aus der Region Pave mit Pfeffer geschnitten | Salami Perle Nature | Aus der Region Salami Perle Nature | Aus der Region Salami Perle Chorizo | Salami Sticks Nature | Aus der Region Salami Sticks Nature | Aus der Region Salami Sticks Chorizo",
+   "search": "Aus der Region Apéro Pfefferwurst mini | Aus der Region Trockenwurst nature les grands crus | Aus der Region Trockenwurst Kräuter | Aus der Region Pfeffer-Trockenwurst | Aus der Region Pfefferrohwurst geschnitten | Spécialité Suisse Aus der Region Marschallstab | Aus der Region Marschallstab | Aus der Region Marschallstab geschnitten | Aus der Region Dauerwurst Jura | Spécialité Suisse Aus der Region Greyerzer Knoblauchwurst | Aus der Region Greyerzer Knoblauchwurst | Spécialité Suisse Aus der Region Greyerzer Wurst Josephine | Aus der Region Pave mit Pfeffer geschnitten | Salami Perle Nature | Aus der Region Salami Perle Nature | Aus der Region Salami Perle Chorizo | Salami Sticks Nature | Aus der Region Salami Sticks Nature | Aus der Region Salami Sticks Chorizo",
    "links": [
     {
      "name": "Spécialité Suisse Aus der Region Salami Excellence geschnitten",
@@ -190457,6 +190823,10 @@
      "url": "https://migipedia.migros.ch/de/232359301401"
     },
     {
+     "name": "Aus der Region Apéro Pfefferwurst mini",
+     "url": "https://migipedia.migros.ch/de/232359302100"
+    },
+    {
      "name": "Aus der Region Trockenwurst nature les grands crus",
      "url": "https://migipedia.migros.ch/de/232360022001"
     },
@@ -190469,8 +190839,16 @@
      "url": "https://migipedia.migros.ch/de/232360024001"
     },
     {
+     "name": "Aus der Region Pfefferrohwurst geschnitten",
+     "url": "https://migipedia.migros.ch/de/232361587000"
+    },
+    {
      "name": "Spécialité Suisse Aus der Region Marschallstab",
      "url": "https://migipedia.migros.ch/de/232362604101"
+    },
+    {
+     "name": "Aus der Region Marschallstab",
+     "url": "https://migipedia.migros.ch/de/232362604200"
     },
     {
      "name": "Aus der Region Marschallstab geschnitten",
@@ -190519,6 +190897,77 @@
     {
      "name": "Aus der Region Salami Sticks Chorizo",
      "url": "https://migipedia.migros.ch/de/233001086401"
+    }
+   ]
+  },
+  {
+   "id": "mif8e9c945",
+   "store": "migros",
+   "category": "charcuterie",
+   "fishType": null,
+   "label": "Aus der Region Felderini Sticks",
+   "examples": "Felderini Sticks Milano, Felderini Sticks scharf",
+   "packName": "Aus der Region Felderini Sticks",
+   "origin": null,
+   "kind": "estimate",
+   "grade": null,
+   "points": 36,
+   "aliScore": null,
+   "ratedAs": "CH-Gesetzgebung, Rind",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Herkunft laut Produktangaben: Schweiz (Aus der Region). Angenommen ist das Schweizer Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "evidence": [
+    "https://migipedia.migros.ch/de/233001086101",
+    "https://migipedia.migros.ch/de/233001086201"
+   ],
+   "confidence": "medium",
+   "sorts": [
+    "salami"
+   ],
+   "search": null,
+   "links": [
+    {
+     "name": "Felderini Sticks Milano",
+     "url": "https://migipedia.migros.ch/de/233001086101"
+    },
+    {
+     "name": "Felderini Sticks scharf",
+     "url": "https://migipedia.migros.ch/de/233001086201"
+    }
+   ]
+  },
+  {
+   "id": "mi1d52e78b",
+   "store": "migros",
+   "category": "other_meat",
+   "fishType": null,
+   "label": "Aus der Region Pilatussteak IP-SUISSE",
+   "examples": "Migros Aus der Region Pilatussteak",
+   "packName": "Aus der Region Pilatussteak IP-SUISSE",
+   "origin": null,
+   "kind": "estimate",
+   "grade": null,
+   "points": 23,
+   "aliScore": null,
+   "ratedAs": "IP-Suisse, Schwein",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Trägt IP-SUISSE. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "evidence": [
+    "https://migipedia.migros.ch/de/227250012511"
+   ],
+   "confidence": "medium",
+   "sorts": [],
+   "search": null,
+   "links": [
+    {
+     "name": "Migros Aus der Region Pilatussteak",
+     "url": "https://migipedia.migros.ch/de/227250012511"
     }
    ]
   },
@@ -191333,13 +191782,13 @@
    ]
   },
   {
-   "id": "mib93f8b9d",
+   "id": "mi6ec80b6d",
    "store": "migros",
    "category": "cheese",
    "fishType": null,
-   "label": "Aus der Region Büffelmozzarella",
-   "examples": "Aus der Region Büffelmozzarella Schangnau, Aus der Region Mozzarella Bufflonne",
-   "packName": "Aus der Region Büffelmozzarella",
+   "label": "Aus der Region Büffelkäse und Büffelmozzarella",
+   "examples": "Aus der Region Büffelmozzarella Schangnau, Aus der Region Mozzarella Bufflonne, Aus der Region Mythen Büffel",
+   "packName": "Aus der Region Büffelkäse und Büffelmozzarella",
    "origin": null,
    "kind": "none",
    "grade": null,
@@ -191350,14 +191799,16 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung. Bei einem von 2 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Büffelmilch gibt es keine Bewertung. Bei 2 von 3 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/200610600000",
-    "https://migipedia.migros.ch/de/200611400900"
+    "https://migipedia.migros.ch/de/200611400900",
+    "https://migipedia.migros.ch/de/210427506500"
    ],
    "confidence": "medium",
    "sorts": [
-    "mozzarella"
+    "mozzarella",
+    "halbhartkaese"
    ],
    "search": null,
    "links": [
@@ -191368,6 +191819,10 @@
     {
      "name": "Aus der Region Mozzarella Bufflonne",
      "url": "https://migipedia.migros.ch/de/200611400900"
+    },
+    {
+     "name": "Aus der Region Mythen Büffel",
+     "url": "https://migipedia.migros.ch/de/210427506500"
     }
    ]
   },
@@ -191772,7 +192227,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Aus der Region Raclette Le Tsalè",
-   "examples": "Aus der Region Raclette Le Tsalè geräuchert, Aus der Region Raclette Le Tsale Pfeffer",
+   "examples": "Aus der Region Raclette Le Tsalè geräuchert, Aus der Region Raclette Le Tsale Bärlauch, Aus der Region Raclette Le Tsale pur",
    "packName": "Aus der Region Raclette Le Tsalè",
    "origin": "Schweiz",
    "kind": "derived",
@@ -191787,17 +192242,27 @@
    "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/210690529700",
+    "https://migipedia.migros.ch/de/210690648700",
+    "https://migipedia.migros.ch/de/210690748700",
     "https://migipedia.migros.ch/de/210690848700"
    ],
    "confidence": "high",
    "sorts": [
     "raclette"
    ],
-   "search": null,
+   "search": "Aus der Region Raclette Le Tsale Pfeffer",
    "links": [
     {
      "name": "Aus der Region Raclette Le Tsalè geräuchert",
      "url": "https://migipedia.migros.ch/de/210690529700"
+    },
+    {
+     "name": "Aus der Region Raclette Le Tsale Bärlauch",
+     "url": "https://migipedia.migros.ch/de/210690648700"
+    },
+    {
+     "name": "Aus der Region Raclette Le Tsale pur",
+     "url": "https://migipedia.migros.ch/de/210690748700"
     },
     {
      "name": "Aus der Region Raclette Le Tsale Pfeffer",
@@ -191881,6 +192346,59 @@
     {
      "name": "Aus der Region Tomme zum Grillen mit Speck",
      "url": "https://migipedia.migros.ch/de/210534600000"
+    }
+   ]
+  },
+  {
+   "id": "miff17cc3d",
+   "store": "migros",
+   "category": "cheese",
+   "fishType": null,
+   "label": "Aus der Region Parmino",
+   "examples": "Aus der Region Parmino Hobelrollen, Aus der Region Parmino Spici, Aus der Region Parmino Pronto",
+   "packName": "Aus der Region Parmino",
+   "origin": "Schweiz",
+   "kind": "derived",
+   "grade": "UNBEFRIEDIGEND",
+   "points": 39,
+   "aliScore": null,
+   "ratedAs": "CH-Gesetzgebung, Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 4 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "evidence": [
+    "https://migipedia.migros.ch/de/210183532200",
+    "https://migipedia.migros.ch/de/210182700000",
+    "https://migipedia.migros.ch/de/210183224200",
+    "https://migipedia.migros.ch/de/210183300200"
+   ],
+   "confidence": "medium",
+   "sorts": [
+    "parmesan"
+   ],
+   "search": "Aus der Region Parmino Chili | Aus der Region Parmino Bröckli",
+   "links": [
+    {
+     "name": "Aus der Region Parmino Hobelrollen",
+     "url": "https://migipedia.migros.ch/de/210182700000"
+    },
+    {
+     "name": "Aus der Region Parmino Spici",
+     "url": "https://migipedia.migros.ch/de/210183224200"
+    },
+    {
+     "name": "Aus der Region Parmino Pronto",
+     "url": "https://migipedia.migros.ch/de/210183300200"
+    },
+    {
+     "name": "Aus der Region Parmino Chili",
+     "url": "https://migipedia.migros.ch/de/210183532200"
+    },
+    {
+     "name": "Aus der Region Parmino Bröckli",
+     "url": "https://migipedia.migros.ch/de/210483900200"
     }
    ]
   },
@@ -191999,7 +192517,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Aus der Region Reibkäse",
-   "examples": "Aus der Region Reibkäse, Aus der Region Reibkäsemischung, Aus der Region Parmino Spici",
+   "examples": "Aus der Region Reibkäse, Aus der Region Reibkäsemischung, Aus der Region Appenzeller Reibkäse",
    "packName": "Aus der Region Reibkäse",
    "origin": "Schweiz",
    "kind": "derived",
@@ -192011,18 +192529,18 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 3 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 2 von 4 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/210106000400",
     "https://migipedia.migros.ch/de/210119400300",
-    "https://migipedia.migros.ch/de/210183224200",
-    "https://migipedia.migros.ch/de/210404500100"
+    "https://migipedia.migros.ch/de/210404500100",
+    "https://migipedia.migros.ch/de/210630900800"
    ],
    "confidence": "medium",
    "sorts": [
     "reibkaese"
    ],
-   "search": "Aus der Region Appenzeller Reibkäse | Aus der Region Reibkäse Altendörfler",
+   "search": "Aus der Region Reibkäse Altendörfler",
    "links": [
     {
      "name": "Aus der Region Reibkäse",
@@ -192031,10 +192549,6 @@
     {
      "name": "Aus der Region Reibkäsemischung",
      "url": "https://migipedia.migros.ch/de/210119400300"
-    },
-    {
-     "name": "Aus der Region Parmino Spici",
-     "url": "https://migipedia.migros.ch/de/210183224200"
     },
     {
      "name": "Aus der Region Appenzeller Reibkäse",
@@ -192326,18 +192840,18 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 3 von 4 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 3 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/210436202500",
+    "https://migipedia.migros.ch/de/210686704500",
     "https://migipedia.migros.ch/de/210523302500",
-    "https://migipedia.migros.ch/de/210523622700",
-    "https://migipedia.migros.ch/de/210684902500"
+    "https://migipedia.migros.ch/de/210523622700"
    ],
    "confidence": "medium",
    "sorts": [
     "blauschimmel"
    ],
-   "search": "Aus der Region Freiburger bleu",
+   "search": "Aus der Region Freiburger bleu | Aus der Region Lenker bleu",
    "links": [
     {
      "name": "Aus der Region Blauer Toggenburger",
@@ -192354,6 +192868,10 @@
     {
      "name": "Aus der Region Freiburger bleu",
      "url": "https://migipedia.migros.ch/de/210684902500"
+    },
+    {
+     "name": "Aus der Region Lenker bleu",
+     "url": "https://migipedia.migros.ch/de/210686704500"
     }
    ]
   },
@@ -192569,7 +193087,7 @@
    "category": "cheese",
    "fishType": null,
    "label": "Aus der Region Weichkäse",
-   "examples": "Aus der Region Mont Petit Michel, Aus der Region Tartiflette, Aus der Region Le Bourg Mignon",
+   "examples": "Aus der Region Mont Petit Michel, Aus der Region Seiler Sarnerli, Aus der Region Tartiflette",
    "packName": "Aus der Region Weichkäse",
    "origin": "Schweiz",
    "kind": "derived",
@@ -192581,7 +193099,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 5 von 13 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 6 von 14 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/210503724700",
     "https://migipedia.migros.ch/de/210509900900",
@@ -192592,11 +193110,15 @@
    "sorts": [
     "weichkaese"
    ],
-   "search": "Aus der Region Ittinger Chäsli | Aus der Region Schwarzenburgerli | Aus der Region Weisse Perle | Aus der Region Pavé de la Gruyère | Aus der Region La Duchesse | Aus der Region ADR Pré Fleury | Aus der Region Le Coeur de Moudon | Aus der Region Rahmli Gerzensee | Aus der Region Le Double crème Tentation",
+   "search": "Aus der Region Le Bourg Mignon | Aus der Region Ittinger Chäsli | Aus der Region Schwarzenburgerli | Aus der Region Weisse Perle | Aus der Region Pavé de la Gruyère | Aus der Region La Duchesse | Aus der Region ADR Pré Fleury | Aus der Region Le Coeur de Moudon | Aus der Region Rahmli Gerzensee | Aus der Region Le Double crème Tentation",
    "links": [
     {
      "name": "Aus der Region Mont Petit Michel",
      "url": "https://migipedia.migros.ch/de/210117522700"
+    },
+    {
+     "name": "Aus der Region Seiler Sarnerli",
+     "url": "https://migipedia.migros.ch/de/210431302500"
     },
     {
      "name": "Aus der Region Tartiflette",

@@ -2582,6 +2582,20 @@
     "url": "https://migipedia.migros.ch/de/232108000101",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Schwarzwurst",
+    "ean": "7617027788472",
+    "url": "https://migipedia.migros.ch/de/232362840000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Knoblauchwurst",
+    "ean": "7617027788601",
+    "url": "https://migipedia.migros.ch/de/232363703200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
    }
   ],
   "confidence": "medium",
@@ -2673,7 +2687,7 @@
    "https://migipedia.migros.ch/de/232101785800",
    "https://migipedia.migros.ch/de/232320581800",
    "https://migipedia.migros.ch/de/232359301401",
-   "https://migipedia.migros.ch/de/232360022001"
+   "https://migipedia.migros.ch/de/232359302100"
   ],
   "products": [
    {
@@ -2694,6 +2708,13 @@
     "name": "Aus der Region Apero Trockenwurst mini",
     "ean": "7623186214301",
     "url": "https://migipedia.migros.ch/de/232359301401",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Apéro Pfefferwurst mini",
+    "ean": "7613404638132",
+    "url": "https://migipedia.migros.ch/de/232359302100",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
    },
@@ -2719,9 +2740,23 @@
     "checked": "2026-12-23"
    },
    {
+    "name": "Aus der Region Pfefferrohwurst geschnitten",
+    "ean": "7613404638361",
+    "url": "https://migipedia.migros.ch/de/232361587000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
     "name": "Spécialité Suisse Aus der Region Marschallstab",
     "ean": "7623186211737",
     "url": "https://migipedia.migros.ch/de/232362604101",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Marschallstab",
+    "ean": "7613404638415",
+    "url": "https://migipedia.migros.ch/de/232362604200",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
    },
@@ -2812,7 +2847,84 @@
   ],
   "confidence": "medium",
   "note": "Migipedia: Schweinefleisch und Speck «aus der Region (CH)» oder aus der Schweiz.",
-  "caveat": "Bei einem von 19 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
+  "caveat": "Bei einem von 22 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "charcuterie",
+  "brandLabel": "Aus der Region Felderini Sticks",
+  "sorts": [
+   "salami"
+  ],
+  "examples": [
+   "Felderini Sticks Milano",
+   "Felderini Sticks scharf"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch",
+    "species": "other",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/233001086101",
+   "https://migipedia.migros.ch/de/233001086201"
+  ],
+  "products": [
+   {
+    "name": "Felderini Sticks Milano",
+    "ean": "7623187061164",
+    "url": "https://migipedia.migros.ch/de/233001086101",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Felderini Sticks scharf",
+    "ean": "7623187061065",
+    "url": "https://migipedia.migros.ch/de/233001086201",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Tragen auf Migipedia das Zeichen «Aus der Region», die Zutatenliste und die Tierart fehlen dort."
+ },
+ {
+  "store": "migros",
+  "category": "other_meat",
+  "brandLabel": "Aus der Region Pilatussteak IP-SUISSE",
+  "sorts": [],
+  "examples": [
+   "Migros Aus der Region Pilatussteak"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch",
+    "species": "other",
+    "standard": "IP-Suisse",
+    "origin": "Schweiz (IP-SUISSE, Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/227250012511"
+  ],
+  "products": [
+   {
+    "name": "Migros Aus der Region Pilatussteak",
+    "ean": "7617027605762",
+    "url": "https://migipedia.migros.ch/de/227250012511",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Trägt auf Migipedia die Zeichen IP-SUISSE und «Aus der Region», die Zutatenliste und die Tierart fehlen dort."
  },
  {
   "store": "migros",
@@ -3760,13 +3872,15 @@
  {
   "store": "migros",
   "category": "cheese",
-  "brandLabel": "Aus der Region Büffelmozzarella",
+  "brandLabel": "Aus der Region Büffelkäse und Büffelmozzarella",
   "sorts": [
-   "mozzarella"
+   "mozzarella",
+   "halbhartkaese"
   ],
   "examples": [
    "Aus der Region Büffelmozzarella Schangnau",
-   "Aus der Region Mozzarella Bufflonne"
+   "Aus der Region Mozzarella Bufflonne",
+   "Aus der Region Mythen Büffel"
   ],
   "ingredients": [
    {
@@ -3780,7 +3894,8 @@
   "retailerRule": null,
   "evidence": [
    "https://migipedia.migros.ch/de/200610600000",
-   "https://migipedia.migros.ch/de/200611400900"
+   "https://migipedia.migros.ch/de/200611400900",
+   "https://migipedia.migros.ch/de/210427506500"
   ],
   "products": [
    {
@@ -3796,11 +3911,18 @@
     "url": "https://migipedia.migros.ch/de/200611400900",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Mythen Büffel",
+    "ean": "7613404070000",
+    "url": "https://migipedia.migros.ch/de/210427506500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
    }
   ],
   "confidence": "medium",
-  "note": "Migipedia: Büffelmilch, Zeichen «Aus der Region». Für Büffel hat der STS keine Bewertung.",
-  "caveat": "Bei einem von 2 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
+  "note": "Migipedia: Büffelmilch, beim Mythen Büffel aus dem Namen, Zeichen «Aus der Region». Für Büffel hat der STS keine Bewertung.",
+  "caveat": "Bei 2 von 3 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
  },
  {
   "store": "migros",
@@ -4282,7 +4404,8 @@
   ],
   "examples": [
    "Aus der Region Raclette Le Tsalè geräuchert",
-   "Aus der Region Raclette Le Tsale Pfeffer"
+   "Aus der Region Raclette Le Tsale Bärlauch",
+   "Aus der Region Raclette Le Tsale pur"
   ],
   "ingredients": [
    {
@@ -4296,6 +4419,8 @@
   "retailerRule": null,
   "evidence": [
    "https://migipedia.migros.ch/de/210690529700",
+   "https://migipedia.migros.ch/de/210690648700",
+   "https://migipedia.migros.ch/de/210690748700",
    "https://migipedia.migros.ch/de/210690848700"
   ],
   "products": [
@@ -4303,6 +4428,20 @@
     "name": "Aus der Region Raclette Le Tsalè geräuchert",
     "ean": "7623186500060",
     "url": "https://migipedia.migros.ch/de/210690529700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Raclette Le Tsale Bärlauch",
+    "ean": "7623186501463",
+    "url": "https://migipedia.migros.ch/de/210690648700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Raclette Le Tsale pur",
+    "ean": "7623186500176",
+    "url": "https://migipedia.migros.ch/de/210690748700",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
    },
@@ -4418,6 +4557,75 @@
   ],
   "confidence": "high",
   "note": "Migipedia: Weichkäse und Speck 12 % mit Schweinefleisch aus der Schweiz."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Parmino",
+  "sorts": [
+   "parmesan"
+  ],
+  "examples": [
+   "Aus der Region Parmino Hobelrollen",
+   "Aus der Region Parmino Spici",
+   "Aus der Region Parmino Pronto"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210183532200",
+   "https://migipedia.migros.ch/de/210182700000",
+   "https://migipedia.migros.ch/de/210183224200",
+   "https://migipedia.migros.ch/de/210183300200"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Parmino Hobelrollen",
+    "ean": "7613269021254",
+    "url": "https://migipedia.migros.ch/de/210182700000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Parmino Spici",
+    "ean": "7617027502412",
+    "url": "https://migipedia.migros.ch/de/210183224200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Parmino Pronto",
+    "ean": "7610556000404",
+    "url": "https://migipedia.migros.ch/de/210183300200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Parmino Chili",
+    "ean": "7623186003738",
+    "url": "https://migipedia.migros.ch/de/210183532200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Parmino Bröckli",
+    "ean": "7613269121923",
+    "url": "https://migipedia.migros.ch/de/210483900200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Schweizer Hartkäse aus Rohmilch, eine Alternative zu Parmesan: gewürzt, in Bröckli oder als Hobelrollen.",
+  "caveat": "Bei 4 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
  },
  {
   "store": "migros",
@@ -4596,7 +4804,7 @@
   "examples": [
    "Aus der Region Reibkäse",
    "Aus der Region Reibkäsemischung",
-   "Aus der Region Parmino Spici"
+   "Aus der Region Appenzeller Reibkäse"
   ],
   "ingredients": [
    {
@@ -4611,8 +4819,8 @@
   "evidence": [
    "https://migipedia.migros.ch/de/210106000400",
    "https://migipedia.migros.ch/de/210119400300",
-   "https://migipedia.migros.ch/de/210183224200",
-   "https://migipedia.migros.ch/de/210404500100"
+   "https://migipedia.migros.ch/de/210404500100",
+   "https://migipedia.migros.ch/de/210630900800"
   ],
   "products": [
    {
@@ -4626,13 +4834,6 @@
     "name": "Aus der Region Reibkäsemischung",
     "ean": "7623186450341",
     "url": "https://migipedia.migros.ch/de/210119400300",
-    "seen": "Migipedia 2026-12-23",
-    "checked": "2026-12-23"
-   },
-   {
-    "name": "Aus der Region Parmino Spici",
-    "ean": "7617027502412",
-    "url": "https://migipedia.migros.ch/de/210183224200",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
    },
@@ -4653,7 +4854,7 @@
   ],
   "confidence": "medium",
   "note": "Schweizer Reibkäse der Regionallinie. Kein Tierwohl-Label auf Migipedia.",
-  "caveat": "Bei 3 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+  "caveat": "Bei 2 von 4 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
  },
  {
   "store": "migros",
@@ -5042,9 +5243,9 @@
   "retailerRule": null,
   "evidence": [
    "https://migipedia.migros.ch/de/210436202500",
+   "https://migipedia.migros.ch/de/210686704500",
    "https://migipedia.migros.ch/de/210523302500",
-   "https://migipedia.migros.ch/de/210523622700",
-   "https://migipedia.migros.ch/de/210684902500"
+   "https://migipedia.migros.ch/de/210523622700"
   ],
   "products": [
    {
@@ -5074,11 +5275,18 @@
     "url": "https://migipedia.migros.ch/de/210684902500",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Lenker bleu",
+    "ean": "7613404116791",
+    "url": "https://migipedia.migros.ch/de/210686704500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
    }
   ],
   "confidence": "medium",
   "note": "Schweizer Blauschimmelkäse der Regionallinie. Kein Tierwohl-Label auf Migipedia.",
-  "caveat": "Bei 3 von 4 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+  "caveat": "Bei 3 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
  },
  {
   "store": "migros",
@@ -5402,8 +5610,8 @@
   ],
   "examples": [
    "Aus der Region Mont Petit Michel",
-   "Aus der Region Tartiflette",
-   "Aus der Region Le Bourg Mignon"
+   "Aus der Region Seiler Sarnerli",
+   "Aus der Region Tartiflette"
   ],
   "ingredients": [
    {
@@ -5426,6 +5634,13 @@
     "name": "Aus der Region Mont Petit Michel",
     "ean": "7613404400623",
     "url": "https://migipedia.migros.ch/de/210117522700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Seiler Sarnerli",
+    "ean": "7617027952514",
+    "url": "https://migipedia.migros.ch/de/210431302500",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
    },
@@ -5516,7 +5731,7 @@
   ],
   "confidence": "medium",
   "note": "Schweizer Weichkäse der Regionallinie. Kein Tierwohl-Label auf Migipedia.",
-  "caveat": "Bei 5 von 13 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+  "caveat": "Bei 6 von 14 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
  },
  {
   "store": "migros",
