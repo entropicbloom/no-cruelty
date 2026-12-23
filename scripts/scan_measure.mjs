@@ -53,7 +53,7 @@ try {
       if (list.length) choice = await look({ ...pack, shop: (m.packShop?.(pack)) ?? inShop ?? pack.shop }, list.map(m.candidateLine));
     }
     const res = m.withChoice(names, list, choice);
-    const v = m.verdict ? m.verdict(index, others, pack, res, choice, process.env.LEVEL || undefined) : { sure: res.hits.length > 0 && !res.other, hits: res.hits.length ? res.hits : (res.near ?? []), other: res.other };
+    const v = m.verdict ? m.verdict(index, others, pack, res, choice, { level: process.env.LEVEL || undefined, ask: list.length > 0 && choice == null }) : { sure: res.hits.length > 0 && !res.other, hits: res.hits.length ? res.hits : (res.near ?? []), other: res.other };
     return { ...v, label: r.matches[0]?.entry };
   }
   const COLS = ["richtig", "unsicher, richtiger dabei", "nicht erkannt", "falsch, gleiche Bewertung", "falsche Bewertung"];

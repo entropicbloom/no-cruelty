@@ -64,6 +64,9 @@ export function validBarcode(code: string): boolean {
   return (10 - (sum % 10)) % 10 === check;
 }
 
+/** A code the shop itself made for goods sold by weight */
+const weighed = (code: string) => /^2\d{12}$/.test(code.replace(/\D/g, "").replace(/^0+/, ""));
+
 export function byBarcode(index: ScanProduct[], code: string): ScanProduct[] {
   const c = code.replace(/\D/g, "");
   if (!validBarcode(c)) return [];
@@ -273,9 +276,9 @@ function fit(q: string, t: string): number {
 
 /** Own brands that no other shop sells, and the shops' names. Only what is certain: a brand here outweighs the shop the visitor chose. */
 const OWN: Record<StoreId, RegExp> = {
-  migros: /\b(migros|m classic|mclassic|m budget|mbudget|m check|grill mi|anna ?s best|optigal|lilibiggs|bon chef|valflora|da emilio|farmer ?s best|petit bonheur|spezialite suisse|specialite suisse|v love|cornatur|aus der region fur die region)\b/,
+  migros: /\b(migros|m classic|mclassic|m budget|mbudget|m check|grill mi|anna ?s best|optigal|lilibiggs|bon chef|valflora|da emilio|farmer ?s best|v love|cornatur|aus der region fur die region)\b/,
   coop: /\b(coop|naturaplan|naturafarm|prix garantie|qualite prix|betty bossi|jamadu|pro montagna|zenbu)\b/,
-  aldi: /\b(aldi|milfina|milsani|cucina nobile|saveurs suisses|retour aux sources|snack fun|le gusto|almare|panetteria|golden seafood|golden bridge|mucci|grandessa|back family|asia green)\b/,
+  aldi: /\b(aldi|milfina|milsani|cucina nobile|saveurs suisses|retour aux sources|snack fun|le gusto|almare|golden seafood|golden bridge|mucci|grandessa|back family|asia green)\b/,
   lidl: /\b(lidl|qualite suisse|milbona|chef select|italiamo|dulano|culinea|maestade|gelatelli|kania|vitasia|snack day|cura porc|nixe|fromani)\b/,
   denner: /\b(denner|mmmh)\b/,
 };
@@ -391,9 +394,11 @@ export function findProducts(index: ScanProduct[], others: OtherArticles, pack: 
   if (code.length) {
     // the same barcode in several shops: the one the pack names first
     const shop = packShop(pack) ?? pack.inShop ?? pack.shop;
-    const hits = code.map((product) => ({ product, article: product.l, score: 1, brand: true }));
+    // each shop gives out its weighing codes itself: at another shop the same digits are another article
+    const here = weighed(pack.barcode!) && (packShop(pack) ?? pack.inShop) ? code.filter((p) => p.s === shop) : code;
+    const hits = here.map((product) => ({ product, article: product.l, score: 1, brand: true }));
     hits.sort((a, b) => Number(b.product.s === shop) - Number(a.product.s === shop) || byRating(a.product, b.product));
-    return { by: "barcode", hits };
+    if (hits.length) return { by: "barcode", hits };
   }
   const { hits, others: plain } = byName(index, others, pack);
   const other: ProductResult["other"] = plain[0];
@@ -467,6 +472,17 @@ export interface Verdict {
 export const LEVELS = { streng: { min: 0.62, rival: 0.8 }, mittel: { min: 0.52, rival: 0.88 }, locker: { min: 0.42, rival: 0.95 } };
 const sameRating = (a: ScanProduct, b: ScanProduct) => a.p === b.p && a.a === b.a;
 
+const value = (p: ScanProduct) => p.k !== "none" && (p.p ?? p.a) != null;
+/** Labels that go beyond IP-SUISSE and the like: such an entry need not name the smaller sign too */
+const HIGHER = /\b(bio|demeter|knospe|naturaplan|naturafarm|natura beef|natura veal|kagfreiland|silvestri)\b/;
+const ABROAD = /\b(import|paraguay|uruguay|brasilien|argentin\w*|irish|irland|australien|deutschland|osterreich|ungarn|polen|frankreich|eu)\b/;
+/** The same article but for the sign: one name holds all words of the other, with one more at most. */
+function sameThing(a: ProductHit, b: ProductHit): boolean {
+  const words = (h: ProductHit) => tokens((Object.values(SIGNS) as RegExp[]).reduce((t, re) => t.replace(re, " "), norm(h.article))).filter((t) => !SHOPS.has(t) && t !== "mclassic");
+  const [few, many] = [words(a), words(b)].sort((x, y) => x.length - y.length);
+  return few.length > 0 && many.length - few.length <= 1 && few.every((q) => many.some((t) => fit(q, t) >= 0.9));
+}
+
 /** Whether the pack's own words carry this hit: the brand is the article's, and its name says more than the brand. */
 function carried(index: ScanProduct[], others: OtherArticles, pack: PackText, hit: ProductHit): boolean {
   const { idf } = prepare(index, others);
@@ -494,11 +510,18 @@ function carried(index: ScanProduct[], others: OtherArticles, pack: PackText, hi
   return Math.max(share(article), share(label)) >= 0.4;
 }
 
-/** The answer to show. A wrong rating is worse than a question, so everything open becomes one. */
-export function verdict(index: ScanProduct[], others: OtherArticles, pack: PackText, result: ProductResult, choice: number | null, level: keyof typeof LEVELS = "mittel"): Verdict {
+/**
+ * The answer to show. A wrong rating is worse than a question, so everything open becomes one.
+ * ask: a question at most, because the second look was needed and did not answer, or the pack text is partly borrowed.
+ */
+export function verdict(index: ScanProduct[], others: OtherArticles, pack: PackText, result: ProductResult, choice: number | null, { level = "mittel", ask = false }: { level?: keyof typeof LEVELS; ask?: boolean } = {}): Verdict {
   const printed = packShop(pack);
   const shop = printed && pack.inShop && printed !== pack.inShop ? printed : undefined;
-  if (result.by === "barcode") return { sure: true, hits: result.hits };
+  if (result.by === "barcode") {
+    const here = printed ?? pack.inShop, [first, ...others] = result.hits;
+    const sure = !weighed(pack.barcode ?? "") || (here === first.product.s && others.every((h) => sameRating(h.product, first.product)));
+    return { sure, hits: sure ? result.hits : result.hits.slice(0, 3) };
+  }
   if (result.other) return { sure: false, hits: result.hits.slice(0, 3), other: result.other, shop };
   const [first, ...rest] = result.hits;
   if (!first) return { sure: false, hits: result.near ?? [], shop };
@@ -513,12 +536,18 @@ export function verdict(index: ScanProduct[], others: OtherArticles, pack: PackT
       (h) => h.product.id !== first.product.id && h.product.s === first.product.s && h.product.c === first.product.c && !sameRating(h.product, first.product),
     );
     const own = has(first)[0];
-    const twin = siblings.find((h) => (own ? !has(h).length : has(h).length > 0) && h.score >= first.score * 0.65);
-    if (own && bare && twin && carried(index, others, pack, twin)) return { sure: true, hits: [twin, ...result.hits.filter((h) => h !== first && h.product.id !== twin.product.id)], shop };
-    if (own || (twin && !bare)) return { sure: false, hits: [first, ...(twin ? [twin] : []), ...rest.filter((h) => h.product.id !== twin?.product.id)].slice(0, 3), shop, sign: own ?? has(twin!)[0] };
+    const twins = siblings.filter((h) => (own ? !has(h).length : has(h).length > 0) && h.score >= first.score * 0.65);
+    const swap = own && bare ? twins.find((h) => carried(index, others, pack, h)) : undefined;
+    if (swap && !ask) return { sure: true, hits: [swap, ...result.hits.filter((h) => h !== first && h.product.id !== swap.product.id)], shop };
+    // imported goods differ by more than the sign
+    const twin = twins.find((h) => sameThing(first, h) && ABROAD.test(norm(h.product.l)) === ABROAD.test(norm(first.product.l)));
+    if (twin && (own || !bare)) return { sure: false, hits: [first, twin], shop, sign: own ?? has(twin)[0] };
+    if (own) return { sure: false, hits: result.hits.slice(0, 3), shop, ...(rest.length ? {} : { sign: own }) };
+    // the pack shows a sign the entry does not have: another article, unless its own label asks for more
+    if (seen.length && value(first.product) && !HIGHER.test(norm(`${first.product.l} ${first.article}`))) return { sure: false, hits: result.hits.slice(0, 3), shop };
   }
   const near = rest.filter((h) => !sameRating(h.product, first.product));
   const open = near.some((h) => h.score >= first.score * (choice ? rival + 0.07 : rival) && !(proven && !has(h).some((x) => seen.includes(x))) && carried(index, others, pack, h));
-  if (open || first.score < min || !carried(index, others, pack, first)) return { sure: false, hits: result.hits.slice(0, 3), shop };
+  if (ask || open || first.score < min || !carried(index, others, pack, first)) return { sure: false, hits: result.hits.slice(0, 3), shop };
   return { sure: true, hits: result.hits, shop };
 }

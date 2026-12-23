@@ -79,7 +79,7 @@ export default function StartSearch() {
       )}
       {!all && items.length > FIRST && (
         <button type="button" onClick={() => setAll(true)} className="mt-2 text-[15px] underline decoration-line underline-offset-2">
-          {items.length > 100 ? "Die besten 100 anzeigen" : `Alle ${items.length} anzeigen`}
+          {items.length > 100 ? `100 von ${items.length} anzeigen` : `Alle ${items.length} anzeigen`}
         </button>
       )}
     </section>

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
-import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ScanProduct, type Verdict } from "@/lib/products";
+import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { CameraIcon } from "../components/Animals";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
@@ -25,6 +25,10 @@ interface Found {
   pack: PackText;
   /** null when the barcode was enough and no photo was sent */
   photo: IdentifyResult | null;
+  /** the shop chosen when the photo was taken */
+  at: StoreId | null;
+  /** the text is partly borrowed from a barcode's name: a question at most */
+  ask?: boolean;
   /** the name stands for the barcode in Open Food Facts */
   openFood?: boolean;
   /** a barcode nobody knows, and nothing else to read */
@@ -99,9 +103,11 @@ export default function Scanner() {
   const names = useMemo(() => {
     if (!result) return null;
     const find = (inShop: StoreId | null) => findProducts(result.index.products, result.index.others, { ...result.pack, inShop });
-    const inShop = find(shop);
-    // without a photo there is nothing to fall back on: a shop that lacks the product must not empty the result
-    return inShop.by || result.photo ? inShop : find(null);
+    if (result.photo) return find(shop);
+    // without a photo there is nothing to fall back on: a shop that lacks the product must not change or empty the result
+    const holds = (r: ProductResult) => (result.openFood ? sureByName(result.pack, r) : r.by === "barcode");
+    const here = find(shop);
+    return holds(here) ? here : find(result.at);
   }, [result, shop]);
 
   // after a photo, and only when the names leave it open: ask for a second look at the closest articles
@@ -124,9 +130,10 @@ export default function Scanner() {
   const products = useMemo(() => {
     if (!result || !names || looking) return null;
     const found = withChoice(names, list, choice ?? null);
-    // a name taken from Open Food Facts was checked before it got here (sureByName)
-    if (!result.photo) return { sure: true, hits: found.hits, other: found.other } as Verdict;
-    return verdict(result.index.products, result.index.others, { ...result.pack, inShop: shop }, found, choice ?? null);
+    // a name taken from Open Food Facts was checked (sureByName)
+    if (!result.photo && result.openFood) return { sure: true, hits: found.hits } as Verdict;
+    const pack = { ...result.pack, inShop: result.photo || found.hits.some((h) => h.product.s === shop) ? shop : result.at };
+    return verdict(result.index.products, result.index.others, pack, found, choice ?? null, { ask: result.ask || (list.length > 0 && choice == null) });
   }, [result, names, looking, list, choice, shop]);
   const sureByCode = names?.by === "barcode";
 
@@ -144,6 +151,9 @@ export default function Scanner() {
     setError(null);
     setResult(null);
     setPreview(null);
+    // only for the photo right after the barcode
+    const borrowed = brandOfCode.current;
+    brandOfCode.current = null;
     try {
       const dataUrl = await fileToDataUrl(file);
       const { url: resized } = await resizeImage(dataUrl, 1280);
@@ -152,15 +162,19 @@ export default function Scanner() {
       const index = await loadIndex().catch(() => EMPTY);
       // a barcode we know settles it on the phone, the photo is not sent anywhere
       const barcode = index.products.length > 0 ? await readBarcode((await resizeImage(dataUrl, 2000)).pixels) : null;
-      if (barcode && byBarcode(index.products, barcode).length) {
-        setResult({ index, pack: { barcode }, photo: null });
-        return;
+      if (barcode) {
+        const pack = { barcode, inShop: shop }, known = findProducts(index.products, index.others, pack);
+        // a weighing code without the shop leaves it open: then the pack is read too
+        if (known.by === "barcode" && verdict(index.products, index.others, pack, known, null).sure) {
+          setResult({ index, pack: { barcode }, photo: null, at: shop });
+          return;
+        }
       }
-      const named = barcode ? await nameOf(barcode) : null;
+      const named = barcode && !byBarcode(index.products, barcode).length ? await nameOf(barcode) : null;
       if (named) {
         const pack = { ...named, inShop: shop };
         if (sureByName(pack, findProducts(index.products, index.others, pack))) {
-          setResult({ index, pack: named, photo: null, openFood: true });
+          setResult({ index, pack: named, photo: null, at: shop, openFood: true });
           return;
         }
       }
@@ -174,9 +188,11 @@ export default function Scanner() {
       if (!res.ok || !json.pack) throw new Error(json.error ?? "Das Foto konnte nicht ausgewertet werden.");
       const photo = json as IdentifyResult;
       const legible = !!(photo.pack.name || photo.pack.nameDe);
-      const pack = legible || !named ? { ...photo.pack, brand: photo.pack.brand ?? named?.brand ?? brandOfCode.current } : named;
-      brandOfCode.current = legible ? null : named?.brand ?? null;
-      setResult({ index, pack, photo, openFood: !legible && !!named, unknownCode: !!barcode && !legible });
+      const brand = photo.pack.brand ? null : named?.brand ?? borrowed;
+      const read = { ...photo.pack, barcode: photo.pack.barcode ?? barcode };
+      const pack = legible || !named ? { ...read, brand: photo.pack.brand ?? brand } : named;
+      if (!legible) brandOfCode.current = named?.brand ?? null;
+      setResult({ index, pack, photo, at: shop, ask: !!brand || (!legible && !!named), openFood: !legible && !!named, unknownCode: !!barcode && !legible && !byBarcode(index.products, barcode).length });
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
     } finally {
@@ -302,7 +318,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFo
         <Again onPick={onPick}>Strichcode probieren</Again>
       </div>
     );
-  if (sure) {
+  if (sure && hits.length) {
     const [first, ...rest] = hits;
     return (
       <div className="flex flex-col gap-3">
