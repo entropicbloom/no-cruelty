@@ -171,6 +171,16 @@ try {
     const v = judge({ shop, brand: getName(shop), name, nameDe: name, words: [], labels: [] });
     if (v.sign && v.hits.length > 1) assert(v.hits.length === 2 && v.hits[0].product.c === v.hits[1].product.c && !/Paraguay|Geflügel Bacon/.test(v.hits.map((h) => h.product.l + h.article).join()), `${name}: ${v.hits.map((h) => h.article)}`);
   }
+  // no sign on the pack, only an origin mark: never an import, an organic article or another thing as the answer
+  for (const [brand, name, not] of [["Migros", "Rindsentrecôte", /Paraguay/], ["Migros", "Rindsbratwurst", /Bio/], ["Lidl", "Schweizer Eier Freilandhaltung", /Import/], ["Migros", "Hinterschinken", /Bio/], ["Migros", "Bratspeck", /Bio/], ["Migros", "Aus der Region Rindshuft", /Paraguay/], ["Migros", "Delikatess-Fleischkäse", /Kalb/]]) {
+    const v = judge({ shop: brand.toLowerCase(), brand, name, nameDe: name, words: [], labels: ["CH-Gesetzgebung"] });
+    assert(!v.sure || !not.test(`${v.hits[0].product.l} ${v.hits[0].article}`), `${name}: ${v.hits[0].product.l} [${v.hits[0].article}]`);
+  }
+  const plain = judge({ ...chop, labels: ["CH-Gesetzgebung"] });
+  assert(plain.sure && !/IP-SUISSE/.test(plain.hits[0].product.l), "the same chop without the ladybird");
+  // a weighing code two entries share: the name read on the pack decides
+  assert.match(find({ barcode: ean("213108501234"), inShop: "coop", brand: "Qualité & Prix", name: "MSC Crevetten", nameDe: "Crevetten" }).hits[0].product.l, /Crevetten/);
+  assert(!find({ barcode: ean("213108501234"), name: "Rindshackfleisch", nameDe: "Rindshackfleisch" }).hits.some((h) => /Emmentaler/.test(h.product.l)));
   // words that are no own brand
   for (const pack of [{ name: "Panetteria Italiana Grissini" }, { brand: "Emmi", name: "Spécialité Suisse Raclette" }, { name: "Halba Praliné Petit Bonheur" }]) assert.equal(packShop(pack), null, pack.name);
   // without the second look that was needed: a question

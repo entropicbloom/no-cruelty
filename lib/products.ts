@@ -398,7 +398,12 @@ export function findProducts(index: ScanProduct[], others: OtherArticles, pack: 
     const here = weighed(pack.barcode!) && (packShop(pack) ?? pack.inShop) ? code.filter((p) => p.s === shop) : code;
     const hits = here.map((product) => ({ product, article: product.l, score: 1, brand: true }));
     hits.sort((a, b) => Number(b.product.s === shop) - Number(a.product.s === shop) || byRating(a.product, b.product));
-    if (hits.length) return { by: "barcode", hits };
+    // several articles, or no shop to tell whose code it is: what was read on the pack must agree
+    if (weighed(pack.barcode!) && hits.length && (pack.name || pack.nameDe) && (hits.length > 1 || shop !== hits[0].product.s)) {
+      const read = byName(index, others, pack, 16).hits.map((h) => h.product.id);
+      const agree = hits.filter((h) => read.includes(h.product.id)).sort((a, b) => read.indexOf(a.product.id) - read.indexOf(b.product.id));
+      if (agree.length) return { by: "barcode", hits: agree };
+    } else if (hits.length) return { by: "barcode", hits };
   }
   const { hits, others: plain } = byName(index, others, pack);
   const other: ProductResult["other"] = plain[0];
@@ -535,12 +540,22 @@ export function verdict(index: ScanProduct[], others: OtherArticles, pack: PackT
     const siblings = byName(index, others, pack, 16).hits.filter(
       (h) => h.product.id !== first.product.id && h.product.s === first.product.s && h.product.c === first.product.c && !sameRating(h.product, first.product),
     );
+    // Swiss origin on the pack: an imported article is not it
+    const abroad = (h: ProductHit) => ABROAD.test(norm(h.product.l));
+    if (abroad(first) && (pack.labels ?? []).some((l) => /^ch.gesetzgebung/i.test(l)))
+      return { sure: false, hits: [...siblings.filter((h) => !abroad(h)).slice(0, 2), first], shop };
     const own = has(first)[0];
     const twins = siblings.filter((h) => (own ? !has(h).length : has(h).length > 0) && h.score >= first.score * 0.65);
-    const swap = own && bare ? twins.find((h) => carried(index, others, pack, h)) : undefined;
-    if (swap && !ask) return { sure: true, hits: [swap, ...result.hits.filter((h) => h !== first && h.product.id !== swap.product.id)], shop };
-    // imported goods differ by more than the sign
-    const twin = twins.find((h) => sameThing(first, h) && ABROAD.test(norm(h.product.l)) === ABROAD.test(norm(first.product.l)));
+    // imported goods differ by more than the sign, organic ones too
+    const words = (h: ProductHit) => new Set([...tokens(h.product.l), ...tokens(h.article)]);
+    const kin = (h: ProductHit) => {
+      const [x, y] = [words(first), words(h)];
+      return abroad(h) === abroad(first) && [...MARKS].every((m) => x.has(m) === y.has(m)) && sameThing(first, h);
+    };
+    const twin = twins.find(kin);
+    // no sign, only an origin mark: the twin without the sign
+    if (twin && own && bare && !ask && twin.score >= LEVELS[level].min && carried(index, others, pack, twin))
+      return { sure: true, hits: [twin, ...result.hits.filter((h) => h !== first && h.product.id !== twin.product.id)], shop };
     if (twin && (own || !bare)) return { sure: false, hits: [first, twin], shop, sign: own ?? has(twin)[0] };
     if (own) return { sure: false, hits: result.hits.slice(0, 3), shop, ...(rest.length ? {} : { sign: own }) };
     // the pack shows a sign the entry does not have: another article, unless its own label asks for more

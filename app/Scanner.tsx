@@ -35,7 +35,7 @@ interface Found {
   unknownCode?: boolean;
 }
 /** The last result, for the way back from a product: lost only with a reload. */
-let last: { result: Found; preview: string | null; looks: Looks } | null = null;
+let last: { result: Found; preview: string | null; looks: Looks; shop: StoreId | null } | null = null;
 type Looks = { of: Found | null; choice: Partial<Record<StoreId | "", number | null>> };
 /** A message for the visitor; everything else that goes wrong gets a general one. */
 class Told extends Error {}
@@ -80,7 +80,7 @@ export default function Scanner() {
   const [step, setStep] = useState<string>("");
   const [error, setError] = useState<string | null>(null);
   const [preview, setPreview] = useState<string | null>(() => last?.preview ?? null);
-  const [shop, setShop] = useState<StoreId | null>(null);
+  const [shop, setShop] = useState<StoreId | null>(() => last?.shop ?? null);
   const fileRef = useRef<HTMLInputElement | null>(null);
   /** the brand Open Food Facts names for a barcode we do not know: helps the photo of the front that follows */
   const brandOfCode = useRef<string | null>(null);
@@ -88,8 +88,8 @@ export default function Scanner() {
   /** Answers of the second look for this result, per chosen shop: the shop changes the list. */
   const [looks, setLooks] = useState<Looks>(() => last?.looks ?? { of: null, choice: {} });
   useEffect(() => {
-    last = result && { result, preview, looks };
-  }, [result, preview, looks]);
+    last = result && { result, preview, looks, shop };
+  }, [result, preview, looks, shop]);
   const photoRef = useRef<HTMLButtonElement | null>(null);
 
   // the shop stays chosen for the next pack
@@ -333,7 +333,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFo
         <Again onPick={onPick}>Vorderseite fotografieren</Again>
       </div>
     );
-  const elsewhere = shop && chosen && (
+  const elsewhere = shop && chosen && shop !== chosen && (
     <p className="px-1 text-[15px] leading-snug">
       Das sieht nach {getStore(shop)?.name} aus, nicht nach {getStore(chosen)?.name}.
     </p>
