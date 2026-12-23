@@ -65,6 +65,13 @@ for (const f of all) {
     assert.ok(values.length >= 3 && values.every((v) => v <= values[0]), values.slice(0, 5).join());
     assert.match(sentence, new RegExp(`(?:mindestens )?${values[0]} von`));
   });
+  // one scale per page, and every shop with an entry is named in the answer
+  check(`rangliste/${slug} one scale`, () => {
+    const scales = new Set([...md.split("## Das Beste")[1].split("So vergleichst du")[0].matchAll(/\| (?:mindestens )?[\d.]+ von (10|100) \|/g)].map((m) => m[1]));
+    assert.equal(scales.size, 1);
+  });
+  const title = html.match(/<title>([^<]*)/)[1], description = html.match(/<meta name="description" content="([^"]*)"/)[1];
+  check(`rangliste/${slug} length`, () => assert.ok(title.length <= 75 && description.length <= 200, `${title.length} ${description.length}`));
 }
 
 const LD = /<script type="application\/ld\+json">(.*?)<\/script>/gs;

@@ -219,56 +219,67 @@ for (const s of stores) {
 const slugOf = (c) =>
   c.name.toLowerCase().replaceAll("ä", "ae").replaceAll("ö", "oe").replaceAll("ü", "ue").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const storeName = (i) => stores.find((s) => s.id === i.store).name;
-const named = (i) => (i.label.includes(storeName(i)) ? i.label : `${i.label} (${storeName(i)})`);
-const value = (items) => {
-  const i = items[0], min = i.kind === "floor" ? "mindestens " : "";
-  if (!isSts(i)) return `${min}${i.aliScore} von 10 für die Vorgaben des Zertifikats (Aquatic Life Institute)`;
-  const basis = items.every((x) => x.ratedAs === i.ratedAs && x.kind === i.kind) ? i.ratedAs : null;
-  const own = items.every((x) => x.kind === "direct") && i.grade;
-  return `${min}${Math.round(100 * (1 - i.points / catalog.pointsMax))} von 100${own ? `, «${GRADE[i.grade]}» im STS-Label-Kompass` : basis ? `, bewertet nach ${basis}` : ""}`;
+const isRegional = (i) => /^Aus der Region\b/.test(i.label) || (!!i.links?.length && i.links.every((l) => l.url.includes("//migipedia.migros.ch/")));
+const tied = (a, b) => key(a) === key(b);
+const listUnd = (n) => (n.length < 2 ? n.join("") : `${n.slice(0, -1).join(", ")} und ${n.at(-1)}`);
+const named = (i) => {
+  const hint = [...(i.label.includes(storeName(i)) ? [] : [storeName(i)]), ...(isRegional(i) ? ["nur regional"] : [])];
+  return hint.length ? `${i.label} (${hint.join(", ")})` : i.label;
 };
-/** without the basis, for tables that have a column for it */
-const short = (i) => value([{ ...i, ratedAs: null, grade: null }]).replace(" für die Vorgaben des Zertifikats (Aquatic Life Institute)", "");
+const number = (i) => `${i.kind === "floor" ? "mindestens " : ""}${isSts(i) ? `${Math.round(100 * (1 - i.points / catalog.pointsMax))} von 100` : `${i.aliScore} von 10`}`;
+const value = (items) => {
+  const i = items[0];
+  if (!isSts(i)) return `${number(i)} für die Vorgaben des Zertifikats (Aquatic Life Institute)`;
+  const basis = items.every((x) => x.ratedAs === i.ratedAs && x.kind === i.kind) ? i.ratedAs : null;
+  const own = i.grade && items.every((x) => x.kind === "direct");
+  return `${number(i)}${own ? `, «${GRADE[i.grade]}» im STS-Label-Kompass` : basis ? `, bewertet nach ${basis}` : ""}`;
+};
+const hints = (i) => [isRegional(i) && "nur in einem Teil der Filialen", i.confidence === "low" && "im Sortiment unsicher belegt", i.kind === "floor" && "Mindestwert"].filter(Boolean).join(", ");
 const overall = [];
 for (const c of categories) {
   if (c.collects) continue;
   const all = catalog.items.filter((i) => i.category === c.id);
   const { sts, ali } = split(rank(all));
-  const main = sts.length ? sts : ali;
-  if (main.length < 3) continue;
-  const best = main.filter((i) => key(i) === key(main[0]));
+  const scale = sts.length ? sts : ali;
+  if (scale.length < 3) continue;
+  // among equals: what every branch may have before what only a region has
+  const main = scale.map((it, i) => ({ it, i })).sort((a, b) => (tied(a.it, b.it) ? Number(isRegional(a.it)) - Number(isRegional(b.it)) : 0) || a.i - b.i).map((x) => x.it);
+  const best = main.filter((i) => tied(i, main[0]));
+  const here = stores.filter((s) => all.some((i) => i.store === s.id));
   const names = best.slice(0, best.length === 4 ? 4 : 3).map(named);
   const more = best.length - names.length;
-  const list = more ? `${names.join(", ")} und ${more} weitere` : names.length > 1 ? `${names.slice(0, -1).join(", ")} und ${names.at(-1)}` : names[0];
-  const sentence = `${c.name}, ${stores.length} Läden verglichen: Den höchsten Tierwohl-Wert ${best.length > 1 ? "haben" : "hat"} ${list}, ${best.length > 1 ? "je " : ""}${value(best)}.`;
+  const list = more ? `${names.join(", ")} und ${more} weitere` : listUnd(names);
+  const unsure = best.every((i) => i.confidence === "low") ? " (im Sortiment unsicher belegt)" : "";
+  const sentence = `${c.name} bei ${listUnd(here.map((s) => s.name))}: Den höchsten Tierwohl-Wert ${best.length > 1 ? "haben" : "hat"} ${list}, ${best.length > 1 ? "je " : ""}${value(best)}${unsure}.`;
   const slug = slugOf(c);
-  overall.push({ c, slug, sentence, n: main.length });
+  overall.push({ c, slug, sentence });
   const cell = (t) => String(t ?? "").replaceAll("|", "/");
+  const fish = sts.length ? ali.length : 0, open = all.length - main.length - fish;
+  const left = [fish && `${fish} mit Zuchtfisch (eigene Skala)`, open && `${open} geschätzte oder nicht bewertete`].filter(Boolean);
   const parts = [
-    `# ${c.name} nach Tierwohl: Migros, Coop, Aldi, Lidl und Denner im Vergleich`,
+    `# ${c.name} nach Tierwohl: ${here.length} Läden im Vergleich`,
     "",
     sentence,
     "",
-    `${main.length} bewertete Labels und Marken aus fünf Läden, das Beste zuoberst. ${all.length - main.length} geschätzte oder nicht bewertete Einträge stehen nur in den Listen der Läden. Webseite: ${SITE}/rangliste/${slug}. Methode und alle Quellen: ${SITE}/quellen.md`,
+    `${main.length} bewertete Labels und Marken, das Beste zuoberst.${left.length ? ` Nicht in dieser Liste, nur in denen der Läden: ${listUnd(left)}.` : ""} Webseite: ${SITE}/rangliste/${slug}. Methode und alle Quellen: ${SITE}/quellen.md`,
     "",
     "## Das Beste in jedem Laden",
     "",
     "| Laden | Label | Tierwohl-Wert | Sortiment Stand | Alle Einträge |",
     "|---|---|---|---|---|",
-    ...stores.flatMap((s) => {
-      const own = rank(all.filter((i) => i.store === s.id)), of = split(own), m = of.sts.length ? of.sts : of.ali;
-      if (!m.length) return [];
-      const top = m.filter((i) => key(i) === key(m[0]));
-      return [`| ${s.name} | ${top.slice(0, 3).map((i) => cell(i.label)).join("; ")}${top.length > 3 ? ` und ${top.length === 4 ? "ein weiteres" : `${top.length - 3} weitere`}` : ""} | ${short(top[0])} | ${standOf(s.id, c.id)} | ${SITE}/${s.id}/${c.id}.md |`];
+    ...here.map((s) => {
+      const own = main.filter((i) => i.store === s.id), top = own.filter((i) => tied(i, own[0]));
+      const what = top.length ? `${top.slice(0, 3).map((i) => cell(i.label)).join("; ")}${top.length > 3 ? ` und ${top.length === 4 ? "ein weiteres" : `${top.length - 3} weitere`}` : ""} | ${number(top[0])}` : "kein bewerteter Eintrag | ";
+      return `| ${s.name} | ${what} | ${standOf(s.id, c.id)} | ${SITE}/${s.id}/${c.id}.md |`;
     }),
     "",
     "## Rangliste",
     "",
-    "| Rang | Laden | Label | Tierwohl-Wert | Bewertet als | Quelle der Bewertung | Eintrag |",
-    "|---|---|---|---|---|---|---|",
+    "| Rang | Laden | Label | Tierwohl-Wert | Bewertet als | Quelle der Bewertung | Hinweis | Eintrag |",
+    "|---|---|---|---|---|---|---|---|",
     ...places(main).map(([i, p]) => {
       const src = i.sourceId ? sourceById[i.sourceId] : null;
-      return `| ${p} | ${storeName(i)} | ${cell(i.label)} | ${short(i)} | ${cell(i.ratedAs ?? i.label)} | ${src ? `[${cell(src.name)}](${i.sourceUrl ?? src.url})` : ""} | ${SITE}/${i.store}/${c.id}#${i.id} |`;
+      return `| ${p} | ${storeName(i)} | ${cell(i.label)} | ${number(i)} | ${cell(i.ratedAs ?? i.label)} | ${src ? `[${cell(src.name)}](${i.sourceUrl ?? src.url})` : ""} | ${hints(i)} | ${SITE}/${i.store}/${c.id}#${i.id} |`;
     }),
   ];
   if (catalog.categoryNotes[c.id]) parts.push("", `Hinweis zur Produktgruppe: ${catalog.categoryNotes[c.id]}`);
@@ -345,9 +356,9 @@ ${COMPARE}
 
 ## Ranglisten über alle Läden
 
-Für Fragen wie «Welches Poulet in der Schweiz ist am besten fürs Tierwohl?». Kurzfassung aller Gruppen: ${SITE}/rangliste.md
+Für Fragen wie «Welches Poulet bei Migros, Coop, Aldi, Lidl oder Denner hat am meisten Tierwohl?». Kurzfassung aller Gruppen: ${SITE}/rangliste.md
 
-${overall.map((o) => `- [${o.c.name}, alle Läden](${SITE}/rangliste/${o.slug}.md): ${o.sentence.split(": ").slice(1).join(": ")}`).join("\n")}
+${overall.map((o) => `- [${o.c.name}, alle Läden](${SITE}/rangliste/${o.slug}.md): ${o.sentence}`).join("\n")}
 
 ## Methode und Daten
 

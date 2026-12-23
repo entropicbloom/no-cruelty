@@ -1,4 +1,5 @@
-// The ranking of one product group over all shops (/rangliste/<slug>). scripts/build_agent_docs.mjs writes the same as text.
+// The ranking of one product group over all shops (/rangliste/<slug>).
+// scripts/build_agent_docs.mjs writes the same as text; scripts/test_seo_output.mjs holds the two against each other.
 import { CATEGORIES, GRADE_NAMES, MIN_INDEXED, STORES, getView, itemsOf, norm, ranking, standDate, welfareScore, type Category, type ShopItem } from "./shop";
 
 /** «Käse» → kaese */
@@ -6,46 +7,69 @@ export const slugOf = (c: Category) =>
   norm(c.name.toLowerCase().replaceAll("ä", "ae").replaceAll("ö", "oe").replaceAll("ü", "ue")).replaceAll(" ", "-");
 export const categoryBySlug = (slug: string) => CATEGORIES.find((c) => slugOf(c) === slug);
 
-/** Entries shown after the best ones; the rest is on the pages of the shops */
-export const SHOWN = 40;
+/** Entries shown at least; a tie is never cut, the rest is on the pages of the shops */
+const SHOWN = 40;
+/** Articles only some branches sell (regional Migros goods, known from Migipedia) */
+export const isRegional = (i: ShopItem) => /^Aus der Region\b/.test(i.label) || (!!i.links?.length && i.links.every((l) => l.url.includes("//migipedia.migros.ch/")));
+const tied = (a: ShopItem, b: ShopItem) => a.points === b.points && a.aliScore === b.aliScore && (a.kind === "floor") === (b.kind === "floor");
+export const listDe = (n: string[]) => (n.length < 2 ? n.join("") : `${n.slice(0, -1).join(", ")} und ${n[n.length - 1]}`);
 
-/** Rated entries of all shops, best first, and the best of each shop; undefined when there are too few for a ranking. */
+/** Rated entries of all shops on one scale, best first, and the best of each shop; undefined when there are too few for a ranking. */
 export function overallView(categoryId: string) {
   const view = getView(categoryId);
   // a group that only collects entries of others («High Protein») is no kind of product
   if (!view || view.cat.collects) return undefined;
   const all = STORES.flatMap((s) => itemsOf(s.id, view));
-  const r = ranking(all);
-  if (r.main.length < MIN_INDEXED) return undefined;
-  const perStore = STORES.map((store) => ({ store, best: ranking(itemsOf(store.id, view)).best })).filter((x) => x.best.length > 0);
-  const stands = perStore.map((x) => standDate(x.store.id, categoryId)).sort();
-  return { view, ...r, perStore, open: all.length - r.main.length, from: stands[0], to: stands[stands.length - 1] };
+  const { main: ranked, sts, ali } = ranking(all);
+  if (ranked.length < MIN_INDEXED) return undefined;
+  // among equals: what every branch may have before what only a region has
+  const main = ranked.map((it, i) => ({ it, i })).sort((a, b) => (tied(a.it, b.it) ? Number(isRegional(a.it)) - Number(isRegional(b.it)) : 0) || a.i - b.i).map((x) => x.it);
+  const best = main.filter((i) => tied(i, main[0]));
+  let shown = Math.min(main.length, Math.max(SHOWN, best.length));
+  while (shown < main.length && tied(main[shown], main[shown - 1])) shown++;
+  const stores = STORES.filter((s) => all.some((i) => i.store === s.id));
+  const perStore = stores.map((store) => {
+    const own = main.filter((i) => i.store === store.id);
+    return { store, best: own.filter((i) => tied(i, own[0])) };
+  });
+  const stands = stores.map((s) => standDate(s.id, categoryId)).sort();
+  // farmed fish in a group rated by STS points is on a scale of its own
+  const fish = sts.length ? ali.length : 0;
+  return { view, main, best, shown: main.slice(0, shown), stores, perStore, fish, open: all.length - main.length - fish, from: stands[0], to: stands[stands.length - 1] };
 }
 export type Overall = NonNullable<ReturnType<typeof overallView>>;
 export const OVERALL = CATEGORIES.filter((c) => overallView(c.id));
 
 /** «Naturafarm Kalb (Coop)», but «Migros Bio Poulet» */
-export const named = (it: ShopItem) => {
+export function named(it: ShopItem): string {
   const store = STORES.find((s) => s.id === it.store)!.name;
-  return it.label.includes(store) ? it.label : `${it.label} (${store})`;
-};
+  const hint = [...(it.label.includes(store) ? [] : [store]), ...(isRegional(it) ? ["nur regional"] : [])];
+  return hint.length ? `${it.label} (${hint.join(", ")})` : it.label;
+}
+const number = (it: ShopItem) => `${it.kind === "floor" ? "mindestens " : ""}${it.points == null ? `${it.aliScore} von 10` : `${welfareScore(it.points)} von 100`}`;
 /** «85 von 100, «Sehr gut» im STS-Label-Kompass»: the grade is only the product's own when the label itself is rated */
 export function valueText(items: ShopItem[]): string {
-  const it = items[0], min = it.kind === "floor" ? "mindestens " : "";
-  if (it.points == null) return `${min}${it.aliScore} von 10 für die Vorgaben des Zertifikats (Aquatic Life Institute)`;
+  const it = items[0];
+  if (it.points == null) return `${number(it)} für die Vorgaben des Zertifikats (Aquatic Life Institute)`;
   const basis = items.every((i) => i.ratedAs === it.ratedAs && i.kind === it.kind) ? it.ratedAs : null;
-  const own = items.every((i) => i.kind === "direct");
-  const grade = it.grade && `«${GRADE_NAMES[it.grade]}» im STS-Label-Kompass`;
-  return `${min}${welfareScore(it.points)} von 100${own && grade ? `, ${grade}` : basis ? `, bewertet nach ${basis}` : ""}`;
+  const own = it.grade && items.every((i) => i.kind === "direct");
+  return `${number(it)}${own ? `, «${GRADE_NAMES[it.grade!]}» im STS-Label-Kompass` : basis ? `, bewertet nach ${basis}` : ""}`;
 }
-/** The answer in one sentence, for people, search engines and language models */
-export function answer({ view, best }: Overall): string {
+/** The answer in one sentence, for people, search engines and language models. It names the shops, so that it stays true when quoted alone. */
+export function answer({ view, best, stores }: Overall): string {
   const names = best.slice(0, best.length === 4 ? 4 : 3).map(named);
   const more = best.length - names.length;
-  const list = more ? `${names.join(", ")} und ${more} weitere` : names.length > 1 ? `${names.slice(0, -1).join(", ")} und ${names[names.length - 1]}` : names[0];
-  return `${view.name}, ${STORES.length} Läden verglichen: Den höchsten Tierwohl-Wert ${best.length > 1 ? "haben" : "hat"} ${list}, ${best.length > 1 ? "je " : ""}${valueText(best)}.`;
+  const list = more ? `${names.join(", ")} und ${more} weitere` : listDe(names);
+  const unsure = best.every((i) => i.confidence === "low") ? " (im Sortiment unsicher belegt)" : "";
+  return `${view.name} bei ${listDe(stores.map((s) => s.name))}: Den höchsten Tierwohl-Wert ${best.length > 1 ? "haben" : "hat"} ${list}, ${best.length > 1 ? "je " : ""}${valueText(best)}${unsure}.`;
 }
-export const dateText = (d: string) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
-export const standText = ({ from, to }: Overall) => (from === to ? dateText(to) : `${dateText(from)} bis ${dateText(to)}, je nach Laden`);
+/** The same for a search result: short */
+export function brief({ best }: Overall): string {
+  const two = listDe(best.slice(0, 2).map(named));
+  const list = best.length <= 2 && two.length < 90 ? two : `${named(best[0])}${best.length > 1 ? ` und ${others(best.length - 1)}` : ""}`;
+  return `Höchster Tierwohl-Wert: ${list}, ${number(best[0])}. Rangliste mit Quellen und Datum.`;
+}
 /** «ein weiteres», «3 weitere» */
 export const others = (n: number) => (n === 1 ? "ein weiteres" : `${n} weitere`);
+const dateText = (d: string) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
+export const standText = ({ from, to }: Overall) => (from === to ? dateText(to) : `${dateText(from)} bis ${dateText(to)}, je nach Laden`);

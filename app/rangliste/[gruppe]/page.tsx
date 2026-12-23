@@ -7,9 +7,9 @@ import { Scale } from "../../../components/Rail";
 import { A, Items } from "../../../components/Ranking";
 import { ScoreBox } from "../../../components/ScoreBox";
 import { STORE_LOGO } from "../../../components/StoreLogos";
-import { OVERALL, SHOWN, answer, categoryBySlug, others, overallView, slugOf, standText } from "../../../lib/overall";
-import { SITE, SITE_NAME, pageMetadata, sourcesOf, verdictText } from "../../../lib/seo";
-import { CH_LAW_POINTS, STORES, catalog, getStore } from "../../../lib/shop";
+import { OVERALL, answer, brief, categoryBySlug, listDe, others, overallView, slugOf, standText } from "../../../lib/overall";
+import { SITE, pageMetadata, sourcesOf, verdictText } from "../../../lib/seo";
+import { CH_LAW_POINTS, catalog, getStore } from "../../../lib/shop";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => OVERALL.map((c) => ({ gruppe: slugOf(c) }));
@@ -23,8 +23,8 @@ export function generateMetadata({ params }: { params: { gruppe: string } }) {
   const o = load(params.gruppe);
   if (!o) return {};
   return pageMetadata({
-    title: `${o.view.name} nach Tierwohl: Migros, Coop, Aldi, Lidl und Denner im Vergleich · ${SITE_NAME}`,
-    description: `${answer(o)} Mit Quelle und Datum.`,
+    title: `${o.view.name} nach Tierwohl: ${o.stores.length} Läden im Vergleich`,
+    description: brief(o),
     path: `/rangliste/${params.gruppe}`,
     markdown: `/rangliste/${params.gruppe}.md`,
   });
@@ -33,9 +33,14 @@ export function generateMetadata({ params }: { params: { gruppe: string } }) {
 export default function OverallPage({ params }: { params: { gruppe: string } }) {
   const o = load(params.gruppe);
   if (!o) notFound();
-  const { view, main, best, perStore, open } = o;
-  const rest = main.slice(best.length, Math.max(SHOWN, best.length));
-  const hidden = main.length - best.length - rest.length;
+  const { view, main, shown, stores, perStore, fish, open } = o;
+  const hidden = main.length - shown.length;
+  const without = perStore.filter((x) => !x.best.length).map((x) => x.store.name);
+  const left = [
+    hidden > 0 && `${hidden} mit tieferem Wert`,
+    fish > 0 && `${fish} mit Zuchtfisch (eigene Skala)`,
+    open > 0 && `${open} geschätzte oder nicht bewertete`,
+  ].filter((x): x is string => !!x);
   const sources = sourcesOf(main);
   const url = `${SITE}/rangliste/${params.gruppe}`;
 
@@ -52,7 +57,7 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
       <section className="mt-7">
         <h2 className="mb-1 text-[15px] font-medium text-muted">Das Beste in jedem Laden</h2>
         <ul className="divide-y divide-line">
-          {perStore.map(({ store, best: [first, ...more] }) => (
+          {perStore.filter((x) => x.best.length > 0).map(({ store, best: [first, ...more] }) => (
             <li key={store.id}>
               <Link href={`/${store.id}/${view.id}`} className="flex items-center gap-3 py-2.5">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -66,19 +71,17 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
             </li>
           ))}
         </ul>
+        {without.length > 0 && <p className="mt-2 text-[14px] text-muted">{listDe(without)}: kein bewerteter Eintrag.</p>}
       </section>
 
       <section className="mt-8">
         <h2 className="mb-2 text-[15px] font-medium text-muted">Rangliste über alle Läden</h2>
-        <Items items={[...best, ...rest]} shops />
+        <Items items={shown} shops />
       </section>
 
       <p className="mt-4 text-[14.5px] leading-snug text-muted">
-        {hidden > 0 && `${hidden} weitere mit tieferem Wert `}
-        {hidden > 0 && open > 0 && "und "}
-        {open > 0 && `${open} geschätzte oder nicht bewertete Einträge `}
-        {hidden + open > 0 && "stehen in den Listen der Läden: "}
-        {STORES.map((s, i) => (
+        {left.length > 0 ? `Weitere Einträge, ${listDe(left)}, stehen in den Listen der Läden: ` : "Die Listen der Läden: "}
+        {stores.map((s, i) => (
           <span key={s.id}>
             {i > 0 && ", "}
             <Link href={`/${s.id}/${view.id}`} className={A}>
@@ -138,14 +141,14 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
         data={{
           "@context": "https://schema.org",
           "@type": "ItemList",
-          name: `${view.name} nach Tierwohl, Migros, Coop, Aldi, Lidl und Denner im Vergleich`,
+          name: `${view.name} nach Tierwohl bei ${listDe(stores.map((s) => s.name))}`,
           description: answer(o),
           url,
           inLanguage: "de-CH",
           dateModified: o.to,
           itemListOrder: "https://schema.org/ItemListOrderDescending",
-          numberOfItems: best.length + rest.length,
-          itemListElement: [...best, ...rest].map((it, i) => ({
+          numberOfItems: shown.length,
+          itemListElement: shown.map((it, i) => ({
             "@type": "ListItem",
             position: i + 1,
             name: `${it.label} (${getStore(it.store)?.name})`,
