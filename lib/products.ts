@@ -71,7 +71,8 @@ export function byBarcode(index: ScanProduct[], code: string): ScanProduct[] {
   const exact = index.filter((p) => p.e?.includes(key));
   if (exact.length) return exact;
   // 13 digits starting with 2: made by the shop for goods sold by weight, the last ones hold the price
-  if (key.length === 13 && key[0] === "2") return index.filter((p) => p.e?.some((e) => e.length === 13 && e.startsWith(key.slice(0, 7))));
+  // (2000000... is a filler several shops use, it names no article)
+  if (key.length === 13 && key[0] === "2" && !key.startsWith("2000000")) return index.filter((p) => p.e?.some((e) => e.length === 13 && e.startsWith(key.slice(0, 7))));
   return [];
 }
 
@@ -187,6 +188,20 @@ const tokens = (s: string) => {
   return [...out];
 };
 
+/** Signs that tell two otherwise equal articles of a shop apart, and with them the rating. */
+const SIGNS = {
+  "IP-SUISSE": /\b(ip suisse|ips|terrasuisse|terra suisse)\b/,
+  "Terra Natura": /\bterra natura\b/,
+  ASC: /\b(asc|aquaculture stewardship council)\b/,
+  "Cura Porc": /\bcura porc\b/,
+};
+export type Sign = keyof typeof SIGNS;
+const signs = (text: string) => (Object.keys(SIGNS) as Sign[]).filter((k) => SIGNS[k].test(norm(text)));
+/** The signs read on the pack itself */
+const packSigns = (pack: PackText) => signs([pack.brand, pack.name, ...(pack.words ?? []), ...(pack.labels ?? [])].join(" "));
+/** The signs an entry stands for («ohne ASC-Logo» is none) */
+export const hitSigns = (p: ScanProduct, article: string) => signs(`${p.l} ${article}`.replace(/ohne [\w-]+/gi, ""));
+
 interface Variant {
   /** null: an article without an entry */ product: ScanProduct | null;
   store: StoreId;
@@ -201,7 +216,7 @@ interface Prepared {
   shops: Map<string, Set<StoreId>>;
 }
 /** Weights, tuned on photos and barcode names (scripts/scan_eval.mjs) */
-const T = { nameDe: 0.7, words: 0.4, label: 0.2, foreign: 0.3, pack: 0.55, own: 0.94, brand: 0.7, shop: 0.8, chosen: 0.7, full: 11, unknown: 4, bio: 0.8, mark: 0.9, vegan: 0.6, min: 0.42, other: 1.04 };
+const T = { nameDe: 0.7, words: 0.4, label: 0.2, foreign: 0.3, pack: 0.55, own: 0.94, brand: 0.7, shop: 0.8, chosen: 0.7, full: 11, unknown: 4, bio: 0.8, mark: 0.9, sign: 0.85, vegan: 0.6, min: 0.42, other: 1.04 };
 const cache = new WeakMap<ScanProduct[], Prepared>();
 const SHOPS = new Set(["migros", "coop", "aldi", "lidl", "denner"]);
 
@@ -256,8 +271,26 @@ function fit(q: string, t: string): number {
   return 0;
 }
 
-/** The shop: where the visitor says to be, else a brand only one shop carries (Maestade: Lidl), else what the model saw. */
+/** Own brands that no other shop sells, and the shops' names. Only what is certain: a brand here outweighs the shop the visitor chose. */
+const OWN: Record<StoreId, RegExp> = {
+  migros: /\b(migros|m classic|mclassic|m budget|mbudget|m check|grill mi|anna ?s best|optigal|lilibiggs|bon chef|valflora|da emilio|farmer ?s best|petit bonheur|spezialite suisse|specialite suisse|v love|cornatur|aus der region fur die region)\b/,
+  coop: /\b(coop|naturaplan|naturafarm|prix garantie|qualite prix|betty bossi|jamadu|pro montagna|zenbu)\b/,
+  aldi: /\b(aldi|milfina|milsani|cucina nobile|saveurs suisses|retour aux sources|snack fun|le gusto|almare|panetteria|golden seafood|golden bridge|mucci|grandessa|back family|asia green)\b/,
+  lidl: /\b(lidl|qualite suisse|milbona|chef select|italiamo|dulano|culinea|maestade|gelatelli|kania|vitasia|snack day|cura porc|nixe|fromani)\b/,
+  denner: /\b(denner|mmmh)\b/,
+};
+/** The shop the printed brand or name belongs to, null when it says nothing or several. */
+export function packShop(pack: PackText): StoreId | null {
+  const by = (text: string) => (Object.keys(OWN) as StoreId[]).filter((s) => OWN[s].test(norm(text)));
+  const found = by(`${pack.brand ?? ""} ${pack.name ?? ""}`);
+  // the labels only when brand and name are silent
+  const shops = found.length ? found : by((pack.labels ?? []).join(" "));
+  return shops.length === 1 ? shops[0] : null;
+}
+/** The shop the search goes by: the pack's own brand, else where the visitor is, else a brand only one shop carries (Alpina: Aldi), else what the model saw. */
 function shopOf(pack: PackText, shops: Map<string, Set<StoreId>>): string | null {
+  const printed = packShop(pack);
+  if (printed) return printed;
   if (pack.inShop) return pack.inShop;
   const own = tokens(pack.brand ?? "").filter((t) => t.length > 3 && shops.get(t)?.size === 1);
   const found = new Set(own.map((t) => [...shops.get(t)!][0]));
@@ -267,7 +300,7 @@ function shopOf(pack: PackText, shops: Map<string, Set<StoreId>>): string | null
 export function byName(index: ScanProduct[], others: OtherArticles, pack: PackText, max = 6): { hits: ProductHit[]; others: NonNullable<ProductResult["other"]>[] } {
   if (NOT_FOOD.test(`${pack.name ?? ""} ${pack.nameDe ?? ""}`)) return { hits: [], others: [] };
   const { variants, idf, shops } = prepare(index, others);
-  const shop = shopOf(pack, shops);
+  const shop = shopOf(pack, shops), firm = !!(packShop(pack) ?? pack.inShop), seen = packSigns(pack);
   // words of the pack with their weight: the brand and the name say most
   const weight = new Map<string, number>();
   const add = (s: string | null | undefined, w: number) => {
@@ -331,7 +364,9 @@ export function byName(index: ScanProduct[], others: OtherArticles, pack: PackTe
     const hasBrand = brand.some((b) => toks.some((t) => fit(b, t)));
     // shops sell one product under several own brands, and their lists often leave the brand out
     if (brand.length && !hasBrand) score *= shop === v.store ? T.own : T.brand;
-    if (shop && shop !== v.store) score *= pack.inShop ? T.chosen : T.shop;
+    if (shop && shop !== v.store) score *= firm ? T.chosen : T.shop;
+    // a sign on the pack: not the twin without it
+    if (seen.length && v.product && shop === v.store && !seen.some((x) => hitSigns(v.product!, v.article).includes(x))) score *= T.sign;
     for (const m of MARKS) if (packWords.has(m) !== toks.includes(m)) score *= m === "bio" ? T.bio : m === "vegan" ? T.vegan : T.mark;
     // the pack shows every word of a telling name, brand included: that is enough, whatever else it says
     const sameMarks = [...MARKS].every((m) => packWords.has(m) === toks.includes(m));
@@ -355,7 +390,7 @@ export function findProducts(index: ScanProduct[], others: OtherArticles, pack: 
   const code = pack.barcode ? byBarcode(index, pack.barcode) : [];
   if (code.length) {
     // the same barcode in several shops: the one the pack names first
-    const shop = pack.inShop ?? pack.shop;
+    const shop = packShop(pack) ?? pack.inShop ?? pack.shop;
     const hits = code.map((product) => ({ product, article: product.l, score: 1, brand: true }));
     hits.sort((a, b) => Number(b.product.s === shop) - Number(a.product.s === shop) || byRating(a.product, b.product));
     return { by: "barcode", hits };
@@ -418,4 +453,72 @@ export function withChoice(names: ProductResult, list: Candidate[], choice: numb
   if (!c) return names;
   if (!c.hit) return { by: "name", hits: names.hits, other: { store: c.store, article: c.article, score: 1 } };
   return { by: "name", hits: [c.hit, ...names.hits.filter((h) => h.product.id !== c.hit!.product.id)] };
+}
+
+/** What the page says about a pack: one product, or a question. */
+export interface Verdict {
+  /** false: the hits are shown as a question, without an answer */ sure: boolean;
+  hits: ProductHit[];
+  other?: ProductResult["other"];
+  /** the pack belongs to another shop than the one chosen */ shop?: StoreId;
+  /** the open question is whether the pack carries this sign */ sign?: Sign;
+}
+/** How careful: score needed, and how close a rival with another rating may come. Measured in research/scan-tests. */
+export const LEVELS = { streng: { min: 0.62, rival: 0.8 }, mittel: { min: 0.52, rival: 0.88 }, locker: { min: 0.42, rival: 0.95 } };
+const sameRating = (a: ScanProduct, b: ScanProduct) => a.p === b.p && a.a === b.a;
+
+/** Whether the pack's own words carry this hit: the brand is the article's, and its name says more than the brand. */
+function carried(index: ScanProduct[], others: OtherArticles, pack: PackText, hit: ProductHit): boolean {
+  const { idf } = prepare(index, others);
+  const printed = packShop(pack), brand = tokens(pack.brand ?? "");
+  const article = tokens(hit.article), label = tokens(hit.product.l);
+  const isBrand = (t: string) => brand.some((b) => fit(b, t) >= 0.9) || SHOPS.has(t);
+  // another shop's own brand is another product; a brand the article does not carry too, unless it is the shop's own one
+  if (printed && printed !== hit.product.s) return false;
+  if (!printed && brand.length && !hit.brand) return false;
+  // «M-Budget» on the pack and not in the article: the shops' lists often leave it out, so only the name can make up for it
+  if (printed && !hit.brand && hit.score < 0.75) return false;
+  // no brand to read: the shop must be known, or the name fit almost word for word
+  const where = pack.inShop ?? pack.shop;
+  if (!printed && !brand.length && hit.score < (where === hit.product.s ? 0.6 : 0.88)) return false;
+  const said = [...tokens(pack.name ?? ""), ...tokens(pack.nameDe ?? "")];
+  const more = tokens(pack.name ?? "").filter((t) => !isBrand(t));
+  const share = (toks: string[]) => {
+    const own = toks.filter((t) => !isBrand(t));
+    // «Yakult», «Kiri»: the brand is the product
+    if (!own.length) return 1;
+    const sum = (l: string[]) => l.reduce((n, t) => n + (idf.get(t) ?? T.unknown), 0);
+    return sum(own.filter((t) => said.some((q) => fit(q, t) >= 0.6))) / sum(own);
+  };
+  if (!more.length && label.some((t) => !isBrand(t))) return false;
+  return Math.max(share(article), share(label)) >= 0.4;
+}
+
+/** The answer to show. A wrong rating is worse than a question, so everything open becomes one. */
+export function verdict(index: ScanProduct[], others: OtherArticles, pack: PackText, result: ProductResult, choice: number | null, level: keyof typeof LEVELS = "mittel"): Verdict {
+  const printed = packShop(pack);
+  const shop = printed && pack.inShop && printed !== pack.inShop ? printed : undefined;
+  if (result.by === "barcode") return { sure: true, hits: result.hits };
+  if (result.other) return { sure: false, hits: result.hits.slice(0, 3), other: result.other, shop };
+  const [first, ...rest] = result.hits;
+  if (!first) return { sure: false, hits: result.near ?? [], shop };
+  const { min, rival } = LEVELS[level];
+  // the shop sells the same thing with and without a sign, and the sign decides the rating: only what was read on the pack counts
+  const seen = packSigns(pack), has = (h: ProductHit) => hitSigns(h.product, h.article);
+  const proven = has(first).some((x) => seen.includes(x));
+  // the model names the law of the origin only when it saw an origin mark and no label
+  const bare = !seen.length && (pack.labels ?? []).some((l) => /^(ch|eu).gesetzgebung/i.test(l));
+  if (!proven) {
+    const siblings = byName(index, others, pack, 16).hits.filter(
+      (h) => h.product.id !== first.product.id && h.product.s === first.product.s && h.product.c === first.product.c && !sameRating(h.product, first.product),
+    );
+    const own = has(first)[0];
+    const twin = siblings.find((h) => (own ? !has(h).length : has(h).length > 0) && h.score >= first.score * 0.65);
+    if (own && bare && twin && carried(index, others, pack, twin)) return { sure: true, hits: [twin, ...result.hits.filter((h) => h !== first && h.product.id !== twin.product.id)], shop };
+    if (own || (twin && !bare)) return { sure: false, hits: [first, ...(twin ? [twin] : []), ...rest.filter((h) => h.product.id !== twin?.product.id)].slice(0, 3), shop, sign: own ?? has(twin!)[0] };
+  }
+  const near = rest.filter((h) => !sameRating(h.product, first.product));
+  const open = near.some((h) => h.score >= first.score * (choice ? rival + 0.07 : rival) && !(proven && !has(h).some((x) => seen.includes(x))) && carried(index, others, pack, h));
+  if (open || first.score < min || !carried(index, others, pack, first)) return { sure: false, hits: result.hits.slice(0, 3), shop };
+  return { sure: true, hits: result.hits, shop };
 }

@@ -38,3 +38,10 @@ details > summary::-webkit-details-marker { display: none; }
   background: linear-gradient(45deg, transparent 43%, #1e2b23 43%, #1e2b23 57%, transparent 57%),
     linear-gradient(-45deg, transparent 43%, #1e2b23 43%, #1e2b23 57%, transparent 57%);
 }
+
+/* While a photo is being read: one line of text that changes, one thin line that moves. */
+.scan-step { animation: scan-in 0.4s ease-out; }
+.scan-line { transform-origin: left; animation: scan-run 2.4s ease-in-out infinite; }
+@keyframes scan-in { from { opacity: 0; } }
+@keyframes scan-run { 0% { transform: scaleX(0); } 60%, 100% { transform: scaleX(1); } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .scan-step, .scan-line { animation: none; } }

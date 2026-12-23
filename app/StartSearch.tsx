@@ -1,0 +1,87 @@
+"use client";
+
+import Link from "next/link";
+import { useDeferredValue, useMemo, useState } from "react";
+import type { ScanProduct } from "@/lib/products";
+import { STORE_LOGO } from "../components/StoreLogos";
+import { getStore, norm, type StoreId } from "../lib/base";
+import { search, type SearchIndex, type SearchItem } from "../lib/search";
+import { Score } from "./[store]/CategoryPicker";
+
+const FIRST = 8;
+type Item = SearchItem & { s: StoreId };
+
+/** Text search over all shops. The index is that of the scanner (about 0.4 MB compressed), loaded when the field is used. */
+export default function StartSearch() {
+  const [index, setIndex] = useState<SearchIndex | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [q, setQ] = useState("");
+  const [all, setAll] = useState(false);
+  const query = useDeferredValue(q);
+  const typed = query.trim().length > 1;
+
+  async function load() {
+    if (index) return;
+    try {
+      const products = (await import("@/data/scan-products.json")).default as unknown as ScanProduct[];
+      const value = (p: ScanProduct) => p.p ?? (p.a != null ? 54 - p.a * 5.4 : 99);
+      const items: Item[] = products
+        .filter((p) => !p.gone)
+        .sort((x, y) => value(x) - value(y))
+        .map((p) => ({ id: p.id, s: p.s, cat: p.c, label: p.l, t: norm((p.n ?? []).join(" ")), k: p.k, g: p.g, p: p.p, a: p.a }));
+      setIndex({ cats: {}, sorts: {}, items });
+      setFailed(false);
+    } catch {
+      setFailed(true);
+    }
+  }
+  const r = useMemo(() => (index && typed ? search(index, query) : null), [index, typed, query]);
+  const items = (r?.items ?? []) as Item[];
+
+  return (
+    <section aria-label="Suche">
+      <label className="flex items-center gap-3 border-b-2 border-ink pb-2">
+        <span className="sr-only">Produkt, Marke oder Label suchen</span>
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden className="shrink-0">
+          <circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" strokeWidth="1.8" />
+          <path d="m13 13 5.5 5.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+        </svg>
+        <input
+          type="search"
+          value={q}
+          onFocus={() => void load()}
+          onChange={(e) => {
+            void load();
+            setQ(e.target.value);
+            setAll(false);
+          }}
+          autoComplete="off"
+          placeholder="Oder Produkt suchen"
+          className="search-input w-full bg-transparent text-[18px] outline-none placeholder:text-muted"
+        />
+      </label>
+      {typed && failed && <p className="mt-4 text-[15px] text-muted">Die Suche konnte nicht geladen werden. Bitte nochmals tippen.</p>}
+      {r && r.corrected && <p className="mt-4 text-[15px] text-muted">Nichts zu «{query.trim()}». Ähnlich geschrieben:</p>}
+      {r && items.length === 0 && <p className="mt-4 text-[15px] text-muted">Zu «{query.trim()}» haben wir nichts erfasst.</p>}
+      {items.length > 0 && (
+        <ul className="mt-1 divide-y divide-line">
+          {(all ? items.slice(0, 100) : items.slice(0, FIRST)).map((it) => (
+            <li key={it.id}>
+              <Link href={`/${it.s}/${it.cat}#${it.id}`} className="flex items-center gap-3 py-3">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={STORE_LOGO[it.s]} alt={getStore(it.s)?.name} className="h-5 w-12 shrink-0 object-contain object-left" />
+                <span className="min-w-0 flex-1 text-[16.5px] font-medium leading-snug">{it.label}</span>
+                <Score it={it} />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+      {!all && items.length > FIRST && (
+        <button type="button" onClick={() => setAll(true)} className="mt-2 text-[15px] underline decoration-line underline-offset-2">
+          {items.length > 100 ? "Die besten 100 anzeigen" : `Alle ${items.length} anzeigen`}
+        </button>
+      )}
+    </section>
+  );
+}

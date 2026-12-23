@@ -14,7 +14,7 @@ try {
     const js = ts.transpileModule(readFileSync(`lib/${f}.ts`, "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
     writeFileSync(join(tmp, `${f}.mjs`), js.replace('from "./base"', 'from "./base.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
   }
-  const { findProducts, byBarcode, validBarcode, sureByName, settled, candidates, candidateLine, withChoice } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
+  const { findProducts, byBarcode, validBarcode, sureByName, settled, candidates, candidateLine, withChoice, verdict, packShop } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
   const raw = readFileSync("data/scan-products.json"), rawOthers = readFileSync("data/scan-others.json");
   const index = JSON.parse(raw), others = JSON.parse(rawOthers);
   const find = (pack) => findProducts(index, others, pack);
@@ -103,6 +103,12 @@ try {
     const hits = find({ barcode: code }).hits.filter((h) => !h.product.gone);
     for (let i = 1; i < hits.length; i++) assert((hits[i - 1].product.p ?? 0) >= (hits[i].product.p ?? 0), `${code}: worse rating first`);
   }
+  // weighing labels: the first seven digits name the article, price or weight follow
+  const ean = (d) => d + ((10 - ([...d].reduce((n, x, i) => n + x * (i % 2 ? 3 : 1), 0) % 10)) % 10);
+  const weighed = index.flatMap((p) => (p.e ?? []).filter((e) => e.length === 13 && e[0] === "2" && !e.startsWith("2000000")).map((e) => [p, e]));
+  assert(weighed.length > 400);
+  for (const [p, e] of weighed) assert(find({ barcode: ean(`${e.slice(0, 7)}01234`) }).hits.some((h) => h.product.s === p.s), `${e}: with a price`);
+  assert.equal(byBarcode(index, ean("200000001234")).length, 0, "the filler code names nothing");
   // entries without a page of their own carry their basis and source with them
   for (const p of index) if (p.gone && p.p != null) assert(p.u && (p.r || p.t), `${p.id} ${p.l}: basis and source`);
   // the second look: only when the names leave it open
@@ -134,6 +140,23 @@ try {
     assert(list.length <= MAX_CANDIDATES);
     assert.match(chooseRequest("{}", ["a", "b"]).messages[0].content, /\n1\. a\n2\. b$/);
   }
+  // the verdict: what the pack says outweighs the chosen shop, and what stays open is a question
+  const judge = (pack) => { const n = find(pack); return verdict(index, others, pack, n, null); };
+  const grill = { shop: "migros", brand: "Grill Mi", name: "Grill Mi", nameDe: "Mariniertes Grillsteak (Schweinsnierstück/Schweinssteak)", words: ["Grill Mi", "mariniert", "Steak"], labels: ["Grill Mi"] };
+  for (const inShop of ["coop", "denner"]) {
+    const v = judge({ ...grill, inShop });
+    assert(!v.sure && v.shop === "migros" && v.hits.every((h) => h.product.s === "migros"), `Grill mi at ${inShop}: a question about Migros articles`);
+  }
+  assert(!judge(grill).sure && !judge({ ...grill, inShop: "migros" }).shop, "only a brand is no product; no contradiction at Migros");
+  const chop = { shop: "migros", brand: "Migros", name: "Koteletts", nameDe: "Schweinskoteletts", words: ["Schwein", "Porc"], labels: ["Migros"] };
+  assert.equal(judge(chop).sign, "IP-SUISSE", "with and without the ladybird: ask for the sign");
+  const seenIp = judge({ ...chop, name: "Geschnetzeltes Schwein", nameDe: "Schweinsgeschnetzeltes", labels: ["IP-SUISSE"] });
+  assert(seenIp.sure && /IP-SUISSE/.test(seenIp.hits[0].product.l), "the sign on the pack decides");
+  assert(!judge({ shop: "migros", brand: "M-Budget", name: "M-Budget Bündner Gerstensuppe", nameDe: "Bündner Gerstensuppe", words: [], labels: ["M-Budget"] }).sure, "another brand's soup");
+  assert(judge({ shop: "coop", brand: "Naturaplan", name: "Bio Skyr Heidelbeere", nameDe: "Bio-Skyr Heidelbeere", words: ["Bio", "Skyr"] }).sure, "a clear pack gets an answer");
+  assert.deepEqual([packShop({ brand: "Anna's Best" }), packShop({ brand: "Milfina" }), packShop({ brand: "Emmi" }), packShop({ labels: ["Qualité Suisse"] })], ["migros", "aldi", null, "lidl"]);
+  assert(verdict(index, others, {}, find({ barcode: withCode[0].e[0] }), null).sure, "a known barcode is sure");
+
   // nothing legible, nothing found
   assert.deepEqual(find({ brand: null, name: null, nameDe: null, words: [] }), { by: null, hits: [] });
   assert.equal(find({ name: "Xyzzy Quux" }).hits.length, 0);
