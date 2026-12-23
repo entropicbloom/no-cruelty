@@ -187097,14 +187097,14 @@
    "origin": null,
    "kind": "estimate",
    "grade": null,
-   "points": 36,
+   "points": 23,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Rind",
+   "ratedAs": "IP-Suisse, Schwein",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft laut Produktangaben: Schweiz (IP-SUISSE, Aus der Region). Angenommen ist das Schweizer Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Trägt IP-SUISSE. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/231010000201",
     "https://migipedia.migros.ch/de/231013005011"
