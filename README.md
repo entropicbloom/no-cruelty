@@ -1,6 +1,6 @@
 # no-cruelty
 
-Mobile web app «Tierwohl im Laden»: choose a Swiss store (Migros, Coop, Aldi, Lidl, Denner) and a product group, then see the products sold there ranked by animal welfare. A photo scanner lives at `/scan`, a text version for AI agents starts at `/llms.txt`.
+Mobile web app «Tierwohl im Laden»: photograph a pack or its barcode and see its animal welfare score, search by name, or choose a Swiss store (Migros, Coop, Aldi, Lidl, Denner) and a product group to see the products sold there ranked. A text version for AI agents starts at `/llms.txt`.
 
 Live: https://tierwohl.flaessig.com
 
@@ -29,6 +29,7 @@ npm run dev
 python3 scripts/build_shop_catalog.py
 python3 -m unittest scripts/test_mix_entry.py
 node scripts/test_search.mjs
+node scripts/test_products.mjs
 npm run typecheck && npm run build
 node scripts/test_seo_output.mjs    # after npm run build
 ```

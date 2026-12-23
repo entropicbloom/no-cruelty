@@ -3,10 +3,10 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
-import { byBarcode, candidateLine, candidates, findProducts, settled, sureByName, withChoice, SURE, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct } from "@/lib/products";
+import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { CameraIcon } from "../components/Animals";
-import { LabelLogo } from "../components/LabelLogo";
+import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
 import { Rail } from "../components/Rail";
 import { STORE_LOGO } from "../components/StoreLogos";
 import { ScoreBox } from "../components/ScoreBox";
@@ -25,11 +25,20 @@ interface Found {
   pack: PackText;
   /** null when the barcode was enough and no photo was sent */
   photo: IdentifyResult | null;
+  /** the shop chosen when the photo was taken */
+  at: StoreId | null;
+  /** the text is partly borrowed from a barcode's name: a question at most */
+  ask?: boolean;
   /** the name stands for the barcode in Open Food Facts */
   openFood?: boolean;
   /** a barcode nobody knows, and nothing else to read */
   unknownCode?: boolean;
 }
+/** The last result, for the way back from a product: lost only with a reload. */
+let last: { result: Found; preview: string | null; looks: Looks; shop: StoreId | null } | null = null;
+type Looks = { of: Found | null; choice: Partial<Record<StoreId | "", number | null>> };
+/** A message for the visitor; everything else that goes wrong gets a general one. */
+class Told extends Error {}
 const EMPTY = { products: [] as ScanProduct[], others: {} as OtherArticles };
 /** Name and brand of a barcode we have no entry for (public/strichcodes, from Open Food Facts). */
 async function nameOf(barcode: string): Promise<PackText | null> {
@@ -66,14 +75,22 @@ const categoryOf = (productType: string) => CATEGORIES.find((c) => c.id === prod
 
 export default function Scanner() {
   const [busy, setBusy] = useState(false);
-  const [result, setResult] = useState<Found | null>(null);
+  const [result, setResult] = useState<Found | null>(() => last?.result ?? null);
+  /** What is happening while the visitor waits, one line that changes */
+  const [step, setStep] = useState<string>("");
   const [error, setError] = useState<string | null>(null);
-  const [preview, setPreview] = useState<string | null>(null);
-  const [shop, setShop] = useState<StoreId | null>(null);
+  const [preview, setPreview] = useState<string | null>(() => last?.preview ?? null);
+  const [shop, setShop] = useState<StoreId | null>(() => last?.shop ?? null);
   const fileRef = useRef<HTMLInputElement | null>(null);
+  /** the brand Open Food Facts names for a barcode we do not know: helps the photo of the front that follows */
+  const brandOfCode = useRef<string | null>(null);
   const resultRef = useRef<HTMLDivElement | null>(null);
   /** Answers of the second look for this result, per chosen shop: the shop changes the list. */
-  const [looks, setLooks] = useState<{ of: Found | null; choice: Partial<Record<StoreId | "", number | null>> }>({ of: null, choice: {} });
+  const [looks, setLooks] = useState<Looks>(() => last?.looks ?? { of: null, choice: {} });
+  useEffect(() => {
+    last = result && { result, preview, looks, shop };
+  }, [result, preview, looks, shop]);
+  const photoRef = useRef<HTMLButtonElement | null>(null);
 
   // the shop stays chosen for the next pack
   useEffect(() => {
@@ -83,8 +100,7 @@ export default function Scanner() {
       // storage switched off
     }
   }, []);
-  function choose(id: StoreId) {
-    const next = id === shop ? null : id;
+  function choose(next: StoreId | null) {
     setShop(next);
     try {
       if (next) localStorage.setItem("laden", next);
@@ -96,9 +112,11 @@ export default function Scanner() {
   const names = useMemo(() => {
     if (!result) return null;
     const find = (inShop: StoreId | null) => findProducts(result.index.products, result.index.others, { ...result.pack, inShop });
-    const inShop = find(shop);
-    // without a photo there is nothing to fall back on: a shop that lacks the product must not empty the result
-    return inShop.by || result.photo ? inShop : find(null);
+    if (result.photo) return find(shop);
+    // without a photo there is nothing to fall back on: a shop that lacks the product must not change or empty the result
+    const holds = (r: ProductResult) => (result.openFood ? sureByName(result.pack, r) : r.by === "barcode");
+    const here = find(shop);
+    return holds(here) ? here : find(result.at);
   }, [result, shop]);
 
   // after a photo, and only when the names leave it open: ask for a second look at the closest articles
@@ -111,17 +129,29 @@ export default function Scanner() {
   useEffect(() => {
     if (!result || !looking) return;
     let stale = false;
-    void secondLook({ ...result.pack, shop: shop ?? result.pack.shop }, list.map(candidateLine)).then((n) => {
+    void secondLook({ ...result.pack, shop: packShop(result.pack) ?? shop ?? result.pack.shop }, list.map(candidateLine)).then((n) => {
       if (!stale) setLooks((l) => ({ of: result, choice: { ...(l.of === result ? l.choice : {}), [shop ?? ""]: n } }));
     });
     return () => {
       stale = true;
     };
   }, [result, looking, list, shop]);
-  const products = names && !looking ? withChoice(names, list, choice ?? null) : null;
+  const products = useMemo(() => {
+    if (!result || !names || looking) return null;
+    const found = withChoice(names, list, choice ?? null);
+    // a name taken from Open Food Facts was checked (sureByName)
+    if (!result.photo && result.openFood) return { sure: true, hits: found.hits } as Verdict;
+    const pack = { ...result.pack, inShop: result.photo || found.hits.some((h) => h.product.s === shop) ? shop : result.at };
+    return verdict(result.index.products, result.index.others, pack, found, choice ?? null, { ask: result.ask || (list.length > 0 && choice == null) });
+  }, [result, names, looking, list, choice, shop]);
+  // while a new shop is being looked at, the old answer stays in its place, dimmed
+  const held = useRef<{ of: Found; products: Verdict } | null>(null);
+  if (result && products) held.current = { of: result, products };
+  const view = products ?? (held.current?.of === result ? held.current?.products : null);
+  const sureByCode = names?.by === "barcode";
 
   // the result sits below the photo: bring it into view, once per photo
-  const shown = useRef<Found | null>(null);
+  const shown = useRef<Found | null>(last?.result ?? null);
   useEffect(() => {
     if (!result || looking || shown.current === result) return;
     shown.current = result;
@@ -130,8 +160,14 @@ export default function Scanner() {
 
   async function handleFile(file: File) {
     setBusy(true);
+    setStep("Suche den Strichcode");
     setError(null);
     setResult(null);
+    setPreview(null);
+    photoRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    // only for the photo right after the barcode
+    const borrowed = brandOfCode.current;
+    brandOfCode.current = null;
     try {
       const dataUrl = await fileToDataUrl(file);
       const { url: resized } = await resizeImage(dataUrl, 1280);
@@ -140,39 +176,113 @@ export default function Scanner() {
       const index = await loadIndex().catch(() => EMPTY);
       // a barcode we know settles it on the phone, the photo is not sent anywhere
       const barcode = index.products.length > 0 ? await readBarcode((await resizeImage(dataUrl, 2000)).pixels) : null;
-      if (barcode && byBarcode(index.products, barcode).length) {
-        setResult({ index, pack: { barcode }, photo: null });
-        return;
-      }
-      const named = barcode ? await nameOf(barcode) : null;
-      if (named) {
-        const pack = { ...named, inShop: shop };
-        if (sureByName(pack, findProducts(index.products, index.others, pack))) {
-          setResult({ index, pack: named, photo: null, openFood: true });
+      if (barcode) {
+        const pack = { barcode, inShop: shop }, known = findProducts(index.products, index.others, pack);
+        // a weighing code without the shop leaves it open: then the pack is read too
+        if (known.by === "barcode" && verdict(index.products, index.others, pack, known, null).sure) {
+          setResult({ index, pack: { barcode }, photo: null, at: shop });
           return;
         }
       }
+      const named = barcode && !byBarcode(index.products, barcode).length ? await nameOf(barcode) : null;
+      if (named) {
+        const pack = { ...named, inShop: shop };
+        if (sureByName(pack, findProducts(index.products, index.others, pack))) {
+          setResult({ index, pack: named, photo: null, at: shop, openFood: true });
+          return;
+        }
+      }
+      setStep("Lese die Packung");
       const res = await fetch("/api/identify", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ image: resized }),
+        signal: AbortSignal.timeout?.(35000),
+      }).catch(() => {
+        throw new Told("Keine Verbindung. Bitte nochmals versuchen.");
       });
       const json = await res.json().catch(() => ({}));
-      if (!res.ok || !json.pack) throw new Error(json.error ?? "Das Foto konnte nicht ausgewertet werden.");
+      if (!res.ok || !json.pack) throw new Error(json.error ?? String(res.status));
       const photo = json as IdentifyResult;
       const legible = !!(photo.pack.name || photo.pack.nameDe);
-      setResult({ index, pack: legible || !named ? photo.pack : named, photo, openFood: !legible && !!named, unknownCode: !!barcode && !legible && !named });
+      const brand = photo.pack.brand ? null : named?.brand ?? borrowed;
+      const read = { ...photo.pack, barcode: photo.pack.barcode ?? barcode };
+      const pack = legible || !named ? { ...read, brand: photo.pack.brand ?? brand } : named;
+      if (!legible) brandOfCode.current = named?.brand ?? null;
+      setResult({ index, pack, photo, at: shop, ask: !!brand || (!legible && !!named), openFood: !legible && !!named, unknownCode: !!barcode && !legible && !byBarcode(index.products, barcode).length });
     } catch (e) {
-      setError(e instanceof Error ? e.message : String(e));
+      console.error(e);
+      setError(e instanceof Told ? e.message : "Das Foto konnte nicht ausgewertet werden. Bitte nochmals versuchen.");
+      requestAnimationFrame(() => photoRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }));
     } finally {
       setBusy(false);
     }
   }
 
+  const waiting = busy || looking;
+  const pick = () => {
+    if (!waiting) fileRef.current?.click();
+  };
+  const line = looking ? "Vergleiche ähnliche Artikel" : step;
+  const said = waiting ? line : !view ? "" : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden";
   return (
-    <div className="flex flex-col gap-5">
-      <ShopPicker shop={shop} onPick={choose} />
-      <CameraPanel busy={busy} preview={preview} onPick={() => fileRef.current?.click()} />
+    <div className="flex flex-col gap-3">
+      <button
+        ref={photoRef}
+        type="button"
+        onClick={pick}
+        aria-disabled={waiting}
+        className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-3xl text-center ${preview || waiting ? "aspect-[4/3] bg-line" : "min-h-[232px] bg-ink px-6 py-9 text-paper active:translate-y-px"}`}
+      >
+        {preview || waiting ? (
+          <>
+            {preview && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={preview} alt="" className={`h-full w-full object-cover transition-opacity duration-500 ${waiting ? "opacity-60" : ""}`} />
+            )}
+            <span className="absolute inset-x-0 bottom-0 bg-ink/85 px-4 py-3 text-[15px] text-paper">
+              {waiting ? (
+                <>
+                  <span key={line} className="scan-step block">{line}</span>
+                  <span aria-hidden className="scan-line absolute inset-x-0 top-0 h-[3px] bg-paper/70" />
+                </>
+              ) : (
+                "Nächstes Foto"
+              )}
+            </span>
+          </>
+        ) : (
+          <>
+            <CameraIcon size={72} />
+            <span className="mt-4 text-[24px] font-semibold leading-tight tracking-[-0.01em]">Packung fotografieren</span>
+            <span className="mt-1.5 text-[15px] leading-snug text-paper/75">
+              Am besten den Strichcode,
+              <br />
+              sonst die Vorderseite
+            </span>
+          </>
+        )}
+      </button>
+
+      <p aria-live="polite" className="sr-only">
+        {said}
+      </p>
+
+      <label className="flex items-center gap-2 self-start px-1 text-[15px] text-muted">
+        Ich bin bei
+        <select
+          value={shop ?? ""}
+          onChange={(e) => choose((e.target.value || null) as StoreId | null)}
+          className="rounded-lg border border-line bg-white py-2 pl-2.5 pr-1 text-[16px] font-medium text-ink"
+        >
+          <option value="">egal</option>
+          {STORES.map((s) => (
+            <option key={s.id} value={s.id}>
+              {s.name}
+            </option>
+          ))}
+        </select>
+      </label>
 
       <input
         ref={fileRef}
@@ -187,138 +297,119 @@ export default function Scanner() {
         }}
       />
 
-      {(busy || looking) && <Notice>Foto wird ausgewertet …</Notice>}
       {error && <Notice error>{error}</Notice>}
-      {result && products && (
-        <div ref={resultRef} className="scroll-mt-4">
-          <FoundPanel products={products} found={result} />
+      {result && view && (
+        <div ref={resultRef} className={`scroll-mt-4 transition-opacity ${looking ? "opacity-50" : ""}`}>
+          <FoundPanel products={view} sureByCode={sureByCode} shop={shop} found={result} onPick={pick} />
         </div>
       )}
-    </div>
-  );
-}
-
-function ShopPicker({ shop, onPick }: { shop: StoreId | null; onPick: (id: StoreId) => void }) {
-  return (
-    <div role="group" aria-label="Laden wählen" className="flex flex-col gap-2">
-      <p className="text-[14px] font-medium">Wo bist du?</p>
-      <div className="grid grid-cols-5 gap-2">
-        {STORES.map((s) => (
-          <button
-            key={s.id}
-            type="button"
-            aria-pressed={shop === s.id}
-            onClick={() => onPick(s.id)}
-            className={`flex h-12 items-center justify-center rounded-xl border-2 bg-white px-1.5 ${shop === s.id ? "border-ink" : `border-line ${shop ? "opacity-50" : ""}`}`}
-          >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={STORE_LOGO[s.id]} alt={s.name} className="max-h-[26px] max-w-full object-contain" />
-          </button>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function CameraPanel({ busy, preview, onPick }: { busy: boolean; preview: string | null; onPick: () => void }) {
-  return (
-    <div className="flex flex-col gap-3">
-      <button
-        onClick={onPick}
-        disabled={busy}
-        className="flex aspect-[4/3] flex-col items-center justify-center gap-3 overflow-hidden rounded-2xl border-2 border-dashed border-ink/25 bg-white text-[16px] font-medium disabled:opacity-50"
-      >
-        {preview ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={preview} alt="Fotografierte Packung" className="h-full w-full object-cover" />
-        ) : (
-          <>
-            <CameraIcon size={56} />
-            Packung fotografieren
-            <span className="max-w-[26ch] text-center text-[13px] font-normal text-muted">
-              Vorderseite mit Produktname, oder den Strichcode
-            </span>
-          </>
-        )}
-      </button>
-      {preview && (
-        <button
-          onClick={onPick}
-          disabled={busy}
-          className="rounded-2xl bg-ink py-3 text-[15px] font-medium text-paper disabled:opacity-40"
-        >
-          Neues Foto
-        </button>
-      )}
-      <p className="text-[12px] leading-snug text-muted">
-        Die Erkennung kann sich irren. Im Zweifel in der{" "}
-        <Link href="/" className={A}>
-          Rangliste deines Ladens
-        </Link>{" "}
-        nachsehen.
-      </p>
     </div>
   );
 }
 
 function Notice({ children, error }: { children: React.ReactNode; error?: boolean }) {
   return (
-    <div className={`rounded-2xl border border-line bg-white p-4 text-[14px] ${error ? "text-[#8c2722]" : "text-muted"}`}>
+    <div role={error ? "alert" : undefined} className={`rounded-2xl border border-line bg-white p-4 text-[15px] ${error ? "text-[#8c2722]" : "text-muted"}`}>
       {children}
     </div>
   );
 }
 
-function FoundPanel({ products, found: { photo, openFood, unknownCode } }: { products: ProductResult; found: Found }) {
-  const { hits, other, by, near } = products;
-  if (!hits.length && !other) {
-    if (unknownCode)
-      return (
-        <div className="flex flex-col gap-2 rounded-2xl border border-line bg-white p-4">
-          <h2 className="text-[17px] font-medium">Strichcode noch nicht erfasst</h2>
-          <p className="text-[14px] leading-snug text-muted">Fotografiere die Vorderseite der Packung, dann sucht die App nach Marke und Name.</p>
-        </div>
-      );
+function Again({ onPick, children }: { onPick: () => void; children: React.ReactNode }) {
+  return (
+    <button type="button" onClick={onPick} className="flex w-full items-center justify-center gap-2.5 rounded-2xl bg-ink py-3.5 text-[16px] font-medium text-paper active:translate-y-px">
+      <CameraIcon size={24} />
+      {children}
+    </button>
+  );
+}
+
+function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFood, unknownCode }, onPick }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onPick: () => void }) {
+  const { sure, hits, other, shop, sign } = products;
+  if (unknownCode && !sure && !hits.length)
     return (
-      photo && (
-        <div className="flex flex-col gap-3">
-          <ResultPanel result={photo} />
-          {near && near.length > 0 && (
-            <>
-              <h2 className="mt-2 text-[15px] font-medium text-muted">Kein Artikel passt sicher. Ist es einer davon?</h2>
-              {near.map((h) => (
+      <div className="flex flex-col gap-3">
+        <h2 className="px-1 text-[19px] font-medium leading-snug">Diesen Strichcode kennen wir noch nicht.</h2>
+        <Again onPick={onPick}>Vorderseite fotografieren</Again>
+      </div>
+    );
+  const elsewhere = shop && chosen && shop !== chosen && (
+    <p className="px-1 text-[15px] leading-snug">
+      Das sieht nach {getStore(shop)?.name} aus, nicht nach {getStore(chosen)?.name}.
+    </p>
+  );
+  if (!hits.length && !other)
+    return (
+      <div className="flex flex-col gap-3">
+        {elsewhere}
+        {photo && <ResultPanel result={photo} shop={chosen} />}
+        <Again onPick={onPick}>Strichcode probieren</Again>
+      </div>
+    );
+  if (sure && hits.length) {
+    const [first, ...rest] = hits;
+    return (
+      <div className="flex flex-col gap-3">
+        {elsewhere}
+        <ProductCard hit={first} big />
+        {openFood && (
+          <p className="px-1 text-[13px] leading-snug text-muted">
+            Name zum Strichcode aus{" "}
+            <a href="https://ch.openfoodfacts.org/" target="_blank" rel="noreferrer" className={A}>
+              Open Food Facts
+            </a>
+            . Sicherer ist ein Foto der Vorderseite.
+          </p>
+        )}
+        {rest.length > 0 && (
+          <details>
+            <summary className="cursor-pointer px-1 py-1 text-[15px] text-muted underline decoration-line underline-offset-2">
+              {sureByCode ? "Auch hier erfasst" : "Doch ein anderes Produkt?"}
+            </summary>
+            <div className="mt-2 flex flex-col gap-3">
+              {rest.map((h) => (
                 <ProductCard key={h.product.id} hit={h} />
               ))}
-            </>
-          )}
-        </div>
-      )
+            </div>
+          </details>
+        )}
+      </div>
     );
   }
-  const [first, ...rest] = other ? [null, ...hits] : hits;
+  const carries = (h: ProductHit) => !!sign && hitSigns(h.product, h.article).includes(sign);
+  const logo = sign && labelLogoFor({ label: sign });
+  const same = hits.length > 1 && hits.every((h) => h.product.p === hits[0].product.p && h.product.a === hits[0].product.a && h.product.k === hits[0].product.k) && (hits[0].product.p ?? hits[0].product.a) != null;
   return (
     <div className="flex flex-col gap-3">
-      {first ? (
-        <ProductCard hit={first} big sure={by === "barcode"} />
-      ) : (
+      {elsewhere}
+      {other && (
         <div className="flex flex-col gap-1 rounded-2xl border border-line bg-white p-4">
-          <h2 className="text-[17px] font-medium leading-snug">{other!.article}</h2>
-          <p className="text-[14px] text-muted">{getStore(other!.store)?.name}, keine Bewertung erfasst</p>
+          <h2 className="text-[17px] font-medium leading-snug">{other.article}</h2>
+          <p className="text-[14px] text-muted">{getStore(other.store)?.name}, keine Bewertung erfasst</p>
         </div>
       )}
-      {openFood && (
-        <p className="px-1 text-[12px] leading-snug text-muted">
-          Name zum Strichcode aus{" "}
-          <a href="https://ch.openfoodfacts.org/" target="_blank" rel="noreferrer" className={A}>
-            Open Food Facts
-          </a>
-          , danach gesucht. Sicherer ist ein Foto der Vorderseite.
-        </p>
-      )}
-      {rest.length > 0 && (
+      {hits.length > 0 && (
         <>
-          <h2 className="mt-2 text-[15px] font-medium text-muted">{by === "barcode" ? "Auch hier erfasst" : "Oder eines davon?"}</h2>
-          {rest.map((h) => h && <ProductCard key={h.product.id} hit={h} />)}
+          {sign ? (
+            <div className="flex items-center justify-between gap-4 px-1">
+              <h2 className="text-[19px] font-medium leading-snug">Steht {logo ? "dieses Zeichen" : `«${sign}»`} auf der Packung?</h2>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              {logo && <img src={logo.src} alt={logo.alt} className="h-12 w-20 shrink-0 object-contain" />}
+            </div>
+          ) : (
+            <h2 className="px-1 text-[19px] font-medium leading-snug">
+              {other ? "Oder eines davon?" : `Nicht sicher. ${hits.length > 1 ? "Ist es eines davon?" : "Ist es das?"}`}
+              {same && <span className="block text-[15px] font-normal text-muted">Die Bewertung ist bei allen gleich.</span>}
+            </h2>
+          )}
+          {(sign ? [...hits].sort((a, b) => Number(carries(b)) - Number(carries(a))) : hits).map((h) => (
+            <div key={h.product.id}>
+              {sign && <p className="mb-1 px-1 text-[15px] font-medium">{carries(h) ? "Ja" : "Nein"}</p>}
+              <ProductCard hit={h} />
+            </div>
+          ))}
+          {sign && hits.every(carries) && <p className="px-1 text-[15px] text-muted">Nein: Dann haben wir dieses Produkt nicht erfasst.</p>}
+          {!photo?.pack.barcode && <Again onPick={onPick}>Strichcode probieren</Again>}
         </>
       )}
       {other && photo && photo.matches.length > 0 && (
@@ -332,7 +423,7 @@ function FoundPanel({ products, found: { photo, openFood, unknownCode } }: { pro
 }
 
 /** A product of the rankings: leads to its place there, with sources and notes. */
-function ProductCard({ hit, big, sure }: { hit: ProductHit; big?: boolean; sure?: boolean }) {
+function ProductCard({ hit, big }: { hit: ProductHit; big?: boolean }) {
   const p = hit.product.k === "none" ? { ...hit.product, p: undefined, a: undefined, g: undefined } : hit.product;
   const cat = getCategory(p.c);
   const floor = p.k === "floor", estimate = p.k === "estimate";
@@ -357,7 +448,6 @@ function ProductCard({ hit, big, sure }: { hit: ProductHit; big?: boolean; sure?
             <Rail animal={cat.animal} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />
           </span>
         )}
-        {big && !sure && (hit.score < SURE || !hit.brand) && <span className="mt-1 block text-[13px] text-muted">Ungefährer Treffer. Bitte mit der Packung vergleichen.</span>}
         <span className="mt-1 block text-[13px] text-muted">
           {p.gone ? (
             <>
@@ -382,24 +472,19 @@ function ProductCard({ hit, big, sure }: { hit: ProductHit; big?: boolean; sure?
   return p.gone ? <div className={box}>{body}</div> : <Link href={`/${p.s}/${p.c}#${p.id}`} className={box}>{body}</Link>;
 }
 
-function ResultPanel({ result }: { result: IdentifyResult }) {
+function ResultPanel({ result, shop }: { result: IdentifyResult; shop: StoreId | null }) {
   if (result.matches.length === 0) {
     return (
       <div className="flex flex-col gap-2 rounded-2xl border border-line bg-white p-4">
         <h2 className="text-[17px] font-medium">Keine Bewertung gefunden</h2>
         <p className="text-[14px] leading-snug text-muted">
-          {result.productTypeDe
-            ? `Erkannt als ${result.productTypeDe}, aber kein bewertetes Label.`
-            : "Kein Fleisch, keine Eier und keine Milch erkannt, oder das Label ist nicht bewertet."}{" "}
-          Versuche ein neues Foto oder sieh in der{" "}
-          <Link href="/" className={A}>
-            Rangliste deines Ladens
-          </Link>{" "}
-          nach.
+          {result.pack.nameDe ? `Gelesen: ${result.pack.nameDe}. Dazu haben wir nichts Sicheres gefunden.` : "Auf dem Foto ist kein Produkt zu lesen."}{" "}
+          {shop && (
+            <Link href={`/${shop}`} className={A}>
+              Rangliste {getStore(shop)?.name}
+            </Link>
+          )}
         </p>
-        {result.detectedLabels.length > 0 && (
-          <p className="text-[13px] text-muted">Erkannt: {result.detectedLabels.join(", ")}</p>
-        )}
       </div>
     );
   }
@@ -503,7 +588,7 @@ function resizeImage(dataUrl: string, maxDim: number): Promise<{ url: string; pi
       ctx.drawImage(img, 0, 0, w, h);
       resolve({ url: canvas.toDataURL("image/jpeg", 0.85), pixels: ctx.getImageData(0, 0, w, h) });
     };
-    img.onerror = () => reject(new Error("Image load failed"));
+    img.onerror = () => reject(new Told("Dieses Bild lässt sich nicht öffnen."));
     img.src = dataUrl;
   });
 }

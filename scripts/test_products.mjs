@@ -14,7 +14,7 @@ try {
     const js = ts.transpileModule(readFileSync(`lib/${f}.ts`, "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
     writeFileSync(join(tmp, `${f}.mjs`), js.replace('from "./base"', 'from "./base.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
   }
-  const { findProducts, byBarcode, validBarcode, sureByName, settled, candidates, candidateLine, withChoice } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
+  const { findProducts, byBarcode, validBarcode, sureByName, settled, candidates, candidateLine, withChoice, verdict, packShop } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
   const raw = readFileSync("data/scan-products.json"), rawOthers = readFileSync("data/scan-others.json");
   const index = JSON.parse(raw), others = JSON.parse(rawOthers);
   const find = (pack) => findProducts(index, others, pack);
@@ -103,6 +103,12 @@ try {
     const hits = find({ barcode: code }).hits.filter((h) => !h.product.gone);
     for (let i = 1; i < hits.length; i++) assert((hits[i - 1].product.p ?? 0) >= (hits[i].product.p ?? 0), `${code}: worse rating first`);
   }
+  // weighing labels: the first seven digits name the article, price or weight follow
+  const ean = (d) => d + ((10 - ([...d].reduce((n, x, i) => n + x * (i % 2 ? 3 : 1), 0) % 10)) % 10);
+  const weighed = index.flatMap((p) => (p.e ?? []).filter((e) => e.length === 13 && e[0] === "2" && !e.startsWith("2000000")).map((e) => [p, e]));
+  assert(weighed.length > 400);
+  for (const [p, e] of weighed) assert(find({ barcode: ean(`${e.slice(0, 7)}01234`), inShop: p.s }).hits.some((h) => h.product.id === p.id), `${e}: with a price`);
+  assert.equal(byBarcode(index, ean("200000001234")).length, 0, "the filler code names nothing");
   // entries without a page of their own carry their basis and source with them
   for (const p of index) if (p.gone && p.p != null) assert(p.u && (p.r || p.t), `${p.id} ${p.l}: basis and source`);
   // the second look: only when the names leave it open
@@ -134,6 +140,56 @@ try {
     assert(list.length <= MAX_CANDIDATES);
     assert.match(chooseRequest("{}", ["a", "b"]).messages[0].content, /\n1\. a\n2\. b$/);
   }
+  // the verdict: what the pack says outweighs the chosen shop, and what stays open is a question
+  const getName = (s) => s[0].toUpperCase() + s.slice(1);
+  const judge = (pack) => { const n = find(pack); return verdict(index, others, pack, n, null); };
+  const grill = { shop: "migros", brand: "Grill Mi", name: "Grill Mi", nameDe: "Mariniertes Grillsteak (Schweinsnierstück/Schweinssteak)", words: ["Grill Mi", "mariniert", "Steak"], labels: ["Grill Mi"] };
+  for (const inShop of ["coop", "denner"]) {
+    const v = judge({ ...grill, inShop });
+    assert(!v.sure && v.shop === "migros" && v.hits.every((h) => h.product.s === "migros"), `Grill mi at ${inShop}: a question about Migros articles`);
+  }
+  assert(!judge(grill).sure && !judge({ ...grill, inShop: "migros" }).shop, "only a brand is no product; no contradiction at Migros");
+  const chop = { shop: "migros", brand: "Migros", name: "Koteletts", nameDe: "Schweinskoteletts", words: ["Schwein", "Porc"], labels: ["Migros"] };
+  assert.equal(judge(chop).sign, "IP-SUISSE", "with and without the ladybird: ask for the sign");
+  const seenIp = judge({ ...chop, name: "Geschnetzeltes Schwein", nameDe: "Schweinsgeschnetzeltes", labels: ["IP-SUISSE"] });
+  assert(seenIp.sure && /IP-SUISSE/.test(seenIp.hits[0].product.l), "the sign on the pack decides");
+  assert(!judge({ shop: "migros", brand: "M-Budget", name: "M-Budget Bündner Gerstensuppe", nameDe: "Bündner Gerstensuppe", words: [], labels: ["M-Budget"] }).sure, "another brand's soup");
+  assert(judge({ shop: "coop", brand: "Naturaplan", name: "Bio Skyr Heidelbeere", nameDe: "Bio-Skyr Heidelbeere", words: ["Bio", "Skyr"] }).sure, "a clear pack gets an answer");
+  assert.deepEqual([packShop({ brand: "Anna's Best" }), packShop({ brand: "Milfina" }), packShop({ brand: "Emmi" }), packShop({ labels: ["Qualité Suisse"] })], ["migros", "aldi", null, "lidl"]);
+  assert(verdict(index, others, {}, find({ barcode: withCode[0].e[0] }), null).sure, "a known barcode is sure");
+
+  // weighing codes belong to one shop: sure only there, a question without a shop, nothing elsewhere
+  const cheese = "2131085003704", byCode = (pack) => { const n = find(pack); return [n.by, verdict(index, others, pack, n, null).sure]; };
+  const [own, code] = weighed.find(([p, e]) => p.s === "migros" && p.p != null && weighed.filter(([, x]) => x.slice(0, 7) === e.slice(0, 7)).length === 1);
+  const priced = ean(`${code.slice(0, 7)}01234`);
+  assert.deepEqual([byCode({ barcode: priced, inShop: "migros" }), byCode({ barcode: priced }), byCode({ barcode: priced, inShop: "coop" })], [["barcode", true], ["barcode", false], [null, false]], own.l);
+  assert(!byCode({ barcode: ean(`${cheese.slice(0, 7)}01234`), inShop: "coop" })[1], "one code, two ratings: a question");
+  // a sign on the pack that the entry lacks
+  assert(!judge({ shop: "denner", brand: "Denner", name: "Kalbsmedaillons", nameDe: "Kalbsmedaillons", words: [], labels: ["IP-SUISSE"] }).sure, "IP-SUISSE on the pack, none in the entry");
+  // the question for the sign shows two of the same thing, not a neighbour
+  for (const [name, shop] of [["Rindsentrecote", "migros"], ["Pancetta", "lidl"], ["Bratspeck", "migros"], ["Koteletts Schwein", "migros"]]) {
+    const v = judge({ shop, brand: getName(shop), name, nameDe: name, words: [], labels: [] });
+    if (v.sign && v.hits.length > 1) assert(v.hits.length === 2 && v.hits[0].product.c === v.hits[1].product.c && !/Paraguay|Geflügel Bacon/.test(v.hits.map((h) => h.product.l + h.article).join()), `${name}: ${v.hits.map((h) => h.article)}`);
+  }
+  // no sign on the pack, only an origin mark: never an import, an organic article or another thing as the answer
+  for (const [brand, name, not] of [["Migros", "Rindsentrecôte", /Paraguay/], ["Migros", "Rindsbratwurst", /Bio/], ["Lidl", "Schweizer Eier Freilandhaltung", /Import/], ["Migros", "Hinterschinken", /Bio/], ["Migros", "Bratspeck", /Bio/], ["Migros", "Aus der Region Rindshuft", /Paraguay/], ["Migros", "Delikatess-Fleischkäse", /Kalb/], ["Migros", "Fondue Chinoise Rind und Schwein", /Chinoise Schwein/]]) {
+    const v = judge({ shop: brand.toLowerCase(), brand, name, nameDe: name, words: [], labels: ["CH-Gesetzgebung"] });
+    assert(!v.sure || !not.test(`${v.hits[0].product.l} ${v.hits[0].article}`), `${name}: ${v.hits[0].product.l} [${v.hits[0].article}]`);
+  }
+  // the same mince at 36 and, estimated by EU law, at 47: a question
+  for (const pack of [{ name: "Aus der Region Rindshackfleisch" }, { name: "Rindshackfleisch", words: ["Aus der Region"] }])
+    assert(!judge({ shop: "migros", brand: "Migros", nameDe: "Rindshackfleisch", words: [], labels: ["CH-Gesetzgebung"], ...pack }).sure, "mince with a Swiss mark");
+  const plain = judge({ ...chop, labels: ["CH-Gesetzgebung"] });
+  assert(plain.sure && !/IP-SUISSE/.test(plain.hits[0].product.l), "the same chop without the ladybird");
+  // a weighing code two entries share: the name read on the pack decides
+  assert.match(find({ barcode: ean("213108501234"), inShop: "coop", brand: "Qualité & Prix", name: "MSC Crevetten", nameDe: "Crevetten" }).hits[0].product.l, /Crevetten/);
+  assert(!find({ barcode: ean("213108501234"), name: "Rindshackfleisch", nameDe: "Rindshackfleisch" }).hits.some((h) => /Emmentaler/.test(h.product.l)));
+  // words that are no own brand
+  for (const pack of [{ name: "Panetteria Italiana Grissini" }, { brand: "Emmi", name: "Spécialité Suisse Raclette" }, { name: "Halba Praliné Petit Bonheur" }]) assert.equal(packShop(pack), null, pack.name);
+  // without the second look that was needed: a question
+  const mozz = { inShop: "coop", brand: "Coop", name: "Mozzarella", nameDe: "Mozzarella" };
+  assert(!verdict(index, others, mozz, find(mozz), null, { ask: true }).sure);
+
   // nothing legible, nothing found
   assert.deepEqual(find({ brand: null, name: null, nameDe: null, words: [] }), { by: null, hits: [] });
   assert.equal(find({ name: "Xyzzy Quux" }).hits.length, 0);

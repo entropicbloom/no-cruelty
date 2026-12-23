@@ -58,8 +58,9 @@ function run(index: SearchIndex, toks: string[]): SearchResult {
     const label = words(it.label);
     const ws = [...label, ...it.t.split(" ")];
     if (!toks.every((t) => ws.some((w) => fits(w, t)))) continue;
-    // relevance: label starts with it, label contains it, only an example or the sort does
-    const s = label.join(" ").startsWith(q) ? 0 : toks.every((t) => label.some((w) => fits(w, t))) ? 1 : 2;
+    // relevance: label has it as a whole word («ei» in «Bio Eier», not in «Einsiedler»), starts with it, contains it, only an example or the sort does
+    const whole = toks.every((t) => label.some((w) => w.startsWith(t) && /^(e|n|s|en|er|ern)?$/.test(w.slice(t.length))));
+    const s = whole ? 0 : label.join(" ").startsWith(q) ? 1 : toks.every((t) => label.some((w) => fits(w, t))) ? 2 : 3;
     hits.push({ it, s });
   }
   hits.sort((x, y) => x.s - y.s); // stable: the index is already in ranking order
