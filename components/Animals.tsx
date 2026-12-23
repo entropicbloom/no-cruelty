@@ -40,16 +40,20 @@ export function Cow(p: P) {
 export function Calf(p: P) {
   return (
     <Svg {...p}>
-      <path d="M20 31v-7M24 31v-6M34 31v-6M38 31v-7" {...S} />
-      <rect x="17" y="14" width="24" height="13" rx="6.5" fill="#f3e6d6" {...S} />
-      <path d="M41 16c2 2 2 5 1 7" {...S} />
-      <ellipse cx="7" cy="12.5" rx="3" ry="1.7" fill="#f3e6d6" {...S} transform="rotate(-25 7 12.5)" />
-      <rect x="9" y="8" width="11" height="13" rx="5.5" fill="#f3e6d6" {...S} />
-      <ellipse cx="14.5" cy="19.5" rx="5" ry="3.4" fill="#f1c9bf" {...S} />
-      <circle cx="12.6" cy="19.6" r=".7" fill={INK} />
-      <circle cx="16.4" cy="19.6" r=".7" fill={INK} />
-      <circle cx="12" cy="13.5" r="1.1" fill={INK} />
-      <circle cx="17" cy="13.5" r="1.1" fill={INK} />
+      <path d="M21 32v-8M25.5 32v-7M35 32v-7M39 32v-8" {...S} />
+      <path d="M41 17c2.5 1.5 2.5 4 1.5 6.5" {...S} />
+      <rect x="17" y="14" width="25" height="13" rx="6.5" fill="#d9a77c" {...S} />
+      <path d="M29 14.8c1 3 5 3.5 6.5 0Z" fill="#fbf1e2" />
+      <ellipse cx="5.5" cy="11.5" rx="3.4" ry="1.9" fill="#d9a77c" {...S} transform="rotate(20 5.5 11.5)" />
+      <ellipse cx="21.5" cy="11.5" rx="3.4" ry="1.9" fill="#d9a77c" {...S} transform="rotate(-20 21.5 11.5)" />
+      <rect x="7.5" y="6" width="12" height="15.5" rx="6" fill="#d9a77c" />
+      <path d="M12 6.5h3l1 9h-5Z" fill="#fbf1e2" />
+      <rect x="7.5" y="6" width="12" height="15.5" rx="6" {...S} />
+      <ellipse cx="13.5" cy="19.5" rx="5.6" ry="3.7" fill="#f1c9bf" {...S} />
+      <circle cx="11.5" cy="19.5" r=".8" fill={INK} />
+      <circle cx="15.5" cy="19.5" r=".8" fill={INK} />
+      <circle cx="10.5" cy="12.5" r="1.2" fill={INK} />
+      <circle cx="16.5" cy="12.5" r="1.2" fill={INK} />
     </Svg>
   );
 }
@@ -57,15 +61,16 @@ export function Calf(p: P) {
 export function Pig(p: P) {
   return (
     <Svg {...p}>
-      <path d="M17 31v-4M23 31v-3M33 31v-3M38 31v-4" {...S} />
-      <path d="M42 17c3-1 4 1 3 2s-2 0-1-1 2-1 3 0" {...S} />
-      <ellipse cx="27" cy="20" rx="16" ry="10" fill="#f2c4ba" {...S} />
-      <path d="M14 12l1-6 5 4" fill="#f2c4ba" {...S} />
-      <ellipse cx="9.5" cy="21" rx="3.4" ry="4" fill="#eaa99c" {...S} />
-      <circle cx="8.6" cy="21" r=".7" fill={INK} />
-      <circle cx="10.6" cy="21" r=".7" fill={INK} />
-      <circle cx="15.5" cy="16" r="1.1" fill={INK} />
-      <path d="M17 24c1 1 2 1 3 0" {...S} />
+      <path d="M18 32v-6M23.5 32v-5M33 32v-5M38 32v-6" {...S} />
+      <path d="M42 17c2.5.5 4-1 3.2-2.5s-2.8-.5-2 1 2.5 1.5 3.8.7" {...S} strokeWidth={1.3} />
+      <ellipse cx="27" cy="19" rx="16" ry="10" fill="#f2c4ba" {...S} />
+      <path d="M13.5 12.5 13 5.5l6 3.8Z" fill="#eaa99c" {...S} />
+      <path d="M21 10.5l2.5-5 3.5 5" fill="#eaa99c" {...S} />
+      <ellipse cx="10" cy="20" rx="3.4" ry="4" fill="#eaa99c" {...S} />
+      <circle cx="9" cy="20" r=".8" fill={INK} />
+      <circle cx="11.2" cy="20" r=".8" fill={INK} />
+      <circle cx="16.5" cy="15.5" r="1.2" fill={INK} />
+      <path d="M16.5 23.5c1.2 1.2 2.6 1.2 3.8 0" {...S} />
     </Svg>
   );
 }
@@ -155,19 +160,24 @@ const EGG = "M10 3c3 0 5.5 5 5.5 8.5S13 17 10 17s-5.5-2-5.5-5.5S7 3 10 3Z";
 
 export const MilkBig = (p: P) => (
   <Svg {...p}>
-    <path d="M17 11 20 5h8l3 6v24H17Z" fill="#fbfcf8" />
-    <path d="M17 19h14v8H17Z" fill="#8fb3c9" />
-    <path d="M17 11 20 5h8l3 6v24H17ZM17 11h14M20 5l2.5 6" {...S} />
-    <path d="M22 2.5h4V5h-4Z" fill="#8fb3c9" {...S} />
+    <path d="M7 12 10.5 5.5h10L24 12v22H7Z" fill="#fbfcf8" />
+    <path d="M7 19h17v8.5H7Z" fill="#8fb3c9" />
+    <path d="M7 12 10.5 5.5h10L24 12v22H7ZM7 12h17M10.5 5.5V2.5h10v3" {...S} />
+    <path d="M15.5 20.5c1.8 2.2 2.5 3.2 2.5 4.2a2.5 2.5 0 0 1-5 0c0-1 .7-2 2.5-4.2Z" fill="#fbfcf8" />
+    <path d="M29 16h13l-1.5 18h-10Z" fill="#dfe6ec" />
+    <path d="M29.4 21h12.2L40.5 34h-10Z" fill="#fbfcf8" />
+    <path d="M29.4 21h12.2" {...S} strokeWidth={1.2} />
+    <path d="M29 16h13l-1.5 18h-10Z" {...S} />
   </Svg>
 );
 export const ButterBig = (p: P) => (
   <Svg {...p}>
-    <path d="M7 17l6-6h28l-6 6Z" fill="#f6e3a1" {...S} />
-    <path d="M35 17l6-6v12l-6 6Z" fill="#e3c25a" {...S} />
-    <path d="M7 17h28v12H7Z" fill="#f2d679" />
-    <path d="M7 20.5h28v5H7Z" fill="#fbfcf8" />
-    <path d="M7 17h28v12H7Z" {...S} />
+    <path d="M3 29.5h42c-1 2.7-3 4-5.5 4h-31C6 33.5 4 32.2 3 29.5Z" fill="#dfe6ec" {...S} />
+    <path d="M17 15l6-6h18l-6 6Z" fill="#f9ebb8" {...S} />
+    <path d="M35 15l6-6v14.5l-6 6Z" fill="#e3c25a" {...S} />
+    <path d="M17 15h18v14.5H17Z" fill="#f2d679" {...S} />
+    <path d="M8.5 17.5l5-5v11.5l-5 5.5Z" fill="#f2d679" {...S} />
+    <path d="M8.5 17.5l5-5h2.3l-5 5Z" fill="#f9ebb8" {...S} strokeWidth={1.2} />
   </Svg>
 );
 export const CheeseBig = (p: P) => (
@@ -182,10 +192,13 @@ export const CheeseBig = (p: P) => (
 );
 export const YogurtBig = (p: P) => (
   <Svg {...p}>
-    <path d="M13 12h22l-3 22H16Z" fill="#fbfcf8" />
-    <path d="M14.3 20h19.4l-.9 6.5H15.2Z" fill="#c9a3c4" />
-    <path d="M13 12h22l-3 22H16Z" {...S} />
-    <path d="M11 7.5h26v4.5H11Z" fill="#c9a3c4" {...S} />
+    <path d="M30 11 36 3.5" stroke={INK} strokeWidth={4.6} strokeLinecap="round" />
+    <path d="M30 11 36 3.5" stroke="#dfe6ec" strokeWidth={1.6} strokeLinecap="round" />
+    <path d="M12.5 12h23l-3 20.5a2 2 0 0 1-2 1.7h-13a2 2 0 0 1-2-1.7Z" fill="#fbfcf8" {...S} />
+    <ellipse cx="24" cy="11.5" rx="12.5" ry="3.6" fill="#f3cfd3" {...S} />
+    <path d="M18.5 21.5c1.5-1.8 9.5-1.8 11 0 1.2 3.5-2.5 8.5-5.5 8.5s-6.7-5-5.5-8.5Z" fill="#cf5a55" {...S} strokeWidth={1.3} />
+    <path d="M20 20.8 22.3 22l1.7-1.5 1.7 1.5 2.3-1.2" stroke="#5f8a4e" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M22 25v.1M26 25v.1M24 27.3v.1" stroke="#fbfcf8" strokeWidth={1.3} strokeLinecap="round" />
   </Svg>
 );
 export const EggsBig = (p: P) => (
@@ -200,42 +213,43 @@ export const EggsBig = (p: P) => (
 );
 export const SausageBig = (p: P) => (
   <Svg {...p}>
-    <g transform="rotate(-14 24 15)">
-      <rect x="7" y="10" width="33" height="10" rx="5" fill="#c9776a" {...S} />
-      <path d="M5.5 15H3M41.5 15H44" {...S} />
-    </g>
-    <circle cx="16" cy="27" r="6" fill="#e3a59a" {...S} />
-    <circle cx="16" cy="27" r="3" fill="#f2cfc8" />
-    <circle cx="30" cy="28" r="5" fill="#e3a59a" {...S} />
+    <path d="M4 10.5 1.8 8M43 8.5l2.7-2.7" {...S} />
+    <path d="M8 13.5c6 9 22 9 31-1" stroke={INK} strokeWidth={13} strokeLinecap="round" />
+    <path d="M8 13.5c6 9 22 9 31-1" stroke="#c9776a" strokeWidth={9.8} strokeLinecap="round" />
+    <path d="M9.5 10.8c4 5 9 6.5 14 6.5" stroke="#e3a59a" strokeWidth={1.9} strokeLinecap="round" />
+    <circle cx="39" cy="27" r="6.7" fill="#b9524a" {...S} />
+    <circle cx="30" cy="27.5" r="7.2" fill="#b9524a" {...S} />
+    <path d="M27.5 24.8v.1M31.7 24v.1M33.5 28.2v.1M29.7 28v.1M27 30.5v.1M31.7 31.5v.1M40.8 24v.1M42 28v.1M39.8 31v.1" stroke="#f7dcd4" strokeWidth={2.2} strokeLinecap="round" />
   </Svg>
 );
 export const NoodleBig = (p: P) => (
   <Svg {...p}>
-    {["M7 11c4-4 6 4 10 0s6 4 10 0 6 4 10 0", "M9 19c4-4 6 4 10 0s6 4 10 0 6 4 10 0", "M7 27c4-4 6 4 10 0s6 4 10 0 6 4 10 0"].map((d) => (
-      <g key={d}>
-        <path d={d} stroke={INK} strokeWidth={5.4} strokeLinecap="round" />
-        <path d={d} stroke="#ecc762" strokeWidth={2.4} strokeLinecap="round" />
-      </g>
-    ))}
+    <g transform="rotate(-10 24 18)">
+      <path d="M22 13.5 9 5 7.5 8.5 4.5 9.8 6.5 13 3.5 15.5 6 18 3.5 20.5 6.5 23 4.5 26.2 7.5 27.5 9 31l13-8.5c1.3.7 2.7.7 4 0L39 31l1.5-3.5 3-1.3-2-3.2 3-2.5L42 18l2.5-2.5-3-2.5 2-3.2-3-1.3L39 5 26 13.5c-1.3-.7-2.7-.7-4 0Z" fill="#ecc762" {...S} />
+      <path d="M22 13.5c-1.7 2.5-1.7 6.5 0 9M26 13.5c1.7 2.5 1.7 6.5 0 9" fill="#f6e3a1" {...S} strokeWidth={1.3} />
+      <path d="M17.5 15.5 11.5 12M17 18h-6.5M17.5 20.5l-6 3.5M30.5 15.5l6-3.5M31 18h6.5M30.5 20.5l6 3.5" {...S} strokeWidth={1.2} />
+    </g>
   </Svg>
 );
 export const MayoBig = (p: P) => (
   <Svg {...p}>
-    <path d="M15 12h18v19a3 3 0 0 1-3 3H18a3 3 0 0 1-3-3Z" fill="#f7ebb5" />
-    <path d="M15 18h18v8H15Z" fill="#fbfcf8" />
-    <path d="M15 12h18v19a3 3 0 0 1-3 3H18a3 3 0 0 1-3-3Z" {...S} />
-    <path d="M13.5 6.5h21V12h-21Z" fill="#7fa36f" {...S} />
-    <path d="M21 22h6" {...S} />
+    <path d="M15.5 10.5h17c2 1.5 3 3 3 5V31a3 3 0 0 1-3 3h-17a3 3 0 0 1-3-3V15.5c0-2 1-3.5 3-5Z" fill="#f7ebb5" {...S} />
+    <path d="M14 3.5h20v7H14Z" fill="#7fa36f" {...S} />
+    <path d="M19 5.5v3M24 5.5v3M29 5.5v3" {...S} strokeWidth={1.2} />
+    <path d="M18 19.5c2-3 5-1.5 7-2.5 3-1.3 6.5 1 6 4.5-.3 2 .8 3-.5 5-1.5 2.3-4.5 1.3-6.5 2-3 1-6.5 0-7-3-.3-2-.2-4.3 1-6Z" fill="#fbfcf8" {...S} strokeWidth={1.3} />
+    <circle cx="24" cy="22.8" r="3" fill="#e8a33d" {...S} strokeWidth={1.2} />
   </Svg>
 );
 
 export const CreamCheeseBig = (p: P) => (
   <Svg {...p}>
-    <path d="M8 16h32l-2.5 15a3 3 0 0 1-3 2.5h-21a3 3 0 0 1-3-2.5Z" fill="#fbfcf8" />
-    <path d="M9.2 23h29.6l-.9 5.5H10.1Z" fill="#8fb3c9" />
-    <path d="M8 16h32l-2.5 15a3 3 0 0 1-3 2.5h-21a3 3 0 0 1-3-2.5Z" {...S} />
-    <path d="M6 11.5h36V16H6Z" fill="#dfe6ec" {...S} />
-    <path d="M18 8.5c1.5-2 10.5-2 12 0" {...S} />
+    <path d="M10 17c-1-4 3-6 6-5.5 0-4 5.5-3.5 6-7 3 .5 5 3 4 5.5 4-1 7.5 0 7.5 2.5 3.5-.5 5.5 2 4.5 4.5Z" fill="#fbfcf8" {...S} />
+    <path d="M19 14c3 1.5 7 1 9-1" {...S} strokeWidth={1.3} />
+    <path d="M7.5 17h33l-3 14a3.5 3.5 0 0 1-3.5 3H14a3.5 3.5 0 0 1-3.5-3Z" fill="#fbfcf8" />
+    <path d="M8.7 22h30.6l-1.5 7H10.2Z" fill="#8fb3c9" />
+    <path d="M7.5 17h33l-3 14a3.5 3.5 0 0 1-3.5 3H14a3.5 3.5 0 0 1-3.5-3Z" {...S} />
+    <path d="M5.5 17h37" {...S} strokeWidth={2.6} />
+    <path d="M31 9.5 36 3M34 10.5l5.5-5" stroke="#5f8a4e" strokeWidth={2} strokeLinecap="round" />
   </Svg>
 );
 
@@ -253,12 +267,14 @@ export const SandwichBig = (p: P) => (
 
 export const MealBig = (p: P) => (
   <Svg {...p}>
-    <path d="M6 17h36v13a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4Z" fill="#dfe6ec" />
-    <path d="M10 20h12v10H10Z" fill="#ecc762" />
-    <path d="M25 20h13v10H25Z" fill="#d98b6a" />
-    <path d="M6 17h36v13a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4Z" {...S} />
-    <path d="M23.5 17v17" {...S} />
-    <path d="M4 13h40" {...S} />
+    <rect x="3.5" y="4" width="41" height="28.5" rx="5" fill="#dfe6ec" {...S} />
+    <rect x="7.5" y="8" width="18" height="20.5" rx="3" fill="#fbfcf8" {...S} strokeWidth={1.2} />
+    <rect x="29" y="8" width="11.5" height="8.5" rx="2.5" fill="#fbfcf8" {...S} strokeWidth={1.2} />
+    <rect x="29" y="20" width="11.5" height="8.5" rx="2.5" fill="#ecc762" {...S} strokeWidth={1.2} />
+    <path d="M10 19c-1-5 3-8.5 7-8 4.5.5 6.5 4 5.5 8-1 4.5-3.5 7-7 6.5-3-.4-5-3-5.5-6.5Z" fill="#a9654a" {...S} strokeWidth={1.3} />
+    <path d="M13 17.5l4-3.5M13.5 21.5l6.5-5.5M17 22.5l3-2.5" {...S} strokeWidth={1.2} />
+    <path d="M32 11v.1M35 11.3v.1M38 11v.1M33.3 13.7v.1M36.5 13.8v.1" stroke="#6f9a5e" strokeWidth={3} strokeLinecap="round" />
+    <path d="M31.5 24.5c1.5-1.8 2.5 1.4 4 0s2-.8 2.7-.2" {...S} strokeWidth={1.1} />
   </Svg>
 );
 
@@ -274,9 +290,16 @@ export const SaladBig = (p: P) => (
 
 export const SnackBig = (p: P) => (
   <Svg {...p}>
-    <path d="M6 30C3 9 45 9 42 30C38 19 10 19 6 30Z" fill="#ecc762" {...S} />
-    <path d="M13.5 15.5 16 21.5M24 12.5V20M34.5 15.5 32 21.5" {...S} strokeWidth={1.2} />
-    <path d="M6 33.5h36" {...S} />
+    <path d="M4 33 44 3" {...S} strokeWidth={2} />
+    <circle cx="12.5" cy="26.5" r="6" fill="#cf5a55" {...S} />
+    <path d="M9.5 25c.5-1.5 1.5-2.3 3-2.5" stroke="#f3c3bb" strokeWidth={1.7} strokeLinecap="round" />
+    <g transform="rotate(-37 24 18)">
+      <rect x="18.5" y="11.5" width="11.5" height="13" rx="1.5" fill="#f0cf6a" {...S} />
+      <circle cx="22.3" cy="15.8" r="1.4" fill="#c99b2e" />
+      <circle cx="26.3" cy="20.3" r="1.7" fill="#c99b2e" />
+      <ellipse cx="37.5" cy="18" rx="6.5" ry="5" fill="#8aa65c" {...S} />
+      <circle cx="42.3" cy="18" r="1.5" fill="#cf5a55" />
+    </g>
   </Svg>
 );
 
@@ -293,7 +316,7 @@ export const SushiBig = (p: P) => (
   <Svg {...p}>
     <path d="M4 25c0-4 3-6 8-6h9c5 0 8 2 8 6v3a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3Z" fill="#fbfcf8" {...S} />
     <path d="M3 21c1-6 6-9 13-9 8 0 13 3 14 8-6 3-21 4-27 1Z" fill="#e8946e" {...S} />
-    <path d="M9 14.500c1.5 2 1.5 4 1 7M15.5 12.500c1.5 2.5 1.5 5.5 1 8.700M22 13c1.5 2 1.5 4.5 1 7.5" stroke="#f6cdb6" strokeWidth={1.6} strokeLinecap="round" />
+    <path d="M9 14.5c1.5 2 1.5 4 1 7M15.5 12.5c1.5 2.5 1.5 5.5 1 8.7M22 13c1.5 2 1.5 4.5 1 7.5" stroke="#f6cdb6" strokeWidth={1.6} strokeLinecap="round" />
     <circle cx="37" cy="24" r="8" fill="#2f3f36" {...S} />
     <circle cx="37" cy="24" r="5.6" fill="#fbfcf8" />
     <circle cx="35.8" cy="23.5" r="2" fill="#e8946e" />
@@ -316,21 +339,21 @@ export const RamenBig = (p: P) => (
 export const PizzaBig = (p: P) => (
   <Svg {...p}>
     <path d="M9 10 24 34 39 10C30 6 18 6 9 10Z" fill="#f0cf6a" {...S} />
-    <path d="M6.5 9.500C16 2.5 32 2.5 41.5 9.500c.8 2-1 3.6-3 2.8-9-4-20-4-29 0-2 .8-3.8-.8-3-2.800Z" fill="#dca65c" {...S} />
+    <path d="M6.5 9.5C16 2.5 32 2.5 41.5 9.5c.8 2-1 3.6-3 2.8-9-4-20-4-29 0-2 .8-3.8-.8-3-2.8Z" fill="#dca65c" {...S} />
     <circle cx="19.5" cy="15" r="2.8" fill="#c9675a" {...S} strokeWidth={1.2} />
     <circle cx="29" cy="16" r="2.8" fill="#c9675a" {...S} strokeWidth={1.2} />
     <circle cx="24" cy="24" r="2.4" fill="#c9675a" {...S} strokeWidth={1.2} />
-    <path d="M24 12.500c1.2-.8 2.4-.6 3 .2" stroke="#5f8a4e" strokeWidth={1.8} strokeLinecap="round" />
+    <path d="M24 12.5c1.2-.8 2.4-.6 3 .2" stroke="#5f8a4e" strokeWidth={1.8} strokeLinecap="round" />
   </Svg>
 );
 
 export const BurgerBig = (p: P) => (
   <Svg {...p}>
     <path d="M7 16C7 8 14 4 24 4s17 4 17 12Z" fill="#e3b06a" {...S} />
-    <path d="M17 9.500l1.5-.6M24 8h1.600M31 10.200l1.3.8M21 12.500l1.5-.3" {...S} strokeWidth={1.3} />
-    <path d="M9 22h30v4.500H9Z" fill="#8f5a43" {...S} />
+    <path d="M17 9.5l1.5-.6M24 8h1.6M31 10.2l1.3.8M21 12.5l1.5-.3" {...S} strokeWidth={1.3} />
+    <path d="M9 22h30v4.5H9Z" fill="#8f5a43" {...S} />
     <path d="M20 20h16l-8 5Z" fill="#f0cf6a" {...S} strokeWidth={1.2} />
-    <path d="M5.5 17.500h37c-1 3.5-4 3.5-5.5 1.2-1.6 2.4-4.8 2.4-6.4 0-1.6 2.4-4.8 2.4-6.6 0-1.6 2.4-4.8 2.4-6.4 0-1.6 2.4-4.8 2.4-6.6 0-1.5 2.3-4.5 2.3-5.5-1.200Z" fill="#7fa36f" {...S} strokeWidth={1.2} />
+    <path d="M5.5 17.5h37c-1 3.5-4 3.5-5.5 1.2-1.6 2.4-4.8 2.4-6.4 0-1.6 2.4-4.8 2.4-6.6 0-1.6 2.4-4.8 2.4-6.4 0-1.6 2.4-4.8 2.4-6.6 0-1.5 2.3-4.5 2.3-5.5-1.2Z" fill="#7fa36f" {...S} strokeWidth={1.2} />
     <path d="M8 28h32c0 4-2 6-6 6H14c-4 0-6-2-6-6Z" fill="#e3b06a" {...S} />
   </Svg>
 );
@@ -338,33 +361,37 @@ export const BurgerBig = (p: P) => (
 export const IceBig = (p: P) => (
   <Svg {...p}>
     <path d="M16.5 19 24 35l7.5-16Z" fill="#e3b06a" {...S} />
-    <path d="M19 24.500l7-5M21.5 29.500l7.5-6M22 19.500l5.5 8.5" {...S} strokeWidth={1} />
+    <path d="M19 24.5l7-5M21.5 29.5l7.5-6M22 19.5l5.5 8.5" {...S} strokeWidth={1} />
     <circle cx="18.5" cy="14" r="6" fill="#fbf1d8" {...S} />
     <circle cx="29.5" cy="14" r="6" fill="#e9b3b0" {...S} />
     <circle cx="24" cy="8" r="6" fill="#a9765a" {...S} />
-    <path d="M14 18.500c3 2.5 17 2.5 20 0" {...S} />
+    <path d="M14 18.5c3 2.5 17 2.5 20 0" {...S} />
   </Svg>
 );
 
 export const DrinkBig = (p: P) => (
   <Svg {...p}>
-    <path d="M27 9 30 1.500h4" {...S} />
-    <path d="M15 12h18l-2 21a1.5 1.5 0 0 1-1.5 1.300h-11A1.5 1.5 0 0 1 17 33Z" fill="#d9b48c" />
-    <path d="M15.7 19h16.600l-.9 8H16.600Z" fill="#fbfcf8" />
+    <path d="M27 9 30 1.5h4" {...S} />
+    <path d="M15 12h18l-2 21a1.5 1.5 0 0 1-1.5 1.3h-11A1.5 1.5 0 0 1 17 33Z" fill="#d9b48c" />
+    <path d="M15.7 19h16.6l-.9 8H16.6Z" fill="#fbfcf8" />
     <path d="M21 23c1.5-1.8 4.5-1.8 6 0-1.5 1.8-4.5 1.8-6 0Z" fill="#8f5a43" />
-    <path d="M15 12h18l-2 21a1.5 1.5 0 0 1-1.5 1.300h-11A1.5 1.5 0 0 1 17 33Z" {...S} />
+    <path d="M15 12h18l-2 21a1.5 1.5 0 0 1-1.5 1.3h-11A1.5 1.5 0 0 1 17 33Z" {...S} />
     <path d="M13.5 9h21v3h-21Z" fill="#fbfcf8" {...S} />
   </Svg>
 );
 
 export const ProteinBig = (p: P) => (
   <Svg {...p}>
-    <path d="M15.500 13h17l-1.800 19.500a1.800 1.800 0 0 1-1.800 1.600h-9.800a1.800 1.800 0 0 1-1.800-1.600Z" fill="#fbfcf8" />
-    <path d="M16.300 21.500h15.400l-1 11a1.800 1.800 0 0 1-1.800 1.600h-9.800a1.800 1.800 0 0 1-1.800-1.600Z" fill="#d9b48c" />
-    <path d="M15.500 13h17l-1.800 19.500a1.800 1.800 0 0 1-1.800 1.600h-9.800a1.800 1.800 0 0 1-1.800-1.600Z" {...S} />
-    <path d="M14.500 7.500h19V13h-19Z" fill="#8fb3c9" {...S} />
-    <path d="M26.500 7.500V3h5v4.500" fill="#fbfcf8" {...S} />
-    <path d="M21.500 27.500h5M20.500 25v5M27.500 25v5" {...S} />
+    <path d="M8 12.5h17l-1.7 19.8a2 2 0 0 1-2 1.7h-9.6a2 2 0 0 1-2-1.7Z" fill="#fbfcf8" />
+    <path d="M8.7 20.5h15.6l-1 11.8a2 2 0 0 1-2 1.7h-9.6a2 2 0 0 1-2-1.7Z" fill="#d9b48c" />
+    <path d="M8 12.5h17l-1.7 19.8a2 2 0 0 1-2 1.7h-9.6a2 2 0 0 1-2-1.7Z" {...S} />
+    <path d="M7 7h19v5.5H7Z" fill="#8fb3c9" {...S} />
+    <path d="M17.5 7V2.5h5V7" fill="#fbfcf8" {...S} />
+    <g transform="rotate(-28 33 25)">
+      <path d="M22 25h22" stroke={INK} strokeWidth={4.2} strokeLinecap="round" />
+      <rect x="23.5" y="18.5" width="4.8" height="13" rx="1.8" fill="#5d7480" {...S} />
+      <rect x="37.7" y="18.5" width="4.8" height="13" rx="1.8" fill="#5d7480" {...S} />
+    </g>
   </Svg>
 );
 
@@ -372,8 +399,8 @@ export const ChocolateBig = (p: P) => (
   <Svg {...p}>
     <g transform="rotate(-12 24 18)">
       <path d="M8 8h26v20H8Z" fill="#8f5a43" {...S} />
-      <path d="M14.5 8v20M21 8v20M27.5 8v20M8 14.700h26M8 21.300h26" {...S} strokeWidth={1.2} />
-      <path d="M24 5.500h17v25H24l2.5-3-2.5-3 2.5-3.2-2.5-3.2 2.5-3.2-2.5-3.2 2.5-3Z" fill="#8fb3c9" {...S} />
+      <path d="M14.5 8v20M21 8v20M27.5 8v20M8 14.7h26M8 21.3h26" {...S} strokeWidth={1.2} />
+      <path d="M24 5.5h17v25H24l2.5-3-2.5-3 2.5-3.2-2.5-3.2 2.5-3.2-2.5-3.2 2.5-3Z" fill="#8fb3c9" {...S} />
       <path d="M31 13h6M31 17h6" stroke="#fbfcf8" strokeWidth={2} strokeLinecap="round" />
     </g>
   </Svg>
@@ -383,21 +410,21 @@ export const GummyBig = (p: P) => (
   <Svg {...p}>
     <circle cx="17.5" cy="5.5" r="3" fill="#dd7f72" {...S} />
     <circle cx="30.5" cy="5.5" r="3" fill="#dd7f72" {...S} />
-    <path d="M17 18c-3 4-3.5 8-2 11-2 0-3.5 1.3-3.5 3 0 2 2 2.7 4.5 2.700h16c2.5 0 4.5-.7 4.5-2.7 0-1.7-1.5-3-3.5-3 1.5-3 1-7-2-11Z" fill="#dd7f72" {...S} />
+    <path d="M17 18c-3 4-3.5 8-2 11-2 0-3.5 1.3-3.5 3 0 2 2 2.7 4.5 2.7h16c2.5 0 4.5-.7 4.5-2.7 0-1.7-1.5-3-3.5-3 1.5-3 1-7-2-11Z" fill="#dd7f72" {...S} />
     <circle cx="24" cy="11.5" r="8" fill="#dd7f72" {...S} />
     <ellipse cx="17.5" cy="22.5" rx="3.2" ry="2.3" fill="#dd7f72" {...S} transform="rotate(25 17.5 22.5)" />
     <ellipse cx="30.5" cy="22.5" rx="3.2" ry="2.3" fill="#dd7f72" {...S} transform="rotate(-25 30.5 22.5)" />
     <circle cx="21" cy="10.5" r="1.1" fill={INK} />
     <circle cx="27" cy="10.5" r="1.1" fill={INK} />
-    <path d="M22.5 14.500c1 .9 2 .9 3 0" {...S} strokeWidth={1.3} />
+    <path d="M22.5 14.5c1 .9 2 .9 3 0" {...S} strokeWidth={1.3} />
     <path d="M18.5 7c1-1.3 2-2 3.5-2.3" stroke="#f6c9c1" strokeWidth={1.8} strokeLinecap="round" />
   </Svg>
 );
 
 export const CroissantBig = (p: P) => (
   <Svg {...p}>
-    <path d="M4 28C3 15 12 5 24 5s21 10 20 23c-.2 2.5-3.5 3-4.5.8C37 23 31 20 24 20S11 23 8.5 28.800C7.5 31 4.2 30.5 4 28Z" fill="#e3b06a" {...S} />
-    <path d="M18 6.200c-1 4.5-.5 9.5 1.5 14.200M30 6.200c1 4.5.5 9.5-1.5 14.200M9.8 12c1 4.5 2.5 8 4.7 10.800M38.2 12c-1 4.5-2.5 8-4.7 10.8" {...S} strokeWidth={1.3} />
+    <path d="M4 28C3 15 12 5 24 5s21 10 20 23c-.2 2.5-3.5 3-4.5.8C37 23 31 20 24 20S11 23 8.5 28.8C7.5 31 4.2 30.5 4 28Z" fill="#e3b06a" {...S} />
+    <path d="M18 6.2c-1 4.5-.5 9.5 1.5 14.2M30 6.2c1 4.5.5 9.5-1.5 14.2M9.8 12c1 4.5 2.5 8 4.7 10.8M38.2 12c-1 4.5-2.5 8-4.7 10.8" {...S} strokeWidth={1.3} />
   </Svg>
 );
 
@@ -405,10 +432,10 @@ export const BabyBig = (p: P) => (
   <Svg {...p}>
     <path d="M21 7c0-5 6-5 6 0v2h-6Z" fill="#e9b3b0" {...S} />
     <path d="M17 9h14v4H17Z" fill="#8fb3c9" {...S} />
-    <path d="M17 13h14c2 1.5 2.5 3 2.5 5v13a3.5 3.5 0 0 1-3.5 3.500H18a3.5 3.5 0 0 1-3.5-3.500V18c0-2 .5-3.5 2.5-5Z" fill="#dfe6ec" />
-    <path d="M14.5 21h19v10a3.5 3.5 0 0 1-3.5 3.500H18a3.5 3.5 0 0 1-3.5-3.500Z" fill="#fbfcf8" />
-    <path d="M17 13h14c2 1.5 2.5 3 2.5 5v13a3.5 3.5 0 0 1-3.5 3.500H18a3.5 3.5 0 0 1-3.5-3.500V18c0-2 .5-3.5 2.5-5Z" {...S} />
-    <path d="M28 19h5M29.5 23.500h3.500M28 28h5" {...S} strokeWidth={1.2} />
+    <path d="M17 13h14c2 1.5 2.5 3 2.5 5v13a3.5 3.5 0 0 1-3.5 3.5H18a3.5 3.5 0 0 1-3.5-3.5V18c0-2 .5-3.5 2.5-5Z" fill="#dfe6ec" />
+    <path d="M14.5 21h19v10a3.5 3.5 0 0 1-3.5 3.5H18a3.5 3.5 0 0 1-3.5-3.5Z" fill="#fbfcf8" />
+    <path d="M17 13h14c2 1.5 2.5 3 2.5 5v13a3.5 3.5 0 0 1-3.5 3.5H18a3.5 3.5 0 0 1-3.5-3.5V18c0-2 .5-3.5 2.5-5Z" {...S} />
+    <path d="M28 19h5M29.5 23.5h3.5M28 28h5" {...S} strokeWidth={1.2} />
   </Svg>
 );
 
