@@ -44,6 +44,9 @@ export default function Start() {
             </li>
           ))}
         </ul>
+        <Link href="/rangliste" className="mt-3 inline-block px-1 py-1 text-[15px] underline decoration-line underline-offset-2">
+          Alle Läden im Vergleich
+        </Link>
       </nav>
 
       <p className="mt-auto px-1 pt-10 text-[13px] leading-relaxed text-muted">

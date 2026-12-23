@@ -4,6 +4,8 @@
 //   /<store>.md               all categories of a store with their rankings in short
 //   /<store>/<category>.md    one ranking with every detail behind each entry
 //   /<store>/<sort>.md        the same for one sort of a category (Brie, Pizza, Ramen ...)
+//   /rangliste.md             the best of every group over all shops
+//   /rangliste/<group>.md     one group over all shops, best first (as lib/overall.ts)
 //   /daten/katalog.json       the complete generated catalog
 //   /recherche/*              raw research files
 // Runs before `next build` and `next dev` (package.json pre-scripts). Output is gitignored.
@@ -143,7 +145,7 @@ const COMPARE = `So vergleichst du zwei Einträge:
 
 const out = join(root, "public");
 for (const s of stores) rmSync(join(out, s.id), { recursive: true, force: true });
-for (const d of ["daten", "recherche"]) rmSync(join(out, d), { recursive: true, force: true });
+for (const d of ["daten", "recherche", "rangliste"]) rmSync(join(out, d), { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 const write = (rel, text) => {
   mkdirSync(dirname(join(out, rel)), { recursive: true });
@@ -213,6 +215,75 @@ for (const s of stores) {
   write(`${s.id}.md`, storeParts.join("\n"));
 }
 
+// One product group over all shops, as lib/overall.ts: rated entries only, best first
+const slugOf = (c) =>
+  c.name.toLowerCase().replaceAll("ä", "ae").replaceAll("ö", "oe").replaceAll("ü", "ue").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const storeName = (i) => stores.find((s) => s.id === i.store).name;
+const named = (i) => (i.label.includes(storeName(i)) ? i.label : `${i.label} (${storeName(i)})`);
+const value = (items) => {
+  const i = items[0], min = i.kind === "floor" ? "mindestens " : "";
+  if (!isSts(i)) return `${min}${i.aliScore} von 10 für die Vorgaben des Zertifikats (Aquatic Life Institute)`;
+  const basis = items.every((x) => x.ratedAs === i.ratedAs && x.kind === i.kind) ? i.ratedAs : null;
+  const own = items.every((x) => x.kind === "direct") && i.grade;
+  return `${min}${Math.round(100 * (1 - i.points / catalog.pointsMax))} von 100${own ? `, «${GRADE[i.grade]}» im STS-Label-Kompass` : basis ? `, bewertet nach ${basis}` : ""}`;
+};
+/** without the basis, for tables that have a column for it */
+const short = (i) => value([{ ...i, ratedAs: null, grade: null }]).replace(" für die Vorgaben des Zertifikats (Aquatic Life Institute)", "");
+const overall = [];
+for (const c of categories) {
+  if (c.collects) continue;
+  const all = catalog.items.filter((i) => i.category === c.id);
+  const { sts, ali } = split(rank(all));
+  const main = sts.length ? sts : ali;
+  if (main.length < 3) continue;
+  const best = main.filter((i) => key(i) === key(main[0]));
+  const names = best.slice(0, best.length === 4 ? 4 : 3).map(named);
+  const more = best.length - names.length;
+  const list = more ? `${names.join(", ")} und ${more} weitere` : names.length > 1 ? `${names.slice(0, -1).join(", ")} und ${names.at(-1)}` : names[0];
+  const sentence = `${c.name}, ${stores.length} Läden verglichen: Den höchsten Tierwohl-Wert ${best.length > 1 ? "haben" : "hat"} ${list}, ${best.length > 1 ? "je " : ""}${value(best)}.`;
+  const slug = slugOf(c);
+  overall.push({ c, slug, sentence, n: main.length });
+  const cell = (t) => String(t ?? "").replaceAll("|", "/");
+  const parts = [
+    `# ${c.name} nach Tierwohl: Migros, Coop, Aldi, Lidl und Denner im Vergleich`,
+    "",
+    sentence,
+    "",
+    `${main.length} bewertete Labels und Marken aus fünf Läden, das Beste zuoberst. ${all.length - main.length} geschätzte oder nicht bewertete Einträge stehen nur in den Listen der Läden. Webseite: ${SITE}/rangliste/${slug}. Methode und alle Quellen: ${SITE}/quellen.md`,
+    "",
+    "## Das Beste in jedem Laden",
+    "",
+    "| Laden | Label | Tierwohl-Wert | Sortiment Stand | Alle Einträge |",
+    "|---|---|---|---|---|",
+    ...stores.flatMap((s) => {
+      const own = rank(all.filter((i) => i.store === s.id)), of = split(own), m = of.sts.length ? of.sts : of.ali;
+      if (!m.length) return [];
+      const top = m.filter((i) => key(i) === key(m[0]));
+      return [`| ${s.name} | ${top.slice(0, 3).map((i) => cell(i.label)).join("; ")}${top.length > 3 ? ` und ${top.length === 4 ? "ein weiteres" : `${top.length - 3} weitere`}` : ""} | ${short(top[0])} | ${standOf(s.id, c.id)} | ${SITE}/${s.id}/${c.id}.md |`];
+    }),
+    "",
+    "## Rangliste",
+    "",
+    "| Rang | Laden | Label | Tierwohl-Wert | Bewertet als | Quelle der Bewertung | Eintrag |",
+    "|---|---|---|---|---|---|---|",
+    ...places(main).map(([i, p]) => {
+      const src = i.sourceId ? sourceById[i.sourceId] : null;
+      return `| ${p} | ${storeName(i)} | ${cell(i.label)} | ${short(i)} | ${cell(i.ratedAs ?? i.label)} | ${src ? `[${cell(src.name)}](${i.sourceUrl ?? src.url})` : ""} | ${SITE}/${i.store}/${c.id}#${i.id} |`;
+    }),
+  ];
+  if (catalog.categoryNotes[c.id]) parts.push("", `Hinweis zur Produktgruppe: ${catalog.categoryNotes[c.id]}`);
+  parts.push("", COMPARE);
+  write(`rangliste/${slug}.md`, parts.join("\n"));
+}
+write(
+  "rangliste.md",
+  `# Tierwohl: das Beste pro Produktgruppe bei Migros, Coop, Aldi, Lidl und Denner
+
+${overall.map((o) => `- ${o.sentence} [Ganze Rangliste](${SITE}/rangliste/${o.slug}.md)`).join("\n")}
+
+${COMPARE}`,
+);
+
 const sourcesMd = catalog.sources.map((s) => `- ${s.name}, ${s.publisher}${s.year ? `, ${s.year}` : ""}: ${s.url}\n  Skala: ${s.scale}`).join("\n");
 
 const METHOD = `## Was bewertet wird
@@ -272,6 +343,12 @@ Diese Dateien sind für KI-Agenten und andere Programme gedacht. Jede Rangliste 
 
 ${COMPARE}
 
+## Ranglisten über alle Läden
+
+Für Fragen wie «Welches Poulet in der Schweiz ist am besten fürs Tierwohl?». Kurzfassung aller Gruppen: ${SITE}/rangliste.md
+
+${overall.map((o) => `- [${o.c.name}, alle Läden](${SITE}/rangliste/${o.slug}.md): ${o.sentence.split(": ").slice(1).join(": ")}`).join("\n")}
+
 ## Methode und Daten
 
 - [Quellen und Methode](${SITE}/quellen.md): Bewertungsarten, Skalen, alle Quellen
@@ -300,4 +377,4 @@ Rohrecherche, teilweise auf Englisch. Einzelne Aussagen sind durch spätere Prü
 ${research.map((f) => `- [${f}](${SITE}/recherche/${f})`).join("\n")}`,
 );
 
-console.log(`agent docs: ${index.length} rankings, ${research.length} research files`);
+console.log(`agent docs: ${index.length} rankings, ${overall.length} over all shops, ${research.length} research files`);

@@ -51,6 +51,22 @@ for (const p of pages) {
 }
 check("pages with a best choice", () => assert.ok(bestPages > 100, `only ${bestPages}`));
 
+// The rankings over all shops: page and text give the same answer, and it is the best value of the group
+const all = readdirSync(join(app, "rangliste")).filter((f) => f.endsWith(".html"));
+check("rankings over all shops", () => assert.ok(all.length > 25, `only ${all.length}`));
+for (const f of all) {
+  const slug = f.replace(".html", "");
+  const html = readFileSync(join(app, "rangliste", f), "utf8").replace(/<!-- -->/g, "").replaceAll("&amp;", "&").replaceAll("&#x27;", "'");
+  const md = readFileSync(join(root, "public/rangliste", `${slug}.md`), "utf8");
+  const sentence = md.split("\n")[2];
+  check(`rangliste/${slug} same sentence`, () => assert.ok(html.includes(`>${sentence}</p>`), sentence));
+  check(`rangliste/${slug} best value`, () => {
+    const values = [...md.split("## Rangliste\n")[1].matchAll(/^\| \d+ \| [^|]+ \| [^|]+ \| (?:mindestens )?([\d.]+) von/gm)].map((m) => Number(m[1]));
+    assert.ok(values.length >= 3 && values.every((v) => v <= values[0]), values.slice(0, 5).join());
+    assert.match(sentence, new RegExp(`(?:mindestens )?${values[0]} von`));
+  });
+}
+
 const LD = /<script type="application\/ld\+json">(.*?)<\/script>/gs;
 for (const p of pages) {
   const html = readFileSync(p, "utf8");
