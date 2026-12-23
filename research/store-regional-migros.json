@@ -1373,6 +1373,56 @@
  {
   "store": "migros",
   "category": "charcuterie",
+  "brandLabel": "Aus der Region Bio Chnebeli und Nusswurst",
+  "sorts": [
+   "salami"
+  ],
+  "examples": [
+   "Bio Aus der Region Lozärnerchnebeli",
+   "Bio Aus der Region Nusswurst"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (aus biologischer Landwirtschaft, aus der Region)"
+   },
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (aus biologischer Landwirtschaft, aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/232104266000",
+   "https://migipedia.migros.ch/de/232368086000"
+  ],
+  "products": [
+   {
+    "name": "Bio Aus der Region Lozärnerchnebeli",
+    "ean": "7613404024881",
+    "url": "https://migipedia.migros.ch/de/232104266000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bio Aus der Region Nusswurst",
+    "ean": "7613404181348",
+    "url": "https://migipedia.migros.ch/de/232368086000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Rind- und Schweinefleisch aus Schweizer Bio-Produktion und aus der Region, Zeichen «Bio Richtlinien Migros», keine Knospe."
+ },
+ {
+  "store": "migros",
+  "category": "charcuterie",
   "brandLabel": "Aus der Region Schüblig und Stumpen",
   "sorts": [
    "cervelat"
@@ -2669,6 +2719,13 @@
     "checked": "2026-12-23"
    },
    {
+    "name": "Spécialité Suisse Aus der Region Marschallstab",
+    "ean": "7623186211737",
+    "url": "https://migipedia.migros.ch/de/232362604101",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
     "name": "Aus der Region Marschallstab geschnitten",
     "ean": "7623186214547",
     "url": "https://migipedia.migros.ch/de/232362685001",
@@ -2753,7 +2810,4149 @@
     "checked": "2026-12-23"
    }
   ],
+  "confidence": "medium",
+  "note": "Migipedia: Schweinefleisch und Speck «aus der Region (CH)» oder aus der Schweiz.",
+  "caveat": "Bei einem von 19 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "charcuterie",
+  "brandLabel": "Aus der Region Kartoffelwurst",
+  "sorts": [
+   "salami"
+  ],
+  "examples": [
+   "Aus der Region Kartoffelwurst"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch",
+    "species": "other",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/232362830000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Kartoffelwurst",
+    "ean": "7617027788496",
+    "url": "https://migipedia.migros.ch/de/232362830000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Trägt auf Migipedia das Zeichen «Aus der Region», die Zutatenliste und die Tierart fehlen dort."
+ },
+ {
+  "store": "migros",
+  "category": "milk",
+  "brandLabel": "Aus der Region Bio Milch",
+  "sorts": [
+   "vollmilch",
+   "drinkmilch"
+  ],
+  "examples": [
+   "Aus der Region Bio Vollmilch 3.5% Fett, pasteurisiert",
+   "Aus der Region Bio Milchdrink 2.6% Fett, pasteurisiert",
+   "Aus der Region Bio Vollmilch 3.5% Fett, pasteurisiert, Flasche"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz («aus biologischer Landwirtschaft und aus der Region (CH)»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204000300200",
+   "https://migipedia.migros.ch/de/204000400200",
+   "https://migipedia.migros.ch/de/204003300200",
+   "https://migipedia.migros.ch/de/204003600300"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Bio Vollmilch 3.5% Fett, pasteurisiert",
+    "ean": "7623186091162",
+    "url": "https://migipedia.migros.ch/de/204000300200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Milchdrink 2.6% Fett, pasteurisiert",
+    "ean": "7623186149030",
+    "url": "https://migipedia.migros.ch/de/204000400200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Vollmilch 3.5% Fett, pasteurisiert, Flasche",
+    "ean": "7610200315328",
+    "url": "https://migipedia.migros.ch/de/204003300200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Bio Vollmilch 3.5% Fett, pasteurisiert, Karton",
+    "ean": "7623186657412",
+    "url": "https://migipedia.migros.ch/de/204003600300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio M-Drink 2.5% Fett, pasteurisiert",
+    "ean": "7623186657313",
+    "url": "https://migipedia.migros.ch/de/204003700300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Vollmilch 3.5% Fett, pasteurisiert, Flasche",
+    "ean": "7623186214684",
+    "url": "https://migipedia.migros.ch/de/204005900200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Milchdrink 2.5% Fett, pasteurisiert",
+    "ean": "7610411005711",
+    "url": "https://migipedia.migros.ch/de/204006400700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Züribieter Vollmilch 3.9% Fett",
+    "ean": "7623186274176",
+    "url": "https://migipedia.migros.ch/de/204009000800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Züribieter M-Drink 2.5% Fett",
+    "ean": "7623186274336",
+    "url": "https://migipedia.migros.ch/de/204009200800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio M-Drink Past",
+    "ean": "7623186247965",
+    "url": "https://migipedia.migros.ch/de/204010700200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Migipedia: Zeichen «Bio Suisse Knospe», Milch «aus biologischer Landwirtschaft und aus der Region (CH)».",
+  "caveat": "Bei einem von 10 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "milk",
+  "brandLabel": "Aus der Region Milch hochpasteurisiert und UHT",
+  "sorts": [
+   "vollmilch",
+   "drinkmilch"
+  ],
+  "examples": [
+   "Aus der Region Vollmilch 3.5% Fett, hochpasteurisiert",
+   "Aus der Region Vollmilch 3.5 % Fett, UHT",
+   "Aus der Region Milchdrink 2.5% Fett, Hochpasteurisiert"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204003700000",
+   "https://migipedia.migros.ch/de/204012200700",
+   "https://migipedia.migros.ch/de/204012300700",
+   "https://migipedia.migros.ch/de/204003900000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Vollmilch 3.5% Fett, hochpasteurisiert",
+    "ean": "7613269738381",
+    "url": "https://migipedia.migros.ch/de/204003700000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Vollmilch 3.5 % Fett, UHT",
+    "ean": "7612464755506",
+    "url": "https://migipedia.migros.ch/de/204003900000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Milchdrink 2.5% Fett, Hochpasteurisiert",
+    "ean": "7613269970774",
+    "url": "https://migipedia.migros.ch/de/204012200700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Vollmilch 3.5% Fett, hochpasteurisiert",
+    "ean": "7613269970750",
+    "url": "https://migipedia.migros.ch/de/204012300700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Migipedia zeigt das Zeichen IP-SUISSE, die Zutatenliste nennt es aber nicht. Bei anderer Milch steht dasselbe Zeichen auch für blossen Mengenausgleich. Gezeigt ist darum das Schweizer Gesetz.",
+  "caveat": "Migipedia zeigt das Zeichen IP-SUISSE, die Zutatenliste nennt es nicht. Gezeigt ist darum vorsichtig das Schweizer Gesetz."
+ },
+ {
+  "store": "migros",
+  "category": "milk",
+  "brandLabel": "Aus der Region Milch IP-SUISSE mit Mengenausgleich",
+  "sorts": [
+   "vollmilch",
+   "drinkmilch"
+  ],
+  "examples": [
+   "Aus der Region Vollmilch 3.5% Fett, pasteurisiert",
+   "Aus der Region Vollmilch 3.5% Fett, pasteurisiert",
+   "Aus der Region Vollmilch .3.5% Fett, pasteurisiert"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (IP-SUISSE mit Mengenausgleich, aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204004100100",
+   "https://migipedia.migros.ch/de/204004200100",
+   "https://migipedia.migros.ch/de/204005000100",
+   "https://migipedia.migros.ch/de/204011100100"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Vollmilch 3.5% Fett, pasteurisiert",
+    "ean": "7617027733458",
+    "url": "https://migipedia.migros.ch/de/204004100100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Vollmilch 3.5% Fett, pasteurisiert",
+    "ean": "7617027733472",
+    "url": "https://migipedia.migros.ch/de/204004200100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Vollmilch .3.5% Fett, pasteurisiert",
+    "ean": "7613404322499",
+    "url": "https://migipedia.migros.ch/de/204005000100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Milchdrink 2.5% Fett, pasteurisiert",
+    "ean": "7617027733496",
+    "url": "https://migipedia.migros.ch/de/204011100100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Milchdrink 2.5% Fett, pasteurisiert",
+    "ean": "7617027733519",
+    "url": "https://migipedia.migros.ch/de/204011200100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Vollrahm 35% Milchfett, pasteurisiert",
+    "ean": "7623186786044",
+    "url": "https://migipedia.migros.ch/de/204106800100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
   "confidence": "high",
-  "note": "Migipedia: Schweinefleisch und Speck «aus der Region (CH)» oder aus der Schweiz."
+  "note": "Migipedia: «in IP-SUISSE Qualität mit Mengenausgleich» und aus der Region. Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen.",
+  "caveat": "IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
+ },
+ {
+  "store": "migros",
+  "category": "milk",
+  "brandLabel": "Aus der Region Buttermilch",
+  "sorts": [
+   "buttermilch"
+  ],
+  "examples": [
+   "Aus der Region Buttermilch Nature",
+   "Aus der Region Buttermilch Erdbeer"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Buttermilch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (IP-SUISSE mit Mengenausgleich, aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204555000100",
+   "https://migipedia.migros.ch/de/204556500100"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Buttermilch Nature",
+    "ean": "7617027932448",
+    "url": "https://migipedia.migros.ch/de/204555000100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Buttermilch Erdbeer",
+    "ean": "7617027846820",
+    "url": "https://migipedia.migros.ch/de/204556500100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: «in IP-SUISSE Qualität mit Mengenausgleich» und aus der Region. Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen.",
+  "caveat": "IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
+ },
+ {
+  "store": "migros",
+  "category": "cream_butter",
+  "brandLabel": "Aus der Region Butter IP-SUISSE mit Mengenausgleich",
+  "sorts": [
+   "butter"
+  ],
+  "examples": [
+   "Aus der Region Butter gesalzen",
+   "Aus der Region Vorzugsbutter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (IP-SUISSE mit Mengenausgleich, aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204209000100",
+   "https://migipedia.migros.ch/de/204209100100"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Butter gesalzen",
+    "ean": "7617027805629",
+    "url": "https://migipedia.migros.ch/de/204209000100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Vorzugsbutter",
+    "ean": "7613404401798",
+    "url": "https://migipedia.migros.ch/de/204209100100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: «in IP-SUISSE Qualität mit Mengenausgleich» und aus der Region. Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen.",
+  "caveat": "IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
+ },
+ {
+  "store": "migros",
+  "category": "cream_butter",
+  "brandLabel": "Aus der Region Bio Butter",
+  "sorts": [
+   "butter"
+  ],
+  "examples": [
+   "Aus der Region Bio Butter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz («aus biologischer Landwirtschaft und aus der Region»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204206900800"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Bio Butter",
+    "ean": "7623186274152",
+    "url": "https://migipedia.migros.ch/de/204206900800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Zeichen «Bio Suisse Knospe», Rahm aus der Schweiz, «aus biologischer Landwirtschaft und aus der Region»."
+ },
+ {
+  "store": "migros",
+  "category": "cream_butter",
+  "brandLabel": "Aus der Region Bio Beurre de baratte",
+  "sorts": [
+   "butter"
+  ],
+  "examples": [
+   "Bio Aus der Region Beurre de baratte gerührt"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz («aus biologischer Landwirtschaft und aus der Region (CH)»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204215700900"
+  ],
+  "products": [
+   {
+    "name": "Bio Aus der Region Beurre de baratte gerührt",
+    "ean": "7610411005988",
+    "url": "https://migipedia.migros.ch/de/204215700900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Butter «aus biologischer Landwirtschaft und aus der Region (CH)», Zeichen «Bio Richtlinien Migros», keine Knospe."
+ },
+ {
+  "store": "migros",
+  "category": "cream_butter",
+  "brandLabel": "Aus der Region Käsereibutter und Molkereibutter",
+  "sorts": [
+   "butter"
+  ],
+  "examples": [
+   "Aus der Region Joel Wicki Butter Modeli",
+   "Aus der Region Butter Le Marechal pasteurisiert",
+   "Aus der Region Züribieter Molkereibutter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch- und Sirtenrahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204205400200",
+   "https://migipedia.migros.ch/de/204230900100",
+   "https://migipedia.migros.ch/de/204210500900",
+   "https://migipedia.migros.ch/de/204215600000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Joel Wicki Butter Modeli",
+    "ean": "7623186213137",
+    "url": "https://migipedia.migros.ch/de/204205400200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Butter Le Marechal pasteurisiert",
+    "ean": "7617027923033",
+    "url": "https://migipedia.migros.ch/de/204210500900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Züribieter Molkereibutter",
+    "ean": "7617027153553",
+    "url": "https://migipedia.migros.ch/de/204215600000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Käsereibutter",
+    "ean": "7610200383747",
+    "url": "https://migipedia.migros.ch/de/204230900100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Migipedia: Zeichen «Aus der Region», bei der Käsereibutter «Produit Suisse». Kein Tierwohl-Label.",
+  "caveat": "Bei 2 von 4 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cream_butter",
+  "brandLabel": "Aus der Region Züribieter Butterschaf",
+  "sorts": [
+   "butter"
+  ],
+  "examples": [
+   "Aus der Region Züribieter Butterschaf"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204205700000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Züribieter Butterschaf",
+    "ean": "7613269461227",
+    "url": "https://migipedia.migros.ch/de/204205700000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Der Text auf Migipedia nennt IP-SUISSE, das Zeichen fehlt aber auf der Seite. Weil sich beides widerspricht, ist das Schweizer Gesetz gezeigt.",
+  "caveat": "Migipedia nennt IP-SUISSE im Text, zeigt aber das Zeichen nicht. Gezeigt ist darum vorsichtig das Schweizer Gesetz."
+ },
+ {
+  "store": "migros",
+  "category": "cream_butter",
+  "brandLabel": "Aus der Region Kräuterbutter",
+  "sorts": [
+   "butter"
+  ],
+  "examples": [
+   "Aus der Region Kräuterbutter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/227291007001"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Kräuterbutter",
+    "ean": "7617027968195",
+    "url": "https://migipedia.migros.ch/de/227291007001",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Butter 77 %, «hergestellt in der Schweiz», Zeichen «Aus der Region» und «Swissness»."
+ },
+ {
+  "store": "migros",
+  "category": "cream_butter",
+  "brandLabel": "Aus der Region Halbrahm",
+  "sorts": [
+   "rahm"
+  ],
+  "examples": [
+   "Aus der Region Halbrahm 25% Fett, pasteurisiert",
+   "Aus der Region Züribiet Halbrahm 28% Milchfett, pasteurisiert"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Halbrahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204102900300",
+   "https://migipedia.migros.ch/de/204103200800"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Halbrahm 25% Fett, pasteurisiert",
+    "ean": "7613269561729",
+    "url": "https://migipedia.migros.ch/de/204102900300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Züribiet Halbrahm 28% Milchfett, pasteurisiert",
+    "ean": "7617027912914",
+    "url": "https://migipedia.migros.ch/de/204103200800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Halbrahm «Aus der Region (CH)»."
+ },
+ {
+  "store": "migros",
+  "category": "cream_butter",
+  "brandLabel": "Aus der Region Crème fraîche IP-SUISSE mit Mengenausgleich",
+  "sorts": [
+   "sauerrahm"
+  ],
+  "examples": [
+   "Aus der Region Creme Fraiche"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (IP-SUISSE mit Massenbilanz, aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204101800100"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Creme Fraiche",
+    "ean": "7623186580758",
+    "url": "https://migipedia.migros.ch/de/204101800100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: «in IP-SUISSE Qualität mit Massenbilanz» und aus der Region. Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen.",
+  "caveat": "IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
+ },
+ {
+  "store": "migros",
+  "category": "fish_seafood",
+  "brandLabel": "Aus der Region Forellenfilets geräuchert",
+  "sorts": [
+   "forelle"
+  ],
+  "examples": [
+   "Aus der Region Forellenfilets geräuchert"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Regenbogenforelle",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Schweiz (Zucht, aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/251311600000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Forellenfilets geräuchert",
+    "ean": "7613404224632",
+    "url": "https://migipedia.migros.ch/de/251311600000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Migipedia: Regenbogenforelle (Oncorhynchus mykiss), Zucht, «aus der Region (CH)».",
+  "caveat": "Bei einem von 2 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen.",
+  "fishKind": "farmed"
+ },
+ {
+  "store": "migros",
+  "category": "fish_seafood",
+  "brandLabel": "Aus der Region Saiblingsfilets",
+  "sorts": [
+   "forelle"
+  ],
+  "examples": [
+   "Aus der Region Saibling ganz",
+   "Aus der Region Saiblingfilets kaltgeräuchert"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Saibling",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Aus der Region, Zucht oder Fang nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/250203503000",
+   "https://migipedia.migros.ch/de/251320000001"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Saibling ganz",
+    "ean": "7623187055477",
+    "url": "https://migipedia.migros.ch/de/250203503000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Saiblingfilets kaltgeräuchert",
+    "ean": "7623186273766",
+    "url": "https://migipedia.migros.ch/de/251320000001",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Trägt auf Migipedia das Zeichen «Aus der Region». Ob Zucht oder Fang, steht nicht dabei.",
+  "caveat": "Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite.",
+  "fishKind": "unbekannt"
+ },
+ {
+  "store": "migros",
+  "category": "fish_seafood",
+  "brandLabel": "Aus der Region Felchenfilets",
+  "sorts": [
+   "suesswasserfisch"
+  ],
+  "examples": [
+   "Aus der Region Felchenfilets"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Felchen (Coregonus candidus palea)",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Schweiz (Binnenfischerei)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/250204130000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Felchenfilets",
+    "ean": "7613269097709",
+    "url": "https://migipedia.migros.ch/de/250204130000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Felche (Coregonus candidus palea), «Binnenfischerei, Schweiz».",
+  "fishKind": "wild"
+ },
+ {
+  "store": "migros",
+  "category": "fish_seafood",
+  "brandLabel": "Aus der Region Felchenfilets (Zucht oder Fang nicht angegeben)",
+  "sorts": [
+   "suesswasserfisch"
+  ],
+  "examples": [
+   "Aus der Region Felchenfilets"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Felchen",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Aus der Region, Zucht oder Fang nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/250204110100"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Felchenfilets",
+    "ean": "7613269096894",
+    "url": "https://migipedia.migros.ch/de/250204110100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Trägt auf Migipedia das Zeichen «Aus der Region». Ob Zucht oder Fang, steht nicht dabei.",
+  "caveat": "Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite.",
+  "fishKind": "unbekannt"
+ },
+ {
+  "store": "migros",
+  "category": "cream_butter",
+  "brandLabel": "Aus der Region Vollrahm und Rahm",
+  "sorts": [
+   "rahm"
+  ],
+  "examples": [
+   "Aus der Region Doppelrahm Moleson",
+   "Aus der Region Vollrahm 35% Fett, pasteurisiert",
+   "Aus der Region Züribieter Vollrahm 35% Fett, pasteurisiert"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/204101100000",
+   "https://migipedia.migros.ch/de/204102800300",
+   "https://migipedia.migros.ch/de/204103100800"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Doppelrahm Moleson",
+    "ean": "7623187049612",
+    "url": "https://migipedia.migros.ch/de/204101100000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Vollrahm 35% Fett, pasteurisiert",
+    "ean": "7613269561569",
+    "url": "https://migipedia.migros.ch/de/204102800300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Züribieter Vollrahm 35% Fett, pasteurisiert",
+    "ean": "7617027912495",
+    "url": "https://migipedia.migros.ch/de/204103100800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Zeichen «Aus der Region» und «Swissness»."
+ },
+ {
+  "store": "migros",
+  "category": "fish_seafood",
+  "brandLabel": "Aus der Region Forellenballs",
+  "sorts": [
+   "forelle"
+  ],
+  "examples": [
+   "Forellenballs"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Forelle",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Aus der Region"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/251311200100"
+  ],
+  "products": [
+   {
+    "name": "Forellenballs",
+    "ean": "7623186279898",
+    "url": "https://migipedia.migros.ch/de/251311200100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Trägt auf Migipedia das Zeichen «Aus der Region». Die Zutatenliste fehlt dort.",
+  "caveat": "Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite.",
+  "fishKind": "unbekannt"
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Bio Büffelkäse",
+  "sorts": [
+   "halbhartkaese"
+  ],
+  "examples": [
+   "Aus der Region Bio Büffeletta",
+   "Bio Aus der Region Aargauer Büffelkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Büffelmilch",
+    "species": "milk",
+    "standard": "andere Milch",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/200640522800",
+   "https://migipedia.migros.ch/de/210656722400"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Bio Büffeletta",
+    "ean": "7613404540954",
+    "url": "https://migipedia.migros.ch/de/200640522800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bio Aus der Region Aargauer Büffelkäse",
+    "ean": "7623186698095",
+    "url": "https://migipedia.migros.ch/de/210656722400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Bio-Büffelmilch aus der Region. Für Büffel hat der STS keine Bewertung."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Büffelmozzarella",
+  "sorts": [
+   "mozzarella"
+  ],
+  "examples": [
+   "Aus der Region Büffelmozzarella Schangnau",
+   "Aus der Region Mozzarella Bufflonne"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Büffelmilch",
+    "species": "milk",
+    "standard": "andere Milch",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/200610600000",
+   "https://migipedia.migros.ch/de/200611400900"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Büffelmozzarella Schangnau",
+    "ean": "7610556000930",
+    "url": "https://migipedia.migros.ch/de/200610600000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Mozzarella Bufflonne",
+    "ean": "7640474004505",
+    "url": "https://migipedia.migros.ch/de/200611400900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Migipedia: Büffelmilch, Zeichen «Aus der Region». Für Büffel hat der STS keine Bewertung.",
+  "caveat": "Bei einem von 2 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Bio Schafkäse",
+  "sorts": [
+   "pecorino"
+  ],
+  "examples": [
+   "Bio Aus der Region Le Rouet",
+   "Aus der Region Bio Schafkäse",
+   "Bio Aus der Region Le Sapalet Brebis"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schafmilch",
+    "species": "milk",
+    "standard": "andere Milch",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210511002500",
+   "https://migipedia.migros.ch/de/210513800400",
+   "https://migipedia.migros.ch/de/210599300900"
+  ],
+  "products": [
+   {
+    "name": "Bio Aus der Region Le Rouet",
+    "ean": "7640109534001",
+    "url": "https://migipedia.migros.ch/de/210511002500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Schafkäse",
+    "ean": "7613269154921",
+    "url": "https://migipedia.migros.ch/de/210513800400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bio Aus der Region Le Sapalet Brebis",
+    "ean": "7640109530034",
+    "url": "https://migipedia.migros.ch/de/210599300900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Schafmilch aus Schweizer Bio-Produktion. Für Schafmilch hat der STS keine Bewertung."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Bio Mozzarella",
+  "sorts": [
+   "mozzarella"
+  ],
+  "examples": [
+   "Aus der Region Bio Mozzarella geräuchert",
+   "Aus der Region Bio Mozzarella Piccola",
+   "Aus der Region Bio Mozzarella geräuchert"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz («aus biologischer Landwirtschaft und aus der Region»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/200603202500",
+   "https://migipedia.migros.ch/de/210612224800",
+   "https://migipedia.migros.ch/de/200617300200"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Bio Mozzarella geräuchert",
+    "ean": "2244230000000",
+    "url": "https://migipedia.migros.ch/de/200603202500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Mozzarella Piccola",
+    "ean": "7613269447627",
+    "url": "https://migipedia.migros.ch/de/200617300200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Mozzarella geräuchert",
+    "ean": "7623186247460",
+    "url": "https://migipedia.migros.ch/de/210612224800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Migipedia: Zeichen «Bio Suisse Knospe», Milch «aus biologischer Landwirtschaft und aus der Region».",
+  "caveat": "Bei einem von 3 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cream_cheese",
+  "brandLabel": "Aus der Region Bio Frischkäse Kräuter",
+  "sorts": [
+   "streichfrischkaese"
+  ],
+  "examples": [
+   "Aus der Region Bio Frischkäse Kräuter"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz («aus biologischer Landwirtschaft und aus der Region»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/200723400200"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Bio Frischkäse Kräuter",
+    "ean": "7623186070853",
+    "url": "https://migipedia.migros.ch/de/200723400200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Zeichen «Bio Suisse Knospe», Milch und Rahm aus biologischer Landwirtschaft."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Bio Halbhartkäse",
+  "sorts": [
+   "halbhartkaese"
+  ],
+  "examples": [
+   "Aus der Region Bio Holzmichlkäse",
+   "Aus der Region Bio Glarner Raclette",
+   "Aus der Region Bio Schwyzer mild"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz («aus biologischer Landwirtschaft und aus der Region»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210610622200",
+   "https://migipedia.migros.ch/de/210627714100",
+   "https://migipedia.migros.ch/de/210648007500",
+   "https://migipedia.migros.ch/de/210652324200"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Bio Holzmichlkäse",
+    "ean": "7623186246180",
+    "url": "https://migipedia.migros.ch/de/210610622200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Glarner Raclette",
+    "ean": "7613404875193",
+    "url": "https://migipedia.migros.ch/de/210627714100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Schwyzer mild",
+    "ean": "7623186241642",
+    "url": "https://migipedia.migros.ch/de/210648007500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Kräuter Käse mittelreif",
+    "ean": "7623186190841",
+    "url": "https://migipedia.migros.ch/de/210652324200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Zeichen «Bio Suisse Knospe», Milch «aus biologischer Landwirtschaft und aus der Region»."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Bio Grillkäse",
+  "sorts": [
+   "halloumi"
+  ],
+  "examples": [
+   "Aus der Region Bio Grillkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz («aus biologischer Landwirtschaft und aus der Region»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210632302500"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Bio Grillkäse",
+    "ean": "7623186152511",
+    "url": "https://migipedia.migros.ch/de/210632302500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Zeichen «Bio Suisse Knospe», Halbhartkäse mit Milch «aus biologischer Landwirtschaft und aus der Region»."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Bio Weichkäse ohne Knospe",
+  "sorts": [
+   "brie",
+   "camembert",
+   "tomme"
+  ],
+  "examples": [
+   "Bio Aus der Region Camembert Jersey",
+   "Bio Aus der Region Brie",
+   "Bio Aus der Region Brie"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz («aus biologischer Landwirtschaft und aus der Region (CH)»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210510500100",
+   "https://migipedia.migros.ch/de/210595802500",
+   "https://migipedia.migros.ch/de/210595842800",
+   "https://migipedia.migros.ch/de/210599400900"
+  ],
+  "products": [
+   {
+    "name": "Bio Aus der Region Camembert Jersey",
+    "ean": "7617027950039",
+    "url": "https://migipedia.migros.ch/de/210510500100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bio Aus der Region Brie",
+    "ean": "7613404238271",
+    "url": "https://migipedia.migros.ch/de/210595802500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bio Aus der Region Brie",
+    "ean": "7613404238257",
+    "url": "https://migipedia.migros.ch/de/210595842800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bio Aus der Region Tomme Pays-d'Enhaut",
+    "ean": "7640109530041",
+    "url": "https://migipedia.migros.ch/de/210599400900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Milch aus biologischer Landwirtschaft, Zeichen «Bio Richtlinien Migros», keine Knospe."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Bio Bergkäse und Mutschli ohne Knospe",
+  "sorts": [
+   "bergkaese",
+   "halbhartkaese"
+  ],
+  "examples": [
+   "Bio Aus der Region Churfirstenkäse",
+   "Bio Aus der Region Obwaldner Alpkäse",
+   "Bio Aus der Region Bündnerbergkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz («aus biologischer Landwirtschaft und aus der Region (CH)»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210403324800",
+   "https://migipedia.migros.ch/de/210623902500",
+   "https://migipedia.migros.ch/de/210524106500",
+   "https://migipedia.migros.ch/de/210603406500"
+  ],
+  "products": [
+   {
+    "name": "Bio Aus der Region Churfirstenkäse",
+    "ean": "7617027971331",
+    "url": "https://migipedia.migros.ch/de/210403324800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bio Aus der Region Obwaldner Alpkäse",
+    "ean": "7617027823821",
+    "url": "https://migipedia.migros.ch/de/210524106500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bio Aus der Region Bündnerbergkäse",
+    "ean": "7613404059357",
+    "url": "https://migipedia.migros.ch/de/210603406500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bio Aus der Region Bündner Bergkäse würzig",
+    "ean": "7613404059661",
+    "url": "https://migipedia.migros.ch/de/210605506500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bio Aus der Region Sennenmutschli",
+    "ean": "7623186056451",
+    "url": "https://migipedia.migros.ch/de/210623902500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Zeichen «Bio Richtlinien Migros» und «Aus der Region» auf Migipedia, keine Knospe.",
+  "caveat": "Bei 3 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Käse IP-SUISSE",
+  "sorts": [
+   "halbhartkaese",
+   "bergkaese"
+  ],
+  "examples": [
+   "Aus der Region Bärner Meitschi Käse",
+   "Aus der Region Diemtigtaler Bergkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "IP-Suisse",
+    "origin": "Schweiz («in IP-SUISSE Qualität und aus der Region (CH)»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210108222400",
+   "https://migipedia.migros.ch/de/210187724000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Bärner Meitschi Käse",
+    "ean": "7613269796220",
+    "url": "https://migipedia.migros.ch/de/210108222400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Diemtigtaler Bergkäse",
+    "ean": "7613404759677",
+    "url": "https://migipedia.migros.ch/de/210187724000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Milch «in IP-SUISSE Qualität und aus der Region (CH)», ohne Hinweis auf Mengenausgleich."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Käse mit IP-SUISSE-Zeichen",
+  "sorts": [
+   "halbhartkaese",
+   "fondue"
+  ],
+  "examples": [
+   "Le Marechal Aus der Region Le Maréchal vieille cuvée",
+   "Aus der Region Le Fribourg",
+   "Aus der Region Le St.Etienne"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210529900000",
+   "https://migipedia.migros.ch/de/210112200700",
+   "https://migipedia.migros.ch/de/210121100700"
+  ],
+  "products": [
+   {
+    "name": "Le Marechal Aus der Region Le Maréchal vieille cuvée",
+    "ean": "2115232000000",
+    "url": "https://migipedia.migros.ch/de/210112200700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Le Fribourg",
+    "ean": "7623186785863",
+    "url": "https://migipedia.migros.ch/de/210121100700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Le St.Etienne",
+    "ean": "7612009201000",
+    "url": "https://migipedia.migros.ch/de/210529900000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Migipedia zeigt das Zeichen IP-SUISSE, die Zutatenliste nennt es aber nicht oder fehlt. Bei anderer Milch steht dasselbe Zeichen auch für blossen Mengenausgleich.",
+  "caveat": "Migipedia zeigt das Zeichen IP-SUISSE, die Zutatenliste nennt es nicht oder fehlt. Gezeigt ist darum vorsichtig das Schweizer Gesetz."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Raclette Le Tsalè",
+  "sorts": [
+   "raclette"
+  ],
+  "examples": [
+   "Aus der Region Raclette Le Tsalè geräuchert",
+   "Aus der Region Raclette Le Tsale Pfeffer"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (IP-SUISSE mit Massenausgleich, aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210690529700",
+   "https://migipedia.migros.ch/de/210690848700"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Raclette Le Tsalè geräuchert",
+    "ean": "7623186500060",
+    "url": "https://migipedia.migros.ch/de/210690529700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Raclette Le Tsale Pfeffer",
+    "ean": "7623186500152",
+    "url": "https://migipedia.migros.ch/de/210690848700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: «Aus der Region (CH), von IP-SUISSE-Qualität, mit Massenausgleich».",
+  "caveat": "IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Raclette mit Speck",
+  "sorts": [
+   "raclette"
+  ],
+  "examples": [
+   "Aus der Region Raclette Speck",
+   "Aus der Region Raclette Speck-Lauch",
+   "Aus der Region Raclette Speck"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   },
+   {
+    "ingredient": "Speck vom Schwein",
+    "species": "pork",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210412444400",
+   "https://migipedia.migros.ch/de/210433322100",
+   "https://migipedia.migros.ch/de/210473406500"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Raclette Speck",
+    "ean": "7613404218143",
+    "url": "https://migipedia.migros.ch/de/210412444400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Raclette Speck-Lauch",
+    "ean": "7623186698071",
+    "url": "https://migipedia.migros.ch/de/210433322100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Raclette Speck",
+    "ean": "7613269550570",
+    "url": "https://migipedia.migros.ch/de/210473406500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Halbhartkäse und Speck aus der Region."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Tomme zum Grillen mit Speck",
+  "sorts": [
+   "tomme",
+   "halloumi"
+  ],
+  "examples": [
+   "Aus der Region Tomme zum Grillen mit Speck"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Weichkäse",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   },
+   {
+    "ingredient": "Speck vom Schwein",
+    "species": "pork",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210534600000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Tomme zum Grillen mit Speck",
+    "ean": "7623701710912",
+    "url": "https://migipedia.migros.ch/de/210534600000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Weichkäse und Speck 12 % mit Schweinefleisch aus der Schweiz."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Fondue",
+  "sorts": [
+   "fondue"
+  ],
+  "examples": [
+   "Aus der Region Vogellisi Fondue",
+   "Aus der Region Einsiedler Fondue",
+   "Aus der Region Fondue L'Authentique"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210102200400",
+   "https://migipedia.migros.ch/de/210109800800",
+   "https://migipedia.migros.ch/de/210154600700",
+   "https://migipedia.migros.ch/de/210160200300"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Vogellisi Fondue",
+    "ean": "7613269521020",
+    "url": "https://migipedia.migros.ch/de/210102200400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Einsiedler Fondue",
+    "ean": "7613404412657",
+    "url": "https://migipedia.migros.ch/de/210109800800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Fondue L'Authentique",
+    "ean": "7623700180945",
+    "url": "https://migipedia.migros.ch/de/210154600700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Jura Fondue",
+    "ean": "7610200380289",
+    "url": "https://migipedia.migros.ch/de/210160200300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Fondue Mischung",
+    "ean": "7613269027799",
+    "url": "https://migipedia.migros.ch/de/210161502500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Appenzeller Frischfondue",
+    "ean": "7613269203438",
+    "url": "https://migipedia.migros.ch/de/210162100100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Fondue Zentralschweiz",
+    "ean": "7623186745461",
+    "url": "https://migipedia.migros.ch/de/210169602200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Fondue de l'Armailli",
+    "ean": "7617027924405",
+    "url": "https://migipedia.migros.ch/de/210169800900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Aletsch Fondue",
+    "ean": "7613269490500",
+    "url": "https://migipedia.migros.ch/de/210491300600",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Fondue pur Vacherin Fribourgeois",
+    "ean": "7623700242070",
+    "url": "https://migipedia.migros.ch/de/210633300700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Fondue Appenzellerin",
+    "ean": "7611357017455",
+    "url": "https://migipedia.migros.ch/de/210634400100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Nonnenstolz Fondue",
+    "ean": "7640144256128",
+    "url": "https://migipedia.migros.ch/de/210634400400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Fondue Rote Hexe",
+    "ean": "7611357017493",
+    "url": "https://migipedia.migros.ch/de/210634500100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region FCB Fondue",
+    "ean": "7623186552830",
+    "url": "https://migipedia.migros.ch/de/210634500300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Baselbieter Fondue",
+    "ean": "7613269940968",
+    "url": "https://migipedia.migros.ch/de/210640000300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Glarner Alpkäse Fondue",
+    "ean": "7613404097731",
+    "url": "https://migipedia.migros.ch/de/210673300000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Aletsch Fondue",
+    "ean": "7613404262924",
+    "url": "https://migipedia.migros.ch/de/210696000600",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Fondue Langentannen",
+    "ean": "7613404414354",
+    "url": "https://migipedia.migros.ch/de/210697100200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Thurgauer Mostfondue",
+    "ean": "7617027924368",
+    "url": "https://migipedia.migros.ch/de/210716300100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Fertige Fondues der Regionallinie aus Schweizer Käse, das Angebot ist je nach Region verschieden. Kein Tierwohl-Label auf Migipedia.",
+  "caveat": "Bei 5 von 21 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Reibkäse",
+  "sorts": [
+   "reibkaese"
+  ],
+  "examples": [
+   "Aus der Region Reibkäse",
+   "Aus der Region Reibkäsemischung",
+   "Aus der Region Parmino Spici"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210106000400",
+   "https://migipedia.migros.ch/de/210119400300",
+   "https://migipedia.migros.ch/de/210183224200",
+   "https://migipedia.migros.ch/de/210404500100"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Reibkäse",
+    "ean": "7613269722540",
+    "url": "https://migipedia.migros.ch/de/210106000400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Reibkäsemischung",
+    "ean": "7623186450341",
+    "url": "https://migipedia.migros.ch/de/210119400300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Parmino Spici",
+    "ean": "7617027502412",
+    "url": "https://migipedia.migros.ch/de/210183224200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Appenzeller Reibkäse",
+    "ean": "7617027080439",
+    "url": "https://migipedia.migros.ch/de/210404500100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Reibkäse Altendörfler",
+    "ean": "7613404557273",
+    "url": "https://migipedia.migros.ch/de/210630900800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Schweizer Reibkäse der Regionallinie. Kein Tierwohl-Label auf Migipedia.",
+  "caveat": "Bei 3 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Käseplättli",
+  "sorts": [
+   "snackkaese"
+  ],
+  "examples": [
+   "Aus der Region Apéro Plättli",
+   "Aus der Region Chäsplättli Winter",
+   "Aus der Region Chäsplättli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210112700000",
+   "https://migipedia.migros.ch/de/210694442300",
+   "https://migipedia.migros.ch/de/210694442400",
+   "https://migipedia.migros.ch/de/210634522300"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Apéro Plättli",
+    "ean": "7613269914488",
+    "url": "https://migipedia.migros.ch/de/210112700000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Chäsplättli Winter",
+    "ean": "7623186767883",
+    "url": "https://migipedia.migros.ch/de/210634522300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Chäsplättli",
+    "ean": "7623186465154",
+    "url": "https://migipedia.migros.ch/de/210694442300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Chäsplättli",
+    "ean": "7613404195918",
+    "url": "https://migipedia.migros.ch/de/210694442400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Migipedia: Hart-, Halbhart- und Weichkäse der Regionallinie aus der Schweiz.",
+  "caveat": "Bei einem von 4 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cream_cheese",
+  "brandLabel": "Aus der Region Ziger",
+  "sorts": [
+   "streichfrischkaese"
+  ],
+  "examples": [
+   "Aus der Region Bergziger pasteurisiert"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Molke",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210902626600"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Bergziger pasteurisiert",
+    "ean": "7613269605669",
+    "url": "https://migipedia.migros.ch/de/210902626600",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Migipedia: Molke und Rahm, Zeichen «Aus der Region» und «Swissness».",
+  "caveat": "Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Tomme",
+  "sorts": [
+   "tomme"
+  ],
+  "examples": [
+   "Aus der Region Tomme Aletsch",
+   "Aus der Region Tomme de Volleges",
+   "Aus der Region Tomme Stockalper"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210513900000",
+   "https://migipedia.migros.ch/de/210520332300",
+   "https://migipedia.migros.ch/de/210520432300",
+   "https://migipedia.migros.ch/de/210523112700"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Tomme Aletsch",
+    "ean": "7617027522625",
+    "url": "https://migipedia.migros.ch/de/210423804000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme de Volleges",
+    "ean": "7617027522946",
+    "url": "https://migipedia.migros.ch/de/210425002500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme Stockalper",
+    "ean": "7617027523042",
+    "url": "https://migipedia.migros.ch/de/210425104000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme Fribourgeoise",
+    "ean": "7623701700012",
+    "url": "https://migipedia.migros.ch/de/210503600700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme Vaudoise",
+    "ean": "7610200307071",
+    "url": "https://migipedia.migros.ch/de/210507400000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme Primvère Nature",
+    "ean": "7613269195290",
+    "url": "https://migipedia.migros.ch/de/210513900000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme mit Kummel",
+    "ean": "7629999438828",
+    "url": "https://migipedia.migros.ch/de/210520332300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme mit Senfkörner",
+    "ean": "7629999695269",
+    "url": "https://migipedia.migros.ch/de/210520432300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme Moutard ail rose",
+    "ean": "7613269171485",
+    "url": "https://migipedia.migros.ch/de/210522700900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme Pfeffer Cognac",
+    "ean": "7613269885047",
+    "url": "https://migipedia.migros.ch/de/210523112700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme Flammkuchen",
+    "ean": "7623187007018",
+    "url": "https://migipedia.migros.ch/de/210523300700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme ail d'ours",
+    "ean": "7617027571227",
+    "url": "https://migipedia.migros.ch/de/210523700900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme aux truffes",
+    "ean": "7617027571289",
+    "url": "https://migipedia.migros.ch/de/210524000900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme de Geneve",
+    "ean": "7612464600240",
+    "url": "https://migipedia.migros.ch/de/210524900000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme Trüffelfüllung",
+    "ean": "7613269885405",
+    "url": "https://migipedia.migros.ch/de/210525012700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme mit Bärlauch",
+    "ean": "7613269885085",
+    "url": "https://migipedia.migros.ch/de/210525412700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme Kümmel",
+    "ean": "7623701700609",
+    "url": "https://migipedia.migros.ch/de/210550300700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tomme aux figues",
+    "ean": "7613269171386",
+    "url": "https://migipedia.migros.ch/de/210594400000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Petit-Tomme Bergkäse",
+    "ean": "2871491000002",
+    "url": "https://migipedia.migros.ch/de/210652802500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Tommes der Regionallinie, das Angebot ist je nach Region verschieden. Kein Tierwohl-Label auf Migipedia.",
+  "caveat": "Bei 13 von 20 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Brie und Camembert",
+  "sorts": [
+   "brie",
+   "camembert"
+  ],
+  "examples": [
+   "Aus der Region Ittinger Brie",
+   "Aus der Region Ittinge Brie",
+   "Aus der Region Urnäscher Camembert"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210501500100",
+   "https://migipedia.migros.ch/de/210509742400",
+   "https://migipedia.migros.ch/de/210511704700",
+   "https://migipedia.migros.ch/de/210541502500"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Ittinger Brie",
+    "ean": "7623186330858",
+    "url": "https://migipedia.migros.ch/de/210500902510",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Ittinge Brie",
+    "ean": "7623186069574",
+    "url": "https://migipedia.migros.ch/de/210501022100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Urnäscher Camembert",
+    "ean": "7613269274049",
+    "url": "https://migipedia.migros.ch/de/210501500100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Brie Gerzensee",
+    "ean": "7613269470946",
+    "url": "https://migipedia.migros.ch/de/210509742400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Brie ail des ours",
+    "ean": "7613404356241",
+    "url": "https://migipedia.migros.ch/de/210511704700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Le Brie de Moudon",
+    "ean": "7613269375715",
+    "url": "https://migipedia.migros.ch/de/210541502500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Sommer Brie",
+    "ean": "7613269194569",
+    "url": "https://migipedia.migros.ch/de/210544602500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Brie Stähl",
+    "ean": "7617027858380",
+    "url": "https://migipedia.migros.ch/de/210544702500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Aare Camembert",
+    "ean": "7613269906483",
+    "url": "https://migipedia.migros.ch/de/210545600400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Schweizer Weichkäse der Regionallinie. Kein Tierwohl-Label auf Migipedia.",
+  "caveat": "Bei 2 von 9 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Blauschimmelkäse",
+  "sorts": [
+   "blauschimmel"
+  ],
+  "examples": [
+   "Aus der Region Blauer Toggenburger",
+   "Aus der Region Blauschimmel",
+   "Aus der Region Blauschimmel"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210436202500",
+   "https://migipedia.migros.ch/de/210523302500",
+   "https://migipedia.migros.ch/de/210523622700",
+   "https://migipedia.migros.ch/de/210684902500"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Blauer Toggenburger",
+    "ean": "7613269734277",
+    "url": "https://migipedia.migros.ch/de/210436202500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Blauschimmel",
+    "ean": "7623187063243",
+    "url": "https://migipedia.migros.ch/de/210523302500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Blauschimmel",
+    "ean": "7623187063175",
+    "url": "https://migipedia.migros.ch/de/210523622700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Freiburger bleu",
+    "ean": "7613404067123",
+    "url": "https://migipedia.migros.ch/de/210684902500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Schweizer Blauschimmelkäse der Regionallinie. Kein Tierwohl-Label auf Migipedia.",
+  "caveat": "Bei 3 von 4 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Alpkäse",
+  "sorts": [
+   "bergkaese"
+  ],
+  "examples": [
+   "Aus der Region Fromage Alpage Leysin",
+   "Aus der Region Walliser Alpkäse Coupe Champous",
+   "Aus der Region Walliser Alpkäse"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («aus dem Alpgebiet und aus der Region»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210128724900",
+   "https://migipedia.migros.ch/de/210411506500",
+   "https://migipedia.migros.ch/de/210415024200",
+   "https://migipedia.migros.ch/de/210415044200"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Fromage Alpage Leysin",
+    "ean": "7613269254867",
+    "url": "https://migipedia.migros.ch/de/210128724900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Walliser Alpkäse Coupe Champous",
+    "ean": "7617027919579",
+    "url": "https://migipedia.migros.ch/de/210409402500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Walliser Alpkäse",
+    "ean": "7617027502641",
+    "url": "https://migipedia.migros.ch/de/210410102500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Alpkäse Valdor Walliser Jeur-Loz",
+    "ean": "2190227000000",
+    "url": "https://migipedia.migros.ch/de/210410302500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Schwägalpkäse rezent",
+    "ean": "7613269548171",
+    "url": "https://migipedia.migros.ch/de/210411506500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Urner Alpkäse",
+    "ean": "7617067005911",
+    "url": "https://migipedia.migros.ch/de/210415024200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Urner Alpkaese",
+    "ean": "7623186330872",
+    "url": "https://migipedia.migros.ch/de/210415044200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Valdor Walliser Hobelkäse",
+    "ean": "7617027521529",
+    "url": "https://migipedia.migros.ch/de/210416702500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Glarner Alpkäse",
+    "ean": "7617067005034",
+    "url": "https://migipedia.migros.ch/de/210421424000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Moutathaler Alpkäse",
+    "ean": "7623186341366",
+    "url": "https://migipedia.migros.ch/de/210421742200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Schwägalpkäse kräftig",
+    "ean": "7613269559054",
+    "url": "https://migipedia.migros.ch/de/210468524100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Alpkäse Clavadel",
+    "ean": "7613269548461",
+    "url": "https://migipedia.migros.ch/de/210471306500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Alpkäse Sarganser",
+    "ean": "7613269548157",
+    "url": "https://migipedia.migros.ch/de/210471506500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Alpkäse Urnerboden",
+    "ean": "7613269477761",
+    "url": "https://migipedia.migros.ch/de/210491224200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Alpkäse Sücka",
+    "ean": "7623186243547",
+    "url": "https://migipedia.migros.ch/de/210600506500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Engelberger Alpkäse",
+    "ean": "7613404101773",
+    "url": "https://migipedia.migros.ch/de/210607144200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Glarner Alpkäse",
+    "ean": "7613404014806",
+    "url": "https://migipedia.migros.ch/de/210620106500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Alpkäse Flumserberg rezent",
+    "ean": "7613404675922",
+    "url": "https://migipedia.migros.ch/de/210634004500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Schweizer Alpkäse der Regionallinie. «Alpgebiet» sagt etwas über den Ort, eine Bewertung der Haltung gibt es dafür nicht.",
+  "caveat": "Bei 6 von 18 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Mutschli",
+  "sorts": [
+   "halbhartkaese"
+  ],
+  "examples": [
+   "Aus der Region Züri Obersee Mutschli",
+   "Aus der Region Stockhornmutschli",
+   "Aus der Region Schwägalpmutschli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210424602500",
+   "https://migipedia.migros.ch/de/210433702500",
+   "https://migipedia.migros.ch/de/210435802500",
+   "https://migipedia.migros.ch/de/210466542400"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Züri Obersee Mutschli",
+    "ean": "7613269703266",
+    "url": "https://migipedia.migros.ch/de/210424602500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Stockhornmutschli",
+    "ean": "7617067017327",
+    "url": "https://migipedia.migros.ch/de/210433702500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Schwägalpmutschli",
+    "ean": "7617027853255",
+    "url": "https://migipedia.migros.ch/de/210433902500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Eiger Mutschli",
+    "ean": "7617067020600",
+    "url": "https://migipedia.migros.ch/de/210435802500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Pfeffer Mutschli",
+    "ean": "7613269194606",
+    "url": "https://migipedia.migros.ch/de/210441002500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Schönrieder Mutschli",
+    "ean": "7613269455790",
+    "url": "https://migipedia.migros.ch/de/210466542400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Eiger Mutschli",
+    "ean": "7613269456872",
+    "url": "https://migipedia.migros.ch/de/210466642400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Gstaader Mutschli",
+    "ean": "7613269457220",
+    "url": "https://migipedia.migros.ch/de/210467142400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Stockhornmutschli",
+    "ean": "7613269455776",
+    "url": "https://migipedia.migros.ch/de/210467442400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Sensler Mutschli",
+    "ean": "7623700643976",
+    "url": "https://migipedia.migros.ch/de/210530804700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Mutschli",
+    "ean": "2870300000004",
+    "url": "https://migipedia.migros.ch/de/210620302500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Küntener Mutschli",
+    "ean": "7623186789328",
+    "url": "https://migipedia.migros.ch/de/210625522400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Baselbieter Mutschli",
+    "ean": "2967202000000",
+    "url": "https://migipedia.migros.ch/de/210630802500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Urnäscher Mutschli",
+    "ean": "7623186702457",
+    "url": "https://migipedia.migros.ch/de/210631326100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Urner Mutschli",
+    "ean": "2967317000001",
+    "url": "https://migipedia.migros.ch/de/210631326200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Toggenburgerli Mutschli",
+    "ean": "7623186259180",
+    "url": "https://migipedia.migros.ch/de/210686502500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Davoser Mutschli",
+    "ean": "7623300432185",
+    "url": "https://migipedia.migros.ch/de/210696302500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Schweizer Mutschli der Regionallinie. Kein Tierwohl-Label auf Migipedia.",
+  "caveat": "Bei 3 von 17 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Weichkäse",
+  "sorts": [
+   "weichkaese"
+  ],
+  "examples": [
+   "Aus der Region Mont Petit Michel",
+   "Aus der Region Tartiflette",
+   "Aus der Region Le Bourg Mignon"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region, Label Swissness)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210503724700",
+   "https://migipedia.migros.ch/de/210509900900",
+   "https://migipedia.migros.ch/de/210514402500",
+   "https://migipedia.migros.ch/de/210519400000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Mont Petit Michel",
+    "ean": "7613404400623",
+    "url": "https://migipedia.migros.ch/de/210117522700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tartiflette",
+    "ean": "7613404116883",
+    "url": "https://migipedia.migros.ch/de/210503724700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Le Bourg Mignon",
+    "ean": "7612009100006",
+    "url": "https://migipedia.migros.ch/de/210509900900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Ittinger Chäsli",
+    "ean": "2111412000000",
+    "url": "https://migipedia.migros.ch/de/210514402500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Schwarzenburgerli",
+    "ean": "7613269522720",
+    "url": "https://migipedia.migros.ch/de/210519400000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Weisse Perle",
+    "ean": "7623186712029",
+    "url": "https://migipedia.migros.ch/de/210527700800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Pavé de la Gruyère",
+    "ean": "7623700672204",
+    "url": "https://migipedia.migros.ch/de/210531922700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Weichkäse",
+    "ean": "7600000500208",
+    "url": "https://migipedia.migros.ch/de/210550912100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region La Duchesse",
+    "ean": "7612009102000",
+    "url": "https://migipedia.migros.ch/de/210551700000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region ADR Pré Fleury",
+    "ean": "7623186764301",
+    "url": "https://migipedia.migros.ch/de/210554942000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Le Coeur de Moudon",
+    "ean": "7612009101003",
+    "url": "https://migipedia.migros.ch/de/210593400900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Rahmli Gerzensee",
+    "ean": "7623186551475",
+    "url": "https://migipedia.migros.ch/de/210593932400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Le Double crème Tentation",
+    "ean": "7623700254905",
+    "url": "https://migipedia.migros.ch/de/210594100700",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Schweizer Weichkäse der Regionallinie. Kein Tierwohl-Label auf Migipedia.",
+  "caveat": "Bei 5 von 13 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "yogurt_quark",
+  "brandLabel": "Aus der Region Ziegenjoghurt",
+  "sorts": [
+   "joghurt",
+   "joghurt-schaf-ziege"
+  ],
+  "examples": [
+   "Aus der Region Ziegenjoghurt Nature",
+   "Aus der Region Geissjoghurt Nature"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Ziegenmilch",
+    "species": "milk",
+    "standard": "andere Milch",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/205042300900",
+   "https://migipedia.migros.ch/de/205055900200"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Ziegenjoghurt Nature",
+    "ean": "7623701481034",
+    "url": "https://migipedia.migros.ch/de/205042300900",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Geissjoghurt Nature",
+    "ean": "7640150700998",
+    "url": "https://migipedia.migros.ch/de/205055900200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Joghurt aus Ziegenmilch aus der Region. Für Ziegenmilch hat der STS keine Bewertung."
+ },
+ {
+  "store": "migros",
+  "category": "yogurt_quark",
+  "brandLabel": "Aus der Region Bio Joghurt",
+  "sorts": [
+   "joghurt"
+  ],
+  "examples": [
+   "Aus der Region Bio Joghurt Nature",
+   "Aus der Region Bio Joghurt Nature"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "Knospe",
+    "origin": "Schweiz («aus biologischer Landwirtschaft», aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/205020600200",
+   "https://migipedia.migros.ch/de/205020700200"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Bio Joghurt Nature",
+    "ean": "7613404890929",
+    "url": "https://migipedia.migros.ch/de/205020600200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bio Joghurt Nature",
+    "ean": "7613404890844",
+    "url": "https://migipedia.migros.ch/de/205020700200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Zeichen «Bio Suisse Knospe», Milch (CH) aus biologischer Landwirtschaft."
+ },
+ {
+  "store": "migros",
+  "category": "yogurt_quark",
+  "brandLabel": "Aus der Region Baselbieter Bio Joghurt",
+  "sorts": [
+   "joghurt"
+  ],
+  "examples": [
+   "Bio Aus der Region Joghurt Nature"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz («Alle landwirtschaftlichen Zutaten stammen aus der Schweiz»)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/205018800300"
+  ],
+  "products": [
+   {
+    "name": "Bio Aus der Region Joghurt Nature",
+    "ean": "7613269867357",
+    "url": "https://migipedia.migros.ch/de/205018800300",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Milch aus biologischer Landwirtschaft und aus der Region (CH), Zeichen «Bio Richtlinien Migros», keine Knospe."
+ },
+ {
+  "store": "migros",
+  "category": "yogurt_quark",
+  "brandLabel": "Aus der Region Früchtequark und Quarkcrème",
+  "sorts": [
+   "quark"
+  ],
+  "examples": [
+   "Aus der Region Quark Creme Nature",
+   "Aus der Region Quark Crème Vanille",
+   "Aus der Region Früchtequark Himbeer"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Quark",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/200803200400",
+   "https://migipedia.migros.ch/de/200832500200",
+   "https://migipedia.migros.ch/de/200832600200",
+   "https://migipedia.migros.ch/de/200832700200"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Quark Creme Nature",
+    "ean": "7613269413417",
+    "url": "https://migipedia.migros.ch/de/200803200400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Quark Crème Vanille",
+    "ean": "7613269176794",
+    "url": "https://migipedia.migros.ch/de/200830700400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Früchtequark Himbeer",
+    "ean": "7640121910340",
+    "url": "https://migipedia.migros.ch/de/200832500200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Früchtequark Apfel",
+    "ean": "7640121910418",
+    "url": "https://migipedia.migros.ch/de/200832600200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Früchtequark Waldbeer",
+    "ean": "7640121910357",
+    "url": "https://migipedia.migros.ch/de/200832700200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Quark Vanille",
+    "ean": "7640121910838",
+    "url": "https://migipedia.migros.ch/de/200832900200",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Quark Aprikose",
+    "ean": "7623186550881",
+    "url": "https://migipedia.migros.ch/de/200833301000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Quark Erdbeere",
+    "ean": "7623186551123",
+    "url": "https://migipedia.migros.ch/de/200833401000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Quark Vanille",
+    "ean": "7613269987642",
+    "url": "https://migipedia.migros.ch/de/200833800800",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Migipedia: Quark und Rahm «aus der Region (CH)» oder mit den Zeichen «Aus der Region» und «Swissness».",
+  "caveat": "Bei einem von 9 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
+ },
+ {
+  "store": "migros",
+  "category": "yogurt_quark",
+  "brandLabel": "Aus der Region Tamtam Pudding",
+  "sorts": [
+   "pudding"
+  ],
+  "examples": [
+   "Aus der Region Tamtam Vanille Caramel",
+   "Aus der Region Tamtam Schokolade",
+   "Aus der Region Tamtam Vanille"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/205300900000",
+   "https://migipedia.migros.ch/de/205374100000",
+   "https://migipedia.migros.ch/de/205374300000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Tamtam Vanille Caramel",
+    "ean": "7612464723062",
+    "url": "https://migipedia.migros.ch/de/205300900000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tamtam Schokolade",
+    "ean": "7612464723024",
+    "url": "https://migipedia.migros.ch/de/205374100000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Tamtam Vanille",
+    "ean": "7612464723048",
+    "url": "https://migipedia.migros.ch/de/205374300000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Milch «Aus der Region» oder aus der Schweiz."
+ },
+ {
+  "store": "migros",
+  "category": "yogurt_quark",
+  "brandLabel": "Aus der Region Crèmes",
+  "sorts": [
+   "pudding"
+  ],
+  "examples": [
+   "Aus der Region Brennti Creme",
+   "Aus der Region Marroni Creme",
+   "Aus der Region Brönnti Crème"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch und Rahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/205312300100",
+   "https://migipedia.migros.ch/de/205312400100",
+   "https://migipedia.migros.ch/de/205336700400",
+   "https://migipedia.migros.ch/de/205337100400"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Brennti Creme",
+    "ean": "7623187019585",
+    "url": "https://migipedia.migros.ch/de/205312300100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Marroni Creme",
+    "ean": "7623187019240",
+    "url": "https://migipedia.migros.ch/de/205312400100",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Brönnti Crème",
+    "ean": "7613269332725",
+    "url": "https://migipedia.migros.ch/de/205336700400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Süssmost Crème",
+    "ean": "7613269599500",
+    "url": "https://migipedia.migros.ch/de/205337100400",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Brönnti Crème, Marroni und Süssmost: laut Migipedia mit Milch der Regionallinie, bei zweien IP-SUISSE nur mit Massenbilanz.",
+  "caveat": "Bei zwei Crèmes steht IP-SUISSE, aber nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
+ },
+ {
+  "store": "migros",
+  "category": "egg_products",
+  "brandLabel": "Kernser UrDinkel Pilatus-Spätzli",
+  "sorts": [
+   "spaetzli"
+  ],
+  "examples": [
+   "Kernser UrDinkel Pilatus-Spätzli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («EIER 13.5% (CH)», aus Freilandhaltung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/104000400000"
+  ],
+  "products": [
+   {
+    "name": "Kernser UrDinkel Pilatus-Spätzli",
+    "ean": "7612360362174",
+    "url": "https://migipedia.migros.ch/de/104000400000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Eier 13,5 % (CH) aus Freilandhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "ready_meal",
+  "brandLabel": "Aus der Region Plin Royal Raclette",
+  "sorts": [
+   "ravioli"
+  ],
+  "examples": [
+   "Plin Royal Raclette"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Raclettekäse AOP",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Raclette du Valais AOP)"
+   },
+   {
+    "ingredient": "Eier in den Teigwaren",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/130154400000"
+  ],
+  "products": [
+   {
+    "name": "Plin Royal Raclette",
+    "ean": "7613269067290",
+    "url": "https://migipedia.migros.ch/de/130154400000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Migipedia: Eierteigwaren, gefüllt mit Raclettekäse AOP. Die AOP verlangt Schweizer Milch.",
+  "caveat": "Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite."
+ },
+ {
+  "store": "migros",
+  "category": "ready_meal",
+  "brandLabel": "Aus der Region Appenzeller Rösti",
+  "sorts": [
+   "kartoffelprodukte"
+  ],
+  "examples": [
+   "Aus der Region Appenzeller Rösti"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Mostbröckli (Rindfleisch)",
+    "species": "beef",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Appenzeller Käse",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/104482600000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Appenzeller Rösti",
+    "ean": "7617027855990",
+    "url": "https://migipedia.migros.ch/de/104482600000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Appenzeller Käse 13 % und Mostbröckli mit Rindfleisch aus der Schweiz."
+ },
+ {
+  "store": "migros",
+  "category": "salad",
+  "brandLabel": "Aus der Region Wurst-Käsesalat",
+  "sorts": [
+   "wurstsalat"
+  ],
+  "examples": [
+   "Wurst-Käsesalat"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   },
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   },
+   {
+    "ingredient": "Rahmhalbhartkäse",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/130375200000"
+  ],
+  "products": [
+   {
+    "name": "Wurst-Käsesalat",
+    "ean": "7610339087370",
+    "url": "https://migipedia.migros.ch/de/130375200000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Cervelat mit Schweine- und Rindfleisch und Rahmhalbhartkäse «aus der Region (CH)»."
+ },
+ {
+  "store": "migros",
+  "category": "salad",
+  "brandLabel": "Aus der Region Kartoffelsalat",
+  "sorts": [
+   "kartoffelsalat"
+  ],
+  "examples": [
+   "Kartoffelsalat"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Joghurt",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   },
+   {
+    "ingredient": "Eigelb aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben, Bodenhaltung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/130375700000"
+  ],
+  "products": [
+   {
+    "name": "Kartoffelsalat",
+    "ean": "7613269320906",
+    "url": "https://migipedia.migros.ch/de/130375700000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Joghurt «aus der Region (CH)», Eigelbpulver von Eiern aus Bodenhaltung ohne Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "salad",
+  "brandLabel": "Aus der Region Sellerie-Salat",
+  "sorts": [],
+  "examples": [
+   "Sellerie-Salat"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollei und Eigelb aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben, Bodenhaltung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/130378100000"
+  ],
+  "products": [
+   {
+    "name": "Sellerie-Salat",
+    "ean": "76115172",
+    "url": "https://migipedia.migros.ch/de/130378100000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Vollei und Eigelb aus Bodenhaltung, ohne Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "soup_sauce",
+  "brandLabel": "Aus der Region Suppen mit Rahm",
+  "sorts": [
+   "suppen"
+  ],
+  "examples": [
+   "Kürbissuppe",
+   "Kartoffel-Lauchsuppe"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/130504700000",
+   "https://migipedia.migros.ch/de/130549900000"
+  ],
+  "products": [
+   {
+    "name": "Kürbissuppe",
+    "ean": "7613269599739",
+    "url": "https://migipedia.migros.ch/de/130504700000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Kartoffel-Lauchsuppe",
+    "ean": "7613269564706",
+    "url": "https://migipedia.migros.ch/de/130549900000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Vollrahm, Butter oder Joghurt «Aus der Region (CH)»."
+ },
+ {
+  "store": "migros",
+  "category": "soup_sauce",
+  "brandLabel": "Aus der Region Salatsaucen mit Joghurt",
+  "sorts": [
+   "salatsauce"
+  ],
+  "examples": [
+   "Grosi's Hausdressing French Dressing",
+   "Salatsauce Knoblauch"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Joghurt",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   },
+   {
+    "ingredient": "Eigelb von Eiern aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region), aus Freilandhaltung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/130627300000",
+   "https://migipedia.migros.ch/de/130627900000"
+  ],
+  "products": [
+   {
+    "name": "Grosi's Hausdressing French Dressing",
+    "ean": "7613269441854",
+    "url": "https://migipedia.migros.ch/de/130627300000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Salatsauce Knoblauch",
+    "ean": "7613404786246",
+    "url": "https://migipedia.migros.ch/de/130627900000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Joghurt und Eigelb «aus der Region (CH)», die Eier aus Freilandhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "soup_sauce",
+  "brandLabel": "Aus der Region Salatsauce Classic",
+  "sorts": [
+   "salatsauce"
+  ],
+  "examples": [
+   "Salatsauce Classic"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Eigelb von Eiern aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region), aus Freilandhaltung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/130627100000"
+  ],
+  "products": [
+   {
+    "name": "Salatsauce Classic",
+    "ean": "7613269249740",
+    "url": "https://migipedia.migros.ch/de/130627100000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Eigelb «Aus der Region», von Eiern aus Freilandhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Aus der Region Urdinkel-Butterzopf",
+  "sorts": [
+   "zopf"
+  ],
+  "examples": [
+   "Urdinkelbutterzopf"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   },
+   {
+    "ingredient": "Vollei aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region), aus Freilandhaltung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/111497500500"
+  ],
+  "products": [
+   {
+    "name": "Urdinkelbutterzopf",
+    "ean": "7616700281927",
+    "url": "https://migipedia.migros.ch/de/111497500500",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Butter und Vollei «aus der Region (CH)», die Eier aus Freilandhaltung. IP-SUISSE gilt hier nur für das Mehl.",
+  "caveat": "Das Zeichen IP-SUISSE gilt hier nur für das Mehl."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Aus der Region Laugenkäseknopf",
+  "sorts": [],
+  "examples": [
+   "Frisch & Handgemacht Laugenkäseknopf"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Käse",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/111703200210"
+  ],
+  "products": [
+   {
+    "name": "Frisch & Handgemacht Laugenkäseknopf",
+    "ean": "7613404709559",
+    "url": "https://migipedia.migros.ch/de/111703200210",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Käse (CH) aus der Region. IP-SUISSE gilt hier nur für das Mehl."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Aus der Region Gâteau Bullois",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Gâteau Bullois"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Rahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   },
+   {
+    "ingredient": "Eiweiss von Eiern aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region), Bodenhaltung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/113760700000"
+  ],
+  "products": [
+   {
+    "name": "Gâteau Bullois",
+    "ean": "7613404308530",
+    "url": "https://migipedia.migros.ch/de/113760700000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Butter, Rahm und Eiweiss «aus der Region (CH)», die Eier aus Bodenhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Aus der Region Vachettes",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Vachettes"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Rahm",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   },
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region), aus Freilandhaltung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/112920100000"
+  ],
+  "products": [
+   {
+    "name": "Vachettes",
+    "ean": "7613404623541",
+    "url": "https://migipedia.migros.ch/de/112920100000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Butter 20 %, Rahm und Eier «Aus der Region (CH)», die Eier aus Freilandhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Aus der Region Luzerner Lebkuchen",
+  "sorts": [
+   "lebkuchen"
+  ],
+  "examples": [
+   "Luzerner Lebkuchen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/110436400000"
+  ],
+  "products": [
+   {
+    "name": "Luzerner Lebkuchen",
+    "ean": "7613269592334",
+    "url": "https://migipedia.migros.ch/de/110436400000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Butter «aus der Region (CH)»."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Luzerner Lebkuchen (Herkunft der Butter nicht angegeben)",
+  "sorts": [
+   "lebkuchen"
+  ],
+  "examples": [
+   "Luzerner Lebkuchen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/110436300000"
+  ],
+  "products": [
+   {
+    "name": "Luzerner Lebkuchen",
+    "ean": "7613269592310",
+    "url": "https://migipedia.migros.ch/de/110436300000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia nennt Butter, Buttermilch- und Milchserumpulver ohne Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Aus der Region Zuger Kirschtorte",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Zuger Kirschtorte"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Milchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/113300800000"
+  ],
+  "products": [
+   {
+    "name": "Zuger Kirschtorte",
+    "ean": "7613404710401",
+    "url": "https://migipedia.migros.ch/de/113300800000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Eier, Butter und Milchpulver ohne Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Aus der Region Meringues-Schalen und Riesen-Meringues",
+  "sorts": [
+   "meringues"
+  ],
+  "examples": [
+   "Aus der Region Meringues-Schalen Schalen",
+   "Aus der Region Riesen-Meringues Riesen"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hühnereiweiss von Eiern aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region), Bodenhaltung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/110165410000",
+   "https://migipedia.migros.ch/de/110165510000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Meringues-Schalen Schalen",
+    "ean": "7610032006388",
+    "url": "https://migipedia.migros.ch/de/110165410000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Riesen-Meringues Riesen",
+    "ean": "7610032006395",
+    "url": "https://migipedia.migros.ch/de/110165510000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Hühnereiweiss «Aus der Region (CH)», von Eiern aus Bodenhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Aus der Region Meringues (Herkunft der Eier nicht angegeben)",
+  "sorts": [
+   "meringues"
+  ],
+  "examples": [
+   "Aus der Region Meringues Artisanales Raisinée",
+   "Aus der Region Meringues",
+   "Aus der Region Mini meringues 120g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Hühnereiweiss von Eiern aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben, Bodenhaltung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/110170400000",
+   "https://migipedia.migros.ch/de/110193700000",
+   "https://migipedia.migros.ch/de/110193800000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Meringues Artisanales Raisinée",
+    "ean": "7610449004212",
+    "url": "https://migipedia.migros.ch/de/110170400000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Meringues",
+    "ean": "7610449007206",
+    "url": "https://migipedia.migros.ch/de/110193700000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Mini meringues 120g",
+    "ean": "7610449007305",
+    "url": "https://migipedia.migros.ch/de/110193800000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Hühnereiweiss von Eiern aus Bodenhaltung, ohne Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Aus der Region Bricelets",
+  "sorts": [
+   "guetzli",
+   "waffeln"
+  ],
+  "examples": [
+   "Aus der Region Bricelets Roulés",
+   "Aus der Region Bricelets plats",
+   "Aus der Region Bricelets éventails"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter und Milchpulver",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier aus Bodenhaltung",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben, Bodenhaltung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/110193300000",
+   "https://migipedia.migros.ch/de/110193400000",
+   "https://migipedia.migros.ch/de/110193500000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Bricelets Roulés",
+    "ean": "7610449010817",
+    "url": "https://migipedia.migros.ch/de/110193300000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bricelets plats",
+    "ean": "7610449010800",
+    "url": "https://migipedia.migros.ch/de/110193400000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Bricelets éventails",
+    "ean": "7610449010824",
+    "url": "https://migipedia.migros.ch/de/110193500000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Margarine mit Butter, Milchpulver und Eier aus Bodenhaltung, alles ohne Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "snack",
+  "brandLabel": "Aus der Region Küssnachter Chäs-Brätzeli",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Aus der Region Küssnachter Chäs-Brätzeli mit Käse aus Küssnacht am Rigi"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Halbhartkäse",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/110220500000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Küssnachter Chäs-Brätzeli mit Käse aus Küssnacht am Rigi",
+    "ean": "7610032044892",
+    "url": "https://migipedia.migros.ch/de/110220500000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Halbhartkäse 18 % «aus der Region (CH)»."
+ },
+ {
+  "store": "migros",
+  "category": "snack",
+  "brandLabel": "Aus der Region Apérogebäck mit Gruyère oder Tête de Moine",
+  "sorts": [
+   "chips"
+  ],
+  "examples": [
+   "Aus der Region Biscuits au gruyère",
+   "Adr rosettes Tête de moine AOP",
+   "Aus der Region Flûtes au gruyère"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Gruyère oder Tête de Moine",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Käse mit geschützter Ursprungsbezeichnung)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/110202000000",
+   "https://migipedia.migros.ch/de/110202800000",
+   "https://migipedia.migros.ch/de/110298100000",
+   "https://migipedia.migros.ch/de/113142900000"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Biscuits au gruyère",
+    "ean": "7611736006223",
+    "url": "https://migipedia.migros.ch/de/110202000000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Adr rosettes Tête de moine AOP",
+    "ean": "7623186945953",
+    "url": "https://migipedia.migros.ch/de/110202800000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Flûtes au gruyère",
+    "ean": "7610256100435",
+    "url": "https://migipedia.migros.ch/de/110298100000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bricelets Gruyère",
+    "ean": "7623186230219",
+    "url": "https://migipedia.migros.ch/de/113142900000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Die Käsesorte steht im Namen, eine Zutatenliste fehlt auf Migipedia. Gruyère und Tête de Moine werden aus Schweizer Milch hergestellt.",
+  "caveat": "Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite."
+ },
+ {
+  "store": "migros",
+  "category": "cheese",
+  "brandLabel": "Aus der Region Aperoplättli mit Vacherin Fribourgeois",
+  "sorts": [
+   "vacherin",
+   "snackkaese"
+  ],
+  "examples": [
+   "Aus der Region Aperoplättli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vacherin Fribourgeois AOP und Halbhartkäse",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   },
+   {
+    "ingredient": "Eier und Eiweiss",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/210621100700"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Aperoplättli",
+    "ean": "7623706104815",
+    "url": "https://migipedia.migros.ch/de/210621100700",
+    "seen": "Migipedia 2026-12-23, ohne Preis",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Vacherin Fribourgeois AOP, Butter, Rahm und Eier aus der Region, dazu Halbhartkäse. Flûtes und Bricelets liegen bei."
+ },
+ {
+  "store": "migros",
+  "category": "ice_cream",
+  "brandLabel": "Gasparini Aus der Region Glacebecher",
+  "sorts": [
+   "glace-becher"
+  ],
+  "examples": [
+   "Gasparini Aus der Region Glacebecher Vanille",
+   "Gasparini Aus der Region Glacebecher Chocolat",
+   "Gasparini Aus der Region Glacebecher Erdbeer"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Vollmilch",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz"
+   },
+   {
+    "ingredient": "Butter und Rahm",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/160213700000",
+   "https://migipedia.migros.ch/de/160213900000",
+   "https://migipedia.migros.ch/de/160214100000",
+   "https://migipedia.migros.ch/de/160214200000"
+  ],
+  "products": [
+   {
+    "name": "Gasparini Aus der Region Glacebecher Vanille",
+    "ean": "7640136982301",
+    "url": "https://migipedia.migros.ch/de/160213700000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Gasparini Aus der Region Glacebecher Chocolat",
+    "ean": "7640136982318",
+    "url": "https://migipedia.migros.ch/de/160213900000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Gasparini Aus der Region Glacebecher Erdbeer",
+    "ean": "7640136982325",
+    "url": "https://migipedia.migros.ch/de/160214100000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Gasparini Aus der Region Glacebecher Cafe Croquant",
+    "ean": "7640136982370",
+    "url": "https://migipedia.migros.ch/de/160214200000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Gasparini Aus der Region Glacebecher Rahmtäfeli",
+    "ean": "7640136982349",
+    "url": "https://migipedia.migros.ch/de/160214300000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Vollmilch (Schweiz), Butter und Rahm ohne Herkunft."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Aus der Region Luzerner Birnweggen",
+  "sorts": [
+   "kuchen"
+  ],
+  "examples": [
+   "Luzerner Birnweggen",
+   "Luzerner Birnweggli"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   },
+   {
+    "ingredient": "Eier aus Freilandhaltung",
+    "species": "eggs",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region), aus Freilandhaltung"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/113642500000",
+   "https://migipedia.migros.ch/de/113642600000"
+  ],
+  "products": [
+   {
+    "name": "Luzerner Birnweggen",
+    "ean": "7613269592358",
+    "url": "https://migipedia.migros.ch/de/113642500000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Luzerner Birnweggli",
+    "ean": "7613269591733",
+    "url": "https://migipedia.migros.ch/de/113642600000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Butter und Eier «aus der Region (CH)», die Eier aus Freilandhaltung."
+ },
+ {
+  "store": "migros",
+  "category": "bakery",
+  "brandLabel": "Aus der Region Buttergebäck (Herkunft der Butter nicht angegeben)",
+  "sorts": [
+   "guetzli"
+  ],
+  "examples": [
+   "Maison Agathe Aus der Region Les Sablés mit reiner Butter",
+   "Bricelets Butter Salz"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Butter",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/110593000000",
+   "https://migipedia.migros.ch/de/113227000000"
+  ],
+  "products": [
+   {
+    "name": "Maison Agathe Aus der Region Les Sablés mit reiner Butter",
+    "ean": "7613312488539",
+    "url": "https://migipedia.migros.ch/de/110593000000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   },
+   {
+    "name": "Bricelets Butter Salz",
+    "ean": "7640102389967",
+    "url": "https://migipedia.migros.ch/de/113227000000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Die Butter steht im Namen, eine Zutatenliste fehlt auf Migipedia.",
+  "caveat": "Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite."
  }
 ]

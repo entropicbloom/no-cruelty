@@ -38897,8 +38897,19 @@
      ]
     },
     "mi02adc92e": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; keine Marbacher Fondue"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Fondue Marbach",
+       "url": "https://migipedia.migros.ch/de/210713400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Marbacher Fondue pfannenfertig",
+       "url": "https://migipedia.migros.ch/de/210713500000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi031362d0": {
      "status": "store_only",
@@ -38922,8 +38933,245 @@
      "why": "Keine Chicken Balls Cordon bleu."
     },
     "mi03a6f91e": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; keine der Bergkäse gefunden"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Rauchbergkäse Scheiben",
+       "url": "https://migipedia.migros.ch/de/210102300200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Nidwaldner Bergkäse rezent",
+       "url": "https://migipedia.migros.ch/de/210115922200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wilde Bergfee",
+       "url": "https://migipedia.migros.ch/de/210119102500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Langentannen Bergkäse würzig",
+       "url": "https://migipedia.migros.ch/de/210120142200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wildberg Grotto",
+       "url": "https://migipedia.migros.ch/de/210123406500",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Burg Gryfenberg",
+       "url": "https://migipedia.migros.ch/de/210129006500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wilde Bergfee",
+       "url": "https://migipedia.migros.ch/de/210145934100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Freiberger Käse",
+       "url": "https://migipedia.migros.ch/de/210163304500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Freiberger Käse",
+       "url": "https://migipedia.migros.ch/de/210163324000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Jura Bergkäse 13 Monate",
+       "url": "https://migipedia.migros.ch/de/210165404500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Würzbrunnen Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210400124400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Säntisbergkäse in Scheiben",
+       "url": "https://migipedia.migros.ch/de/210411400100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Säntis Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210411424100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kümmel Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210411624100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Walliser Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210414702500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwyzer Bergkäse mittelreif",
+       "url": "https://migipedia.migros.ch/de/210415424200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Davoser Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210415806500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Davoser Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210415824100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bündner Bergkäse kräftig",
+       "url": "https://migipedia.migros.ch/de/210418624100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Zugerbergkäse mild",
+       "url": "https://migipedia.migros.ch/de/210422424200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Entlebucher Bergrahmkäse mit Kümmel",
+       "url": "https://migipedia.migros.ch/de/210424644200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Jura Bergblumenkäse",
+       "url": "https://migipedia.migros.ch/de/210424724300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Walgusto Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210430302500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Gstaader Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210445304500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Sternenberger Rahmkäse",
+       "url": "https://migipedia.migros.ch/de/210445422800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Jurassischer Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210450304500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Sternenberger 1/4 fett",
+       "url": "https://migipedia.migros.ch/de/210450906500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Disentiser Bergkäse mild",
+       "url": "https://migipedia.migros.ch/de/210459424100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Jungfrau Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210465724400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Sensler Käse Bergknoblauch",
+       "url": "https://migipedia.migros.ch/de/210467822700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Einsiedler Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210468906500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Sternenberger Chnoblichäse",
+       "url": "https://migipedia.migros.ch/de/210479006500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rossbergkäse mild",
+       "url": "https://migipedia.migros.ch/de/210481322200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Seelisberger Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210481324200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Atzmännig Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210489142800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Urnäscher Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210496524100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Grindelwald Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210498204500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Sternenberger rezent",
+       "url": "https://migipedia.migros.ch/de/210498406500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Sternenberger rezent",
+       "url": "https://migipedia.migros.ch/de/210498424100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Sternenberger rezent",
+       "url": "https://migipedia.migros.ch/de/210498424800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Sternenberger mild",
+       "url": "https://migipedia.migros.ch/de/210498624100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Sternenberger mild",
+       "url": "https://migipedia.migros.ch/de/210498624800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bergzauber",
+       "url": "https://migipedia.migros.ch/de/210534944000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Gstaader Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210615424400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schönengrunder Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210616726000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Napf-Bergkäse surchoix",
+       "url": "https://migipedia.migros.ch/de/210623522200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwyzer Bergkäse mittelreif",
+       "url": "https://migipedia.migros.ch/de/210663322200",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi03a77e33": {
      "status": "listed",
@@ -40523,8 +40771,34 @@
      ]
     },
     "mi1a390097": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; Mozzarella sonst nur Bio, Alfredo, Galbani, M-Budget"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Mozzarella Kugel",
+       "url": "https://migipedia.migros.ch/de/200602300200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Mozzarella",
+       "url": "https://migipedia.migros.ch/de/200608100400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Mozzarella",
+       "url": "https://migipedia.migros.ch/de/200611200100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Mozzarella mini",
+       "url": "https://migipedia.migros.ch/de/200611600100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bergmozzarella",
+       "url": "https://migipedia.migros.ch/de/200618300800",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi1a51d1eb": {
      "status": "listed",
@@ -40575,8 +40849,52 @@
      "why": "Take-away-Ware: die Liste führt weder Sushi noch diese To-go-Marke (kein Treffer)."
     },
     "mi1ad0330c": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts (IP-SUISSE-Freilandeier ohne Regionalname sind separat erfasst)"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Schweizer Eier Freiland 63g+",
+       "url": "https://migipedia.migros.ch/de/196020500000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Aargauer Eier Freiland 63g+",
+       "url": "https://migipedia.migros.ch/de/196042400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Berner Eier Freiland 63g+",
+       "url": "https://migipedia.migros.ch/de/196042500000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Zentralschweizer Eier Freilandhaltung 63g+",
+       "url": "https://migipedia.migros.ch/de/196042600000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Züribieter Eier Freiland 63g+",
+       "url": "https://migipedia.migros.ch/de/196043300000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Eier Freilandhaltung",
+       "url": "https://migipedia.migros.ch/de/196050000400",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Eier Freilandhaltung",
+       "url": "https://migipedia.migros.ch/de/196050000600",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Zentralschweizer Eier Freilandhaltung",
+       "url": "https://migipedia.migros.ch/de/196050001000",
+       "checked": "2026-12-23",
+       "unsure": true
+      }
+     ]
     },
     "mi1afbbb1a": {
      "status": "listed",
@@ -41551,8 +41869,14 @@
      ]
     },
     "mi2aff35a3": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; Nummer 200625700100 fehlt"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Mascarpone",
+       "url": "https://migipedia.migros.ch/de/200625700100",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi2b20d47e": {
      "status": "unsure",
@@ -42208,8 +42532,24 @@
      ]
     },
     "mi3532af81": {
-     "status": "not_listed",
-     "why": "Quarkspätzli, Seeländer Spinatspätzli, Aus der Region gesucht: keine solchen Spätzli."
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Seeländer Spinatspätzli",
+       "url": "https://migipedia.migros.ch/de/130123000000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spätzli Quark",
+       "url": "https://migipedia.migros.ch/de/130123100000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Eierspätzli",
+       "url": "https://migipedia.migros.ch/de/130130300000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi353d86b6": {
      "status": "listed",
@@ -42632,8 +42972,64 @@
      ]
     },
     "mi3bbc7018": {
-     "status": "not_listed",
-     "why": "Züribieter Joghurt gesucht: nur Züribieter Milch (Region der Liste)"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Joghurt Himbeere",
+       "url": "https://migipedia.migros.ch/de/205018100800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Beerenmix",
+       "url": "https://migipedia.migros.ch/de/205018200800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Aprikosen",
+       "url": "https://migipedia.migros.ch/de/205018300800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Vanille",
+       "url": "https://migipedia.migros.ch/de/205018400800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205018500800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Erdbeeren",
+       "url": "https://migipedia.migros.ch/de/205018600800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Vanille",
+       "url": "https://migipedia.migros.ch/de/205059100800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Züribieter Beerenmixjoghurt",
+       "url": "https://migipedia.migros.ch/de/205062700800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205064700800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Züribieter Joghurt Erdbeer",
+       "url": "https://migipedia.migros.ch/de/205066000800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Aprikose",
+       "url": "https://migipedia.migros.ch/de/205071000800",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi3bde64a7": {
      "status": "unsure",
@@ -43706,8 +44102,225 @@
      "why": "Kein passender Artikel in der Liste. Der nächste Artikel gehört laut Migipedia zum Eintrag mi74d6aa37"
     },
     "mi48a134f5": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; nur Raccard/Migros Raclette (eigene Einträge)"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Raclette du Valais",
+       "url": "https://migipedia.migros.ch/de/210411202500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Valdor Scheiben",
+       "url": "https://migipedia.migros.ch/de/210411324000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette geräuchert",
+       "url": "https://migipedia.migros.ch/de/210413406500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Nature",
+       "url": "https://migipedia.migros.ch/de/210413502500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Nature",
+       "url": "https://migipedia.migros.ch/de/210413506500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Pfeffer",
+       "url": "https://migipedia.migros.ch/de/210413606500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Knoblauch",
+       "url": "https://migipedia.migros.ch/de/210413906500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Block",
+       "url": "https://migipedia.migros.ch/de/210418428200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Unterwalliser Valdor Raclette",
+       "url": "https://migipedia.migros.ch/de/210427026000",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Zentralwalliser Valdor Raclette",
+       "url": "https://migipedia.migros.ch/de/210427104000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette nature",
+       "url": "https://migipedia.migros.ch/de/210427728400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Aargauer Raclette",
+       "url": "https://migipedia.migros.ch/de/210448222400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette geräuchert",
+       "url": "https://migipedia.migros.ch/de/210456606500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Eiger Raclette Pfeffer",
+       "url": "https://migipedia.migros.ch/de/210457942400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Diemtigtaler Raclette",
+       "url": "https://migipedia.migros.ch/de/210458232600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Paprika",
+       "url": "https://migipedia.migros.ch/de/210460906500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Urnerboden Scheiben",
+       "url": "https://migipedia.migros.ch/de/210462900200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Fenchelsamen",
+       "url": "https://migipedia.migros.ch/de/210462942000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Pfeffer",
+       "url": "https://migipedia.migros.ch/de/210474206500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Scheiben Muetis",
+       "url": "https://migipedia.migros.ch/de/210474600400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Chili, Scheiben",
+       "url": "https://migipedia.migros.ch/de/210474724100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Chili, Scheiben",
+       "url": "https://migipedia.migros.ch/de/210474724800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Scheiben",
+       "url": "https://migipedia.migros.ch/de/210474824800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Scheiben, Knoblauch",
+       "url": "https://migipedia.migros.ch/de/210474924100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter Raclette Scheiben",
+       "url": "https://migipedia.migros.ch/de/210479300300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter Raclette",
+       "url": "https://migipedia.migros.ch/de/210479304500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter Raclette",
+       "url": "https://migipedia.migros.ch/de/210479328300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Appenzeller Raclette",
+       "url": "https://migipedia.migros.ch/de/210480700100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Scheiben, Pfeffer",
+       "url": "https://migipedia.migros.ch/de/210482724100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Scheiben, Pfeffer",
+       "url": "https://migipedia.migros.ch/de/210482724800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Corbier Scheiben",
+       "url": "https://migipedia.migros.ch/de/210487626700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette geräuchert, Scheiben",
+       "url": "https://migipedia.migros.ch/de/210492324100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Scheiben, Bärlauch",
+       "url": "https://migipedia.migros.ch/de/210624824200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Tösstaler Schinken Scheiben",
+       "url": "https://migipedia.migros.ch/de/210625500800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Helvetia geräuchert",
+       "url": "https://migipedia.migros.ch/de/210626644400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Scheiben, assortiert",
+       "url": "https://migipedia.migros.ch/de/210642526800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Scheiben, assortiert",
+       "url": "https://migipedia.migros.ch/de/210645100100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Knoblauch",
+       "url": "https://migipedia.migros.ch/de/210662944000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette geräuchert",
+       "url": "https://migipedia.migros.ch/de/210663044000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Pfeffer",
+       "url": "https://migipedia.migros.ch/de/210663244000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Jalapeno",
+       "url": "https://migipedia.migros.ch/de/210663544000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bergraclette Paprika",
+       "url": "https://migipedia.migros.ch/de/210665706500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Chili",
+       "url": "https://migipedia.migros.ch/de/210697906500",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi48a53611": {
      "status": "unsure",
@@ -43857,6 +44470,13 @@
        "name": "Joghurt Himbeere, laktosefrei",
        "url": "https://www.migros.ch/de/product/205006000000"
       }
+     ],
+     "regional": [
+      {
+       "name": "aha! Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205011500400",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "mi4b97f93e": {
@@ -43873,8 +44493,24 @@
      ]
     },
     "mi4ba97c5c": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts (Napfgold)"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Napfgold Butter gesalzen",
+       "url": "https://migipedia.migros.ch/de/204207600200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Napfgold Butterschaf",
+       "url": "https://migipedia.migros.ch/de/204207700200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Napfgold Butter",
+       "url": "https://migipedia.migros.ch/de/204209400200",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi4bdd44a9": {
      "status": "listed",
@@ -44319,8 +44955,14 @@
      ]
     },
     "mi536fcd3d": {
-     "status": "not_listed",
-     "why": "saurer Halbrahm laktosefrei gesucht: nur Bio saurer Halbrahm und andere laktosefreie Rahme"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "aha! Aus der Region Saurer Halbrahm Nature",
+       "url": "https://migipedia.migros.ch/de/204116200200",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi538efece": {
      "status": "listed",
@@ -44462,6 +45104,23 @@
       {
        "name": "Vacherin Fribourgeois Halbhartkäse Mild",
        "url": "https://www.migros.ch/de/product/210413024000"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Vacherin Fribourgeois Weichkäse Classic",
+       "url": "https://migipedia.migros.ch/de/210413004500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vacherin Frib. AOP Rustic",
+       "url": "https://migipedia.migros.ch/de/210431802500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vacherin Fribourgeois rustic",
+       "url": "https://migipedia.migros.ch/de/210612122700",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -44700,7 +45359,7 @@
      ]
     },
     "mi5835d230": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Pelican Eglifilets Mit Haut",
@@ -44711,7 +45370,18 @@
        "url": "https://www.migros.ch/de/product/165052200000"
       }
      ],
-     "why": "Nur Pelican-Eglifilets; Aus der Region je Genossenschaft."
+     "regional": [
+      {
+       "name": "Züri-Eglifilets mit Haut",
+       "url": "https://migipedia.migros.ch/de/250204942000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Züri-Eglifilets ohne Haut",
+       "url": "https://migipedia.migros.ch/de/250204943000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi5840c95b": {
      "status": "listed",
@@ -45134,8 +45804,14 @@
      ]
     },
     "mi5e11eed4": {
-     "status": "not_listed",
-     "why": "Le Maréchal, Maréchal gesucht (auch Partner): kein Treffer"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Le Marechal",
+       "url": "https://migipedia.migros.ch/de/210402924900",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi5e9c754b": {
      "status": "listed",
@@ -45643,6 +46319,23 @@
       {
        "name": "Léger Léger Halbhartkäse",
        "url": "https://www.migros.ch/de/product/210408224000"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Tilsiter Aus der Region Halbhartkäse rezent",
+       "url": "https://migipedia.migros.ch/de/210405024100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tilsiter mild",
+       "url": "https://migipedia.migros.ch/de/210406006500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Tilsiter Aus der Region Halbhartkäse surchoix",
+       "url": "https://migipedia.migros.ch/de/210406806500",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -46523,8 +47216,19 @@
      ]
     },
     "mi72b06b6c": {
-     "status": "unsure",
-     "why": "Kein Zander in der Liste; Regionalware, Liste zeigt nur eine Region."
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Züri-Zanderfilet ohne Haut",
+       "url": "https://migipedia.migros.ch/de/250206161101",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Züri-Zanderfilet mit Haut",
+       "url": "https://migipedia.migros.ch/de/250206161601",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi72fa77dd": {
      "status": "listed",
@@ -46761,6 +47465,39 @@
        "name": "Sbrinz Reibkäse",
        "url": "https://www.migros.ch/de/product/210156000000"
       }
+     ],
+     "regional": [
+      {
+       "name": "Aus der Region Sbrinz extra",
+       "url": "https://migipedia.migros.ch/de/210150124200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Sbrinz Aus der Region Sbrinz Reibkäse",
+       "url": "https://migipedia.migros.ch/de/210154400200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Sbrinz Aus der Region Sbrinz Möckli",
+       "url": "https://migipedia.migros.ch/de/210154500200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Sbrinz Aus der Region Sbrinz Hobelrollen",
+       "url": "https://migipedia.migros.ch/de/210154600200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Sbrinz «Aus der Region.» Reibkäse",
+       "url": "https://migipedia.migros.ch/de/210154900000",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Reibkäse Sbrinz",
+       "url": "https://migipedia.migros.ch/de/210155200200",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "mi75e89bdf": {
@@ -46910,8 +47647,105 @@
      ]
     },
     "mi77484a8c": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; keine der Ziegenkäse gefunden"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Ziegenkäse Knoblauch",
+       "url": "https://migipedia.migros.ch/de/200601400700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ziegen Rolle Kräuter 100g",
+       "url": "https://migipedia.migros.ch/de/200612232100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Geissfrischkäse mit Kräutern",
+       "url": "https://migipedia.migros.ch/de/200612700000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Appenzeller Ziegenrolle",
+       "url": "https://migipedia.migros.ch/de/200612900100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Geissfrischkäse Nature",
+       "url": "https://migipedia.migros.ch/de/200613600000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ziegenkäse Aprikosen",
+       "url": "https://migipedia.migros.ch/de/200614500900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ziegenkäse Nature",
+       "url": "https://migipedia.migros.ch/de/200614700900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ziegenfrischkäse nature",
+       "url": "https://migipedia.migros.ch/de/200617400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ziegenfrischkäse Kräuter",
+       "url": "https://migipedia.migros.ch/de/200617500000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ziegen Frischkäse",
+       "url": "https://migipedia.migros.ch/de/200620032300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Geisse Walti",
+       "url": "https://migipedia.migros.ch/de/210458742000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ziegenperle",
+       "url": "https://migipedia.migros.ch/de/210479806500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Dallenwiler Geisskässe",
+       "url": "https://migipedia.migros.ch/de/210508400200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Geisskäse Spitzberg",
+       "url": "https://migipedia.migros.ch/de/210508500000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ziegen Weichkäse",
+       "url": "https://migipedia.migros.ch/de/210520132300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ziege Sangle",
+       "url": "https://migipedia.migros.ch/de/210528632900",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Scharfi Geiss",
+       "url": "https://migipedia.migros.ch/de/210539132200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Appenzeller Ziegenkäse",
+       "url": "https://migipedia.migros.ch/de/210625202500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ziegen-Raclette",
+       "url": "https://migipedia.migros.ch/de/210687004500",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi7798b9d1": {
      "status": "listed",
@@ -47046,6 +47880,23 @@
       {
        "name": "Gruyère Hartkäse Scheiben",
        "url": "https://www.migros.ch/de/product/210119700000"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Gruyère Aus der Region Bergkäse mittelreif",
+       "url": "https://migipedia.migros.ch/de/210112808500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Gruyère Aus der Region Gruyère Bergkäse mittelreif mittelreif",
+       "url": "https://migipedia.migros.ch/de/210112908500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Gruyère Aus der Region Gruyère mittelreif",
+       "url": "https://migipedia.migros.ch/de/210140021000",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -48689,6 +49540,33 @@
        "name": "Picknick Eier, Regenbogen 50+",
        "url": "https://www.migros.ch/de/product/196072000600"
       }
+     ],
+     "regional": [
+      {
+       "name": "Aus der Region Picknick Eier Freiland 50g+",
+       "url": "https://migipedia.migros.ch/de/196070600600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Picknick Eier Freiland 50g+",
+       "url": "https://migipedia.migros.ch/de/196070700600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Picknick Eier Freiland 50g+",
+       "url": "https://migipedia.migros.ch/de/196072300600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Picknick Eier Freiland 50g+",
+       "url": "https://migipedia.migros.ch/de/196072400600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Picknick Eier 53+, Freilandhaltung",
+       "url": "https://migipedia.migros.ch/de/196075300600",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "mi8e22cc33": {
@@ -48800,8 +49678,14 @@
      ]
     },
     "mi8f435d6c": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; M-Classic und Bio Magerquark sind eigene Einträge"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Magerquark",
+       "url": "https://migipedia.migros.ch/de/200611500100",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi8f8c4ae7": {
      "status": "listed",
@@ -48843,6 +49727,13 @@
       {
        "name": "Füürtüfel",
        "url": "https://www.migros.ch/de/product/210462122000"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Aus der Region Füürtüfel",
+       "url": "https://migipedia.migros.ch/de/210462122100",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -48907,8 +49798,24 @@
      ]
     },
     "mi907f59d3": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; kein Berner Alp-/Hobelkäse"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Berner Alpkäse",
+       "url": "https://migipedia.migros.ch/de/210108604500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Berner Alpkäse",
+       "url": "https://migipedia.migros.ch/de/210108642400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Berner Hobelkäse Rollen",
+       "url": "https://migipedia.migros.ch/de/210118800400",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi90fdc8dc": {
      "status": "listed",
@@ -49312,8 +50219,467 @@
      "why": "Kakao-/Malzpulver: Gruppe nicht gelesen"
     },
     "mi958698fb": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; keine der Halbhartkäse-Namen gefunden"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Kuhkäse Bruschetta",
+       "url": "https://migipedia.migros.ch/de/200607600700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kuhkäse Botzi Birne",
+       "url": "https://migipedia.migros.ch/de/200733400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Chasseral Granit",
+       "url": "https://migipedia.migros.ch/de/210103102500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Chasseral Granit",
+       "url": "https://migipedia.migros.ch/de/210103104500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Chasseral Granit",
+       "url": "https://migipedia.migros.ch/de/210103142400",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Höhlenkäse",
+       "url": "https://migipedia.migros.ch/de/210104224400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Berner Bauernkäse",
+       "url": "https://migipedia.migros.ch/de/210105322400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwyzer surchoix",
+       "url": "https://migipedia.migros.ch/de/210110442000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rêve du Chasseral",
+       "url": "https://migipedia.migros.ch/de/210111024300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Müetis Chäs Würfeli",
+       "url": "https://migipedia.migros.ch/de/210111800400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Müetis Hartkäse",
+       "url": "https://migipedia.migros.ch/de/210111924400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Flösser höhlengereift",
+       "url": "https://migipedia.migros.ch/de/210115302500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Flösser höhlengereift",
+       "url": "https://migipedia.migros.ch/de/210115342400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Toggenburger Lust Classic",
+       "url": "https://migipedia.migros.ch/de/210117807500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Eberle Käse",
+       "url": "https://migipedia.migros.ch/de/210123106500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Züri Oberseekäse",
+       "url": "https://migipedia.migros.ch/de/210124322800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Simmentaler Réserve",
+       "url": "https://migipedia.migros.ch/de/210125522400",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Le Jura",
+       "url": "https://migipedia.migros.ch/de/210145724300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Innerschweizer",
+       "url": "https://migipedia.migros.ch/de/210153024200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Züri Grand Cru",
+       "url": "https://migipedia.migros.ch/de/210153806500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bachtel-Spalt",
+       "url": "https://migipedia.migros.ch/de/210163722100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Der kleine Berner",
+       "url": "https://migipedia.migros.ch/de/210173702500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Chäsitroum",
+       "url": "https://migipedia.migros.ch/de/210183102500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Üse Chäsitroum",
+       "url": "https://migipedia.migros.ch/de/210183132400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wildmaa Chäs mild",
+       "url": "https://migipedia.migros.ch/de/210401222000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Echter Thurgauer",
+       "url": "https://migipedia.migros.ch/de/210406106500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Echter Thurgauer",
+       "url": "https://migipedia.migros.ch/de/210406124100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Thurgauer Rahmkäse",
+       "url": "https://migipedia.migros.ch/de/210407206500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Thurgauer Rahmkäse",
+       "url": "https://migipedia.migros.ch/de/210407224100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Thurgauer Wällechäs",
+       "url": "https://migipedia.migros.ch/de/210410524100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Teufelskerl",
+       "url": "https://migipedia.migros.ch/de/210410824200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Müller-Thurgau würzig",
+       "url": "https://migipedia.migros.ch/de/210412224100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Küssnachter Käse mittelreif",
+       "url": "https://migipedia.migros.ch/de/210414524200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Altendörfler Käse",
+       "url": "https://migipedia.migros.ch/de/210417322800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Aare Chäs",
+       "url": "https://migipedia.migros.ch/de/210418222400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Zürioberland Hörnlichäs",
+       "url": "https://migipedia.migros.ch/de/210421806500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Jurakäse Erguel",
+       "url": "https://migipedia.migros.ch/de/210422002500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Entlebucher Rahmkäse",
+       "url": "https://migipedia.migros.ch/de/210422324200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Chuscht Redli",
+       "url": "https://migipedia.migros.ch/de/210424024400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter surchoix",
+       "url": "https://migipedia.migros.ch/de/210424304500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter surchoix",
+       "url": "https://migipedia.migros.ch/de/210424322300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter surchoix",
+       "url": "https://migipedia.migros.ch/de/210424326300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Aargauer Traum",
+       "url": "https://migipedia.migros.ch/de/210424802500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Aargauer Traum",
+       "url": "https://migipedia.migros.ch/de/210424824400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wildbachkäse",
+       "url": "https://migipedia.migros.ch/de/210426224800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Mont Vully",
+       "url": "https://migipedia.migros.ch/de/210429224700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region L'Armailli",
+       "url": "https://migipedia.migros.ch/de/210429424700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Aletsch grand cru",
+       "url": "https://migipedia.migros.ch/de/210430502500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Jura Rebell",
+       "url": "https://migipedia.migros.ch/de/210434302500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Jura Rebell",
+       "url": "https://migipedia.migros.ch/de/210434342400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Gotteron Käse",
+       "url": "https://migipedia.migros.ch/de/210434402500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Königskäse reif",
+       "url": "https://migipedia.migros.ch/de/210437824200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Zürcher Rahmkäse",
+       "url": "https://migipedia.migros.ch/de/210440706500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter mild",
+       "url": "https://migipedia.migros.ch/de/210441904300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter mild",
+       "url": "https://migipedia.migros.ch/de/210441924300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter mild",
+       "url": "https://migipedia.migros.ch/de/210441926300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter rezent",
+       "url": "https://migipedia.migros.ch/de/210442004300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter rezent",
+       "url": "https://migipedia.migros.ch/de/210442024300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter rezent",
+       "url": "https://migipedia.migros.ch/de/210442026300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Holzmichlkäse würzig & cremig",
+       "url": "https://migipedia.migros.ch/de/210448224200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Holzmichl Käse Scheiben",
+       "url": "https://migipedia.migros.ch/de/210448500200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Disentiser mild",
+       "url": "https://migipedia.migros.ch/de/210459406500",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Änneli's Rahmchäs",
+       "url": "https://migipedia.migros.ch/de/210463542400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Der kleine Berner",
+       "url": "https://migipedia.migros.ch/de/210467342400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Noirmont Käse",
+       "url": "https://migipedia.migros.ch/de/210472824300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Der starke Maxx Aus der Region Halbhartkäse",
+       "url": "https://migipedia.migros.ch/de/210477324100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Simmentaler",
+       "url": "https://migipedia.migros.ch/de/210485824400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tösstaler Räbchäs",
+       "url": "https://migipedia.migros.ch/de/210489244800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region A1652 Käse",
+       "url": "https://migipedia.migros.ch/de/210520304500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Gallus Grand Cru",
+       "url": "https://migipedia.migros.ch/de/210600106500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Hochmoor rezent rezent",
+       "url": "https://migipedia.migros.ch/de/210623306500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Napfgenuss",
+       "url": "https://migipedia.migros.ch/de/210623422200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Berner Käse",
+       "url": "https://migipedia.migros.ch/de/210623424400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Luthertaler Käse mittelreif",
+       "url": "https://migipedia.migros.ch/de/210623622200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Seeländer 1/2 Fett",
+       "url": "https://migipedia.migros.ch/de/210624202500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Habsburger Ritterkäse",
+       "url": "https://migipedia.migros.ch/de/210625622400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joggeli Chäs",
+       "url": "https://migipedia.migros.ch/de/210626744400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Die Appenzellerin",
+       "url": "https://migipedia.migros.ch/de/210630006500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region St. Galler Rahmkäse",
+       "url": "https://migipedia.migros.ch/de/210630406500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region St.Galler Käse",
+       "url": "https://migipedia.migros.ch/de/210630424100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bündner Steinbock",
+       "url": "https://migipedia.migros.ch/de/210632206500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Steinmandli Käse",
+       "url": "https://migipedia.migros.ch/de/210632506500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Blüemli Chäs",
+       "url": "https://migipedia.migros.ch/de/210632524200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Chilikäse",
+       "url": "https://migipedia.migros.ch/de/210634422100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kräuterkäse",
+       "url": "https://migipedia.migros.ch/de/210635522100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Frauenkäse",
+       "url": "https://migipedia.migros.ch/de/210645126300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Engelkäse",
+       "url": "https://migipedia.migros.ch/de/210652722800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Toggenburger Vollmilch rezent",
+       "url": "https://migipedia.migros.ch/de/210662306500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Seiler Bratkäse",
+       "url": "https://migipedia.migros.ch/de/210670102500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Le Cremeux Moleson",
+       "url": "https://migipedia.migros.ch/de/210675602500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Mühlibach-Creme",
+       "url": "https://migipedia.migros.ch/de/210683042000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi958a9b32": {
      "status": "listed",
@@ -49478,8 +50844,67 @@
      "why": "Take-away-Ware: die Liste führt weder Sushi noch diese To-go-Marke (kein Treffer)."
     },
     "mi97bd11d5": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; keine Schafchäsli/Brebis-Fleuri"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Pecoretta",
+       "url": "https://migipedia.migros.ch/de/200640722800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Faya Käse",
+       "url": "https://migipedia.migros.ch/de/210173402500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Faya Käse",
+       "url": "https://migipedia.migros.ch/de/210173444900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafrahmli",
+       "url": "https://migipedia.migros.ch/de/210504442400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafchäsli",
+       "url": "https://migipedia.migros.ch/de/210507800000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafchäsli Weissschimmel",
+       "url": "https://migipedia.migros.ch/de/210507800100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme de Brebis",
+       "url": "https://migipedia.migros.ch/de/210523400100",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Schafchäsli",
+       "url": "https://migipedia.migros.ch/de/210529200200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Brebis-Fleuri",
+       "url": "https://migipedia.migros.ch/de/210535100700",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Schafgenuss",
+       "url": "https://migipedia.migros.ch/de/210541602500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafmilch Raclette ½",
+       "url": "https://migipedia.migros.ch/de/210608904500",
+       "checked": "2026-12-23",
+       "unsure": true
+      }
+     ]
     },
     "mi97f3ce49": {
      "status": "listed",
@@ -49572,8 +50997,24 @@
      ]
     },
     "mi99109d92": {
-     "status": "unsure",
-     "why": "Der Artikel gehört laut Migipedia zum Eintrag mib37fa129"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Schafmilch 6.3% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204080300100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafmilch 7% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204080300900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafmilch",
+       "url": "https://migipedia.migros.ch/de/204080600200",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi991409cd": {
      "status": "listed",
@@ -50100,8 +51541,34 @@
      ]
     },
     "mi9ec42e65": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts (Gruyère)"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Yogurt lait Gruyère Abricot",
+       "url": "https://migipedia.migros.ch/de/205011800900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Yogurt lait Gruyère Birne",
+       "url": "https://migipedia.migros.ch/de/205011900900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Yogurt lait Gruyère Kirsche",
+       "url": "https://migipedia.migros.ch/de/205012000900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Yogourt Lait Gruyère Nature",
+       "url": "https://migipedia.migros.ch/de/205071300700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Yogurt lait de la Gruyère Erdbeere",
+       "url": "https://migipedia.migros.ch/de/205071800900",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi9ede6fae": {
      "status": "store_only",
@@ -50207,8 +51674,64 @@
      ]
     },
     "mi9fa9cf8c": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Joghurt Himbeer Vanille",
+       "url": "https://migipedia.migros.ch/de/205000200000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Erdbeere",
+       "url": "https://migipedia.migros.ch/de/205001300000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205021600100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205030300100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Apfel & Birne",
+       "url": "https://migipedia.migros.ch/de/205051400100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Rhabarber & Vanille",
+       "url": "https://migipedia.migros.ch/de/205051500100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Aprikose",
+       "url": "https://migipedia.migros.ch/de/205061700100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205062000100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205062100100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Birchermüesli",
+       "url": "https://migipedia.migros.ch/de/205070100100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Heidelbeeren",
+       "url": "https://migipedia.migros.ch/de/205090000100",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi9fae1774": {
      "status": "listed",
@@ -50461,8 +51984,35 @@
      ]
     },
     "mia34a61e8": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Hüttenkäse",
+       "url": "https://migipedia.migros.ch/de/200604300100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Cottage Cheese",
+       "url": "https://migipedia.migros.ch/de/200633300800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Frischkäserolle nature",
+       "url": "https://migipedia.migros.ch/de/200707632100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Frischkäse Ziger Nature",
+       "url": "https://migipedia.migros.ch/de/210905100700",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Frischkäse Ziger Schnittlauch",
+       "url": "https://migipedia.migros.ch/de/210905200700",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mia371e7b1": {
      "status": "listed",
@@ -50543,8 +52093,89 @@
      "why": "Nicht gelistet; nur Country- und Caesar-Salat derselben Reihe."
     },
     "mia4cc78b3": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; Nummer 204000600400 fehlt"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Wiesenmilch Vollmilch 3.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204000500400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wiesenmilch M-Drink 2.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204000600400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wiesenmilch Vollmilch 3.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204000700400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vollmilch 3.5% Fett, pasteurisiert, Flasche",
+       "url": "https://migipedia.migros.ch/de/204003500200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vollmilch 3.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204003500300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vollmilch 3.5% Fett, pasteurisiert, Tetra",
+       "url": "https://migipedia.migros.ch/de/204004100300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vollmilch 3.5% Fett, pasteurisiert, Tetra",
+       "url": "https://migipedia.migros.ch/de/204004200300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Milchdrink 1.5%Fett, UHT",
+       "url": "https://migipedia.migros.ch/de/204005000000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vollmilch 3.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204005300200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region M-Drink 2.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204005400200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bergmilch 3.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204005800400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region M-Drink 2.5% Fett, pasteurisiert, Flasche",
+       "url": "https://migipedia.migros.ch/de/204010900200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region M-Drink 2.5% Fett, pasteurisiert, Flasche",
+       "url": "https://migipedia.migros.ch/de/204010900300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region M-Drink 2.5% Fett, pasteurisiert, Tetra",
+       "url": "https://migipedia.migros.ch/de/204011100300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region M-Drink 2.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204011200300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wiesenmilch M-Drink 2.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204000800400",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mia4db015a": {
      "status": "listed",
@@ -51446,8 +53077,24 @@
      ]
     },
     "mib0aac935": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts (Sapalet)"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Bio Aus der Region Schafsfrischkäse",
+       "url": "https://migipedia.migros.ch/de/200618900900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Schafsfrischkäse Bärlauch",
+       "url": "https://migipedia.migros.ch/de/200619300900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Schafsfrischkäse Pfeffer",
+       "url": "https://migipedia.migros.ch/de/200619400900",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mib0c62392": {
      "status": "not_listed",
@@ -51550,14 +53197,20 @@
      ]
     },
     "mib1e36399": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Doppelrahm de la Gruyère",
        "url": "https://www.migros.ch/de/product/204100800000"
       }
      ],
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; nächstes: Doppelrahm de la Gruyère"
+     "regional": [
+      {
+       "name": "Aus der Region Double crème",
+       "url": "https://migipedia.migros.ch/de/204102500000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mib20c395e": {
      "status": "listed",
@@ -51587,8 +53240,14 @@
      ]
     },
     "mib25c427f": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; keine Argocella"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bio Argocella",
+       "url": "https://migipedia.migros.ch/de/210656622400",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mib25e8aa2": {
      "status": "listed",
@@ -51866,14 +53525,86 @@
      ]
     },
     "mib4d2e284": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Forellenfilets Geräuchert",
        "url": "https://www.migros.ch/de/product/251317200000"
       }
      ],
-     "why": "Nur geräucherte Bio-Forellenfilets ohne Aus der Region."
+     "regional": [
+      {
+       "name": "Aus der Region Forellenfilets ohne Haut",
+       "url": "https://migipedia.migros.ch/de/250202602000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Forellenfilet mit Haut",
+       "url": "https://migipedia.migros.ch/de/250202602300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Forellenfilet",
+       "url": "https://migipedia.migros.ch/de/250202610100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Lachsforelle",
+       "url": "https://migipedia.migros.ch/de/250202701100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Lachsforellenfilet",
+       "url": "https://migipedia.migros.ch/de/250202730000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Lachsforellenfilet",
+       "url": "https://migipedia.migros.ch/de/250202801300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weissforellenfilet",
+       "url": "https://migipedia.migros.ch/de/251202600800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Lachsforellenfilet",
+       "url": "https://migipedia.migros.ch/de/251202801100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Lachsforellenfilet",
+       "url": "https://migipedia.migros.ch/de/251202801400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Forellenfilets mit Haut",
+       "url": "https://migipedia.migros.ch/de/251202801500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Regenbogenforellen",
+       "url": "https://migipedia.migros.ch/de/250202500000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Forelle küchenfertig",
+       "url": "https://migipedia.migros.ch/de/250202501000",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Forelle weiss",
+       "url": "https://migipedia.migros.ch/de/250202502200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "M-Classic Aus der Region Forelle weiss",
+       "url": "https://migipedia.migros.ch/de/251202501500",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mib4e39ba6": {
      "status": "listed",
@@ -52074,6 +53805,49 @@
       {
        "name": "Emmentaler Hartkäse Surchoix",
        "url": "https://www.migros.ch/de/product/210100224000"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Aus der Region Emmentaler",
+       "url": "https://migipedia.migros.ch/de/210100222400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Emmentaler Höhlengereift",
+       "url": "https://migipedia.migros.ch/de/210103002500",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Emmentaler Höhlengereift",
+       "url": "https://migipedia.migros.ch/de/210103044400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Emmentaler Réserve",
+       "url": "https://migipedia.migros.ch/de/210116008500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Emmentaler mild",
+       "url": "https://migipedia.migros.ch/de/210119408500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Emmentaler",
+       "url": "https://migipedia.migros.ch/de/210146524100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Emmentaler",
+       "url": "https://migipedia.migros.ch/de/210154924100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Emmentaler Hartkäse",
+       "url": "https://migipedia.migros.ch/de/210687824400",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -52494,6 +54268,13 @@
        "name": "Emmi Luzerner Rahmkäse",
        "url": "https://www.migros.ch/de/product/210650124000"
       }
+     ],
+     "regional": [
+      {
+       "name": "Emmi Luzerner Aus der Region Bio Rahmkäse",
+       "url": "https://migipedia.migros.ch/de/210650124200",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "mibe5c0565": {
@@ -52907,6 +54688,29 @@
        "name": "Tete de Moine Halbhartkäse",
        "url": "https://www.migros.ch/de/product/210685104000"
       }
+     ],
+     "regional": [
+      {
+       "name": "Aus der Region Tête de Moine",
+       "url": "https://migipedia.migros.ch/de/210457902500",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Tête de Moine Reserve",
+       "url": "https://migipedia.migros.ch/de/210611504300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tête de Moine Rosetten",
+       "url": "https://migipedia.migros.ch/de/210620132300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tête de Moine extra",
+       "url": "https://migipedia.migros.ch/de/210632602500",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "mic12d52ca": {
@@ -53122,8 +54926,19 @@
      ]
     },
     "mic4a1ee16": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; kein Reblochon de Moudon"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Reblochon de Moudon",
+       "url": "https://migipedia.migros.ch/de/210504100900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Reblochon de Moudon",
+       "url": "https://migipedia.migros.ch/de/210528400900",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mic4b3c4b4": {
      "status": "listed",
@@ -53716,6 +55531,11 @@
       }
      ],
      "regional": [
+      {
+       "name": "Aus der Region Basler Klöpfer",
+       "url": "https://migipedia.migros.ch/de/230530651001",
+       "checked": "2026-12-23"
+      },
       {
        "name": "Aus der Region Rauchcervelas",
        "url": "https://migipedia.migros.ch/de/230133002000",
@@ -54316,8 +56136,154 @@
      ]
     },
     "mid660a560": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts (Schwyz, Gruyère u. a.)"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205001200900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205001300300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwyzer Milchhuus Jogurt Nature",
+       "url": "https://migipedia.migros.ch/de/205001400200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Birne",
+       "url": "https://migipedia.migros.ch/de/205001400300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Zwetschge",
+       "url": "https://migipedia.migros.ch/de/205017100300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwyzer Jogurt Apfel",
+       "url": "https://migipedia.migros.ch/de/205017300200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwyzer Jogurt Himbeere-Vanille",
+       "url": "https://migipedia.migros.ch/de/205017400200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwyzer Jogurt Kirsche",
+       "url": "https://migipedia.migros.ch/de/205017500200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205017700200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Birchermüesli",
+       "url": "https://migipedia.migros.ch/de/205017900200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Zwetschge",
+       "url": "https://migipedia.migros.ch/de/205018000400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Erdbeere",
+       "url": "https://migipedia.migros.ch/de/205018100200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Himbeere",
+       "url": "https://migipedia.migros.ch/de/205041700400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Honig",
+       "url": "https://migipedia.migros.ch/de/205051600400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Apfel",
+       "url": "https://migipedia.migros.ch/de/205053100300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Apfel Erdbeere",
+       "url": "https://migipedia.migros.ch/de/205053200400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Aprikose",
+       "url": "https://migipedia.migros.ch/de/205061700300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Aprikose",
+       "url": "https://migipedia.migros.ch/de/205061700900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205062200000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205062200400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Erdbeer",
+       "url": "https://migipedia.migros.ch/de/205062600200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205064900300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Erdbeer",
+       "url": "https://migipedia.migros.ch/de/205068200300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Kirsche",
+       "url": "https://migipedia.migros.ch/de/205069900300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Kirsche",
+       "url": "https://migipedia.migros.ch/de/205069900400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Apfel",
+       "url": "https://migipedia.migros.ch/de/205070500600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Birnen",
+       "url": "https://migipedia.migros.ch/de/205070600600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Aprikose",
+       "url": "https://migipedia.migros.ch/de/205070700600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205070800600",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mid687b4a3": {
      "status": "listed",
@@ -54375,8 +56341,14 @@
      ]
     },
     "mid7c08238": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; Nummer 204209000100 fehlt"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Wiesenrahm Butter",
+       "url": "https://migipedia.migros.ch/de/204250200400",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mid8113225": {
      "status": "unsure",
@@ -54425,6 +56397,38 @@
       {
        "name": "Appenzeller Appenzellerin Herzhaft, 7-9 Monate",
        "url": "https://www.migros.ch/de/product/210411424000"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Aus der Region Appenzeller Herzhaft",
+       "url": "https://migipedia.migros.ch/de/210110065100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Appenzeller Aus der Region Käse in Scheiben",
+       "url": "https://migipedia.migros.ch/de/210401100100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Appenzeller surchoix",
+       "url": "https://migipedia.migros.ch/de/210401706100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Appenzeller extra",
+       "url": "https://migipedia.migros.ch/de/210401806100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Appenzeller Edelwürzig",
+       "url": "https://migipedia.migros.ch/de/210626922100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Appenzeller Edelwürzig edelwürzig",
+       "url": "https://migipedia.migros.ch/de/210684906500",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -54740,14 +56744,60 @@
      ]
     },
     "midd653443": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Joghurt Schafmilch Nature",
        "url": "https://www.migros.ch/de/product/205044700000"
       }
      ],
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; nächstes: Bio-Schafmilchjoghurt Nature"
+     "regional": [
+      {
+       "name": "Aus der Region Schafmilchjoghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205041800100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafmilchjoghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205048900100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafmilchjoghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205049000700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafmilchjoghurt Erdbeer",
+       "url": "https://migipedia.migros.ch/de/205049100700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafmilchjoghurt Aprikose",
+       "url": "https://migipedia.migros.ch/de/205049300900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt Schafmilch Nature",
+       "url": "https://migipedia.migros.ch/de/205052300200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Joghurt aus Schafmilch",
+       "url": "https://migipedia.migros.ch/de/205052400200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafmilchjoghurt Kirschen",
+       "url": "https://migipedia.migros.ch/de/205052600700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schafmilchjoghurt Rhabarber",
+       "url": "https://migipedia.migros.ch/de/205053000700",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "midd76a840": {
      "status": "listed",
@@ -54875,6 +56925,23 @@
       {
        "name": "Ziegenmilch 3 Fett Hochpasteurisiert",
        "url": "https://www.migros.ch/de/product/204080100000"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Aus der Region Ziegenmilch 3% Fett, hochpasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204080000100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Geissenmilch Past",
+       "url": "https://migipedia.migros.ch/de/204080000200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ziegenmilch Past",
+       "url": "https://migipedia.migros.ch/de/204080000900",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -55493,8 +57560,14 @@
      ]
     },
     "mie4d97a4b": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; kein Parmino"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Parmino gerieben",
+       "url": "https://migipedia.migros.ch/de/210183400200",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mie5025da0": {
      "status": "store_only",
@@ -55960,7 +58033,21 @@
     },
     "mied1077f3": {
      "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; keine Berg-Vorzugsbutter"
+     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; keine Berg-Vorzugsbutter",
+     "regional": [
+      {
+       "name": "Aus der Region Berg Vorzugsbutter gesalzen",
+       "url": "https://migipedia.migros.ch/de/204207800300",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Berg Vorzugsbutter",
+       "url": "https://migipedia.migros.ch/de/204208800300",
+       "checked": "2026-12-23",
+       "unsure": true
+      }
+     ]
     },
     "mied1a3a1b": {
      "status": "listed",
@@ -56257,14 +58344,20 @@
      ]
     },
     "mif18569c8": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Magerquark",
        "url": "https://www.migros.ch/de/product/200802600000"
       }
      ],
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; nächstes: Bio-Magerquark (eigener Eintrag Migros Bio)"
+     "regional": [
+      {
+       "name": "Aus der Region Bio Magerquark",
+       "url": "https://migipedia.migros.ch/de/200723500200",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mif1986d06": {
      "status": "store_only",
@@ -57100,14 +59193,25 @@
      ]
     },
     "mifc214394": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Crème fraîche",
        "url": "https://www.migros.ch/de/product/204101500000"
       }
      ],
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; nächstes: Crème fraîche (Bio)"
+     "regional": [
+      {
+       "name": "Aus der Region Crème Fraîche",
+       "url": "https://migipedia.migros.ch/de/204101700400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Züribieter Crème Fraîche Nature",
+       "url": "https://migipedia.migros.ch/de/204142600000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mifc41df1e": {
      "status": "listed",
@@ -57330,8 +59434,14 @@
      ]
     },
     "mife9c4831": {
-     "status": "unsure",
-     "why": "Regionalprodukt: Liste zeigt nur das Sortiment einer Region, Fehlen beweist nichts; nur Büffelmozzarella ohne Bio"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bio Mozzarella di Bufala",
+       "url": "https://migipedia.migros.ch/de/200681800000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mifeac5c0f": {
      "status": "listed",
@@ -57849,6 +59959,21 @@
       }
      ]
     },
+    "mi22d582ec": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Bio Aus der Region Lozärnerchnebeli",
+       "url": "https://migipedia.migros.ch/de/232104266000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Nusswurst",
+       "url": "https://migipedia.migros.ch/de/232368086000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
     "mi381a3f1d": {
      "status": "regional",
      "regional": [
@@ -58344,6 +60469,11 @@
        "checked": "2026-12-23"
       },
       {
+       "name": "Spécialité Suisse Aus der Region Marschallstab",
+       "url": "https://migipedia.migros.ch/de/232362604101",
+       "checked": "2026-12-23"
+      },
+      {
        "name": "Aus der Region Marschallstab geschnitten",
        "url": "https://migipedia.migros.ch/de/232362685001",
        "checked": "2026-12-23"
@@ -58401,6 +60531,1668 @@
       {
        "name": "Aus der Region Salami Sticks Chorizo",
        "url": "https://migipedia.migros.ch/de/233001086401",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi63cc7902": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Kartoffelwurst",
+       "url": "https://migipedia.migros.ch/de/232362830000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi58e157d7": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bio Vollmilch 3.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204000300200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Milchdrink 2.6% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204000400200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Vollmilch 3.5% Fett, pasteurisiert, Flasche",
+       "url": "https://migipedia.migros.ch/de/204003300200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Bio Vollmilch 3.5% Fett, pasteurisiert, Karton",
+       "url": "https://migipedia.migros.ch/de/204003600300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio M-Drink 2.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204003700300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Vollmilch 3.5% Fett, pasteurisiert, Flasche",
+       "url": "https://migipedia.migros.ch/de/204005900200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Milchdrink 2.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204006400700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Züribieter Vollmilch 3.9% Fett",
+       "url": "https://migipedia.migros.ch/de/204009000800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Züribieter M-Drink 2.5% Fett",
+       "url": "https://migipedia.migros.ch/de/204009200800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio M-Drink Past",
+       "url": "https://migipedia.migros.ch/de/204010700200",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "miac104fce": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Vollmilch 3.5% Fett, hochpasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204003700000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vollmilch 3.5 % Fett, UHT",
+       "url": "https://migipedia.migros.ch/de/204003900000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Milchdrink 2.5% Fett, Hochpasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204012200700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vollmilch 3.5% Fett, hochpasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204012300700",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi77c709b2": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Vollmilch 3.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204004100100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vollmilch 3.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204004200100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vollmilch .3.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204005000100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Milchdrink 2.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204011100100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Milchdrink 2.5% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204011200100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vollrahm 35% Milchfett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204106800100",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi4e3e8d53": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Buttermilch Nature",
+       "url": "https://migipedia.migros.ch/de/204555000100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Buttermilch Erdbeer",
+       "url": "https://migipedia.migros.ch/de/204556500100",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi79e097d9": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Butter gesalzen",
+       "url": "https://migipedia.migros.ch/de/204209000100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vorzugsbutter",
+       "url": "https://migipedia.migros.ch/de/204209100100",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi78e82038": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bio Butter",
+       "url": "https://migipedia.migros.ch/de/204206900800",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi9a122273": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Bio Aus der Region Beurre de baratte gerührt",
+       "url": "https://migipedia.migros.ch/de/204215700900",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mib62a4f62": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Joel Wicki Butter Modeli",
+       "url": "https://migipedia.migros.ch/de/204205400200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Butter Le Marechal pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204210500900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Züribieter Molkereibutter",
+       "url": "https://migipedia.migros.ch/de/204215600000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Käsereibutter",
+       "url": "https://migipedia.migros.ch/de/204230900100",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mic81a7f5d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Züribieter Butterschaf",
+       "url": "https://migipedia.migros.ch/de/204205700000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi34047888": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Kräuterbutter",
+       "url": "https://migipedia.migros.ch/de/227291007001",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi1886a677": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Halbrahm 25% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204102900300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Züribiet Halbrahm 28% Milchfett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204103200800",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi30f11418": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Creme Fraiche",
+       "url": "https://migipedia.migros.ch/de/204101800100",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi5ad78e9f": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Forellenfilet geräuchert",
+       "url": "https://migipedia.migros.ch/de/251311200000",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Forellenfilets geräuchert",
+       "url": "https://migipedia.migros.ch/de/251311600000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi8f4d16a0": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Saibling ganz",
+       "url": "https://migipedia.migros.ch/de/250203503000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Saiblingfilets kaltgeräuchert",
+       "url": "https://migipedia.migros.ch/de/251320000001",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi1412d6cd": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Felchenfilets",
+       "url": "https://migipedia.migros.ch/de/250204130000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi2b7e21c7": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Felchenfilets",
+       "url": "https://migipedia.migros.ch/de/250204110100",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi2f29cb40": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Doppelrahm Moleson",
+       "url": "https://migipedia.migros.ch/de/204101100000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Vollrahm 35% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204102800300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Züribieter Vollrahm 35% Fett, pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/204103100800",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mibf9fe3a7": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Forellenballs",
+       "url": "https://migipedia.migros.ch/de/251311200100",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mic9d1f37c": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bio Büffeletta",
+       "url": "https://migipedia.migros.ch/de/200640522800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Aargauer Büffelkäse",
+       "url": "https://migipedia.migros.ch/de/210656722400",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mib93f8b9d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Büffelmozzarella Schangnau",
+       "url": "https://migipedia.migros.ch/de/200610600000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Mozzarella Bufflonne",
+       "url": "https://migipedia.migros.ch/de/200611400900",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi91d07d69": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Bio Aus der Region Le Rouet",
+       "url": "https://migipedia.migros.ch/de/210511002500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Schafkäse",
+       "url": "https://migipedia.migros.ch/de/210513800400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Le Sapalet Brebis",
+       "url": "https://migipedia.migros.ch/de/210599300900",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mia23642fd": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bio Mozzarella geräuchert",
+       "url": "https://migipedia.migros.ch/de/200603202500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Mozzarella Piccola",
+       "url": "https://migipedia.migros.ch/de/200617300200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Mozzarella geräuchert",
+       "url": "https://migipedia.migros.ch/de/210612224800",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi8dffd1a3": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bio Frischkäse Kräuter",
+       "url": "https://migipedia.migros.ch/de/200723400200",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi1ab2ef95": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bio Holzmichlkäse",
+       "url": "https://migipedia.migros.ch/de/210610622200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Glarner Raclette",
+       "url": "https://migipedia.migros.ch/de/210627714100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Schwyzer mild",
+       "url": "https://migipedia.migros.ch/de/210648007500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Kräuter Käse mittelreif",
+       "url": "https://migipedia.migros.ch/de/210652324200",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi148cda10": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bio Grillkäse",
+       "url": "https://migipedia.migros.ch/de/210632302500",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi0b70c7f5": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Bio Aus der Region Camembert Jersey",
+       "url": "https://migipedia.migros.ch/de/210510500100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Brie",
+       "url": "https://migipedia.migros.ch/de/210595802500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Brie",
+       "url": "https://migipedia.migros.ch/de/210595842800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Tomme Pays-d'Enhaut",
+       "url": "https://migipedia.migros.ch/de/210599400900",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi4e6807b8": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Bio Aus der Region Churfirstenkäse",
+       "url": "https://migipedia.migros.ch/de/210403324800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Obwaldner Alpkäse",
+       "url": "https://migipedia.migros.ch/de/210524106500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Bündnerbergkäse",
+       "url": "https://migipedia.migros.ch/de/210603406500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Bündner Bergkäse würzig",
+       "url": "https://migipedia.migros.ch/de/210605506500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bio Aus der Region Sennenmutschli",
+       "url": "https://migipedia.migros.ch/de/210623902500",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "miea8855ff": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bärner Meitschi Käse",
+       "url": "https://migipedia.migros.ch/de/210108222400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Diemtigtaler Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210187724000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi28199f74": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Le Marechal Aus der Region Le Maréchal vieille cuvée",
+       "url": "https://migipedia.migros.ch/de/210112200700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Le Fribourg",
+       "url": "https://migipedia.migros.ch/de/210121100700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fondue Marechal frisch",
+       "url": "https://migipedia.migros.ch/de/210493800700",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Le St.Etienne",
+       "url": "https://migipedia.migros.ch/de/210529900000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "micacccab2": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Raclette Le Tsalè geräuchert",
+       "url": "https://migipedia.migros.ch/de/210690529700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Le Tsale Pfeffer",
+       "url": "https://migipedia.migros.ch/de/210690848700",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi3defe843": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Raclette Speck",
+       "url": "https://migipedia.migros.ch/de/210412444400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Speck-Lauch",
+       "url": "https://migipedia.migros.ch/de/210433322100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Raclette Speck",
+       "url": "https://migipedia.migros.ch/de/210473406500",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi93d89652": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Tomme zum Grillen mit Speck",
+       "url": "https://migipedia.migros.ch/de/210534600000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mifef381ea": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Vogellisi Fondue",
+       "url": "https://migipedia.migros.ch/de/210102200400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Einsiedler Fondue",
+       "url": "https://migipedia.migros.ch/de/210109800800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fondue L'Authentique",
+       "url": "https://migipedia.migros.ch/de/210154600700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Jura Fondue",
+       "url": "https://migipedia.migros.ch/de/210160200300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fondue Mischung",
+       "url": "https://migipedia.migros.ch/de/210161502500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Appenzeller Frischfondue",
+       "url": "https://migipedia.migros.ch/de/210162100100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fondue Zentralschweiz",
+       "url": "https://migipedia.migros.ch/de/210169602200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fondue",
+       "url": "https://migipedia.migros.ch/de/210169602500",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Fondue de l'Armailli",
+       "url": "https://migipedia.migros.ch/de/210169800900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Lenker Kräuterfondue",
+       "url": "https://migipedia.migros.ch/de/210195102500",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Aletsch Fondue",
+       "url": "https://migipedia.migros.ch/de/210491300600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fondue pur Vacherin Fribourgeois",
+       "url": "https://migipedia.migros.ch/de/210633300700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fondue Appenzellerin",
+       "url": "https://migipedia.migros.ch/de/210634400100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Nonnenstolz Fondue",
+       "url": "https://migipedia.migros.ch/de/210634400400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fondue Rote Hexe",
+       "url": "https://migipedia.migros.ch/de/210634500100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region FCB Fondue",
+       "url": "https://migipedia.migros.ch/de/210634500300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter Fondue",
+       "url": "https://migipedia.migros.ch/de/210640000300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Glarner Alpkäse Fondue",
+       "url": "https://migipedia.migros.ch/de/210673300000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Aletsch Fondue",
+       "url": "https://migipedia.migros.ch/de/210696000600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fondue Langentannen",
+       "url": "https://migipedia.migros.ch/de/210697100200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Thurgauer Mostfondue",
+       "url": "https://migipedia.migros.ch/de/210716300100",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi58e20b0d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Reibkäse",
+       "url": "https://migipedia.migros.ch/de/210106000400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Reibkäsemischung",
+       "url": "https://migipedia.migros.ch/de/210119400300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Parmino Spici",
+       "url": "https://migipedia.migros.ch/de/210183224200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Appenzeller Reibkäse",
+       "url": "https://migipedia.migros.ch/de/210404500100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Reibkäse Altendörfler",
+       "url": "https://migipedia.migros.ch/de/210630900800",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mib17b7d1d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Apéro Plättli",
+       "url": "https://migipedia.migros.ch/de/210112700000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Chäsplättli Winter",
+       "url": "https://migipedia.migros.ch/de/210634522300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Chäsplättli",
+       "url": "https://migipedia.migros.ch/de/210694442300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Chäsplättli",
+       "url": "https://migipedia.migros.ch/de/210694442400",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi4a8db41e": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bergziger pasteurisiert",
+       "url": "https://migipedia.migros.ch/de/210902626600",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi5bc5023a": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Tomme Aletsch",
+       "url": "https://migipedia.migros.ch/de/210423804000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme de Volleges",
+       "url": "https://migipedia.migros.ch/de/210425002500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme Stockalper",
+       "url": "https://migipedia.migros.ch/de/210425104000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme Fribourgeoise",
+       "url": "https://migipedia.migros.ch/de/210503600700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme Vaudoise",
+       "url": "https://migipedia.migros.ch/de/210507400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme Primvère Nature",
+       "url": "https://migipedia.migros.ch/de/210513900000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme mit Kummel",
+       "url": "https://migipedia.migros.ch/de/210520332300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme mit Senfkörner",
+       "url": "https://migipedia.migros.ch/de/210520432300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme Moutard ail rose",
+       "url": "https://migipedia.migros.ch/de/210522700900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme Pfeffer Cognac",
+       "url": "https://migipedia.migros.ch/de/210523112700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme Flammkuchen",
+       "url": "https://migipedia.migros.ch/de/210523300700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme ail d'ours",
+       "url": "https://migipedia.migros.ch/de/210523700900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme aux truffes",
+       "url": "https://migipedia.migros.ch/de/210524000900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme de Geneve",
+       "url": "https://migipedia.migros.ch/de/210524900000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme Trüffelfüllung",
+       "url": "https://migipedia.migros.ch/de/210525012700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme mit Bärlauch",
+       "url": "https://migipedia.migros.ch/de/210525412700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme schwarzer Knoblauch",
+       "url": "https://migipedia.migros.ch/de/210535132900",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Tomme Kümmel",
+       "url": "https://migipedia.migros.ch/de/210550300700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tomme aux figues",
+       "url": "https://migipedia.migros.ch/de/210594400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Petit-Tomme Bergkäse",
+       "url": "https://migipedia.migros.ch/de/210652802500",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mid97d502d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Ittinger Brie",
+       "url": "https://migipedia.migros.ch/de/210500902510",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ittinge Brie",
+       "url": "https://migipedia.migros.ch/de/210501022100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Urnäscher Camembert",
+       "url": "https://migipedia.migros.ch/de/210501500100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Brie Gerzensee",
+       "url": "https://migipedia.migros.ch/de/210509742400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Brie ail des ours",
+       "url": "https://migipedia.migros.ch/de/210511704700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Le Brie de Moudon",
+       "url": "https://migipedia.migros.ch/de/210541502500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Sommer Brie",
+       "url": "https://migipedia.migros.ch/de/210544602500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Brie Stähl",
+       "url": "https://migipedia.migros.ch/de/210544702500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Aare Camembert",
+       "url": "https://migipedia.migros.ch/de/210545600400",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi3c1fa507": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Blauer Toggenburger",
+       "url": "https://migipedia.migros.ch/de/210436202500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Blauschimmel",
+       "url": "https://migipedia.migros.ch/de/210523302500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Blauschimmel",
+       "url": "https://migipedia.migros.ch/de/210523622700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Freiburger bleu",
+       "url": "https://migipedia.migros.ch/de/210684902500",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "micb2002be": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Fromage Alpage Leysin",
+       "url": "https://migipedia.migros.ch/de/210128724900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Walliser Alpkäse Coupe Champous",
+       "url": "https://migipedia.migros.ch/de/210409402500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Walliser Alpkäse",
+       "url": "https://migipedia.migros.ch/de/210410102500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Alpkäse Valdor Walliser Jeur-Loz",
+       "url": "https://migipedia.migros.ch/de/210410302500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwägalpkäse rezent",
+       "url": "https://migipedia.migros.ch/de/210411506500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Urner Alpkäse",
+       "url": "https://migipedia.migros.ch/de/210415024200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Urner Alpkaese",
+       "url": "https://migipedia.migros.ch/de/210415044200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Valdor Walliser Hobelkäse",
+       "url": "https://migipedia.migros.ch/de/210416702500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Glarner Alpkäse",
+       "url": "https://migipedia.migros.ch/de/210421424000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Moutathaler Alpkäse",
+       "url": "https://migipedia.migros.ch/de/210421742200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwägalpkäse kräftig",
+       "url": "https://migipedia.migros.ch/de/210468524100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Alpkäse Clavadel",
+       "url": "https://migipedia.migros.ch/de/210471306500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Alpkäse Sarganser",
+       "url": "https://migipedia.migros.ch/de/210471506500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Alpkäse Urnerboden",
+       "url": "https://migipedia.migros.ch/de/210491224200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Alpkäse Sücka",
+       "url": "https://migipedia.migros.ch/de/210600506500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Engelberger Alpkäse",
+       "url": "https://migipedia.migros.ch/de/210607144200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Glarner Alpkäse",
+       "url": "https://migipedia.migros.ch/de/210620106500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Alpkäse Flumserberg rezent",
+       "url": "https://migipedia.migros.ch/de/210634004500",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mie04b6d5e": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Züri Obersee Mutschli",
+       "url": "https://migipedia.migros.ch/de/210424602500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Stockhornmutschli",
+       "url": "https://migipedia.migros.ch/de/210433702500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwägalpmutschli",
+       "url": "https://migipedia.migros.ch/de/210433902500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Eiger Mutschli",
+       "url": "https://migipedia.migros.ch/de/210435802500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Pfeffer Mutschli",
+       "url": "https://migipedia.migros.ch/de/210441002500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schönrieder Mutschli",
+       "url": "https://migipedia.migros.ch/de/210466542400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Eiger Mutschli",
+       "url": "https://migipedia.migros.ch/de/210466642400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Gstaader Mutschli",
+       "url": "https://migipedia.migros.ch/de/210467142400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Stockhornmutschli",
+       "url": "https://migipedia.migros.ch/de/210467442400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Sensler Mutschli",
+       "url": "https://migipedia.migros.ch/de/210530804700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Mutschli",
+       "url": "https://migipedia.migros.ch/de/210620302500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Küntener Mutschli",
+       "url": "https://migipedia.migros.ch/de/210625522400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Baselbieter Mutschli",
+       "url": "https://migipedia.migros.ch/de/210630802500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Urnäscher Mutschli",
+       "url": "https://migipedia.migros.ch/de/210631326100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Urner Mutschli",
+       "url": "https://migipedia.migros.ch/de/210631326200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Toggenburgerli Mutschli",
+       "url": "https://migipedia.migros.ch/de/210686502500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Davoser Mutschli",
+       "url": "https://migipedia.migros.ch/de/210696302500",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mie5ad78fd": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Mont Petit Michel",
+       "url": "https://migipedia.migros.ch/de/210117522700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tartiflette",
+       "url": "https://migipedia.migros.ch/de/210503724700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Le Bourg Mignon",
+       "url": "https://migipedia.migros.ch/de/210509900900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Ittinger Chäsli",
+       "url": "https://migipedia.migros.ch/de/210514402500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schwarzenburgerli",
+       "url": "https://migipedia.migros.ch/de/210519400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Weisse Perle",
+       "url": "https://migipedia.migros.ch/de/210527700800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Pavé de la Gruyère",
+       "url": "https://migipedia.migros.ch/de/210531922700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Weichkäse",
+       "url": "https://migipedia.migros.ch/de/210550912100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region La Duchesse",
+       "url": "https://migipedia.migros.ch/de/210551700000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region ADR Pré Fleury",
+       "url": "https://migipedia.migros.ch/de/210554942000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Le Coeur de Moudon",
+       "url": "https://migipedia.migros.ch/de/210593400900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rahmli Gerzensee",
+       "url": "https://migipedia.migros.ch/de/210593932400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Le Double crème Tentation",
+       "url": "https://migipedia.migros.ch/de/210594100700",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi967bba51": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Ziegenjoghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205042300900",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Geissjoghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205055900200",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi4f52db91": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bio Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205020600200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bio Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205020700200",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi0bf289df": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Bio Aus der Region Joghurt Nature",
+       "url": "https://migipedia.migros.ch/de/205018800300",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi8a690e29": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Quark Creme Nature",
+       "url": "https://migipedia.migros.ch/de/200803200400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Quark Crème Vanille",
+       "url": "https://migipedia.migros.ch/de/200830700400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Früchtequark Himbeer",
+       "url": "https://migipedia.migros.ch/de/200832500200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Früchtequark Apfel",
+       "url": "https://migipedia.migros.ch/de/200832600200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Früchtequark Waldbeer",
+       "url": "https://migipedia.migros.ch/de/200832700200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Quark Vanille",
+       "url": "https://migipedia.migros.ch/de/200832900200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Quark Aprikose",
+       "url": "https://migipedia.migros.ch/de/200833301000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Quark Erdbeere",
+       "url": "https://migipedia.migros.ch/de/200833401000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Quark Vanille",
+       "url": "https://migipedia.migros.ch/de/200833800800",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi021490e3": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Tamtam Vanille Caramel",
+       "url": "https://migipedia.migros.ch/de/205300900000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tamtam Schokolade",
+       "url": "https://migipedia.migros.ch/de/205374100000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Tamtam Vanille",
+       "url": "https://migipedia.migros.ch/de/205374300000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi6fe05df8": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Brennti Creme",
+       "url": "https://migipedia.migros.ch/de/205312300100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Marroni Creme",
+       "url": "https://migipedia.migros.ch/de/205312400100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Brönnti Crème",
+       "url": "https://migipedia.migros.ch/de/205336700400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Süssmost Crème",
+       "url": "https://migipedia.migros.ch/de/205337100400",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi5b523465": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Kernser UrDinkel Pilatus-Spätzli",
+       "url": "https://migipedia.migros.ch/de/104000400000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi32b9608d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Plin Royal Raclette",
+       "url": "https://migipedia.migros.ch/de/130154400000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi20ee28e0": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Appenzeller Rösti",
+       "url": "https://migipedia.migros.ch/de/104482600000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi125aaacc": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Wurst-Käsesalat",
+       "url": "https://migipedia.migros.ch/de/130375200000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi1838b5eb": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Kartoffelsalat",
+       "url": "https://migipedia.migros.ch/de/130375700000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi1fb08e0c": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Sellerie-Salat",
+       "url": "https://migipedia.migros.ch/de/130378100000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mie332472f": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Kürbissuppe",
+       "url": "https://migipedia.migros.ch/de/130504700000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Kartoffel-Lauchsuppe",
+       "url": "https://migipedia.migros.ch/de/130549900000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi4ea758cd": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Grosi's Hausdressing French Dressing",
+       "url": "https://migipedia.migros.ch/de/130627300000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Salatsauce Knoblauch",
+       "url": "https://migipedia.migros.ch/de/130627900000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mie0d5158f": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Salatsauce Classic",
+       "url": "https://migipedia.migros.ch/de/130627100000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi5169ca76": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Urdinkelbutterzopf",
+       "url": "https://migipedia.migros.ch/de/111497500500",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi1f6ee127": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Frisch & Handgemacht Laugenkäseknopf",
+       "url": "https://migipedia.migros.ch/de/111703200210",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi8828026a": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Gâteau Bullois",
+       "url": "https://migipedia.migros.ch/de/113760700000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi71514919": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Vachettes",
+       "url": "https://migipedia.migros.ch/de/112920100000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mifd6afeb7": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Luzerner Lebkuchen",
+       "url": "https://migipedia.migros.ch/de/110436400000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi4a6c3972": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Luzerner Lebkuchen",
+       "url": "https://migipedia.migros.ch/de/110436300000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi8cbbdb20": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Zuger Kirschtorte",
+       "url": "https://migipedia.migros.ch/de/113300800000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi5ba0d4e1": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Meringues-Schalen Schalen",
+       "url": "https://migipedia.migros.ch/de/110165410000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Riesen-Meringues Riesen",
+       "url": "https://migipedia.migros.ch/de/110165510000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi7b9ada85": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Meringues Artisanales Raisinée",
+       "url": "https://migipedia.migros.ch/de/110170400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Meringues",
+       "url": "https://migipedia.migros.ch/de/110193700000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Mini meringues 120g",
+       "url": "https://migipedia.migros.ch/de/110193800000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi260219f3": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bricelets Roulés",
+       "url": "https://migipedia.migros.ch/de/110193300000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bricelets plats",
+       "url": "https://migipedia.migros.ch/de/110193400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bricelets éventails",
+       "url": "https://migipedia.migros.ch/de/110193500000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "miead9d17c": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Küssnachter Chäs-Brätzeli mit Käse aus Küssnacht am Rigi",
+       "url": "https://migipedia.migros.ch/de/110220500000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mice3e1285": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Biscuits au gruyère",
+       "url": "https://migipedia.migros.ch/de/110202000000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Adr rosettes Tête de moine AOP",
+       "url": "https://migipedia.migros.ch/de/110202800000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Flûtes au gruyère",
+       "url": "https://migipedia.migros.ch/de/110298100000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bricelets Gruyère",
+       "url": "https://migipedia.migros.ch/de/113142900000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi833597d9": {
+     "status": "unsure",
+     "why": "Regionaler Artikel, auf Migipedia ohne aktuellen Preis.",
+     "regional": [
+      {
+       "name": "Aus der Region Aperoplättli",
+       "url": "https://migipedia.migros.ch/de/210621100700",
+       "checked": "2026-12-23",
+       "unsure": true
+      }
+     ]
+    },
+    "mi3fb2f700": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Gasparini Aus der Region Glacebecher Vanille",
+       "url": "https://migipedia.migros.ch/de/160213700000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Gasparini Aus der Region Glacebecher Chocolat",
+       "url": "https://migipedia.migros.ch/de/160213900000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Gasparini Aus der Region Glacebecher Erdbeer",
+       "url": "https://migipedia.migros.ch/de/160214100000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Gasparini Aus der Region Glacebecher Cafe Croquant",
+       "url": "https://migipedia.migros.ch/de/160214200000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Gasparini Aus der Region Glacebecher Rahmtäfeli",
+       "url": "https://migipedia.migros.ch/de/160214300000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi895e0ec8": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Luzerner Birnweggen",
+       "url": "https://migipedia.migros.ch/de/113642500000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Luzerner Birnweggli",
+       "url": "https://migipedia.migros.ch/de/113642600000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mifa4f938e": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Maison Agathe Aus der Region Les Sablés mit reiner Butter",
+       "url": "https://migipedia.migros.ch/de/110593000000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Bricelets Butter Salz",
+       "url": "https://migipedia.migros.ch/de/113227000000",
        "checked": "2026-12-23"
       }
      ]

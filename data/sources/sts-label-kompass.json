@@ -3556,6 +3556,70 @@
    "caveat": "Laut Produktangaben: Milchprodukte (IP-Suisse). Übernommen von dieser Zutat."
   },
   {
+   "productType": "milk",
+   "label": "Aus der Region Bio Milch",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse), Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Knospe). Übernommen von dieser Zutat. Bei einem von 10 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
+  },
+  {
+   "productType": "milk",
+   "label": "Aus der Region Milch hochpasteurisiert und UHT",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. Migipedia zeigt das Zeichen IP-SUISSE, die Zutatenliste nennt es nicht. Gezeigt ist darum vorsichtig das Schweizer Gesetz."
+  },
+  {
+   "productType": "milk",
+   "label": "Aus der Region Milch IP-SUISSE mit Mengenausgleich",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
+  },
+  {
+   "productType": "milk",
+   "label": "Aus der Region Buttermilch",
+   "tier": "UNBEFRIEDIGEND",
+   "metrics": {
+    "points": 39
+   },
+   "notes": "Bewertet als CH-Gesetzgebung, Milch.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweiz, ohne Label). Übernommen von dieser Zutat. IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
+  },
+  {
    "productType": "beef",
    "label": "Naturaplan Bio",
    "tier": "GUT",

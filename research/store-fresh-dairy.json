@@ -691,25 +691,20 @@
    "butter"
   ],
   "examples": [
-   "Beurre à la crème des prairies",
-   "Gesalzene butter"
+   "Beurre à la crème des prairies"
   ],
   "ingredients": [
    {
     "ingredient": "Milch",
     "species": "milk",
     "standard": "IP-Suisse",
-    "origin": "Schweiz (IP-SUISSE auf der Wiesenrahmbutter; gesalzene Butter Aus der Region)"
+    "origin": "Schweiz (IP-SUISSE auf der Wiesenrahmbutter)"
    }
   ],
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
-   "https://world.openfoodfacts.org/product/7613404622711",
-   "https://world.openfoodfacts.org/product/7617027805629",
-   "https://migipedia.migros.ch/en/aus-der-region-butter-salted-204209000100",
-   "https://migipedia.migros.ch/en/ip-suisse-aus-der-region-premium-butter",
-   "https://migipedia.migros.ch/de/204209000100"
+   "https://world.openfoodfacts.org/product/7613404622711"
   ],
   "products": [
    {
@@ -718,20 +713,13 @@
     "url": "https://world.openfoodfacts.org/product/7613404622711",
     "seen": "Open Food Facts, Foto 2022-08",
     "checked": "2026-12-22"
-   },
-   {
-    "name": "Gesalzene butter",
-    "ean": "7617027805629",
-    "url": "https://world.openfoodfacts.org/product/7617027805629",
-    "seen": "Open Food Facts, Foto 2022-08",
-    "checked": "2026-12-22"
    }
   ],
   "replaces": [
    "mi2cbe67f2"
   ],
   "confidence": "medium",
-  "note": "Wiesenrahmbutter zeigt IP-SUISSE (Foto). Gesalzene Butter: IP-SUISSE laut Migipedia-Produktseite, auf dem Foto nicht sichtbar."
+  "note": "Wiesenrahmbutter zeigt IP-SUISSE (Foto). Die gesalzene Butter und die Vorzugsbutter tragen laut Migipedia vom 2026-12-23 IP-SUISSE nur mit Mengenausgleich und stehen in store-regional-migros.json."
  },
  {
   "store": "migros",

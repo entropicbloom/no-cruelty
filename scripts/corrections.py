@@ -327,6 +327,7 @@ _LIDL_PM = "https://www.presseportal.ch/de/pm/100016795/100904467"
 
 # id -> (sentence appended to the note, or "", extra evidence urls)
 APPEND = {
+    "mi2aff35a3": ("IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen.", []),
     **{i: (WILD, [_FAIRFISH, _EUROGROUP]) for i in [
         "mi506047d7", "mi9782b99a", "mi7d378b2f", "mi6fe98061", "mi69a6f1da", "co9d9533eb", "al0620a4bb", "al5d504932",
         "ale16e2263", "alc8ed2afe", "li69e5ee95", "liae45b8f8", "de64c5ba92", "de56dc28a8", "dec2c4694f", "mied1a3a1b"]},

@@ -156,13 +156,13 @@
     "examples": [
       "Aus der Region Mascarpone IP-SUISSE 250 g"
     ],
-    "milkStandard": "IP-Suisse",
-    "milkOrigin": "Schweiz (IP-SUISSE)",
+    "milkStandard": "CH ohne Label",
+    "milkOrigin": "Schweiz (IP-SUISSE nur mit Massenbilanz, aus der Region)",
     "evidence": [
       "https://migipedia.migros.ch/en/mascarpone-ip-suisse-200625700100"
     ],
     "confidence": "medium",
-    "note": "Migipedia nennt die Labels «Aus der Region, Swissness and IP-SUISSE». Bewertet wie die anderen IP-SUISSE-Milchprodukte nach IP-Suisse Wiesenmilch; dass die Milch-Bewertung für verarbeitete Produkte gilt, ist plausibel, aber von IP-SUISSE nicht eigens belegt. Nachgeprüft am 2026-11-30."
+    "note": "Migipedia am 2026-12-23: «in IP-SUISSE Qualität mit Massenbilanz und aus der Region (CH)». Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen, darum CH ohne Label. Bis dahin als IP-Suisse geführt, weil nur das Zeichen gelesen war."
   },
   {
     "store": "migros",
