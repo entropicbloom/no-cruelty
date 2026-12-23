@@ -225,6 +225,14 @@ class MixEntry(unittest.TestCase):
         horse = C._mix_entry(line("Bio Trockenwurst", ("Pferdefleisch", "other", "CH-Bio ohne Knospe", "Schweiz")), "charcuterie")
         self.assertEqual(horse["ratingKind"], "none")
 
+    def test_ip_suisse_meat_of_unstated_species_keeps_the_label(self):
+        # the label is stated, the species is assumed: the worse IP-Suisse value of pork and beef, as an estimate
+        e = C._mix_entry(line("Lyoner IP-SUISSE", ("Fleisch", "other", "IP-Suisse", "Schweiz")), "charcuterie")
+        self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"], e["derivedFrom"]["category"]), ("estimate", "IP-Suisse", "pork"))
+        self.assertIn("Die Tierart ist nicht angegeben", e["noteDe"])
+        horse = C._mix_entry(line("Pferdewurst", ("Pferdefleisch", "other", "IP-Suisse", "Schweiz")), "charcuterie")
+        self.assertEqual(horse["ratingKind"], "none")
+
     def test_estimate_counts_a_known_worse_side_ingredient(self):
         e = C._mix_entry(line("Tortellini mit Rohschinken", ("Rohschinken", "pork", "unbekannt", "nicht angegeben"), ("Grana Padano", "milk", "EU ohne Label", "Italien"), made="Italien"), "ready_meal")
         self.assertEqual((e["ratingKind"], e["derivedFrom"]["category"]), ("estimate", "milk"))

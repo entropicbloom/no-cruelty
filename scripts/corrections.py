@@ -543,6 +543,9 @@ def _estimate(ing, made, category, import_possible=False):
         pts, sp2 = max((_MP[(x, "EU-Bio")], x) for x in species)
         return pts, {"matrix": {"category": sp2, "label": "EU-Bio"}}, \
             f"{'Bio-Zutaten' if ing.get('onlyIngredient') else 'Bio-Produkte'} erfüllen mindestens die Regeln von EU-Bio. Gezeigt sind die STS-Punkte für EU-Bio von 2023." + extra
+    if std == "IP-Suisse" and sp == "other" and species != ["chicken"]:  # the label is stated, only the species is assumed
+        pts, sp2 = max((_KP[(x, "IP-Suisse")], x) for x in species)
+        return pts, {"derivedFrom": kompass(sp2, "IP-Suisse")}, f"Trägt IP-SUISSE.{extra}"
     if std in ("EU ohne Label", "Import ohne Label") or std in _SWISS:
         zone, why = ("CH" if std in _SWISS else "EU" if std.startswith("EU") else "WORLD"), f"Herkunft laut Produktangaben: {ing['origin']}. Angenommen ist"
     else:
