@@ -51,6 +51,8 @@ export interface ProductResult {
   hits: ProductHit[];
   /** The pack fits an article best that has no rating here */
   other?: { store: StoreId; article: string; score: number };
+  /** The second look found none that fits: what came close, to be shown as a question only */
+  near?: ProductHit[];
 }
 
 /** Check digit of EAN-8, UPC-A and EAN-13. */
@@ -380,4 +382,40 @@ export function sureByName(pack: PackText, { hits, other }: ProductResult): bool
   const said = new Set(tokens(`${pack.brand ?? ""} ${pack.name}`));
   if ([...MARKS].some((m) => known.includes(m) !== said.has(m))) return false;
   return rest.every((h) => h.score < first.score * 0.9 || (h.product.p === first.product.p && h.product.k === first.product.k));
+}
+
+/** Whether the names alone settle it: a clear leader with the brand, no close rival with another rating. */
+export function settled({ by, hits, other }: ProductResult): boolean {
+  if (by === "barcode") return true;
+  const [first, ...rest] = hits;
+  if (other || !first || !first.brand || first.score < SURE) return false;
+  return rest.every((h) => h.score < first.score * 0.93 || (h.product.p === first.product.p && h.product.k === first.product.k));
+}
+
+export interface Candidate {
+  store: StoreId;
+  article: string;
+  /** null: an article without an entry */ hit: ProductHit | null;
+}
+
+/** The best articles for the second look (lib/choose.ts) when the names do not settle it. */
+export function candidates(index: ScanProduct[], others: OtherArticles, pack: PackText): Candidate[] {
+  const { hits, others: plain } = byName(index, others, pack, 16);
+  return [
+    ...hits.map((hit) => ({ store: hit.product.s, article: hit.article, hit })),
+    ...plain.slice(0, 5).map((o) => ({ store: o.store, article: o.article, hit: null })),
+  ];
+}
+
+/** How a candidate reads in the list: shop, article, and the entry it belongs to unless they share the name. */
+export const candidateLine = ({ store, article, hit }: Candidate) => `${store}: ${article}${hit && hit.product.l !== article ? ` (${hit.product.l})` : ""}`;
+
+/** The result after the second look. choice: position from 1, 0 when none fits, null without an answer (the names decide). */
+export function withChoice(names: ProductResult, list: Candidate[], choice: number | null): ProductResult {
+  if (choice == null) return names;
+  if (choice === 0) return { by: null, hits: [], near: names.hits.slice(0, 3) };
+  const c = list[choice - 1];
+  if (!c) return names;
+  if (!c.hit) return { by: "name", hits: names.hits, other: { store: c.store, article: c.article, score: 1 } };
+  return { by: "name", hits: [c.hit, ...names.hits.filter((h) => h.product.id !== c.hit!.product.id)] };
 }

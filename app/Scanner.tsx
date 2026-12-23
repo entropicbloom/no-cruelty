@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
-import { byBarcode, findProducts, sureByName, SURE, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct } from "@/lib/products";
+import { byBarcode, candidateLine, candidates, findProducts, settled, sureByName, withChoice, SURE, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct } from "@/lib/products";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { CameraIcon } from "../components/Animals";
 import { LabelLogo } from "../components/LabelLogo";
@@ -42,6 +42,26 @@ async function nameOf(barcode: string): Promise<PackText | null> {
     return null;
   }
 }
+/** The second look: a small model picks one of the closest articles. null: no answer, the names decide. */
+async function secondLook(pack: PackText, lines: string[]): Promise<number | null> {
+  const abort = new AbortController();
+  const timer = setTimeout(() => abort.abort(), 8000);
+  try {
+    const { shop, brand, name, nameDe, words, labels } = pack;
+    const res = await fetch("/api/choose", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ pack: { shop, brand, name, nameDe, words, labels }, candidates: lines }),
+      signal: abort.signal,
+    });
+    const choice = res.ok ? (await res.json()).choice : null;
+    return typeof choice === "number" ? choice : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
 const categoryOf = (productType: string) => CATEGORIES.find((c) => c.id === productType);
 
 export default function Scanner() {
@@ -52,11 +72,8 @@ export default function Scanner() {
   const [shop, setShop] = useState<StoreId | null>(null);
   const fileRef = useRef<HTMLInputElement | null>(null);
   const resultRef = useRef<HTMLDivElement | null>(null);
-
-  // the result sits below the photo: bring it into view
-  useEffect(() => {
-    if (result) resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-  }, [result]);
+  /** Answers of the second look for this result, per chosen shop: the shop changes the list. */
+  const [looks, setLooks] = useState<{ of: Found | null; choice: Partial<Record<StoreId | "", number | null>> }>({ of: null, choice: {} });
 
   // the shop stays chosen for the next pack
   useEffect(() => {
@@ -76,13 +93,40 @@ export default function Scanner() {
       // storage switched off
     }
   }
-  const products = useMemo(() => {
+  const names = useMemo(() => {
     if (!result) return null;
     const find = (inShop: StoreId | null) => findProducts(result.index.products, result.index.others, { ...result.pack, inShop });
     const inShop = find(shop);
     // without a photo there is nothing to fall back on: a shop that lacks the product must not empty the result
     return inShop.by || result.photo ? inShop : find(null);
   }, [result, shop]);
+
+  // after a photo, and only when the names leave it open: ask for a second look at the closest articles
+  const list = useMemo(() => {
+    if (!result?.photo || !names || settled(names)) return [];
+    return candidates(result.index.products, result.index.others, { ...result.pack, inShop: shop });
+  }, [result, names, shop]);
+  const choice = looks.of === result ? looks.choice[shop ?? ""] : undefined;
+  const looking = list.length > 0 && choice === undefined;
+  useEffect(() => {
+    if (!result || !looking) return;
+    let stale = false;
+    void secondLook({ ...result.pack, shop: shop ?? result.pack.shop }, list.map(candidateLine)).then((n) => {
+      if (!stale) setLooks((l) => ({ of: result, choice: { ...(l.of === result ? l.choice : {}), [shop ?? ""]: n } }));
+    });
+    return () => {
+      stale = true;
+    };
+  }, [result, looking, list, shop]);
+  const products = names && !looking ? withChoice(names, list, choice ?? null) : null;
+
+  // the result sits below the photo: bring it into view, once per photo
+  const shown = useRef<Found | null>(null);
+  useEffect(() => {
+    if (!result || looking || shown.current === result) return;
+    shown.current = result;
+    resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [result, looking]);
 
   async function handleFile(file: File) {
     setBusy(true);
@@ -143,7 +187,7 @@ export default function Scanner() {
         }}
       />
 
-      {busy && <Notice>Foto wird ausgewertet …</Notice>}
+      {(busy || looking) && <Notice>Foto wird ausgewertet …</Notice>}
       {error && <Notice error>{error}</Notice>}
       {result && products && (
         <div ref={resultRef} className="scroll-mt-4">
@@ -226,7 +270,7 @@ function Notice({ children, error }: { children: React.ReactNode; error?: boolea
 }
 
 function FoundPanel({ products, found: { photo, openFood, unknownCode } }: { products: ProductResult; found: Found }) {
-  const { hits, other, by } = products;
+  const { hits, other, by, near } = products;
   if (!hits.length && !other) {
     if (unknownCode)
       return (
@@ -235,7 +279,21 @@ function FoundPanel({ products, found: { photo, openFood, unknownCode } }: { pro
           <p className="text-[14px] leading-snug text-muted">Fotografiere die Vorderseite der Packung, dann sucht die App nach Marke und Name.</p>
         </div>
       );
-    return photo && <ResultPanel result={photo} />;
+    return (
+      photo && (
+        <div className="flex flex-col gap-3">
+          <ResultPanel result={photo} />
+          {near && near.length > 0 && (
+            <>
+              <h2 className="mt-2 text-[15px] font-medium text-muted">Kein Artikel passt sicher. Ist es einer davon?</h2>
+              {near.map((h) => (
+                <ProductCard key={h.product.id} hit={h} />
+              ))}
+            </>
+          )}
+        </div>
+      )
+    );
   }
   const [first, ...rest] = other ? [null, ...hits] : hits;
   return (

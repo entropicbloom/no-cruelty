@@ -14,7 +14,7 @@ try {
     const js = ts.transpileModule(readFileSync(`lib/${f}.ts`, "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
     writeFileSync(join(tmp, `${f}.mjs`), js.replace('from "./base"', 'from "./base.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
   }
-  const { findProducts, byBarcode, validBarcode, sureByName } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
+  const { findProducts, byBarcode, validBarcode, sureByName, settled, candidates, candidateLine, withChoice } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
   const raw = readFileSync("data/scan-products.json"), rawOthers = readFileSync("data/scan-others.json");
   const index = JSON.parse(raw), others = JSON.parse(rawOthers);
   const find = (pack) => findProducts(index, others, pack);
@@ -105,6 +105,35 @@ try {
   }
   // entries without a page of their own carry their basis and source with them
   for (const p of index) if (p.gone && p.p != null) assert(p.u && (p.r || p.t), `${p.id} ${p.l}: basis and source`);
+  // the second look: only when the names leave it open
+  assert(settled(find({ barcode: withCode[0].e[0] })) && settled(find(cases[0][0])), "clear hits need no second look");
+  const open = { name: "Mozzarella", nameDe: "Mozzarella" }, names = find(open), list = candidates(index, others, open);
+  assert(!settled(names) && !settled(rice) && !settled(find({})), "no brand, no entry, nothing found: open");
+  assert(list.length > 5 && list.length <= 21, `${list.length} candidates`);
+  assert.equal(candidates(index, others, {}).length, 0, "nothing read, nothing to ask");
+  assert(list.every((c) => /^(migros|coop|aldi|lidl|denner): \S/.test(candidateLine(c)) && candidateLine(c).length <= 220));
+  for (const p of index) for (const n of p.n ?? []) assert(`${p.s}: ${n} (${p.l})`.length <= 220, `${p.id}: line cut by the route`);
+  assert.equal(withChoice(names, list, null), names, "no answer: the names decide");
+  assert.equal(withChoice(names, list, 99), names, "a number outside the list is no answer");
+  const third = withChoice(names, list, 3);
+  assert.equal(third.hits[0].product.id, list[2].hit.product.id);
+  assert.equal(new Set(third.hits.map((h) => h.product.id)).size, third.hits.length, "no product twice");
+  const none = withChoice(names, list, 0);
+  assert(!none.by && !none.hits.length && !none.other && none.near.length > 0, "none fits: only a question");
+  const plainAt = list.findIndex((c) => !c.hit);
+  if (plainAt >= 0) assert.equal(withChoice(names, list, plainAt + 1).other.article, list[plainAt].article);
+  const riceList = candidates(index, others, { shop: "migros", brand: "Migros", name: "Basmati Duftreis", nameDe: "Basmatireis" });
+  const riceAt = riceList.findIndex((c) => !c.hit);
+  assert(riceAt >= 0 && withChoice(rice, riceList, riceAt + 1).other.article === riceList[riceAt].article, "an article without an entry can be chosen");
+  {
+    const js = ts.transpileModule(readFileSync("lib/choose.ts", "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
+    writeFileSync(join(tmp, "choose.mjs"), js.replace(/^import Anthropic.*$/m, "const Anthropic = class {};"));
+    const { readChoice, chooseRequest, MAX_CANDIDATES } = await import(pathToFileURL(join(tmp, "choose.mjs")).href);
+    const says = (text, stop_reason = "end_turn") => readChoice({ stop_reason, content: [{ type: "thinking" }, { type: "text", text }] }, 5);
+    assert.deepEqual([says('{"number":5}'), says('{"number":0}'), says('{"number":6}'), says('{"number":-1}'), says("5"), says(""), says('{"number":2}', "refusal"), says('{"number":2}', "max_tokens")], [5, 0, null, null, null, null, null, null]);
+    assert(list.length <= MAX_CANDIDATES);
+    assert.match(chooseRequest("{}", ["a", "b"]).messages[0].content, /\n1\. a\n2\. b$/);
+  }
   // nothing legible, nothing found
   assert.deepEqual(find({ brand: null, name: null, nameDe: null, words: [] }), { by: null, hits: [] });
   assert.equal(find({ name: "Xyzzy Quux" }).hits.length, 0);
