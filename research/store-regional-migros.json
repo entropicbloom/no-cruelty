@@ -303,9 +303,7 @@
   "brandLabel": "Aus der Region Kalbfleisch",
   "sorts": [],
   "examples": [
-   "Aus der Region Kalbsvoressen",
-   "Migros Aus der Region Kalbsgeschnetzeltes",
-   "Aus der Region Kalbsrollbraten"
+   "Aus der Region Kalbsvoressen"
   ],
   "ingredients": [
    {
@@ -318,9 +316,7 @@
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
-   "https://migipedia.migros.ch/de/220422001001",
-   "https://migipedia.migros.ch/de/220424021001",
-   "https://migipedia.migros.ch/de/220432401001"
+   "https://migipedia.migros.ch/de/220422001001"
   ],
   "products": [
    {
@@ -329,25 +325,11 @@
     "url": "https://migipedia.migros.ch/de/220422001001",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
-   },
-   {
-    "name": "Migros Aus der Region Kalbsgeschnetzeltes",
-    "ean": "7623186701207",
-    "url": "https://migipedia.migros.ch/de/220424021001",
-    "seen": "Migipedia 2026-12-23, ohne Preis",
-    "checked": "2026-12-23"
-   },
-   {
-    "name": "Aus der Region Kalbsrollbraten",
-    "ean": "7623186700408",
-    "url": "https://migipedia.migros.ch/de/220432401001",
-    "seen": "Migipedia 2026-12-23, ohne Preis",
-    "checked": "2026-12-23"
    }
   ],
   "confidence": "medium",
   "note": "Frisches Kalbfleisch mit dem Zeichen «Aus der Region», ohne IP-SUISSE.",
-  "caveat": "Bei 2 von 3 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+  "caveat": "Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite."
  },
  {
   "store": "migros",
@@ -605,13 +587,11 @@
  {
   "store": "migros",
   "category": "charcuterie",
-  "brandLabel": "Aus der Region Fleischkäse",
+  "brandLabel": "Aus der Region Fleischkäse mit Peperoni",
   "sorts": [
    "fleischkaese"
   ],
   "examples": [
-   "Migros Fleischkäse",
-   "Aus der Region Fleischkäse Portionen",
    "Aus der Region Fleischkäse mit Peperoni"
   ],
   "ingredients": [
@@ -625,10 +605,47 @@
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
-   "https://migipedia.migros.ch/de/231040082601",
+   "https://migipedia.migros.ch/de/231040082601"
+  ],
+  "products": [
+   {
+    "name": "Aus der Region Fleischkäse mit Peperoni",
+    "ean": "7613269852797",
+    "url": "https://migipedia.migros.ch/de/231040082601",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
+   }
+  ],
+  "confidence": "high",
+  "note": "Migipedia: Schweinefleisch «aus der Region (CH)»."
+ },
+ {
+  "store": "migros",
+  "category": "charcuterie",
+  "brandLabel": "Aus der Region Fleischkäse",
+  "sorts": [
+   "fleischkaese"
+  ],
+  "examples": [
+   "Migros Fleischkäse",
+   "Aus der Region Fleischkäse Portionen",
+   "Aus der Region Fleischkäse geschnitten"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Fleisch",
+    "species": "other",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Aus der Region)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://migipedia.migros.ch/de/227221530101",
+   "https://migipedia.migros.ch/de/231040070601",
    "https://migipedia.migros.ch/de/231040400000",
-   "https://migipedia.migros.ch/de/231040600600",
-   "https://migipedia.migros.ch/de/227221530101"
+   "https://migipedia.migros.ch/de/231040600600"
   ],
   "products": [
    {
@@ -642,13 +659,6 @@
     "name": "Aus der Region Fleischkäse Portionen",
     "ean": "7623187029577",
     "url": "https://migipedia.migros.ch/de/231040070601",
-    "seen": "Migipedia 2026-12-23",
-    "checked": "2026-12-23"
-   },
-   {
-    "name": "Aus der Region Fleischkäse mit Peperoni",
-    "ean": "7613269852797",
-    "url": "https://migipedia.migros.ch/de/231040082601",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
    },
@@ -668,8 +678,7 @@
    }
   ],
   "confidence": "medium",
-  "note": "Migipedia: Schweinefleisch «aus der Region (CH)» beim Fleischkäse mit Peperoni, bei den geschnittenen «aus Schweizer Fleisch».",
-  "caveat": "Bei 2 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+  "note": "Migipedia: Zeichen «Aus der Region», bei den geschnittenen «hergestellt in der Schweiz aus Schweizer Fleisch». Die Tierart steht nirgends dabei."
  },
  {
   "store": "migros",
@@ -725,8 +734,8 @@
   ],
   "ingredients": [
    {
-    "ingredient": "Schweinefleisch",
-    "species": "pork",
+    "ingredient": "Fleisch",
+    "species": "other",
     "standard": "IP-Suisse",
     "origin": "Schweiz (IP-SUISSE, Aus der Region)"
    }
@@ -754,8 +763,7 @@
    }
   ],
   "confidence": "medium",
-  "note": "Tragen auf Migipedia die Zeichen IP-SUISSE und «Aus der Region», die Zutatenliste fehlt dort. Der Lyoner «Aus der Region» ohne IP-SUISSE besteht aus Schweinefleisch.",
-  "caveat": "Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite."
+  "note": "Tragen auf Migipedia die Zeichen IP-SUISSE und «Aus der Region», die Zutatenliste und die Tierart fehlen dort."
  },
  {
   "store": "migros",
@@ -994,8 +1002,9 @@
     "checked": "2026-12-23"
    }
   ],
-  "confidence": "high",
-  "note": "Migipedia nennt für beide Zentralschweizer Fleisch und die Richtlinien von IP-SUISSE, kontrolliert von ProCert. Die Tierart steht im Namen."
+  "confidence": "medium",
+  "note": "Migipedia nennt für beide Zentralschweizer Fleisch und die Richtlinien von IP-SUISSE, kontrolliert von ProCert. Die Tierart steht im Namen.",
+  "caveat": "Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite."
  },
  {
   "store": "migros",
@@ -1475,7 +1484,6 @@
    "wienerli"
   ],
   "examples": [
-   "Aus der Region Schweinswürstli",
    "Aus der Region Schweinswürstli"
   ],
   "ingredients": [
@@ -1495,8 +1503,7 @@
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
-   "https://migipedia.migros.ch/de/230510050700",
-   "https://migipedia.migros.ch/de/230510056000"
+   "https://migipedia.migros.ch/de/230510050700"
   ],
   "products": [
    {
@@ -1504,13 +1511,6 @@
     "ean": "7610200257390",
     "url": "https://migipedia.migros.ch/de/230510050700",
     "seen": "Migipedia 2026-12-23",
-    "checked": "2026-12-23"
-   },
-   {
-    "name": "Aus der Region Schweinswürstli",
-    "ean": "7613269377023",
-    "url": "https://migipedia.migros.ch/de/230510056000",
-    "seen": "Migipedia 2026-12-23, ohne Preis",
     "checked": "2026-12-23"
    }
   ],
@@ -1660,10 +1660,10 @@
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
-   "https://migipedia.migros.ch/de/230133010000",
-   "https://migipedia.migros.ch/de/230539910001",
    "https://migipedia.migros.ch/de/230100150001",
-   "https://migipedia.migros.ch/de/230510055801"
+   "https://migipedia.migros.ch/de/230133010000",
+   "https://migipedia.migros.ch/de/230510055801",
+   "https://migipedia.migros.ch/de/230539861000"
   ],
   "products": [
    {
@@ -1864,11 +1864,18 @@
     "url": "https://migipedia.migros.ch/de/230644200001",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
+   },
+   {
+    "name": "Aus der Region Schweinsaucisson roh",
+    "ean": "7613269581581",
+    "url": "https://migipedia.migros.ch/de/232363651000",
+    "seen": "Migipedia 2026-12-23",
+    "checked": "2026-12-23"
    }
   ],
   "confidence": "medium",
   "note": "Boutefas, Kabiswurst, Saucisse d'Ajoie, Saucisson und Bernerwurst: laut Migipedia Schweinefleisch «aus der Region (CH)» oder aus Schweizer Fleisch.",
-  "caveat": "Bei einem von 7 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
+  "caveat": "Bei 2 von 8 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
  },
  {
   "store": "migros",
@@ -2076,8 +2083,8 @@
   "evidence": [
    "https://migipedia.migros.ch/de/233010090001",
    "https://migipedia.migros.ch/de/233011096301",
-   "https://migipedia.migros.ch/de/233011520200",
-   "https://migipedia.migros.ch/de/233011784000"
+   "https://migipedia.migros.ch/de/233011784000",
+   "https://migipedia.migros.ch/de/233021295001"
   ],
   "products": [
    {
@@ -2188,7 +2195,7 @@
   ],
   "confidence": "medium",
   "note": "Migipedia: Schweinefleisch «aus der Region (CH)» oder «hergestellt in der Schweiz aus Schweizer Fleisch».",
-  "caveat": "Bei 2 von 15 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
+  "caveat": "Bei 4 von 15 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
  },
  {
   "store": "migros",
@@ -2259,8 +2266,8 @@
   "evidence": [
    "https://migipedia.migros.ch/de/233000162000",
    "https://migipedia.migros.ch/de/233000682800",
-   "https://migipedia.migros.ch/de/233000780000",
-   "https://migipedia.migros.ch/de/233000784600"
+   "https://migipedia.migros.ch/de/233000784600",
+   "https://migipedia.migros.ch/de/233000780000"
   ],
   "products": [
    {
@@ -2299,8 +2306,9 @@
     "checked": "2026-12-23"
    }
   ],
-  "confidence": "high",
-  "note": "Migipedia: Rindfleisch «aus der Region (CH)» oder «aus der Zentralschweiz»."
+  "confidence": "medium",
+  "note": "Migipedia: Rindfleisch «aus der Region (CH)» oder «aus der Zentralschweiz».",
+  "caveat": "Bei 2 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen."
  },
  {
   "store": "migros",
@@ -2388,12 +2396,6 @@
     "species": "other",
     "standard": "CH ohne Label",
     "origin": "Schweiz (Aus der Region)"
-   },
-   {
-    "ingredient": "Schweinefleisch",
-    "species": "pork",
-    "standard": "CH ohne Label",
-    "origin": "Schweiz (Aus der Region)"
    }
   ],
   "producedIn": "Schweiz",
@@ -2411,7 +2413,8 @@
    }
   ],
   "confidence": "high",
-  "note": "Migipedia: Pferdefleisch 74 % und Speck «aus der Region (CH)»."
+  "note": "Migipedia: Pferdefleisch 74 % und Speck «aus der Region (CH)».",
+  "caveat": "Die Wurst besteht zu 74 % aus Pferdefleisch und enthält auch Speck vom Schwein, beides aus der Region."
  },
  {
   "store": "migros",
@@ -2469,8 +2472,9 @@
     "checked": "2026-12-23"
    }
   ],
-  "confidence": "high",
-  "note": "Bauernknacker und Engelbergerwurst: laut Migipedia Schweine- und Rindfleisch «aus der Region»."
+  "confidence": "medium",
+  "note": "Bauernknacker und Engelbergerwurst: laut Migipedia Schweine- und Rindfleisch «aus der Region».",
+  "caveat": "Bei einem von 3 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen."
  },
  {
   "store": "migros",
@@ -2495,9 +2499,9 @@
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
+   "https://migipedia.migros.ch/de/232100116100",
    "https://migipedia.migros.ch/de/232100335000",
    "https://migipedia.migros.ch/de/232101410001",
-   "https://migipedia.migros.ch/de/232100116100",
    "https://migipedia.migros.ch/de/232108000101"
   ],
   "products": [
@@ -2526,13 +2530,6 @@
     "name": "Aus der Region Bauernwurst",
     "ean": "7623186773303",
     "url": "https://migipedia.migros.ch/de/232108000101",
-    "seen": "Migipedia 2026-12-23",
-    "checked": "2026-12-23"
-   },
-   {
-    "name": "Aus der Region Schweinsaucisson roh",
-    "ean": "7613269581581",
-    "url": "https://migipedia.migros.ch/de/232363651000",
     "seen": "Migipedia 2026-12-23",
     "checked": "2026-12-23"
    }

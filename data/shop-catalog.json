@@ -320,7 +320,7 @@
    ],
    "confidence": "high",
    "sorts": [],
-   "search": "Migros Aus der Region Rindsgnagibein | Migros Aus der Region Rindshackfleisch | Aus der Region Rindsvoressen | Aus der Region Rindshohrückensteak | Rindssteak | Aus der Region Rindshuft | Aus der Region Rindshuftsteak | Aus der Region Rindsentrecôtes",
+   "search": "Migros Aus der Region Rindsgnagibein | Migros Aus der Region Rindshackfleisch | Aus der Region Rindsvoressen | Aus der Region Rindshohrückensteak | Rindssteak (Aus der Region) | Aus der Region Rindshuft | Aus der Region Rindshuftsteak | Aus der Region Rindsentrecôtes",
    "links": [
     {
      "name": "Rindsentrecote",
@@ -379,7 +379,7 @@
      "url": "https://migipedia.migros.ch/de/220234010811"
     },
     {
-     "name": "Rindssteak",
+     "name": "Rindssteak (Aus der Region)",
      "url": "https://migipedia.migros.ch/de/220250410011"
     },
     {
@@ -49479,7 +49479,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (IP-Suisse). Übernommen von dieser Zutat.",
+   "note": "Laut Produktangaben: Schweinefleisch (IP-Suisse). Übernommen von dieser Zutat. Die Artikel «Aus der Region» gibt es nur in einem Teil der Migros-Filialen.",
    "evidence": [
     "https://migipedia.migros.ch/de/231502381210",
     "https://world.openfoodfacts.org/product/7623187038074",
@@ -49491,7 +49491,7 @@
    "sorts": [
     "schinken"
    ],
-   "search": "IP-SUISSE Vorderschinken | IP-SUISSE Hinterschinken | IP-SUISSE Ofenschinken 120 g",
+   "search": "IP-SUISSE Vorderschinken | IP-SUISSE Hinterschinken | IP-SUISSE Ofenschinken 120 g | Spécialité Suisse Aus der Region Beinschinken",
    "links": [
     {
      "name": "Prosciutto Hauchdünn",
@@ -49524,6 +49524,10 @@
     {
      "name": "Tradition Saftschinken",
      "url": "https://www.migros.ch/de/product/231505280910"
+    },
+    {
+     "name": "Spécialité Suisse Aus der Region Beinschinken",
+     "url": "https://migipedia.migros.ch/de/231510982000"
     }
    ],
    "image": {
@@ -49937,7 +49941,7 @@
    "sorts": [
     "fleischkaese"
    ],
-   "search": "Migros Aus der Region Fleischkäse ca. 300g | Delikatess-Fleischkäse Anschnitt | Fleischkäse Delikatesse | Delikatess-Fleischkäse hauchdünn",
+   "search": "Migros Aus der Region Fleischkäse ca. 300g | Delikatess-Fleischkäse (Aus der Region) | Delikatess-Fleischkäse Anschnitt (Aus der Region) | Fleischkäse Delikatesse (Aus der Region) | Delikatess-Fleischkäse hauchdünn (Aus der Region)",
    "links": [
     {
      "name": "Fleischkäse Hauchdünn",
@@ -49956,19 +49960,19 @@
      "url": "https://migipedia.migros.ch/de/227221530011"
     },
     {
-     "name": "Delikatess-Fleischkäse",
+     "name": "Delikatess-Fleischkäse (Aus der Region)",
      "url": "https://migipedia.migros.ch/de/231040060011"
     },
     {
-     "name": "Delikatess-Fleischkäse Anschnitt",
+     "name": "Delikatess-Fleischkäse Anschnitt (Aus der Region)",
      "url": "https://migipedia.migros.ch/de/231040065011"
     },
     {
-     "name": "Fleischkäse Delikatesse",
+     "name": "Fleischkäse Delikatesse (Aus der Region)",
      "url": "https://migipedia.migros.ch/de/231040080411"
     },
     {
-     "name": "Delikatess-Fleischkäse hauchdünn",
+     "name": "Delikatess-Fleischkäse hauchdünn (Aus der Region)",
      "url": "https://migipedia.migros.ch/de/231040080711"
     }
    ],
@@ -51161,14 +51165,14 @@
    "sorts": [
     "schinken"
    ],
-   "search": "Aus der Region Seeländer Krustenschinken",
+   "search": "Seeländer Krustenschinken (Aus der Region) | Aus der Region Seeländer Krustenschinken",
    "links": [
     {
      "name": "Spécialité Suisse Krustenschinken",
      "url": "https://www.migros.ch/de/product/231513581900"
     },
     {
-     "name": "Seeländer Krustenschinken",
+     "name": "Seeländer Krustenschinken (Aus der Region)",
      "url": "https://migipedia.migros.ch/de/231506611000"
     },
     {
@@ -51205,7 +51209,7 @@
    "sorts": [
     "schinken"
    ],
-   "search": "Aus der Region Hinterschinken geräuchert | Spécialité Suisse Aus der Region Kochschinken | Spécialité Suisse Aus der Region Waadtländer Hinterschinken | Aus der Region Bauernschinken | Aus der Region Bureschinken geschnitten | Aus der Region Rauchhamme Schale | Aus der Region Dzodzet-Schinken | Spécialité Suisse Aus der Region Beinschinken | Spécialité Suisse Aus der Region Beinschinken geschnitten",
+   "search": "Aus der Region Hinterschinken geräuchert | Spécialité Suisse Aus der Region Kochschinken | Spécialité Suisse Aus der Region Waadtländer Hinterschinken | Aus der Region Bauernschinken | Aus der Region Bureschinken geschnitten | Aus der Region Rauchhamme Schale | Aus der Region Dzodzet-Schinken | Spécialité Suisse Aus der Region Beinschinken geschnitten",
    "links": [
     {
      "name": "Aus der Region Hinterschinken geräuchert",
@@ -51238,10 +51242,6 @@
     {
      "name": "Aus der Region Dzodzet-Schinken",
      "url": "https://migipedia.migros.ch/de/231510981500"
-    },
-    {
-     "name": "Spécialité Suisse Aus der Region Beinschinken",
-     "url": "https://migipedia.migros.ch/de/231510982000"
     },
     {
      "name": "Spécialité Suisse Aus der Region Beinschinken geschnitten",
@@ -51326,14 +51326,14 @@
    "sorts": [
     "saucisson"
    ],
-   "search": null,
+   "search": "Waadtländer Saucisson (Aus der Region)",
    "links": [
     {
      "name": "Spécialité Suisse Waadtländer Saucisson",
      "url": "https://www.migros.ch/de/product/230640260000"
     },
     {
-     "name": "Waadtländer Saucisson",
+     "name": "Waadtländer Saucisson (Aus der Region)",
      "url": "https://migipedia.migros.ch/de/230640320000"
     }
    ]
@@ -139433,17 +139433,17 @@
    "label": "Malbuner Bio Party-Sticks",
    "examples": "Malbuner Bio Party-Sticks",
    "packName": "Malbuner Bio Party-Sticks",
-   "origin": null,
-   "kind": "estimate",
+   "origin": "Schweiz",
+   "kind": "floor",
    "grade": null,
-   "points": 36,
+   "points": 31,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Rind",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
+   "ratedAs": "RAUS, Rind, STS 2023",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft laut Produktangaben: Schweiz (Bio). Angenommen ist das Schweizer Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind.",
+   "note": "Laut Produktangaben: Fleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind.",
    "evidence": [
     "https://malbuner.ch/snacks/partysticks-bio",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/trockenfleisch-salami/salami-ganz-salsiz/malbuner-bio-party-sticks/p/7333153"
@@ -171517,14 +171517,14 @@
    ],
    "confidence": "high",
    "sorts": [],
-   "search": null,
+   "search": "Brätkügeli (Aus der Region)",
    "links": [
     {
      "name": "Brätkügeli",
      "url": "https://www.migros.ch/de/product/230114186010"
     },
     {
-     "name": "Brätkügeli",
+     "name": "Brätkügeli (Aus der Region)",
      "url": "https://migipedia.migros.ch/de/230114180111"
     }
    ]
@@ -186738,7 +186738,7 @@
    "category": "veal",
    "fishType": null,
    "label": "Aus der Region Kalbfleisch",
-   "examples": "Aus der Region Kalbsvoressen, Migros Aus der Region Kalbsgeschnetzeltes, Aus der Region Kalbsrollbraten",
+   "examples": "Aus der Region Kalbsvoressen",
    "packName": "Aus der Region Kalbfleisch",
    "origin": "Schweiz",
    "kind": "derived",
@@ -186750,11 +186750,9 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Kalbfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 2 von 3 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Kalbfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
-    "https://migipedia.migros.ch/de/220422001001",
-    "https://migipedia.migros.ch/de/220424021001",
-    "https://migipedia.migros.ch/de/220432401001"
+    "https://migipedia.migros.ch/de/220422001001"
    ],
    "confidence": "medium",
    "sorts": [],
@@ -186972,13 +186970,13 @@
    ]
   },
   {
-   "id": "mi4110e471",
+   "id": "mia67478d4",
    "store": "migros",
    "category": "charcuterie",
    "fishType": null,
-   "label": "Aus der Region Fleischkäse",
-   "examples": "Migros Fleischkäse, Aus der Region Fleischkäse Portionen, Aus der Region Fleischkäse mit Peperoni",
-   "packName": "Aus der Region Fleischkäse",
+   "label": "Aus der Region Fleischkäse mit Peperoni",
+   "examples": "Aus der Region Fleischkäse mit Peperoni",
+   "packName": "Aus der Region Fleischkäse mit Peperoni",
    "origin": "Schweiz",
    "kind": "derived",
    "grade": "AUSREICHEND",
@@ -186989,18 +186987,52 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 2 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
-    "https://migipedia.migros.ch/de/231040082601",
+    "https://migipedia.migros.ch/de/231040082601"
+   ],
+   "confidence": "high",
+   "sorts": [
+    "fleischkaese"
+   ],
+   "search": null,
+   "links": [
+    {
+     "name": "Aus der Region Fleischkäse mit Peperoni",
+     "url": "https://migipedia.migros.ch/de/231040082601"
+    }
+   ]
+  },
+  {
+   "id": "mi4110e471",
+   "store": "migros",
+   "category": "charcuterie",
+   "fishType": null,
+   "label": "Aus der Region Fleischkäse",
+   "examples": "Migros Fleischkäse, Aus der Region Fleischkäse Portionen, Aus der Region Fleischkäse geschnitten",
+   "packName": "Aus der Region Fleischkäse",
+   "origin": null,
+   "kind": "estimate",
+   "grade": null,
+   "points": 36,
+   "aliScore": null,
+   "ratedAs": "CH-Gesetzgebung, Rind",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Herkunft laut Produktangaben: Schweiz (Aus der Region). Angenommen ist das Schweizer Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "evidence": [
+    "https://migipedia.migros.ch/de/227221530101",
+    "https://migipedia.migros.ch/de/231040070601",
     "https://migipedia.migros.ch/de/231040400000",
-    "https://migipedia.migros.ch/de/231040600600",
-    "https://migipedia.migros.ch/de/227221530101"
+    "https://migipedia.migros.ch/de/231040600600"
    ],
    "confidence": "medium",
    "sorts": [
     "fleischkaese"
    ],
-   "search": "Aus der Region Fleischkäse geschnitten | Aus der Region Fleischkäse Paprika geschnitten",
+   "search": "Aus der Region Fleischkäse Paprika geschnitten",
    "links": [
     {
      "name": "Migros Fleischkäse",
@@ -187009,10 +187041,6 @@
     {
      "name": "Aus der Region Fleischkäse Portionen",
      "url": "https://migipedia.migros.ch/de/231040070601"
-    },
-    {
-     "name": "Aus der Region Fleischkäse mit Peperoni",
-     "url": "https://migipedia.migros.ch/de/231040082601"
     },
     {
      "name": "Aus der Region Fleischkäse geschnitten",
@@ -187067,16 +187095,16 @@
    "examples": "Lyoner, Aus der Region Lyoner",
    "packName": "Aus der Region Lyoner IP-SUISSE",
    "origin": null,
-   "kind": "derived",
-   "grade": "GUT",
-   "points": 23,
+   "kind": "estimate",
+   "grade": null,
+   "points": 36,
    "aliScore": null,
-   "ratedAs": "IP-Suisse, Schwein",
+   "ratedAs": "CH-Gesetzgebung, Rind",
    "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (IP-Suisse). Übernommen von dieser Zutat. Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Herkunft laut Produktangaben: Schweiz (IP-SUISSE, Aus der Region). Angenommen ist das Schweizer Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/231010000201",
     "https://migipedia.migros.ch/de/231013005011"
@@ -187105,17 +187133,17 @@
    "label": "Aus der Region Bio Lyoner",
    "examples": "Bio Aus der Region Lyoner",
    "packName": "Aus der Region Bio Lyoner",
-   "origin": null,
-   "kind": "estimate",
+   "origin": "Schweiz",
+   "kind": "floor",
    "grade": null,
-   "points": 36,
+   "points": 31,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Rind",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
+   "ratedAs": "RAUS, Rind, STS 2023",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft laut Produktangaben: Schweiz («aus Zentralschweizer Fleisch»). Angenommen ist das Schweizer Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Fleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/231013056000"
    ],
@@ -187290,12 +187318,12 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ip-suisse/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (IP-Suisse). Übernommen von dieser Zutat. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Schweinefleisch (IP-Suisse). Übernommen von dieser Zutat. Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/230100157011",
     "https://migipedia.migros.ch/de/230100157111"
    ],
-   "confidence": "high",
+   "confidence": "medium",
    "sorts": [
     "bratwurst"
    ],
@@ -187601,17 +187629,17 @@
    "label": "Aus der Region Bio Cervelas",
    "examples": "Cervelas",
    "packName": "Aus der Region Bio Cervelas",
-   "origin": null,
-   "kind": "estimate",
+   "origin": "Schweiz",
+   "kind": "floor",
    "grade": null,
-   "points": 36,
+   "points": 31,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Rind",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
+   "ratedAs": "RAUS, Rind, STS 2023",
+   "sourceId": "coop-tierwohlmatrix-2023",
+   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft laut Produktangaben: Schweiz (Aus der Region). Angenommen ist das Schweizer Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Fleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/230500151201"
    ],
@@ -187725,8 +187753,7 @@
    "basisUrl": null,
    "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
-    "https://migipedia.migros.ch/de/230510050700",
-    "https://migipedia.migros.ch/de/230510056000"
+    "https://migipedia.migros.ch/de/230510050700"
    ],
    "confidence": "high",
    "sorts": [
@@ -187867,10 +187894,10 @@
    "basisUrl": null,
    "note": "Herkunft laut Produktangaben: Schweiz (Aus der Region). Angenommen ist das Schweizer Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
-    "https://migipedia.migros.ch/de/230133010000",
-    "https://migipedia.migros.ch/de/230539910001",
     "https://migipedia.migros.ch/de/230100150001",
-    "https://migipedia.migros.ch/de/230510055801"
+    "https://migipedia.migros.ch/de/230133010000",
+    "https://migipedia.migros.ch/de/230510055801",
+    "https://migipedia.migros.ch/de/230539861000"
    ],
    "confidence": "medium",
    "sorts": [
@@ -187986,7 +188013,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei einem von 7 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 2 von 8 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/230640280000",
     "https://migipedia.migros.ch/de/230640280500",
@@ -187997,7 +188024,7 @@
    "sorts": [
     "saucisson"
    ],
-   "search": "Aus der Region Boutefas roh | Aus der Region Saucisson Tradition | Spécialité Suisse Aus der Region Bernerwurst | Aus der Region Véritable saucisson borne fribourgeois",
+   "search": "Aus der Region Boutefas roh | Aus der Region Saucisson Tradition | Spécialité Suisse Aus der Region Bernerwurst | Aus der Region Véritable saucisson borne fribourgeois | Aus der Region Schweinsaucisson roh",
    "links": [
     {
      "name": "Aus der Region Saucisse d'Ajoie",
@@ -188026,6 +188053,10 @@
     {
      "name": "Aus der Region Véritable saucisson borne fribourgeois",
      "url": "https://migipedia.migros.ch/de/230644200001"
+    },
+    {
+     "name": "Aus der Region Schweinsaucisson roh",
+     "url": "https://migipedia.migros.ch/de/232363651000"
     }
    ]
   },
@@ -188206,12 +188237,12 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 2 von 15 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 4 von 15 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/233010090001",
     "https://migipedia.migros.ch/de/233011096301",
-    "https://migipedia.migros.ch/de/233011520200",
-    "https://migipedia.migros.ch/de/233011784000"
+    "https://migipedia.migros.ch/de/233011784000",
+    "https://migipedia.migros.ch/de/233021295001"
    ],
    "confidence": "medium",
    "sorts": [
@@ -188338,14 +188369,14 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label). Übernommen von dieser Zutat. Bei 2 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/233000162000",
     "https://migipedia.migros.ch/de/233000682800",
-    "https://migipedia.migros.ch/de/233000780000",
-    "https://migipedia.migros.ch/de/233000784600"
+    "https://migipedia.migros.ch/de/233000784600",
+    "https://migipedia.migros.ch/de/233000780000"
    ],
-   "confidence": "high",
+   "confidence": "medium",
    "sorts": [
     "trockenfleisch"
    ],
@@ -188450,16 +188481,16 @@
    "examples": "Aus der Region Pferdetrockenwurst",
    "packName": "Aus der Region Pferdetrockenwurst",
    "origin": null,
-   "kind": "estimate",
+   "kind": "none",
    "grade": null,
-   "points": 35,
+   "points": null,
    "aliScore": null,
-   "ratedAs": "CH-Gesetzgebung, Schwein",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-ch-gesetzgebung/",
+   "ratedAs": null,
+   "sourceId": null,
+   "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweiz, ohne Label). Nicht bewertet: Pferdefleisch. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Enthält Fleisch einer Tierart ohne Tierwohl-Bewertung. Daher keine Bewertung. Die Wurst besteht zu 74 % aus Pferdefleisch und enthält auch Speck vom Schwein, beides aus der Region. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/232385110000"
    ],
@@ -188493,13 +188524,13 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). Bei einem von 3 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/232101606000",
     "https://migipedia.migros.ch/de/232363581000",
     "https://migipedia.migros.ch/de/232363581100"
    ],
-   "confidence": "high",
+   "confidence": "medium",
    "sorts": [
     "salami"
    ],
@@ -188539,16 +188570,16 @@
    "basisUrl": null,
    "note": "Herkunft laut Produktangaben: Schweiz (Aus der Region). Angenommen ist das Schweizer Gesetz. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
+    "https://migipedia.migros.ch/de/232100116100",
     "https://migipedia.migros.ch/de/232100335000",
     "https://migipedia.migros.ch/de/232101410001",
-    "https://migipedia.migros.ch/de/232100116100",
     "https://migipedia.migros.ch/de/232108000101"
    ],
    "confidence": "medium",
    "sorts": [
     "salami"
    ],
-   "search": "Aus der Region Schweinsaucisson roh",
+   "search": null,
    "links": [
     {
      "name": "Aus der Region Kloster Rauchwurst",
@@ -188565,10 +188596,6 @@
     {
      "name": "Aus der Region Bauernwurst",
      "url": "https://migipedia.migros.ch/de/232108000101"
-    },
-    {
-     "name": "Aus der Region Schweinsaucisson roh",
-     "url": "https://migipedia.migros.ch/de/232363651000"
     }
    ]
   },

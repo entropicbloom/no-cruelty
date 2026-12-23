@@ -384,7 +384,9 @@ for sid, a in AVAIL["stores"].items():
             sys.exit(f"availability.json: {iid} belongs to {it['store']}, not {sid}")
         if x["status"] not in ("listed", "regional", "not_listed", "store_only", "unsure"):
             sys.exit(f"availability.json: unknown status {x['status']} of {iid}")
-        sold = [{"name": l["name"], "url": l["url"]} for l in x.get("regional", []) if not l.get("unsure")]
+        # next to the articles of the listing, a regional one says so in its name
+        sold = [{"name": l["name"] if x["status"] == "regional" or "region" in l["name"].lower() else f"{l['name']} (Aus der Region)", "url": l["url"]}
+                for l in x.get("regional", []) if not l.get("unsure")]
         unsold[iid] = [l for l in x.get("regional", []) if l.get("unsure")]
         if (x["status"] == "regional") != bool(sold) and x["status"] != "listed":
             sys.exit(f"availability.json: {iid} is regional exactly when a regional article with a price is named")

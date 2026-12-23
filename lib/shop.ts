@@ -130,7 +130,7 @@ export function listingText(): string {
   const date = day.toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
   const names = (l: { name: string }[]) => l.map((s) => s.name).join(", ").replace(/, ([^,]*)$/, " und $1");
   return (
-    `Bei ${names(read)} haben wir die Einträge am ${date} mit dem Online-Sortiment des Ladens verglichen. Was dort fehlt, zeigen wir nicht. ` +
+    `Bei ${names(read)} haben wir die Einträge am ${date} mit dem Online-Sortiment des Ladens verglichen. Was dort fehlt, zeigen wir nicht, ausser den regionalen Artikeln der Migros: Die stammen von Migipedia, weil das Online-Sortiment nur die einer Region zeigt. ` +
     `Wo wir es nicht sicher entscheiden konnten oder das Online-Sortiment eine Gruppe nur lückenhaft oder gar nicht führt, etwa Sandwiches, bleiben die Einträge stehen.` +
     (rest.length ? ` Für ${names(rest)} gibt es diesen Vergleich nicht.` : "")
   );

@@ -596,6 +596,8 @@ def _stated(o):
 
 def _what(i):
     """Ingredient name for the notes: gelatine from pigs is not «Schweinefleisch»."""
+    if i.get("unstated"):
+        return "Geflügel" if i["species"] == "chicken" else "Fleisch"
     if i["species"] in ("pork", "beef") and re.search(r"gelatine", i["ingredient"], re.I) and not re.search(r"fleisch|schinken|speck|wurst|salami|brät", i["ingredient"], re.I):
         return "Gelatine vom Schwein" if i["species"] == "pork" else "Gelatine vom Rind"
     return _SP_DE[i["species"]]
@@ -617,8 +619,17 @@ def _egg_housing(i):
     return {**i, "standard": "EU Freilandhaltung" if housing == {"freiland"} else "EU Bodenhaltung"} if housing else i
 
 
+def _organic_meat(i):
+    """Swiss organic meat of unstated species: outdoor access is required for every species, so the RAUS value is a
+    minimum; the worse one of pork and beef counts, poultry like chicken. Never for game, horse and the like."""
+    if i["species"] != "other" or i["standard"] != "CH-Bio ohne Knospe" or _NO_RATING.search(i["ingredient"]):
+        return i
+    options = ["chicken"] if re.search(r"geflügel", i["ingredient"], re.I) else ["pork", "beef"]
+    return {**i, "species": max(options, key=lambda s: _MP[(s, "RAUS")]), "unstated": True}
+
+
 def _mix_entry(r, category):
-    ings = [_egg_housing(i) for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
+    ings = [_organic_meat(_egg_housing(i)) for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
     meat = [i for i in ings if i["species"] in _MEAT]
     fish = [i for i in ings if i["species"] == "fish"]
     # without meat or fish: the dairy (cheese), and the egg only in egg sandwiches (else it is the egg yolk in the sauce)
@@ -711,6 +722,8 @@ def _mix_entry(r, category):
             e["noteDe"] = "Gezeigt ist deshalb, was das Gesetz am Herkunftsort mindestens verlangt. " + e["noteDe"].replace("ohne Label", "ohne bewertetes Label")
         e["noteDe"] = f"{r['seal']['text']} {e['noteDe']}"
         e["evidence"] = [*e["evidence"], r["seal"]["url"]]
+    if any(i.get("unstated") and i["species"] != "chicken" for i in ings):
+        e["noteDe"] += " Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind."
     if r.get("caveat"):  # what the line assumes, in words for the reader
         e["noteDe"] += " " + r["caveat"]
     if e["ratingKind"] == "floor" and e.get("derivedFrom"):  # the build looks a minimum up by this field

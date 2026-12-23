@@ -102,6 +102,9 @@ try {
   const linked = all.filter((i) => i.links?.length);
   ok(!linked.some((i) => i.links.some((l) => l.url.includes("/mo/"))), "no partner offer of migros.ch counts as assortment");
   ok(!linked.some((i) => /Verfügbarkeit (unklar|nicht bestätigt)/.test(i.note ?? "")), "no listed entry says its availability is unclear");
+  // regional Migros articles come from Migipedia: the entry says that not every branch sells them, the article that it is regional
+  const regional = linked.filter((i) => i.links.some((l) => l.url.includes("//migipedia.migros.ch/")));
+  ok(regional.length > 80 && regional.every((i) => /nur in einem Teil der Migros-Filialen/.test(i.note)), "regional articles are named as such");
   for (const st of ["coop", "migros"]) {
     const urls = linked.filter((i) => i.store === st).flatMap((i) => i.links.map((l) => l.url));
     ok(new Set(urls).size === urls.length, `${st}: an article belongs to one entry (${urls.filter((u, n) => urls.indexOf(u) !== n).join(" ")})`);

@@ -41927,11 +41927,6 @@
        "checked": "2026-12-23"
       },
       {
-       "name": "Spécialité Suisse Aus der Region Beinschinken",
-       "url": "https://migipedia.migros.ch/de/231510982000",
-       "checked": "2026-12-23"
-      },
-      {
        "name": "Spécialité Suisse Aus der Region Beinschinken geschnitten",
        "url": "https://migipedia.migros.ch/de/231510984100",
        "checked": "2026-12-23"
@@ -48240,6 +48235,13 @@
       {
        "name": "Tradition Saftschinken",
        "url": "https://www.migros.ch/de/product/231505280910"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Spécialité Suisse Aus der Region Beinschinken",
+       "url": "https://migipedia.migros.ch/de/231510982000",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -57617,6 +57619,16 @@
       }
      ]
     },
+    "mia67478d4": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Fleischkäse mit Peperoni",
+       "url": "https://migipedia.migros.ch/de/231040082601",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
     "mi4110e471": {
      "status": "regional",
      "regional": [
@@ -57628,11 +57640,6 @@
       {
        "name": "Aus der Region Fleischkäse Portionen",
        "url": "https://migipedia.migros.ch/de/231040070601",
-       "checked": "2026-12-23"
-      },
-      {
-       "name": "Aus der Region Fleischkäse mit Peperoni",
-       "url": "https://migipedia.migros.ch/de/231040082601",
        "checked": "2026-12-23"
       },
       {
@@ -58010,6 +58017,11 @@
        "name": "Aus der Region Véritable saucisson borne fribourgeois",
        "url": "https://migipedia.migros.ch/de/230644200001",
        "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsaucisson roh",
+       "url": "https://migipedia.migros.ch/de/232363651000",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -58274,11 +58286,6 @@
       {
        "name": "Aus der Region Bauernwurst",
        "url": "https://migipedia.migros.ch/de/232108000101",
-       "checked": "2026-12-23"
-      },
-      {
-       "name": "Aus der Region Schweinsaucisson roh",
-       "url": "https://migipedia.migros.ch/de/232363651000",
        "checked": "2026-12-23"
       }
      ]

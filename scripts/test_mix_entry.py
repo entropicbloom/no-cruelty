@@ -216,6 +216,15 @@ class MixEntry(unittest.TestCase):
             self.assertNotIn("importiert", e["noteDe"])
             self.assertIn("Schweizer Gesetz", e["noteDe"])
 
+    def test_swiss_organic_meat_of_unstated_species_is_a_minimum(self):
+        # outdoor access is required for every species: the worse RAUS value of pork and beef, not the bare law
+        e = C._mix_entry(line("Bio Lyoner", ("Fleisch", "other", "CH-Bio ohne Knospe", "Schweiz")), "charcuterie")
+        self.assertEqual((e["ratingKind"], e["matrix"]), ("floor", {"category": "beef", "label": "RAUS"}))
+        self.assertIn("Die Tierart ist nicht angegeben", e["noteDe"])
+        self.assertNotIn("Rindfleisch", e["noteDe"])
+        horse = C._mix_entry(line("Bio Trockenwurst", ("Pferdefleisch", "other", "CH-Bio ohne Knospe", "Schweiz")), "charcuterie")
+        self.assertEqual(horse["ratingKind"], "none")
+
     def test_estimate_counts_a_known_worse_side_ingredient(self):
         e = C._mix_entry(line("Tortellini mit Rohschinken", ("Rohschinken", "pork", "unbekannt", "nicht angegeben"), ("Grana Padano", "milk", "EU ohne Label", "Italien"), made="Italien"), "ready_meal")
         self.assertEqual((e["ratingKind"], e["derivedFrom"]["category"]), ("estimate", "milk"))
