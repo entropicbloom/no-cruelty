@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useDeferredValue, useMemo, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import type { ScanProduct } from "@/lib/products";
 import { STORE_LOGO } from "../components/StoreLogos";
 import { getStore, norm, type StoreId } from "../lib/base";
@@ -11,11 +11,14 @@ import { Score } from "./[store]/CategoryPicker";
 const FIRST = 8;
 type Item = SearchItem & { s: StoreId };
 
+/** What was typed, for the way back from a product */
+let lastQuery = "";
+
 /** Text search over all shops. The index is that of the scanner (about 0.4 MB compressed), loaded when the field is used. */
 export default function StartSearch() {
   const [index, setIndex] = useState<SearchIndex | null>(null);
   const [failed, setFailed] = useState(false);
-  const [q, setQ] = useState("");
+  const [q, setQ] = useState(lastQuery);
   const [all, setAll] = useState(false);
   const query = useDeferredValue(q);
   const typed = query.trim().length > 1;
@@ -35,6 +38,11 @@ export default function StartSearch() {
       setFailed(true);
     }
   }
+  useEffect(() => {
+    lastQuery = q;
+    if (q) void load();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [q]);
   const r = useMemo(() => (index && typed ? search(index, query) : null), [index, typed, query]);
   const items = (r?.items ?? []) as Item[];
 
@@ -51,7 +59,6 @@ export default function StartSearch() {
           value={q}
           onFocus={() => void load()}
           onChange={(e) => {
-            void load();
             setQ(e.target.value);
             setAll(false);
           }}

@@ -478,9 +478,9 @@ const HIGHER = /\b(bio|demeter|knospe|naturaplan|naturafarm|natura beef|natura v
 const ABROAD = /\b(import|paraguay|uruguay|brasilien|argentin\w*|irish|irland|australien|deutschland|osterreich|ungarn|polen|frankreich|eu)\b/;
 /** The same article but for the sign: one name holds all words of the other, with one more at most. */
 function sameThing(a: ProductHit, b: ProductHit): boolean {
-  const words = (h: ProductHit) => tokens((Object.values(SIGNS) as RegExp[]).reduce((t, re) => t.replace(re, " "), norm(h.article))).filter((t) => !SHOPS.has(t) && t !== "mclassic");
+  const words = (h: ProductHit) => tokens((Object.values(SIGNS) as RegExp[]).reduce((t, re) => t.replace(re, " "), norm(h.article))).filter((t) => !SHOPS.has(t) && t !== "mclassic" && t !== "region");
   const [few, many] = [words(a), words(b)].sort((x, y) => x.length - y.length);
-  return few.length > 0 && many.length - few.length <= 1 && few.every((q) => many.some((t) => fit(q, t) >= 0.9));
+  return few.length > 0 && many.length - few.length <= 1 && few.every((q) => many.some((t) => fit(q, t) >= 0.8));
 }
 
 /** Whether the pack's own words carry this hit: the brand is the article's, and its name says more than the brand. */

@@ -38,7 +38,7 @@ export async function POST(req: NextRequest): Promise<NextResponse<IdentifyResul
     };
     return NextResponse.json(result);
   } catch (err) {
-    const msg = err instanceof Error ? err.message : String(err);
-    return NextResponse.json({ error: msg }, { status: 500 });
+    console.error(err);
+    return NextResponse.json({ error: "Das Foto konnte nicht ausgewertet werden." }, { status: 500 });
   }
 }

@@ -34,6 +34,11 @@ interface Found {
   /** a barcode nobody knows, and nothing else to read */
   unknownCode?: boolean;
 }
+/** The last result, for the way back from a product: lost only with a reload. */
+let last: { result: Found; preview: string | null; looks: Looks } | null = null;
+type Looks = { of: Found | null; choice: Partial<Record<StoreId | "", number | null>> };
+/** A message for the visitor; everything else that goes wrong gets a general one. */
+class Told extends Error {}
 const EMPTY = { products: [] as ScanProduct[], others: {} as OtherArticles };
 /** Name and brand of a barcode we have no entry for (public/strichcodes, from Open Food Facts). */
 async function nameOf(barcode: string): Promise<PackText | null> {
@@ -70,18 +75,22 @@ const categoryOf = (productType: string) => CATEGORIES.find((c) => c.id === prod
 
 export default function Scanner() {
   const [busy, setBusy] = useState(false);
-  const [result, setResult] = useState<Found | null>(null);
+  const [result, setResult] = useState<Found | null>(() => last?.result ?? null);
   /** What is happening while the visitor waits, one line that changes */
   const [step, setStep] = useState<string>("");
   const [error, setError] = useState<string | null>(null);
-  const [preview, setPreview] = useState<string | null>(null);
+  const [preview, setPreview] = useState<string | null>(() => last?.preview ?? null);
   const [shop, setShop] = useState<StoreId | null>(null);
   const fileRef = useRef<HTMLInputElement | null>(null);
   /** the brand Open Food Facts names for a barcode we do not know: helps the photo of the front that follows */
   const brandOfCode = useRef<string | null>(null);
   const resultRef = useRef<HTMLDivElement | null>(null);
   /** Answers of the second look for this result, per chosen shop: the shop changes the list. */
-  const [looks, setLooks] = useState<{ of: Found | null; choice: Partial<Record<StoreId | "", number | null>> }>({ of: null, choice: {} });
+  const [looks, setLooks] = useState<Looks>(() => last?.looks ?? { of: null, choice: {} });
+  useEffect(() => {
+    last = result && { result, preview, looks };
+  }, [result, preview, looks]);
+  const photoRef = useRef<HTMLButtonElement | null>(null);
 
   // the shop stays chosen for the next pack
   useEffect(() => {
@@ -135,10 +144,14 @@ export default function Scanner() {
     const pack = { ...result.pack, inShop: result.photo || found.hits.some((h) => h.product.s === shop) ? shop : result.at };
     return verdict(result.index.products, result.index.others, pack, found, choice ?? null, { ask: result.ask || (list.length > 0 && choice == null) });
   }, [result, names, looking, list, choice, shop]);
+  // while a new shop is being looked at, the old answer stays in its place, dimmed
+  const held = useRef<{ of: Found; products: Verdict } | null>(null);
+  if (result && products) held.current = { of: result, products };
+  const view = products ?? (held.current?.of === result ? held.current?.products : null);
   const sureByCode = names?.by === "barcode";
 
   // the result sits below the photo: bring it into view, once per photo
-  const shown = useRef<Found | null>(null);
+  const shown = useRef<Found | null>(last?.result ?? null);
   useEffect(() => {
     if (!result || looking || shown.current === result) return;
     shown.current = result;
@@ -151,6 +164,7 @@ export default function Scanner() {
     setError(null);
     setResult(null);
     setPreview(null);
+    photoRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
     // only for the photo right after the barcode
     const borrowed = brandOfCode.current;
     brandOfCode.current = null;
@@ -183,9 +197,12 @@ export default function Scanner() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ image: resized }),
+        signal: AbortSignal.timeout?.(35000),
+      }).catch(() => {
+        throw new Told("Keine Verbindung. Bitte nochmals versuchen.");
       });
       const json = await res.json().catch(() => ({}));
-      if (!res.ok || !json.pack) throw new Error(json.error ?? "Das Foto konnte nicht ausgewertet werden.");
+      if (!res.ok || !json.pack) throw new Error(json.error ?? String(res.status));
       const photo = json as IdentifyResult;
       const legible = !!(photo.pack.name || photo.pack.nameDe);
       const brand = photo.pack.brand ? null : named?.brand ?? borrowed;
@@ -194,32 +211,39 @@ export default function Scanner() {
       if (!legible) brandOfCode.current = named?.brand ?? null;
       setResult({ index, pack, photo, at: shop, ask: !!brand || (!legible && !!named), openFood: !legible && !!named, unknownCode: !!barcode && !legible && !byBarcode(index.products, barcode).length });
     } catch (e) {
-      setError(e instanceof Error ? e.message : String(e));
+      console.error(e);
+      setError(e instanceof Told ? e.message : "Das Foto konnte nicht ausgewertet werden. Bitte nochmals versuchen.");
+      requestAnimationFrame(() => photoRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }));
     } finally {
       setBusy(false);
     }
   }
 
-  const pick = () => fileRef.current?.click();
   const waiting = busy || looking;
+  const pick = () => {
+    if (!waiting) fileRef.current?.click();
+  };
+  const line = looking ? "Vergleiche ähnliche Artikel" : step;
+  const said = waiting ? line : !view ? "" : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden";
   return (
     <div className="flex flex-col gap-3">
       <button
+        ref={photoRef}
         type="button"
         onClick={pick}
-        disabled={waiting}
+        aria-disabled={waiting}
         className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-3xl text-center ${preview || waiting ? "aspect-[4/3] bg-line" : "min-h-[232px] bg-ink px-6 py-9 text-paper active:translate-y-px"}`}
       >
         {preview || waiting ? (
           <>
             {preview && (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={preview} alt="Dein Foto" className={`h-full w-full object-cover transition-opacity duration-500 ${waiting ? "opacity-60" : ""}`} />
+              <img src={preview} alt="" className={`h-full w-full object-cover transition-opacity duration-500 ${waiting ? "opacity-60" : ""}`} />
             )}
-            <span role="status" className={`absolute inset-x-0 bottom-0 bg-ink/85 px-4 py-3 text-[15px] text-paper`}>
+            <span className="absolute inset-x-0 bottom-0 bg-ink/85 px-4 py-3 text-[15px] text-paper">
               {waiting ? (
                 <>
-                  <span key={looking ? "look" : step} className="scan-step block">{looking ? "Vergleiche ähnliche Artikel" : step}</span>
+                  <span key={line} className="scan-step block">{line}</span>
                   <span aria-hidden className="scan-line absolute inset-x-0 top-0 h-[3px] bg-paper/70" />
                 </>
               ) : (
@@ -239,6 +263,10 @@ export default function Scanner() {
           </>
         )}
       </button>
+
+      <p aria-live="polite" className="sr-only">
+        {said}
+      </p>
 
       <label className="flex items-center gap-2 self-start px-1 text-[15px] text-muted">
         Ich bin bei
@@ -270,9 +298,9 @@ export default function Scanner() {
       />
 
       {error && <Notice error>{error}</Notice>}
-      {result && products && (
-        <div ref={resultRef} className="scroll-mt-4">
-          <FoundPanel products={products} sureByCode={sureByCode} shop={shop} found={result} onPick={pick} />
+      {result && view && (
+        <div ref={resultRef} className={`scroll-mt-4 transition-opacity ${looking ? "opacity-50" : ""}`}>
+          <FoundPanel products={view} sureByCode={sureByCode} shop={shop} found={result} onPick={pick} />
         </div>
       )}
     </div>
@@ -281,7 +309,7 @@ export default function Scanner() {
 
 function Notice({ children, error }: { children: React.ReactNode; error?: boolean }) {
   return (
-    <div className={`rounded-2xl border border-line bg-white p-4 text-[14px] ${error ? "text-[#8c2722]" : "text-muted"}`}>
+    <div role={error ? "alert" : undefined} className={`rounded-2xl border border-line bg-white p-4 text-[15px] ${error ? "text-[#8c2722]" : "text-muted"}`}>
       {children}
     </div>
   );
@@ -314,7 +342,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFo
     return (
       <div className="flex flex-col gap-3">
         {elsewhere}
-        {photo && <ResultPanel result={photo} />}
+        {photo && <ResultPanel result={photo} shop={chosen} />}
         <Again onPick={onPick}>Strichcode probieren</Again>
       </div>
     );
@@ -380,6 +408,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFo
               <ProductCard hit={h} />
             </div>
           ))}
+          {sign && hits.every(carries) && <p className="px-1 text-[15px] text-muted">Nein: Dann haben wir dieses Produkt nicht erfasst.</p>}
           {!photo?.pack.barcode && <Again onPick={onPick}>Strichcode probieren</Again>}
         </>
       )}
@@ -443,24 +472,19 @@ function ProductCard({ hit, big }: { hit: ProductHit; big?: boolean }) {
   return p.gone ? <div className={box}>{body}</div> : <Link href={`/${p.s}/${p.c}#${p.id}`} className={box}>{body}</Link>;
 }
 
-function ResultPanel({ result }: { result: IdentifyResult }) {
+function ResultPanel({ result, shop }: { result: IdentifyResult; shop: StoreId | null }) {
   if (result.matches.length === 0) {
     return (
       <div className="flex flex-col gap-2 rounded-2xl border border-line bg-white p-4">
         <h2 className="text-[17px] font-medium">Keine Bewertung gefunden</h2>
         <p className="text-[14px] leading-snug text-muted">
-          {result.productTypeDe
-            ? `Erkannt als ${result.productTypeDe}, aber kein bewertetes Label.`
-            : "Kein Fleisch, keine Eier und keine Milch erkannt, oder das Label ist nicht bewertet."}{" "}
-          Versuche ein neues Foto oder sieh in der{" "}
-          <Link href="/" className={A}>
-            Rangliste deines Ladens
-          </Link>{" "}
-          nach.
+          {result.pack.nameDe ? `Gelesen: ${result.pack.nameDe}. Dazu haben wir nichts Sicheres gefunden.` : "Auf dem Foto ist kein Produkt zu lesen."}{" "}
+          {shop && (
+            <Link href={`/${shop}`} className={A}>
+              Rangliste {getStore(shop)?.name}
+            </Link>
+          )}
         </p>
-        {result.detectedLabels.length > 0 && (
-          <p className="text-[13px] text-muted">Erkannt: {result.detectedLabels.join(", ")}</p>
-        )}
       </div>
     );
   }
@@ -564,7 +588,7 @@ function resizeImage(dataUrl: string, maxDim: number): Promise<{ url: string; pi
       ctx.drawImage(img, 0, 0, w, h);
       resolve({ url: canvas.toDataURL("image/jpeg", 0.85), pixels: ctx.getImageData(0, 0, w, h) });
     };
-    img.onerror = () => reject(new Error("Image load failed"));
+    img.onerror = () => reject(new Told("Dieses Bild lässt sich nicht öffnen."));
     img.src = dataUrl;
   });
 }
