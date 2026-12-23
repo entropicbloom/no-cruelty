@@ -107,7 +107,10 @@ function itemMd(i, place) {
   add("Weitere Produktnamen", i.search?.replaceAll(" | ", ", "));
   add("Hinweis", i.note);
   add("Sicherheit der Sortimentsangabe", CONFIDENCE[i.confidence]);
-  if (i.links?.length) lines.push(`- Im Online-Sortiment des Ladens: ${i.links.map((l) => `[${l.name}](${l.url})`).join(", ")}`);
+  // regional Migros articles are linked to Migipedia, the listing of migros.ch shows one region only
+  const [regional, listed] = [true, false].map((r) => (i.links ?? []).filter((l) => l.url.includes("//migipedia.migros.ch/") === r).map((l) => `[${l.name}](${l.url})`).join(", "));
+  add("Im Online-Sortiment des Ladens", listed);
+  add("Regional, nur in einem Teil der Filialen, laut Migipedia", regional);
   if (i.evidence?.length) lines.push(`- ${i.links?.length ? "Belege" : "Im Sortiment laut"}: ${i.evidence.join(", ")}`);
   lines.push(`- Eintrag in der App: ${SITE}/${i.store}/${i.category}#${i.id}`);
   return lines.join("\n");

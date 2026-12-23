@@ -38957,6 +38957,13 @@
        "name": "Migros Rind Hamburger",
        "url": "https://www.migros.ch/de/product/227220020310"
       }
+     ],
+     "regional": [
+      {
+       "name": "Migros Aus der Region Rindshamburger",
+       "url": "https://migipedia.migros.ch/de/227220020411",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "mi03f9b29e": {
@@ -39506,8 +39513,14 @@
      ]
     },
     "mi0e2adfdf": {
-     "status": "unsure",
-     "why": "Keine Lyoner ohne Zusatz; Regionalware."
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Lyoner",
+       "url": "https://migipedia.migros.ch/de/231013005001",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi0e34bd9d": {
      "status": "not_listed",
@@ -39837,8 +39850,14 @@
      ]
     },
     "mi143d9a78": {
-     "status": "unsure",
-     "why": "Kalbscipollata nur als Angebot eines Partnerhändlers; sonst «Cipollata» ohne Angabe."
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Kalbscipollata",
+       "url": "https://migipedia.migros.ch/de/230114064101",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi147bebd0": {
      "status": "listed",
@@ -39987,8 +40006,19 @@
      ]
     },
     "mi161b9d1c": {
-     "status": "not_listed",
-     "why": "Kein passender Artikel in der Liste. Der nächste Artikel gehört laut Migipedia zum Eintrag mif0f3fba5"
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Optigal Aus der Region Pouletschnitzel paniert",
+       "url": "https://migipedia.migros.ch/de/243995400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Optigal Poulet Piccata mit Sbrinz",
+       "url": "https://migipedia.migros.ch/de/243996372001",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi161ba0f7": {
      "status": "listed",
@@ -40580,7 +40610,7 @@
      ]
     },
     "mi1b90d685": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Landjäger",
@@ -40591,7 +40621,38 @@
        "url": "https://www.migros.ch/de/product/232362910000"
       }
      ],
-     "why": "Landjäger/Salsiz ohne «Aus der Region»."
+     "regional": [
+      {
+       "name": "Aus der Region Landjäger",
+       "url": "https://migipedia.migros.ch/de/232100120000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Landjäger",
+       "url": "https://migipedia.migros.ch/de/232100152000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Landjäger 4 Stück",
+       "url": "https://migipedia.migros.ch/de/232100152001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Appenzeller Pantli",
+       "url": "https://migipedia.migros.ch/de/232100501700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Salsiz 3 Stück",
+       "url": "https://migipedia.migros.ch/de/232362962100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bündnersalsiz geschnitten",
+       "url": "https://migipedia.migros.ch/de/232362985000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi1b999ff6": {
      "status": "store_only",
@@ -40644,8 +40705,19 @@
      "why": "M-Classic Lebkuchen nicht in der Liste; Lebkuchensterne/-mischungen nur von Partnerhändlern."
     },
     "mi1c282e0d": {
-     "status": "unsure",
-     "why": "Kein Geflügel-Fleischkäse ohne Marke (nur M-Budget); Regionalware."
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Geflügel-Fleischkäse",
+       "url": "https://migipedia.migros.ch/de/231040960001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Geflügel-Fleischkäse",
+       "url": "https://migipedia.migros.ch/de/231040982001",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi1c62ff95": {
      "status": "listed",
@@ -41794,14 +41866,82 @@
      ]
     },
     "mi3086fd6e": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Hinterschinken",
        "url": "https://www.migros.ch/de/product/231502094010"
       }
      ],
-     "why": "Schinken ohne regionale Sortenangabe."
+     "regional": [
+      {
+       "name": "Aus der Region Hinterschinken geräuchert",
+       "url": "https://migipedia.migros.ch/de/231502097001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Kochschinken",
+       "url": "https://migipedia.migros.ch/de/231502880400",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Waadtländer Hinterschinken",
+       "url": "https://migipedia.migros.ch/de/231502880600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bauernschinken",
+       "url": "https://migipedia.migros.ch/de/231505055201",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bauernschinken",
+       "url": "https://migipedia.migros.ch/de/231505070000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wyländer Bauernschinken",
+       "url": "https://migipedia.migros.ch/de/231505071100",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Gewürzschinken Midi",
+       "url": "https://migipedia.migros.ch/de/231510581100",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Bureschinken geschnitten",
+       "url": "https://migipedia.migros.ch/de/231510949200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rauchhamme Schale",
+       "url": "https://migipedia.migros.ch/de/231510981000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Dzodzet-Schinken",
+       "url": "https://migipedia.migros.ch/de/231510981500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Beinschinken",
+       "url": "https://migipedia.migros.ch/de/231510982000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Beinschinken geschnitten",
+       "url": "https://migipedia.migros.ch/de/231510984100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bauernschinken",
+       "url": "https://migipedia.migros.ch/de/231511081500",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi30eb1c5c": {
      "status": "listed",
@@ -43027,7 +43167,7 @@
      "why": "Keine Quadrotti di carne."
     },
     "mi4492d11f": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Optigal Poulet Nuggets",
@@ -43038,7 +43178,13 @@
        "url": "https://www.migros.ch/de/product/243996100000"
       }
      ],
-     "why": "Poulet-Nuggets ohne «Aus der Region»."
+     "regional": [
+      {
+       "name": "Aus der Region Poulet Nuggets",
+       "url": "https://migipedia.migros.ch/de/243910400000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi4496cd29": {
      "status": "not_listed",
@@ -43071,14 +43217,20 @@
      ]
     },
     "mi44e0e851": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Gourmethinterschinken",
        "url": "https://www.migros.ch/de/product/231503282810"
       }
      ],
-     "why": "Kein Del Maître/Le Prestige; Regionalware, Liste zeigt nur eine Region."
+     "regional": [
+      {
+       "name": "Del Maître Aus der Region Schinken Prestige",
+       "url": "https://migipedia.migros.ch/de/231503080100",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi4501e40c": {
      "status": "listed",
@@ -43170,6 +43322,23 @@
       {
        "name": "Migros Schweinscordonbleu Nierstück",
        "url": "https://www.migros.ch/de/product/220651510010"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Migros Aus der Region Schweins Cordonbleu",
+       "url": "https://migipedia.migros.ch/de/220651500311",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Migros Aus der Region Schweins-Cordons-bleus",
+       "url": "https://migipedia.migros.ch/de/220651520011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweins-Cordons-Bleus",
+       "url": "https://migipedia.migros.ch/de/220659500011",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -43405,6 +43574,65 @@
       {
        "name": "Optigal Pouletbrustschnitzel",
        "url": "https://www.migros.ch/de/product/241212400000"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Optigal Aus der Region Poulet",
+       "url": "https://migipedia.migros.ch/de/241010100000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Optigal Aus der Region Pouletunterschenkel gewürzt",
+       "url": "https://migipedia.migros.ch/de/241102044000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Optigal Aus der Region Poulet Oberschenkel",
+       "url": "https://migipedia.migros.ch/de/241102233300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Optigal Aus der Region Poulet Unterschenkel",
+       "url": "https://migipedia.migros.ch/de/241102333300",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Optigal Aus der Region Poulet Minifilet",
+       "url": "https://migipedia.migros.ch/de/241102700700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Optigal Aus der Region Pouletschenkel",
+       "url": "https://migipedia.migros.ch/de/241110100000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Optigal Aus der Region Pouletflügel",
+       "url": "https://migipedia.migros.ch/de/241110400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Optigal Aus der Region Pouletschnitzel",
+       "url": "https://migipedia.migros.ch/de/241110500000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Optigal Aus der Region Pouletbrust gschnitten",
+       "url": "https://migipedia.migros.ch/de/241110510000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Optigal Aus der Region Satayspiessli spezial",
+       "url": "https://migipedia.migros.ch/de/241117500000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Optigal Aus der Region Pouletbrustschnitzel",
+       "url": "https://migipedia.migros.ch/de/241241500000",
+       "checked": "2026-12-23",
+       "unsure": true
       }
      ]
     },
@@ -45424,14 +45652,50 @@
      ]
     },
     "mi6580f897": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Bratwurst",
        "url": "https://www.migros.ch/de/product/230110008120"
       }
      ],
-     "why": "Nur «Bratwurst» ohne Angabe."
+     "regional": [
+      {
+       "name": "Aus der Region Bauernbratwurst",
+       "url": "https://migipedia.migros.ch/de/230100131501",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Del Maître Aus der Region Schweinsbratwurst",
+       "url": "https://migipedia.migros.ch/de/230100133000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Schweinswurst 80erli",
+       "url": "https://migipedia.migros.ch/de/230100140001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsbratwurst",
+       "url": "https://migipedia.migros.ch/de/230100151200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bauernbratwurst",
+       "url": "https://migipedia.migros.ch/de/230102029001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsbratwurst",
+       "url": "https://migipedia.migros.ch/de/230103082201",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kräuterbratwürste",
+       "url": "https://migipedia.migros.ch/de/230111902000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi658df58a": {
      "status": "listed",
@@ -45758,14 +46022,31 @@
      "why": "Marke Roberto führt in der Liste nur Gebäck, keine Lasagne."
     },
     "mi6a5add65": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Wienerli",
        "url": "https://www.migros.ch/de/product/230500250120"
       }
      ],
-     "why": "Wienerli ohne «Aus der Region»."
+     "regional": [
+      {
+       "name": "Aus der Region Wienerli",
+       "url": "https://migipedia.migros.ch/de/230500250700",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Wienerli",
+       "url": "https://migipedia.migros.ch/de/230500250800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wienerli",
+       "url": "https://migipedia.migros.ch/de/230500252001",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi6ad05710": {
      "status": "listed",
@@ -45812,7 +46093,7 @@
      ]
     },
     "mi6b909107": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Quick Nuss-Schinkli Geräuchert, gekocht",
@@ -45831,7 +46112,13 @@
        "url": "https://www.migros.ch/de/product/233600410910"
       }
      ],
-     "why": "Quick Schüfeli/Nuss-Schinkli ohne IP-SUISSE im Namen."
+     "regional": [
+      {
+       "name": "Aus der Region Nuss-Schinkli",
+       "url": "https://migipedia.migros.ch/de/233533065911",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi6baca8e6": {
      "status": "listed",
@@ -46200,8 +46487,14 @@
      "why": "Malbuner Poulet Sticks/Party-Sticks ohne «Inferno»/«scharf» im Namen."
     },
     "mi720dcdef": {
-     "status": "unsure",
-     "why": "Kein Greyerzer Trockenfleisch; Regionalware."
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Spécialité Suisse Aus der Region Trockenfleisch hauchdünn",
+       "url": "https://migipedia.migros.ch/de/233000681800",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi721b98ed": {
      "status": "listed",
@@ -46494,7 +46787,7 @@
      ]
     },
     "mi761bceaa": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Rindshackfleisch",
@@ -46513,7 +46806,13 @@
        "url": "https://www.migros.ch/de/product/220222030040"
       }
      ],
-     "why": "Kein «Weide-Beef» im Namen; Bio-Rindfleisch ohne Zusatz vorhanden."
+     "regional": [
+      {
+       "name": "Aus der Region Bio Rindsplätzli",
+       "url": "https://migipedia.migros.ch/de/220250020141",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi76ba46e2": {
      "status": "not_listed",
@@ -46634,6 +46933,13 @@
       {
        "name": "Brätkügeli",
        "url": "https://www.migros.ch/de/product/230114186010"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Brätkügeli",
+       "url": "https://migipedia.migros.ch/de/230114180111",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -47001,8 +47307,14 @@
      ]
     },
     "mi7df2feeb": {
-     "status": "not_listed",
-     "why": "Keine Chicken Balls mit Käse."
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Optigal Chicken Balls mit Käse",
+       "url": "https://migipedia.migros.ch/de/241150500001",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi7dfd92a4": {
      "status": "listed",
@@ -47058,6 +47370,18 @@
       {
        "name": "Spécialité Suisse Krustenschinken",
        "url": "https://www.migros.ch/de/product/231513581900"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Seeländer Krustenschinken",
+       "url": "https://migipedia.migros.ch/de/231506611000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Seeländer Krustenschinken",
+       "url": "https://migipedia.migros.ch/de/231510945001",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -47127,7 +47451,15 @@
        "url": "https://www.migros.ch/de/product/230104080000"
       }
      ],
-     "why": "Schweinscipollata ohne «Aus der Region»."
+     "why": "Schweinscipollata ohne «Aus der Region».",
+     "regional": [
+      {
+       "name": "Schweins Cipolatta",
+       "url": "https://migipedia.migros.ch/de/230104080001",
+       "checked": "2026-12-23",
+       "unsure": true
+      }
+     ]
     },
     "mi7f61ce0b": {
      "status": "listed",
@@ -47690,6 +48022,13 @@
       {
        "name": "Rohessspeck",
        "url": "https://www.migros.ch/de/product/233030087610"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Aus der Region Bauernspeck",
+       "url": "https://migipedia.migros.ch/de/233110195500",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -48434,6 +48773,28 @@
        "name": "Bratspeck",
        "url": "https://www.migros.ch/de/product/233520695510"
       }
+     ],
+     "regional": [
+      {
+       "name": "Aus der Region Speckwürfeli",
+       "url": "https://migipedia.migros.ch/de/233520170011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bratspeck",
+       "url": "https://migipedia.migros.ch/de/233527020001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kochspeck",
+       "url": "https://migipedia.migros.ch/de/233527090111",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kochspeck am Stück geräuchert",
+       "url": "https://migipedia.migros.ch/de/233527095511",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "mi8f435d6c": {
@@ -48935,6 +49296,13 @@
        "name": "Spécialité Suisse Olma Bratwurst",
        "url": "https://www.migros.ch/de/product/230111251900"
       }
+     ],
+     "regional": [
+      {
+       "name": "Spécialité Suisse Aus der Region Olma Bratwurst",
+       "url": "https://migipedia.migros.ch/de/230111251001",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "mi957d92fd": {
@@ -49324,7 +49692,7 @@
      ]
     },
     "mi9a652eec": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Appenzeller Mostbröckli",
@@ -49335,7 +49703,18 @@
        "url": "https://www.migros.ch/de/product/233000182500"
       }
      ],
-     "why": "Möckli/Mostbröckli ohne «Aus der Region»."
+     "regional": [
+      {
+       "name": "Aus der Region Mostbröckli",
+       "url": "https://migipedia.migros.ch/de/233100220001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Mostbröckli",
+       "url": "https://migipedia.migros.ch/de/233100282000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mi9a788dee": {
      "status": "listed",
@@ -49473,6 +49852,13 @@
       {
        "name": "Grill mi Pulled Pork mit Sauce",
        "url": "https://www.migros.ch/de/product/220632036000"
+      }
+     ],
+     "regional": [
+      {
+       "name": "M-Classic Aus der Region Schweinskoteletten",
+       "url": "https://migipedia.migros.ch/de/220654020001",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -49881,7 +50267,7 @@
      ]
     },
     "mia1330aa8": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Migros Lammnierstück",
@@ -49892,7 +50278,28 @@
        "url": "https://www.migros.ch/de/product/220854010892"
       }
      ],
-     "why": "Lamm ohne Aus der Region/IP-SUISSE im Namen."
+     "regional": [
+      {
+       "name": "Migros Aus der Region Lammschulter ohne Bein",
+       "url": "https://migipedia.migros.ch/de/220832050011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Lamm Gigot",
+       "url": "https://migipedia.migros.ch/de/220833000011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Lamm-Gigot mit Bein",
+       "url": "https://migipedia.migros.ch/de/220833100011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Migros Aus der Region Lammkoteletten",
+       "url": "https://migipedia.migros.ch/de/220854031811",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mia16c6a0f": {
      "status": "listed",
@@ -50300,14 +50707,20 @@
      ]
     },
     "mia6c9b224": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Rohschinken",
        "url": "https://www.migros.ch/de/product/233011084300"
       }
      ],
-     "why": "Nur «Rohschinken», Nüssli/Heublumen nicht genannt."
+     "regional": [
+      {
+       "name": "Aus der Region Heublumen-Rohschinken",
+       "url": "https://migipedia.migros.ch/de/233011081300",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mia6e75866": {
      "status": "unsure",
@@ -52332,8 +52745,105 @@
      ]
     },
     "mic0a81eec": {
-     "status": "unsure",
-     "why": "«Weide-Beef»/«Weiderind» nicht genannt; Frischfleisch ohne Label gelistet, regional je Genossenschaft."
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Weiderind Aus der Region Hackfleisch",
+       "url": "https://migipedia.migros.ch/de/220220035031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rindsvoressen",
+       "url": "https://migipedia.migros.ch/de/220222000031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rindsgeschnetzeltes",
+       "url": "https://migipedia.migros.ch/de/220224000031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Siedfleisch mager",
+       "url": "https://migipedia.migros.ch/de/220228000031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rindssiedfleisch durchzogen",
+       "url": "https://migipedia.migros.ch/de/220230000031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rindsschulterbraten",
+       "url": "https://migipedia.migros.ch/de/220232000031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rinds-Hohrücken",
+       "url": "https://migipedia.migros.ch/de/220234000031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rinds Clubsteak Dry Aged",
+       "url": "https://migipedia.migros.ch/de/220234000431",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Hohrücken Dry Aged",
+       "url": "https://migipedia.migros.ch/de/220234000531",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Weiderind Aus der Region Rindsplätzli a la Minute",
+       "url": "https://migipedia.migros.ch/de/220250000031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rinds Runder Mocken",
+       "url": "https://migipedia.migros.ch/de/220252000031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rindsunterspälte",
+       "url": "https://migipedia.migros.ch/de/220252010031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Porterhouse Dry Aged",
+       "url": "https://migipedia.migros.ch/de/220255300031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rindshuft",
+       "url": "https://migipedia.migros.ch/de/220256000031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rindsentrecôte",
+       "url": "https://migipedia.migros.ch/de/220260000031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rinds Entrecôte Dry Aged",
+       "url": "https://migipedia.migros.ch/de/220260000131",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rindsfilet",
+       "url": "https://migipedia.migros.ch/de/220262000031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Weiderind Aus der Region Rindshamburger",
+       "url": "https://migipedia.migros.ch/de/227222010031",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Migros Weide-Beef Burger",
+       "url": "https://migipedia.migros.ch/de/227222020031",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mic0bf5335": {
      "status": "listed",
@@ -52910,14 +53420,40 @@
      "why": "Alnatura Ziegenkäse gesucht: kein Alnatura-Käse dieser Art"
     },
     "mica9bbd18": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Kalbsbratwurst",
        "url": "https://www.migros.ch/de/product/230111690110"
       }
      ],
-     "why": "Kalbsbratwurst ohne «Aus der Region»."
+     "regional": [
+      {
+       "name": "Aus der Region Kalbsbratwürste",
+       "url": "https://migipedia.migros.ch/de/230110351901",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kalbsbratwürste",
+       "url": "https://migipedia.migros.ch/de/230110352011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kalbfleisch Bratwurst",
+       "url": "https://migipedia.migros.ch/de/230110635001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kalb-Bratwurst frisch",
+       "url": "https://migipedia.migros.ch/de/230110655501",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kalbsbratwurst",
+       "url": "https://migipedia.migros.ch/de/230111902001",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "micb0cc26f": {
      "status": "unsure",
@@ -53170,14 +53706,36 @@
      ]
     },
     "micf36be78": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Cervelas",
        "url": "https://www.migros.ch/de/product/230500151220"
       }
      ],
-     "why": "Cervelas ohne «Aus der Region»."
+     "regional": [
+      {
+       "name": "Aus der Region Rauchcervelas",
+       "url": "https://migipedia.migros.ch/de/230133002000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Cervelas",
+       "url": "https://migipedia.migros.ch/de/230500150500",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Cervelas",
+       "url": "https://migipedia.migros.ch/de/230500151500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Riesen Cervelas",
+       "url": "https://migipedia.migros.ch/de/230533350000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "micf388578": {
      "status": "listed",
@@ -53235,6 +53793,101 @@
       {
        "name": "Rindssaftplätzli",
        "url": "https://www.migros.ch/de/product/220252020810"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Migros Aus der Region Rindsgnagibein",
+       "url": "https://migipedia.migros.ch/de/220216540111",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Migros Aus der Region Rindshackfleisch",
+       "url": "https://migipedia.migros.ch/de/220220000311",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rindsvoressen",
+       "url": "https://migipedia.migros.ch/de/220222000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Rindsvoressen",
+       "url": "https://migipedia.migros.ch/de/220222000811",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rindsvoressen",
+       "url": "https://migipedia.migros.ch/de/220222040011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rindsgeschnetzeltes an der Theke",
+       "url": "https://migipedia.migros.ch/de/220224000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Rindssiedfleisch durchzogen",
+       "url": "https://migipedia.migros.ch/de/220230000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Rindsbraten",
+       "url": "https://migipedia.migros.ch/de/220232000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Rinds Hohrücken an der Theke",
+       "url": "https://migipedia.migros.ch/de/220234000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Rindshohrückensteak",
+       "url": "https://migipedia.migros.ch/de/220234010811",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rindsplätzli minute",
+       "url": "https://migipedia.migros.ch/de/220250000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Rindssteak",
+       "url": "https://migipedia.migros.ch/de/220250410011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rindshuft",
+       "url": "https://migipedia.migros.ch/de/220256000811",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rindshuftsteak",
+       "url": "https://migipedia.migros.ch/de/220256010811",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rindsentrecôte an der Theke",
+       "url": "https://migipedia.migros.ch/de/220260000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Rindsentrecôtes",
+       "url": "https://migipedia.migros.ch/de/220260010811",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rindsfilet an der Theke",
+       "url": "https://migipedia.migros.ch/de/220262000011",
+       "checked": "2026-12-23",
+       "unsure": true
       }
      ]
     },
@@ -53997,8 +54650,14 @@
      ]
     },
     "midb63bd44": {
-     "status": "unsure",
-     "why": "Keine Zungenwurst; Regionalware, Liste zeigt nur eine Region."
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Berner Zungenwurst",
+       "url": "https://migipedia.migros.ch/de/231014464001",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "midc0de5e9": {
      "status": "listed",
@@ -54095,6 +54754,13 @@
        "name": "Spécialité Suisse Waadtländer Saucisson",
        "url": "https://www.migros.ch/de/product/230640260000"
       }
+     ],
+     "regional": [
+      {
+       "name": "Waadtländer Saucisson",
+       "url": "https://migipedia.migros.ch/de/230640320000",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "midd79312b": {
@@ -54187,8 +54853,19 @@
      ]
     },
     "mide5a1208": {
-     "status": "not_listed",
-     "why": "Weder Jägerschnitzel noch Gourmetspiess."
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Optigal Aus der Region Pouletjägerschnitzel",
+       "url": "https://migipedia.migros.ch/de/241105300000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Optigal Aus der Region Poulet Gourmetspiess gewürzt",
+       "url": "https://migipedia.migros.ch/de/241132400000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mide8a0d6d": {
      "status": "listed",
@@ -54445,8 +55122,14 @@
      "why": "Herkunft Deutschland in keinem Namen erkennbar."
     },
     "mie1ff9c4b": {
-     "status": "unsure",
-     "why": "Kein Gourmet-Aufschnitt; Regionalware."
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Delikatess-Aufschnitt",
+       "url": "https://migipedia.migros.ch/de/231000161101",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mie20268e5": {
      "status": "not_listed",
@@ -54864,6 +55547,13 @@
        "name": "Optigal Poulet Crispy",
        "url": "https://www.migros.ch/de/product/243912000100"
       }
+     ],
+     "regional": [
+      {
+       "name": "Optigal Aus der Region Chicken Nuggets",
+       "url": "https://migipedia.migros.ch/de/243995300000",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "mie6417bd5": {
@@ -55182,14 +55872,25 @@
      ]
     },
     "miebba3e28": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Spécialité Suisse Waadtländer Saucisson IGP",
        "url": "https://www.migros.ch/de/product/230640260000"
       }
      ],
-     "why": "Kein Neuenburger Saucisson (nur Waadtländer); Regionalware."
+     "regional": [
+      {
+       "name": "Aus der Region Neuenburger Saucisson",
+       "url": "https://migipedia.migros.ch/de/230643000001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Neuenburger Wurst",
+       "url": "https://migipedia.migros.ch/de/230643100000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "miebcaab0f": {
      "status": "listed",
@@ -55518,6 +56219,13 @@
        "name": "Optigal Pouletschnitzel Délice paniert",
        "url": "https://www.migros.ch/de/product/243911500000"
       }
+     ],
+     "regional": [
+      {
+       "name": "Optigal Aus der Region Mini Poulet Cordon-Bleu",
+       "url": "https://migipedia.migros.ch/de/243994140000",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "mif11eacd3": {
@@ -55771,7 +56479,7 @@
      ]
     },
     "mif5b3833c": {
-     "status": "unsure",
+     "status": "regional",
      "links": [
       {
        "name": "Bauernspeck Midi",
@@ -55782,7 +56490,78 @@
        "url": "https://www.migros.ch/de/product/233520611020"
       }
      ],
-     "why": "Bauernspeck/Bratspeck ohne «Aus der Region»."
+     "regional": [
+      {
+       "name": "Aus der Region Chämispeck",
+       "url": "https://migipedia.migros.ch/de/231505808301",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Trockenspeck Portionen",
+       "url": "https://migipedia.migros.ch/de/233030670800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Trockenspeck geschnitten",
+       "url": "https://migipedia.migros.ch/de/233030681800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Trockenspeck geschnitten",
+       "url": "https://migipedia.migros.ch/de/233030685800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bauernspeck",
+       "url": "https://migipedia.migros.ch/de/233110081000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Chämispeck",
+       "url": "https://migipedia.migros.ch/de/233110095100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Heublumenspeck luftgetrocknet",
+       "url": "https://migipedia.migros.ch/de/233110700000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Speckwürfeli",
+       "url": "https://migipedia.migros.ch/de/233520921000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Del Maître Aus der Region Bratspeck",
+       "url": "https://migipedia.migros.ch/de/233527020000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kochspeck geräuchert",
+       "url": "https://migipedia.migros.ch/de/233527070001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kochspeck",
+       "url": "https://migipedia.migros.ch/de/233527071001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Del Maître Aus der Region Lard fume portion",
+       "url": "https://migipedia.migros.ch/de/233527090001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Magerspeck gesalzen",
+       "url": "https://migipedia.migros.ch/de/233561000001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Del Maître Aus der Region Speck gesalzen",
+       "url": "https://migipedia.migros.ch/de/233561200000",
+       "checked": "2026-12-23"
+      }
+     ]
     },
     "mif5c74014": {
      "status": "listed",
@@ -56046,6 +56825,45 @@
        "name": "Migros Fleischkäse Zum Selberbacken",
        "url": "https://www.migros.ch/de/product/227221550010"
       }
+     ],
+     "regional": [
+      {
+       "name": "Migros Aus der Region Fleischkäse ca. 300g",
+       "url": "https://migipedia.migros.ch/de/227221530011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Migros Aus der Region Delikatess-Fleischkäse zum Selberbacken",
+       "url": "https://migipedia.migros.ch/de/227221550011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Delikatess-Fleischkäse",
+       "url": "https://migipedia.migros.ch/de/231040060011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Delikatess-Fleischkäse Anschnitt",
+       "url": "https://migipedia.migros.ch/de/231040065011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Fleischkäse Delikatesse",
+       "url": "https://migipedia.migros.ch/de/231040080411",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Delikatess-Fleischkäse",
+       "url": "https://migipedia.migros.ch/de/231040080611",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Delikatess-Fleischkäse hauchdünn",
+       "url": "https://migipedia.migros.ch/de/231040080711",
+       "checked": "2026-12-23"
+      }
      ]
     },
     "mifad4a8d7": {
@@ -56114,6 +56932,129 @@
       {
        "name": "Tradition Schweinsbraten Nierstück",
        "url": "https://www.migros.ch/de/product/235320183010"
+      }
+     ],
+     "regional": [
+      {
+       "name": "Aus der Region Schweinsvoressen",
+       "url": "https://migipedia.migros.ch/de/220622000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Schweinsvoressen",
+       "url": "https://migipedia.migros.ch/de/220622040811",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsgeschnetzeltes",
+       "url": "https://migipedia.migros.ch/de/220624040011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Schweinsbraten",
+       "url": "https://migipedia.migros.ch/de/220632095011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinshals",
+       "url": "https://migipedia.migros.ch/de/220632500011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Tessinerbraten",
+       "url": "https://migipedia.migros.ch/de/220632515811",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsbraten",
+       "url": "https://migipedia.migros.ch/de/220633000011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinshohrückensteak",
+       "url": "https://migipedia.migros.ch/de/220634090011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsplaetzli",
+       "url": "https://migipedia.migros.ch/de/220650000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Schweinsstotzen-Plätzli",
+       "url": "https://migipedia.migros.ch/de/220650020811",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsstotzen Filet",
+       "url": "https://migipedia.migros.ch/de/220650511111",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Schweinskoteletts",
+       "url": "https://migipedia.migros.ch/de/220654010011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Schweinskotelette",
+       "url": "https://migipedia.migros.ch/de/220654010811",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinskoteletts vom Hals",
+       "url": "https://migipedia.migros.ch/de/220655020011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Schweinshuft",
+       "url": "https://migipedia.migros.ch/de/220656000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Schweinshalsplätzli",
+       "url": "https://migipedia.migros.ch/de/220658020011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Schweins Nierstück an der Theke",
+       "url": "https://migipedia.migros.ch/de/220660000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Schweinsplätzli Nierstück",
+       "url": "https://migipedia.migros.ch/de/220660020811",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsplätzli",
+       "url": "https://migipedia.migros.ch/de/220660022111",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Grill mi Aus der Region Schweins Nierstück",
+       "url": "https://migipedia.migros.ch/de/220660525011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsfilet an der Theke",
+       "url": "https://migipedia.migros.ch/de/220662000011",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "TerraSuisse Aus der Region Schweinsnierstücksteak",
+       "url": "https://migipedia.migros.ch/de/220660025811",
+       "checked": "2026-12-23"
       }
      ]
     },
@@ -56461,6 +57402,999 @@
       {
        "name": "Farmer Soft Choco Chips Peanut, glutenfrei",
        "url": "https://www.migros.ch/de/product/104292200000"
+      }
+     ]
+    },
+    "miadb914cf": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Migros Aus der Region Fleischkäse-Cordons-bleus",
+       "url": "https://migipedia.migros.ch/de/231040095411",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi3e1fe165": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Migros Fleischkäse Cordon Bleu",
+       "url": "https://migipedia.migros.ch/de/227251530101",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi3593fc22": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Migros Mini Cordon Bleu",
+       "url": "https://migipedia.migros.ch/de/220451501101",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Mini Cordon bleu",
+       "url": "https://migipedia.migros.ch/de/220451501201",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Migros Aus der Region Berner Cordon bleu",
+       "url": "https://migipedia.migros.ch/de/227251530001",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "miab0703ad": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Migros Aare Hamburger Rind",
+       "url": "https://migipedia.migros.ch/de/227220010001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Migros Aus der Region Aareburger",
+       "url": "https://migipedia.migros.ch/de/227220021000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Migros Aus der Region Rinds-Chili-Burger",
+       "url": "https://migipedia.migros.ch/de/227220024101",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mica82c02c": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Rindsgeschnetzeltes",
+       "url": "https://migipedia.migros.ch/de/220224100001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rindfleischragout",
+       "url": "https://migipedia.migros.ch/de/220224200001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rinds-Steak",
+       "url": "https://migipedia.migros.ch/de/220255100001",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi0753ea9c": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Migros Schweinsplätzli paniert",
+       "url": "https://migipedia.migros.ch/de/220660020101",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi4213b128": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Migros Aus der Region Hackbraten",
+       "url": "https://migipedia.migros.ch/de/227222220000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi4052f888": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Kalbsvoressen",
+       "url": "https://migipedia.migros.ch/de/220422001001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Migros Aus der Region Kalbsgeschnetzeltes",
+       "url": "https://migipedia.migros.ch/de/220424021001",
+       "checked": "2026-12-23",
+       "unsure": true
+      },
+      {
+       "name": "Aus der Region Kalbsrollbraten",
+       "url": "https://migipedia.migros.ch/de/220432401001",
+       "checked": "2026-12-23",
+       "unsure": true
+      }
+     ]
+    },
+    "mi177599fd": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Qualivo Kalbs Hals",
+       "url": "https://migipedia.migros.ch/de/220432500200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Qualivo Kalbsbrust ohne Bein",
+       "url": "https://migipedia.migros.ch/de/220436000400",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mibd8faf2c": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Migros Aus der Region Kalbsbrät Schnitzel",
+       "url": "https://migipedia.migros.ch/de/227221500101",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi40a91a64": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Migros Brätschnitzel paniert",
+       "url": "https://migipedia.migros.ch/de/227221522701",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi7b7b227c": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Trutenschnitzel",
+       "url": "https://migipedia.migros.ch/de/241111000000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Trutengeschnetzeltes",
+       "url": "https://migipedia.migros.ch/de/241111010001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Trutenschenkel",
+       "url": "https://migipedia.migros.ch/de/241120215901",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Trutenmedaillon",
+       "url": "https://migipedia.migros.ch/de/243126940001",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi8c01cc8a": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Kalb-Fleischkäse pikant",
+       "url": "https://migipedia.migros.ch/de/231040050001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kalb-Fleischkäse ohne Schweinefleisch",
+       "url": "https://migipedia.migros.ch/de/231040055001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Kalb-Fleischkäse ohne Schweinefleisch",
+       "url": "https://migipedia.migros.ch/de/231040056001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kalb-Ofenfleischkäse",
+       "url": "https://migipedia.migros.ch/de/231040092501",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kalb-Ofenfleischkäse pikant",
+       "url": "https://migipedia.migros.ch/de/231040092701",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi4110e471": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Migros Fleischkäse",
+       "url": "https://migipedia.migros.ch/de/227221530101",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fleischkäse Portionen",
+       "url": "https://migipedia.migros.ch/de/231040070601",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fleischkäse mit Peperoni",
+       "url": "https://migipedia.migros.ch/de/231040082601",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fleischkäse geschnitten",
+       "url": "https://migipedia.migros.ch/de/231040400000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Fleischkäse Paprika geschnitten",
+       "url": "https://migipedia.migros.ch/de/231040600600",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mife3430de": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Kalbfleisch-Lyoner ohne Schweinefleisch",
+       "url": "https://migipedia.migros.ch/de/231013061001",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi1a0caa17": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Lyoner",
+       "url": "https://migipedia.migros.ch/de/231010000201",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Lyoner",
+       "url": "https://migipedia.migros.ch/de/231013005011",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi275e3bdc": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Bio Aus der Region Lyoner",
+       "url": "https://migipedia.migros.ch/de/231013056000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi05a42ee1": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Mini Basler Pastetli",
+       "url": "https://migipedia.migros.ch/de/236700410300",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi72efe208": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Pastete im Teig",
+       "url": "https://migipedia.migros.ch/de/236711831000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi101791e7": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Schweinsbraten geschnitten",
+       "url": "https://migipedia.migros.ch/de/235320110100",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi4608ce15": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Schweinsbratwurst",
+       "url": "https://migipedia.migros.ch/de/230100128011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsbratwurst",
+       "url": "https://migipedia.migros.ch/de/230100155311",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi544ec03b": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Schweinsbratwürste",
+       "url": "https://migipedia.migros.ch/de/230100157011",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsbratwürste",
+       "url": "https://migipedia.migros.ch/de/230100157111",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mid40435a0": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Cipollata",
+       "url": "https://migipedia.migros.ch/de/230104080111",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "midbb2c1c6": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Kalbsbrätkügeli",
+       "url": "https://migipedia.migros.ch/de/230114180001",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi2ee9ced7": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Kalbs/Schweins Bratwurst",
+       "url": "https://migipedia.migros.ch/de/230181800000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi654fa235": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Kalberwurst 2er",
+       "url": "https://migipedia.migros.ch/de/230134000100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kalberwürstli",
+       "url": "https://migipedia.migros.ch/de/230134000600",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mida009614": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Weisswurst",
+       "url": "https://migipedia.migros.ch/de/230120100001",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi39e73631": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Siedwurst",
+       "url": "https://migipedia.migros.ch/de/230131200000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi3bdb8779": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Spécialité Suisse Aus der Region Appenzeller Siedwurst 1 Paar",
+       "url": "https://migipedia.migros.ch/de/230131000000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi8e64122d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Alpenkräuter Bratwurst",
+       "url": "https://migipedia.migros.ch/de/230102029101",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bratwurst",
+       "url": "https://migipedia.migros.ch/de/230111253000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mie884587c": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Cervelas",
+       "url": "https://migipedia.migros.ch/de/230500151201",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi381a3f1d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Olmaschüblig",
+       "url": "https://migipedia.migros.ch/de/230521300001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region St. Galler Schüblig",
+       "url": "https://migipedia.migros.ch/de/230521330001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bauernschüblig",
+       "url": "https://migipedia.migros.ch/de/232101602501",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi463be58d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Spezial Stumpen",
+       "url": "https://migipedia.migros.ch/de/230531000000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mia87fd8c5": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Schweinswürstli",
+       "url": "https://migipedia.migros.ch/de/230510050700",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinswürstli",
+       "url": "https://migipedia.migros.ch/de/230510056000",
+       "checked": "2026-12-23",
+       "unsure": true
+      }
+     ]
+    },
+    "mi089de4e4": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Spécialité Suisse Aus der Region Bernerli 2 Paar",
+       "url": "https://migipedia.migros.ch/de/230510700000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi9eba0d58": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Seeländerli",
+       "url": "https://migipedia.migros.ch/de/230510052000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Seeländerli",
+       "url": "https://migipedia.migros.ch/de/230510052600",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mia4d687e1": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Schwyzer Chäswürstli",
+       "url": "https://migipedia.migros.ch/de/230531500000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "miccba6102": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Züri Käsekracher",
+       "url": "https://migipedia.migros.ch/de/230100150001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Glarner Chäswürstli",
+       "url": "https://migipedia.migros.ch/de/230133010000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Käsewürstli 3x2 Paar",
+       "url": "https://migipedia.migros.ch/de/230510055801",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Saucisse avec Tête de Moine",
+       "url": "https://migipedia.migros.ch/de/230539861000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Solothurnerli mit Tête de Moine",
+       "url": "https://migipedia.migros.ch/de/230539910001",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi769af8f5": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Schwartenwurst",
+       "url": "https://migipedia.migros.ch/de/230641300000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi0b23148f": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Engadiner Hauswurst 2 Stück",
+       "url": "https://migipedia.migros.ch/de/230532400000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi693a819e": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Saucisse d'Ajoie",
+       "url": "https://migipedia.migros.ch/de/230640280000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Saucisse Croquantes Ajoie",
+       "url": "https://migipedia.migros.ch/de/230640280500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Kabiswurst Waadtländer",
+       "url": "https://migipedia.migros.ch/de/230640343000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Boutefas roh",
+       "url": "https://migipedia.migros.ch/de/230640981001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Saucisson Tradition",
+       "url": "https://migipedia.migros.ch/de/230643500000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Bernerwurst",
+       "url": "https://migipedia.migros.ch/de/230644100000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Véritable saucisson borne fribourgeois",
+       "url": "https://migipedia.migros.ch/de/230644200001",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mia0e176a0": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Malbuner Bauernspeck geschnitten",
+       "url": "https://migipedia.migros.ch/de/233110181101",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi16c20d4d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Rinds-Saftschinken",
+       "url": "https://migipedia.migros.ch/de/231505280901",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi669b6f03": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Rippli geräuchert",
+       "url": "https://migipedia.migros.ch/de/233510029001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Brustspitzli geräuchert",
+       "url": "https://migipedia.migros.ch/de/233527095601",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Schweinsbrustspitz geräuchert",
+       "url": "https://migipedia.migros.ch/de/233527095801",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Schüfeli geräuchert",
+       "url": "https://migipedia.migros.ch/de/233530282001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Gourmet Rollschinkli",
+       "url": "https://migipedia.migros.ch/de/233533200001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wädli gekocht",
+       "url": "https://migipedia.migros.ch/de/233540000000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi8e6784dc": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Bio Aus der Region Meersalzschinken",
+       "url": "https://migipedia.migros.ch/de/233011092000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mib015dd8d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Rohschinken Château",
+       "url": "https://migipedia.migros.ch/de/233010090001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Apéro Rohschinken mini",
+       "url": "https://migipedia.migros.ch/de/233011096301",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Rohschinken geschnitten",
+       "url": "https://migipedia.migros.ch/de/233011520200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Rohschinken Greyerzer Schale",
+       "url": "https://migipedia.migros.ch/de/233011784000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsfilet getrocknet",
+       "url": "https://migipedia.migros.ch/de/233021295001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wyl Zvieriplättli",
+       "url": "https://migipedia.migros.ch/de/233111700000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Filetto Schweinsnierstück geräucht",
+       "url": "https://migipedia.migros.ch/de/233120071000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Malbuner Landrauchschinken",
+       "url": "https://migipedia.migros.ch/de/233120281201",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Nidwaldner Chämimeckli",
+       "url": "https://migipedia.migros.ch/de/233120288520",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wyl Landrauchschinken",
+       "url": "https://migipedia.migros.ch/de/233120481000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Muotathaler Urwald Rohschinken",
+       "url": "https://migipedia.migros.ch/de/233120681000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Kloster Rohschinken",
+       "url": "https://migipedia.migros.ch/de/233120681200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Kloster Kräuter Rohschinken",
+       "url": "https://migipedia.migros.ch/de/233120681300",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wyländer Rauchmöckli",
+       "url": "https://migipedia.migros.ch/de/233121055500",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wyl Rauchmöckli",
+       "url": "https://migipedia.migros.ch/de/233121081000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mid3b2046d": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bündner Coppa",
+       "url": "https://migipedia.migros.ch/de/233020085100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bündner Coppa",
+       "url": "https://migipedia.migros.ch/de/233021088000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mie7c82d11": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Bündnerfl Stück",
+       "url": "https://migipedia.migros.ch/de/233000162000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Trockenfleisch hauchdünn",
+       "url": "https://migipedia.migros.ch/de/233000682800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Trockenfleisch",
+       "url": "https://migipedia.migros.ch/de/233000780000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Apéro Tockenfleisch Hausmacherart mini",
+       "url": "https://migipedia.migros.ch/de/233000784600",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Wildheuermöckli am Stück",
+       "url": "https://migipedia.migros.ch/de/233001021100",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi87c5ef69": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Salami",
+       "url": "https://migipedia.migros.ch/de/232358481001",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi9bbe5cc4": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Andutgel Bündnersalsiz",
+       "url": "https://migipedia.migros.ch/de/232362820000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi9d69de8b": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Pferdetrockenwurst",
+       "url": "https://migipedia.migros.ch/de/232385110000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "miacbefd16": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Bauernknacker",
+       "url": "https://migipedia.migros.ch/de/232101606000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Engelbergerwurst gehobelt",
+       "url": "https://migipedia.migros.ch/de/232363581000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Engelbergerwurst",
+       "url": "https://migipedia.migros.ch/de/232363581100",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi8953af37": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Kloster Rauchwurst",
+       "url": "https://migipedia.migros.ch/de/232100116100",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bauernwurst mit Knoblauch",
+       "url": "https://migipedia.migros.ch/de/232100335000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Maiensässer Trockenwurst",
+       "url": "https://migipedia.migros.ch/de/232101410001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Bauernwurst",
+       "url": "https://migipedia.migros.ch/de/232108000101",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Schweinsaucisson roh",
+       "url": "https://migipedia.migros.ch/de/232363651000",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mib8817c37": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Aus der Region Platte Raclette mix",
+       "url": "https://migipedia.migros.ch/de/233000683501",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Apéro Mix Platte",
+       "url": "https://migipedia.migros.ch/de/233020500001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Apéro mixte",
+       "url": "https://migipedia.migros.ch/de/233020500101",
+       "checked": "2026-12-23"
+      }
+     ]
+    },
+    "mi31fd9374": {
+     "status": "regional",
+     "regional": [
+      {
+       "name": "Spécialité Suisse Aus der Region Salami Excellence geschnitten",
+       "url": "https://migipedia.migros.ch/de/232101785800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Salami milano hauchdünn geschnitten",
+       "url": "https://migipedia.migros.ch/de/232320581800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Apero Trockenwurst mini",
+       "url": "https://migipedia.migros.ch/de/232359301401",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Trockenwurst nature les grands crus",
+       "url": "https://migipedia.migros.ch/de/232360022001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Trockenwurst Kräuter",
+       "url": "https://migipedia.migros.ch/de/232360023001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Pfeffer-Trockenwurst",
+       "url": "https://migipedia.migros.ch/de/232360024001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Marschallstab geschnitten",
+       "url": "https://migipedia.migros.ch/de/232362685001",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Dauerwurst Jura",
+       "url": "https://migipedia.migros.ch/de/232363124000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Greyerzer Knoblauchwurst",
+       "url": "https://migipedia.migros.ch/de/232363702101",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Greyerzer Knoblauchwurst",
+       "url": "https://migipedia.migros.ch/de/232363702200",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Spécialité Suisse Aus der Region Greyerzer Wurst Josephine",
+       "url": "https://migipedia.migros.ch/de/232364585000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Pave mit Pfeffer geschnitten",
+       "url": "https://migipedia.migros.ch/de/232368085800",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Salami Perle Nature",
+       "url": "https://migipedia.migros.ch/de/233001085000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Salami Perle Nature",
+       "url": "https://migipedia.migros.ch/de/233001085301",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Salami Perle Chorizo",
+       "url": "https://migipedia.migros.ch/de/233001085401",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Salami Sticks Nature",
+       "url": "https://migipedia.migros.ch/de/233001086000",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Salami Sticks Nature",
+       "url": "https://migipedia.migros.ch/de/233001086301",
+       "checked": "2026-12-23"
+      },
+      {
+       "name": "Aus der Region Salami Sticks Chorizo",
+       "url": "https://migipedia.migros.ch/de/233001086401",
+       "checked": "2026-12-23"
       }
      ]
     }

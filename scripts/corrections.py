@@ -810,7 +810,9 @@ PER_SORT = ("store-cheese.json", "store-charcuterie.json", "store-asia.json", "s
             "store-dairy-sweet.json", "store-chocolate-bakery.json",
             # 2026-12-22: the groups the sweep of 12-17 left out, and products found in the shops' own listings
             "store-fresh-dairy.json", "store-protein.json", "store-eggs-pasta.json", "store-organic.json", "store-meat-fish.json",
-            "store-listing-lidl.json", "store-listing-aldi.json", "store-listing-coop.json", "store-listing-migros.json")
+            "store-listing-lidl.json", "store-listing-aldi.json", "store-listing-coop.json", "store-listing-migros.json",
+            # 2026-12-23: regional articles the Migros listing does not show, from Migipedia
+            "store-regional-migros.json")
 REPLACED, RENEWED = set(), set()
 for _f in PER_SORT:
     if (_R / _f).exists():
