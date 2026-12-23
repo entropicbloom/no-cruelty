@@ -1,4 +1,4 @@
-{"run":"2026-12-23-2-rueckfrage","date":"2026-12-23","commit":"3cbff2d","model":"claude-sonnet-5-5, zweiter Blick claude-haiku-5-5","threshold":"mittel","answers":[
+{"run":"2026-12-23-2-rueckfrage","date":"2026-12-23","commit":"b316e4c","model":"claude-sonnet-5-5, zweiter Blick claude-haiku-5-5","threshold":"mittel","answers":[
 {"n":"000","mode":"ohne Laden","error":"richtig","expected":["aldi: Milfina cremiges Fruchtjoghurt laktosefrei (47/-)"],"sure":true,"actual":["aldi: Milfina cremiges Fruchtjoghurt laktosefrei (47/-)"]},
 {"n":"001","mode":"ohne Laden","error":"richtig","expected":["aldi: Milsani Skyr (47/-)"],"sure":true,"actual":["aldi: Milsani Skyr (47/-)","aldi: Moser Roth Helle Schokolade (47/-)"]},
 {"n":"002","mode":"ohne Laden","error":"richtig","expected":["aldi: Snack Fun Cracker Käse (47/-)"],"sure":true,"actual":["aldi: Snack Fun Cracker Käse (47/-)"]},
