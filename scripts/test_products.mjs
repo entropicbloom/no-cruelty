@@ -176,6 +176,9 @@ try {
     const v = judge({ shop: brand.toLowerCase(), brand, name, nameDe: name, words: [], labels: ["CH-Gesetzgebung"] });
     assert(!v.sure || !not.test(`${v.hits[0].product.l} ${v.hits[0].article}`), `${name}: ${v.hits[0].product.l} [${v.hits[0].article}]`);
   }
+  // the same mince at 36 and, estimated by EU law, at 47: a question
+  for (const pack of [{ name: "Aus der Region Rindshackfleisch" }, { name: "Rindshackfleisch", words: ["Aus der Region"] }])
+    assert(!judge({ shop: "migros", brand: "Migros", nameDe: "Rindshackfleisch", words: [], labels: ["CH-Gesetzgebung"], ...pack }).sure, "mince with a Swiss mark");
   const plain = judge({ ...chop, labels: ["CH-Gesetzgebung"] });
   assert(plain.sure && !/IP-SUISSE/.test(plain.hits[0].product.l), "the same chop without the ladybird");
   // a weighing code two entries share: the name read on the pack decides

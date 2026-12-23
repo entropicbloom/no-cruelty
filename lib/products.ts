@@ -555,8 +555,9 @@ export function verdict(index: ScanProduct[], others: OtherArticles, pack: PackT
       return abroad(h) === abroad(first) && [...MARKS].every((m) => x.has(m) === y.has(m)) && sameThing(first, h);
     };
     const twin = twins.find(kin);
-    // no sign, only an origin mark: the twin without the sign
-    if (twin && own && bare && !ask && sameThing(first, twin, true) && twin.score >= LEVELS[level].min && carried(index, others, pack, twin))
+    // no sign, only an origin mark: the twin without the sign, if there is just one rating for it and it is no guess
+    const clear = twin && twin.product.k !== "estimate" && twins.every((h) => sameRating(h.product, twin.product) || !kin(h) || !sameThing(first, h, true));
+    if (twin && clear && own && bare && !ask && sameThing(first, twin, true) && twin.score >= LEVELS[level].min && carried(index, others, pack, twin))
       return { sure: true, hits: [twin, ...result.hits.filter((h) => h !== first && h.product.id !== twin.product.id)], shop };
     if (twin && (own || !bare)) return { sure: false, hits: [first, twin], shop, sign: own ?? has(twin)[0] };
     if (own) return { sure: false, hits: result.hits.slice(0, 3), shop, ...(rest.length ? {} : { sign: own }) };
