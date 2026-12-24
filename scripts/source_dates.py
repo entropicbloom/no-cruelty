@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "research" / "sources.json"
 URL = re.compile(r"https?://[^\s\"'`«»<>\\{}|]+")
 DAY = re.compile(r"\d{4}-\d\d-\d\d")
-KEYS = ("checked", "accessed", "retrieved", "read")
+KEYS = ("checked", "accessed", "retrieved", "read", "dateRead")
 
 
 def clean(u):
