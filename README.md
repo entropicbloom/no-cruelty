@@ -30,6 +30,7 @@ python3 scripts/build_shop_catalog.py
 python3 -m unittest scripts/test_mix_entry.py
 node scripts/test_search.mjs
 node scripts/test_products.mjs
+node scripts/test_middleware.mjs
 npm run typecheck && npm run build
 node scripts/test_seo_output.mjs    # after npm run build
 ```
