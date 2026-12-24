@@ -220,13 +220,26 @@ try {
       const salami = at("migros", "Citterio Salami Milano");
       assert.equal(salami.view, "salami");
       assert(salami.of >= 20 && salami.higher > salami.of / 2 && salami.higher < salami.of && !salami.few, JSON.stringify(salami));
-      assert.match(standingText(salami, "Migros", false, 15), /^Salami bei Migros: \d+ von \d+ haben einen höheren Wert$/);
-      assert.match(standingText({ ...salami, higher: 0 }, "Migros", true, 69), /beste Wahl, der höchste Wert von/);
+      assert.match(standingText(salami, "Migros", false, 15), /^Salami bei Migros: \d+ von \d+ liegen über diesem Mindestwert$/);
+      // no claim that a minimum could prove wrong: of this product, or of one of the others
+      const say = (o) => standingText({ name: "X", of: 9, higher: 0, open: 0, values: [], ...o }, "Y", !o.floor, o.v ?? 69);
+      assert.equal(say({ higher: 3 }), "X bei Y: 3 von 9 haben einen höheren Wert");
+      assert.equal(say({ higher: 3, open: 1 }), "X bei Y: mindestens 3 von 9 haben einen höheren Wert");
+      assert.equal(say({ open: 1 }), "X bei Y: beste Wahl, der höchste belegte Wert von 9");
+      assert.equal(say({ open: 1, v: 22 }), "X bei Y: keines von 9 hat nachweislich einen höheren Wert");
+      assert.equal(say({ floor: true, higher: 1 }), "X bei Y: 1 von 9 liegt über diesem Mindestwert");
+      assert.equal(say({ floor: true }), "X bei Y: keines von 9 liegt über diesem Mindestwert");
+      assert.equal(say({ floor: true, open: 2 }), "X bei Y: keines von 9 liegt nachweislich über diesem Mindestwert");
+      for (const p of shown) {
+        const a = standing(shown, p);
+        if (a) assert.equal(a.open > 0, shown.some((y) => y.id !== p.id && y.s === p.s && y.k === "floor" && (y.o?.includes(a.view) || (y.c === a.view && (a.view !== "eggs" || !!y.o?.includes("gekochte-eier") === !!p.o?.includes("gekochte-eier")))) && y.p >= p.p), p.l);
+      }
+      assert.match(standingText({ ...salami, floor: false, open: 0, higher: 0 }, "Migros", true, 69), /beste Wahl, der höchste Wert von/);
       // next to a suggestion: no whole group after «nothing in this shop», no «none has a higher value» below one that has
       assert.equal(shownStanding({ few: "Rind", higher: 4 }, { shop: "Migros" }), null);
       assert.equal(shownStanding({ higher: 0 }, {}), null);
       assert(shownStanding({ higher: 0 }, { shop: "Migros" }) && shownStanding({ higher: 3 }, {}) && shownStanding({ higher: 0 }, null));
-      assert.match(standingText({ ...salami, higher: 0 }, "Migros", true, 22), /keines von \d+ hat einen höheren/);
+      assert.match(standingText({ ...salami, floor: false, open: 0, higher: 0 }, "Migros", true, 22), /keines von \d+ hat einen höheren/);
       assert.equal(linkTo(of("migros", "Citterio Salami Milano")).split("#")[0], "/migros/salami");
       // barn eggs stand among all eggs, not among barn eggs only
       const barn = shown.find((p) => p.s === "coop" && p.o?.includes("bodenhaltung") && !p.o.includes("gekochte-eier") && p.p != null);

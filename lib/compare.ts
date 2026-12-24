@@ -30,6 +30,8 @@ export interface Standing {
   /** rated entries compared with */ of: number;
   /** how many of them have a higher value */ higher: number;
   /** all their values, 0 to 100 */ values: number[];
+  /** the value itself is only a minimum */ floor?: boolean;
+  /** how many of the others are only minimums that do not lie above it: they may be higher in truth */ open: number;
 }
 
 /** The kinds of a product, narrow ones only */
@@ -49,7 +51,7 @@ export const linkTo = (x: Pick<Rated, "id" | "s" | "o" | "c" | "l">, article?: s
 export interface Offer {
   href: string;
   name: string;
-  /** the entry, for the logo of its label */ label: string;
+  /** the label whose sign the pack is known to carry, for its logo */ label: string;
   /** the entry, where one article of it is named that does not say so */ of?: string;
   /** another shop, where the own one has nothing */ shop?: string;
   g?: Grade | null;
@@ -65,7 +67,7 @@ export const offerOf = ({ product: b, name }: { product: Rated & { g?: Grade; i?
   const has = new Set(norm(b.l).split(" "));
   if (!twin && norm(name).split(" ").every((w) => has.has(w) || STORES.some((s) => s.id === w))) name = b.l;
   const known = name === b.l || b.i?.[3] === name;
-  return { href: linkTo(b, article || name), name: twin ? b.l : name, label: [b.l, b.lg].filter(Boolean).join(" "), of: twin ? name : name === b.l || norm(name).split(" ")[0] === norm(b.l).split(" ")[0] ? undefined : b.l, g: b.g, p: b.p, k: b.k, img: known ? b.i : undefined };
+  return { href: linkTo(b, article || name), name: twin ? b.l : name, label: b.lg ?? "", of: twin ? name : name === b.l || norm(name).split(" ")[0] === norm(b.l).split(" ")[0] ? undefined : b.l, g: b.g, p: b.p, k: b.k, img: known ? b.i : undefined };
 };
 
 /** Null when there is nothing honest to say: no value, or too few rated ones even in the group. */
@@ -77,6 +79,8 @@ export function standing(index: Rated[], x: Rated, article = x.l): Standing | nu
   const make = (view: string, list: Rated[], few?: string): Standing => ({
     view, name: getView(view)!.name, few, of: list.length,
     higher: list.filter((y) => welfareScore(y.p!) > mine).length,
+    floor: x.k === "floor",
+    open: list.filter((y) => y.id !== x.id && y.k === "floor" && welfareScore(y.p!) <= mine).length,
     values: [...new Set(list.map((y) => welfareScore(y.p!)))].sort((a, b) => a - b),
   });
   const pools = kindsOf(x).map((s) => ({ s, list: shop.filter((y) => y.o?.includes(s)) }));
@@ -95,9 +99,11 @@ export function standing(index: Rated[], x: Rated, article = x.l): Standing | nu
 export const shownStanding = (at: Standing | null, offer: { shop?: string } | null): Standing | null => (at && offer && (offer.shop ? at.few : !at.higher) ? null : at);
 
 /** «Salami bei Migros: 23 von 29 haben einen höheren Wert.» */
-export function standingText({ name, of, higher }: Standing, store: string, sure: boolean, value: number): string {
+export function standingText({ name, of, higher, floor, open }: Standing, store: string, sure: boolean, value: number): string {
   const head = `${name} bei ${store}: `;
-  if (higher) return `${head}${higher} von ${of} ${higher === 1 ? "hat" : "haben"} einen höheren Wert`;
+  // a minimum may be higher in truth, that of this product and those of others
+  if (floor) return `${head}${higher ? `${open ? "mindestens " : ""}${higher}` : "keines"} von ${of} ${higher > 1 ? "liegen" : "liegt"} ${!higher && open ? "nachweislich " : ""}über diesem Mindestwert`;
+  if (higher) return `${head}${open ? "mindestens " : ""}${higher} von ${of} ${higher === 1 ? "hat" : "haben"} einen höheren Wert`;
   // «the highest» would praise a low value
-  return head + (sure && value >= 50 ? `beste Wahl, der höchste Wert von ${of}` : `keines von ${of} hat einen höheren Wert`);
+  return head + (sure && value >= 50 ? `beste Wahl, der höchste ${open ? "belegte " : ""}Wert von ${of}` : `keines von ${of} hat ${open ? "nachweislich " : ""}einen höheren Wert`);
 }

@@ -698,15 +698,27 @@ def _meats(i):
         return " ".join(C.MEATS[i["id"]]) or "-"
     return "-" if i["category"] in _meatless and not _meaty.search(i["label"]) else None
 
-def _logo(i):
-    """The label on the pack that carries the value, where the name does not say it: read on the pack or in its ingredients."""
-    rated = i.get("ratedAs") or ""
-    if i["store"] == "coop" and i["label"].startswith("Naturaplan") and rated.startswith("Knospe"):
-        return "Knospe"
-    # a Migros organic brand counts as Knospe without showing it; so does everything that is only mapped to a label
-    if i["kind"] != "derived" or i.get("basis") or not (i.get("note") or "").startswith("Laut Produktangaben"):
+# The sign was seen on a photo of the pack itself (research lines of these entries)
+_SEEN = {
+    "co7f5d08a3": "Knospe",  # Betty Bossi Bio Buttergipfeli, 2023
+    "mi4e24dde3": "Knospe",  # Migros Bio Fettuccine mit Ei, 2025
+    "mi28383cc5": "Knospe",  # Migros Bio Joghurt griechisch, logo and licence line
+}
+def _logo(i, names):
+    """The sign to look for on the shelf, shown with a suggestion that has no photo: only where the pack is known to carry it.
+    That a shop's page names the label is not enough: Migros organic packs were seen without the Knospe their page shows,
+    and Migros meat does not show the ladybird clearly."""
+    rated, label = i.get("ratedAs") or "", i["label"]
+    if i["id"] in _SEEN:
+        return _SEEN[i["id"]]
+    if i["kind"] in ("estimate", "none", "plant", "fish", "floor") or i["store"] == "migros":
         return None
-    return next((x for x in ("IP-Suisse", "Knospe", "Demeter", "Naturafarm", "Natura-Beef", "Natura-Veal", "Cura Porc") if x.lower() in rated.lower()), None)
+    said = [x for x in ("IP-Suisse", "Demeter", "Naturafarm", "Natura-Beef", "Natura-Veal", "Cura Porc", "KAGfreiland") if x.lower() in label.lower()]
+    # Denner's IP-SUISSE line has the ladybird on top of every pack photographed
+    if said and (i["store"] == "denner" and said[0] == "IP-Suisse" or any(said[0].lower() in n.lower() for n in names)):
+        return said[0]
+    # Naturaplan of Swiss raw material: Bio Suisse says all but very few, and so do the packs photographed
+    return "Knospe" if "Naturaplan" in label and rated.startswith("Knospe") else None
 
 def _older(i):
     """What the STS gave the label itself in 2023, where today only a minimum is shown (named in the note)."""
@@ -732,7 +744,7 @@ for i in researched:
         "sp": next((x for x in (i.get("ratedAs") or "").split(", ") if x in ("Rind", "Kalb", "Schwein", "Poulet", "Truthahn", "Lamm", "Eier", "Milch")), None),
         "q": _older(i),
         # Naturaplan from Swiss raw material carries the Knospe but for very few products: its logo is what to look for
-        "lg": _logo(i),
+        "lg": _logo(i, names),
         # photo of the pack, shown with a suggestion: number in public/products, width, height, name of the photographed article
         "i": [i["image"][k] for k in ("ean", "w", "h", "name")] if i.get("image") and i["id"] not in _h and _img[i["id"]].get("taken", "") >= "2022" and _img[i["id"]].get("offer", True) else None,
         "fo": [[x["id"], x["name"]] for x in ((i.get("fish") or {}).get("others") or {}).get("items", [])],
