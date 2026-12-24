@@ -717,8 +717,9 @@ def _logo(i, names):
     # Denner's IP-SUISSE line has the ladybird on top of every pack photographed
     if said and (i["store"] == "denner" and said[0] == "IP-Suisse" or any(said[0].lower() in n.lower() for n in names)):
         return said[0]
-    # Naturaplan of Swiss raw material: Bio Suisse says all but very few, and so do the packs photographed
-    return "Knospe" if "Naturaplan" in label and rated.startswith("Knospe") else None
+    # Naturaplan of Swiss raw material: Bio Suisse says all but very few, and so do the packs photographed;
+    # not where the card itself says that no pack of today was seen with it
+    return "Knospe" if "Naturaplan" in label and rated.startswith("Knospe") and "haben wir sie hier nicht gesehen" not in (i.get("note") or "") else None
 
 def _older(i):
     """What the STS gave the label itself in 2023, where today only a minimum is shown (named in the note)."""

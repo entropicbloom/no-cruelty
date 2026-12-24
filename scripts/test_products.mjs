@@ -265,6 +265,12 @@ try {
       const shown = index.filter((p) => !p.gone), sticks = shown.find((p) => p.id === "mi287d2a1e"), b = betterOption(shown, sticks, "Rindsalami Sticks") ?? betterElsewhere(shown, sticks, "Rindsalami Sticks");
       assert(betterOption(shown, sticks) && !b?.product.m.includes("pork"), b?.name);
     }
+    // the sign next to a suggestion: only what the pack is known to carry
+    {
+      const notes = new Map(JSON.parse(readFileSync("data/shop-catalog.json")).items.map((i) => [i.id, i.note ?? ""])), signs = index.filter((p) => p.lg);
+      assert.deepEqual(signs.filter((p) => p.s === "migros").map((p) => p.id).sort(), ["mi28383cc5", "mi4e24dde3"]);
+      assert(signs.length > 50 && signs.every((p) => !["floor", "estimate"].includes(p.k) && !/nicht gesehen/.test(p.lg === "Knospe" ? notes.get(p.id) : "")), "sign without proof");
+    }
     // old addresses of products that moved to another kind find them
     {
       const items = JSON.parse(readFileSync("data/shop-catalog.json")).items, byId = new Map(items.map((i) => [i.id, i]));
