@@ -2253,7 +2253,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "lachs",
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -2627,7 +2628,9 @@
     "https://www.ali.fish/resource-library/benchmark-2026"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pangasius"
+   ],
    "search": null,
    "fish": {
     "code": "??",
@@ -5077,6 +5080,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "salami",
     "trockenfleisch",
     "landjaeger",
     "saucisson"
@@ -5610,7 +5614,9 @@
     "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/pro-montagna-pasteurized-whole-milk-39-fat/p/4016202"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "drinkmilch"
+   ],
    "search": null,
    "links": [
     {
@@ -5956,6 +5962,8 @@
    ],
    "confidence": "high",
    "sorts": [
+    "weichkaese",
+    "blauschimmel",
     "gouda"
    ],
    "search": null,
@@ -6021,7 +6029,10 @@
     "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/hard-cheese-semi-hard-cheese/c/m_0078"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "halbhartkaese",
+    "bergkaese"
+   ],
    "search": null,
    "links": [
     {
@@ -6207,7 +6218,9 @@
     "https://www.ali.fish/resource-library/benchmark-2026"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "lachs"
+   ],
    "search": null,
    "fish": {
     "code": "??",
@@ -6273,7 +6286,11 @@
     "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "thunfisch",
+    "kabeljau",
+    "muscheln"
+   ],
    "search": null,
    "catch": null,
    "links": [
@@ -7131,7 +7148,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "burger"
+    "burger",
+    "hackbaellchen"
    ],
    "search": null,
    "links": [
@@ -7288,7 +7306,9 @@
     "https://shop.agridea.ch/shop/resources/downloads/3364/3364_DE_2019_free.pdf"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "trockenfleisch"
+   ],
    "search": null,
    "links": [
     {
@@ -7356,7 +7376,12 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lyoner"
+    "salami",
+    "cervelat",
+    "bratwurst",
+    "wienerli",
+    "lyoner",
+    "fleischkaese"
    ],
    "search": null,
    "links": [
@@ -7486,7 +7511,10 @@
     "https://www.blick.ch/wirtschaft/fehler-bei-der-kennzeichnung-aldi-verkauft-deutsches-fleisch-unter-schweizer-flagge-id18643238.html"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "wienerli",
+    "lyoner"
+   ],
    "search": null,
    "links": [
     {
@@ -7536,7 +7564,11 @@
     "https://www.aldi-suisse.ch/de/produkt/regione-che-vai-prosciutto-di-parma-000000000000636012"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "salami",
+    "rohschinken",
+    "chorizo"
+   ],
    "search": null,
    "links": [
     {
@@ -7896,7 +7928,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lachs",
+    "rauchlachs",
     "crevetten"
    ],
    "search": null,
@@ -8122,7 +8154,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "crevetten"
+    "crevetten",
+    "pangasius"
    ],
    "search": null,
    "fish": {
@@ -8980,7 +9013,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "nuggets"
+    "nuggets",
+    "schnitzel"
    ],
    "search": null,
    "links": [
@@ -9583,7 +9617,11 @@
     "https://www.ali.fish/resource-library/benchmark-2026"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "lachs",
+    "crevetten",
+    "pangasius"
+   ],
    "search": null,
    "fish": {
     "code": "??",
@@ -9789,7 +9827,10 @@
     "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "thunfisch",
+    "kabeljau"
+   ],
    "search": null,
    "catch": null,
    "links": [
@@ -9956,7 +9997,9 @@
     "https://www.denner.ch/de/aktionen/cevapcici~p1002349"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "hackbaellchen"
+   ],
    "search": null
   },
   {
@@ -10929,7 +10972,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -10975,7 +11018,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "crevetten"
+    "crevetten",
+    "pangasius"
    ],
    "search": null,
    "fish": {
@@ -13239,7 +13283,9 @@
     "https://www.groupe-bel.com/wp-content/uploads/2025/11/GROUPE-BEL_Recettes-La-Vache-qui-rit-Kiri.pdf"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "streichfrischkaese"
+   ],
    "search": null,
    "links": [
     {
@@ -14063,8 +14109,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "pudding",
-    "milchreis"
+    "pudding"
    ],
    "search": null,
    "links": [
@@ -14567,7 +14612,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "milchreis"
+    "pudding"
    ],
    "search": null,
    "links": [
@@ -14605,7 +14650,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "joghurt"
+    "joghurt",
+    "joghurt-griechisch"
    ],
    "search": null,
    "links": [
@@ -14989,8 +15035,11 @@
    "confidence": "medium",
    "sorts": [
     "joghurt",
+    "kefir",
     "joghurtdrink",
-    "pudding"
+    "birchermuesli",
+    "pudding",
+    "milchreis"
    ],
    "search": null,
    "links": [
@@ -15262,7 +15311,8 @@
     "joghurt",
     "bifidus",
     "joghurtdrink",
-    "pudding"
+    "pudding",
+    "mousse"
    ],
    "search": null,
    "links": [
@@ -15695,7 +15745,9 @@
     "https://world.openfoodfacts.org/product/7612464732262"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "joghurt"
+   ],
    "search": null,
    "links": [
     {
@@ -15773,6 +15825,7 @@
    "confidence": "low",
    "sorts": [
     "pudding",
+    "creme-brulee",
     "mousse",
     "milchreis"
    ],
@@ -16015,7 +16068,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "skyr"
+    "skyr",
+    "protein-joghurt"
    ],
    "search": null,
    "image": {
@@ -16296,7 +16350,7 @@
    "confidence": "medium",
    "sorts": [
     "joghurt",
-    "kefir",
+    "joghurtdrink",
     "pudding"
    ],
    "search": null,
@@ -16472,7 +16526,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "skyr"
+    "skyr",
+    "protein-joghurt"
    ],
    "search": null,
    "image": {
@@ -16723,7 +16778,6 @@
    ],
    "confidence": "low",
    "sorts": [
-    "joghurt",
     "joghurtdrink"
    ],
    "search": null,
@@ -16759,7 +16813,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "skyr"
+    "skyr",
+    "protein-joghurt"
    ],
    "search": null,
    "image": {
@@ -16793,7 +16848,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "joghurt"
+    "joghurt",
+    "joghurt-griechisch"
    ],
    "search": null,
    "image": {
@@ -16893,6 +16949,7 @@
    "sorts": [
     "wrap",
     "pouletsandwich",
+    "burger",
     "kebab"
    ],
    "search": "Migros Daily Wrap Poulet Caesar (160 g) | Migros Daily Schraubenbrot Poulet (250 g) | Migros Daily Hot Panini Chicken (210 g) | Migros Daily Chicken Burger (215 g)"
@@ -17474,7 +17531,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "fleischsandwich"
+    "burger"
    ],
    "search": "XXL Beef Burger (7624841016834, erfasst 2022) | XXL-Burger (0627830743930, erfasst 2024)",
    "image": {
@@ -17508,7 +17565,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "fleischsandwich"
+    "burger"
    ],
    "search": "Prix Garantie Cheese Burger (7627537126701, erfasst 2025)"
   },
@@ -17537,7 +17594,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "fleischsandwich"
+    "burger"
    ],
    "search": "Prix Garantie Cheese Burger (4032943700156, erfasst 2024)",
    "image": {
@@ -17675,7 +17732,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "eiersandwich"
+    "eiersandwich",
+    "kaesesandwich"
    ],
    "search": "Sandwich Oeuf et Le Gruyère, Naturaplan Bio 160 g (7627534203887, erfasst 2021)"
   },
@@ -17781,7 +17839,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "schinkensandwich"
+    "schinkensandwich",
+    "fleischsandwich"
    ],
    "search": null,
    "links": [
@@ -17824,7 +17883,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "schinkensandwich"
+    "schinkensandwich",
+    "fleischsandwich"
    ],
    "search": "Chef Select Sandwich Schinken & Gouda Käse 185 g (Mehrkornbrot mit Schinken, Gouda Käse und Ei)",
    "links": [
@@ -17865,6 +17925,7 @@
    ],
    "confidence": "low",
    "sorts": [
+    "schinkensandwich",
     "thonsandwich"
    ],
    "search": "Tramezzini Praga e Carciofi (Schinken-Artischocke) 160 g",
@@ -18010,7 +18071,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "schinkensandwich"
+    "schinkensandwich",
+    "fleischsandwich"
    ],
    "search": "GOOD CHOICE Sandwich XXL, Schinken-Käse 265 g («XXL Silser Vorderschinken Käse»)",
    "links": [
@@ -18185,7 +18247,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "pouletsandwich"
+    "burger"
    ],
    "search": null,
    "image": {
@@ -19203,7 +19265,9 @@
     "https://wwf.ch/en/partner/partnership-with-coop-2023"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "sardinen"
+   ],
    "search": null,
    "catch": null,
    "links": [
@@ -19657,7 +19721,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "asia-gerichte"
+    "asia-gerichte",
+    "fleischmenues"
    ],
    "search": "Anna's Best Riz Casimir mit Poulet & Früchten 400 g | Anna's Best Tandoori Chicken mit würzigem Reis 400 g | Anna's Best Pouletgeschnetzeltes an Rahmsauce mit Nudeln 400 g",
    "links": [
@@ -19711,7 +19776,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "gulasch"
+    "gulasch",
+    "fleischmenues"
    ],
    "search": "Anna's Best Fleischvogel & Spätzli 420 g | Anna's Best Hacktätschli mit Stock & Karotten 450 g",
    "links": [
@@ -19753,7 +19819,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "pastagerichte"
+    "fleischmenues"
    ],
    "search": null,
    "links": [
@@ -19788,6 +19854,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "fleischmenues",
     "hackbaellchen"
    ],
    "search": null,
@@ -20021,7 +20088,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "asia-gerichte"
+    "asia-gerichte",
+    "pastagerichte"
    ],
    "search": "Migros Spaghetti Carbonara 400 g",
    "links": [
@@ -20065,6 +20133,8 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "asia-gerichte",
+    "pastagerichte",
     "fleischmenues"
    ],
    "search": null
@@ -20463,7 +20533,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "ravioli"
+    "ravioli-dose"
    ],
    "search": null,
    "links": [
@@ -20502,7 +20572,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "ravioli"
+    "ravioli-dose"
    ],
    "search": null,
    "links": [
@@ -20572,7 +20642,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "pasteten"
+    "fleischkonserven"
    ],
    "search": null,
    "links": [
@@ -20614,7 +20684,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "pasteten"
+    "fleischkonserven"
    ],
    "search": null,
    "links": [
@@ -20730,7 +20800,9 @@
     "https://migipedia.migros.ch/de/m-classic-schinken-pains-ch-fleisch"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -20839,7 +20911,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "gulasch"
+    "gulasch",
+    "suppen"
    ],
    "search": null,
    "links": [
@@ -20881,7 +20954,9 @@
     "https://migipedia.migros.ch/de/forum/allgemein/migros-biolabel-schlechter-als-das-knospebiosuisse"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "suppen"
+   ],
    "search": null,
    "links": [
     {
@@ -21588,7 +21663,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "asia-gerichte"
+    "asia-gerichte",
+    "fleischmenues"
    ],
    "search": "Betty Bossi Pikant-süsses Poulet 400 g | Betty Bossi Creamy Mascarpone Chicken 380 g",
    "links": [
@@ -21703,7 +21779,9 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "gulasch"
+    "gulasch",
+    "pastagerichte",
+    "fleischmenues"
    ],
    "search": "Betty Bossi Älpler Magronen 390 g | Betty Bossi Goulasch mit Kartoffelstock",
    "links": [
@@ -21788,7 +21866,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "fleischmenues"
+    "pastagerichte"
    ],
    "search": null,
    "links": [
@@ -21969,7 +22047,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "tortellini"
+    "tortellini",
+    "ravioli"
    ],
    "search": null,
    "links": [
@@ -22047,7 +22126,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "ravioli"
+    "ravioli-dose"
    ],
    "search": null,
    "links": [
@@ -22095,7 +22174,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "ravioli"
+    "ravioli-dose"
    ],
    "search": null,
    "links": [
@@ -22136,7 +22215,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "ravioli"
+    "ravioli-dose"
    ],
    "search": null,
    "links": [
@@ -22178,7 +22257,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "ravioli"
+    "ravioli-dose"
    ],
    "search": null,
    "links": [
@@ -22217,7 +22296,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "ravioli"
+    "ravioli-dose"
    ],
    "search": null,
    "links": [
@@ -22259,7 +22338,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "gulasch"
+    "gulasch",
+    "suppen"
    ],
    "search": "Ungarische Gulaschsuppe 840 g (Qualité & Prix)",
    "links": [
@@ -22298,7 +22378,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "gulasch"
+    "gulasch",
+    "suppen"
    ],
    "search": null,
    "links": [
@@ -22376,7 +22457,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "pasteten"
+    "fleischkonserven"
    ],
    "search": null,
    "links": [
@@ -22462,7 +22543,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "gulasch"
+    "gulasch",
+    "suppen"
    ],
    "search": null,
    "links": [
@@ -23477,7 +23559,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "asia-gerichte"
+    "asia-gerichte",
+    "risotto"
    ],
    "search": null,
    "links": [
@@ -23629,7 +23712,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "pastagerichte"
+    "lasagne"
    ],
    "search": "Findus Cannelloni Fiorentina, 600 g (Lidl Artikel 5106385)",
    "links": [
@@ -23774,7 +23857,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lasagne"
+    "lasagne",
+    "pastagerichte"
    ],
    "search": "Chef Select Lasagne / Makkaroniauflauf, 400 g (Lidl Artikel 0135160) | Lasagne alla bolognese 400 g (EAN 20211387) | Macaroni au jambon et fromage 400 g (EAN 20449490)",
    "links": [
@@ -24152,8 +24236,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "gyoza",
-    "ravioli"
+    "gyoza"
    ],
    "search": null,
    "links": [
@@ -24191,7 +24274,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pastagerichte"
+    "ravioli"
    ],
    "search": "Bürger Schwäbische Maultaschen vegan, Poulet, Gemüse (Lidl Artikel 7701096)",
    "links": [
@@ -24226,7 +24309,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "ravioli"
+    "ravioli-dose"
    ],
    "search": "Hero Eier-Ravioli, 430 g (Denner Artikel 1023582)"
   },
@@ -24831,7 +24914,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "pastasalat"
+    "pastasalat",
+    "kaesesalat"
    ],
    "search": "Anna's Best Italian Style Salat Balsamico Dressing (300 g) | Anna's Best Pastasalat Caprese (300 g) | Anna's Best Italian Style Salat Balsamico Dressing 300 g | Anna's Best Pastasalat Caprese 300 g"
   },
@@ -25332,9 +25416,7 @@
     "https://migipedia.migros.ch/de/130340500000"
    ],
    "confidence": "high",
-   "sorts": [
-    "kaesesalat"
-   ],
+   "sorts": [],
    "search": "Neni Zaatar-Bulgur & Tzatziki Salat (200 g) | Neni Zaatar-Bulgur & Tzatziki Salat 200 g"
   },
   {
@@ -25853,7 +25935,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "eiersalat"
+    "thonsalat"
    ],
    "search": "Coop Salade Niçoise 260 g (EAN 7627538049337, Etikett 2025, 8.95 Fr.)"
   },
@@ -26242,6 +26324,7 @@
    ],
    "confidence": "low",
    "sorts": [
+    "eiersalat",
     "thonsalat"
    ],
    "search": "Chef Select Salad Bowl Niçoise mit Thon & Ei, Portion, 300 g (Artikel 5109620 «Nicoise / Greek Salad Bowl») | Lidl Chef Select Salad Bowl Niçoise 300 g (Art. 5109620)",
@@ -26317,7 +26400,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "eiersalat"
+    "kaesesalat"
    ],
    "search": "Chef Select Salad Box Gruyère-Schinken mit French Dressing, 300 g (Artikel 5114148) | Lidl Chef Select Salad Box Gruyère-Schinken 300 g (Art. 5114148)",
    "links": [
@@ -26539,6 +26622,7 @@
    ],
    "confidence": "low",
    "sorts": [
+    "eiersalat",
     "pouletsalat"
    ],
    "search": "Mmmh to go Mischsalat mit Poulet und Ei + French Dressing 210 g (Packung 2022) | Denner Mmmh to go Mischsalat mit Poulet und Ei 210 g",
@@ -26673,7 +26757,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pastasalat"
+    "pastasalat",
+    "fischsalat"
    ],
    "search": "Mmmh to go Pastasalat mit Lachs 300 g (Packung 2022) | Denner Mmmh to go Pastasalat mit Lachs 300 g",
    "image": {
@@ -27276,7 +27361,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "strudel"
+   ],
    "search": "M-Classic Schinken-Strudel 420 g (tiefgekühlt) | M-Classic Schinken-Strudel 420 g (Migros Art. 160175600000)",
    "links": [
     {
@@ -27309,7 +27396,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "strudel"
+   ],
    "search": "M-Classic Spinat-Strudel mit Mascarpone 420 g (tiefgekühlt) | M-Classic Spinat-Strudel mit Mascarpone 420 g (Migros Art. 160178600000)",
    "links": [
     {
@@ -27420,7 +27509,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schinkengipfeli"
+    "butterteig"
    ],
    "search": "Migros Pastetli 66 g (Migros Art. 113128700000) | Migros Pastetli 132 g (Migros Art. 113128800000) | M-Classic Pastetli 198 g (Migros Art. 113128900000)",
    "links": [
@@ -27852,7 +27941,9 @@
     "https://world.openfoodfacts.org/product/7627535315039"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "strudel"
+   ],
    "search": null,
    "links": [
     {
@@ -28152,7 +28243,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "nuggets"
+    "kaesesnacks"
    ],
    "search": "PRIMANA Snackbox Crispy Mozzarella Sticks (250 g) | PRIMANA Snackbox Crispy Frischkäse Jalapenos (250 g) | PRIMANA Snackbox Crispy Chilli Cheese Nuggets (250 g) | PRIMANA Cheese Bites Nachos (240 g, Packung «Nacho Queso Bites») | PRIMANA Cheese Bites Jalapenos (280 g) | PRIMANA Cheese Bites Knoblauch-Kräuter (216 g) | Primana Snackbox Crispy Mozzarella Sticks 250 g (Aldi Suisse 397684002) | Primana Snackbox Crispy Frischkäse Jalapenos 250 g (Aldi Suisse 397684001) | Primana Snackbox Crispy Chilli Cheese Nuggets 250 g (Aldi Suisse 397684003) | Primana Cheese Bites Nachos 240 g (Aldi Suisse 760406001) | Primana Cheese Bites Jalapenos 280 g | Primana Cheese Bites Knoblauch-Kräuter 216 g",
    "links": [
@@ -28193,7 +28284,9 @@
     "https://www.aldi-suisse.ch/de/produkt/panetteria-plundergebaeck-mit-pouletwienerli-und-senf-000000000000288085"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "schinkengipfeli"
+   ],
    "search": "PANETTERIA Plundergebäck mit Pouletwienerli und Senf (110 g) | Panetteria Plundergebäck mit Pouletwienerli und Senf 110 g (Aldi Suisse 288085)",
    "links": [
     {
@@ -28300,7 +28393,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15866/s/finger-food-0110739/"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "kaesesnacks"
+   ],
    "search": "Culinea Mozzarella Sticks mit Chili-Dip, tiefgekühlt (250 g, Lidl Artikel 110739, CHF 2.49) | Culinea Mozzarella «in Crispy Breadcrumb Coating» (gleicher Artikel 110739) | Culinea «Cream cheese Jalapeños» (gleicher Artikel 110739) | Culinea Paprinos «Spicy pickled chilli peppers with a fresh cheese filling, breaded» (gleicher Artikel 110739) | Culinea Mozzarella Sticks 250 g (Lidl 110739) | Culinea Mozzarella in Crispy Breadcrumb Coating (Lidl 110739) | Culinea Cream cheese Jalapeños (Lidl 110739) | Culinea Paprinos (Lidl 110739)",
    "links": [
     {
@@ -28468,7 +28563,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19231/s/boerekstange-spinat-und-kaese-6205048/"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "strudel"
+   ],
    "search": "Börekstange Spinat und Käse (90 g, Backshop, PLU 20995, Artikel 6205048) | Lidl Backshop Börekstange Spinat und Käse 90 g (PLU 20995, Artikel 6205048)",
    "links": [
     {
@@ -28500,7 +28597,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21424/s/poulet-wienerli-im-teig-mit-senf-1017843/"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "schinkengipfeli"
+   ],
    "search": "Poulet Wienerli im Teig mit Senf (110 g, Backshop, PLU 20099, Artikel 1017843) | Lidl Backshop Poulet Wienerli im Teig mit Senf 110 g (PLU 20099, Artikel 1017843)",
    "links": [
     {
@@ -28533,7 +28632,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "schinkengipfeli"
+    "strudel"
    ],
    "search": "Culinea Burek, «Blätterteig mit Frischkäsefüllung», tiefgekühlt (750 g, Lidl Artikel 7306429, CHF 5.99) | Culinea Burek mit Frischkäsefüllung 750 g (Lidl 7306429) | Lidl Burek",
    "links": [
@@ -28601,7 +28700,10 @@
     "https://denner.imgix.net/assets/df73a38f-9de9-45b2-aedf-6e70c908d698/web/903961_20_12_03.png"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "thonsandwich",
+    "lachssandwich"
+   ],
    "search": "Bigler Canapés Lachs und Thon (165 g, Denner Artikel 1008695) | Bigler Canapés Lachs und Thon 165 g (Denner 1008695)"
   },
   {
@@ -28631,7 +28733,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "nuggets"
+    "kaesesnacks"
    ],
    "search": "take & taste Chili Cheese Nuggets (250 g, Denner Artikel 1002245) | take & taste Chili Cheese Nuggets 250 g (Denner 1002245)",
    "image": {
@@ -28665,7 +28767,9 @@
     "https://images.openfoodfacts.org/images/products/385/989/231/0530/3.jpg"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "strudel"
+   ],
    "search": "Mlinar Burek mit Rindfleischfüllung, 6 Stück (600 g; Denner-Etikette 2022 «Burek mit Fleischfüllung», 5.95) | Mlinar Burek mit Rindfleischfüllung 600 g",
    "image": {
     "ean": "3859892310530",
@@ -29121,7 +29225,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "pesto"
+    "pesto",
+    "pastasauce"
    ],
    "search": "Alnatura Bio Pesto alla Genovese 120 g (Art. 153271800000) | Alnatura Bio Tomatensauce Ricotta 350 ml (Art. 153271500000)",
    "links": [
@@ -29862,7 +29967,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "carbonara"
+    "carbonara",
+    "fertigsauce"
    ],
    "search": "Bon Chef Käsesauce 37 g | Bon Chef Sauce Café de Paris 22 g | Bon Chef Currysauce 19 g | Bon Chef Mix für Kräuterrahm-Poulet Sauce 28 g | Bon Chef Sauce Béarnaise 17 g | Bon Chef Senfsauce 36 g | Bon Chef Rahmsauce 20 g (Art. 106507500000) | Bon Chef Rahmsauce 3 x 24 g (Art. 106504100000) | Bon Chef Sauce Hollandaise 17 g (Art. 106503100000) | Bon Chef Kräuterrahmsauce 23 g (Art. 106547000000) | Bon Chef Käsesauce 37 g (Art. 106508200000) | Bon Chef Sauce Café de Paris 22 g (Art. 106542800000) | Bon Chef Currysauce 19 g (Art. 106506700000) | Bon Chef Mix für Kräuterrahm-Poulet Sauce 28 g (Art. 106542200000) | Bon Chef Sauce Béarnaise 17 g (Art. 106545000000) | Bon Chef Senfsauce 36 g (Art. 106549000000)",
    "links": [
@@ -29949,7 +30055,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "carbonara"
+    "carbonara",
+    "fertigsauce"
    ],
    "search": "Thomy Champignons Sauce 250 ml | Thomy Zürcher Geschnetzeltes Sauce Halbrahm 250 ml | Thomy Pfeffersauce Pfeffermischung 250 ml | Thomy Currysauce orientalisch 250 ml | Thomy Gratin Sauce würziger Hartkäse 250 ml | Thomy Béchamel Sauce milde Muskatnuss 250 ml | Thomy Sauce Hollandaise laktosefrei 250 ml | Thomy Hollandaise Sauce Butter geschmolzen 250 ml (Art. 106560000000) | Thomy Béarnaise Sauce aromatischer Estragon 250 ml (Art. 106560200000) | Thomy Rahmsauce Halbrahm 250 ml (Art. 106560500000) | Thomy Champignons Sauce 250 ml (Art. 106560400000) | Thomy Zürcher Geschnetzeltes Sauce Halbrahm 250 ml (Art. 106536600000) | Thomy Pfeffersauce Pfeffermischung 250 ml (Art. 106500200000) | Thomy Currysauce orientalisch 250 ml (Art. 106500100000) | Thomy Gratin Sauce würziger Hartkäse 250 ml (Art. 106560600000) | Thomy Béchamel Sauce milde Muskatnuss 250 ml (Art. 106560300000) | Thomy Sauce Hollandaise laktosefrei 250 ml (Art. 106562100000)",
    "links": [
@@ -30460,7 +30567,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "carbonara"
+    "carbonara",
+    "pastasauce"
    ],
    "search": "Betty Bossi Cinque P Tomaten-Rahmsauce 240 ml (Art. 4888732, EAN 7613331009364) | Betty Bossi Cinque P Tomaten-Rahmsauce 240 ml (Art. 4888732)",
    "links": [
@@ -30564,6 +30672,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "bolognese",
     "pastasauce"
    ],
    "search": "Coop Tomatensauce mit gehacktem Rindfleisch 210 g (Art. 3020319)",
@@ -30992,7 +31101,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "carbonara"
+    "carbonara",
+    "fertigsauce"
    ],
    "search": "Knorr Sauce Hollandaise 42 g (Art. 3022321) | Knorr 100 % natürliche Zutaten Hollandaise 28 g (Art. 6225817) | Knorr 100 % natürliche Zutaten Béarnaise 31 g (Art. 6225818) | Knorr Rahmsauce 30 g (Art. 3022698)",
    "links": [
@@ -31214,7 +31324,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "suppen"
+    "bouillon"
    ],
    "search": "Le Gusto Suppenwürfel, Hühner 120 g (12 Würfel, ergibt 6 Liter) | Le Gusto Suppenwürfel, Hühner 120 g (Aldi-Artikel 726620002)",
    "links": [
@@ -31249,7 +31359,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "suppen"
+    "bouillon"
    ],
    "search": "Le Gusto Suppenwürfel, Rind 120 g (12 Würfel, ergibt 6 Liter) | Le Gusto Suppenwürfel, Rind 120 g (Aldi-Artikel 726620001)",
    "links": [
@@ -31537,7 +31647,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "fertigsauce"
+    "carbonara"
    ],
    "search": "Knorr Saucen Trio, Rahm 90 g (3 Beutel, Aktion ab 21.12.2026) | Knorr Saucen Trio, Rahm 90 g (Aldi-Artikel 513108002)"
   },
@@ -31654,8 +31764,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "bouillon",
-    "suppen"
+    "bouillon"
    ],
    "search": "Knorr Bouillon Paste/Granulat, Huhn (Lidl-Artikel 0003427, 200 g bis 250 g, Form und Grösse der Sorte nicht angegeben) | Knorr Bouillon Paste/Granulat, Fleischsuppe (Lidl-Bild «Fleisch Suppe Paste») | Knorr Bouillon Würfel 10er, Fleisch Suppe 109 g (Lidl-Artikel 0003426) | Knorr Bouillon Rind (Lidl-Artikel 0003428, 228 g oder 240 g) | Knorr Bouillon Paste/Granulat, Huhn / Fleischsuppe (Lidl-Artikel 0003427) | Knorr Bouillon Würfel, Fleisch Suppe 109 g (Lidl-Artikel 0003426) | Knorr Bouillon Rind (Lidl-Artikel 0003428)",
    "links": [
@@ -31863,7 +31972,9 @@
     "https://world.openfoodfacts.org/product/4056489216803"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "suppen"
+   ],
    "search": "Kania Fideli mit Fleischkügeli 78 g (4 Teller) | Kania Fideli mit Fleischkügeli 78 g (Lidl-Artikel 0150969)",
    "links": [
     {
@@ -32321,7 +32432,9 @@
     "https://www.coop.ch/en/food/pantry/soups/grain-spicy-soup/betty-bossi-graubuenden-barley-soup/p/6644643"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "suppen"
+   ],
    "search": "Betty Bossi Bündner Gerstensuppe 415 g (Coop Art. 6644643, GTIN 7624841876964) | Betty Bossi Bündner Gerstensuppe 415 g (Coop Art. 6644643)",
    "links": [
     {
@@ -32359,7 +32472,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/gemuese/braetkuegeli-an-zwiebelsauce/p/7386234"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "hackbaellchen"
+   ],
    "search": "Brätkügeli an Zwiebelsauce 410 g (Coop Art. 7386234)",
    "links": [
     {
@@ -34415,7 +34530,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "vacherin"
+    "vacherin-mont-dor"
    ],
    "search": null,
    "links": [
@@ -35060,6 +35175,7 @@
    "confidence": "high",
    "sorts": [
     "gruyere",
+    "emmentaler",
     "raclette"
    ],
    "search": null,
@@ -35531,7 +35647,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "vacherin"
+    "vacherin-mont-dor"
    ],
    "search": null,
    "links": [
@@ -35793,6 +35909,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "raclette",
     "fondue",
     "halbhartkaese"
    ],
@@ -37679,7 +37796,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "gorgonzola"
+    "gorgonzola",
+    "blauschimmel"
    ],
    "search": null,
    "links": [
@@ -38289,6 +38407,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "salatkaese",
     "pecorino"
    ],
    "search": null,
@@ -38531,7 +38650,6 @@
    ],
    "confidence": "high",
    "sorts": [
-    "mozzarella",
     "cheddar",
     "reibkaese"
    ],
@@ -38672,7 +38790,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "gorgonzola"
+    "gorgonzola",
+    "blauschimmel"
    ],
    "search": "Prix Garantie Gorgonzola DOP mild (Stück)",
    "links": [
@@ -39508,6 +39627,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "gruyere",
     "vacherin",
     "reibkaese"
    ],
@@ -39663,7 +39783,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "sbrinz"
+    "sbrinz",
+    "reibkaese"
    ],
    "search": null,
    "links": [
@@ -40624,7 +40745,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "gorgonzola"
+    "gorgonzola",
+    "blauschimmel"
    ],
    "search": null,
    "links": [
@@ -40665,7 +40787,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "parmesan"
+    "parmesan",
+    "reibkaese"
    ],
    "search": null,
    "links": [
@@ -40797,7 +40920,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "mozzarella"
+    "halbhartkaese"
    ],
    "search": null,
    "links": [
@@ -41054,7 +41177,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "mozzarella"
+    "mozzarella",
+    "reibkaese"
    ],
    "search": "Naturaplan Bio Mozzarella Maxi | Naturaplan Bio Mozzarella geschnitten 300 g",
    "links": [
@@ -41152,7 +41276,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "gruyere"
+    "gruyere",
+    "reibkaese"
    ],
    "search": "Naturaplan Organic Le Gruyère AOP medium",
    "links": [
@@ -41657,7 +41782,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "vacherin"
+    "vacherin-mont-dor"
    ],
    "search": "Naturaplan Bio Vacherin Mont-d'Or 400 g",
    "image": {
@@ -41732,7 +41857,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "parmesan"
+    "parmesan",
+    "reibkaese"
    ],
    "search": null,
    "links": [
@@ -41910,7 +42036,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "mozzarella"
+    "mozzarella",
+    "reibkaese"
    ],
    "search": null,
    "links": [
@@ -41996,7 +42123,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "gorgonzola"
+    "gorgonzola",
+    "blauschimmel"
    ],
    "search": null,
    "links": [
@@ -43035,7 +43163,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "vacherin"
+    "vacherin-mont-dor"
    ],
    "search": null,
    "links": [
@@ -43712,7 +43840,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "mozzarella"
+    "mozzarella",
+    "reibkaese"
    ],
    "search": null,
    "image": {
@@ -43933,7 +44062,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "gruyere"
+    "gruyere",
+    "reibkaese"
    ],
    "search": null,
    "links": [
@@ -44660,7 +44790,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "mozzarella"
+    "mozzarella",
+    "reibkaese"
    ],
    "search": "Milsani Mozzarella 4 x 125 g | Milsani Mozzarella gerieben",
    "links": [
@@ -44739,7 +44870,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "gorgonzola"
+    "gorgonzola",
+    "blauschimmel"
    ],
    "search": null,
    "image": {
@@ -44776,7 +44908,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "parmesan"
+    "parmesan",
+    "reibkaese"
    ],
    "search": "Cucina Nobile Grana Padano DOP 300 g",
    "links": [
@@ -45205,7 +45338,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "cheddar"
+    "cheddar",
+    "reibkaese"
    ],
    "search": null,
    "links": [
@@ -45613,7 +45747,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "gorgonzola"
+    "gorgonzola",
+    "blauschimmel"
    ],
    "search": null,
    "links": [
@@ -45824,7 +45959,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "mozzarella"
+    "mozzarella",
+    "reibkaese"
    ],
    "search": "Milbona Mozzarella Scheiben 150 g | Milbona Mozzarella gerieben 250 g | Milbona Mozzarella 125 g",
    "links": [
@@ -46487,7 +46623,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "mozzarella"
+    "halbhartkaese"
    ],
    "search": null,
    "links": [
@@ -46529,7 +46665,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "gruyere"
+    "gruyere",
+    "reibkaese"
    ],
    "search": "Qualité Suisse Gruyère AOP vieux 200 g | Qualité Suisse Gruyère AOP gerieben 250 g | Qualité Suisse Gruyère AOP Würfeli | Qualité Suisse Käsescheiben Gruyère 150 g | Fromani Le Gruyère AOP gerieben 250 g | Fromani Le Gruyère vieux",
    "links": [
@@ -46636,7 +46773,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "emmentaler"
+    "emmentaler",
+    "reibkaese"
    ],
    "search": "Qualité Suisse Schweizer Käsescheiben 150 g",
    "links": [
@@ -46965,7 +47103,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "fondue"
+    "fondue",
+    "appenzeller"
    ],
    "search": "Fertig-Fondue Trüffel 400 g",
    "links": [
@@ -47047,7 +47186,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "vacherin"
+    "vacherin-mont-dor"
    ],
    "search": null,
    "links": [
@@ -47083,7 +47222,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "sbrinz"
+    "sbrinz",
+    "reibkaese"
    ],
    "search": null,
    "links": [
@@ -48303,7 +48443,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schmelzkaese"
+    "schmelzkaese",
+    "streichfrischkaese"
    ],
    "search": "Kiri 24 Portionen 432 g",
    "links": [
@@ -49109,7 +49250,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "vacherin"
+    "vacherin-mont-dor"
    ],
    "search": null
   },
@@ -49610,7 +49751,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -50114,7 +50255,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -50199,7 +50340,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -50244,8 +50385,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "salami",
-    "poulet-aufschnitt"
+    "wurstsnacks"
    ],
    "search": null,
    "image": {
@@ -50480,7 +50620,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -51390,8 +51530,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "wienerli",
-    "poulet-aufschnitt"
+    "wienerli"
    ],
    "search": null,
    "links": [
@@ -51727,7 +51866,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": null,
    "links": [
@@ -52897,7 +53036,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lyoner"
+    "saucisson"
    ],
    "search": null,
    "links": [
@@ -53280,7 +53419,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -53854,7 +53993,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami",
+    "wurstsnacks",
     "chorizo"
    ],
    "search": null,
@@ -54024,8 +54163,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "cervelat",
-    "poulet-aufschnitt"
+    "cervelat"
    ],
    "search": null,
    "links": [
@@ -54065,8 +54203,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "bratwurst",
-    "poulet-aufschnitt"
+    "bratwurst"
    ],
    "search": null,
    "links": [
@@ -54597,7 +54734,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": "Citterio Salami Citterino ca. 270 g | Citterio Salami Snack 30 g | Citterio Salami Stäbchen 30 g | Citterio Salami Gentile ca. 480 g | Citterio Salametti 2x75 g",
    "links": [
@@ -55383,7 +55520,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "landjaeger"
+    "wurstsnacks"
    ],
    "search": "Malbunerli Original",
    "links": [
@@ -55956,7 +56093,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -56369,6 +56506,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "salami",
     "landjaeger"
    ],
    "search": null,
@@ -56728,7 +56866,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -56853,6 +56991,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "lyoner",
     "poulet-aufschnitt"
    ],
    "search": null,
@@ -58828,6 +58967,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "lyoner",
     "poulet-aufschnitt"
    ],
    "search": null,
@@ -59980,7 +60120,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": "Naturafarm Quick Nuss-Schinkli ca. 1.1 kg | Bell Naturafarm Quick Mini Nüssli ca. 550 g | Naturafarm Mini Rollschinkli geräuchert",
    "links": [
@@ -60198,7 +60338,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -60580,8 +60720,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "salami",
-    "poulet-aufschnitt"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -60668,7 +60807,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -62023,7 +62162,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "landjaeger"
+    "wurstsnacks"
    ],
    "search": "Qualité Suisse Minipic Anschnitte | Maestade Bündner Salsiz",
    "links": [
@@ -63176,7 +63315,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "bratwurst"
+    "bratwurst",
+    "wienerli"
    ],
    "search": null,
    "links": [
@@ -63580,7 +63720,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -64469,7 +64609,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "landjaeger"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -64511,7 +64651,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "poulet-aufschnitt"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -64556,7 +64696,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "poulet-aufschnitt"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -64591,7 +64731,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "landjaeger"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -64661,7 +64801,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "landjaeger"
+    "wurstsnacks"
    ],
    "search": "Malbuner Party Sticks Original",
    "links": [
@@ -65617,7 +65757,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "image": {
@@ -66134,7 +66274,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": null
   },
@@ -67350,7 +67490,6 @@
    ],
    "confidence": "high",
    "sorts": [
-    "poke",
     "asia-gerichte"
    ],
    "search": "Vietnamese Bo Bun Pulled Beef Bowl"
@@ -77238,6 +77377,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "fleischmenues",
     "hackbaellchen"
    ],
    "search": null,
@@ -82334,6 +82474,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "glace-vanille",
     "glace-becher"
    ],
    "search": null,
@@ -82490,7 +82631,8 @@
    "confidence": "high",
    "sorts": [
     "glace-vanille",
-    "glace-cornet"
+    "glace-cornet",
+    "glace-becher"
    ],
    "search": "aha! Rahmglace Vanille | aha! Cornets Vanille (frühere Packung)",
    "links": [
@@ -83588,7 +83730,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "caffe-latte"
+    "kaffeepulver"
    ],
    "search": null,
    "image": {
@@ -84748,7 +84890,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "glace-vanille"
+    "glace-vanille",
+    "glace-becher"
    ],
    "search": null,
    "links": [
@@ -84976,7 +85119,8 @@
    "confidence": "medium",
    "sorts": [
     "glace-vanille",
-    "glace-cornet"
+    "glace-cornet",
+    "glace-becher"
    ],
    "search": null,
    "links": [
@@ -85164,7 +85308,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "glace-vanille"
+    "glace-vanille",
+    "glace-becher"
    ],
    "search": null,
    "links": [
@@ -86615,6 +86760,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "glace-vanille",
     "glace-becher"
    ],
    "search": null,
@@ -86846,7 +86992,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "glace-becher"
+    "glace-torte"
    ],
    "search": null
   },
@@ -87264,7 +87410,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pudding"
+    "kuchen"
    ],
    "search": null,
    "links": [
@@ -87560,7 +87706,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "glace-vanille"
+    "glace-vanille",
+    "glace-becher"
    ],
    "search": null,
    "links": [
@@ -88810,7 +88957,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "glace-vanille"
+    "glace-vanille",
+    "glace-becher"
    ],
    "search": null
   },
@@ -88838,7 +88986,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "glace-vanille"
+    "glace-vanille",
+    "glace-becher"
    ],
    "search": null,
    "image": {
@@ -89144,7 +89293,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "glace-becher"
+    "glace-torte"
    ],
    "search": null,
    "image": {
@@ -93855,7 +94004,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "milchschokolade"
+    "milchschokolade",
+    "schokoriegel"
    ],
    "search": "Cailler Air 100 g",
    "links": [
@@ -94434,7 +94584,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "caramel"
+    "pralinen"
    ],
    "search": null,
    "links": [
@@ -94931,7 +95081,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "caramel"
+    "kaubonbons"
    ],
    "search": null,
    "image": {
@@ -96394,8 +96544,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "huettenkaese",
-    "protein-snack"
+    "huettenkaese"
    ],
    "search": "Cottage Cheese Piment d‘Espelette | Cottage Cheese Meerrettich | Cottage Cheese Mexican Style | MClassic Cottage Cheese Nature",
    "links": [
@@ -96971,8 +97120,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "huettenkaese",
-    "protein-snack"
+    "huettenkaese"
    ],
    "search": "Cottage Cheese Ciboulette | Cottage Cheese Tzatziki | Hüttenkäse Nature",
    "image": {
@@ -97985,6 +98133,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "joghurt",
     "joghurt-griechisch"
    ],
    "search": null,
@@ -98825,8 +98974,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "quark",
-    "protein-joghurt"
+    "quark"
    ],
    "search": "Bananen Quark",
    "links": [
@@ -99030,8 +99178,7 @@
    "confidence": "medium",
    "sorts": [
     "joghurt",
-    "quark",
-    "protein-joghurt"
+    "quark"
    ],
    "search": null,
    "links": [
@@ -99141,7 +99288,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "joghurt"
+    "joghurt",
+    "joghurt-griechisch"
    ],
    "search": "Yogos Nature | Yogos Feige | Yogos Kokosnuss",
    "links": [
@@ -99716,6 +99864,7 @@
    ],
    "confidence": "low",
    "sorts": [
+    "joghurt",
     "joghurt-schaf-ziege"
    ],
    "search": null,
@@ -99845,6 +99994,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "joghurt",
     "joghurt-schaf-ziege"
    ],
    "search": "Aus der Region Schafmilchjoghurt Nature | Aus der Region Schafmilchjoghurt Erdbeer | Aus der Region Schafmilchjoghurt Aprikose | Aus der Region Joghurt Schafmilch Nature | Aus der Region Joghurt aus Schafmilch | Aus der Region Schafmilchjoghurt Kirschen | Aus der Region Schafmilchjoghurt Rhabarber",
@@ -100624,7 +100774,8 @@
    "confidence": "high",
    "sorts": [
     "rahm",
-    "kaffeerahm"
+    "kaffeerahm",
+    "sauerrahm"
    ],
    "search": "Kaffeerahm lactosefrei",
    "links": [
@@ -100720,8 +100871,7 @@
    "confidence": "medium",
    "sorts": [
     "streichfrischkaese",
-    "huettenkaese",
-    "protein-snack"
+    "huettenkaese"
    ],
    "search": null,
    "links": [
@@ -100762,8 +100912,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "huettenkaese",
-    "protein-snack"
+    "huettenkaese"
    ],
    "search": "Naturaplan Bio Cottage Cheese Kräuter 200 g",
    "links": [
@@ -101167,6 +101316,8 @@
    ],
    "confidence": "high",
    "sorts": [
+    "vollmilch",
+    "drinkmilch",
     "laktosefreie-milch"
    ],
    "search": null,
@@ -102113,6 +102264,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "joghurt",
     "joghurt-schaf-ziege"
    ],
    "search": "Naturaplan Bio Schafmilchjoghurt Nature 2x120 g",
@@ -102638,8 +102790,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "quark",
-    "protein-joghurt"
+    "quark"
    ],
    "search": "Magerquark Nature IP-Suisse 250 g",
    "links": [
@@ -103395,7 +103546,6 @@
    ],
    "confidence": "high",
    "sorts": [
-    "vollmilch",
     "drinkmilch"
    ],
    "search": "Milfina Drink 2.5 % UHT",
@@ -103467,6 +103617,7 @@
    "confidence": "high",
    "sorts": [
     "vollmilch",
+    "drinkmilch",
     "laktosefreie-milch"
    ],
    "search": null,
@@ -103850,7 +104001,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "skyr"
+    "skyr",
+    "protein-joghurt"
    ],
    "search": null
   },
@@ -104192,7 +104344,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "bifidus",
     "joghurtdrink"
    ],
    "search": null,
@@ -104480,7 +104631,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "joghurt",
     "joghurtdrink"
    ],
    "search": null
@@ -104509,7 +104659,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "skyr"
+    "skyr",
+    "protein-joghurt"
    ],
    "search": null,
    "image": {
@@ -104826,7 +104977,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "rahm"
+    "rahm",
+    "sauerrahm"
    ],
    "search": null,
    "links": [
@@ -104925,7 +105077,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "rahm"
+    "kochcreme"
    ],
    "search": null,
    "links": [
@@ -105131,7 +105283,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "rahm"
+    "kochcreme"
    ],
    "search": null,
    "links": [
@@ -105353,8 +105505,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "huettenkaese",
-    "protein-snack"
+    "huettenkaese"
    ],
    "search": null,
    "links": [
@@ -106324,7 +106475,6 @@
    ],
    "confidence": "low",
    "sorts": [
-    "joghurt",
     "joghurtdrink"
    ],
    "search": null,
@@ -106393,7 +106543,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "joghurtdrink"
+    "joghurtdrink",
+    "lassi"
    ],
    "search": null,
    "links": [
@@ -106827,7 +106978,7 @@
    "confidence": "medium",
    "sorts": [
     "kefir",
-    "protein-drink"
+    "joghurtdrink"
    ],
    "search": null,
    "links": [
@@ -107595,6 +107746,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "drinkmilch",
     "laktosefreie-milch"
    ],
    "search": null,
@@ -108232,8 +108384,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "links": [
@@ -108275,8 +108426,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "image": {
@@ -108312,7 +108462,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": "M-Budget Whey Proteinpulver Vanille (frühere Packung)",
@@ -108350,8 +108499,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "PROTEIN SOFT BAR | Protein Bar Birthday Cake | Protein Bar Double Choc | White Mocca Protein Bar | Chiefs protein bar | chiefs protein bar crispy cookie | protein bar crispy cookie | chiefs protein bar",
    "links": [
@@ -108421,8 +108569,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "links": [
@@ -108476,8 +108623,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "Protein Bar | Protein Soft Layer | Proteinnut2,Milk Chocolate Peanut Flavour | True organic protein hazelnut cocoa | 30% PROTEIN+ Whey + Casein | 33% Protein+ Peanut Chocolate | Deluxe protein | Protein soft layer",
    "image": {
@@ -108513,8 +108659,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "Protein 50 (bar) | Protein Low Carb Choco Brownie | Crunchy Protein Rasperry | Protein choco almonds | Protein Low Carb",
    "links": [
@@ -108554,8 +108699,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null
   },
@@ -108585,8 +108729,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "image": {
@@ -108622,7 +108765,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": "Clear ISO Whey | Prot clean whey - Sponser - Sponser | Whey Isolate 94 Vanille | Whey Isolate 94 (Unflavored) | Whey isolate 94 Caffe Latte | Whey Triple Source Protein Swiss Chocolate | Whey Triple Source Protein | Casein",
@@ -108659,7 +108801,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": null,
@@ -108697,7 +108838,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": null,
@@ -109064,7 +109204,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-snack",
+    "protein-riegel",
     "pralinen"
    ],
    "search": null,
@@ -109117,7 +109257,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "butter",
+    "streichfett",
     "protein-snack"
    ],
    "search": null,
@@ -109589,8 +109729,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "High Protein Bar Caramel | High Protein Cocoa Peanut Bar | HiGH PROTEiN CRISPY COOKIE BAR | HIGH PROTEIN Crunch Choco Brownie BAR | HIGH PROTEIN DOUBLE CHOCOLATE BAR",
    "links": [
@@ -109651,7 +109790,6 @@
    ],
    "confidence": "high",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": "HIGHPROTEIN | High Protein Cocoa Whey Protein | Protein Powder Strawberry | High Protein Strawberry Whey 750 g",
@@ -109716,8 +109854,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "Protein Bar Strawberry | PROTEIN SOFT BAR | Protein Bar Birthday Cake | White Mocca Protein Bar",
    "links": [
@@ -109803,7 +109940,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": null,
@@ -109853,8 +109989,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "Barebells Protein Bar Banana Dream | Soft Protein Bar | Salty Peanut Protein Bar",
    "links": [
@@ -109934,8 +110069,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "40% PROTEIN caramel peanut butter | Powerbar 30% Protein+ | Protein Bar | Protein Soft Layer | Proteinnut2,Milk Chocolate Peanut Flavour | True organic protein hazelnut cocoa | 30% PROTEIN+ Whey + Casein | 33% Protein+ Peanut Chocolate | Deluxe protein | Protein soft layer",
    "links": [
@@ -110023,8 +110157,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "YFood Riegel Coconut & White Choco | White Coconut Protein Bar",
    "links": [
@@ -110077,7 +110210,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": null
@@ -110106,8 +110238,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-dessert",
-    "protein-pulver"
+    "milchreis",
+    "protein-dessert"
    ],
    "search": null,
    "links": [
@@ -110680,7 +110812,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "protein-dessert"
+    "muesli"
    ],
    "search": null,
    "links": [
@@ -110773,6 +110905,7 @@
    "confidence": "medium",
    "sorts": [
     "pudding",
+    "panna-cotta",
     "protein-dessert"
    ],
    "search": "Chiefs Protein Schnitte 3x28g | Protein pudding choco mountain | Protein Pudding Salty Caramel | Protein pudding stracciatella | Protein Dessert Panna Cotta",
@@ -110994,8 +111127,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "image": {
@@ -111031,8 +111163,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "ALDI SPORTS Premium High Protein Riegel Choco Caramel | ALDI SPORTS Premium High Protein Riegel Stracciatella",
    "links": [
@@ -111076,8 +111207,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "image": {
@@ -111283,7 +111413,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-snack"
+    "protein-snack",
+    "brot"
    ],
    "search": "High Protein Brötli mit Skyr (Art. 176789)",
    "links": [
@@ -111802,8 +111933,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "Protein Bar 50% Protein (Art. 188213) | Protein Bar 50% Protein (Art. 185837) | Protein Bar Multilayer (Art. 208380) | Protein Bar Kokos Geschmack",
    "links": [
@@ -111852,8 +111982,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "Protein Nut Bar (Art. 1010646) | Creamy Protein Bar (Art. 1002231) | Creamy Protein Bar Milk Chocolate Cookie Dough",
    "links": [
@@ -111894,8 +112023,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "Barebells Coco Choco (Art. 5114908) | Barebells Cookies &amp; Cream (Art. 5114084) | Barebells Salty Peanut (Art. 5114083) | Salty Peanut Protein Bar",
    "links": [
@@ -111944,8 +112072,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "IronMaxx Lava Bar 32% / 33% Protein (Art. 7717840)",
    "links": [
@@ -111985,8 +112112,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "Healthy Fit Protein Bar Cookies &amp; Cream (Art. 6612542)",
    "links": [
@@ -112020,7 +112146,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": "Whey Protein mit 39% Isolat (Art. 1001902)",
@@ -112055,7 +112180,6 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": "90 Protein Neutral (Art. 1013146)",
@@ -112090,8 +112214,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "Kollagen Protein Bar (Art. 7716274)",
    "links": [
@@ -112125,7 +112248,6 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": null,
@@ -112160,7 +112282,6 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": null,
@@ -112416,7 +112537,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "quark",
+    "milchsnack",
     "protein-snack"
    ],
    "search": "High Protein Quarkriegel (Art. 7606090)",
@@ -112527,7 +112648,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-dessert"
+    "muesli"
    ],
    "search": "High Protein Porridge (Art. 5113701)",
    "links": [
@@ -112682,8 +112803,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "PROTEIN SOFT BAR"
   },
@@ -112714,8 +112834,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "Salty Peanut Protein Bar",
    "image": {
@@ -112750,7 +112869,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": null
@@ -114398,7 +114516,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "waffeln"
+    "reiswaffeln"
    ],
    "search": "Alnatura Schoko Reis Minis | Alnatura Mais Minis",
    "links": [
@@ -114504,7 +114622,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "guetzli"
+    "guetzli",
+    "brot"
    ],
    "search": null,
    "links": [
@@ -114623,7 +114742,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schnitzel"
+    "vegi-schnitzel"
    ],
    "search": null,
    "links": [
@@ -114663,7 +114782,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schnitzel"
+    "vegi-schnitzel"
    ],
    "search": null,
    "links": [
@@ -114768,7 +114887,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": "Aus der Region Nuss-Schinkli",
    "links": [
@@ -115051,7 +115170,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "quiche"
+    "teigplaetzli"
    ],
    "search": null,
    "links": [
@@ -115126,9 +115245,7 @@
     "https://world.openfoodfacts.org/product/4104420020467"
    ],
    "confidence": "medium",
-   "sorts": [
-    "suppen"
-   ],
+   "sorts": [],
    "search": null,
    "links": [
     {
@@ -115298,7 +115415,9 @@
     "https://www.coop.ch/de/lebensmittel/brot-backwaren/kuchen-suessgebaeck/kuchen-toertchen/naturaplan-bio-haselnussrollen-3-stueck/p/3041085"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "kuchen"
+   ],
    "search": null,
    "links": [
     {
@@ -115377,7 +115496,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "waffeln"
+    "reiswaffeln"
    ],
    "search": null,
    "links": [
@@ -115488,7 +115607,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": null,
    "links": [
@@ -115524,7 +115643,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": null,
    "links": [
@@ -115559,7 +115678,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": null,
    "links": [
@@ -115642,8 +115761,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "halloumi",
-    "protein-snack"
+    "halloumi"
    ],
    "search": null,
    "links": [
@@ -116693,7 +116811,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -116908,7 +117026,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -117216,7 +117334,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "fischstaebchen"
+    "fischstaebchen",
+    "pangasius"
    ],
    "search": "Pangasius donuts",
    "fish": {
@@ -117265,7 +117384,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "fischstaebchen"
+    "fischstaebchen",
+    "pangasius"
    ],
    "search": null,
    "fish": {
@@ -117367,7 +117487,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -117429,7 +117549,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": "Saumon royal",
    "links": [
@@ -117580,7 +117700,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "thunfisch"
+    "pasteten"
    ],
    "search": "Thunfisch Aufstrich | Tuna Pikant",
    "links": [
@@ -117621,7 +117741,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "flammkuchen"
+    "butterteig"
    ],
    "search": null,
    "links": [
@@ -117694,7 +117814,10 @@
     "https://world.openfoodfacts.org/product/4104420230460"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fischstaebchen",
+    "kabeljau"
+   ],
    "search": "Schlemmerfilet Bordelaise (Tk)",
    "gear": "trawl",
    "catch": "Schleppnetze",
@@ -117824,7 +117947,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "thonsandwich"
+    "thonsandwich",
+    "lachssandwich"
    ],
    "search": "Canapé Lachs und Thon",
    "image": {
@@ -118207,7 +118331,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "trockenfleisch"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -118247,7 +118371,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "sulz"
    ],
    "search": null
   },
@@ -118324,7 +118448,9 @@
     "https://world.openfoodfacts.org/product/7627535064920"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "wurstsnacks"
+   ],
    "search": null,
    "image": {
     "ean": "7627535064920",
@@ -118525,7 +118651,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -118600,7 +118726,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -119007,7 +119133,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -119092,7 +119218,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -119155,7 +119281,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": "Prix Garantie ASC Graved Lachs",
    "fish": {
@@ -119225,7 +119351,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -119288,7 +119414,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "links": [
@@ -119328,7 +119454,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -119401,7 +119527,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -119468,7 +119594,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -119521,7 +119647,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "image": {
@@ -119559,7 +119685,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "links": [
@@ -119601,7 +119727,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "gear": "gillnet",
@@ -119686,7 +119812,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "catch": "Ringwaden oder Kiemennetze, je nach Packung",
@@ -120957,7 +121083,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": "ASC Labeyrie Raucher Lachssfilet",
    "fish": {
@@ -121033,7 +121159,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "catch": "Umschliessungsnetze, Kiemennetze oder Haken und Langleinen, je nach Packung",
@@ -121161,7 +121287,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -121218,7 +121344,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "tortellini"
+    "ravioli"
    ],
    "search": null,
    "fish": {
@@ -121712,7 +121838,9 @@
     "https://world.openfoodfacts.org/product/7627537004610"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "lachssandwich"
+   ],
    "search": null,
    "fish": {
     "code": "?-",
@@ -122006,7 +122134,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -122073,7 +122201,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -122139,7 +122267,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -122185,7 +122313,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -122579,7 +122707,9 @@
     "https://www.aldi-suisse.ch/de/produkt/golden-seafood-pangasius-filets-000000000000279506"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pangasius"
+   ],
    "search": null,
    "fish": {
     "code": "??",
@@ -123018,7 +123148,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "lachs",
+    "rauchlachs"
    ],
    "search": "ASC Norwegischer Rauchlachs | ASC Lachsanschnitte | ASC Norwegisches Lachsrückenfilet",
    "fish": {
@@ -123940,7 +124071,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "schinken"
+    "poulet-aufschnitt"
    ],
    "search": null,
    "image": {
@@ -124036,7 +124167,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -124284,6 +124415,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "eiersalat",
     "thonsalat"
    ],
    "search": null,
@@ -125459,6 +125591,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "schokoriegel",
     "waffeln"
    ],
    "search": null,
@@ -126069,7 +126202,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -126335,7 +126468,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "pralinen"
+    "dragees"
    ],
    "search": null,
    "links": [
@@ -126386,8 +126519,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "pralinen",
-    "schokoriegel"
+    "dragees"
    ],
    "search": null,
    "links": [
@@ -126530,7 +126662,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "milchschokolade"
+    "dragees"
    ],
    "search": null,
    "links": [
@@ -126564,7 +126696,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "milchschokolade"
+    "backschokolade"
    ],
    "search": null,
    "links": [
@@ -126601,7 +126733,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "pralinen"
+    "schokokuesse"
    ],
    "search": null,
    "links": [
@@ -126922,7 +127054,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "pralinen"
+    "schokokuesse"
    ],
    "search": null,
    "links": [
@@ -126957,7 +127089,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pralinen"
+    "schokoriegel"
    ],
    "search": null,
    "links": [
@@ -127132,7 +127264,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "butter"
+    "streichfett"
    ],
    "search": null,
    "links": [
@@ -127396,7 +127528,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "caffe-latte"
+    "kaffeepulver"
    ],
    "search": "Nescafé Dolce Gusto 2x30 Kapseln",
    "links": [
@@ -127448,7 +127580,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "caffe-latte"
+    "kaffeepulver"
    ],
    "search": null,
    "links": [
@@ -127517,7 +127649,9 @@
     "https://world.openfoodfacts.org/product/4335619209497"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "kartoffelprodukte"
+   ],
    "search": null,
    "links": [
     {
@@ -127550,7 +127684,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "pastagerichte"
+    "ravioli"
    ],
    "search": null,
    "links": [
@@ -127963,7 +128097,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "kaesesalat"
+    "antipasti"
    ],
    "search": null,
    "links": [
@@ -128171,7 +128305,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/18385/s/cheese-twist-0207369/category/55/"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -128203,7 +128339,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/11550/s/kaese-laugenstange-0072938/category/55/"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -128771,6 +128909,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "carbonara",
     "fertigsauce"
    ],
    "search": null,
@@ -128983,7 +129122,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/12535/s/mueesli-riegel-0019902/category/66/"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "riegel"
+   ],
    "search": null,
    "links": [
     {
@@ -129284,7 +129425,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "brot"
+    "chips"
    ],
    "search": null,
    "links": [
@@ -129580,7 +129721,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "guetzli"
+    "chips"
    ],
    "search": null,
    "links": [
@@ -130534,8 +130675,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "milchschokolade",
-    "weisse-schokolade"
+    "backschokolade"
    ],
    "search": "BACK FAMILY Kuvertüre, Vollmilch",
    "links": [
@@ -130881,7 +131021,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "milchschokolade"
+    "pralinen"
    ],
    "search": null,
    "links": [
@@ -130926,7 +131066,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schokoriegel"
+    "waffeln"
    ],
    "search": "KÄGI Fret mini, Dark",
    "links": [
@@ -130979,7 +131119,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "pralinen"
+    "dragees"
    ],
    "search": null,
    "links": [
@@ -131207,7 +131347,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "butter"
+    "streichfett"
    ],
    "search": null,
    "links": [
@@ -131788,7 +131928,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "caffe-latte"
+    "kaffeepulver"
    ],
    "search": null,
    "links": [
@@ -131828,7 +131968,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "caffe-latte"
+    "kaffeepulver"
    ],
    "search": null,
    "links": [
@@ -131874,7 +132014,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "caffe-latte"
+    "kaffeepulver"
    ],
    "search": null,
    "links": [
@@ -131916,7 +132056,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "caffe-latte"
+    "kaffeepulver"
    ],
    "search": null,
    "links": [
@@ -133127,7 +133267,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "kaesesauce"
+    "kaesesauce",
+    "dips"
    ],
    "search": null,
    "links": [
@@ -133162,7 +133303,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "salatsauce"
+    "dips"
    ],
    "search": "BBQ Saucen, Sour Cream | BBQ Grillzeit Saucen, Joghurt Kräuter",
    "links": [
@@ -135786,7 +135927,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "guetzli"
+    "butterteig"
    ],
    "search": null,
    "links": [
@@ -138786,7 +138927,7 @@
    "confidence": "low",
    "sorts": [
     "cordon-bleu",
-    "schnitzel"
+    "vegi-schnitzel"
    ],
    "search": null,
    "links": [
@@ -138829,7 +138970,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "burger"
+    "burger",
+    "vegi-schnitzel"
    ],
    "search": null,
    "links": [
@@ -139582,7 +139724,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": "Hauspastete 2x250 g | Hauspastete Maison 2x55g | Waadtländerli Pastete 2 Stück | Pfefferterrine 2 Tranchen 2x65g",
    "links": [
@@ -139640,7 +139782,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -139975,6 +140117,7 @@
    ],
    "confidence": "low",
    "sorts": [
+    "salami",
     "landjaeger"
    ],
    "search": null,
@@ -140189,7 +140332,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -140257,7 +140400,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -140371,7 +140514,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "sulz"
    ],
    "search": null,
    "links": [
@@ -140405,7 +140548,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "sulz"
    ],
    "search": null,
    "links": [
@@ -140515,6 +140658,7 @@
    "confidence": "low",
    "sorts": [
     "rohschinken",
+    "trockenfleisch",
     "lyoner"
    ],
    "search": "Trockenfleischplatte max. Ø40cm | Wellnessplatte 55x37cm",
@@ -140634,7 +140778,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -140707,7 +140851,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -140748,7 +140892,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -141069,7 +141213,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "trockenfleisch"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -141110,8 +141254,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami",
-    "landjaeger"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -141304,8 +141447,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami",
-    "poulet-aufschnitt"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -141348,8 +141490,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "salami",
-    "landjaeger"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -141535,7 +141676,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -141611,7 +141752,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -141757,7 +141898,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "poulet-aufschnitt"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -141914,7 +142055,8 @@
    "confidence": "low",
    "sorts": [
     "bratwurst",
-    "poulet-aufschnitt"
+    "wienerli",
+    "fleischkaese"
    ],
    "search": null,
    "links": [
@@ -142039,7 +142181,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -142293,7 +142435,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -142682,7 +142824,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "salami",
+    "wurstsnacks",
     "rohschinken"
    ],
    "search": null,
@@ -143050,7 +143192,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -143097,7 +143239,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": "Le Patron Entenmousse Pastete 2x55g | Le Patron Gänseleber-Mousse 2 Stück | Le Patron Gänsemousse",
    "links": [
@@ -143159,7 +143301,7 @@
    "confidence": "low",
    "sorts": [
     "trockenfleisch",
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -143197,7 +143339,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -143231,7 +143373,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -143412,7 +143554,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -143555,7 +143697,7 @@
    "confidence": "low",
    "sorts": [
     "schinken",
-    "saucisson"
+    "wienerli"
    ],
    "search": null,
    "links": [
@@ -143799,7 +143941,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "poulet-aufschnitt"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -143834,7 +143976,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "salami"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -144144,7 +144286,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "trockenfleisch"
+    "salami"
    ],
    "search": null,
    "links": [
@@ -144178,7 +144320,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "sulz"
    ],
    "search": null,
    "links": [
@@ -144212,7 +144354,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "sulz"
    ],
    "search": null,
    "links": [
@@ -144246,7 +144388,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -144281,7 +144423,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -144657,7 +144799,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -144880,7 +145022,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": null,
    "links": [
@@ -145068,7 +145210,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": "Del Maître Terrine campagne | Del Maître Terrine campagne ca. 160g | Del Maître Terrine forestiére",
    "links": [
@@ -145129,7 +145271,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lyoner"
+    "sulz"
    ],
    "search": null,
    "links": [
@@ -145480,7 +145622,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": "Le Patron Pastete nach Bauern Art | Le Patron Pastete Saucisse d'Ajoie | Le Patron Pastete trois saveurs | Le Patron Royal Pastete | Le Patron Royal Pastete 2x55g | Le Patron Trüffel Pastete",
    "links": [
@@ -145549,7 +145691,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -145598,7 +145740,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -145638,7 +145780,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -146277,7 +146419,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": null,
    "links": [
@@ -147243,7 +147385,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "bergkaese"
+    "bergkaese",
+    "sbrinz"
    ],
    "search": null,
    "links": [
@@ -147278,7 +147421,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "halbhartkaese"
+    "halbhartkaese",
+    "reibkaese"
    ],
    "search": null,
    "links": [
@@ -147944,7 +148088,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "halloumi"
+    "kaesesnacks"
    ],
    "search": null,
    "links": [
@@ -147984,7 +148128,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "halloumi"
+    "kaesesnacks"
    ],
    "search": null,
    "links": [
@@ -148059,8 +148203,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "camembert",
-    "halloumi"
+    "kaesesnacks"
    ],
    "search": null,
    "links": [
@@ -148903,7 +149046,6 @@
    ],
    "confidence": "low",
    "sorts": [
-    "raclette",
     "halbhartkaese"
    ],
    "search": null,
@@ -150105,7 +150247,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "gorgonzola"
+    "gorgonzola",
+    "blauschimmel"
    ],
    "search": null,
    "links": [
@@ -150139,7 +150282,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "gorgonzola"
+    "gorgonzola",
+    "blauschimmel"
    ],
    "search": null,
    "links": [
@@ -150208,8 +150352,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "mozzarella",
-    "snackkaese"
+    "snackkaese",
+    "kaesesnacks"
    ],
    "search": null,
    "links": [
@@ -150843,7 +150987,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "feta"
+    "feta",
+    "antipasti"
    ],
    "search": null,
    "links": [
@@ -150878,7 +151023,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "feta"
+    "dips"
    ],
    "search": null,
    "links": [
@@ -150913,7 +151058,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "weichkaese"
+    "streichfrischkaese"
    ],
    "search": null,
    "links": [
@@ -150955,8 +151100,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "feta",
-    "snackkaese"
+    "antipasti"
    ],
    "search": null,
    "links": [
@@ -150997,7 +151141,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "salatkaese"
+    "antipasti"
    ],
    "search": null,
    "links": [
@@ -151037,7 +151181,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "weichkaese",
     "salatkaese"
    ],
    "search": null,
@@ -151229,8 +151372,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "mozzarella",
-    "snackkaese"
+    "snackkaese",
+    "kaesesnacks"
    ],
    "search": null,
    "links": [
@@ -151445,6 +151588,7 @@
    ],
    "confidence": "low",
    "sorts": [
+    "appenzeller",
     "halbhartkaese"
    ],
    "search": null,
@@ -151816,6 +151960,7 @@
    ],
    "confidence": "low",
    "sorts": [
+    "trockenfleisch",
     "protein-snack"
    ],
    "search": null,
@@ -152435,7 +152580,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "pralinen"
+    "schokokuesse"
    ],
    "search": null,
    "links": [
@@ -152688,7 +152833,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "schokoriegel"
+    "schokokuesse"
    ],
    "search": null,
    "links": [
@@ -152727,7 +152872,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "schokoriegel"
+    "riegel"
    ],
    "search": null,
    "links": [
@@ -153287,7 +153432,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pralinen"
+    "schokoriegel"
    ],
    "search": null,
    "links": [
@@ -153603,7 +153748,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "schokoriegel"
+    "schokokuesse"
    ],
    "search": null,
    "links": [
@@ -154877,7 +155022,6 @@
    "confidence": "low",
    "sorts": [
     "milchschokolade",
-    "weisse-schokolade",
     "pralinen"
    ],
    "search": "Ferrero Rocher Stern 3 Stück | Raffaello 23 Stück | Raffaello Ballotin | Raffaello Ferrero | Raffaello X-Mas 30 Stück | Ferrero Collection 15 Stück | Giotto Haselnuss 36 Stück | Ferrero Raffaello Schokoladentafel",
@@ -155101,7 +155245,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pralinen"
+    "dragees"
    ],
    "search": "M&M´S® Peanut | Maltesers®",
    "links": [
@@ -155164,7 +155308,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pralinen"
+    "dragees"
    ],
    "search": "Smarties Riesenrolle | Smarties Schokolinsen Hexatube 6 Stück",
    "links": [
@@ -155692,7 +155836,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "butter"
+    "streichfett"
    ],
    "search": null,
    "links": [
@@ -155727,7 +155871,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "rahm"
+    "kochcreme"
    ],
    "search": null,
    "links": [
@@ -155767,7 +155911,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "rahm"
+    "kochcreme"
    ],
    "search": "Rama Cremefine zum Kochen laktosefrei 15% Fett",
    "links": [
@@ -155820,7 +155964,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "butter"
+    "streichfett"
    ],
    "search": null,
    "links": [
@@ -156272,7 +156416,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "butter"
+    "streichfett"
    ],
    "search": null,
    "links": [
@@ -156528,7 +156672,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "butter"
+    "kochcreme"
    ],
    "search": null,
    "links": [
@@ -157051,6 +157195,7 @@
    ],
    "confidence": "low",
    "sorts": [
+    "freilandeier",
     "gekochte-eier"
    ],
    "search": null,
@@ -158931,7 +159076,9 @@
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/frosta-paella-msc-asc/p/7218079"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "risotto"
+   ],
    "search": null,
    "links": [
     {
@@ -159146,7 +159293,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "crevetten",
     "muscheln"
    ],
    "search": null,
@@ -159343,7 +159489,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "links": [
@@ -159388,7 +159534,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "thunfisch"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -159433,7 +159579,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "thunfisch"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -159469,7 +159615,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "thunfisch"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -159949,7 +160095,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "sardinen"
+    "antipasti"
    ],
    "search": null,
    "links": [
@@ -159983,7 +160129,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "links": [
@@ -160056,6 +160202,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "glace-vanille",
     "glace-becher"
    ],
    "search": null,
@@ -161642,6 +161789,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "drinkmilch",
     "laktosefreie-milch"
    ],
    "search": null,
@@ -161953,7 +162101,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "milchdrink"
+    "buttermilch"
    ],
    "search": null,
    "links": [
@@ -162317,7 +162465,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "milchdrink"
+    "joghurtdrink"
    ],
    "search": null,
    "links": [
@@ -162712,8 +162860,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": "ESN Designer Protein Bar Peanut Caramel | ESN Designer Bar White Chocolate & Pistachio",
    "links": [
@@ -162773,7 +162920,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": "Esn IsoclearWhey StrawberLime lessS",
@@ -162828,8 +162974,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "links": [
@@ -162873,6 +163018,7 @@
    ],
    "confidence": "low",
    "sorts": [
+    "trockenfleisch",
     "protein-riegel",
     "protein-snack"
    ],
@@ -162908,7 +163054,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-riegel"
+    "riegel"
    ],
    "search": null,
    "links": [
@@ -162944,7 +163090,6 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": null,
@@ -163045,8 +163190,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "links": [
@@ -163097,7 +163241,6 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": null,
@@ -163223,7 +163366,6 @@
    ],
    "confidence": "low",
    "sorts": [
-    "protein-drink",
     "protein-pulver"
    ],
    "search": null,
@@ -163258,7 +163400,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pasteten"
+    "schinkengipfeli"
    ],
    "search": null,
    "links": [
@@ -163293,7 +163435,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pastagerichte"
+    "lasagne"
    ],
    "search": null,
    "links": [
@@ -163334,7 +163476,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pastagerichte"
+    "lasagne"
    ],
    "search": null,
    "links": [
@@ -164128,6 +164270,7 @@
    ],
    "confidence": "low",
    "sorts": [
+    "fleischmenues",
     "hackbaellchen"
    ],
    "search": null,
@@ -164245,7 +164388,9 @@
     "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/betty-bossi-empanadas-de-pollo/p/7444945"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "strudel"
+   ],
    "search": null,
    "links": [
     {
@@ -164313,7 +164458,9 @@
     "https://world.openfoodfacts.org/product/7613413198856"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "kartoffelprodukte"
+   ],
    "search": null,
    "links": [
     {
@@ -164357,7 +164504,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "schnitzel"
+    "fleischmenues"
    ],
    "search": null,
    "links": [
@@ -164631,7 +164778,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "ravioli"
+    "ravioli-dose"
    ],
    "search": null,
    "links": [
@@ -164668,7 +164815,8 @@
    ],
    "confidence": "low",
    "sorts": [
-    "ramen"
+    "kartoffelprodukte",
+    "pastagerichte"
    ],
    "search": "Knorr Pasta Snack Tomato Mozzarella Becher Instant Nudel 1 Portion",
    "links": [
@@ -164714,7 +164862,9 @@
     "https://www.coop.ch/de/lebensmittel/fertiggerichte/haltbare-fertiggerichte/uebrige-haltbare-fertiggerichte/knorr-stocki-kartoffelstock-express-mit-zwiebeln-speck/p/3531572"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "kartoffelprodukte"
+   ],
    "search": null,
    "links": [
     {
@@ -165660,7 +165810,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pasteten"
+    "fleischkonserven"
    ],
    "search": null,
    "links": [
@@ -165801,7 +165951,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "fischsalat"
+    "hering"
    ],
    "search": null,
    "links": [
@@ -166170,7 +166320,9 @@
     "https://world.openfoodfacts.org/product/7610032056864"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "guetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -166206,7 +166358,9 @@
     "https://www.coop.ch/de/lebensmittel/brot-backwaren/cracker-knaeckebrot/knaeckebrot-pancroc/fine-food-knaeckebrot-mit-kuerbiskernen-kaese/p/3690878"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -166239,7 +166393,9 @@
     "https://www.coop.ch/de/lebensmittel/brot-backwaren/cracker-knaeckebrot/reiswaffeln/reiswaffeln-fairtrade-milchschokolade/p/6529967"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "reiswaffeln"
+   ],
    "search": null,
    "links": [
     {
@@ -166276,7 +166432,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "chips"
+    "reiswaffeln"
    ],
    "search": null,
    "links": [
@@ -166483,7 +166639,9 @@
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/uebrige-tiefkuehlgerichte/mini-boerek-spinat-feta/p/6637847"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "strudel"
+   ],
    "search": null,
    "links": [
     {
@@ -166515,7 +166673,9 @@
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/aperogebaeck/mini-cheeseburger-9x25g/p/6376042"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "burger"
+   ],
    "search": null,
    "links": [
     {
@@ -166548,7 +166708,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "schinkengipfeli"
+    "strudel"
    ],
    "search": null,
    "links": [
@@ -166617,7 +166777,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "nuggets"
+    "kaesesnacks"
    ],
    "search": null,
    "links": [
@@ -166658,7 +166818,9 @@
     "https://migipedia.migros.ch/de/160559300000"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "kaesesnacks"
+   ],
    "search": null,
    "links": [
     {
@@ -168082,7 +168244,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "carbonara"
+    "fertigsauce"
    ],
    "search": null,
    "links": [
@@ -168123,7 +168285,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "carbonara"
+    "fertigsauce"
    ],
    "search": null,
    "links": [
@@ -169213,8 +169375,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "joghurt",
-    "joghurt-schaf-ziege"
+    "joghurt"
    ],
    "search": null,
    "links": [
@@ -169705,7 +169866,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "quark"
+    "petit-suisse"
    ],
    "search": null,
    "links": [
@@ -169748,8 +169909,7 @@
    "confidence": "medium",
    "sorts": [
     "joghurt",
-    "joghurt-griechisch",
-    "protein-joghurt"
+    "joghurt-griechisch"
    ],
    "search": null,
    "links": [
@@ -169828,8 +169988,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "joghurt",
-    "birchermuesli"
+    "joghurt"
    ],
    "search": null,
    "links": [
@@ -170243,8 +170402,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "salami",
-    "poulet-aufschnitt"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -170350,9 +170508,7 @@
     "https://www.migros.ch/de/product/131128900000"
    ],
    "confidence": "high",
-   "sorts": [
-    "asia-gerichte"
-   ],
+   "sorts": [],
    "search": null,
    "links": [
     {
@@ -171427,7 +171583,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "guetzli"
+    "butterteig"
    ],
    "search": null,
    "links": [
@@ -171467,7 +171623,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "guetzli"
+    "butterteig"
    ],
    "search": null,
    "links": [
@@ -171516,7 +171672,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "guetzli"
+    "butterteig"
    ],
    "search": null,
    "links": [
@@ -171594,7 +171750,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "guetzli"
+    "butterteig"
    ],
    "search": null,
    "links": [
@@ -171853,9 +172009,7 @@
     "https://migipedia.migros.ch/de/102504000000"
    ],
    "confidence": "high",
-   "sorts": [
-    "butterteig"
-   ],
+   "sorts": [],
    "search": null,
    "links": [
     {
@@ -172418,7 +172572,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "brioche"
+    "kuchen"
    ],
    "search": null,
    "links": [
@@ -173750,7 +173904,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "guetzli"
+    "guetzli",
+    "waffeln"
    ],
    "search": null,
    "links": [
@@ -174018,7 +174173,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "waffeln"
+    "reiswaffeln"
    ],
    "search": null,
    "links": [
@@ -174261,7 +174416,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "guetzli"
+    "guetzli",
+    "waffeln"
    ],
    "search": null,
    "links": [
@@ -174521,7 +174677,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "guetzli"
+    "guetzli",
+    "waffeln"
    ],
    "search": null,
    "links": [
@@ -175510,7 +175667,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "guetzli"
+    "butterteig"
    ],
    "search": null,
    "links": [
@@ -176131,7 +176288,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schnitzel"
+    "vegi-schnitzel"
    ],
    "search": null,
    "links": [
@@ -176174,7 +176331,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schnitzel"
+    "vegi-schnitzel"
    ],
    "search": null,
    "links": [
@@ -176219,7 +176376,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schnitzel"
+    "vegi-schnitzel"
    ],
    "search": null,
    "links": [
@@ -176259,7 +176416,9 @@
     "https://www.migros.ch/de/product/230114186010"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "hackbaellchen"
+   ],
    "search": "Brätkügeli (Aus der Region)",
    "links": [
     {
@@ -176297,7 +176456,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -176491,7 +176650,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "saucisson"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -176526,7 +176685,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "saucisson"
+    "bratwurst"
    ],
    "search": null,
    "links": [
@@ -176561,7 +176720,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "landjaeger"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -176596,7 +176755,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "landjaeger"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -176631,7 +176790,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "saucisson"
+    "salami"
    ],
    "search": null,
    "links": [
@@ -177973,7 +178132,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": null,
    "links": [
@@ -178113,7 +178272,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "halbhartkaese",
+    "schmelzkaese",
     "snackkaese"
    ],
    "search": null,
@@ -178897,7 +179056,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "weichkaese"
+    "kaesesnacks"
    ],
    "search": null,
    "links": [
@@ -179319,8 +179478,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "gruyere",
-    "halbhartkaese"
+    "halbhartkaese",
+    "snackkaese"
    ],
    "search": null,
    "links": [
@@ -180146,7 +180305,9 @@
     "https://migipedia.migros.ch/de/151209500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "backschokolade"
+   ],
    "search": null,
    "links": [
     {
@@ -180304,7 +180465,9 @@
     "https://migipedia.migros.ch/de/102790200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "backschokolade"
+   ],
    "search": null,
    "links": [
     {
@@ -180352,7 +180515,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "weisse-schokolade"
+    "backschokolade"
    ],
    "search": null,
    "links": [
@@ -180389,7 +180552,9 @@
     "https://migipedia.migros.ch/de/151201000000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "nussaufstrich"
+   ],
    "search": null,
    "links": [
     {
@@ -180422,7 +180587,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schokoriegel"
+    "riegel"
    ],
    "search": null,
    "links": [
@@ -180783,7 +180948,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "pralinen"
+    "dragees"
    ],
    "search": "Frey Coaties Original Mandeln, Weinbeeren, Haselnüsse & Orangenschalen | Frey Coaties Popcorn",
    "links": [
@@ -180846,7 +181011,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "pralinen"
+    "dragees"
    ],
    "search": "Frey Crunchy Clouds Hazelnuts",
    "links": [
@@ -181297,7 +181462,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "pralinen"
+    "dragees"
    ],
    "search": null,
    "links": [
@@ -181680,7 +181845,9 @@
     "https://migipedia.migros.ch/de/101303800000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "dragees"
+   ],
    "search": null,
    "links": [
     {
@@ -181723,7 +181890,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "pralinen"
+    "dragees"
    ],
    "search": null,
    "links": [
@@ -181757,7 +181924,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "pralinen"
+    "dragees"
    ],
    "search": null,
    "links": [
@@ -182093,7 +182260,9 @@
     "https://migipedia.migros.ch/de/101340000000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "dragees"
+   ],
    "search": null,
    "links": [
     {
@@ -182611,7 +182780,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "rahm"
+    "kochcreme"
    ],
    "search": null,
    "links": [
@@ -182941,7 +183110,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "butter"
+    "streichfett"
    ],
    "search": null,
    "links": [
@@ -182981,7 +183150,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "butter"
+    "kochcreme"
    ],
    "search": null,
    "links": [
@@ -183418,7 +183587,6 @@
    ],
    "confidence": "high",
    "sorts": [
-    "fischstaebchen",
     "muscheln"
    ],
    "search": null,
@@ -183502,7 +183670,6 @@
    ],
    "confidence": "high",
    "sorts": [
-    "crevetten",
     "muscheln"
    ],
    "search": null,
@@ -183544,7 +183711,6 @@
    ],
    "confidence": "high",
    "sorts": [
-    "crevetten",
     "muscheln"
    ],
    "search": null,
@@ -183763,7 +183929,6 @@
    ],
    "confidence": "high",
    "sorts": [
-    "crevetten",
     "muscheln"
    ],
    "search": null,
@@ -183799,8 +183964,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "crevetten",
-    "fischstaebchen"
+    "crevetten"
    ],
    "search": null,
    "fish": {
@@ -184499,7 +184663,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": "Migros Graved Lachs",
    "fish": {
@@ -184794,7 +184958,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lachs"
+    "rauchlachs"
    ],
    "search": null,
    "fish": {
@@ -186388,8 +186552,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "links": [
@@ -186432,8 +186595,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "links": [
@@ -186471,8 +186633,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "links": [
@@ -186506,8 +186667,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "protein-riegel",
-    "protein-snack"
+    "protein-riegel"
    ],
    "search": null,
    "links": [
@@ -186550,7 +186710,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "fleischmenues"
+    "vegi-schnitzel"
    ],
    "search": null,
    "links": [
@@ -186594,7 +186754,9 @@
     "https://www.migros.ch/de/product/130927800000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "vegi-schnitzel"
+   ],
    "search": null,
    "links": [
     {
@@ -186633,7 +186795,9 @@
     "https://migipedia.migros.ch/de/130921400000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "vegi-schnitzel"
+   ],
    "search": null,
    "links": [
     {
@@ -187440,7 +187604,9 @@
     "https://migipedia.migros.ch/de/157254000000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": "Subito Creamy | Subito Vegetables | Subito Mushroom",
    "links": [
     {
@@ -187849,7 +188015,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "nuggets"
+    "kaesesnacks"
    ],
    "search": null,
    "links": [
@@ -188019,7 +188185,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "chips"
+    "kaesesnacks"
    ],
    "search": null,
    "links": [
@@ -188059,7 +188225,9 @@
     "https://www.migros.ch/de/product/160106500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -189412,7 +189580,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "kaesesauce"
+    "kaesesauce",
+    "dips"
    ],
    "search": null,
    "links": [
@@ -189662,7 +189831,9 @@
     "https://migipedia.migros.ch/de/101506800000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "schokokuesse"
+   ],
    "search": null,
    "links": [
     {
@@ -189973,7 +190144,9 @@
     "https://migipedia.migros.ch/de/101000200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaubonbons"
+   ],
    "search": null,
    "links": [
     {
@@ -190005,7 +190178,9 @@
     "https://migipedia.migros.ch/de/101000100000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaubonbons"
+   ],
    "search": null,
    "links": [
     {
@@ -190200,7 +190375,9 @@
     "https://migipedia.migros.ch/de/101088700000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaubonbons"
+   ],
    "search": null,
    "links": [
     {
@@ -190350,7 +190527,9 @@
     "https://migipedia.migros.ch/de/101514200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "schokokuesse"
+   ],
    "search": "M-Classic Kisss Big Milk | M-Classic Kisss Party Milk",
    "links": [
     {
@@ -190437,7 +190616,9 @@
     "https://migipedia.migros.ch/de/101500100000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "schokokuesse"
+   ],
    "search": null,
    "links": [
     {
@@ -190474,7 +190655,9 @@
     "https://migipedia.migros.ch/de/101517900000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "schokokuesse"
+   ],
    "search": null,
    "links": [
     {
@@ -190980,7 +191163,6 @@
    ],
    "confidence": "low",
    "sorts": [
-    "quark",
     "milchsnack"
    ],
    "search": null,
@@ -191329,6 +191511,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "joghurt",
     "joghurt-griechisch"
    ],
    "search": "Mango Joghurt",
@@ -191554,8 +191737,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "salami",
-    "poulet-aufschnitt"
+    "wurstsnacks"
    ],
    "search": null,
    "links": [
@@ -192280,7 +192462,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -192314,7 +192496,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "lyoner"
+    "pasteten"
    ],
    "search": null,
    "links": [
@@ -192348,7 +192530,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "lyoner"
+    "braten"
    ],
    "search": null,
    "links": [
@@ -193291,7 +193473,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": "Schüfeli geräuchert | Gourmet Rollschinkli | Aus der Region Wädli gekocht",
    "links": [
@@ -194004,7 +194186,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "salami"
+    "saucisson"
    ],
    "search": null,
    "links": [
@@ -194622,7 +194804,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "forelle"
+    "suesswasserfisch"
    ],
    "search": null,
    "links": [
@@ -195242,6 +195424,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "raclette",
     "fondue",
     "halbhartkaese"
    ],
@@ -195947,7 +196130,8 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "bergkaese"
+    "bergkaese",
+    "sbrinz"
    ],
    "search": "Aus der Region Alpkäse Valdor Walliser Jeur-Loz | Aus der Region Schwägalpkäse rezent | Aus der Region Urner Alpkäse | Aus der Region Urner Alpkaese | Aus der Region Valdor Walliser Hobelkäse | Aus der Region Glarner Alpkäse | Aus der Region Moutathaler Alpkäse | Aus der Region Schwägalpkäse kräftig | Aus der Region Alpkäse Clavadel | Aus der Region Alpkäse Sarganser | Aus der Region Alpkäse Urnerboden | Aus der Region Alpkäse Sücka | Aus der Region Engelberger Alpkäse | Aus der Region Alpkäse Flumserberg rezent",
    "links": [
@@ -196924,7 +197108,9 @@
     "https://migipedia.migros.ch/de/111703200210"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -197345,6 +197531,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "glace-vanille",
     "glace-becher"
    ],
    "search": "Gasparini Aus der Region Glacebecher Cafe Croquant | Gasparini Aus der Region Glacebecher Rahmtäfeli",

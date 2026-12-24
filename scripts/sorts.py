@@ -82,7 +82,7 @@ FILL = [
     ("teigplaetzli", ("ready_meal", "snack"), r"plätzli"), ("risotto", ("ready_meal",), r"risotto|paella"),
     ("pastagerichte", ("ready_meal",), r"spaghett|hörnli|magronen|cannelloni|pasta|nudel|maultasche|tagliatelle|fiori|alfredo|spätz"),
     ("gemuesegerichte", ("ready_meal",), r"spinat|gemüse(?!bäll)|linsen|bohnen|beans|fagioli|sauerkraut"),
-    ("fleischmenues", ("ready_meal",), r"(?!.*(?:quorn|milchprodukt))(?:.*)(?:geschnetzel|men[üu]s|fertiggericht|köttbullar|pouletbrust|schweinsfilet|rehpfeffer|rinds|kalbs|tikka|butter chicken|oriental chicken|bratwurst-gericht|rahmschnitzel|fleischkügeli)"),
+    ("fleischmenues", ("ready_meal",), r"^(?!.*(?:quorn|milchprodukt)).*(?:geschnetzel|men[üu]s|fertiggericht|köttbullar|pouletbrust|schweinsfilet|rehpfeffer|rinds|kalbs|tikka|butter chicken|oriental chicken|bratwurst-gericht|rahmschnitzel|fleischkügeli)"),
     ("quiche", ("snack",), r"ch[uü]e?chli"), ("kaesesnacks", ("snack",), r"mozzarella sticks|cheese nuggets|käse-snacks|jalape|pao de queijo|cheesy|rösti.snack"),
     ("riegel", ("snack",), r"riegel"), ("antipasti", ("snack",), r"antipasti|oliven"),
     ("lachssandwich", ("sandwich",), r"lachs|salmon"), ("fleischsandwich", ("sandwich",), r"rind|roastbeef|beef|pastrami|salami|fleischkäse|burger|hobelfleisch|lyoner"),
@@ -90,7 +90,7 @@ FILL = [
     ("eiersalat", ("salad",), r"\bei\b|\beier\b|niçoise"), ("fischsalat", ("salad",), r"crevetten|salmon|lachs|hering"),
     ("kaesesalat", ("salad",), r"feta|mozzarella|griech|greek|frischkäse|hüttenkäse|käse|gruyère|caprese|tzatziki|protein salad"),
     ("dips", ("soup_sauce", "snack"), r"tzatziki|sour cream|dipsauce|meerrettich"), ("pastasauce", ("soup_sauce",), r"sugo|sughi|tomatensauce|ricotta|cinque|parmigiano"),
-    ("fertigsauce", ("soup_sauce",), r"sauce"), ("butterteig", ("bakery",), r"butterteig|blätterteig|mürbteig|butterpastetli|wähenguss"),
+    ("fertigsauce", ("soup_sauce",), r"sauce"), ("butterteig", ("bakery",), r"butterteig|blätterteig|mürbteig|butterpastetli"),
     ("muesli", ("bakery",), r"müesli|kellogg|cereal"), ("brot", ("bakery",), r"brot|brötli|toast|zwieback|brezel|baguette|knusperscheiben"),
 ]
 _fill = [(sid, cats, re.compile(rx, re.I)) for sid, cats, rx in FILL]
@@ -115,7 +115,8 @@ def sorts_of(item, given=None):
     for sid in _RETAG.get(item["id"], []):  # «-sort» takes one away that the name suggests wrongly
         out.discard(sid[1:]) if sid.startswith("-") else out.add(sid)
     if not out:
-        out.update(next(([sid] for sid, cats, rx in _fill if item["category"] in cats and rx.search(item["label"])), []))
+        gone = {x[1:] for x in _RETAG.get(item["id"], []) if x.startswith("-")}
+        out.update(next(([sid] for sid, cats, rx in _fill if sid not in gone and item["category"] in cats and rx.search(item["label"])), []))
     bad = out - set(CATEGORY_OF)
     if bad:
         raise SystemExit(f"{item['id']} {item['label']}: unknown sorts {bad}")

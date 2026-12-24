@@ -10,7 +10,8 @@
   "protein-dessert"
  ],
  "al47ea0ce9": [
-  "asia-gerichte"
+  "asia-gerichte",
+  "risotto"
  ],
  "al7bda536f": [
   "protein-dessert"
@@ -62,7 +63,8 @@
   "protein-snack"
  ],
  "coefdd49cd": [
-  "asia-gerichte"
+  "asia-gerichte",
+  "fleischmenues"
  ],
  "de0165306c": [
   "fleischkaese"
@@ -103,6 +105,7 @@
   "protein-snack"
  ],
  "li8e5062a2": [
+  "-ravioli",
   "gyoza"
  ],
  "lia1e26589": [
@@ -122,15 +125,18 @@
   "fruehlingsrollen"
  ],
  "mi21e64fbf": [
-  "asia-gerichte"
+  "asia-gerichte",
+  "pastagerichte"
  ],
  "mi53312804": [
   "protein-snack"
  ],
  "mi56e0885c": [
-  "protein-snack"
+  "protein-snack",
+  "reibkaese"
  ],
  "mi5acb3af6": [
+  "huettenkaese",
   "protein-snack"
  ],
  "mi5e11eed4": [
@@ -146,7 +152,8 @@
   "fruehlingsrollen"
  ],
  "mi8c8c2f13": [
-  "asia-gerichte"
+  "asia-gerichte",
+  "fleischmenues"
  ],
  "mi9d263d6e": [
   "protein-dessert"
@@ -173,12 +180,2377 @@
   "protein-dessert"
  ],
  "mif4bc5413": [
-  "-asia-gerichte"
+  "asia-gerichte",
+  "fleischmenues",
+  "pastagerichte"
  ],
  "mif6e7b136": [
   "gyoza"
  ],
  "mif6fc2d56": [
   "protein-snack"
+ ],
+ "coec6603fb": [
+  "-feta",
+  "-snackkaese",
+  "antipasti"
+ ],
+ "co6c014523": [
+  "-salatkaese",
+  "antipasti"
+ ],
+ "co9825645e": [
+  "-feta",
+  "dips"
+ ],
+ "cob9a184fd": [
+  "-weichkaese",
+  "streichfrischkaese"
+ ],
+ "co61296796": [
+  "-weichkaese"
+ ],
+ "co32ceef43": [
+  "-camembert",
+  "-halloumi",
+  "kaesesnacks"
+ ],
+ "mic41dce60": [
+  "-weichkaese",
+  "kaesesnacks"
+ ],
+ "co5ee3f62d": [
+  "-halloumi",
+  "kaesesnacks"
+ ],
+ "coe5ace751": [
+  "-halloumi",
+  "kaesesnacks"
+ ],
+ "co5966e0e5": [
+  "-mozzarella",
+  "kaesesnacks"
+ ],
+ "co922a6c72": [
+  "-mozzarella",
+  "kaesesnacks"
+ ],
+ "cobc4dfc8f": [
+  "-mozzarella",
+  "halbhartkaese"
+ ],
+ "li03bfc023": [
+  "-mozzarella",
+  "halbhartkaese"
+ ],
+ "mic8829916": [
+  "-mozzarella"
+ ],
+ "co2dc937c3": [
+  "-raclette"
+ ],
+ "mi8d2a4695": [
+  "-gruyere",
+  "snackkaese"
+ ],
+ "mi0ed4ce3d": [
+  "-halbhartkaese",
+  "schmelzkaese"
+ ],
+ "co863dc4ec": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "cof966220c": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "co2716bd99": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "coedbe4f41": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "coef0a4487": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "co729ef09b": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "co65a74226": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "co5359e8b4": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "co315b07d2": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "co88a19e0d": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "co63898e38": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "co5ba6667d": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "co81017c1c": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "cof3c85ec7": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "mi05a42ee1": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "mi72efe208": [
+  "-lyoner",
+  "pasteten"
+ ],
+ "mi43b86e5d": [
+  "-saucisson",
+  "pasteten"
+ ],
+ "midb63bd44": [
+  "-lyoner",
+  "saucisson"
+ ],
+ "mi18581202": [
+  "-saucisson",
+  "salami"
+ ],
+ "mi9003d912": [
+  "-saucisson",
+  "bratwurst"
+ ],
+ "co70cba3d6": [
+  "-saucisson",
+  "wienerli"
+ ],
+ "co16240c2e": [
+  "-trockenfleisch",
+  "salami"
+ ],
+ "coad1090e1": [
+  "-lyoner",
+  "-trockenfleisch",
+  "braten"
+ ],
+ "cof3ac9671": [
+  "-lyoner",
+  "-trockenfleisch",
+  "braten"
+ ],
+ "de61f5e80d": [
+  "-schinken",
+  "poulet-aufschnitt"
+ ],
+ "mif522dbe1": [
+  "-poulet-aufschnitt"
+ ],
+ "mi186e3818": [
+  "-poulet-aufschnitt"
+ ],
+ "mi6cc299a5": [
+  "-poulet-aufschnitt"
+ ],
+ "co431d7a0f": [
+  "-poulet-aufschnitt",
+  "fleischkaese",
+  "wienerli"
+ ],
+ "mi720a971f": [
+  "-poulet-aufschnitt",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "mi80801ea3": [
+  "-poulet-aufschnitt",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "coa9d0078f": [
+  "-poulet-aufschnitt",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co273d670a": [
+  "-poulet-aufschnitt",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "li248bcb29": [
+  "-poulet-aufschnitt",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "lie995aeae": [
+  "-poulet-aufschnitt",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co7201f171": [
+  "-poulet-aufschnitt",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "lia499e697": [
+  "-landjaeger",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "li94b0941d": [
+  "-landjaeger",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "ala312ab68": [
+  "-vollmilch"
+ ],
+ "co2e3b5a8e": [
+  "-milchdrink",
+  "buttermilch"
+ ],
+ "coa43a015c": [
+  "-milchdrink",
+  "joghurtdrink"
+ ],
+ "dec66d8b22": [
+  "-joghurt"
+ ],
+ "al7fa66a64": [
+  "-joghurt"
+ ],
+ "lief1b9085": [
+  "-joghurt"
+ ],
+ "al97aab251": [
+  "-bifidus"
+ ],
+ "co4a161b50": [
+  "-birchermuesli"
+ ],
+ "co223ee108": [
+  "-joghurt-schaf-ziege"
+ ],
+ "li24c6c2d3": [
+  "-kefir",
+  "joghurtdrink"
+ ],
+ "li5013b007": [
+  "-quark",
+  "milchsnack"
+ ],
+ "mi658df58a": [
+  "-quark"
+ ],
+ "coca9577ed": [
+  "-quark",
+  "petit-suisse"
+ ],
+ "al861595f0": [
+  "-pudding",
+  "kuchen"
+ ],
+ "mi3c9be1a0": [
+  "-milchreis"
+ ],
+ "co24744997": [
+  "-milchreis",
+  "pudding"
+ ],
+ "mi712254a9": [
+  "-protein-joghurt"
+ ],
+ "mi5b03c309": [
+  "-protein-joghurt"
+ ],
+ "co2c885e5b": [
+  "-protein-joghurt"
+ ],
+ "co929b43b6": [
+  "-protein-joghurt"
+ ],
+ "li94d743cb": [
+  "-protein-drink",
+  "joghurtdrink"
+ ],
+ "coc3e703cd": [
+  "-protein-pulver",
+  "milchreis"
+ ],
+ "co6d83c717": [
+  "-protein-dessert",
+  "muesli"
+ ],
+ "li63d45b91": [
+  "-protein-dessert",
+  "muesli"
+ ],
+ "co8d4b953d": [
+  "-protein-riegel",
+  "riegel"
+ ],
+ "co4b3ed49b": [
+  "-protein-snack",
+  "protein-riegel"
+ ],
+ "mi87aa297d": [
+  "-protein-snack"
+ ],
+ "mif9870455": [
+  "-protein-snack"
+ ],
+ "cofad045eb": [
+  "-protein-snack"
+ ],
+ "co67ab1e98": [
+  "-protein-snack"
+ ],
+ "li4d87bb46": [
+  "-protein-snack"
+ ],
+ "co2c180b26": [
+  "-protein-snack"
+ ],
+ "mi3d302051": [
+  "-crevetten"
+ ],
+ "mi3d423803": [
+  "-crevetten"
+ ],
+ "mi52fb5328": [
+  "-crevetten"
+ ],
+ "cob4b8fa64": [
+  "-crevetten"
+ ],
+ "mi8f4d16a0": [
+  "-forelle",
+  "suesswasserfisch"
+ ],
+ "mi3d85cca8": [
+  "-fischstaebchen"
+ ],
+ "mib46faf8c": [
+  "-fischstaebchen"
+ ],
+ "co0acfed09": [
+  "-sardinen",
+  "antipasti"
+ ],
+ "mif6fd21af": [
+  "-thunfisch",
+  "pasteten"
+ ],
+ "coc87cf951": [
+  "-thunfisch",
+  "pasteten"
+ ],
+ "co91d15510": [
+  "-thunfisch",
+  "pasteten"
+ ],
+ "co9fc7e778": [
+  "-thunfisch",
+  "pasteten"
+ ],
+ "mi15015d09": [
+  "-protein-drink"
+ ],
+ "mi021968f3": [
+  "-protein-drink"
+ ],
+ "mi4b60f4ca": [
+  "-protein-drink"
+ ],
+ "mi8e5d52fe": [
+  "-protein-drink"
+ ],
+ "cof48b0748": [
+  "-protein-drink"
+ ],
+ "cob8a08ffd": [
+  "-protein-drink"
+ ],
+ "coaf364d8e": [
+  "-protein-drink"
+ ],
+ "lib7db8cf9": [
+  "-protein-drink"
+ ],
+ "li82d0722f": [
+  "-protein-drink"
+ ],
+ "li8443cacf": [
+  "-protein-drink"
+ ],
+ "lic9b5773b": [
+  "-protein-drink"
+ ],
+ "deec1c435c": [
+  "-protein-drink"
+ ],
+ "cof0836a65": [
+  "-protein-drink"
+ ],
+ "co64fc55ab": [
+  "-protein-drink"
+ ],
+ "coc1eebd0b": [
+  "-protein-drink"
+ ],
+ "co56b8aa62": [
+  "-protein-drink"
+ ],
+ "mi7f06165d": [
+  "-protein-snack"
+ ],
+ "mif1aca6a1": [
+  "-protein-snack"
+ ],
+ "mi4f7fae9b": [
+  "-protein-snack"
+ ],
+ "mi8870debc": [
+  "-protein-snack"
+ ],
+ "mic83f5929": [
+  "-protein-snack"
+ ],
+ "mi83be60e7": [
+  "-protein-snack"
+ ],
+ "mi9600f208": [
+  "-protein-snack"
+ ],
+ "mi302bc691": [
+  "-protein-snack"
+ ],
+ "mi9c97a01d": [
+  "-protein-snack"
+ ],
+ "mi00907d7a": [
+  "-protein-snack"
+ ],
+ "mib77d659d": [
+  "-protein-snack"
+ ],
+ "mi0a0407c9": [
+  "-protein-snack"
+ ],
+ "co252bf6b0": [
+  "-protein-snack"
+ ],
+ "co7e7908ed": [
+  "-protein-snack"
+ ],
+ "co22f8774a": [
+  "-protein-snack"
+ ],
+ "coc7f25fd2": [
+  "-protein-snack"
+ ],
+ "co556ee5d0": [
+  "-protein-snack"
+ ],
+ "co07bec72f": [
+  "-protein-snack"
+ ],
+ "co8daa7be4": [
+  "-protein-snack"
+ ],
+ "co926876c6": [
+  "-protein-snack"
+ ],
+ "ala50f72b3": [
+  "-protein-snack"
+ ],
+ "al55bb1128": [
+  "-protein-snack"
+ ],
+ "ala6813bae": [
+  "-protein-snack"
+ ],
+ "li8c3621cb": [
+  "-protein-snack"
+ ],
+ "li5c755af8": [
+  "-protein-snack"
+ ],
+ "li66d6e34a": [
+  "-protein-snack"
+ ],
+ "libb4c4b58": [
+  "-protein-snack"
+ ],
+ "li7332216a": [
+  "-protein-snack"
+ ],
+ "lic58866c7": [
+  "-protein-snack"
+ ],
+ "de403f04a0": [
+  "-protein-snack"
+ ],
+ "ded7529366": [
+  "-protein-snack"
+ ],
+ "mi63cc7902": [
+  "-salami",
+  "saucisson"
+ ],
+ "co636575fa": [
+  "salami"
+ ],
+ "co7d5c081a": [
+  "salami"
+ ],
+ "co9d8d5020": [
+  "salami"
+ ],
+ "li366d1c06": [
+  "-landjaeger",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "li39c79d60": [
+  "-landjaeger",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "mi8fd92a45": [
+  "-landjaeger",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "mi5f8c4c5e": [
+  "-landjaeger",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "ale289c918": [
+  "bratwurst",
+  "cervelat",
+  "fleischkaese",
+  "salami",
+  "wienerli"
+ ],
+ "li38997f65": [
+  "wienerli"
+ ],
+ "cob69245a4": [
+  "trockenfleisch"
+ ],
+ "cod1b00513": [
+  "trockenfleisch"
+ ],
+ "co241ad0e3": [
+  "trockenfleisch"
+ ],
+ "co03a34f73": [
+  "lyoner"
+ ],
+ "co2cba491f": [
+  "lyoner"
+ ],
+ "mic0a1efaf": [
+  "emmentaler"
+ ],
+ "mi96384b90": [
+  "raclette"
+ ],
+ "mi28199f74": [
+  "raclette"
+ ],
+ "cob5c8bf04": [
+  "gruyere"
+ ],
+ "co75b352cc": [
+  "appenzeller"
+ ],
+ "li3ca07774": [
+  "appenzeller"
+ ],
+ "coddc2eab4": [
+  "blauschimmel",
+  "weichkaese"
+ ],
+ "mi3eb5b006": [
+  "blauschimmel"
+ ],
+ "co967ae999": [
+  "blauschimmel"
+ ],
+ "co52561acc": [
+  "blauschimmel"
+ ],
+ "cofd1d7dcf": [
+  "blauschimmel"
+ ],
+ "al6b9d6a34": [
+  "blauschimmel"
+ ],
+ "lia732b15f": [
+  "blauschimmel"
+ ],
+ "cob7283d9c": [
+  "blauschimmel"
+ ],
+ "co1c9005f8": [
+  "blauschimmel"
+ ],
+ "co23cec99a": [
+  "antipasti"
+ ],
+ "mica090b62": [
+  "salatkaese"
+ ],
+ "co7b1037b3": [
+  "sbrinz"
+ ],
+ "micb2002be": [
+  "sbrinz"
+ ],
+ "li837ea0bc": [
+  "streichfrischkaese"
+ ],
+ "co91512c86": [
+  "reibkaese"
+ ],
+ "cod59b9761": [
+  "reibkaese"
+ ],
+ "co862d4ff4": [
+  "reibkaese"
+ ],
+ "cod9c6b86e": [
+  "reibkaese"
+ ],
+ "coc9a843bd": [
+  "reibkaese"
+ ],
+ "co4b9265b1": [
+  "reibkaese"
+ ],
+ "co663f29d2": [
+  "reibkaese"
+ ],
+ "al958722e7": [
+  "reibkaese"
+ ],
+ "ald8207a66": [
+  "reibkaese"
+ ],
+ "al319592dc": [
+  "reibkaese"
+ ],
+ "al8a402423": [
+  "reibkaese"
+ ],
+ "al96e007fc": [
+  "reibkaese"
+ ],
+ "li99d0be28": [
+  "reibkaese"
+ ],
+ "li75278cc5": [
+  "reibkaese"
+ ],
+ "lie47c793d": [
+  "reibkaese"
+ ],
+ "li7b14f8dd": [
+  "reibkaese"
+ ],
+ "co7ff502ff": [
+  "drinkmilch",
+  "vollmilch"
+ ],
+ "co523de608": [
+  "drinkmilch"
+ ],
+ "de93c7678a": [
+  "drinkmilch"
+ ],
+ "al6e8d40e9": [
+  "drinkmilch"
+ ],
+ "co906a8471": [
+  "sauerrahm"
+ ],
+ "liba1b504c": [
+  "sauerrahm"
+ ],
+ "mia783de65": [
+  "joghurt-griechisch"
+ ],
+ "debe372aa8": [
+  "joghurt-griechisch"
+ ],
+ "co78a03c8e": [
+  "joghurt-griechisch"
+ ],
+ "mi28383cc5": [
+  "joghurt"
+ ],
+ "mi081877da": [
+  "joghurt"
+ ],
+ "mi12c402e3": [
+  "joghurt"
+ ],
+ "midd653443": [
+  "joghurt"
+ ],
+ "cobb62d092": [
+  "joghurt"
+ ],
+ "coac205f41": [
+  "birchermuesli",
+  "kefir",
+  "milchreis"
+ ],
+ "co97d0cdb3": [
+  "creme-brulee"
+ ],
+ "co67f582df": [
+  "panna-cotta"
+ ],
+ "co48b0093d": [
+  "mousse"
+ ],
+ "alae297f72": [
+  "protein-joghurt"
+ ],
+ "de138018c2": [
+  "protein-joghurt"
+ ],
+ "def0c94bc5": [
+  "protein-joghurt"
+ ],
+ "al29cadd70": [
+  "protein-joghurt"
+ ],
+ "alc44306c0": [
+  "protein-joghurt"
+ ],
+ "li6a888449": [
+  "lassi"
+ ],
+ "co75aad077": [
+  "freilandeier"
+ ],
+ "li06ec0fb3": [
+  "brot"
+ ],
+ "alf7e575a9": [
+  "pangasius"
+ ],
+ "de1a2590d1": [
+  "pangasius"
+ ],
+ "mi0977a5c8": [
+  "pangasius"
+ ],
+ "mi8c236168": [
+  "pangasius"
+ ],
+ "mic1faf1b4": [
+  "salami"
+ ],
+ "mid5409bbf": [
+  "salami"
+ ],
+ "mi01cf4169": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "mi8d99e463": [
+  "poulet-aufschnitt",
+  "salami"
+ ],
+ "mi5771b904": [
+  "poulet-aufschnitt",
+  "salami"
+ ],
+ "al55e1605b": [
+  "chorizo",
+  "rohschinken",
+  "salami"
+ ],
+ "al49153327": [
+  "rohschinken"
+ ],
+ "mida78b115": [
+  "schinken"
+ ],
+ "co593d2ad2": [
+  "mortadella"
+ ],
+ "al438f5c06": [
+  "trockenfleisch"
+ ],
+ "mi17032a11": [
+  "trockenfleisch"
+ ],
+ "mib51b6da9": [
+  "trockenfleisch"
+ ],
+ "mi19e61e53": [
+  "trockenfleisch"
+ ],
+ "co63536383": [
+  "trockenfleisch"
+ ],
+ "al0c208dd8": [
+  "trockenfleisch"
+ ],
+ "mia1ba1d4b": [
+  "speck"
+ ],
+ "aldcf126d7": [
+  "speck"
+ ],
+ "alec2f8d66": [
+  "speck"
+ ],
+ "al5f24ef47": [
+  "speck"
+ ],
+ "al8440f8eb": [
+  "chorizo",
+  "poulet-aufschnitt"
+ ],
+ "co94365373": [
+  "cervelat"
+ ],
+ "mib353b8be": [
+  "bratwurst"
+ ],
+ "codd0e7846": [
+  "bratwurst"
+ ],
+ "al4ba0e1fa": [
+  "bratwurst"
+ ],
+ "al921a957e": [
+  "bratwurst"
+ ],
+ "albd35e578": [
+  "bratwurst"
+ ],
+ "alcdf324f2": [
+  "bratwurst"
+ ],
+ "co92b26951": [
+  "cipollata"
+ ],
+ "ale52dd822": [
+  "wienerli"
+ ],
+ "alb42f19db": [
+  "lyoner",
+  "wienerli"
+ ],
+ "mi28e12b1f": [
+  "lyoner"
+ ],
+ "co53445c20": [
+  "lyoner"
+ ],
+ "co1996aa3f": [
+  "lyoner",
+  "poulet-aufschnitt"
+ ],
+ "mi69b1ae04": [
+  "poulet-aufschnitt"
+ ],
+ "mie748bdc5": [
+  "fleischkaese"
+ ],
+ "cof880e99c": [
+  "fleischkaese"
+ ],
+ "li2b03899c": [
+  "fleischkaese"
+ ],
+ "coa911d7f2": [
+  "drinkmilch"
+ ],
+ "mi54adbaf6": [
+  "buttermilch"
+ ],
+ "miefb0b1db": [
+  "buttermilch"
+ ],
+ "lif22e711b": [
+  "buttermilch"
+ ],
+ "li00451d9a": [
+  "butter"
+ ],
+ "coc61d7bcd": [
+  "brie"
+ ],
+ "coeed6b628": [
+  "brie"
+ ],
+ "cod19c5966": [
+  "kaesesnacks"
+ ],
+ "co0b2f6cae": [
+  "raclette"
+ ],
+ "cocab2144f": [
+  "fondue",
+  "vacherin"
+ ],
+ "coc55abcd3": [
+  "fondue"
+ ],
+ "co6c90f2ca": [
+  "feta"
+ ],
+ "co3de8a1b5": [
+  "halloumi"
+ ],
+ "co7e65a47e": [
+  "halloumi"
+ ],
+ "mie6cbf6cc": [
+  "burrata"
+ ],
+ "co29a8a206": [
+  "burrata"
+ ],
+ "mi8d8964ba": [
+  "salatkaese"
+ ],
+ "coa3d3e85a": [
+  "manchego"
+ ],
+ "co577bb3d4": [
+  "ziegenkaese"
+ ],
+ "co4068e0bf": [
+  "ziegenkaese"
+ ],
+ "mica811904": [
+  "ziegenkaese"
+ ],
+ "mi64979310": [
+  "pecorino"
+ ],
+ "mid1931e3e": [
+  "bergkaese",
+  "protein-snack"
+ ],
+ "co4ab8ac50": [
+  "bergkaese",
+  "halbhartkaese"
+ ],
+ "mid6f9068d": [
+  "halbhartkaese"
+ ],
+ "coda802e73": [
+  "tomme"
+ ],
+ "coe22e62f4": [
+  "schmelzkaese"
+ ],
+ "mi3160b12f": [
+  "mascarpone"
+ ],
+ "coba9a446e": [
+  "mascarpone"
+ ],
+ "miba09ba28": [
+  "mascarpone"
+ ],
+ "mia2c20d94": [
+  "mascarpone"
+ ],
+ "co72f8bfc2": [
+  "huettenkaese",
+  "protein-snack"
+ ],
+ "co1df191e6": [
+  "huettenkaese"
+ ],
+ "mif4d3541f": [
+  "huettenkaese"
+ ],
+ "mi58f872b3": [
+  "huettenkaese"
+ ],
+ "co308d6c97": [
+  "huettenkaese",
+  "streichfrischkaese"
+ ],
+ "mi85c6d055": [
+  "huettenkaese",
+  "streichfrischkaese"
+ ],
+ "co31d824e3": [
+  "streichfrischkaese"
+ ],
+ "co7114170c": [
+  "streichfrischkaese"
+ ],
+ "li82a9f454": [
+  "protein-joghurt",
+  "skyr"
+ ],
+ "mi0040be01": [
+  "protein-joghurt",
+  "skyr"
+ ],
+ "lia3f9b34d": [
+  "joghurtdrink",
+  "skyr"
+ ],
+ "co3a1b6e1e": [
+  "petit-suisse",
+  "quark"
+ ],
+ "mi08a10007": [
+  "joghurt",
+  "joghurt-griechisch"
+ ],
+ "mi15fb0de7": [
+  "joghurt",
+  "joghurtdrink"
+ ],
+ "mi4893a93e": [
+  "birchermuesli"
+ ],
+ "co87775bd8": [
+  "tiramisu"
+ ],
+ "mie8075d16": [
+  "mousse"
+ ],
+ "mic5026671": [
+  "mousse"
+ ],
+ "mie7a5940c": [
+  "pudding"
+ ],
+ "mie374e5dd": [
+  "pudding"
+ ],
+ "mi9272e196": [
+  "milchreis"
+ ],
+ "mie7211929": [
+  "milchreis"
+ ],
+ "cof440c2f0": [
+  "milchreis"
+ ],
+ "li46fa4fcd": [
+  "milchreis"
+ ],
+ "mi1dfaae9a": [
+  "lassi"
+ ],
+ "mi287246ea": [
+  "lassi"
+ ],
+ "al38f03831": [
+  "protein-pulver"
+ ],
+ "mi3bea3585": [
+  "freilandeier"
+ ],
+ "mie20268e5": [
+  "freilandeier",
+  "gekochte-eier"
+ ],
+ "mi96833f15": [
+  "lachs"
+ ],
+ "co0e83f180": [
+  "lachs"
+ ],
+ "li31e4117e": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "mid6c4d555": [
+  "fischstaebchen",
+  "lachs"
+ ],
+ "mic5d9b2da": [
+  "sardinen",
+  "thunfisch"
+ ],
+ "coede6d92b": [
+  "thunfisch"
+ ],
+ "co60b636d9": [
+  "thunfisch"
+ ],
+ "co09b620e1": [
+  "thunfisch"
+ ],
+ "li2f85cd6d": [
+  "thunfisch"
+ ],
+ "al5fcb7c32": [
+  "crevetten"
+ ],
+ "li9b520ce3": [
+  "crevetten"
+ ],
+ "mi0e34bd9d": [
+  "forelle"
+ ],
+ "al17801f00": [
+  "forelle"
+ ],
+ "li97b92461": [
+  "fischstaebchen",
+  "kabeljau"
+ ],
+ "mi4960c032": [
+  "fischstaebchen",
+  "kabeljau"
+ ],
+ "li68181d28": [
+  "crevetten",
+  "lachs",
+  "pangasius"
+ ],
+ "li69e5ee95": [
+  "kabeljau",
+  "thunfisch"
+ ],
+ "co9d9533eb": [
+  "kabeljau",
+  "muscheln",
+  "thunfisch"
+ ],
+ "liae45b8f8": [
+  "muscheln",
+  "sardinen",
+  "suesswasserfisch"
+ ],
+ "coe2dabb40": [
+  "lachs"
+ ],
+ "mi4595cc74": [
+  "sardinen"
+ ],
+ "cocf0b8ac3": [
+  "sardinen"
+ ],
+ "al19527124": [
+  "sardinen"
+ ],
+ "micb98a649": [
+  "pangasius"
+ ],
+ "al96e78ee8": [
+  "pangasius"
+ ],
+ "co5d27d719": [
+  "fischstaebchen",
+  "pangasius"
+ ],
+ "mi4a4a94ac": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "mi81e904c4": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "mib457478d": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "mi7fd4fe3f": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "mi287d2a1e": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co5482235b": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co0d6da402": [
+  "-landjaeger",
+  "wurstsnacks"
+ ],
+ "co2f150f5f": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co01d08e7f": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co5a6fbbd0": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "al014f845a": [
+  "-poulet-aufschnitt",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "al88a53e37": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "lia2be1628": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "def78cbad6": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "mi7352de27": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co5ff0e53f": [
+  "wurstsnacks"
+ ],
+ "co9d8a9217": [
+  "-landjaeger",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co89e71127": [
+  "-landjaeger",
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co2df07800": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co1809ae93": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co602b28e1": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "co11c530a7": [
+  "-salami",
+  "wurstsnacks"
+ ],
+ "mi773db1b7": [
+  "-lyoner",
+  "braten"
+ ],
+ "cod74a0160": [
+  "-lyoner",
+  "braten"
+ ],
+ "co84dc0077": [
+  "-lyoner",
+  "braten"
+ ],
+ "co205ba834": [
+  "-lyoner",
+  "braten"
+ ],
+ "lidc9893de": [
+  "-lyoner",
+  "braten"
+ ],
+ "co457cbac7": [
+  "-lyoner",
+  "braten"
+ ],
+ "miaab29742": [
+  "-lyoner",
+  "braten"
+ ],
+ "mi101791e7": [
+  "-lyoner",
+  "braten"
+ ],
+ "coc987714c": [
+  "-lyoner",
+  "braten"
+ ],
+ "co43549c70": [
+  "-lyoner",
+  "braten"
+ ],
+ "coe008dcbc": [
+  "-lyoner",
+  "braten"
+ ],
+ "co211dd515": [
+  "-lyoner",
+  "braten"
+ ],
+ "co31feecf9": [
+  "-lyoner",
+  "braten"
+ ],
+ "co6293421c": [
+  "-poulet-aufschnitt",
+  "braten"
+ ],
+ "co778edde9": [
+  "-lyoner",
+  "sulz"
+ ],
+ "co653ca513": [
+  "-lyoner",
+  "sulz"
+ ],
+ "co340911b6": [
+  "-lyoner",
+  "sulz"
+ ],
+ "cofc7b77f0": [
+  "-lyoner",
+  "sulz"
+ ],
+ "co17b320e7": [
+  "-lyoner",
+  "sulz"
+ ],
+ "co44533ceb": [
+  "-lyoner",
+  "sulz"
+ ],
+ "mi188d330e": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "mi84718950": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "co9f8fade4": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "co8a60e00e": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "co35ffac99": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "co327c0ab8": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "mi669b6f03": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "mi6b909107": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "coed2fa7dc": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "deecdd168a": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "co63651a9c": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "co96949b29": [
+  "-butter",
+  "streichfett"
+ ],
+ "mib3cc3058": [
+  "-butter",
+  "streichfett"
+ ],
+ "li5bd3d24b": [
+  "-butter",
+  "streichfett"
+ ],
+ "coed8a233c": [
+  "-butter",
+  "streichfett"
+ ],
+ "cobf14ed0f": [
+  "-butter",
+  "streichfett"
+ ],
+ "al989c1bc9": [
+  "-butter",
+  "streichfett"
+ ],
+ "cof942caae": [
+  "-butter",
+  "streichfett"
+ ],
+ "lib01af6a7": [
+  "-rahm",
+  "kochcreme"
+ ],
+ "coef34db74": [
+  "-rahm",
+  "kochcreme"
+ ],
+ "coebf26721": [
+  "-rahm",
+  "kochcreme"
+ ],
+ "mia2bd8cda": [
+  "-rahm",
+  "kochcreme"
+ ],
+ "lifd7b803e": [
+  "-rahm",
+  "kochcreme"
+ ],
+ "co3f4a9c89": [
+  "-butter",
+  "kochcreme"
+ ],
+ "micfbf76f9": [
+  "-butter",
+  "kochcreme"
+ ],
+ "mi17e20348": [
+  "-vacherin",
+  "vacherin-mont-dor"
+ ],
+ "mi30fb950f": [
+  "-vacherin",
+  "vacherin-mont-dor"
+ ],
+ "co1a2d9935": [
+  "-vacherin",
+  "vacherin-mont-dor"
+ ],
+ "co311c3668": [
+  "-vacherin",
+  "vacherin-mont-dor"
+ ],
+ "lidf989317": [
+  "-vacherin",
+  "vacherin-mont-dor"
+ ],
+ "de0a7200ce": [
+  "-vacherin",
+  "vacherin-mont-dor"
+ ],
+ "mib584e8d8": [
+  "-caffe-latte",
+  "kaffeepulver"
+ ],
+ "al5ed7d9af": [
+  "-caffe-latte",
+  "kaffeepulver"
+ ],
+ "al427a0ff4": [
+  "-caffe-latte",
+  "kaffeepulver"
+ ],
+ "li52e95bf6": [
+  "-caffe-latte",
+  "kaffeepulver"
+ ],
+ "licdc255fa": [
+  "-caffe-latte",
+  "kaffeepulver"
+ ],
+ "ald819fc29": [
+  "-caffe-latte",
+  "kaffeepulver"
+ ],
+ "albd83a4eb": [
+  "-caffe-latte",
+  "kaffeepulver"
+ ],
+ "miaa8acc6a": [
+  "rauchlachs"
+ ],
+ "alb537f5ce": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "de65e1d7e8": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "mi36c90d3c": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "mib1589b75": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "mi0cc63a7a": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co6bc206be": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "coa20fc8a0": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "cof0367235": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co057a441b": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co063e574f": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "cocc576132": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co20b3858e": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co3388d3c3": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co06570093": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co4c366a45": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co1c7854ce": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co23c120e6": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co606f44dc": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co07b87b36": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co37bb33a5": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "codb6c4828": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co87332226": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "al2637014d": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "al40a7982a": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "alc76955a0": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "al7192341f": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "libe48f4b1": [
+  "rauchlachs"
+ ],
+ "li27aa132e": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "de0b28b52f": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co95ae401d": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "co18a0f7ce": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "mi39fccf07": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "mi4357d2c6": [
+  "-lachs",
+  "rauchlachs"
+ ],
+ "li96d2d52b": [
+  "-schinkengipfeli",
+  "strudel"
+ ],
+ "coade9502c": [
+  "-schinkengipfeli",
+  "strudel"
+ ],
+ "de37e50764": [
+  "strudel"
+ ],
+ "cofaeaa2cc": [
+  "strudel"
+ ],
+ "li26fd33dc": [
+  "strudel"
+ ],
+ "mibf3159fb": [
+  "strudel"
+ ],
+ "mi240a82d8": [
+  "strudel"
+ ],
+ "coc6ab7e11": [
+  "strudel"
+ ],
+ "co87be339a": [
+  "strudel"
+ ],
+ "mi1e6f5e5b": [
+  "-schnitzel",
+  "vegi-schnitzel"
+ ],
+ "mi10fa9558": [
+  "-schnitzel",
+  "vegi-schnitzel"
+ ],
+ "mi6d7d57ea": [
+  "-schnitzel",
+  "vegi-schnitzel"
+ ],
+ "mi81d84f59": [
+  "-schnitzel",
+  "vegi-schnitzel"
+ ],
+ "mi8e398bbb": [
+  "-schnitzel",
+  "vegi-schnitzel"
+ ],
+ "mi00fffcb6": [
+  "-fleischmenues",
+  "vegi-schnitzel"
+ ],
+ "cobd1f057d": [
+  "-schnitzel",
+  "vegi-schnitzel"
+ ],
+ "co1ad138f2": [
+  "vegi-schnitzel"
+ ],
+ "mi58f26423": [
+  "vegi-schnitzel"
+ ],
+ "mi9a30b81f": [
+  "vegi-schnitzel"
+ ],
+ "li18f84f79": [
+  "-pralinen",
+  "dragees"
+ ],
+ "lic70cc199": [
+  "-pralinen",
+  "-schokoriegel",
+  "dragees"
+ ],
+ "alc51774c8": [
+  "-pralinen",
+  "dragees"
+ ],
+ "cob5c67c99": [
+  "-pralinen",
+  "dragees"
+ ],
+ "co4fb8ab9e": [
+  "-pralinen",
+  "dragees"
+ ],
+ "mi7ce3ea37": [
+  "-pralinen",
+  "dragees"
+ ],
+ "mi92dfc219": [
+  "-pralinen",
+  "dragees"
+ ],
+ "mi9a788dee": [
+  "-pralinen",
+  "dragees"
+ ],
+ "midd79312b": [
+  "-pralinen",
+  "dragees"
+ ],
+ "mi12ac8e49": [
+  "-pralinen",
+  "dragees"
+ ],
+ "li72ec44cc": [
+  "-milchschokolade",
+  "dragees"
+ ],
+ "mi053a2aea": [
+  "dragees"
+ ],
+ "mi45be58c6": [
+  "dragees"
+ ],
+ "li253748e6": [
+  "-pralinen",
+  "schokokuesse"
+ ],
+ "co2dcc8e38": [
+  "-pralinen",
+  "schokokuesse"
+ ],
+ "co788a8f98": [
+  "-schokoriegel",
+  "schokokuesse"
+ ],
+ "lie99e68d1": [
+  "-pralinen",
+  "schokokuesse"
+ ],
+ "co5c2485fc": [
+  "-schokoriegel",
+  "schokokuesse"
+ ],
+ "mif528306d": [
+  "schokokuesse"
+ ],
+ "mia33c6fb6": [
+  "schokokuesse"
+ ],
+ "mi8dc1a7c0": [
+  "schokokuesse"
+ ],
+ "mi090b878a": [
+  "schokokuesse"
+ ],
+ "al5dce33a5": [
+  "-milchschokolade",
+  "-weisse-schokolade",
+  "backschokolade"
+ ],
+ "li86cb7419": [
+  "-milchschokolade",
+  "backschokolade"
+ ],
+ "mia16c6a0f": [
+  "-weisse-schokolade",
+  "backschokolade"
+ ],
+ "miace42c06": [
+  "backschokolade"
+ ],
+ "mi77c5fb73": [
+  "backschokolade"
+ ],
+ "mi61b80304": [
+  "-waffeln",
+  "reiswaffeln"
+ ],
+ "co0c0306c9": [
+  "-waffeln",
+  "reiswaffeln"
+ ],
+ "mic57f1e7b": [
+  "-waffeln",
+  "reiswaffeln"
+ ],
+ "co8c8ace83": [
+  "-chips",
+  "reiswaffeln"
+ ],
+ "co28abf932": [
+  "reiswaffeln"
+ ],
+ "de4a27defa": [
+  "-caramel",
+  "kaubonbons"
+ ],
+ "mi11332638": [
+  "kaubonbons"
+ ],
+ "mi8ab2291e": [
+  "kaubonbons"
+ ],
+ "mieb0dc3ea": [
+  "kaubonbons"
+ ],
+ "mi8b33185d": [
+  "-ravioli",
+  "ravioli-dose"
+ ],
+ "mid1b14518": [
+  "-ravioli",
+  "ravioli-dose"
+ ],
+ "mi507fadc3": [
+  "-ravioli",
+  "ravioli-dose"
+ ],
+ "co48b39bd2": [
+  "-ravioli",
+  "ravioli-dose"
+ ],
+ "co79a5b115": [
+  "-ravioli",
+  "ravioli-dose"
+ ],
+ "co3e5ddcf2": [
+  "-ravioli",
+  "ravioli-dose"
+ ],
+ "co1a119508": [
+  "-ravioli",
+  "ravioli-dose"
+ ],
+ "cod0d2a521": [
+  "-ravioli",
+  "ravioli-dose"
+ ],
+ "deb0eb8173": [
+  "-ravioli",
+  "ravioli-dose"
+ ],
+ "co28573aaa": [
+  "-ravioli",
+  "ravioli-dose"
+ ],
+ "co2fe5684c": [
+  "bolognese",
+  "pastasauce"
+ ],
+ "li850d70e7": [
+  "carbonara",
+  "fertigsauce"
+ ],
+ "de01273d88": [
+  "-pouletsandwich",
+  "burger"
+ ],
+ "coc6e179bb": [
+  "-fleischsandwich",
+  "burger"
+ ],
+ "co5db4c22d": [
+  "-fleischsandwich",
+  "burger"
+ ],
+ "coe6867fcb": [
+  "-fleischsandwich",
+  "burger"
+ ],
+ "mia90abd3b": [
+  "-kaesesalat"
+ ],
+ "li760cf4df": [
+  "-kaesesalat",
+  "antipasti"
+ ],
+ "cof0d8a308": [
+  "-fischsalat",
+  "hering"
+ ],
+ "mifc72eb76": [
+  "-quiche",
+  "teigplaetzli"
+ ],
+ "mia310082d": [
+  "-schinkengipfeli",
+  "butterteig"
+ ],
+ "co41396f45": [
+  "-pasteten",
+  "schinkengipfeli"
+ ],
+ "mi3e8388ad": [
+  "-chips",
+  "kaesesnacks"
+ ],
+ "ald0c1e2b9": [
+  "-guetzli",
+  "chips"
+ ],
+ "al306a15a2": [
+  "-brot",
+  "chips"
+ ],
+ "al119649aa": [
+  "-nuggets",
+  "kaesesnacks"
+ ],
+ "ded7281208": [
+  "-nuggets",
+  "kaesesnacks"
+ ],
+ "co65209b4f": [
+  "-nuggets",
+  "kaesesnacks"
+ ],
+ "mi1698eb0b": [
+  "-nuggets",
+  "kaesesnacks"
+ ],
+ "co4230d3cd": [
+  "-schokoriegel",
+  "riegel"
+ ],
+ "co3b5f2d92": [
+  "-ramen",
+  "kartoffelprodukte",
+  "pastagerichte"
+ ],
+ "mi56328f7b": [
+  "-poke"
+ ],
+ "miff34038c": [
+  "-asia-gerichte"
+ ],
+ "mi1183c816": [
+  "-flammkuchen",
+  "butterteig"
+ ],
+ "co1359c0f1": [
+  "-tortellini",
+  "ravioli"
+ ],
+ "li384c47ef": [
+  "-pastagerichte",
+  "lasagne"
+ ],
+ "co13f91a96": [
+  "-pastagerichte",
+  "lasagne"
+ ],
+ "co0457bade": [
+  "-pastagerichte",
+  "lasagne"
+ ],
+ "mib7ba9254": [
+  "-pastagerichte",
+  "fleischmenues"
+ ],
+ "lid5daefac": [
+  "-pastagerichte",
+  "ravioli"
+ ],
+ "li1db3174d": [
+  "-pastagerichte",
+  "ravioli"
+ ],
+ "co30d95b12": [
+  "-fleischmenues",
+  "pastagerichte"
+ ],
+ "micb13e9f9": [
+  "-pasteten",
+  "fleischkonserven"
+ ],
+ "mica6085af": [
+  "-pasteten",
+  "fleischkonserven"
+ ],
+ "co16516d43": [
+  "-pasteten",
+  "fleischkonserven"
+ ],
+ "coa3f20da8": [
+  "-pasteten",
+  "fleischkonserven"
+ ],
+ "co36a40e5b": [
+  "-schnitzel",
+  "fleischmenues"
+ ],
+ "ale5fe2990": [
+  "-suppen",
+  "bouillon"
+ ],
+ "al7f03eef6": [
+  "-suppen",
+  "bouillon"
+ ],
+ "li33a4825f": [
+  "-suppen"
+ ],
+ "mi6117e9fe": [
+  "-suppen"
+ ],
+ "co9520dc8a": [
+  "-carbonara",
+  "fertigsauce"
+ ],
+ "cobce86222": [
+  "-carbonara",
+  "fertigsauce"
+ ],
+ "alc3c07e24": [
+  "-fertigsauce",
+  "carbonara"
+ ],
+ "alfeff670e": [
+  "-salatsauce",
+  "dips"
+ ],
+ "de3a14eadc": [
+  "-glace-becher",
+  "glace-torte"
+ ],
+ "alf4235c8a": [
+  "-glace-becher",
+  "glace-torte"
+ ],
+ "al519247e5": [
+  "-milchschokolade",
+  "pralinen"
+ ],
+ "co9ad7445b": [
+  "-weisse-schokolade"
+ ],
+ "li7bf154b8": [
+  "-pralinen",
+  "schokoriegel"
+ ],
+ "co65dc07f9": [
+  "-pralinen",
+  "schokoriegel"
+ ],
+ "ala0bc3880": [
+  "-schokoriegel",
+  "waffeln"
+ ],
+ "mi9289ad45": [
+  "-schokoriegel",
+  "riegel"
+ ],
+ "li9f4ffe7b": [
+  "-caramel",
+  "pralinen"
+ ],
+ "cof86058db": [
+  "-guetzli",
+  "butterteig"
+ ],
+ "mi485a1dd1": [
+  "-guetzli",
+  "butterteig"
+ ],
+ "miceb15e26": [
+  "-guetzli",
+  "butterteig"
+ ],
+ "midf527d52": [
+  "-guetzli",
+  "butterteig"
+ ],
+ "mib63c6025": [
+  "-guetzli",
+  "butterteig"
+ ],
+ "mib25e8aa2": [
+  "-guetzli",
+  "butterteig"
+ ],
+ "mic45e23cc": [
+  "-butterteig"
+ ],
+ "mieab74bb1": [
+  "-brioche",
+  "kuchen"
+ ],
+ "li65e48c69": [
+  "fleischsandwich"
+ ],
+ "licfb442b9": [
+  "fleischsandwich"
+ ],
+ "al830fba86": [
+  "fleischsandwich"
+ ],
+ "li042193f0": [
+  "schinkensandwich"
+ ],
+ "mibfde683a": [
+  "lachssandwich"
+ ],
+ "mi22fa6ac5": [
+  "burger"
+ ],
+ "co624346ef": [
+  "kaesesandwich"
+ ],
+ "coa301ad01": [
+  "thonsalat"
+ ],
+ "li33eba28a": [
+  "eiersalat"
+ ],
+ "dedaa176f0": [
+  "eiersalat"
+ ],
+ "de22c05c81": [
+  "eiersalat"
+ ],
+ "lifb83e180": [
+  "kaesesalat"
+ ],
+ "mi0c9de47d": [
+  "kaesesalat"
+ ],
+ "de98825fc4": [
+  "fischsalat"
+ ],
+ "mic26fbfa3": [
+  "fleischmenues"
+ ],
+ "coc37fb902": [
+  "fleischmenues",
+  "pastagerichte"
+ ],
+ "mi5b04a860": [
+  "fleischmenues"
+ ],
+ "coc4ac2d31": [
+  "fleischmenues"
+ ],
+ "co44f49410": [
+  "fleischmenues"
+ ],
+ "li4e4645cb": [
+  "pastagerichte"
+ ],
+ "co1130b84a": [
+  "ravioli"
+ ],
+ "mi3c0cbf4c": [
+  "suppen"
+ ],
+ "cof96970c2": [
+  "suppen"
+ ],
+ "co46952de0": [
+  "suppen"
+ ],
+ "co60abd847": [
+  "suppen"
+ ],
+ "li5303ad71": [
+  "schnitzel"
+ ],
+ "al9eec7f31": [
+  "hackbaellchen"
+ ],
+ "mic12d52ca": [
+  "pastasauce"
+ ],
+ "mie2ffc524": [
+  "fertigsauce"
+ ],
+ "mi94cf5eb7": [
+  "fertigsauce"
+ ],
+ "coc8d7ad8b": [
+  "fertigsauce"
+ ],
+ "co44d95095": [
+  "pastasauce"
+ ],
+ "alf682fca9": [
+  "dips"
+ ],
+ "mic372f810": [
+  "dips"
+ ],
+ "mi4f3a76f8": [
+  "glace-becher"
+ ],
+ "cob83f173e": [
+  "glace-becher"
+ ],
+ "co8c609a13": [
+  "glace-becher"
+ ],
+ "co652eb8b0": [
+  "glace-becher"
+ ],
+ "li0e0f40b9": [
+  "glace-becher"
+ ],
+ "de5c25739f": [
+  "glace-becher"
+ ],
+ "de799a0e4f": [
+  "glace-becher"
+ ],
+ "co40fa8126": [
+  "glace-vanille"
+ ],
+ "al3068bb17": [
+  "glace-vanille"
+ ],
+ "mi3fb2f700": [
+  "glace-vanille"
+ ],
+ "mi1cd5186d": [
+  "glace-vanille"
+ ],
+ "li69e3dd98": [
+  "schokoriegel"
+ ],
+ "lieae3e7c3": [
+  "schokoriegel"
+ ],
+ "mibca09b89": [
+  "waffeln"
+ ],
+ "mifb21139f": [
+  "waffeln"
+ ],
+ "mia5537ea6": [
+  "waffeln"
+ ],
+ "mi81473e82": [
+  "brot"
+ ],
+ "co20e347cd": [
+  "burger"
+ ],
+ "de84035344": [
+  "lachssandwich",
+  "thonsandwich"
+ ],
+ "co06137b92": [
+  "lachssandwich"
+ ],
+ "li59ae31c6": [
+  "kaesesnacks"
+ ],
+ "co41190586": [
+  "kaesesnacks"
+ ],
+ "lib4e9bc6e": [
+  "riegel"
+ ],
+ "ale3cf60ce": [
+  "schinkengipfeli"
+ ],
+ "lifff9b7cc": [
+  "schinkengipfeli"
+ ],
+ "mi159f67fe": [
+  "brot"
+ ],
+ "co962bc12d": [
+  "brot"
+ ],
+ "lia81fcc3f": [
+  "brot"
+ ],
+ "li20ca558f": [
+  "brot"
+ ],
+ "mi1f6ee127": [
+  "brot"
+ ],
+ "co6d6fcfa0": [
+  "guetzli"
+ ],
+ "mi135f0f5c": [
+  "suppen"
+ ],
+ "coe321a571": [
+  "suppen"
+ ],
+ "li10781cac": [
+  "suppen"
+ ],
+ "co34141bf2": [
+  "hackbaellchen"
+ ],
+ "mi77bb5e29": [
+  "hackbaellchen"
+ ],
+ "de05dd12fa": [
+  "hackbaellchen"
+ ],
+ "mi45515850": [
+  "pasteten"
+ ],
+ "mie2dd45fa": [
+  "pastagerichte"
+ ],
+ "li6204ced4": [
+  "kartoffelprodukte"
+ ],
+ "coc9ec3407": [
+  "kartoffelprodukte"
+ ],
+ "co892466cd": [
+  "kartoffelprodukte"
+ ],
+ "coebe91d7a": [
+  "risotto"
+ ],
+ "co7dfd202d": [
+  "kuchen"
+ ],
+ "mi4fbeefcb": [
+  "nussaufstrich"
+ ],
+ "co2a8f0c65": [
+  "joghurt"
  ]
 }

@@ -14,7 +14,7 @@ const CLEAR = new Set("brie camembert mozzarella gruyere emmentaler raclette fon
 /** What someone needs or chose on purpose, and uses that differ: both must have it or neither */
 const NEEDS = [
   /\b(laktosefrei\w*|lactose|aha|free from)\b/, /\bglutenfrei\w*\b/, /\b(high )?protein\b/, /\b(ziege\w*|geiss\w*|schaf\w*|buffel\w*|bufala)\b/, /\bvega(n|ne|nes)\b/,
-  /\b(tiefgekuhlt|tk)\b/, /\bchinoise\b/, /\b(\w*hackfleisch|gehacktes)\b/, /(tatar|tartar)\b/, /\bkondensmilch\b/, /\bricotta\b/, /\bmascarpone\b/, /\bflan\b/, /pulver\b/, /\bkos(ch|h)er\b/, /ohne zucker|zuckerfrei|sans sucre|sugar free/,
+  /\b(tiefgekuhlt|tiefkuhl\w*|tk)\b/, /\bchinoise\b/, /\b(\w*hackfleisch|gehacktes)\b/, /(tatar|tartar)\b/, /\bkondensmilch\b/, /\bricotta\b/, /\bmascarpone\b/, /\bflan\b/, /pulver\b/, /\bkos(ch|h)er\b/, /ohne zucker|zuckerfrei|sans sucre|sugar free/,
 ];
 const MEAT = ["beef", "veal", "pork", "chicken", "turkey", "lamb"];
 /**
@@ -23,30 +23,30 @@ const MEAT = ["beef", "veal", "pork", "chicken", "turkey", "lamb"];
  * verdicts are kept in scripts/fixtures/suggestions.json and held against every change (scripts/test_products.mjs).
  */
 const KIND: [string[], RegExp][] = [
-  [["charcuterie"], /stick|stic\b|stabli|stabchen|\w*pic\b|snack|bifi|jerky|biltong|steak strips|energy|baton de berger|hirtenstab|salamini|salanetti|malbunerli|landjager|salsiz|znuni|sennenwurst/],
+  [["charcuterie"], /stick|stic\b|stabli|stabchen|\w*pic\b|snack|bifi|jerky|biltong|steak strips|energy|baton de berger|hirtenstab|salamini|salanetti|malbunerli|znuni|sennenwurst/], [["charcuterie"], /landjager|salsiz/],
   [["charcuterie", "ready_meal"], /terrine|pastete\b|pasteten\b|\bpate\b/], [["charcuterie", "ready_meal"], /pastetli/], [["charcuterie", "ready_meal"], /rillettes/], [["charcuterie"], /riesen ?rohwurst/], [["charcuterie"], /roastbeef|englisch/],
-  [["charcuterie"], /sulz|aspik/], [["charcuterie"], /schweinsbraten|kalbsbrust|braten\b/], [["charcuterie"], /siedfleisch/], [["charcuterie"], /pastrami/], [["charcuterie"], /pouletbrust|trutenbrust/],
+  [["charcuterie"], /sulz|aspik/], [["charcuterie"], /schweinsbraten|kalbsbrust|braten\b/], [["charcuterie"], /siedfleisch/], [["charcuterie"], /pastrami/], [["charcuterie"], /pouletbrust|trutenbrust|(poulet|geflugel) cotto|cotto de poulet/],
   [["charcuterie"], /poulet mockli/], [["charcuterie"], /(geflugel|poulet|truten).*(salami|salametti)|salami.*(geflugel|poulet|truten)/], [["charcuterie"], /rippli|wadli|schinkli|schufeli|\bquick\b|schweinshals|rauchhamme/], [["charcuterie"], /haxen/],
-  [["charcuterie"], /weisswurst|weisswurste|siedwurst|siedwurste|kalberwurst/], [["charcuterie"], /schublig|stumpen|dagmerseller/], [["charcuterie"], /platte\b|teller\b/], [["charcuterie"], /rohess|trockenspeck|sudtiroler/],
+  [["charcuterie"], /weisswurst|weisswurste|siedwurst|siedwurste|kalberwurst/], [["charcuterie"], /schwarte|hauswurst/], [["charcuterie"], /berner wurst/], [["charcuterie"], /indisch/], [["veal", "breaded"], /brat\b/], [["charcuterie"], /schublig|stumpen|dagmerseller/], [["charcuterie"], /platte\b|teller\b/], [["charcuterie"], /rohess|trockenspeck|sudtiroler/],
   [["charcuterie"], /kochspeck|bratspeck/], [["charcuterie"], /wurfel/], [["charcuterie"], /guanciale/], [["charcuterie"], /backen\b/], [["charcuterie"], /carpaccio/], [["charcuterie"], /involtini/], [["charcuterie"], /salsiccia|luganigh/], [["charcuterie"], /leberwurst|\bfoie\b|kabiswurst/],
   [["charcuterie"], /mit kase|chaswurst|kasewurst/], [["charcuterie"], /spiess|mit speck/], ...[/paprika/, /curry/, /smoky/, /chili/, /pfeffer|pepe\b/, /knoblauch/, /truff|tartuf/, /fenchel/, /krauter/].map((re): [string[], RegExp] => [["charcuterie"], re]),
   [MEAT, /cevapcici|fleischvogel|hackbraten|spiess|im teig|\bbbq\b|gegart|pulled|saltimbocca|meat ?balls|verzehrfertig|piccata|stripe?s|nugget|crispy|delice|cordon|aufschnitt|gerauchert|gekocht|grilled|ballchen|wings/],
-  [["beef"], /gemischt/], [["beef", "pork"], /pulled/], [["pork"], /spareribs/], [[...MEAT, "cheese", "ice_cream", "mayonnaise", "cream_butter"], /\blight\b|\bleger\b|less tasty|halo top|balance|halbfett/], [["cream_butter"], /rapsol|\bbura\b|\brama\b|\bsoft\b/],
-  [["breaded"], /gekocht|\bballs\b/], [["breaded", "ready_meal"], /quorn|tofu|seitan/], [["breaded"], /kase|cheese/], [["breaded"], /kebab/],
+  [["beef"], /gemischt/], [["beef", "pork"], /pulled/], [["pork"], /spareribs/], [[...MEAT, "cheese", "ice_cream", "mayonnaise", "cream_butter", "cream_cheese"], /fettreduziert|\blight\b|\bleger\b|less tasty|halo top|balance|halbfett/], [["cream_butter"], /rapsol|\bbura\b|\brama\b|\bsoft\b/],
+  [["breaded"], /gekocht|\bballs\b/], [["breaded", "ready_meal"], /quorn|tofu|seitan/], [["breaded"], /kase|cheese/], [["breaded"], /kebab/], [["breaded"], /bacon.*burger/],
   [["cheese"], /viertel ?laib|1 4 laib/], [["cheese"], /back ?camembert|zum backen/], [["cheese", "cream_butter", "cream_cheese"], /truff/], [["cheese"], /olive/], [["cheese"], /ecken\b/], [["cheese"], /mont d ?or/], [["cheese"], /meaux/], [["cheese"], /\bhot\b/], [["cheese"], /stick/],
-  [["cheese"], /reibkase|gerieben|\brape\b|gratin|pizza|grattugiat/], [["cheese"], /kasekuchen/], [["cheese"], /scamorza|gerauchert/], [["cheese"], /hobelkase/], [["cheese"], /sbrinz|parmesan|parmigiano|\bgrana\b|grattugiat|parmino|extra hartkase/], [["cream_cheese"], /ananas|berry|feige|figue|preiselbeer/], [["cream_cheese", "cheese"], /ziger/], [["cream_cheese"], /meerrettich/], [["cream_cheese"], /krauter|herbes|\bail\b|knoblauch/],
-  [["bakery"], /teig\b|fertigmischung/], [["bakery"], /reiswaffel|maiswaffel|\breis\b/], [["bakery"], /schok|schoggi|choc|kakao|cacao|nutella|milka|cailler|rocher|ovomaltine|brownie/], [["bakery"], /mikado|crepe/], [["bakery"], /dinkel/], [["bakery"], /linzer/], [["bakery"], /mignon|cremefullung/], [["bakery"], /stangeli|vollkorn/],
-  [["chocolate"], /kopfli|kiss/], [["chocolate"], /teddy|samichlaus|wichtel|uberraschung|\bhase|figur|schoko bons/], [["chocolate"], /spane|streusel|kuverture|glasur/], [["chocolate"], /kirsch|williams|likor|alkohol/], [["chocolate"], /country|puffreis|tender|daim/], [["chocolate"], /cheesecake|strawberry|erdbeer/], [["chocolate"], /nuss|noisette|noisette|mandel|pistazie/],
+  [["cheese"], /reibkase|gerieben|\brape\b|gratin|pizza|grattugiat/], [["cheese"], /kasekuchen/], [["cheese"], /scamorza|gerauchert/], [["cheese"], /hobelkase/], [["cheese"], /aromatisiert|gefullt/], [["cheese"], /sbrinz|parmesan|parmigiano|\bgrana\b|grattugiat|parmino|extra hartkase/], [["cream_cheese"], /ananas|berry|feige|figue|preiselbeer/], [["cream_cheese", "cheese"], /ziger/], [["cream_cheese"], /meerrettich/], [["cream_cheese"], /krauter|herbes|\bail\b|knoblauch|tartare|cantadou/], [["cream_cheese"], /ring\b/],
+  [["bakery"], /teig\b|fertigmischung/], [["bakery"], /reiswaffel|maiswaffel|\breis\b/], [["bakery"], /schok|schoggi|choc|kakao|cacao|nutella|milka|cailler|rocher|ovomaltine|brownie|toblerone/], [["bakery"], /mikado|crepe/], [["bakery"], /dinkel/], [["bakery"], /linzer/], [["bakery"], /laugen/], [["bakery"], /gefullt|milk cream/], [["bakery"], /twist/], [["bakery"], /spitzbub|amaretti|makron|nestli/], [["bakery"], /grittibanz/], [["bakery"], /mignon|cremefullung/], [["bakery"], /stangeli|vollkorn/],
+  [["chocolate"], /kopfli|kiss/], [["chocolate"], /teddy|samichlaus|wichtel|uberraschung|\bhase|figur|schoko bons/], [["chocolate"], /spane|streusel|kuverture|glasur/], [["chocolate"], /kirsch|williams|likor|alkohol/], [["chocolate"], /country|puffreis|tender|daim/], [["chocolate"], /cheesecake|strawberry|erdbeer/], [["chocolate"], /nuss|noisette|nuts|mandel|pista/], [["chocolate"], /mousse/], [["chocolate"], /dubai/],
   [["egg_products"], /lasagne/], [["egg_products"], /\bfrische?\b|\brana\b/], [["egg_products"], /fideli/],
   [["ice_cream"], /mokka|mocca|cafe|coffee|cappuccino|espresso/], [["ice_cream"], /solero|sorbet|exotic/], [["ice_cream"], /schok|choc|cacao|kakao|stracciatella|tartufo|brownie|cookie/], [["ice_cream"], /erdbeer|strawberry|fraise|himbeer|heidelbeer|amarena|mango/],
   [["milk"], /calcium|\bvita\b/], [["milk_drinks"], /ayran/], [["milk_drinks"], /kapsel|dolce gusto|pulver|\b300 g\b/], [["milk_drinks"], /energy|high protein|protein/],
   [["cream_butter"], /krauterbutter|cafe de paris/], [["cream_butter"], /zigerbutter/], [["cream_butter"], /bratbutter|ghee/], [["cream_butter"], /bratcreme|pflanzenol/], [["cream_butter"], /spray|spruh|\bdose\b|schlagrahm/], [["cream_butter"], /doppelrahm|creme double|double creme/], [["cream_butter"], /cremefine|kochcreme|zum kochen/], [["cream_butter"], /gesalzen|fleur de sel|demi sel|salee?\b|\bsalz/],
-  [["yogurt_quark"], /griech|grecque|greek|suzme|yogos|oikos|lyttos/], [["yogurt_quark"], /crunchy|mix it|knusper/], [["yogurt_quark"], /smarties|twix|m ms|cookie|zum mischen/], [["yogurt_quark"], /cheesecake/], [["yogurt_quark"], /bowl/], [["yogurt_quark"], /drink|aktifit|benecol|\byogi\b/], [["yogurt_quark"], /griess/], [["yogurt_quark"], /milchreis/], [["yogurt_quark"], /nesquik|schoko\w* petit/],
-  [["mayonnaise"], /mayo|thomynaise|fitonnaise|hellmann/], [["mayonnaise"], /sauce|saucen|ketchup|sriracha|cocktail|tartare|remoulade|dressing/],
+  [["yogurt_quark"], /griech|grecque|greek|suzme|yogos|oikos|lyttos/], [["yogurt_quark"], /crunchy|mix it|knusper/], [["yogurt_quark"], /smarties|twix|m ms|cookie|zum mischen/], [["yogurt_quark"], /cheesecake/], [["yogurt_quark"], /bowl/], [["yogurt_quark"], /kefir/], [["yogurt_quark"], /ayran/], [["yogurt_quark"], /benecol/], [["yogurt_quark"], /drink|aktifit|benecol|\byogi\b/], [["yogurt_quark"], /griess/], [["yogurt_quark"], /milchreis/], [["yogurt_quark"], /nesquik|schoko\w* petit/],
+  [["mayonnaise"], /mayo|thomynaise|fitonnaise|hellmann/], [["mayonnaise"], /spezialitat|knoblauch|\bail\b/], [["mayonnaise"], /sauce|saucen|ketchup|sriracha|cocktail|tartare|remoulade|dressing/],
   [["eggs"], /eiweiss|flussig/], [["eggs"], /pic ?nic|picknick|gekocht|ostereier|snack/],
-  [["snack", "breaded", "ready_meal", "sandwich"], /\b(chicken|ham|cheese)?burger\b/], [["snack"], /wasa|knacke/], [["snack"], /\bchips\b/], [["snack", "ready_meal"], /platzli/], [["snack"], /champignon|spinat/], [["snack", "ready_meal"], /baguette|sandwich/],
-  [["soup_sauce"], /genovese|basilico|verde/], [["soup_sauce"], /rosso|tomat/], [["soup_sauce"], /fladli/], [["soup_sauce"], /morchel/], [["soup_sauce"], /curry|thai|indi/],
-  [["asia", "ready_meal"], /pad thai|nudel|noodle|chow mein/], [["ready_meal"], /toast/], [["ready_meal"], /maultasche/], [["ready_meal"], /pastetenfullung/],
+  [["snack", "breaded", "ready_meal", "sandwich"], /\b(chicken|ham|cheese)?burger\b/], [["snack"], /wasa|knacke/], [["snack"], /blevita|cracker/], [["snack"], /kase|gruyere|cheese|parmesan|parmigiano|tete de moine/], [["snack"], /\bchips\b/], [["snack", "ready_meal"], /platzli/], [["snack"], /champignon|spinat/], [["snack", "ready_meal"], /baguette|sandwich/],
+  [["soup_sauce"], /genovese|basilico|verde/], [["soup_sauce"], /rosso|tomat/], [["soup_sauce"], /fladli/], [["soup_sauce"], /(knorr|bon chef|beutel).*supp/], [["soup_sauce"], /morchel/], [["soup_sauce"], /curry|thai|indi/],
+  [["asia", "ready_meal"], /pad thai|nudel|noodle|chow mein/], [["ready_meal"], /toast/], [["ready_meal"], /maultasche/], [["ready_meal"], /gefullte? gnocchi|gnocchi gefullt|stuffed/], [["ready_meal"], /gratin/], [["ready_meal"], /rosti/], [["ready_meal"], /salamino|diavola|crust salami/], [["ready_meal"], /\bmini|picc|backstation/], [["ready_meal"], /pastetenfullung/],
 ];
 /** Tinned ravioli are no fresh ones */
 const TIN = /napoletana|bolognese|tomatensauce|\bhero\b|dose/;
@@ -67,7 +67,7 @@ const MEATLESS = /margherita|vegi\b|vegetar|verdur|formaggi|gemuse|spinat|ricott
 /** One wants these or not: a plain one goes first */
 const FLAVOUR = /zwiebel|mocca|mokka|knoblauch|paprika|truffel|curry|chili|krauter/;
 /** Words that say nothing about the kind */
-const PLAIN = new Set("bio migros coop aldi lidl denner classic naturaplan naturafarm prix garantie budget qualite suisse schweiz schweizer region aus der die und mit von in g ca stuck ip original halbhartkase saint scheiben scheibe portion dop aop igp mild surchoix assortiert emmi milbona milsani betty bossi kambly best anna annas hero knorr thomy chef select mmmh findus bell sauce saucen biscuits biscuit cake glace rahmglace stiel becher milch chicken poulet speck rind schwein schinken tiefgekuhlt frisch mini free from high protein fine food finest cuisine gourmet natura terra alnatura prix qualite sapori italia italiano guetzli waffeln haselnuss la les des alla con al".split(" "));
+const PLAIN = new Set("bio migros coop aldi lidl denner classic naturaplan naturafarm prix garantie budget qualite suisse schweiz schweizer region aus der die und mit von in g ca stuck ip original halbhartkase saint scheiben scheibe portion dop aop igp mild surchoix assortiert emmi milbona milsani betty bossi kambly best anna annas hero knorr thomy chef select mmmh findus bell sauce saucen biscuits biscuit cake glace rahmglace stiel becher milch chicken poulet speck rind schwein schinken tiefgekuhlt bonheur fixfertig frisch mini free from high protein fine food finest cuisine gourmet natura terra alnatura prix qualite sapori italia italiano guetzli waffeln haselnuss la les des alla con al".split(" "));
 
 /** one spelling for yoghurt */
 const text = (s: string) => norm(s).replace(/\b(jogurt|yogurt|yogourt|yoghurt|yoghourt|jogourt)/g, "joghurt");
@@ -102,9 +102,9 @@ const real = (n: string) => /[a-z]{3}/.test(text(n).replace(/\b(ca|stuck|g|kg|ml
 const flags = (p: ScanProduct, name: string) => {
   // a name that says nothing about it («Primana Poulet») is what all its articles are
   const all = name === p.l ? (p.n ?? []).filter((n) => real(n) && !/Aus der Region/.test(n)).map(text) : [];
-  const has = (re: RegExp) => re.test(text(name)) || (all.length > 1 && all.every((n) => re.test(n)));
+  const has = (re: RegExp) => re.test(text(name)) || (all.length > (p.c === "cream_cheese" ? 0 : 1) && all.every((n) => re.test(n))) || (p.c === "yogurt_quark" && !/,| und /.test(p.l) && re.test(text(p.l)));
   return (
-    KIND.map(([cats, re], i) => (!cats.includes(p.c) ? "" : (i === 0 ? (name === p.l ? name.split(/,| und /) : [name]).every((x) => re.test(text(x))) : has(re)) ? "1" : "0")).join("") +
+    KIND.map(([cats, re], i) => (!cats.includes(p.c) ? "" : (i === 0 || re.source === "wurfel" ? (name === p.l ? name.split(/,| und /) : [name]).every((x) => re.test(text(x))) : has(re)) ? "1" : "0")).join("") +
     (p.o?.includes("ravioli") ? Number(has(TIN)) : "")
   );
 };
@@ -117,6 +117,7 @@ function taste(p: ScanProduct, name: string): Set<string> {
 }
 
 export interface Better {
+  /** words in common with the scanned one */ like: number;
   product: ScanProduct;
   /** the article to name, the entry's own name unless a need decides */ name: string;
   /** the scanned value is a minimum or our assignment: the other one has a higher value, but is not proven to be better */ assumed: boolean;
@@ -128,7 +129,8 @@ const FAR = 55;
 export function betterElsewhere(index: ScanProduct[], product: ScanProduct, article = product.l): Better | null {
   if (product.p == null || welfareScore(product.p) >= 50) return null;
   const all = STORES.filter((s) => s.id !== product.s).flatMap((s) => betterOption(index, product, article, s.id) ?? []).filter((b) => welfareScore(b.product.p!) >= FAR);
-  return all.sort((a, b) => a.product.p! - b.product.p! || Number(!!b.product.i) - Number(!!a.product.i))[0] ?? null;
+  const top = Math.max(...all.map((b) => welfareScore(b.product.p!)));
+  return all.filter((b) => welfareScore(b.product.p!) >= top - 12).sort((a, b) => b.like - a.like || a.product.p! - b.product.p! || Number(!!b.product.i) - Number(!!a.product.i))[0] ?? null;
 }
 
 /** The better one to show, null when there is none. article: the name the scan found, tells the closest among several. */
@@ -177,5 +179,5 @@ export function betterOption(index: ScanProduct[], product: ScanProduct, article
   const odd = (x: { p: ScanProduct }) => Number(FLAVOUR.test(norm(x.p.l)) && !FLAVOUR.test(asked));
   // near the best a plain one, the one most like it, then the higher value; among equals the one with a photo
   const [first] = found.filter((x) => x.value >= top - 12).sort((a, b) => odd(a) - odd(b) || b.like - a.like || b.value - a.value || Number(!!b.p.i) - Number(!!a.p.i) || a.p.l.localeCompare(b.p.l, "de"));
-  return first ? { product: first.p, name: first.name, assumed } : null;
+  return first ? { product: first.p, name: first.name, assumed, like: first.like } : null;
 }
