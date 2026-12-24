@@ -634,7 +634,8 @@ def _housing(i):
 
 # the research has not seen the ingredient list or the origin: then «nicht angegeben» would be a claim about the pack
 _UNREAD = re.compile(r"[^.;]*(?:zutat|herkunft|rückseite|packung|angaben|haltung|herstellland|zusammensetzung|bild)[^.;]*\bnicht (?:\w+ )?(?:gelesen|gesehen|belegt|lesbar|gefunden)\b"
-                     r"|\bungelesen\b|\bkeine? (?:zutaten|packungsfoto|bild)\b|online keine zutatenliste", re.I)
+                     r"|\bungelesen\b|\b(?:keine?|ohne) (?:zutaten|zutatenliste|packungsfoto|packungsbild|bild|packung)\b"
+                     r"|\bnur (?:der |die )?(?:name|produktname|aktion|vorderseite)\b|nicht (?:zu sehen|sichtbar)|(?:zutatenliste|herkunft)[^.;]* fehl(?:t|en)\b", re.I)
 
 
 def _egg_housing(i):
@@ -744,7 +745,8 @@ def _mix_entry(r, category):
             what = ", ".join(parts)
             why = "" if not floor else f" {BIO_RAUS}" if worst_i["standard"] == "CH-Bio ohne Knospe" else \
                 " Ob Boden- oder Freilandhaltung, ist nicht angegeben, gezeigt ist der tiefere Wert als Mindestwert." if worst_i["standard"] == "Suisse Garantie" and worst_i["species"] == "eggs" else \
-                " Das Label ist für diese Tierart nicht bewertet, gezeigt ist der Mindestwert."
+                " Der heutige Label-Kompass bewertet das Label für diese Tierart nicht, gezeigt ist der Mindestwert." + (
+                    f" 2023 hatte der STS es mit {round(100 * (1 - old / 54))} von 100 bewertet." if worst_i["standard"] == "Naturafarm" and (old := _MP.get((worst_i["species"], "Coop Naturafarm"))) else "")
             e.update(ratingKind="floor" if floor else "derived", **fields,
                      # not for EU-Bio: its logo also stands on imports from outside the EU
                      origin="CH" if worst_i["standard"].startswith("CH") else ("EU" if worst_i["standard"] == "EU ohne Label" else None),

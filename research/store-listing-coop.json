@@ -39554,5 +39554,38 @@
   "confidence": "low",
   "note": "Naturafarm und Kalb laut Produktname, Zutatenliste nicht gelesen.",
   "caveat": "Die Zutatenliste haben wir nicht gelesen, die Tierart steht im Namen."
+ },
+ {
+  "store": "coop",
+  "category": "egg_products",
+  "brandLabel": "Fine Food Maccheroncini di Campofilone",
+  "sorts": [],
+  "ingredients": [
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "confidence": "low",
+  "note": "Eierteigwaren laut Produktart (Campofilone), Zutatenliste und Herkunft nicht gelesen.",
+  "examples": [
+   "Fine Food Maccheroncini di Campofilone"
+  ],
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/fine-food-maccheroncini-di-campofilone/p/7407100"
+  ],
+  "retailerRule": null,
+  "products": [
+   {
+    "name": "Fine Food Maccheroncini di Campofilone",
+    "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/fine-food-maccheroncini-di-campofilone/p/7407100",
+    "seen": "Onlineliste des Ladens 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": []
  }
 ]

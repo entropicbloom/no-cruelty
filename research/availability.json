@@ -16779,10 +16779,6 @@
       {
        "name": "Fine Food Pappardelle 4-Eier",
        "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/fine-food-pappardelle-4-eier/p/3510131"
-      },
-      {
-       "name": "Fine Food Maccheroncini di Campofilone",
-       "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/fine-food-maccheroncini-di-campofilone/p/7407100"
       }
      ]
     },
@@ -26097,6 +26093,15 @@
       {
        "name": "Prix Garantie Butter Chicken",
        "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/prix-garantie-butter-chicken/p/7533476"
+      }
+     ]
+    },
+    "co76c26c36": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Fine Food Maccheroncini di Campofilone",
+       "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/fine-food-maccheroncini-di-campofilone/p/7407100"
       }
      ]
     }
@@ -38430,10 +38435,6 @@
        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21615/s/steinofen-pizza-mozzarella-4-kaese-1010191/category/67/"
       },
       {
-       "name": "Steinofen-Pizza Thunfisch / Spinat",
-       "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21768/s/steinofen-pizza-thunfisch-spinat-1026881/category/67/"
-      },
-      {
        "name": "Picco Pizzi 12 Stück",
        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13383/s/picco-pizzi-12-stueck-0063013/category/67/"
       },
@@ -38660,6 +38661,15 @@
       {
        "name": "Hackfleisch gemischt",
        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15983/s/hackfleisch-gemischt-5110555/category/58/"
+      }
+     ]
+    },
+    "lia746f8c9": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Steinofen-Pizza Thunfisch / Spinat",
+       "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21768/s/steinofen-pizza-thunfisch-spinat-1026881/category/67/"
       }
      ]
     }

@@ -12720,7 +12720,6 @@
   "evidence": [
    "https://sortiment.lidl.ch/de/catalog/product/view/id/13369/s/steinofen-pizza-margherita-0012473/category/67/",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/21615/s/steinofen-pizza-mozzarella-4-kaese-1010191/category/67/",
-   "https://sortiment.lidl.ch/de/catalog/product/view/id/21768/s/steinofen-pizza-thunfisch-spinat-1026881/category/67/",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/13383/s/picco-pizzi-12-stueck-0063013/category/67/",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/14217/s/pizza-baguette-0062356/category/67/",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/14219/s/pizza-glutenfrei-0154508/category/67/",
@@ -12739,13 +12738,6 @@
     "name": "Trattoria Alfredo Mozzarella, 4 Käse",
     "ean": null,
     "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21615/s/steinofen-pizza-mozzarella-4-kaese-1010191/category/67/",
-    "seen": "sortiment.lidl.ch, 2026-12",
-    "checked": "2026-12-17"
-   },
-   {
-    "name": "Trattoria Alfredo Spinat 2x390 g",
-    "ean": null,
-    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21768/s/steinofen-pizza-thunfisch-spinat-1026881/category/67/",
     "seen": "sortiment.lidl.ch, 2026-12",
     "checked": "2026-12-17"
    },
@@ -12787,7 +12779,7 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Zutaten ohne Herkunft, kein Herstellungsland auf den Fotos. Die Sorte Hawaii kommt laut einem schwedischen Packungstext aus Deutschland. Auch die Thunfischpizza (MSC) hat Käse ohne Herkunft."
+  "note": "Zutaten ohne Herkunft, kein Herstellungsland auf den Fotos. Die Sorte Hawaii kommt laut einem schwedischen Packungstext aus Deutschland."
  },
  {
   "store": "lidl",
@@ -14196,5 +14188,46 @@
   "replaces": [],
   "confidence": "medium",
   "note": "Aktuelle Aktion auf denner.ch, keine Zutatenliste und keine Herkunft."
+ },
+ {
+  "store": "lidl",
+  "category": "ready_meal",
+  "brandLabel": "Trattoria Alfredo Steinofenpizza Thunfisch und Spinat",
+  "sorts": [
+   "pizza"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Thunfisch",
+    "species": "fish",
+    "standard": "unbekannt",
+    "origin": "Thunfisch mit MSC"
+   },
+   {
+    "ingredient": "Mozzarella, Edamer",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "confidence": "medium",
+  "note": "Thunfischpizza mit MSC, Käse ohne Herkunft. Stand bisher beim Eintrag ohne Fleisch.",
+  "examples": [
+   "Steinofen-Pizza Thunfisch / Spinat"
+  ],
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/21768/s/steinofen-pizza-thunfisch-spinat-1026881/category/67/"
+  ],
+  "retailerRule": null,
+  "products": [
+   {
+    "name": "Steinofen-Pizza Thunfisch / Spinat",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21768/s/steinofen-pizza-thunfisch-spinat-1026881/category/67/",
+    "seen": "Onlineliste des Ladens 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": []
  }
 ]

@@ -30,7 +30,7 @@ function kindLine(it: ShopItem): string | null {
 }
 
 /** For derived ratings the rail shows the animal the rating comes from (e.g. a beef Landjäger shows a cow). */
-const railAnimal = (it: ShopItem): AnimalKey => ratedAnimal(it.category, it.ratedAs); // on a sort page the item may come from another category
+const railAnimal = (it: ShopItem): AnimalKey => ratedAnimal(it.category, it.ratedAs, it.aliScore); // on a sort page the item may come from another category
 
 /** What an estimate assumes, in short (first part of ratedAs). */
 const ASSUMED: Record<string, string> = {

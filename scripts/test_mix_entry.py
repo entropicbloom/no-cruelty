@@ -410,6 +410,9 @@ class ScoreAudit(unittest.TestCase):
         self.assertIn("Herkunft kennen wir nicht für: Milchprodukte.", e["noteDe"])
         meat = {**line("Irgendeine Wurst", ("Fleisch", "other", "unbekannt", "nicht angegeben")), "note": "Zutatenliste nicht gelesen."}
         self.assertIn("Die Tierart kennen wir nicht,", C._mix_entry(meat, "charcuterie")["noteDe"])
+        for n in ("Nur Produktname, keine Zutatenliste online.", "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft.", "Nur die Vorderseite gelesen, Herkunft nicht angegeben.",
+                  "Herkunft auf dem Foto nicht zu sehen.", "Zutatenliste und Herkunft fehlen.", "Nur der Name ist belegt."):
+            self.assertIn("kennen wir nicht", C._mix_entry({**r, "note": n}, "cheese")["noteDe"], n)
         r["note"] = "Migipedia: «Milch» ohne Land."
         self.assertIn("Herkunft nicht angegeben für: Milchprodukte.", C._mix_entry(r, "cheese")["noteDe"])
 
@@ -417,7 +420,9 @@ class ScoreAudit(unittest.TestCase):
         # the programme is on the pack, only not rated for beef: the Swiss law is what it meets at least
         e = C._mix_entry(line("Naturafarm Roastbeef", ("Rindfleisch", "beef", "Naturafarm", "Schweiz")), "charcuterie")
         self.assertEqual((e["ratingKind"], e["kompassLabel"]), ("floor", "CH-Gesetzgebung"))
-        self.assertIn("nicht bewertet", e["noteDe"])
+        # the STS did rate it in 2023: only today's table has no row
+        self.assertIn("Der heutige Label-Kompass bewertet das Label für diese Tierart nicht", e["noteDe"])
+        self.assertIn("2023 hatte der STS es mit 85 von 100 bewertet.", e["noteDe"])
 
     def test_organic_from_eu_or_switzerland_is_at_least_eu_organic(self):
         e = C.SET["li1051bfac"]

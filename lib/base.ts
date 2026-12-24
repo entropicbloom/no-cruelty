@@ -187,10 +187,12 @@ export function welfareScore(points: number): number {
 }
 
 const SPECIES_ANIMAL: Record<string, AnimalKey> = { Rind: "cow", Kalb: "calf", Schwein: "pig", Poulet: "hen", Truthahn: "turkey", Lamm: "sheep", Eier: "hen", Milch: "cow" };
-const MIXED = new Set(["charcuterie", "sandwich", "salad", "snack", "asia", "ready_meal", "breaded", "soup_sauce", "baby", "sweets", "bakery"]);
 
-/** The animal a rating is about: in a mixed group the one named in `ratedAs` («EU Gesetzgebung, Poulet»), else the one of the group. */
-export function ratedAnimal(category: string, ratedAs?: string | null): AnimalKey {
+/** The animal a rating is about: the one named in `ratedAs` («EU Gesetzgebung, Poulet»), a fish for an ALI score, else the
+ *  one of the group. Turkey is reckoned like chicken but stays a turkey. */
+export function ratedAnimal(category: string, ratedAs?: string | null, ali?: number | null): AnimalKey {
+  const own = getCategory(category)!.animal;
+  if (ali != null) return "fish";
   const species = ratedAs?.split(", ").find((part) => part in SPECIES_ANIMAL);
-  return (MIXED.has(category) && species && SPECIES_ANIMAL[species]) || getCategory(category)!.animal;
+  return own === "turkey" || !species ? own : SPECIES_ANIMAL[species];
 }

@@ -559,7 +559,7 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
         )}
         {big && value != null && cat && (
           <span className="mt-1.5 block">
-            <Rail animal={ratedAnimal(p.c, p.sp)} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />
+            <Rail animal={ratedAnimal(p.c, p.sp, p.a)} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />
           </span>
         )}
         {p.gone && (
