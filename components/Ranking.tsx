@@ -303,6 +303,20 @@ function Farmed({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; srcUr
           ))}
         </p>
       ))}
+      {it.fish!.others && (
+        <p>
+          {it.fish!.others.form} bei {getStore(it.store)?.name} mit Vorschriften zu beidem:{" "}
+          {it.fish!.others.items.map((o, i) => (
+            <span key={o.id}>
+              {i > 0 && ", "}
+              <a href={`#${o.id}`} className={A}>
+                {o.name}
+              </a>
+            </span>
+          ))}
+          .
+        </p>
+      )}
       <p className="text-muted">Das sind Vorschriften, Stand Dezember 2026. Ob der Betrieb sie einhält, wissen wir nicht.</p>
       {it.aliScore != null && (
         <p className="text-muted">

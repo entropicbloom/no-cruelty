@@ -506,6 +506,18 @@ class Published(unittest.TestCase):
     """The built files: run scripts/build_shop_catalog.py first."""
     data = __import__("pathlib").Path(__file__).resolve().parent.parent / "data"
 
+    def test_other_fish_has_both_signs_in_the_same_shop(self):
+        import json
+        items = {i["id"]: i for i in json.loads((self.data / "shop-catalog.json").read_text())["items"]}
+        named = [(i, o) for i in items.values() for o in (i.get("fish") or {}).get("others", {}).get("items", [])]
+        self.assertGreater(len(named), 20)
+        for i, o in named:
+            to = items[o["id"]]
+            self.assertEqual((to["store"], to["category"], to["fishType"], to["fish"]["code"]), (i["store"], i["category"], "farmed", "++"), (i["label"], o["name"]))
+            self.assertNotEqual(i["fish"]["code"], "++")
+            self.assertTrue(set(i["sorts"]) & set(to["sorts"]), (i["label"], o["name"]))
+            self.assertNotIn("crevetten", i["sorts"] + to["sorts"])
+
     def test_labels_elsewhere_do_not_contradict_the_list(self):
         import json
         items = json.loads((self.data / "shop-catalog.json").read_text())["items"]

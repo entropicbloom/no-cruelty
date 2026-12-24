@@ -20409,5 +20409,40 @@
   "replaces": [],
   "confidence": "medium",
   "note": "Packung 2023 mit Denner-Preisetikett, Betrieb IT 1405 L, vorne keine Angabe zur Fleischherkunft. Die Bresaola Alpina derselben Marke war 2022 aus polnischem Fleisch."
+ },
+ {
+  "store": "coop",
+  "category": "charcuterie",
+  "brandLabel": "Naturafarm Kalbsbrät",
+  "sorts": [],
+  "examples": [
+   "Naturafarm Kalbsbrät 400g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Kalbfleisch",
+    "species": "veal",
+    "standard": "Naturafarm",
+    "origin": "Schweiz (Naturafarm)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/paniertes-pfannenfertiges/fleisch-fisch/naturafarm-kalbsbraet/p/6851246"
+  ],
+  "products": [
+   {
+    "name": "Naturafarm Kalbsbrät 400g",
+    "ean": null,
+    "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/paniertes-pfannenfertiges/fleisch-fisch/naturafarm-kalbsbraet/p/6851246",
+    "seen": "Coop-Onlineliste",
+    "checked": "2026-12-24"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Stand bei «Naturafarm Kalb» mit dem Wert von Natura-Veal. Der Zusatz Natura-Veal steht nicht auf dem Artikel und die Zutaten sind ungelesen, darum wie die anderen Naturafarm-Kalbswürste.",
+  "caveat": "Die Zutatenliste haben wir nicht gelesen, Kalbsbrät kann auch Schweinefleisch enthalten."
  }
 ]

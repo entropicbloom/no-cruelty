@@ -107,6 +107,7 @@ function itemMd(i, place) {
     const rule = (parts) => parts.map((p) => `${p.text}${p.url ? ` Quelle: ${p.url}` : ""}`).join(" ");
     add("Betäubung", rule(i.fish.stunning));
     add("Höchstdichte", rule(i.fish.density));
+    if (i.fish.others) add("Für beides eine Vorschrift, gleicher Fisch im gleichen Laden", i.fish.others.items.map((o) => o.name).join(", "));
     if (i.aliScore != null) add("Aquatic Life Institute", `${i.aliScore} von 10 Punkten für ${i.ratedAs}${i.ratedAs === "ASC" ? ", nach dem neuen Standard, der erst ab Mai 2028 für alle Betriebe gilt" : ""}. ${i.sourceUrl}`);
   }
   if (!isFish(i)) add("Bewertet als", i.ratedAs);

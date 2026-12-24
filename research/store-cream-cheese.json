@@ -775,20 +775,17 @@
     "store": "aldi",
     "brandLabel": "BIO / Nature Suisse Bio Cottage Cheese, Frischkäse, Mascarpone",
     "examples": [
-      "Nature Suisse Bio Bio-Cottage Cheese laktosefrei 200 g",
       "BIO Frischkäse mit Kräutern",
       "BIO Mascarpone 250 g"
     ],
     "milkStandard": "Suisse Garantie",
     "milkOrigin": "Schweiz (Bio, Suisse Garantie, Cottage CH-5767); keine Knospe belegt",
     "evidence": [
-      "https://www.aldi-suisse.ch/de/sortiment/bio/detailseite/ps/p/nature-suisse-bio-bio-cottage-cheese-1/",
-      "https://world.openfoodfacts.org/product/4099200400440",
       "https://world.openfoodfacts.org/product/4099200426457",
       "https://world.openfoodfacts.org/product/4099200422084"
     ],
     "confidence": "low",
-    "note": "Open Food Facts: Bio Cottage Cheese (Laden Aldi, 11/2026) mit Labels Organic und Suisse Garantie, CH-5767; BIO Frischkäse mit Kräutern und BIO Mascarpone (Aldi-Barcodebereich 4099200) ebenfalls mit Suisse Garantie, Laden nicht erfasst. Schweizer Bio nach Bio-Verordnung, Knospe nicht genannt; EU-Bio wäre falsch, weil die Herkunft Schweiz ist. Die aktuelle Aldi-Seite zum Cottage Cheese war nicht abrufbar (400), nur ein älteres Snippet. Frischkäse und Mascarpone sind im aktuellen Onlinesortiment nicht gefunden worden."
+    "note": "Open Food Facts: Bio Cottage Cheese (Laden Aldi, 11/2026) mit Labels Organic und Suisse Garantie, CH-5767; BIO Frischkäse mit Kräutern und BIO Mascarpone (Aldi-Barcodebereich 4099200) ebenfalls mit Suisse Garantie, Laden nicht erfasst. Schweizer Bio nach Bio-Verordnung, Knospe nicht genannt; EU-Bio wäre falsch, weil die Herkunft Schweiz ist. Die aktuelle Aldi-Seite zum Cottage Cheese war nicht abrufbar (400), nur ein älteres Snippet. Frischkäse und Mascarpone sind im aktuellen Onlinesortiment nicht gefunden worden. 24.12.2026: Der Cottage Cheese ist ein eigener Eintrag (store-fresh-dairy.json), weil Aldi ihn «Nature Suisse Bio» nennt."
   },
   {
     "store": "aldi",

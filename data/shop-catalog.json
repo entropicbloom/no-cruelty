@@ -1999,7 +1999,7 @@
    "label": "Migros ASC Lachs",
    "examples": null,
    "packName": "Migros ASC Lachsfilet (farmed)",
-   "origin": "Import",
+   "origin": "Norwegen",
    "kind": "fish",
    "grade": null,
    "points": null,
@@ -2013,27 +2013,44 @@
    "evidence": [
     "https://migipedia.migros.ch/en/migros-asc-salmon-fillet-with-skin",
     "https://migipedia.migros.ch/en/forum/general/lachs-bio-sushi-et-al",
-    "https://www.ali.fish/resource-library/benchmark-2026"
+    "https://www.ali.fish/resource-library/benchmark-2026",
+    "https://migipedia.migros.ch/de/251200300000",
+    "https://migipedia.migros.ch/de/251200400000",
+    "https://migipedia.migros.ch/de/165032500000",
+    "https://migipedia.migros.ch/de/251200350100"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "sorts": [
     "lachs"
    ],
    "search": null,
    "fish": {
-    "code": "?-",
+    "code": "+-",
     "stunning": [
      {
-      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
-      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
      }
     ],
     "density": [
      {
       "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
      }
-    ]
+    ],
+    "others": {
+     "form": "Lachsfilet",
+     "items": [
+      {
+       "id": "miaa8acc6a",
+       "name": "Migros Bio Lachsfilet mit Haut"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -2106,7 +2123,7 @@
    "label": "Pelican ASC Lachs",
    "examples": "tiefgekühlt",
    "packName": "Pelican ASC Lachsfilets (frozen, farmed)",
-   "origin": "Herkunft unklar",
+   "origin": "Norwegen",
    "kind": "fish",
    "grade": null,
    "points": null,
@@ -2119,27 +2136,41 @@
    "note": null,
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-asc-salmon-fillets-252008600000",
-    "https://www.ali.fish/resource-library/benchmark-2026"
+    "https://www.ali.fish/resource-library/benchmark-2026",
+    "https://migipedia.migros.ch/de/252008600000"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "sorts": [
     "lachs"
    ],
    "search": null,
    "fish": {
-    "code": "?-",
+    "code": "+-",
     "stunning": [
      {
-      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
-      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
      }
     ],
     "density": [
      {
       "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
      }
-    ]
+    ],
+    "others": {
+     "form": "Tiefgekühltes Lachsfilet",
+     "items": [
+      {
+       "id": "miaa8acc6a",
+       "name": "Migros Bio Lachsfilets, tiefgekühlt"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -2739,7 +2770,7 @@
    "label": "Bio Forellenfilets",
    "examples": null,
    "packName": "Bio Forellenfilets (farmed)",
-   "origin": "Herkunft unklar",
+   "origin": "Dänemark oder Griechenland",
    "kind": "fish",
    "grade": null,
    "points": null,
@@ -2752,10 +2783,11 @@
    "note": "Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio.",
    "evidence": [
     "https://migipedia.migros.ch/en/bio-forellenfilets",
+    "https://migipedia.migros.ch/de/251317200000",
     "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf",
     "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf"
    ],
-   "confidence": "low",
+   "confidence": "high",
    "sorts": [
     "forelle"
    ],
@@ -3700,41 +3732,6 @@
     {
      "name": "Natura-Veal Kalbssteak Nierstück",
      "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/ihr-online-metzger/natura-veal-kalbssteak-nierstueck/p/3927425"
-    }
-   ]
-  },
-  {
-   "id": "co46f26090",
-   "store": "coop",
-   "category": "veal",
-   "fishType": null,
-   "label": "Naturafarm Kalb",
-   "examples": "ohne Natura-Veal-Aufschrift",
-   "packName": "Naturafarm Kalb (Packungen ohne Natura-Veal-Zusatz)",
-   "origin": "Schweiz",
-   "kind": "mapped",
-   "grade": "SEHR_GUT",
-   "points": 11,
-   "aliScore": null,
-   "ratedAs": "Natura-Veal",
-   "sourceId": "sts-label-kompass",
-   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-natura-veal/",
-   "basis": "Coop: Natura-Veal hat das frühere Naturafarm-Kalb bis 2021 vollständig ersetzt.",
-   "basisUrl": "https://www.coop.ch/en/brands-inspiration/own-brands/naturafarm/animal-welfare-programmes/natura-beef-natura-veal.html",
-   "note": "Packungen nur mit 'Naturafarm'. Laut Coop stammt Naturafarm-Kalb seit 2021 von Natura-Veal.",
-   "evidence": [
-    "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/veal/naturafarm-piccata-veal-cutlets-2-3-pieces-ca/p/3469410",
-    "https://www.coop.ch/en/food/meat-fish/your-butcher-shop/naturafarm-swiss-veal-fillet/p/4690875",
-    "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/veal/naturafarm-veal-chop-1-piece-ca/p/3469417",
-    "https://www.coop.ch/en/brands-inspiration/own-brands/naturafarm/animal-welfare-programmes/natura-beef-natura-veal.html"
-   ],
-   "confidence": "medium",
-   "sorts": [],
-   "search": null,
-   "links": [
-    {
-     "name": "Naturafarm Kalbsbrät 400g",
-     "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/paniertes-pfannenfertiges/fleisch-fisch/naturafarm-kalbsbraet/p/6851246"
     }
    ]
   },
@@ -7983,7 +7980,16 @@
       "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
       "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
      }
-    ]
+    ],
+    "others": {
+     "form": "Lachsfilet",
+     "items": [
+      {
+       "id": "al8c970d48",
+       "name": "Aldi Bio Lachsfilet mit Haut"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -9746,7 +9752,16 @@
       "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
       "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
      }
-    ]
+    ],
+    "others": {
+     "form": "Lachsfilet",
+     "items": [
+      {
+       "id": "li7a8c380c",
+       "name": "Fisher's Choice Bio Lachsfilet Portionen"
+      }
+     ]
+    }
    }
   },
   {
@@ -13394,8 +13409,8 @@
    "store": "aldi",
    "category": "cream_cheese",
    "fishType": null,
-   "label": "BIO / Nature Suisse Bio Cottage Cheese, Frischkäse, Mascarpone",
-   "examples": "Nature Suisse Bio Bio-Cottage Cheese laktosefrei 200 g, BIO Frischkäse mit Kräutern, BIO Mascarpone 250 g",
+   "label": "Aldi Bio Frischkäse mit Kräutern und Mascarpone",
+   "examples": "BIO Frischkäse mit Kräutern, BIO Mascarpone 250 g",
    "packName": "BIO / Nature Suisse Bio Cottage Cheese, Frischkäse, Mascarpone",
    "origin": "Schweiz",
    "kind": "floor",
@@ -13409,24 +13424,15 @@
    "basisUrl": null,
    "note": "Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Übernommen von der Milch.",
    "evidence": [
-    "https://www.aldi-suisse.ch/de/sortiment/bio/detailseite/ps/p/nature-suisse-bio-bio-cottage-cheese-1/",
-    "https://world.openfoodfacts.org/product/4099200400440",
     "https://world.openfoodfacts.org/product/4099200426457",
     "https://world.openfoodfacts.org/product/4099200422084"
    ],
    "confidence": "low",
    "sorts": [
     "streichfrischkaese",
-    "mascarpone",
-    "huettenkaese"
+    "mascarpone"
    ],
-   "search": null,
-   "image": {
-    "ean": "4099200400440",
-    "name": "Cottage cheese",
-    "w": 192,
-    "h": 256
-   }
+   "search": null
   },
   {
    "id": "al218880cd",
@@ -16866,7 +16872,7 @@
    "store": "migros",
    "category": "sandwich",
    "fishType": null,
-   "label": "Migros Daily Sandwiches mit Schweizer Fleisch",
+   "label": "Migros Daily Sandwiches mit Schweizer Poulet",
    "examples": "Migros Daily Wrap Poulet Caesar, Migros Daily Chicken Kebab, Migros Daily Schraubenbrot Poulet",
    "packName": "Migros Daily Sandwiches mit Schweizer Fleisch",
    "origin": "Schweiz",
@@ -16894,13 +16900,7 @@
     "pouletsandwich",
     "kebab"
    ],
-   "search": "Migros Daily Wrap Poulet Caesar (160 g) | Migros Daily Schraubenbrot Poulet (250 g) | Migros Daily Hot Panini Chicken (210 g) | Migros Daily Chicken Burger (215 g)",
-   "image": {
-    "ean": "7613404877104",
-    "name": "Baguette HAM",
-    "w": 133,
-    "h": 260
-   }
+   "search": "Migros Daily Wrap Poulet Caesar (160 g) | Migros Daily Schraubenbrot Poulet (250 g) | Migros Daily Hot Panini Chicken (210 g) | Migros Daily Chicken Burger (215 g)"
   },
   {
    "id": "mi1eb1b8f1",
@@ -17004,7 +17004,7 @@
    "store": "migros",
    "category": "sandwich",
    "fishType": null,
-   "label": "M-Budget Sandwiches mit Schweizer Fleisch",
+   "label": "M-Budget Sandwiches mit Schweizer Poulet",
    "examples": "M-Budget Sandwich Chicken, M-Budget Sandwich Chicken Curry",
    "packName": "M-Budget Sandwiches mit Schweizer Fleisch",
    "origin": "Schweiz",
@@ -18331,7 +18331,13 @@
    "sorts": [
     "schinkensandwich"
    ],
-   "search": null
+   "search": null,
+   "image": {
+    "ean": "7613404877104",
+    "name": "Baguette HAM",
+    "w": 133,
+    "h": 260
+   }
   },
   {
    "id": "mi8c6be26c",
@@ -66068,6 +66074,38 @@
    "search": null
   },
   {
+   "id": "cof517cd8d",
+   "store": "coop",
+   "category": "charcuterie",
+   "fishType": null,
+   "label": "Naturafarm Kalbsbrät",
+   "examples": "Naturafarm Kalbsbrät 400g",
+   "packName": "Naturafarm Kalbsbrät",
+   "origin": null,
+   "kind": "floor",
+   "grade": "AUSREICHEND",
+   "points": 36,
+   "aliScore": null,
+   "ratedAs": "CH-Gesetzgebung, Kalb",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-ch-gesetzgebung/",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Laut Produktangaben: Kalbfleisch (Coop Naturafarm). Übernommen von dieser Zutat. Der heutige Label-Kompass bewertet das Label für diese Tierart nicht, gezeigt ist der Mindestwert. 2023 hatte der STS es mit 83 von 100 bewertet. Die Zutatenliste haben wir nicht gelesen, Kalbsbrät kann auch Schweinefleisch enthalten.",
+   "evidence": [
+    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/paniertes-pfannenfertiges/fleisch-fisch/naturafarm-kalbsbraet/p/6851246"
+   ],
+   "confidence": "medium",
+   "sorts": [],
+   "search": null,
+   "links": [
+    {
+     "name": "Naturafarm Kalbsbrät 400g",
+     "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/paniertes-pfannenfertiges/fleisch-fisch/naturafarm-kalbsbraet/p/6851246"
+    }
+   ]
+  },
+  {
    "id": "mic8e3d170",
    "store": "migros",
    "category": "asia",
@@ -66561,7 +66599,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung. Die Tierart des Schinkens ist nicht genannt, wir nehmen Schwein an.",
    "evidence": [
     "https://sushimania.ch/de/sushi-corner/sushi"
    ],
@@ -97030,8 +97068,8 @@
    "store": "migros",
    "category": "milk",
    "fishType": null,
-   "label": "Valflora Milch",
-   "examples": "Lait entier PAST, Milch PAST",
+   "label": "Valflora Milch UHT und Hoch Past",
+   "examples": "Vollmilch UHT, Milch Drink UHT, Milch Hoch Past",
    "packName": "Valflora Milch",
    "origin": "Schweiz",
    "kind": "derived",
@@ -97054,7 +97092,7 @@
     "vollmilch",
     "drinkmilch"
    ],
-   "search": "Milch Hoch Past | Milch 3,5% Fett | Milch Drink UHT 1,5% Milchfett | Lait UHT | UHT Milch Drink | Valflora lait partiellement écremé 2,5% de matière grasse",
+   "search": "Lait entier PAST | Milch PAST | Milch 3,5% Fett | Milch Drink UHT 1,5% Milchfett | Lait UHT | UHT Milch Drink | Valflora lait partiellement écremé 2,5% de matière grasse",
    "links": [
     {
      "name": "Valflora Milch Drink 1.5% Fett, UHT",
@@ -102891,7 +102929,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Angenommen ist das EU-Gesetz. Wir kennen nur die Vorderseite einer Packung von 2022.",
    "evidence": [
     "https://world.openfoodfacts.org/product/06993313"
    ],
@@ -107914,6 +107952,41 @@
     "name": "Mokka Joghurt laktosefrei",
     "w": 192,
     "h": 231
+   }
+  },
+  {
+   "id": "al36abb881",
+   "store": "aldi",
+   "category": "cream_cheese",
+   "fishType": null,
+   "label": "Nature Suisse Bio Cottage Cheese",
+   "examples": "Nature Suisse Bio Bio-Cottage Cheese laktosefrei 200 g",
+   "packName": "Nature Suisse Bio Cottage Cheese",
+   "origin": "Schweiz",
+   "kind": "derived",
+   "grade": null,
+   "points": 17,
+   "aliScore": null,
+   "ratedAs": "Nature Suisse Bio, Milch, STS 2026 (frühere Bewertung)",
+   "sourceId": "essen-mit-herz-2026",
+   "sourceUrl": "https://web.archive.org/web/20260515155254/https://essenmitherz.ch/labels-milch/",
+   "basis": null,
+   "basisUrl": null,
+   "note": "Laut Produktangaben: Milchprodukte (Nature Suisse Bio). Übernommen von dieser Zutat. Der heutige Label-Kompass des STS bewertet «Nature Suisse Bio» nicht. Gezeigt ist die Bewertung des STS vom Mai 2026 (Essen mit Herz).",
+   "evidence": [
+    "https://www.aldi-suisse.ch/de/sortiment/bio/detailseite/ps/p/nature-suisse-bio-bio-cottage-cheese-1/",
+    "https://world.openfoodfacts.org/product/4099200400440"
+   ],
+   "confidence": "medium",
+   "sorts": [
+    "huettenkaese"
+   ],
+   "search": null,
+   "image": {
+    "ean": "4099200400440",
+    "name": "Cottage cheese",
+    "w": 192,
+    "h": 256
    }
   },
   {
@@ -116655,7 +116728,16 @@
      {
       "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
      }
-    ]
+    ],
+    "others": {
+     "form": "Rauchlachs",
+     "items": [
+      {
+       "id": "miaa8acc6a",
+       "name": "Migros Bio Rauchlachs"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -118573,7 +118655,16 @@
       "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
      }
-    ]
+    ],
+    "others": {
+     "form": "Lachsfilet",
+     "items": [
+      {
+       "id": "co94a9f86a",
+       "name": "Naturaplan Bio Lachsfilet mit Haut"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -118657,7 +118748,16 @@
       "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
      }
-    ]
+    ],
+    "others": {
+     "form": "Tiefgekühltes Lachsfilet",
+     "items": [
+      {
+       "id": "co94a9f86a",
+       "name": "Naturaplan Bio Lachsfilet, tiefgekühlt"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -118720,7 +118820,20 @@
       "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
      }
-    ]
+    ],
+    "others": {
+     "form": "Rauchlachs",
+     "items": [
+      {
+       "id": "co6bc206be",
+       "name": "Naturaplan Bio Rauchlachs"
+      },
+      {
+       "id": "co87332226",
+       "name": "Fish Tales Bio Rauchlachs"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -118855,7 +118968,20 @@
       "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
      }
-    ]
+    ],
+    "others": {
+     "form": "Rauchlachs",
+     "items": [
+      {
+       "id": "co6bc206be",
+       "name": "Naturaplan Bio Rauchlachs"
+      },
+      {
+       "id": "co87332226",
+       "name": "Fish Tales Bio Rauchlachs"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -118911,7 +119037,20 @@
      {
       "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
      }
-    ]
+    ],
+    "others": {
+     "form": "Rauchlachs",
+     "items": [
+      {
+       "id": "co6bc206be",
+       "name": "Naturaplan Bio Rauchlachs"
+      },
+      {
+       "id": "co87332226",
+       "name": "Fish Tales Bio Rauchlachs"
+      }
+     ]
+    }
    },
    "image": {
     "ean": "7613379701664",
@@ -119001,7 +119140,20 @@
      {
       "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
      }
-    ]
+    ],
+    "others": {
+     "form": "Rauchlachs",
+     "items": [
+      {
+       "id": "co6bc206be",
+       "name": "Naturaplan Bio Rauchlachs"
+      },
+      {
+       "id": "co87332226",
+       "name": "Fish Tales Bio Rauchlachs"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -119061,7 +119213,20 @@
      {
       "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
      }
-    ]
+    ],
+    "others": {
+     "form": "Rauchlachs",
+     "items": [
+      {
+       "id": "co6bc206be",
+       "name": "Naturaplan Bio Rauchlachs"
+      },
+      {
+       "id": "co87332226",
+       "name": "Fish Tales Bio Rauchlachs"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -119378,7 +119543,20 @@
       "text": "ASC gibt für Forellen keine feste Zahl vor: Im alten Standard legt sie der Betrieb mit dem Tierarzt fest, im neuen muss er sie nur berechnen.",
       "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
      }
-    ]
+    ],
+    "others": {
+     "form": "Geräuchertes Forellenfilet",
+     "items": [
+      {
+       "id": "cod8781973",
+       "name": "Naturaplan Bio Forellenfilet geräuchert"
+      },
+      {
+       "id": "co5ca040c7",
+       "name": "Bio 365 Forellenfilet geräuchert"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -119442,7 +119620,20 @@
       "text": "ASC gibt für Forellen keine feste Zahl vor: Im alten Standard legt sie der Betrieb mit dem Tierarzt fest, im neuen muss er sie nur berechnen.",
       "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
      }
-    ]
+    ],
+    "others": {
+     "form": "Geräuchertes Forellenfilet",
+     "items": [
+      {
+       "id": "cod8781973",
+       "name": "Naturaplan Bio Forellenfilet geräuchert"
+      },
+      {
+       "id": "co5ca040c7",
+       "name": "Bio 365 Forellenfilet geräuchert"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -120579,7 +120770,20 @@
       "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
      }
-    ]
+    ],
+    "others": {
+     "form": "Rauchlachs",
+     "items": [
+      {
+       "id": "co6bc206be",
+       "name": "Naturaplan Bio Rauchlachs"
+      },
+      {
+       "id": "co87332226",
+       "name": "Fish Tales Bio Rauchlachs"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -123591,7 +123795,16 @@
       "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
       "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
      }
-    ]
+    ],
+    "others": {
+     "form": "Räucherlachs",
+     "items": [
+      {
+       "id": "de65e1d7e8",
+       "name": "Seafood 4 You Bio Räucherlachs"
+      }
+     ]
+    }
    },
    "image": {
     "ean": "4260630710274",
@@ -183864,7 +184077,16 @@
       "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
       "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
      }
-    ]
+    ],
+    "others": {
+     "form": "Rauchlachs",
+     "items": [
+      {
+       "id": "miaa8acc6a",
+       "name": "Migros Bio Rauchlachs"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -183928,7 +184150,16 @@
       "text": "ASC gibt für Forellen keine feste Zahl vor: Im alten Standard legt sie der Betrieb mit dem Tierarzt fest, im neuen muss er sie nur berechnen.",
       "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
      }
-    ]
+    ],
+    "others": {
+     "form": "Geräuchertes Forellenfilet",
+     "items": [
+      {
+       "id": "miab945758",
+       "name": "Migros Bio Forellenfilets geräuchert"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -184142,7 +184373,16 @@
       "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
       "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
      }
-    ]
+    ],
+    "others": {
+     "form": "Rauchlachs",
+     "items": [
+      {
+       "id": "miaa8acc6a",
+       "name": "Migros Bio Rauchlachs"
+      }
+     ]
+    }
    },
    "links": [
     {
@@ -193842,7 +194082,16 @@
       "text": "Das Schweizer Gesetz erlaubt für Forellenartige höchstens 80 Kilo pro Kubikmeter.",
       "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
      }
-    ]
+    ],
+    "others": {
+     "form": "Geräuchertes Forellenfilet",
+     "items": [
+      {
+       "id": "miab945758",
+       "name": "Migros Bio Forellenfilets geräuchert"
+      }
+     ]
+    }
    },
    "links": [
     {

@@ -180,7 +180,8 @@
    "id": "mib19a90cb",
    "store": "migros",
    "label": "Migros ASC Lachs",
-   "rule": "asc"
+   "rule": "asc",
+   "law": "no"
   },
   {
    "id": "mi0f048c8c",
@@ -198,7 +199,8 @@
    "id": "mi83097b3a",
    "store": "migros",
    "label": "Pelican ASC Lachs",
-   "rule": "asc"
+   "rule": "asc",
+   "law": "no"
   },
   {
    "id": "mia41704fe",

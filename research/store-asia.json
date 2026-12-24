@@ -848,7 +848,8 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Koreanische Reisrollen mit Schinken und Käse aus dem Sushi Corner. Tierart des Schinkens nicht genannt, hier als Schwein eingetragen. Die Herkunft fehlt."
+  "note": "Koreanische Reisrollen mit Schinken und Käse aus dem Sushi Corner. Tierart des Schinkens nicht genannt, hier als Schwein eingetragen. Die Herkunft fehlt.",
+  "caveat": "Die Tierart des Schinkens ist nicht genannt, wir nehmen Schwein an."
  },
  {
   "store": "migros",

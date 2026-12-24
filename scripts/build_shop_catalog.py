@@ -242,7 +242,7 @@ problems = []
 items = []
 for iid, e, label_fix in corrected_entries():
     kind = e["ratingKind"]
-    ov = label_fix or overrides.get(iid)
+    ov = C.RENAMED.get(iid) or label_fix or overrides.get(iid)
     it = {
         "id": iid,
         "store": e["store"],
@@ -512,6 +512,24 @@ _h = set(hidden)
 researched = items  # the photo scanner also knows packs that a shop no longer lists
 items = [i for i in items if i["id"] not in _h]
 print(f"{len(hidden)} entries hidden: not in the shop's listing")
+
+# Farmed fish: the same kind of fish in the same shop with both rules prescribed (research/fish-alternatives.json)
+_alt = json.loads((R / "fish-alternatives.json").read_text())
+_shown = {i["id"]: i for i in items}
+for iid, g in _alt["entries"].items():
+    it, g = _shown.get(iid), _alt["groups"][g]
+    if it is None:
+        problems.append(f"fish-alternatives.json: {iid} is not shown")
+        continue
+    if it["fish"]["code"] == "++" or not 1 <= len(g["to"]) <= 2:
+        sys.exit(f"fish-alternatives.json: {iid} has both signs itself, or not one or two others")
+    for t in g["to"]:
+        to = _shown.get(t["id"])
+        # Denner has no listing to compare with
+        sold = to and (to["store"] == "denner" or t["article"] in [l["name"] for l in to.get("links") or []])
+        if not sold or to["store"] != it["store"] or to["category"] != it["category"] or to["fishType"] != "farmed" or to["fish"]["code"] != "++":
+            sys.exit(f"fish-alternatives.json: {iid} -> {t['id']} {t['article']}: other shop, not on sale or without both signs")
+    it["fish"]["others"] = {"form": g["form"], "items": [{"id": t["id"], "name": t["name"]} for t in g["to"]]}
 
 # Pack photos (research/images.json, made by hand-checked selection): entry id -> photo in public/products, from Open Food Facts
 if (R / "images.json").exists():

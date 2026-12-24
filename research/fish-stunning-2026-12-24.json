@@ -529,15 +529,15 @@
    "store": "migros",
    "label": "Migros ASC Lachs",
    "aliScore": 7.95,
-   "status": "unbekannt",
+   "status": "vorgeschrieben",
    "by": [
-    "asc-farm-fish",
-    "asc-species"
+    "no",
+    "asc-farm-fish"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
-   "sign": "unbekannt",
-   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
-   "rule": "asc-farm-fish"
+   "reason": "Zucht in Norwegen laut Zutatenliste der heute gelisteten Artikel (Migipedia, 24.12.2026).",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "mi0f048c8c",
@@ -559,15 +559,15 @@
    "store": "migros",
    "label": "Pelican ASC Lachs",
    "aliScore": 7.95,
-   "status": "unbekannt",
+   "status": "vorgeschrieben",
    "by": [
-    "asc-farm-fish",
-    "asc-species"
+    "no",
+    "asc-farm-fish"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
-   "sign": "unbekannt",
-   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
-   "rule": "asc-farm-fish"
+   "reason": "Zucht in Norwegen laut Zutatenliste der heute gelisteten Artikel (Migipedia, 24.12.2026).",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "mia41704fe",

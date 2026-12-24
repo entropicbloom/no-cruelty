@@ -631,6 +631,15 @@ def entry_id(e):
     return e["store"][:2] + _hashlib.sha1(raw.encode()).hexdigest()[:8]
 
 
+# Name shown for a research line whose content changed: the id comes from its first name and stays
+RENAMED = {
+    "mi1bd8a97c": ("Valflora Milch UHT und Hoch Past", "Vollmilch UHT, Milch Drink UHT, Milch Hoch Past"),
+    "mi22fa6ac5": ("Migros Daily Sandwiches mit Schweizer Poulet", "Migros Daily Wrap Poulet Caesar, Migros Daily Chicken Kebab, Migros Daily Schraubenbrot Poulet"),
+    "miecbf0cc1": ("M-Budget Sandwiches mit Schweizer Poulet", "M-Budget Sandwich Chicken, M-Budget Sandwich Chicken Curry"),
+    "al19d3bae2": ("Aldi Bio Frischkäse mit Kräutern und Mascarpone", "BIO Frischkäse mit Kräutern, BIO Mascarpone 250 g"),
+}
+
+
 def line_id(r):
     """Catalog id of a research line that names its category."""
     return entry_id({**r, "fishType": r["fishKind"] if r.get("fishKind") in ("wild", "farmed") else None})

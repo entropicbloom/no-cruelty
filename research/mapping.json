@@ -1712,7 +1712,7 @@
    "category": "fish_seafood",
    "fishType": "farmed",
    "brandLabel": "Migros ASC Lachsfilet (farmed)",
-   "origin": "import, presumably Norway (not shown on page)",
+   "origin": "NO",
    "ratingKind": "derived",
    "kompassLabel": null,
    "points": null,
@@ -1725,11 +1725,15 @@
    },
    "mappingBasis": null,
    "noteDe": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
-   "confidence": "medium",
+   "confidence": "high",
    "evidence": [
     "https://migipedia.migros.ch/en/migros-asc-salmon-fillet-with-skin",
     "https://migipedia.migros.ch/en/forum/general/lachs-bio-sushi-et-al",
-    "https://www.ali.fish/resource-library/benchmark-2026"
+    "https://www.ali.fish/resource-library/benchmark-2026",
+    "https://migipedia.migros.ch/de/251200300000",
+    "https://migipedia.migros.ch/de/251200400000",
+    "https://migipedia.migros.ch/de/165032500000",
+    "https://migipedia.migros.ch/de/251200350100"
    ]
   },
   {
@@ -1786,7 +1790,7 @@
    "category": "fish_seafood",
    "fishType": "farmed",
    "brandLabel": "Pelican ASC Lachsfilets (frozen, farmed)",
-   "origin": "import, unknown country",
+   "origin": "NO",
    "ratingKind": "derived",
    "kompassLabel": null,
    "points": null,
@@ -1799,10 +1803,11 @@
    },
    "mappingBasis": null,
    "noteDe": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
-   "confidence": "medium",
+   "confidence": "high",
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-asc-salmon-fillets-252008600000",
-    "https://www.ali.fish/resource-library/benchmark-2026"
+    "https://www.ali.fish/resource-library/benchmark-2026",
+    "https://migipedia.migros.ch/de/252008600000"
    ]
   },
   {
@@ -2067,7 +2072,7 @@
    "category": "fish_seafood",
    "fishType": "farmed",
    "brandLabel": "Bio Forellenfilets (farmed)",
-   "origin": "unknown",
+   "origin": "Dänemark oder Griechenland",
    "ratingKind": "none",
    "kompassLabel": null,
    "points": null,
@@ -2075,9 +2080,10 @@
    "derivedFrom": null,
    "mappingBasis": null,
    "noteDe": "Bio-Standards für Zuchtfisch sind in keiner Tierwohl-Bewertung enthalten.",
-   "confidence": "low",
+   "confidence": "high",
    "evidence": [
-    "https://migipedia.migros.ch/en/bio-forellenfilets"
+    "https://migipedia.migros.ch/en/bio-forellenfilets",
+    "https://migipedia.migros.ch/de/251317200000"
    ]
   },
   {

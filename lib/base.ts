@@ -35,6 +35,7 @@ export interface FishRules {
   /** both signs: stunning, density */ code: string;
   stunning: { text: string; url?: string }[];
   density: { text: string; url?: string }[];
+  /** same species, form and shop, with both rules: what is prescribed, no advice */ others?: { form: string; items: { id: string; name: string }[] };
 }
 
 export interface ShopItem {

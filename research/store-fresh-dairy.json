@@ -10779,7 +10779,8 @@
   ],
   "replaces": [],
   "confidence": "low",
-  "note": "Nur Frontfoto 2022 «milfina Rahm, Vollrahm», keine Herkunft."
+  "note": "Nur Frontfoto 2022 «milfina Rahm, Vollrahm», keine Herkunft.",
+  "caveat": "Wir kennen nur die Vorderseite einer Packung von 2022."
  },
  {
   "store": "aldi",
@@ -17538,5 +17539,42 @@
   ],
   "confidence": "medium",
   "note": "Ersetzt die bestehende Zeile gleicher Fakten, jetzt mit Barcodes. Becher mit Suisse Garantie (OFF 2024)."
+ },
+ {
+  "store": "aldi",
+  "category": "cream_cheese",
+  "brandLabel": "Nature Suisse Bio Cottage Cheese",
+  "sorts": [
+   "huettenkaese"
+  ],
+  "examples": [
+   "Nature Suisse Bio Bio-Cottage Cheese laktosefrei 200 g"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Milch",
+    "species": "milk",
+    "standard": "CH-Bio ohne Knospe",
+    "origin": "Schweiz (Bio, Suisse Garantie)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/sortiment/bio/detailseite/ps/p/nature-suisse-bio-bio-cottage-cheese-1/",
+   "https://world.openfoodfacts.org/product/4099200400440"
+  ],
+  "products": [
+   {
+    "name": "Nature Suisse Bio Bio-Cottage Cheese laktosefrei 200 g",
+    "ean": "4099200400440",
+    "url": "https://world.openfoodfacts.org/product/4099200400440",
+    "seen": "Open Food Facts, Laden Aldi, 2026-11",
+    "checked": "2026-12-24"
+   }
+  ],
+  "replaces": [],
+  "confidence": "medium",
+  "note": "Vom Sammeleintrag «BIO / Nature Suisse Bio Cottage Cheese, Frischkäse, Mascarpone» getrennt. Den Namen Nature Suisse Bio nennt nur die Aldi-Seite (älterer Auszug), Open Food Facts nennt Bio und Suisse Garantie."
  }
 ]

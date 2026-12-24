@@ -157,12 +157,6 @@
    "w": 192,
    "h": 256
   },
-  "al19d3bae2": {
-   "ean": "4099200400440",
-   "name": "Cottage cheese",
-   "w": 192,
-   "h": 256
-  },
   "al19f4ae40": {
    "ean": "4061461462826",
    "name": "Buche De Chevre",
@@ -330,6 +324,12 @@
    "name": "Nasi Goreng",
    "w": 148,
    "h": 260
+  },
+  "al36abb881": {
+   "ean": "4099200400440",
+   "name": "Cottage cheese",
+   "w": 192,
+   "h": 256
   },
   "al36ec6111": {
    "ean": "4099200426440",
@@ -1849,12 +1849,6 @@
    "w": 146,
    "h": 260
   },
-  "co5bb717b5": {
-   "ean": "7627535128660",
-   "name": "Bio Vollrahm",
-   "w": 184,
-   "h": 260
-  },
   "co1a1a94e8": {
    "ean": "4009062800203",
    "name": "Fischfond",
@@ -2910,6 +2904,12 @@
    "name": "Mocca bio",
    "w": 192,
    "h": 184
+  },
+  "co5bb717b5": {
+   "ean": "7627535128660",
+   "name": "Bio Vollrahm",
+   "w": 184,
+   "h": 260
   },
   "co5bce8477": {
    "ean": "7610845467833",
@@ -8569,12 +8569,6 @@
    "w": 192,
    "h": 96
   },
-  "mi22fa6ac5": {
-   "ean": "7613404877104",
-   "name": "Baguette HAM",
-   "w": 133,
-   "h": 260
-  },
   "mi22fcb064": {
    "ean": "8445290463807",
    "name": "Yogolino mangue et séré",
@@ -11400,6 +11394,12 @@
    "name": "Benecol ungezuckert",
    "w": 192,
    "h": 168
+  },
+  "micc6e2f73": {
+   "ean": "7613404877104",
+   "name": "Baguette HAM",
+   "w": 133,
+   "h": 260
   },
   "micc81214f": {
    "ean": "7613404017722",

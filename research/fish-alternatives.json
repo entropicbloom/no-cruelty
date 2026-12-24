@@ -1,0 +1,148 @@
+{
+ "about": "Farmed fish: another product of the same species, in the same form and shop, for which both stunning and a fixed maximum density are prescribed (user, 2026-12-24). Read by hand; the build checks shop, availability and signs. No shrimp, never between wild and farmed. Not covered on purpose: sashimi, flamed, graved and Stremel salmon, prepared dishes, trout sold fresh, Lachsforelle: the shop has nothing of the same form with both rules.",
+ "checked": "2026-12-24",
+ "groups": {
+  "mf": {
+   "form": "Lachsfilet",
+   "to": [
+    {
+     "id": "miaa8acc6a",
+     "article": "Bio Lachsfilet mit Haut",
+     "name": "Migros Bio Lachsfilet mit Haut"
+    }
+   ]
+  },
+  "mt": {
+   "form": "Tiefgekühltes Lachsfilet",
+   "to": [
+    {
+     "id": "miaa8acc6a",
+     "article": "Lachsfilets",
+     "name": "Migros Bio Lachsfilets, tiefgekühlt"
+    }
+   ]
+  },
+  "mr": {
+   "form": "Rauchlachs",
+   "to": [
+    {
+     "id": "miaa8acc6a",
+     "article": "Rauchlachs",
+     "name": "Migros Bio Rauchlachs"
+    }
+   ]
+  },
+  "mo": {
+   "form": "Geräuchertes Forellenfilet",
+   "to": [
+    {
+     "id": "miab945758",
+     "article": "Forellenfilets Geräuchert",
+     "name": "Migros Bio Forellenfilets geräuchert"
+    }
+   ]
+  },
+  "cf": {
+   "form": "Lachsfilet",
+   "to": [
+    {
+     "id": "co94a9f86a",
+     "article": "Bio Lachsfilet mit Haut",
+     "name": "Naturaplan Bio Lachsfilet mit Haut"
+    }
+   ]
+  },
+  "ct": {
+   "form": "Tiefgekühltes Lachsfilet",
+   "to": [
+    {
+     "id": "co94a9f86a",
+     "article": "Naturaplan Bio Lachsfilet 2 Filets",
+     "name": "Naturaplan Bio Lachsfilet, tiefgekühlt"
+    }
+   ]
+  },
+  "cr": {
+   "form": "Rauchlachs",
+   "to": [
+    {
+     "id": "co6bc206be",
+     "article": "Naturaplan Bio Rauchlachs aus Irland",
+     "name": "Naturaplan Bio Rauchlachs"
+    },
+    {
+     "id": "co87332226",
+     "article": "Fish Tales Bio Rauchlachs",
+     "name": "Fish Tales Bio Rauchlachs"
+    }
+   ]
+  },
+  "co": {
+   "form": "Geräuchertes Forellenfilet",
+   "to": [
+    {
+     "id": "cod8781973",
+     "article": "Naturaplan Bio Forellenfilet geräuchert ca. 80g",
+     "name": "Naturaplan Bio Forellenfilet geräuchert"
+    },
+    {
+     "id": "co5ca040c7",
+     "article": "Bio 365 Forellenfilet geräuchert",
+     "name": "Bio 365 Forellenfilet geräuchert"
+    }
+   ]
+  },
+  "af": {
+   "form": "Lachsfilet",
+   "to": [
+    {
+     "id": "al8c970d48",
+     "article": "Frisches Lachsfilet mit Haut",
+     "name": "Aldi Bio Lachsfilet mit Haut"
+    }
+   ]
+  },
+  "lf": {
+   "form": "Lachsfilet",
+   "to": [
+    {
+     "id": "li7a8c380c",
+     "article": "Bio Lachsfilet Portionen",
+     "name": "Fisher's Choice Bio Lachsfilet Portionen"
+    }
+   ]
+  },
+  "dr": {
+   "form": "Räucherlachs",
+   "to": [
+    {
+     "id": "de65e1d7e8",
+     "article": "Seafood 4 You Bio Räucherlachs",
+     "name": "Seafood 4 You Bio Räucherlachs"
+    }
+   ]
+  }
+ },
+ "entries": {
+  "mib19a90cb": "mf",
+  "mi83097b3a": "mt",
+  "mi36c90d3c": "mr",
+  "mi4357d2c6": "mr",
+  "mi39fccf07": "mr",
+  "mice4cc047": "mo",
+  "mi5ad78e9f": "mo",
+  "co627b25db": "cf",
+  "co24ee2dc7": "ct",
+  "cof0367235": "cr",
+  "co063e574f": "cr",
+  "cocc576132": "cr",
+  "co3388d3c3": "cr",
+  "co37bb33a5": "cr",
+  "co06570093": "cr",
+  "cocd18d508": "co",
+  "co0a4ef680": "co",
+  "alea3ccddc": "af",
+  "liac3552d0": "lf",
+  "de0b28b52f": "dr"
+ }
+}

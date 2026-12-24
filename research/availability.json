@@ -7122,14 +7122,8 @@
      ]
     },
     "co46f26090": {
-     "status": "listed",
-     "links": [
-      {
-       "name": "Naturafarm Kalbsbrät 400g",
-       "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/paniertes-pfannenfertiges/fleisch-fisch/naturafarm-kalbsbraet/p/6851246"
-      }
-     ],
-     "why": "Naturafarm Kalbsbrät, ohne Natura-Veal."
+     "status": "not_listed",
+     "why": "Frisches Kalbfleisch heisst bei Coop heute Natura-Veal (co2ceb85a3). Der einzige Artikel nur mit Naturafarm ist das Kalbsbrät, das ist ein eigener Eintrag."
     },
     "co46f75587": {
      "status": "listed",
@@ -26104,6 +26098,15 @@
        "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/fine-food-maccheroncini-di-campofilone/p/7407100"
       }
      ]
+    },
+    "cof517cd8d": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Naturafarm Kalbsbrät 400g",
+       "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/paniertes-pfannenfertiges/fleisch-fisch/naturafarm-kalbsbraet/p/6851246"
+      }
+     ]
     }
    }
   },
@@ -30728,6 +30731,10 @@
        "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-000000000000604122"
       }
      ]
+    },
+    "al36abb881": {
+     "status": "unsure",
+     "why": "Bio-Cottage-Cheese steht nicht in der Onlineliste, Frischkäse fehlt dort fast ganz."
     }
    }
   },

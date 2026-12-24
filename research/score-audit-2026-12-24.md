@@ -212,3 +212,12 @@ Eine aufmerksame Leserin würde "80" neben "80" wohl für einen Fehler halten, o
 **Andere Tiere:** Bei Schweizer Fleisch und Milch ohne Label nennt keine erfasste Zutat eine Haltung, dort bleibt das Gesetz. Für Poulet wäre "Freilandhaltung" durch die [Geflügelkennzeichnungsverordnung](https://www.lexfind.ch/tolv/141062/de) geschützt (Stand 2014, verlangt RAUS und mehr). Milch nach dem Branchenstandard erfüllt BTS oder RAUS, nicht beides, darum bleibt auch sie beim Gesetz.
 
 **Nicht geändert:** Prix Garantie Picnic-Eier Freiland behält den STS-Wert vom Mai 2026 als Mindestwert (≥43). Coop Bodenhaltung steht mit 46 gleich hoch wie Freiland ohne Label, weil der STS diese Eier im Mai 2026 so bewertet hat.
+
+## 14. Einzelne Einträge, geprüft am 24.12.2026
+
+- **Naturafarm Kalb (co46f26090, 80):** Frisches Kalbfleisch heisst bei Coop Natura-Veal, das eigene Label für Kalb gab Coop ab 2020 auf ([SRF, 17.12.2018](https://www.srf.ch/news/wirtschaft/aerger-bei-kaelbermaestern-coop-speckt-bei-labelfleisch-ab)). Unter dem Eintrag stand nur noch das Kalbsbrät. Es ist jetzt ein eigener Eintrag mit ≥33 wie die anderen Naturafarm-Kalbswürste, weil seine Zutaten ungelesen sind.
+- **Sammeleinträge:** Die Sandwiches (mi22fa6ac5, miecbf0cc1) und die Bell-Gerichte (früher cocdb33192) waren schon geteilt. Die Namen sagen jetzt Poulet, und das Bild des Schinken-Baguettes steht beim Schinken. Aus al19d3bae2 ist der Cottage Cheese gelöst: Aldi nennt ihn Nature Suisse Bio, dafür gibt es einen STS-Wert vom Mai 2026.
+- **Valflora:** Beide Werte stimmen. Die UHT-Vollmilch ist "in IP-SUISSE Qualität mit Massenbilanz" ([Migipedia](https://migipedia.migros.ch/de/204016300000)), die pasteurisierte ohne diesen Zusatz. Der Name sagt es jetzt.
+- **Migros ASC Lachs und Pelican ASC Lachs:** Migipedia nennt bei allen fünf Artikeln Norwegen. Dort ist die Betäubung vorgeschrieben.
+- **Milchprodukte, die schweizerisch wirken:** 13 Einträge angeschaut, für 6 im Web gesucht. Keine Quelle nennt die Herkunft der Milch für genau den Artikel (Valdor Walliser Fondue, Einsiedler Raclette, Emmi Raclette, Floralp Rahmdose, Odermatt Fondue, Pro Montagna Glace). Unverändert.
+- **Offen:** Harbour Salmon Lachs-Trio (Zeichen nicht lesbar) und die Forelle in def0a31e76 bei Denner (Herkunft nicht gefunden).
