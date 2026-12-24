@@ -222,6 +222,10 @@ try {
       assert(salami.of >= 20 && salami.higher > salami.of / 2 && salami.higher < salami.of && !salami.few, JSON.stringify(salami));
       assert.match(standingText(salami, "Migros", false, 15), /^Salami bei Migros: \d+ von \d+ haben einen höheren Wert$/);
       assert.match(standingText({ ...salami, higher: 0 }, "Migros", true, 69), /beste Wahl, der höchste Wert von/);
+      // next to a suggestion: no whole group after «nothing in this shop», no «none has a higher value» below one that has
+      assert.equal(shownStanding({ few: "Rind", higher: 4 }, { shop: "Migros" }), null);
+      assert.equal(shownStanding({ higher: 0 }, {}), null);
+      assert(shownStanding({ higher: 0 }, { shop: "Migros" }) && shownStanding({ higher: 3 }, {}) && shownStanding({ higher: 0 }, null));
       assert.match(standingText({ ...salami, higher: 0 }, "Migros", true, 22), /keines von \d+ hat einen höheren/);
       assert.equal(linkTo(of("migros", "Citterio Salami Milano")).split("#")[0], "/migros/salami");
       // barn eggs stand among all eggs, not among barn eggs only
@@ -243,10 +247,6 @@ try {
       const b = betterOption(index.filter((p) => !p.gone), index.find((p) => p.id === id));
       assert.equal(b?.name, name, id);
     }
-    // next to a suggestion: no whole group after «nothing in this shop», no «none has a higher value» below one that has
-    assert.equal(shownStanding({ few: "Rind", higher: 4 }, { shop: "Migros" }), null);
-    assert.equal(shownStanding({ higher: 0 }, {}), null);
-    assert(shownStanding({ higher: 0 }, { shop: "Migros" }) && shownStanding({ higher: 3 }, {}) && shownStanding({ higher: 0 }, null));
     // old addresses of products that moved to another kind find them
     {
       const items = JSON.parse(readFileSync("data/shop-catalog.json")).items, byId = new Map(items.map((i) => [i.id, i]));
