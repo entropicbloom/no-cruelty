@@ -1,9 +1,9 @@
 {
- "about": "One sentence per fishing gear for wild fish, shown on the page with its source. It describes the gear in general, not the catch of the product, and gives no score and no order between gears (user decision 2026-12-24: words, no scale of our own). Only for fish: the source does not treat squid, shellfish or crustaceans. Facts per product: fish-facts-2026-12-24.json; how the sources were chosen: fish-welfare-2026-12-24.md.",
+ "about": "One sentence per fishing gear for wild fish, shown on the page with its source. It describes the gear in general, not the catch of the product, and gives no score and no order between gears (user decision 2026-12-24: words, no scale of our own). Only for fish: the source does not treat squid, shellfish or crustaceans. Facts per product: fish-facts-2026-12-24.json; how the sources were chosen: fish-welfare-2026-12-24.md. `entries`: wording by hand where packs contradict each other or name a category and one of its own gears.",
  "gears": {
   "trawl": {
    "name": "Schleppnetze",
-   "text": "Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "text": "Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
    "sources": [
     {
      "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
@@ -16,7 +16,7 @@
   },
   "gillnet": {
    "name": "Kiemennetze",
-   "text": "Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
+   "text": "Die Fische bleiben mit dem Kopf im Netz stecken, manchmal viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
    "sources": [
     {
      "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet",
@@ -96,6 +96,20 @@
   },
   "dredge": {
    "name": "Dredgen"
+  }
+ },
+ "entries": {
+  "mi23f41520": {
+   "catch": "Ringwaden laut Packung, Angel laut Migipedia",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Zur Fangmethode widersprechen sich die Angaben: Packungen von 2021 bis 2026 nennen Ringwaden, Migipedia nennt die Angel."
+  },
+  "co54d042a7": {
+   "catch": "Ringwaden, auf einer älteren Packung Angel",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Zur Fangmethode widersprechen sich die Angaben: Eine Packung von 2023 nennt Ringwaden, eine von 2017 die Angel."
+  },
+  "co9aac71af": {
+   "catch": "Haken und Langleinen",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Haken und Langleinen, auf einer Packung genauer Langleine."
   }
  }
 }

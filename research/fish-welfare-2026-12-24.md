@@ -83,7 +83,7 @@ Die Aussagen zum Potenzial gelten bei fishcount nur zusammen mit Verbesserungen 
 | mehrere Geräte, je nach Los oder Artikel | 21 |
 | gar nichts | 26 |
 
-Klassen bei den 69 Einträgen: Schleppnetz 27, "Haken und Langleinen" ohne Unterart 15, Kiemennetz 8, Ringwade 7, "Umschliessungsnetze und Hebenetze" ohne Unterart 5, Langleine 2, Reusen 2, Angelrute 1, Dredge 1, Wadennetz 1.
+Klassen bei den 69 Einträgen: Schleppnetz 28, "Haken und Langleinen" ohne Unterart 15, Kiemennetz 8, Ringwade 7, "Umschliessungsnetze und Hebenetze" ohne Unterart 5, Langleine 1, Reusen 2, Angelrute 1, Dredge 1, Wadennetz 1.
 
 **"Haken und Langleinen" ist kein Angelfang.** Die amtliche Kategorie umfasst Angelrute und Langleine, also die beste und eine der schlechtesten Methoden. Coop-Packungen schreiben die Unterart teilweise dazu, etwa "Haken und Langleinen [Langleine [treibend]]". Die Albert Schweitzer Stiftung beschreibt dieselbe Zweideutigkeit.
 

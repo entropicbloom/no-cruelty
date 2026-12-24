@@ -1,10 +1,10 @@
 {
  "trawl": {
-  "text": "Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+  "text": "Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
   "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl"
  },
  "gillnet": {
-  "text": "Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
+  "text": "Die Fische bleiben mit dem Kopf im Netz stecken, manchmal viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
   "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet"
  },
  "purse_seine": {

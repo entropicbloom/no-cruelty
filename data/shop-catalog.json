@@ -2252,19 +2252,13 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze, Wadennetze oder Haken und Langleinen, je nach Packung.",
+   "note": "Für Alaska-Seelachs gibt es keine Punktzahl. Laut Migros gefangen mit Schleppnetzen. Laut fishcount kann ein Schleppzug viele Stunden dauern, die Fische werden im Netz zusammengedrückt.",
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-msc-fish-fingers-alaska-pollack",
     "https://migipedia.migros.ch/en/pelican-filets-gourmet-msc-bordelaise-alaska-pollack",
     "https://migipedia.migros.ch/en/forum/general/russland-boykott",
     "https://fair-fish.net/page/QK6/which-labels",
-    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish",
-    "https://migipedia.migros.ch/de/165013100000",
-    "https://migipedia.migros.ch/de/165000800000",
-    "https://migipedia.migros.ch/de/165013500000",
-    "https://migipedia.migros.ch/de/165014200000",
-    "https://migipedia.migros.ch/de/165032410000",
-    "https://migipedia.migros.ch/de/165041300000"
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
    ],
    "confidence": "medium",
    "sorts": [
@@ -2272,7 +2266,9 @@
     "kabeljau"
    ],
    "search": null,
-   "catch": "Schleppnetze, Wadennetze oder Haken und Langleinen, je nach Packung",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
+   "gear": "trawl",
    "links": [
     {
      "name": "Pelican Filets Gourmet Bordelaise Alaska Seelachs",
@@ -10683,7 +10679,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, manchmal viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
    "evidence": [
     "https://www.denner.ch/de/aktionen/ancora-alaska-wildlachs~p1003584",
     "https://fair-fish.net/page/QK6/which-labels",
@@ -17969,7 +17965,6 @@
     "best": 3,
     "url": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/"
    },
-   "gear": "hooks_lines_category",
    "links": [
     {
      "name": "Migros Thon Rosa salzreduziert",
@@ -18329,7 +18324,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia und Packung: Haken und Langleinen oder Ringwaden, je nach Packung.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Zur Fangmethode widersprechen sich die Angaben: Packungen von 2021 bis 2026 nennen Ringwaden, Migipedia nennt die Angel.",
    "evidence": [
     "https://produkte.migros.ch/rio-mare-thonfisch-ohne-oel-155127600000",
     "https://migipedia.migros.ch/en/tuna-rose-rio-mare-104g",
@@ -18353,7 +18348,7 @@
     "thunfisch"
    ],
    "search": null,
-   "catch": "Haken und Langleinen oder Ringwaden, je nach Packung",
+   "catch": "Ringwaden laut Packung, Angel laut Migipedia",
    "links": [
     {
      "name": "Rio Mare Thunfisch in Salzwasser",
@@ -18575,7 +18570,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden oder Haken und Langleinen, je nach Packung.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Zur Fangmethode widersprechen sich die Angaben: Eine Packung von 2023 nennt Ringwaden, eine von 2017 die Angel.",
    "evidence": [
     "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-in-oil/rio-mare-thon-in-olivenoel/p/3465974",
     "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-without-oil/rio-mare-thon-au-naturel/p/3466299",
@@ -18593,7 +18588,7 @@
     "thunfisch"
    ],
    "search": null,
-   "catch": "Ringwaden oder Haken und Langleinen, je nach Packung",
+   "catch": "Ringwaden, auf einer älteren Packung Angel",
    "links": [
     {
      "name": "Rio Mare Thon au naturel",
@@ -115968,7 +115963,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Pazifische Kliesche: Pazifik (Name), MSC.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken. Laut Produktangaben: Pazifische Kliesche: Pazifik (Name), MSC.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613404310038",
     "https://migipedia.migros.ch/de/251339950000"
@@ -116012,7 +116007,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Alaska-Seelachs: Pazifik, Wildfang mit Schleppnetzen (Packung).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken. Laut Produktangaben: Alaska-Seelachs: Pazifik, Wildfang mit Schleppnetzen (Packung).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312438701",
     "https://world.openfoodfacts.org/product/7613312353431",
@@ -116057,7 +116052,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312333464",
     "https://migipedia.migros.ch/de/165043000000"
@@ -116530,7 +116525,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Seelachsfilet: Wildfang (Naturland Wildfish im Datensatz).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken. Laut Produktangaben: Seelachsfilet: Wildfang (Naturland Wildfish im Datensatz).",
    "evidence": [
     "https://world.openfoodfacts.org/product/4104420230460"
    ],
@@ -118112,7 +118107,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Lachs (Sockeye): Alaska (Produktname).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, manchmal viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Lachs (Sockeye): Alaska (Produktname).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627534622695",
     "https://world.openfoodfacts.org/product/7613331319760",
@@ -118155,7 +118150,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Lachs (Sockeye): Pazifik (Packung).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, manchmal viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Lachs (Sockeye): Pazifik (Packung).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610848595038"
    ],
@@ -118698,7 +118693,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Langleinen oder Haken und Langleinen, je nach Packung.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Haken und Langleinen, auf einer Packung genauer Langleine.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613356680067",
     "https://world.openfoodfacts.org/product/7610845795714"
@@ -118708,7 +118703,7 @@
     "kabeljau"
    ],
    "search": null,
-   "catch": "Langleinen oder Haken und Langleinen, je nach Packung",
+   "catch": "Haken und Langleinen",
    "links": [
     {
      "name": "Dorschfilet Royal Pazifik MSC 2 Stück",
@@ -118893,7 +118888,6 @@
     "best": 3,
     "url": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/"
    },
-   "gear": "hooks_lines_category",
    "links": [
     {
      "name": "Qualité & Prix Thon rosé in Sonnenblumenöl 6x155g",
@@ -119200,7 +119194,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/prix-garantie-msc-seelachs-paniert-2x140g/p/7342427",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/alaska-seelachs-msc-paniert/p/6756920",
@@ -119244,7 +119238,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/schlemmerfilet-bordelaise-msc/p/5853402",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/prix-garantie-schlemmerfilet-bordelaise-msc/p/6631727",
@@ -119287,7 +119281,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/findus-schlemmerfilet-provencale-msc/p/3640114",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/findus-schlemmerfilet-julienne-msc/p/3682100",
@@ -120461,7 +120455,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Langleinen. Die Fische hängen Stunden oder Tage am Haken. Als Köder dienen oft lebende Fische.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze oder Langleinen, je nach Packung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/60420299",
     "https://world.openfoodfacts.org/product/4099200416410",
@@ -120472,9 +120466,7 @@
     "kabeljau"
    ],
    "search": null,
-   "gear": "longline",
-   "catch": "Langleinen",
-   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
+   "catch": "Schleppnetze oder Langleinen, je nach Packung",
    "image": {
     "ean": "4099200416410",
     "name": "Filets de cabillaud / Citron panes a la chapelure",
@@ -121157,7 +121149,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13399/s/msc-fischstaebchen-0112834/category/67/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13395/s/msc-fischstaebchen-0012139/category/67/",
@@ -121206,7 +121198,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/17679/s/findus-fischstaebchen-5106379/category/67/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13652/s/findus-msc-fischstaebchen-0001086/category/67/",
@@ -121249,7 +121241,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15978/s/msc-alaska-seelachsfilet-0190905/category/67/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13407/s/msc-schlemmerfilet-0031304/category/67/",
@@ -122167,7 +122159,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029147476"
    ],
@@ -155611,7 +155603,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/echte-rotzungenfilets/p/3066718",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/echte-rotzungenfilets-ca/p/5929239",
@@ -156362,7 +156354,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/paniertes-pfannenfertiges/fleisch-fisch/fisch-nuggets-msc/p/6365519",
     "https://world.openfoodfacts.org/product/7613413769490"
@@ -156434,7 +156426,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Alaska-Seelachs 48 %: Nordostpazifik und Nordwestpazifik (laut Schwesterpackung).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken. Laut Produktangaben: Alaska-Seelachs 48 %: Nordostpazifik und Nordwestpazifik (laut Schwesterpackung).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fleisch-gefluegel/findus-fish-chips/p/7193929",
     "https://world.openfoodfacts.org/product/7630537402751",
@@ -156481,7 +156473,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Goldbutt (Scholle) 65 %: Nordostatlantik.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken. Laut Produktangaben: Goldbutt (Scholle) 65 %: Nordostatlantik.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fisch-paniert/goldbuttfilets-paniert-msc-2-stueck/p/4480693",
     "https://world.openfoodfacts.org/product/7610848941323"
@@ -156696,7 +156688,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, manchmal viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/ganze-fische-filets/riberalves-bacalaoportionen-msc/p/4181687",
     "https://world.openfoodfacts.org/product/5601809350669"
@@ -181244,7 +181236,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Scholle: Nordostatlantik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken. Laut Produktangaben: Scholle: Nordostatlantik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165041500000",
     "https://www.migros.ch/de/product/165041500000",
@@ -181294,7 +181286,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Scholle: Nordostatlantik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken. Laut Produktangaben: Scholle: Nordostatlantik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/251100330000",
     "https://www.migros.ch/de/product/251100330000"
@@ -181330,7 +181322,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Atlantische Kliesche: Nordwestatlantik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken. Laut Produktangaben: Atlantische Kliesche: Nordwestatlantik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165033200000",
     "https://www.migros.ch/de/product/165033200000"
@@ -181372,7 +181364,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Kap-Seehecht: Südostatlantik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken. Laut Produktangaben: Kap-Seehecht: Südostatlantik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165032600000",
     "https://www.migros.ch/de/product/165032600000"
@@ -181416,7 +181408,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, manchmal viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165011700000",
     "https://www.migros.ch/de/product/165011700000",
@@ -181547,7 +181539,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Alaska-Seelachs: Nordostpazifik und Nordwestpazifik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken. Laut Produktangaben: Alaska-Seelachs: Nordostpazifik und Nordwestpazifik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/251621200000",
     "https://www.migros.ch/de/product/251621200000"
@@ -181592,7 +181584,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Alaska-Seelachs: Nordwest- oder Nordostpazifik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt. Das kann viele Stunden dauern, und manche können dabei ersticken. Laut Produktangaben: Alaska-Seelachs: Nordwest- oder Nordostpazifik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165004200000",
     "https://www.migros.ch/de/product/165004200000"
@@ -181753,7 +181745,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Rotlachs (Oncorhynchus nerka): Nordostpazifik, Wildfang mit Kiemennetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, manchmal viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Rotlachs (Oncorhynchus nerka): Nordostpazifik, Wildfang mit Kiemennetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/251362220000",
     "https://www.migros.ch/de/product/251362220000",
@@ -181845,7 +181837,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Seehasenrogen: Nordatlantik, Wildfang mit Kiemennetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, manchmal viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Seehasenrogen: Nordatlantik, Wildfang mit Kiemennetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/251505211000",
     "https://www.migros.ch/de/product/251505211000"

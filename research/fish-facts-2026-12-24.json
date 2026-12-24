@@ -12,11 +12,11 @@
   "gearSeveralClasses": 21,
   "classes": {
    "gillnet": 8,
-   "longline": 2,
+   "longline": 1,
    "hooks_lines_category": 15,
    "surrounding_category": 5,
    "purse_seine": 7,
-   "trawl": 27,
+   "trawl": 28,
    "pole_line": 1,
    "dredge": 1,
    "pots_traps": 2,
@@ -308,7 +308,8 @@
     "seine",
     "hooks_lines_category"
    ],
-   "appliesTo": "entry"
+   "appliesTo": "other article",
+   "note": "Kabeljau, steht im Katalog beim Alaska-Seelachs"
   },
   {
    "id": "mi7d378b2f",
@@ -792,7 +793,7 @@
    "gearVaries": false,
    "source": "https://migipedia.migros.ch/de/155127600000",
    "sourceType": "Migipedia",
-   "quote": "THUNFISCH**, Wasser, Salz, natürliche SELLERIE- und Zwiebelaromen. •**ECHTER BONITO,KATSUWONUS PELAMIS",
+   "quote": "THUNFISCH**, Wasser, Salz, natürliche SELLERIE- und Zwiebelaromen. •**ECHTER BONITO,KATSUWONUS PELAMIS […] Mit der Angel gefangen",
    "checked": "2026-12-24",
    "note": "Migipedia zeigt zusätzlich: Mit der Angel gefangen",
    "gearClass": [
@@ -811,7 +812,7 @@
    "gearVaries": false,
    "source": "https://migipedia.migros.ch/de/155128600000",
    "sourceType": "Migipedia",
-   "quote": "THUNFISCH**, Olivenöl, Salz.**Euthynnus (Katsuwonus) pelamis",
+   "quote": "THUNFISCH**, Olivenöl, Salz.**Euthynnus (Katsuwonus) pelamis […] Mit der Angel gefangen",
    "checked": "2026-12-24",
    "note": "Migipedia zeigt zusätzlich: Mit der Angel gefangen",
    "gearClass": [
@@ -830,7 +831,7 @@
    "gearVaries": false,
    "source": "https://migipedia.migros.ch/de/155129100000",
    "sourceType": "Migipedia",
-   "quote": "THUNFISCH**, Olivenöl, Zitronensaft 1%, schwarzer Pfeffer, Salz, natürliche Pfeffer- und Zitronenaromen mit weiteren natürlichen Aromen,schwarzer Pfeffer. **Echter Bonito, Katsuwonus pelamis.",
+   "quote": "THUNFISCH**, Olivenöl, Zitronensaft 1%, schwarzer Pfeffer, Salz, natürliche Pfeffer- und Zitronenaromen mit weiteren natürlichen Aromen,schwarzer Pfeffer. **Echter Bonito, Katsuwonus pelamis. […] Mit der Angel gefangen",
    "checked": "2026-12-24",
    "note": "Migipedia zeigt zusätzlich: Mit der Angel gefangen",
    "gearClass": [
@@ -2062,6 +2063,7 @@
    "quote": "Fanggerätekategorie: Grundschleppnetze und Langleinen",
    "checked": "2026-12-24",
    "gearClass": [
+    "trawl",
     "longline"
    ],
    "appliesTo": "entry"

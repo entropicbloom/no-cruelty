@@ -361,11 +361,17 @@ for w in json.loads((R / "wild-fish.json").read_text()):
 
 # Fishing gear read on packs and producer pages (research/fish-facts-2026-12-24.json), and one sourced sentence on what it
 # means for the fish (research/fish-gear.json). Rows for another article or for one species of a mixed entry do not count.
-GEAR = json.loads((R / "fish-gear.json").read_text())["gears"]
+_gear = json.loads((R / "fish-gear.json").read_text())
+GEAR, GEAR_BY_HAND = _gear["gears"], _gear["entries"]
+_gear_words = {"trawl": r"schleppnetz", "gillnet": r"kiemennetz", "longline": r"langleine", "purse_seine": r"ringwade", "dredge": r"dredge"}
 _no_fish = re.compile(r"muschel|crevett|garnel|krebs|hummer|langust|krabb|tintenfisch|kalmar|calamar|o[ck]topus|pulpo|sepia|vongole|auster|jakobs|shrimp|scampi|surimi|krake", re.I)
 _facts = {}
 for r in json.loads((R / "fish-facts-2026-12-24.json").read_text())["rows"]:
     if r.get("gearClass") and r["appliesTo"] == "entry":
+        said = re.sub(r"Haken und Langleinen|\(.*?\)", "", r["gear"] or "")
+        for c, word in _gear_words.items():
+            if re.search(word, said, re.I) and c not in r["gearClass"]:
+                problems.append(f"fish-facts: {r['id']} {r['article']} says {r['gear']}, gearClass lacks {c}")
         _facts.setdefault(r["id"], []).append(r)
 for iid, rows in _facts.items():
     it = _by_id.get(iid)
@@ -375,7 +381,9 @@ for iid, rows in _facts.items():
     one = classes[0] if len(classes) == 1 else None
     names = [GEAR[c]["name"] for c in classes]
     fish = not _no_fish.search(" ".join([it["label"], *(str(r.get("species") or "") for r in rows)]))
-    if one and fish and "text" in GEAR[one]:
+    hand = GEAR_BY_HAND.get(iid)
+    # a fair-fish score is for a method and species of its own, the general sentence could contradict it
+    if one and fish and "text" in GEAR[one] and not hand and not it.get("fairFish"):
         it["gear"] = one
     said = it.get("catch")
     if said and (it.get("fairFish") or one and GEAR[one]["name"].lower() in said.lower()):
@@ -390,6 +398,8 @@ for iid, rows in _facts.items():
     it["evidence"] = list(dict.fromkeys([*it["evidence"], *(r["source"] for r in rows if r.get("source"))]))
     what = GEAR[one]["text"] if it.get("gear") else ""
     it["note"] = re.sub(r"\s+", " ", f"Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut {' und '.join(dict.fromkeys('Migipedia' if r['sourceType'] == 'Migipedia' else 'Packung' if 'Open Food Facts' in r['sourceType'] else 'Hersteller' for r in rows))}: {it['catch']}. {what} {rest}").strip()
+    if hand:
+        it.update(catch=hand["catch"], note=f"{hand['note']} {rest}".strip())
     if it.get("gear"):
         it["catchUrl"] = GEAR[one]["sources"][-1]["url"]
     else:
