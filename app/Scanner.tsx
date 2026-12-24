@@ -11,6 +11,7 @@ import { Rail } from "../components/Rail";
 import { ScoreBox } from "../components/ScoreBox";
 import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, getCategory, getStore, welfareScore, type Grade, type StoreId } from "../lib/base";
 import { useShop } from "../lib/useShop";
+import LiveCamera, { canStream } from "./LiveCamera";
 import ShopButtons from "./ShopButtons";
 
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
@@ -40,6 +41,7 @@ let last: { result: Found; preview: string | null; looks: Looks } | null = null;
 type Looks = { of: Found | null; choice: Partial<Record<StoreId | "", number | null>> };
 /** A message for the visitor; everything else that goes wrong gets a general one. */
 class Told extends Error {}
+const HOLD = "Strichcode ins Bild halten";
 const EMPTY = { products: [] as ScanProduct[], others: {} as OtherArticles };
 /** Name and brand of a barcode we have no entry for (public/strichcodes, from Open Food Facts). */
 async function nameOf(barcode: string): Promise<PackText | null> {
@@ -83,15 +85,21 @@ export default function Scanner() {
   const [preview, setPreview] = useState<string | null>(() => last?.preview ?? null);
   const shop = useShop();
   const fileRef = useRef<HTMLInputElement | null>(null);
-  /** the brand Open Food Facts names for a barcode we do not know: helps the photo of the front that follows */
-  const brandOfCode = useRef<string | null>(null);
+  /** a barcode that did not settle it, and what Open Food Facts calls it: helps the photo of the front that follows */
+  const openCode = useRef<{ code: string; named: PackText | null; picture?: string } | null>(null);
+  /** counts openings and closings of the camera: a late answer belongs to its own opening only */
+  const session = useRef(0);
+  /** the line in the open camera, null: closed */
+  const [live, setLive] = useState<string | null>(null);
+  /** the camera cannot be used inside the page: take a photo with the phone's own camera */
+  const [noLive, setNoLive] = useState(false);
   const resultRef = useRef<HTMLDivElement | null>(null);
   /** Answers of the second look for this result, per chosen shop: the shop changes the list. */
   const [looks, setLooks] = useState<Looks>(() => last?.looks ?? { of: null, choice: {} });
   useEffect(() => {
     last = result && { result, preview, looks };
   }, [result, preview, looks]);
-  const photoRef = useRef<HTMLButtonElement | null>(null);
+  const photoRef = useRef<HTMLDivElement | null>(null);
 
   const names = useMemo(() => {
     if (!result) return null;
@@ -142,7 +150,61 @@ export default function Scanner() {
     resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [result, looking]);
 
+  /** A barcode alone: the product, or null when it does not settle it. */
+  async function byCode(index: Found["index"], code: string): Promise<{ found: Found | null; named: PackText | null }> {
+    const pack = { barcode: code, inShop: shop }, known = findProducts(index.products, index.others, pack);
+    // a weighing code without the shop leaves it open: then the pack is read too
+    if (known.by === "barcode" && verdict(index.products, index.others, pack, known, null).sure)
+      return { found: { index, pack: { barcode: code }, photo: null, at: shop }, named: null };
+    const named = byBarcode(index.products, code).length ? null : await nameOf(code);
+    if (named) {
+      const byName = { ...named, inShop: shop };
+      if (sureByName(byName, findProducts(index.products, index.others, byName))) return { found: { index, pack: named, photo: null, at: shop, openFood: true }, named };
+    }
+    return { found: null, named };
+  }
+
+  /** The open camera has read a barcode: the product at once, else ask for the front with the camera still open. */
+  async function handleCode(code: string, picture: string) {
+    const mine = session.current;
+    setLive("Strichcode erkannt");
+    const index = await loadIndex().catch(() => null);
+    const { found, named } = index ? await byCode(index, code) : { found: null, named: null };
+    if (mine !== session.current) return;
+    if (!index) return setLive("Keine Verbindung. Bitte nochmals versuchen.");
+    if (found) {
+      openCode.current = null;
+      closeLive();
+      setPreview(picture);
+      setResult(found);
+      return;
+    }
+    openCode.current = { code, named, picture };
+    const ours = byBarcode(index.products, code).length > 0;
+    setLive(ours && !shop ? "Strichcode erkannt. Wähl den Laden oder fotografier die Vorderseite." : ours && byBarcode(index.products, code).some((p) => p.s === shop) ? "Strichcode erkannt. Fotografier noch die Vorderseite." : "Diesen Strichcode kennen wir noch nicht. Fotografier die Vorderseite.");
+  }
+  function closeLive() {
+    session.current++;
+    setLive(null);
+  }
+  // goods sold by weight: the shop tells whose code it is, so choosing it may already settle it
+  useEffect(() => {
+    const open = openCode.current;
+    if (live != null && open?.picture) void handleCode(open.code, open.picture);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [shop]);
+  // the camera replaces the button and the other way round: the focus stays there
+  const wasLive = useRef(false);
+  useEffect(() => {
+    if (wasLive.current && live == null) photoRef.current?.querySelector("button")?.focus({ preventScroll: true });
+    wasLive.current = live != null;
+  }, [live]);
+
   async function handleFile(file: File) {
+    return handlePicture(fileToDataUrl(file));
+  }
+  async function handlePicture(picture: string | Promise<string>) {
+    closeLive();
     setBusy(true);
     setStep("Suche den Strichcode");
     setError(null);
@@ -150,32 +212,19 @@ export default function Scanner() {
     setPreview(null);
     photoRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
     // only for the photo right after the barcode
-    const borrowed = brandOfCode.current;
-    brandOfCode.current = null;
+    const before = openCode.current;
+    openCode.current = null;
     try {
-      const dataUrl = await fileToDataUrl(file);
+      const dataUrl = await picture;
       const { url: resized } = await resizeImage(dataUrl, 1280);
       setPreview(resized);
       // without the index (bad connection) the labels on the pack still give a rating
       const index = await loadIndex().catch(() => EMPTY);
       // a barcode we know settles it on the phone, the photo is not sent anywhere
-      const barcode = index.products.length > 0 ? await readBarcode((await resizeImage(dataUrl, 2000)).pixels) : null;
-      if (barcode) {
-        const pack = { barcode, inShop: shop }, known = findProducts(index.products, index.others, pack);
-        // a weighing code without the shop leaves it open: then the pack is read too
-        if (known.by === "barcode" && verdict(index.products, index.others, pack, known, null).sure) {
-          setResult({ index, pack: { barcode }, photo: null, at: shop });
-          return;
-        }
-      }
-      const named = barcode && !byBarcode(index.products, barcode).length ? await nameOf(barcode) : null;
-      if (named) {
-        const pack = { ...named, inShop: shop };
-        if (sureByName(pack, findProducts(index.products, index.others, pack))) {
-          setResult({ index, pack: named, photo: null, at: shop, openFood: true });
-          return;
-        }
-      }
+      const seen = index.products.length > 0 ? await readBarcode((await resizeImage(dataUrl, 2000)).pixels) : null;
+      const { found, named } = seen && seen !== before?.code ? await byCode(index, seen) : { found: null, named: seen ? before!.named : null };
+      if (found) return setResult(found);
+      const barcode = seen ?? before?.code ?? null, borrowed = before?.named?.brand ?? null;
       setStep("Lese die Packung");
       const res = await fetch("/api/identify", {
         method: "POST",
@@ -192,7 +241,7 @@ export default function Scanner() {
       const brand = photo.pack.brand ? null : named?.brand ?? borrowed;
       const read = { ...photo.pack, barcode: photo.pack.barcode ?? barcode };
       const pack = legible || !named ? { ...read, brand: photo.pack.brand ?? brand } : named;
-      if (!legible) brandOfCode.current = named?.brand ?? null;
+      if (!legible && barcode) openCode.current = { code: barcode, named: named ?? before?.named ?? null };
       setResult({ index, pack, photo, at: shop, ask: !!brand || (!legible && !!named), openFood: !legible && !!named, unknownCode: !!barcode && !legible && !byBarcode(index.products, barcode).length });
     } catch (e) {
       console.error(e);
@@ -204,49 +253,74 @@ export default function Scanner() {
   }
 
   const waiting = busy || looking;
+  const choosePicture = () => fileRef.current?.click();
   const pick = () => {
-    if (!waiting) fileRef.current?.click();
+    if (waiting) return;
+    if (noLive || !canStream()) return choosePicture();
+    setError(null);
+    // the front of the pack whose barcode was just asked about: what is known of it counts
+    if (!result?.unknownCode) openCode.current = null;
+    session.current++;
+    setLive(HOLD);
+    void loadIndex().catch(() => {});
+    photoRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
-  const said = waiting ? line : !view ? "" : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden";
+  const said = live ?? (waiting ? line : !view ? "" : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
   return (
     <div className="flex flex-col gap-4">
-      <button
-        ref={photoRef}
-        type="button"
-        onClick={pick}
-        aria-disabled={waiting}
-        className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-3xl text-center ${preview || waiting ? "aspect-[4/3] bg-line" : "min-h-[max(188px,35svh)] bg-ink px-6 py-4 text-paper active:translate-y-px"}`}
-      >
-        {preview || waiting ? (
-          <>
-            {preview && (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={preview} alt="" className={`h-full w-full object-cover transition-opacity duration-500 ${waiting ? "opacity-60" : ""}`} />
-            )}
-            <span className="absolute inset-x-0 bottom-0 bg-ink/85 px-4 py-3 text-[15px] text-paper">
-              {waiting ? (
-                <>
-                  <span key={line} className="scan-step block">{line}</span>
-                  <span aria-hidden className="scan-line absolute inset-x-0 top-0 h-[3px] bg-paper/70" />
-                </>
-              ) : (
-                "Nächstes Foto"
-              )}
-            </span>
-          </>
+      <div ref={photoRef} className="scroll-mt-3">
+        {live != null ? (
+          <LiveCamera
+            line={live}
+            onCode={(code, picture) => void handleCode(code, picture)}
+            onShot={(picture) => void handlePicture(picture)}
+            onPick={choosePicture}
+            onClose={closeLive}
+            onFail={() => {
+              setNoLive(true);
+              closeLive();
+              setError("Die Kamera ist hier nicht verfügbar oder nicht erlaubt. Tippe nochmals, dann kannst du ein Foto aufnehmen oder wählen.");
+            }}
+          />
         ) : (
-          <>
-            <CameraIcon size={72} />
-            <span className="mt-4 text-[24px] font-semibold leading-tight tracking-[-0.01em]">Packung fotografieren</span>
-            <span className="mt-1.5 text-[15px] leading-snug text-paper/75">
-              Am besten den Strichcode,
-              <br />
-              sonst die Vorderseite
-            </span>
-          </>
+          <button
+            type="button"
+            onClick={pick}
+            aria-disabled={waiting}
+            className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-3xl text-center ${preview || waiting ? "aspect-[4/3] bg-line" : "min-h-[max(188px,35svh)] bg-ink px-6 py-4 text-paper active:translate-y-px"}`}
+          >
+            {preview || waiting ? (
+              <>
+                {preview && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={preview} alt="" className={`h-full w-full object-cover transition-opacity duration-500 ${waiting ? "opacity-60" : ""}`} />
+                )}
+                <span className="absolute inset-x-0 bottom-0 bg-ink/85 px-4 py-3 text-[15px] text-paper">
+                  {waiting ? (
+                    <>
+                      <span key={line} className="scan-step block">{line}</span>
+                      <span aria-hidden className="scan-line absolute inset-x-0 top-0 h-[3px] bg-paper/70" />
+                    </>
+                  ) : (
+                    "Nächstes Produkt"
+                  )}
+                </span>
+              </>
+            ) : (
+              <>
+                <CameraIcon size={72} />
+                <span className="mt-4 text-[24px] font-semibold leading-tight tracking-[-0.01em]">Packung scannen</span>
+                <span className="mt-1.5 text-[15px] leading-snug text-paper/75">
+                  Am besten den Strichcode,
+                  <br />
+                  sonst die Vorderseite
+                </span>
+              </>
+            )}
+          </button>
         )}
-      </button>
+      </div>
 
       <p aria-live="polite" className="sr-only">
         {said}
@@ -268,7 +342,7 @@ export default function Scanner() {
       />
 
       {error && <Notice error>{error}</Notice>}
-      {result && view && (
+      {live == null && result && view && (
         <div ref={resultRef} className={`scroll-mt-[104px] transition-opacity ${looking ? "opacity-50" : ""}`}>
           <FoundPanel products={view} sureByCode={sureByCode} shop={shop} found={result} onPick={pick} />
         </div>
