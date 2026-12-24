@@ -784,7 +784,7 @@
   "appenzeller"
  ],
  "li3ca07774": [
-  "appenzeller"
+  "-appenzeller"
  ],
  "coddc2eab4": [
   "blauschimmel",
@@ -824,7 +824,7 @@
   "sbrinz"
  ],
  "micb2002be": [
-  "sbrinz"
+  "-sbrinz"
  ],
  "li837ea0bc": [
   "streichfrischkaese"
@@ -1090,7 +1090,8 @@
   "fleischkaese"
  ],
  "coa911d7f2": [
-  "drinkmilch"
+  "drinkmilch",
+  "vollmilch"
  ],
  "mi54adbaf6": [
   "buttermilch"
@@ -1394,15 +1395,15 @@
   "wurstsnacks"
  ],
  "co5482235b": [
-  "-salami",
-  "wurstsnacks"
+  "-wurstsnacks",
+  "salami"
  ],
  "co0d6da402": [
   "-landjaeger",
   "wurstsnacks"
  ],
  "co2f150f5f": [
-  "-salami",
+  "salami",
   "wurstsnacks"
  ],
  "co01d08e7f": [
@@ -1415,7 +1416,7 @@
  ],
  "al014f845a": [
   "-poulet-aufschnitt",
-  "-salami",
+  "salami",
   "wurstsnacks"
  ],
  "al88a53e37": [
@@ -1819,7 +1820,7 @@
  ],
  "co18a0f7ce": [
   "-lachs",
-  "rauchlachs"
+  "-rauchlachs"
  ],
  "mi39fccf07": [
   "-lachs",
@@ -2364,6 +2365,7 @@
   "fleischmenues"
  ],
  "coc4ac2d31": [
+  "-hackbaellchen",
   "fleischmenues"
  ],
  "co44f49410": [
@@ -2552,5 +2554,39 @@
  ],
  "co2a8f0c65": [
   "joghurt"
+ ],
+ "co386152ee": [
+  "-schinken",
+  "rollschinkli"
+ ],
+ "mi18fd88c9": [
+  "rollschinkli"
+ ],
+ "lidc4f9d1c": [
+  "-landjaeger",
+  "wurstsnacks"
+ ],
+ "mi67db7f93": [
+  "-vacherin"
+ ],
+ "co7fb231d4": [
+  "-nussaufstrich"
+ ],
+ "de0b045be6": [
+  "-pastagerichte",
+  "tortellini"
+ ],
+ "coc12b4373": [
+  "-cheddar"
+ ],
+ "licffc91f8": [
+  "-glace-sandwich",
+  "glace-becher"
+ ],
+ "mi0bb1f90a": [
+  "-kabeljau"
+ ],
+ "mi84f02316": [
+  "-appenzeller"
  ]
 }

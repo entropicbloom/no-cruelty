@@ -41,6 +41,9 @@ const named = (sort: string, text: string) => {
   return [name, ...(s?.keywords ?? [])].some((n) => norm(n).split(" ").some((w) => w.length > 3 && said.includes(w)));
 };
 
+/** The article of an entry that is of this kind («Bio Reibkäse Gruyère» of «Migros Bio Gruyère»), where the entry's name does not say it */
+export const articleFor = (view: string, label: string, articles: string[]) => (named(view, label) ? label : (articles.find((n) => named(view, n)) ?? label));
+
 /** The page a product is shown on: its narrow kind, else the group. article: the name on the pack, where an entry holds several kinds. */
 export function pageOf(x: Pick<Rated, "o" | "c" | "l">, article = x.l): string {
   const all = kindsOf(x);

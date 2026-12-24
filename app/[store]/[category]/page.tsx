@@ -9,7 +9,7 @@ import { A, Items, Rows } from "../../../components/Ranking";
 import { ScoreBox } from "../../../components/ScoreBox";
 import { Scale } from "../../../components/Rail";
 import { JsonLd } from "../../../components/JsonLd";
-import { kindsOf, linkTo, short } from "../../../lib/compare";
+import { articleFor, kindsOf, linkTo, short } from "../../../lib/compare";
 import { isRegional, overallView, slugOf } from "../../../lib/overall";
 import { SITE, SITE_NAME, pageMetadata, rankingDescription, sourcesOf, verdictText } from "../../../lib/seo";
 import {
@@ -260,7 +260,7 @@ function Kinds({ store, sorts }: { store: StoreId; sorts: ReturnType<typeof sort
                 {first && !first.fish && <ScoreBox grade={first.grade} points={first.points} floor={first.kind === "floor"} estimate={first.kind === "estimate"} />}
                 <span className="min-w-0 flex-1">
                   <span className="block text-[16.5px] font-medium leading-snug">{view.name}</span>
-                  <span className="block text-[13.5px] leading-snug text-muted">{first ? first.label : "ohne Tierwohl-Wert"}</span>
+                  <span className="block text-[13.5px] leading-snug text-muted">{first ? articleFor(view.id, first.label, [...(first.links ?? []).map((l) => l.name), ...(first.examples?.split(", ") ?? [])]) : "ohne Tierwohl-Wert"}</span>
                 </span>
                 <Arrow />
               </Link>

@@ -192,7 +192,7 @@ try {
 
   // a better one of the same kind in the same shop
   {
-    const { betterOption, GAIN } = await import(pathToFileURL(join(tmp, "better.mjs")).href);
+    const { betterOption, betterElsewhere, GAIN } = await import(pathToFileURL(join(tmp, "better.mjs")).href);
     const score = (p) => Math.round(100 * (1 - p.p / 54));
     let n = 0;
     for (const p of index) {
@@ -237,6 +237,15 @@ try {
         assert(!["fish", "none", "plant"].includes(p.k), p.l);
       }
       assert(few > 300, `${few} fall back to the group`);
+    }
+    // what was read one by one: no wrong one comes back, the good ones stay
+    {
+      const read = JSON.parse(readFileSync("scripts/fixtures/suggestions.json")), shown = index.filter((p) => !p.gone), byId = new Map(shown.map((p) => [p.id, p]));
+      const now = (id) => { const p = byId.get(id); return p && (betterOption(shown, p) ?? betterElsewhere(shown, p)); };
+      const back = read.wrong.filter(([id, to, name]) => { const b = now(id); return b?.product.id === to && b.name === name; });
+      assert.deepEqual(back, [], "wrong suggestions are back");
+      const left = read.good.filter(([id, to]) => byId.has(id) && byId.has(to)), kept = left.filter(([id, to]) => now(id)?.product.id === to).length;
+      assert(kept >= 0.95 * left.length, `${kept} of ${left.length} good suggestions left`);
     }
     for (const p of index.filter((x) => /laktosefrei/i.test(x.l) && !/ und |,/.test(x.l))) {
       const b = betterOption(index, p);

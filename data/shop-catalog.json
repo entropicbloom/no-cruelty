@@ -5615,6 +5615,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "vollmilch",
     "drinkmilch"
    ],
    "search": null,
@@ -24658,7 +24659,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "pastagerichte"
+    "tortellini"
    ],
    "search": "Mmmh Fiori pesto rosso, 250 g (EAN 7610029192513)",
    "image": {
@@ -35492,8 +35493,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "fondue",
-    "appenzeller"
+    "fondue"
    ],
    "search": null,
    "links": [
@@ -40663,7 +40663,6 @@
    ],
    "confidence": "high",
    "sorts": [
-    "cheddar",
     "reibkaese"
    ],
    "search": null,
@@ -47103,8 +47102,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "fondue",
-    "appenzeller"
+    "fondue"
    ],
    "search": "Fertig-Fondue Trüffel 400 g",
    "links": [
@@ -50729,7 +50727,8 @@
    ],
    "confidence": "high",
    "sorts": [
-    "schinken"
+    "schinken",
+    "rollschinkli"
    ],
    "search": null,
    "links": [
@@ -54734,7 +54733,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "wurstsnacks"
+    "salami"
    ],
    "search": "Citterio Salami Citterino ca. 270 g | Citterio Salami Snack 30 g | Citterio Salami Stäbchen 30 g | Citterio Salami Gentile ca. 480 g | Citterio Salametti 2x75 g",
    "links": [
@@ -56093,6 +56092,7 @@
    ],
    "confidence": "high",
    "sorts": [
+    "salami",
     "wurstsnacks"
    ],
    "search": null,
@@ -60720,6 +60720,7 @@
    ],
    "confidence": "medium",
    "sorts": [
+    "salami",
     "wurstsnacks"
    ],
    "search": null,
@@ -77377,8 +77378,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "fleischmenues",
-    "hackbaellchen"
+    "fleischmenues"
    ],
    "search": null,
    "links": [
@@ -88058,7 +88058,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "glace-sandwich"
+    "glace-becher"
    ],
    "search": null,
    "links": [
@@ -111451,7 +111451,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "landjaeger",
+    "wurstsnacks",
     "protein-snack"
    ],
    "search": "High Protein Sticks (Art. 5113078)",
@@ -140435,7 +140435,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "schinken"
+    "rollschinkli"
    ],
    "search": null,
    "links": [
@@ -155099,8 +155099,7 @@
    ],
    "confidence": "low",
    "sorts": [
-    "schokoriegel",
-    "nussaufstrich"
+    "schokoriegel"
    ],
    "search": "Yogurette Riegel 8x12,5g | Ferrero Duplo 18 Stück | Nutella Snack B-Ready Riegel 6x22g",
    "links": [
@@ -160128,9 +160127,7 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/kalte-saucen/dip-saucen-apero/blini-tarama-rauchlachs/p/3587168"
    ],
    "confidence": "low",
-   "sorts": [
-    "rauchlachs"
-   ],
+   "sorts": [],
    "search": null,
    "links": [
     {
@@ -179239,8 +179236,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "fondue",
-    "vacherin"
+    "fondue"
    ],
    "search": null,
    "links": [
@@ -184407,8 +184403,7 @@
    ],
    "confidence": "high",
    "sorts": [
-    "fischstaebchen",
-    "kabeljau"
+    "fischstaebchen"
    ],
    "search": null,
    "links": [
@@ -196130,8 +196125,7 @@
    ],
    "confidence": "medium",
    "sorts": [
-    "bergkaese",
-    "sbrinz"
+    "bergkaese"
    ],
    "search": "Aus der Region Alpkäse Valdor Walliser Jeur-Loz | Aus der Region Schwägalpkäse rezent | Aus der Region Urner Alpkäse | Aus der Region Urner Alpkaese | Aus der Region Valdor Walliser Hobelkäse | Aus der Region Glarner Alpkäse | Aus der Region Moutathaler Alpkäse | Aus der Region Schwägalpkäse kräftig | Aus der Region Alpkäse Clavadel | Aus der Region Alpkäse Sarganser | Aus der Region Alpkäse Urnerboden | Aus der Region Alpkäse Sücka | Aus der Region Engelberger Alpkäse | Aus der Region Alpkäse Flumserberg rezent",
    "links": [
