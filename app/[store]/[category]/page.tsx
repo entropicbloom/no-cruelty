@@ -106,7 +106,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
         <section className="mt-7">
           <h2 className="text-[15px] font-medium text-muted">Laut Packung ohne tierische Zutat</h2>
           <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">
-            Die Zutatenliste nennt nichts Tierisches, deshalb gibt es keinen Tierwohl-Wert. Ob ein Aroma vom Tier stammt, steht meist nicht dabei.
+            Ob ein Aroma vom Tier stammt, steht meist nicht dabei.
           </p>
           <Items items={plant} />
         </section>
@@ -116,7 +116,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
         <section className="mt-7">
           <h2 className="text-[15px] font-medium text-muted">Geschätzt</h2>
           <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">
-            Die Herkunft oder Haltung ist nicht angegeben oder nicht bewertet. Gerechnet ist meist mit dem EU-Gesetz, bei Milchprodukten aus der Schweiz mit dem Schweizer Gesetz. Die Annahme steht bei jedem Produkt.
+            Herkunft oder Haltung ist nicht angegeben oder nicht bewertet. Die Annahme steht bei jedem Produkt.
           </p>
           <Items items={estimated} />
         </section>
@@ -126,8 +126,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
         <section className="mt-7">
           <h2 className="text-[15px] font-medium text-muted">Wildfang, ohne Tierwohl-Wert</h2>
           <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">
-            MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Für die Fische zählt, wie sie gefangen werden. fair-fish hat dazu erst
-            wenige Fangarten geprüft, unter üblichen Bedingungen kam keine über 1 von 10 Punkten.
+            MSC bewertet Bestände und Fischerei, nicht das Tierwohl.
           </p>
           <Items items={wild} />
         </section>
@@ -141,8 +140,8 @@ export default function RankingPage({ params }: { params: { store: string; categ
       )}
 
       {(sts.length > 0 || ali.length > 0 || estimated.length > 0) && (
-        <section className="mt-10 rounded-2xl border border-line p-4">
-          <h2 className="text-[15px] font-medium">So liest du den Tierwohl-Wert</h2>
+        <details className="mt-10 border-t border-line pt-3">
+          <summary className="cursor-pointer text-[15px] font-medium">So liest du den Tierwohl-Wert</summary>
           {(sts.length > 0 || estimated.length > 0) && (
             <>
               <p className="mt-1 text-[14px] leading-snug text-muted">
@@ -160,10 +159,12 @@ export default function RankingPage({ params }: { params: { store: string; categ
               Zuchtfisch: Punkte von 0 bis 10 für die Tierwohl-Vorgaben des Zertifikats (Aquatic Life Institute). Mehr ist besser.
             </p>
           )}
-        </section>
+        </details>
       )}
 
-      <footer className="mt-6 space-y-2 text-[13px] leading-relaxed text-muted">
+      <details className="mt-3 border-t border-line pt-3">
+        <summary className="cursor-pointer text-[15px] font-medium">Stand und Quellen</summary>
+      <footer className="mt-2 space-y-2 text-[14px] leading-relaxed text-muted">
         {note && <p>{note}</p>}
         <p>
           Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Sortiment Stand{" "}
@@ -203,6 +204,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
           </p>
         )}
       </footer>
+      </details>
       {items.length > 0 && (
         <JsonLd
           data={{

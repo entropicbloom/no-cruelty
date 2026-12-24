@@ -545,6 +545,8 @@ for i in researched:
     products.append({k: v for k, v in {
         "id": i["id"], "s": i["store"], "c": i["category"], "l": i["label"], "k": i["kind"], "g": i.get("grade"), "p": i.get("points"),
         "a": i.get("aliScore"), "gone": i["id"] in _h, "n": sorted({n.strip() for n in names if n.strip() and n.strip() != i["label"]}),
+        # sorts, to find a better one of the same kind (lib/better.ts)
+        "o": i.get("sorts"),
         # no page of its own to link to: the card shows basis, note and source itself
         **({"r": i.get("ratedAs"), "t": i.get("note") or i.get("basis"), "u": i.get("sourceUrl") or i.get("basisUrl")} if i["id"] in _h else {}),
         "e": sorted({e.lstrip("0") for e in eans}),

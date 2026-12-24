@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
 import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
+import { betterOption } from "@/lib/better";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { CameraIcon } from "../components/Animals";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
@@ -395,7 +396,7 @@ function Again({ onPick, children }: { onPick: () => void; children: React.React
   );
 }
 
-function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFood, unknownCode }, onPick, onFront }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onPick: () => void; onFront: () => void }) {
+function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo, openFood, unknownCode }, onPick, onFront }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onPick: () => void; onFront: () => void }) {
   const { sure, hits, other, shop, sign } = products;
   if (unknownCode && !sure && !hits.length)
     return (
@@ -419,17 +420,18 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFo
     );
   if (sure && hits.length) {
     const [first, ...rest] = hits;
+    const better = betterOption(index.products, first.product, first.article);
     return (
       <div className="flex flex-col gap-3">
         {elsewhere}
-        <ProductCard hit={first} big />
+        <ProductCard hit={first} big chosen={chosen} />
+        {better && <Better product={better} />}
         {openFood && (
           <p className="px-1 text-[13px] leading-snug text-muted">
-            Name zum Strichcode aus{" "}
+            Name laut{" "}
             <a href="https://ch.openfoodfacts.org/" target="_blank" rel="noreferrer" className={A}>
               Open Food Facts
             </a>
-            . Sicherer ist ein Foto der Vorderseite.
           </p>
         )}
         {rest.length > 0 && (
@@ -439,7 +441,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFo
             </summary>
             <div className="mt-2 flex flex-col gap-3">
               {rest.map((h) => (
-                <ProductCard key={h.product.id} hit={h} />
+                <ProductCard key={h.product.id} hit={h} chosen={chosen} />
               ))}
             </div>
           </details>
@@ -476,7 +478,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFo
           {(sign ? [...hits].sort((a, b) => Number(carries(b)) - Number(carries(a))) : hits).map((h) => (
             <div key={h.product.id}>
               {sign && <p className="mb-1 px-1 text-[15px] font-medium">{carries(h) ? "Ja" : "Nein"}</p>}
-              <ProductCard hit={h} />
+              <ProductCard hit={h} chosen={chosen} />
             </div>
           ))}
           {sign && hits.every(carries) && <p className="px-1 text-[15px] text-muted">Nein: Dann haben wir dieses Produkt nicht erfasst.</p>}
@@ -493,37 +495,63 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFo
   );
 }
 
-/** A product of the rankings: leads to its place there, with sources and notes. */
-function ProductCard({ hit, big }: { hit: ProductHit; big?: boolean }) {
+/** One quiet line under a sure result: a clearly better product of the same kind in the same shop. */
+function Better({ product: p }: { product: ScanProduct }) {
+  return (
+    <Link href={`/${p.s}/${p.c}#${p.id}`} className="flex items-center gap-3 px-3 py-1.5 pr-4 active:translate-y-px">
+      <ScoreBox grade={p.g} points={p.p} floor={p.k === "floor"} />
+      <span className="min-w-0 flex-1">
+        <span className="block text-[14px] text-muted">Besser bei {getStore(p.s)?.name}</span>
+        <span className="block text-[16.5px] font-medium leading-snug">{p.l}</span>
+      </span>
+      <LabelLogo item={{ label: p.l }} size={28} />
+      <Arrow />
+    </Link>
+  );
+}
+
+const Arrow = () => (
+  <svg width="16" height="14" viewBox="0 0 16 14" aria-hidden className="shrink-0 text-muted">
+    <path d="M1 7h13M9 1l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+const firstWord = (s: string) => s.toLowerCase().split(/[\s-]/)[0];
+
+/** A product of the rankings: leads to its place there, where reasons and sources stand. Says only what helps in front of the shelf. */
+function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /** the shop named above the card already */ chosen?: StoreId | null }) {
   const p = hit.product.k === "none" ? { ...hit.product, p: undefined, a: undefined, g: undefined } : hit.product;
   const cat = getCategory(p.c);
   const floor = p.k === "floor", estimate = p.k === "estimate";
   const value = p.p != null ? welfareScore(p.p) / 100 : p.a != null ? p.a / 10 : null;
   const word = p.g
     ? `${floor ? "mindestens " : ""}${GRADE_NAMES[p.g]}`
-    : estimate ? "Schätzung" : p.k === "plant" ? "Ohne tierische Zutaten" : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
+    : estimate ? "Geschätzt" : p.k === "plant" ? "Ohne tierische Zutaten" : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
+  const shop = p.s !== chosen && getStore(p.s)?.name;
   const body = (
     <>
       <ScoreBox grade={p.g} points={p.p} aliScore={p.a} floor={floor} estimate={estimate} big={big} />
       <span className="min-w-0 flex-1">
         <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{hit.article}</span>
-        {hit.article !== p.l && <span className="block text-[13px] leading-snug text-muted">{p.l}</span>}
-        <span className="mt-0.5 block text-[13.5px]">
-          {word && <span className="font-medium" style={{ color: p.g ? GRADE_TEXT[p.g] : undefined }}>{word}, </span>}
-          <span className="text-muted">
-            {getStore(p.s)?.name}, {cat?.name}
+        {/* the entry it counts to, where the article's name does not show the brand */}
+        {firstWord(hit.article) !== firstWord(p.l) && <span className="block text-[14px] leading-snug text-muted">{p.l}</span>}
+        {(word || shop) && (
+          <span className="mt-0.5 block text-[14px] text-muted">
+            {word && <span className="font-medium" style={{ color: p.g ? GRADE_TEXT[p.g] : undefined }}>{word}</span>}
+            {word && shop && ", "}
+            {shop}
           </span>
-        </span>
-        {value != null && cat && (
-          <span className="mt-1 block">
+        )}
+        {big && value != null && cat && (
+          <span className="mt-1.5 block">
             <Rail animal={cat.animal} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />
           </span>
         )}
-        <span className="mt-1 block text-[13px] text-muted">
-          {p.gone ? (
-            <>
-              Zurzeit nicht im Online-Sortiment des Ladens gefunden.
-              {value != null && p.r && ` Bewertet als ${p.r}.`} {big && p.t}
+        {p.gone && (
+          <details className="mt-1 text-[14px] text-muted">
+            <summary className="cursor-pointer underline decoration-line underline-offset-2">Nicht mehr im Online-Sortiment</summary>
+            <span className="mt-1 block leading-snug">
+              {value != null && p.r && `Bewertet als ${p.r}. `}
+              {p.t}
               {p.u && (
                 <>
                   {" "}
@@ -532,14 +560,20 @@ function ProductCard({ hit, big }: { hit: ProductHit; big?: boolean }) {
                   </a>
                 </>
               )}
-            </>
-          ) : <span className="underline decoration-line underline-offset-2">Begründung und Quellen</span>}
-        </span>
+            </span>
+          </details>
+        )}
       </span>
-      <LabelLogo item={{ label: p.l }} size={big ? 40 : 34} />
+      <LabelLogo item={{ label: p.l }} size={big ? 34 : 28} />
+      {!p.gone && (
+        <>
+          <span className="sr-only">, Begründung und Quellen</span>
+          <Arrow />
+        </>
+      )}
     </>
   );
-  const box = `flex items-center gap-3 rounded-2xl border bg-white p-3 shadow-[0_1px_0_#cdd4c6] ${big ? "border-ink/30" : "border-line"}`;
+  const box = `flex items-center gap-3 rounded-2xl border bg-white p-3 pr-4 ${big ? "border-ink/30" : "border-line"}`;
   return p.gone ? <div className={box}>{body}</div> : <Link href={`/${p.s}/${p.c}#${p.id}`} className={box}>{body}</Link>;
 }
 

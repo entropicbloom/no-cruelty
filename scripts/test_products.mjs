@@ -10,9 +10,9 @@ import ts from "typescript";
 const tmp = mkdtempSync(join(tmpdir(), "tierwohl-products-"));
 try {
   writeFileSync(join(tmp, "taxonomy.json"), readFileSync("lib/taxonomy.json"));
-  for (const f of ["base", "products"]) {
+  for (const f of ["base", "products", "better"]) {
     const js = ts.transpileModule(readFileSync(`lib/${f}.ts`, "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
-    writeFileSync(join(tmp, `${f}.mjs`), js.replace('from "./base"', 'from "./base.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
+    writeFileSync(join(tmp, `${f}.mjs`), js.replace(/from "\.\/(base|products)"/g, 'from "./$1.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
   }
   const { findProducts, byBarcode, validBarcode, sureByName, settled, candidates, candidateLine, withChoice, verdict, packShop } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
   const raw = readFileSync("data/scan-products.json"), rawOthers = readFileSync("data/scan-others.json");
@@ -189,6 +189,30 @@ try {
   // without the second look that was needed: a question
   const mozz = { inShop: "coop", brand: "Coop", name: "Mozzarella", nameDe: "Mozzarella" };
   assert(!verdict(index, others, mozz, find(mozz), null, { ask: true }).sure);
+
+  // a better one of the same kind in the same shop
+  {
+    const { betterOption, GAIN } = await import(pathToFileURL(join(tmp, "better.mjs")).href);
+    const score = (p) => Math.round(100 * (1 - p.p / 54));
+    let n = 0;
+    for (const p of index) {
+      const b = betterOption(index, p, p.n?.[0]);
+      if (!b) continue;
+      n++;
+      assert(b.s === p.s && b.c === p.c && !b.gone && score(b) >= score(p) + GAIN && !["estimate", "none", "plant"].includes(b.k), `${p.l} -> ${b.l}`);
+    }
+    assert(n > 1000, `${n} suggestions`);
+    const of = (s, l) => index.find((p) => p.s === s && p.l === l && !p.gone);
+    const better = (s, l) => betterOption(index, of(s, l))?.l ?? null;
+    assert.match(better("migros", "M-Budget Salami"), /Bio.*Salami/);
+    assert.match(better("coop", "Philadelphia"), /Bio.*Frischkäse/);
+    assert.equal(better("coop", "Coop Halloumi"), null, "paneer is no halloumi");
+    assert.equal(better("migros", "Migros Bio Poulet"), null, "already the best");
+    for (const p of index.filter((x) => /laktosefrei/i.test(x.l))) {
+      const b = betterOption(index, p);
+      if (b) assert.match(`${b.l} ${(b.n ?? []).join(" ")}`, /laktosefrei|lactose|free from|aha/i, `${p.l} -> ${b.l}`);
+    }
+  }
 
   // nothing legible, nothing found
   assert.deepEqual(find({ brand: null, name: null, nameDe: null, words: [] }), { by: null, hits: [] });

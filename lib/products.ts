@@ -18,6 +18,7 @@ export interface ScanProduct {
   u?: string;
   /** names of its articles */ n?: string[];
   /** barcodes */ e?: string[];
+  /** sorts (lib/taxonomy.json) */ o?: string[];
 }
 
 /** What was read on the pack. */

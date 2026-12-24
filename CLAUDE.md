@@ -105,6 +105,8 @@ Cost ballpark: vision about $0.01 per scan, the second look an estimated $0.0001
 - Client-side resize to max 1280 px before upload
 - Photo field: one line that changes while waiting. Hint: barcode first, else the front. No mode to choose: a barcode in the picture decides.
 - Sure: one card with score, shop and link to its place in the ranking, the others folded away. Not sure: a question with up to three cards, or the sign to look for with «Ja» and «Nein», and «Strichcode probieren». A barcode nobody knows: ask for the front; the brand from Open Food Facts is kept for that photo
+- Better option (user wish 2026-12-24): under a sure result one line, «Besser bei Coop», `lib/better.ts`: same shop, same category and sorts, proven value (never an estimate, unrated or farmed fish), at least `GAIN` (10) points of 100 more; what one needs is kept (laktosefrei, glutenfrei, protein ...); in mixed groups the names must share a word. Rather none than a crooked one. The index carries the sorts in `o`
+- Little text (user, 2026-12-24): a card says name, grade and score, the shop only when it is not the chosen one; reasons and sources stand behind the arrow. Candidates have no rail. Explanations and footers on all pages are folded (`details`); every card still leads to its source
 - No match: links to the store rankings (`/`)
 - Label result (fallback): tile with 0 to 100 score («≥» for floor entries, `entry.floor`), grade, rail, notes, caveat, citations as source links; other matches below as «Könnte auch sein»
 

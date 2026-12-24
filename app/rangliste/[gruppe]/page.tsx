@@ -92,8 +92,8 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
         .
       </p>
 
-      <section className="mt-8 rounded-2xl border border-line p-4">
-        <h2 className="text-[15px] font-medium">So liest du den Tierwohl-Wert</h2>
+      <details className="mt-8 border-t border-line pt-3">
+        <summary className="cursor-pointer text-[15px] font-medium">So liest du den Tierwohl-Wert</summary>
         {main[0].points != null ? (
           <>
             <p className="mt-1 text-[14px] leading-snug text-muted">
@@ -110,9 +110,11 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
             Tierwohl-Wert.
           </p>
         )}
-      </section>
+      </details>
 
-      <footer className="mt-6 space-y-2 text-[13px] leading-relaxed text-muted">
+      <details className="mt-3 border-t border-line pt-3">
+        <summary className="cursor-pointer text-[15px] font-medium">Quellen und Methode</summary>
+      <footer className="mt-2 space-y-2 text-[14px] leading-relaxed text-muted">
         {catalog.categoryNotes[view.id] && <p>{catalog.categoryNotes[view.id]}</p>}
         <p>Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Das Angebot unterscheidet sich je nach Filiale.</p>
         <p>
@@ -137,6 +139,7 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
           , zum Beispiel für KI-Assistenten.
         </p>
       </footer>
+      </details>
       <JsonLd
         data={{
           "@context": "https://schema.org",
