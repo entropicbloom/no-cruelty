@@ -277,7 +277,7 @@ for (const c of categories) {
   const fish = signed ? 0 : farmed.length, open = all.length - main.length - fish;
   const left = [fish && `${fish} mit Zuchtfisch (eigene Liste)`, open && `${open} ${signed ? "ohne diese Zeichen, vor allem Wildfang" : "geschätzte oder nicht bewertete"}`].filter(Boolean);
   const parts = [
-    `# ${c.name} ${signed ? "und Tierwohl" : "nach Tierwohl"}: ${here.length} Läden im Vergleich`,
+    `# ${c.name}${signed ? "" : " nach Tierwohl"}: ${here.length} Läden im Vergleich`,
     "",
     sentence,
     "",
@@ -378,7 +378,7 @@ write(
   "llms.txt",
   `# Tierwohl-Check (früher «Tierwohl im Laden»)
 
-> Schweizer Web-App: Labels und Marken tierischer Produkte bei Migros, Coop, Aldi, Lidl und Denner, nach Tierwohl sortiert. Bewertungen vom Schweizer Tierschutz STS (STS-Label-Kompass, ältere STS-Punkte aus der Coop-Tierwohlmatrix 2023 und von Essen mit Herz 2026) und für Zuchtfisch vom Aquatic Life Institute. Alle Texte auf Deutsch. Sortiment Stand ${date}${laterParen}.
+> Schweizer Web-App: Labels und Marken tierischer Produkte bei Migros, Coop, Aldi, Lidl und Denner, nach Tierwohl sortiert. Bewertungen vom Schweizer Tierschutz STS (STS-Label-Kompass, ältere STS-Punkte aus der Coop-Tierwohlmatrix 2023 und von Essen mit Herz 2026). Bei Zuchtfisch steht, ob Betäubung und Höchstdichte vorgeschrieben sind. Alle Texte auf Deutsch. Sortiment Stand ${date}${laterParen}.
 
 Diese Dateien sind für KI-Agenten und andere Programme gedacht. Jede Rangliste gibt es als Markdown mit allen Details: Punkte, Stufe, wie die Bewertung zustande kam, Zuordnung mit Beleg, Hinweise und die Quellen fürs Sortiment. Damit lässt sich beantworten, warum ein Produkt vor einem anderen steht.
 

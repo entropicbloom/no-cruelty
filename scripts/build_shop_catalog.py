@@ -116,11 +116,11 @@ CATEGORY_STAND = {**dict.fromkeys(("salad", "snack", "soup_sauce"), "2026-12-16"
 CATEGORY_NOTES = {
     "sandwich": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Enthält ein Produkt Fleisch, zählt nur das Fleisch, Käse und Ei nennt der Hinweis. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "ready_meal": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Enthält ein Produkt Fleisch, zählt nur das Fleisch, Käse und Ei nennt der Hinweis. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
-    "salad": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiersalaten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Das Ei in der Mayonnaise zählt, wenn es die einzige tierische Zutat ist. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "salad": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiersalaten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Das Ei in der Mayonnaise zählt, wenn es die einzige tierische Zutat ist. Fisch hat keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "snack": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Enthält ein Produkt Fleisch, zählt nur das Fleisch, Käse und Ei nennt der Hinweis. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "soup_sauce": "Bewertet nach dem Fleisch, bei Bouillon und Bratensauce nach Fleischextrakt oder Fett, ohne Fleisch nach Rahm, Käse oder Butter; bei mehreren Zutaten zählt die schlechteste. Fleischextrakt als Würze neben Fleisch oder Rahm zählt nicht. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), bei Suppen und Saucen ist sie deshalb selten angegeben.",
     "asia": "Bewertet nach dem Fleisch, ohne Fleisch nach Ei oder Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Fisch und Crevetten haben keinen Tierwohl-Wert, bei Zuchtfisch steht, was für die Zucht vorgeschrieben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
-    "breaded": "Bewertet nur nach dem Fleisch. Käse oder Milch in Füllung und Panade zählen nicht. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "breaded": "Bewertet nur nach dem Fleisch. Käse oder Milch in Füllung und Panade zählen nicht. Fisch hat keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "baby": "Bewertet nach dem Fleisch, ohne Fleisch nach der Milch; bei mehreren Zutaten zählt die schlechteste.",
     "milk_drinks": "Milchgetränke übernehmen die Milch-Bewertung des Labels, ohne Label gilt das Gesetz des Landes, aus dem die Milch kommt.",
     "protein": "Hier stehen auch Produkte aus anderen Gruppen, zum Beispiel Joghurt, Drinks und Käse mit viel Protein. Bewertet nach der Milch, beim Fleisch nach dem Fleisch. «High Protein» sagt nichts über das Tierwohl.",
@@ -438,7 +438,10 @@ for iid in [*_stun_of, *_dens_of]:
         problems.append(f"fish signs: {iid} is not in the catalog")
 for it in items:
     ali = it.get("aliScore")
-    if it.get("fishType") != "farmed" and ali is None:
+    if it.get("fishType") != "farmed" and ali is None and it["id"] not in _stun_of:
+        # a line whose fish is all farmed, by its own note, needs the signs too
+        if it["kind"] == "none" and re.search(r"Laut Produktangaben:.*(Zucht|Aquakultur)", it.get("note") or "") and not re.search(r"Wildfang|Fang |Thon|uschel|Zucht oder|Land und Haltung nicht|Masago", it["note"]):
+            problems.append(f"fish signs: {it['id']} {it['label']} holds farmed fish only, add it to both research files")
         continue
     st, d = _stun_of.get(it["id"]), _dens_of.get(it["id"])
     if st and st["sign"] is None:
@@ -693,7 +696,9 @@ for i in researched:
         **({"w": " · ".join(filter(None, [i.get("catch"), f"fair-fish: {i['fairFish']['score']} von 10" if i.get("fairFish") else None])) or "-"} if i.get("fishType") == "wild" and i["kind"] == "none" else {}),
         "x": i.get("gear"),
         # no page of its own to link to: the card shows basis, note and source itself
-        **({"r": i.get("ratedAs"), "t": i.get("note") or i.get("basis"), "u": i.get("sourceUrl") or i.get("basisUrl")} if i["id"] in _h else {}),
+        **({"r": i.get("ratedAs"), "t": i.get("note") or i.get("basis"), "u": i.get("sourceUrl") or i.get("basisUrl")} if i["id"] in _h and not i.get("fish") else {}),
+        # farmed fish: the reasons for both signs, the link belongs to the last sentence
+        **({"t": " ".join(["Höchstdichte:", *(x["text"] for x in i["fish"]["density"]), "Betäubung:", i["fish"]["stunning"][0]["text"]]), "u": i["fish"]["stunning"][0].get("url")} if i["id"] in _h and i.get("fish") else {}),
         "e": sorted({e.lstrip("0") for e in eans}),
     }.items() if v})
 # One barcode is one article: two entries must not rate it differently, not in two shops either (what one shop's page

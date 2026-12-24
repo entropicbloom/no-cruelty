@@ -61,13 +61,13 @@
   {
    "id": "knospe-ch",
    "sign": "ja",
-   "text": "Bio Suisse erlaubt höchstens 20 Kilo Fisch pro Kubikmeter Wasser, in Becken mit starkem Durchfluss 30.",
+   "text": "Bio Suisse erlaubt höchstens 20 Kilo Fisch pro Kubikmeter Wasser, in Becken mit starkem Durchfluss etwas mehr.",
    "url": "https://gemma.bio-suisse.ch/dam/jcr:b7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf",
    "version": "2026",
    "section": "Teil II, 5.7.11.2",
    "dateRead": "2026-12-24",
    "quote": "20 kg/m3. In Fliesswasserteichen/-becken kann die Besatzdichte bis max. 30 kg/m3 erhöht werden, sofern maximal 100 kg Fisch pro l/sec Zufluss gehalten werden.",
-   "doesNotSay": "Die Fassung ab 1.1.2027 ist hier nicht berücksichtigt."
+   "doesNotSay": "Im Durchfluss 30 kg/m3 in der Fassung 2026, 25 kg/m3 in der Fassung vom 1.1.2027."
   },
   {
    "id": "naturland-shrimp",
@@ -127,7 +127,7 @@
   {
    "id": "asc-any",
    "sign": "unbekannt",
-   "text": "Der Eintrag nennt nicht alle Arten. ASC gibt nur für Pangasius feste Höchstwerte vor, und nur im alten Standard.",
+   "text": "Der Eintrag nennt nicht alle Arten. Bei Pangasius hat der alte ASC-Standard feste Höchstwerte, bei anderen Arten, die wir gelesen haben, nicht.",
    "url": "https://asc-aqua.org/producers/asc-standards/species-standards/",
    "version": "Pangasius v1.2 (Juni 2019)",
    "section": "6.5.2 und 6.5.3, S. 36 f.",
@@ -943,6 +943,64 @@
    "label": "Aus der Region Forellenfilets geräuchert",
    "rule": "none",
    "law": "ch"
+  },
+  {
+   "id": "mi061d81fa",
+   "store": "migros",
+   "label": "Anna's Best ASC Sandwich Lachs",
+   "rule": "asc",
+   "law": "no"
+  },
+  {
+   "id": "mic8e3d170",
+   "store": "migros",
+   "label": "Sushi Mania mit Lachs aus Norwegen",
+   "rule": "none",
+   "law": "no"
+  },
+  {
+   "id": "co2c119cdc",
+   "store": "coop",
+   "label": "Zenbu Salmon Sandwich",
+   "rule": "none",
+   "law": "no"
+  },
+  {
+   "id": "co272000d6",
+   "store": "coop",
+   "label": "Coop High Protein Nordic Salmon Bowl",
+   "rule": "none",
+   "law": "no"
+  },
+  {
+   "id": "co0da8efdd",
+   "store": "coop",
+   "label": "Naturaplan Bio Sushi",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "co7f423561",
+   "store": "coop",
+   "label": "Naturaplan Bio Onigiri Salmon",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "co0092d25a",
+   "store": "coop",
+   "label": "Zenbu Salmon Poké",
+   "rule": "none"
+  },
+  {
+   "id": "cob9eed3f2",
+   "store": "coop",
+   "label": "Betty Bossi Shrimp Gyoza Dim Sum",
+   "rule": "none"
+  },
+  {
+   "id": "coe5ed1357",
+   "store": "coop",
+   "label": "Betty Bossi Crispy Shrimps",
+   "rule": "none"
   }
  ]
 }

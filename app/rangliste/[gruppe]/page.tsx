@@ -24,7 +24,7 @@ export function generateMetadata({ params }: { params: { gruppe: string } }) {
   const o = load(params.gruppe);
   if (!o) return {};
   return pageMetadata({
-    title: `${o.view.name} ${o.signs ? "und Tierwohl" : "nach Tierwohl"}: ${o.stores.length} Läden im Vergleich`,
+    title: `${o.view.name}${o.signs ? "" : " nach Tierwohl"}: ${o.stores.length} Läden im Vergleich`,
     description: brief(o),
     path: `/rangliste/${params.gruppe}`,
     markdown: `/rangliste/${params.gruppe}.md`,

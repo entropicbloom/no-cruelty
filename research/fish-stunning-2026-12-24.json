@@ -948,14 +948,14 @@
    "store": "migros",
    "label": "Pelican ASC Crevetten",
    "aliScore": 7.95,
-   "status": "nicht vorgeschrieben",
+   "status": "unbekannt",
    "by": [
     "asc-farm-shrimp",
     "in"
    ],
-   "reason": "Crevetten aus Indien mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom. Gesetz nur über eine Sekundärquelle.",
-   "sign": "nein",
-   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Indien haben wir keine Pflicht gefunden.",
+   "reason": "Indien steht nur auf einem Foto von 2023 eines der Artikel, die übrigen nennen kein Zuchtland.",
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
    "rule": "asc-farm-shrimp"
   },
   {
@@ -963,15 +963,15 @@
    "store": "migros",
    "label": "M-Classic Pangasius-Knusperli",
    "aliScore": 7.95,
-   "status": "nicht vorgeschrieben",
+   "status": "unbekannt",
    "by": [
     "asc-farm-fish",
     "asc-species",
     "vn"
    ],
-   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung.",
-   "sign": "nein",
-   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "reason": "Vietnam und ASC stehen auf einer Packung von 2016, neuere Belege nennen kein Zuchtland.",
+   "sign": "unbekannt",
+   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
    "rule": "asc-farm-fish"
   },
   {
@@ -1073,7 +1073,7 @@
    "reason": "Bio Suisse verlangt Naturland, Naturland verlangt Betäubung, lässt bei Wirbellosen aber Eis gelten. Naturland steht nicht auf der Packung. Zählt nicht als vorgeschrieben.",
    "iceAllowed": true,
    "sign": "nein",
-   "text": "Naturland, das Bio Suisse hier verlangt, lässt bei Crevetten Eis als Betäubung gelten.",
+   "text": "Bio Suisse verlangt hier Naturland. Naturland schreibt eine Betäubung vor, lässt bei Crevetten aber Eis gelten. Das zählen wir nicht.",
    "rule": "naturland-shrimp"
   },
   {
@@ -1267,14 +1267,14 @@
    "store": "coop",
    "label": "Prix Garantie ASC Crevetten",
    "aliScore": 7.95,
-   "status": "nicht vorgeschrieben",
+   "status": "unbekannt",
    "by": [
     "asc-farm-shrimp",
     "vn"
    ],
-   "reason": "Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung.",
-   "sign": "nein",
-   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "reason": "Vietnam steht nur auf einer Packung von 2024, eine ältere nannte Thailand. Der heute gelistete Artikel nennt kein Zuchtland.",
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
    "rule": "asc-farm-shrimp"
   },
   {
@@ -1329,15 +1329,15 @@
    "store": "coop",
    "label": "Coop ASC Pangasius Knusperli",
    "aliScore": 7.95,
-   "status": "nicht vorgeschrieben",
+   "status": "unbekannt",
    "by": [
     "asc-farm-fish",
     "asc-species",
     "vn"
    ],
-   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung.",
-   "sign": "nein",
-   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "reason": "Vietnam ist nur für das Produkt von Qualité & Prix belegt, nicht für das von Prix Garantie.",
+   "sign": "unbekannt",
+   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
    "rule": "asc-farm-fish"
   },
   {
@@ -2425,6 +2425,133 @@
    "sign": "nein",
    "text": "In Schottland schreibt das Gesetz die Betäubung bei Fischen nicht ausdrücklich vor, der Leitfaden der Regierung verlangt sie aber.",
    "rule": "scot-guidance"
+  },
+  {
+   "id": "mi061d81fa",
+   "store": "migros",
+   "label": "Anna's Best ASC Sandwich Lachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zuchtlachs aus Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
+  },
+  {
+   "id": "mic8e3d170",
+   "store": "migros",
+   "label": "Sushi Mania mit Lachs aus Norwegen",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zuchtlachs aus Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
+  },
+  {
+   "id": "co2c119cdc",
+   "store": "coop",
+   "label": "Zenbu Salmon Sandwich",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zuchtlachs aus Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
+  },
+  {
+   "id": "co272000d6",
+   "store": "coop",
+   "label": "Coop High Protein Nordic Salmon Bowl",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zuchtlachs aus Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
+  },
+  {
+   "id": "co0da8efdd",
+   "store": "coop",
+   "label": "Naturaplan Bio Sushi",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "Bio-Zuchtlachs aus Irland mit Knospe laut Hersteller, mindestens EU-Bio.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
+  },
+  {
+   "id": "co7f423561",
+   "store": "coop",
+   "label": "Naturaplan Bio Onigiri Salmon",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "Bio-Zuchtlachs aus Irland mit Knospe laut Hersteller, mindestens EU-Bio.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
+  },
+  {
+   "id": "co0092d25a",
+   "store": "coop",
+   "label": "Zenbu Salmon Poké",
+   "aliScore": null,
+   "status": "unbekannt",
+   "by": [
+    "uk",
+    "scot-guidance"
+   ],
+   "reason": "Schottland nur auf der Etikette von 2022, kein Zeichen.",
+   "sign": "unbekannt",
+   "text": "Das Zuchtland ist nur für eine Packung von 2022 belegt (Schottland).",
+   "rule": null
+  },
+  {
+   "id": "cob9eed3f2",
+   "store": "coop",
+   "label": "Betty Bossi Shrimp Gyoza Dim Sum",
+   "aliScore": null,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "vn"
+   ],
+   "reason": "Zuchtcrevetten aus Vietnam laut Eintrag, kein Zeichen.",
+   "sign": "nein",
+   "text": "Kein Label ist angegeben, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "vn"
+  },
+  {
+   "id": "coe5ed1357",
+   "store": "coop",
+   "label": "Betty Bossi Crispy Shrimps",
+   "aliScore": null,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "vn"
+   ],
+   "reason": "Zuchtcrevetten aus Vietnam laut Eintrag, kein Zeichen.",
+   "sign": "nein",
+   "text": "Kein Label ist angegeben, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "vn"
   }
  ],
  "sentences": {

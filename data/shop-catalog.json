@@ -65,11 +65,11 @@
  "categoryNotes": {
   "sandwich": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Enthält ein Produkt Fleisch, zählt nur das Fleisch, Käse und Ei nennt der Hinweis. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
   "ready_meal": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Enthält ein Produkt Fleisch, zählt nur das Fleisch, Käse und Ei nennt der Hinweis. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
-  "salad": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiersalaten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Das Ei in der Mayonnaise zählt, wenn es die einzige tierische Zutat ist. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+  "salad": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiersalaten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Das Ei in der Mayonnaise zählt, wenn es die einzige tierische Zutat ist. Fisch hat keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
   "snack": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Enthält ein Produkt Fleisch, zählt nur das Fleisch, Käse und Ei nennt der Hinweis. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
   "soup_sauce": "Bewertet nach dem Fleisch, bei Bouillon und Bratensauce nach Fleischextrakt oder Fett, ohne Fleisch nach Rahm, Käse oder Butter; bei mehreren Zutaten zählt die schlechteste. Fleischextrakt als Würze neben Fleisch oder Rahm zählt nicht. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), bei Suppen und Saucen ist sie deshalb selten angegeben.",
   "asia": "Bewertet nach dem Fleisch, ohne Fleisch nach Ei oder Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Fisch und Crevetten haben keinen Tierwohl-Wert, bei Zuchtfisch steht, was für die Zucht vorgeschrieben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
-  "breaded": "Bewertet nur nach dem Fleisch. Käse oder Milch in Füllung und Panade zählen nicht. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+  "breaded": "Bewertet nur nach dem Fleisch. Käse oder Milch in Füllung und Panade zählen nicht. Fisch hat keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
   "baby": "Bewertet nach dem Fleisch, ohne Fleisch nach der Milch; bei mehreren Zutaten zählt die schlechteste.",
   "milk_drinks": "Milchgetränke übernehmen die Milch-Bewertung des Labels, ohne Label gilt das Gesetz des Landes, aus dem die Milch kommt.",
   "protein": "Hier stehen auch Produkte aus anderen Gruppen, zum Beispiel Joghurt, Drinks und Käse mit viel Protein. Bewertet nach der Milch, beim Fleisch nach dem Fleisch. «High Protein» sagt nichts über das Tierwohl.",
@@ -6226,7 +6226,7 @@
     ],
     "density": [
      {
-      "text": "Der Eintrag nennt nicht alle Arten. ASC gibt nur für Pangasius feste Höchstwerte vor, und nur im alten Standard.",
+      "text": "Der Eintrag nennt nicht alle Arten. Bei Pangasius hat der alte ASC-Standard feste Höchstwerte, bei anderen Arten, die wir gelesen haben, nicht.",
       "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
      }
     ]
@@ -9593,7 +9593,7 @@
     ],
     "density": [
      {
-      "text": "Der Eintrag nennt nicht alle Arten. ASC gibt nur für Pangasius feste Höchstwerte vor, und nur im alten Standard.",
+      "text": "Der Eintrag nennt nicht alle Arten. Bei Pangasius hat der alte ASC-Standard feste Höchstwerte, bei anderen Arten, die wir gelesen haben, nicht.",
       "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
      }
     ]
@@ -17076,7 +17076,7 @@
    "examples": "Anna's Best ASC Sandwich Lachs, Anna's Best ASC Sandwich Lachs 190 g",
    "packName": "Anna's Best ASC Sandwich Lachs",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -17085,7 +17085,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs 26 % (Atlantischer Lachs, Zucht): Norwegen, Zucht. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Lachs 26 % (Atlantischer Lachs, Zucht): Norwegen, Zucht. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://produkte.migros.ch/annas-best-asc-sandwich-lachs",
     "https://produkte.migros.ch/annas-best-asc-sandwich-lachs-130431100000",
@@ -17095,6 +17095,25 @@
    "confidence": "medium",
    "sorts": [],
    "search": "Anna's Best ASC Sandwich Lachs 190 g (Artikel 130431100000)",
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
+   },
    "image": {
     "ean": "7613404593448",
     "name": "Sandwich saumon",
@@ -17120,7 +17139,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon / Echter Bonito (Katsuwonus pelamis): westlicher Pazifik, Wildfang / océan Pacifique occidental, sauvage. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon / Echter Bonito (Katsuwonus pelamis): westlicher Pazifik, Wildfang / océan Pacifique occidental, sauvage. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://produkte.migros.ch/sandwich-thon-tomates",
     "https://produits.migros.ch/sandwich-thon-oeufs-et-olives",
@@ -17654,7 +17673,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841093866",
     "https://world.openfoodfacts.org/product/7624841094313",
@@ -24694,7 +24713,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 20 %: Thunfisch Echter Bonito (Katsuwonus pelamis), Westlicher Indischer Ozean, Wildfang, «Handleinen und Angelleinen handbetrieben (LHP)», MSC (Label auf der Produktseite). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 20 %: Thunfisch Echter Bonito (Katsuwonus pelamis), Westlicher Indischer Ozean, Wildfang, «Handleinen und Angelleinen handbetrieben (LHP)», MSC (Label auf der Produktseite). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130313800000",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -24878,7 +24897,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 95 % im Thonerzeugnis bzw. in der Thonzubereitung 12 %: Thunfisch Echter Bonito (Katsuwonus pelamis); Fanggebiet, Fangmethode und Zertifikat nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 95 % im Thonerzeugnis bzw. in der Thonzubereitung 12 %: Thunfisch Echter Bonito (Katsuwonus pelamis); Fanggebiet, Fangmethode und Zertifikat nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/131352500000",
     "https://migipedia.migros.ch/de/131357600000"
@@ -24973,7 +24992,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs geräuchert 10 %: Atlantischer Lachs (Salmo salar); Zucht oder Wildfang, Land und Zertifikat nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs geräuchert 10 %: Atlantischer Lachs (Salmo salar); Zucht oder Wildfang, Land und Zertifikat nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/131359000000",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -25114,7 +25133,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 95 % im Thonerzeugnis 17 %: Thunfisch Echter Bonito (Katsuwonus pelamis); Fanggebiet, Fangmethode und Zertifikat nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 95 % im Thonerzeugnis 17 %: Thunfisch Echter Bonito (Katsuwonus pelamis); Fanggebiet, Fangmethode und Zertifikat nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130324600000",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -25240,7 +25259,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 23 bis 26 %: Thunfisch Echter Bonito («Euthynnus (Katsuwonus) pelamis»); Fanggebiet und Fangmethode nicht angegeben; MSC-Label auf der Seite bei Messicana und Corn, bei Lentils kein Label angezeigt.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 23 bis 26 %: Thunfisch Echter Bonito («Euthynnus (Katsuwonus) pelamis»); Fanggebiet und Fangmethode nicht angegeben; MSC-Label auf der Seite bei Messicana und Corn, bei Lentils kein Label angezeigt.",
    "evidence": [
     "https://migipedia.migros.ch/de/155129900000",
     "https://migipedia.migros.ch/de/155130100000",
@@ -25324,7 +25343,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten gekocht 49 %: Nördliche Garnele (Pandalus borealis), Nordwest Atlantik, Schleppnetze, Wildfang aus Kanada, MSC (Label auf der Produktseite). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten gekocht 49 %: Nördliche Garnele (Pandalus borealis), Nordwest Atlantik, Schleppnetze, Wildfang aus Kanada, MSC (Label auf der Produktseite). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130309600000",
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
@@ -25721,7 +25740,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfischerzeugnis 35 % (Thon listao): Thon listao (Katsuwonus pelamis), Westlicher Indischer Ozean (FAO 51), «mit Haken und [Leinen]» bzw. «pêché à la ligne et à l'hameçon», kein Zertifikat genannt.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfischerzeugnis 35 % (Thon listao): Thon listao (Katsuwonus pelamis), Westlicher Indischer Ozean (FAO 51), «mit Haken und [Leinen]» bzw. «pêché à la ligne et à l'hameçon», kein Zertifikat genannt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627538049337",
     "https://images.openfoodfacts.org/images/products/762/753/804/9337/2.jpg",
@@ -25749,7 +25768,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/en/food/pantry/canned-conserved/pickles-canned-salads/tinned-salads/mexican-tuna-insalata/p/6148844",
     "https://www.coop.ch/it/prodotti-alimentari/dispensa/conserve/aceti-conserve-da-insalata/insalata-in-scatola/coop-insalata-tonno-mediterranea/p/6148846",
@@ -25939,7 +25958,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten aufgetaut 58 %: Crevetten («Panadalus spp.», gemeint Pandalus), Herkunft im Datierungsfeld (nicht auf dem Foto), Schleppnetze (Zweischiffgrundschleppnetze), MSC. Herkunft oder Haltung kennen wir nicht für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten aufgetaut 58 %: Crevetten («Panadalus spp.», gemeint Pandalus), Herkunft im Datierungsfeld (nicht auf dem Foto), Schleppnetze (Zweischiffgrundschleppnetze), MSC. Herkunft oder Haltung kennen wir nicht für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613379171368",
     "https://images.openfoodfacts.org/images/products/761/337/917/1368/2.jpg"
@@ -26103,7 +26122,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon (nur Sachbezeichnung; Zutatenliste nicht gesehen): Art, Fanggebiet und Zertifikat nicht angegeben (Zutatenliste nicht gesehen). Herkunft oder Haltung kennen wir nicht für: Eier; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon (nur Sachbezeichnung; Zutatenliste nicht gesehen): Art, Fanggebiet und Zertifikat nicht angegeben (Zutatenliste nicht gesehen). Herkunft oder Haltung kennen wir nicht für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14338/s/nicoise-greek-salad-bowl-5109620/category/2/",
     "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5109620_SaladBowlNicoise_KI_PSXX.jpg"
@@ -26433,7 +26452,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon (Sachbezeichnung «Tuna»; Zutatenliste nicht gesehen): Art, Fanggebiet und Zertifikat nicht angegeben (Zutatenliste nicht gesehen).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon (Sachbezeichnung «Tuna»; Zutatenliste nicht gesehen): Art, Fanggebiet und Zertifikat nicht angegeben (Zutatenliste nicht gesehen).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029212365",
     "https://images.openfoodfacts.org/images/products/761/002/921/2365/1.jpg"
@@ -26497,7 +26516,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten (Sachbezeichnung; Zutatenliste der Packung 2023 nicht gesehen): MSC-Logo auf der Vorderseite (Foto 2023); Art und Fanggebiet für diese Packung nicht belegt.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten (Sachbezeichnung; Zutatenliste der Packung 2023 nicht gesehen): MSC-Logo auf der Vorderseite (Foto 2023); Art und Fanggebiet für diese Packung nicht belegt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029192094",
     "https://images.openfoodfacts.org/images/products/761/002/919/2094/5.jpg"
@@ -26530,7 +26549,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs (Sachbezeichnung; Fisch-Symbol; Zutatenliste nicht gesehen): Art, Zucht oder Wildfang, Land und Zertifikat nicht angegeben (Zutatenliste nicht gesehen).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs (Sachbezeichnung; Fisch-Symbol; Zutatenliste nicht gesehen): Art, Zucht oder Wildfang, Land und Zertifikat nicht angegeben (Zutatenliste nicht gesehen).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029211757",
     "https://images.openfoodfacts.org/images/products/761/002/921/1757/1.jpg"
@@ -28203,7 +28222,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/18394/s/dim-sum-6014263/"
    ],
@@ -28437,7 +28456,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs, Thunfisch (Zutatenliste nicht gesehen): «Norwegen/Thailand» (Denner-Produktseite, ohne Zuordnung zur Fischart; Art, Wildfang oder Zucht und Zertifikat nicht angegeben).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs, Thunfisch (Zutatenliste nicht gesehen): «Norwegen/Thailand» (Denner-Produktseite, ohne Zuordnung zur Fischart; Art, Wildfang oder Zucht und Zertifikat nicht angegeben).",
    "evidence": [
     "https://www.denner.ch/de/aktionen/bigler-canapes-lachs-und-thon~p1008695",
     "https://denner.imgix.net/assets/df73a38f-9de9-45b2-aedf-6e70c908d698/web/903961_20_12_03.png"
@@ -66053,7 +66072,7 @@
    "examples": "Sushi Mania Sushi Nigiri Lachs, Sushi Mania Sandwich Salmon Rice 240 g",
    "packName": "Sushi Mania mit Lachs aus Norwegen (Nigiri Lachs, Rice Sandwich Salmon)",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -66062,7 +66081,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht («in Aquakultur gewonnen»), Norwegen.",
+   "note": "Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht («in Aquakultur gewonnen»), Norwegen.",
    "evidence": [
     "https://migipedia.migros.ch/de/sushi-mania-sushi-nigiri-lachs",
     "https://migipedia.migros.ch/de/sushi-mania-sandwich-salmon-rice"
@@ -66071,7 +66090,25 @@
    "sorts": [
     "sushi"
    ],
-   "search": null
+   "search": null,
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
+   }
   },
   {
    "id": "mid9bfa41b",
@@ -66091,7 +66128,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Land, Haltung und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Land, Haltung und Label nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/sushi-mania-sushi-best-of-salmon-mix",
     "https://migipedia.migros.ch/de/sushi-mania-salmon-und-cream-cheese",
@@ -66127,7 +66164,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Echter Bonito (Katsuwonus pelamis) oder Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Echter Bonito (Katsuwonus pelamis) oder Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/sushi-mania-tuna-mediterranean",
     "https://sushimania.ch/de/supermarkt/sushi",
@@ -66164,7 +66201,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben; Lachs: Lachs (Salmo salar), Land, Haltung und Label nicht angegeben; Crevetten: Black-Tiger-Crevetten (Penaeus monodon), Land, Haltung und Label nicht angegeben; Thon gekocht: Echter Bonito (Katsuwonus pelamis), Fanggebiet und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben; Lachs: Lachs (Salmo salar), Land, Haltung und Label nicht angegeben; Crevetten: Black-Tiger-Crevetten (Penaeus monodon), Land, Haltung und Label nicht angegeben; Thon gekocht: Echter Bonito (Katsuwonus pelamis), Fanggebiet und Label nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/sushi-mania-maki-mix-family",
     "https://sushimania.ch/de/supermarkt/sushi",
@@ -66194,7 +66231,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben; Lachs: Lachs (Salmo salar), Land, Haltung und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben; Lachs: Lachs (Salmo salar), Land, Haltung und Label nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/sushi-mania-maki-mix-mini",
     "https://migipedia.migros.ch/de/sushi-mania-sushi-okinawa"
@@ -66223,7 +66260,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Land, Haltung und Label nicht angegeben; Thon: Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben; Thon gekocht: Echter Bonito (Katsuwonus pelamis), Fanggebiet und Label nicht angegeben; Surimi: Surimi aus Alaska-Seelachs (Theragra chalcogramma) und Pazifischem Seehecht (Merluccius productus), Fanggebiet nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Land, Haltung und Label nicht angegeben; Thon: Gelbflossenthun (Thunnus albacares), Fanggebiet und Label nicht angegeben; Thon gekocht: Echter Bonito (Katsuwonus pelamis), Fanggebiet und Label nicht angegeben; Surimi: Surimi aus Alaska-Seelachs (Theragra chalcogramma) und Pazifischem Seehecht (Merluccius productus), Fanggebiet nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/sushi-mania-best-of-sushi-box",
     "https://migipedia.migros.ch/de/sushi-mania-sushi-nagoya"
@@ -66252,7 +66289,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht, Land nicht angegeben, ASC; Thon: Echter Bonito (Katsuwonus pelamis), Wildfang, Fanggebiet nicht angegeben, MSC; Surimi: Surimi aus Pazifischem Seehecht (Merluccius productus) und Alaska-Seelachs (Theragra chalcogramma), Wildfang, MSC; Crevetten: Crevetten (Penaeus vannamei), Zucht, Land nicht angegeben, ASC.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht, Land nicht angegeben, ASC; Thon: Echter Bonito (Katsuwonus pelamis), Wildfang, Fanggebiet nicht angegeben, MSC; Surimi: Surimi aus Pazifischem Seehecht (Merluccius productus) und Alaska-Seelachs (Theragra chalcogramma), Wildfang, MSC; Crevetten: Crevetten (Penaeus vannamei), Zucht, Land nicht angegeben, ASC.",
    "evidence": [
     "https://migipedia.migros.ch/de/sushi-box-tomi"
    ],
@@ -66328,7 +66365,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Thon: Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Thon: Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613404757994",
     "https://world.openfoodfacts.org/product/7613404757796",
@@ -66359,7 +66396,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Thon: Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben; Crevetten: Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Thon: Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben; Crevetten: Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
    "evidence": [
     "https://sushimania.ch/de/sushi-corner/sushi",
     "https://sushimania.ch/de/sushi-corner"
@@ -66388,7 +66425,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben.",
    "evidence": [
     "https://sushimania.ch/de/sushi-corner/sushi",
     "https://sushimania.ch/de/sushi-corner"
@@ -66491,7 +66528,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Surimi: Surimi, Wildfang, MSC, Fischarten nicht angegeben; Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Surimi: Surimi, Wildfang, MSC, Fischarten nicht angegeben; Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
    "evidence": [
     "https://sushimania.ch/de/sushi-corner/sushi",
     "https://sushimania.ch/de/sushi-corner"
@@ -66548,7 +66585,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Gelbflossenthun (Thunnus albacares), Wildfang, westlicher, östlicher oder südwestlicher Pazifik, Haken und Langleinen.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Gelbflossenthun (Thunnus albacares), Wildfang, westlicher, östlicher oder südwestlicher Pazifik, Haken und Langleinen.",
    "evidence": [
     "https://migipedia.migros.ch/de/sushi-mania-onigiri-tuna",
     "https://world.openfoodfacts.org/product/7613404756737"
@@ -66617,7 +66654,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar) gekocht, Land, Haltung und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar) gekocht, Land, Haltung und Label nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/sushi-mania-onigiri-salmon-teriyaki-131578600000",
     "https://world.openfoodfacts.org/product/7623186646164",
@@ -66648,7 +66685,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon gekocht, Art, Fanggebiet und Label nicht lesbar; Lachs: Lachs gekocht, Art, Land und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon gekocht, Art, Fanggebiet und Label nicht lesbar; Lachs: Lachs gekocht, Art, Land und Label nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7640163254242",
     "https://world.openfoodfacts.org/product/7640163254259"
@@ -66683,7 +66720,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon roh, Art, Fanggebiet und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon roh, Art, Fanggebiet und Label nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7640163254181",
     "https://world.openfoodfacts.org/product/7640163254259"
@@ -66752,7 +66789,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Black-Tiger-Crevetten (Penaeus monodon), Land, Haltung und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Black-Tiger-Crevetten (Penaeus monodon), Land, Haltung und Label nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/sushi-mania-sandwich-spicy-shrimp"
    ],
@@ -66780,7 +66817,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon roh, Art, Fanggebiet und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon roh, Art, Fanggebiet und Label nicht angegeben.",
    "evidence": [
     "https://sushimania.ch/de/supermarkt/asia-bowls"
    ],
@@ -66808,7 +66845,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Gelbflossenthun («thon albacore»), Wildfang, MSC (laut Hersteller für die Sushi Corners), Fanggebiet nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Gelbflossenthun («thon albacore»), Wildfang, MSC (laut Hersteller für die Sushi Corners), Fanggebiet nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613269908937",
     "https://world.openfoodfacts.org/product/7623186208829",
@@ -66845,7 +66882,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs roh oder geräuchert, Land, Haltung und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs roh oder geräuchert, Land, Haltung und Label nicht angegeben.",
    "evidence": [
     "https://sushimania.ch/de/supermarkt/asia-bowls",
     "https://world.openfoodfacts.org/product/7613404602669"
@@ -66880,7 +66917,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Thon: Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben; Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Thon: Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben; Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186209215",
     "https://sushimania.ch/de/sushi-corner/asia-bowls",
@@ -66960,7 +66997,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten, Art, Land und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten, Art, Land und Label nicht angegeben.",
    "evidence": [
     "https://sushimania.ch/de/supermarkt/asia-bowls"
    ],
@@ -67111,7 +67148,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon, Art, Fanggebiet und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon, Art, Fanggebiet und Label nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186426353"
    ],
@@ -67277,7 +67314,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten (Litopenaeus vannamei), Land, Haltung und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten (Litopenaeus vannamei), Land, Haltung und Label nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/sushi-mania-summer-rolls-shrimp"
    ],
@@ -67305,7 +67342,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs geräuchert, Art, Land und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs geräuchert, Art, Land und Label nicht angegeben.",
    "evidence": [
     "https://sushimania.ch/de/supermarkt/snacking"
    ],
@@ -67367,7 +67404,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten, Art, Land und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten, Art, Land und Label nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186075476"
    ],
@@ -67695,7 +67732,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Masago (Fischrogen): Masago, Fischart, Fanggebiet und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Masago (Fischrogen): Masago, Fischart, Fanggebiet und Label nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186209024",
     "https://sushimania.ch/de/sushi-corner/sushi",
@@ -67725,7 +67762,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Thon: Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben; Crevetten: Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Masago (Fischrogen): Masago, Fischart, Fanggebiet und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Thon: Thon, Wildfang, MSC (laut Hersteller für die Sushi Corners), Art und Fanggebiet nicht angegeben; Crevetten: Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben; Masago (Fischrogen): Masago, Fischart, Fanggebiet und Label nicht angegeben.",
    "evidence": [
     "https://sushimania.ch/de/sushi-corner/sushi",
     "https://sushimania.ch/de/sushi-corner"
@@ -68029,7 +68066,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben.",
    "evidence": [
     "https://www.zenbu.ch/sushi/nigiri-maki/",
     "https://www.zenbu.ch/sushi/salmon-nigiri/",
@@ -68116,7 +68153,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben; Thon: Thon, Art, Fanggebiet und Label für dieses Produkt nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben; Thon: Thon, Art, Fanggebiet und Label für dieses Produkt nicht angegeben.",
    "evidence": [
     "https://www.zenbu.ch/sushi/maki-mix/",
     "https://www.zenbu.ch/nachhaltigkeit/",
@@ -68146,7 +68183,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Lachsmousse «norwegisch» laut Hersteller, Haltung und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Lachsmousse «norwegisch» laut Hersteller, Haltung und Label nicht angegeben.",
    "evidence": [
     "https://www.zenbu.ch/sushi/salmon-roll/",
     "https://www.zenbu.ch/nachhaltigkeit/",
@@ -68176,7 +68213,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon, Art, Fanggebiet und Label für dieses Produkt nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon, Art, Fanggebiet und Label für dieses Produkt nicht angegeben.",
    "evidence": [
     "https://www.zenbu.ch/sushi/tuna-roll/",
     "https://www.zenbu.ch/nachhaltigkeit/",
@@ -68206,7 +68243,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Surimi: Surimi, Fischarten und Fanggebiet nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Surimi: Surimi, Fischarten und Fanggebiet nicht angegeben.",
    "evidence": [
     "https://www.zenbu.ch/sushi/california-roll/",
     "https://www.zenbu.ch/nachhaltigkeit/",
@@ -68236,7 +68273,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten, Art, Land, Haltung und Label für dieses Produkt nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten, Art, Land, Haltung und Label für dieses Produkt nicht angegeben.",
    "evidence": [
     "https://www.zenbu.ch/sushi/sushi-detail/shrimp-roll/",
     "https://www.zenbu.ch/nachhaltigkeit/",
@@ -68368,7 +68405,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben; Crevetten: Crevetten, Art, Land, Haltung und Label für dieses Produkt nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben; Crevetten: Crevetten, Art, Land, Haltung und Label für dieses Produkt nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841837941",
     "https://world.openfoodfacts.org/product/7624841837934",
@@ -68471,7 +68508,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht, Schottland, Label für dieses Produkt nicht angegeben; Thon: Thon, Art, Fanggebiet und Label für dieses Produkt nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht, Schottland, Label für dieses Produkt nicht angegeben; Thon: Thon, Art, Fanggebiet und Label für dieses Produkt nicht angegeben.",
    "evidence": [
     "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260",
     "https://www.zenbu.ch/sushi/sushiplatte-klassik/",
@@ -68498,7 +68535,7 @@
    "examples": "Coop Naturaplan Sushi, Coop Naturaplan Sushi 240 g, Coop Bio Sushi",
    "packName": "Naturaplan Bio Sushi (Zenbu Bio Sushi Snack, Bio Sushi Mix)",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -68507,7 +68544,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Bio-Zucht, Irland, Bio-Knospe (laut Hersteller).",
+   "note": "Laut Produktangaben: Lachs: Lachs (Salmo salar), Bio-Zucht, Irland, Bio-Knospe (laut Hersteller).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613356634022",
     "https://world.openfoodfacts.org/product/7613331670007",
@@ -68520,6 +68557,21 @@
     "sushi"
    ],
    "search": "Zenbu Bio Sushi Snack | Zenbu Bio Sushi Mix",
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
+   },
    "image": {
     "ean": "7613331670007",
     "name": "Sushi",
@@ -68536,7 +68588,7 @@
    "examples": "Naturaplan Bio Zenbu Salmon Onigiri, Coop Salmon Onigiri, Naturaplan Onigiri Spicy Salmon 120 g",
    "packName": "Naturaplan Bio Onigiri Salmon (Zenbu)",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -68545,7 +68597,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Bio-Zucht, Irland, Bio-Knospe (laut Hersteller).",
+   "note": "Laut Produktangaben: Lachs: Lachs, Bio-Zucht, Irland, Bio-Knospe (laut Hersteller).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627538251990",
     "https://world.openfoodfacts.org/product/7627538251983",
@@ -68557,6 +68609,21 @@
     "onigiri"
    ],
    "search": "Zenbu Bio Salmon Onigiri",
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
+   },
    "image": {
     "ean": "7627538251990",
     "name": "Salmon Onigiri",
@@ -68611,7 +68678,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Echter Bonito (Katsuwonus pelamis), Wildfang, FAO 51, und Gelbflossenthun (Thunnus albacares), Langleinen, FAO 71 und 77, MSC.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Echter Bonito (Katsuwonus pelamis), Wildfang, FAO 51, und Gelbflossenthun (Thunnus albacares), Langleinen, FAO 71 und 77, MSC.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627534267056",
     "https://www.zenbu.ch/sushi/onigiri/tuna-onigiri/",
@@ -68647,7 +68714,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label für dieses Produkt nicht angegeben.",
    "evidence": [
     "https://www.zenbu.ch/sushi/onigiri/salmon-onigiri/",
     "https://www.zenbu.ch/nachhaltigkeit/",
@@ -68757,7 +68824,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Echter Bonito (Katsuwonus pelamis), Wildfang, FAO 51, und Gelbflossenthun (Thunnus albacares), Langleinen, FAO 71, 77 und 81.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Echter Bonito (Katsuwonus pelamis), Wildfang, FAO 51, und Gelbflossenthun (Thunnus albacares), Langleinen, FAO 71, 77 und 81.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627537192409",
     "https://www.zenbu.ch/sushi/snacks/tuna-wrap/",
@@ -68787,7 +68854,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs geräuchert, Art, Land, Haltung und Label für dieses Produkt nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs geräuchert, Art, Land, Haltung und Label für dieses Produkt nicht angegeben.",
    "evidence": [
     "https://www.zenbu.ch/sushi/salmon-wrap/",
     "https://www.zenbu.ch/nachhaltigkeit/",
@@ -68808,7 +68875,7 @@
    "examples": "Zenbu Salmon Sandwich 240 g",
    "packName": "Zenbu Salmon Sandwich",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -68817,7 +68884,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs geräuchert (Salmo salar), Zucht, Norwegen («élevé en Norvège»).",
+   "note": "Laut Produktangaben: Lachs: Lachs geräuchert (Salmo salar), Zucht, Norwegen («élevé en Norvège»).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613413073641",
     "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
@@ -68827,6 +68894,24 @@
     "sushi"
    ],
    "search": null,
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
+   },
    "image": {
     "ean": "7613413073641",
     "name": "Salmon Sandwich",
@@ -68843,7 +68928,7 @@
    "examples": "Zenbu Salmon Poké",
    "packName": "Zenbu Salmon Poké",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -68852,7 +68937,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht, Schottland («aus Zucht [Schottland]»).",
+   "note": "Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht, Schottland («aus Zucht [Schottland]»).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613413480142",
     "https://world.openfoodfacts.org/product/7613413327805",
@@ -68864,6 +68949,19 @@
     "poke"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Das Zuchtland ist nur für eine Packung von 2022 belegt (Schottland)."
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     }
+    ]
+   },
    "image": {
     "ean": "7613413480142",
     "name": "Salmon Poké",
@@ -69103,7 +69201,7 @@
    "examples": "Betty Bossi Shrimp Dumplings 300 g, Betty Bossi Shrimp Gyoza Dim Sum 300 g",
    "packName": "Betty Bossi Shrimp Gyoza Dim Sum",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -69112,7 +69210,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Black-Tiger-Crevetten (Penaeus monodon), Zucht, Vietnam.",
+   "note": "Laut Produktangaben: Crevetten: Black-Tiger-Crevetten (Penaeus monodon), Zucht, Vietnam.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610848531012",
     "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/asian-meals/betty-bossi-shrimp-gyoza-dim-sum/p/4400137"
@@ -69122,6 +69220,20 @@
     "gyoza"
    ],
    "search": null,
+   "fish": {
+    "code": "--",
+    "stunning": [
+     {
+      "text": "Kein Label ist angegeben, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://english.luatvietnam.vn/law-no-79-2015-qh13-dated-june-19-2015-of-the-national-assembly-on-animal-health-96363-doc1.html"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     }
+    ]
+   },
    "links": [
     {
      "name": "Betty Bossi Shrimp Dim Sum",
@@ -69343,7 +69455,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten (im Würzpulver), Art, Land und Label nicht angegeben; Fisch: Fisch (im Gemüsemix), Art, Fanggebiet und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten (im Würzpulver), Art, Land und Label nicht angegeben; Fisch: Fisch (im Gemüsemix), Art, Fanggebiet und Label nicht angegeben.",
    "evidence": [
     "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nongshim-shin-ramyun-black-instant-noodles/p/7234518",
     "https://migipedia.migros.ch/de/nongshim-shin-ramyun-noodle-soup-gourmet-spicy"
@@ -69378,7 +69490,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Fisch: Getrockneter Fischkuchen, Art, Fanggebiet und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Fisch: Getrockneter Fischkuchen, Art, Fanggebiet und Label nicht angegeben.",
    "evidence": [
     "https://www.coop.ch/en/food/ready-meals/conserved-ready-meals/other-durable-ready-meals/nongshim-spicy-chicken-big-cup-noodles/p/7234791",
     "https://migipedia.migros.ch/de/nongshim-shin-ramyun-noodle-soup-gourmet-spicy"
@@ -69413,7 +69525,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon, Art, Fanggebiet und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon: Thon, Art, Fanggebiet und Label nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627538357708"
    ],
@@ -69863,7 +69975,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land und Label nicht angegeben.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/snack-time-onigiri-lachs-edamame-000000000317257001"
    ],
@@ -69897,7 +70009,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs geräuchert, Art, Land und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs geräuchert, Art, Land und Label nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061463411785"
    ],
@@ -70082,7 +70194,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Fischsauce: Sardellenextrakt, Art, Fanggebiet und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Fischsauce: Sardellenextrakt, Art, Fanggebiet und Label nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061462607929"
    ],
@@ -70200,7 +70312,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht (intensive Aquakultur, Netzgehege), Norwegen, Färöer, Schottland oder Island, ASC; Thon: Echter Bonito (Katsuwonus pelamis), Wildfang, FAO 51 und/oder FAO 87, Umschliessungs- und Hebenetze, MSC.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht (intensive Aquakultur, Netzgehege), Norwegen, Färöer, Schottland oder Island, ASC; Thon: Echter Bonito (Katsuwonus pelamis), Wildfang, FAO 51 und/oder FAO 87, Umschliessungs- und Hebenetze, MSC.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16528/s/sushi4you-manami-sora-box-0218512/category/57/",
     "https://world.openfoodfacts.org/product/5905386402415"
@@ -70235,7 +70347,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land und Haltung nicht angegeben, Logos ASC und MSC auf der Packung ohne Zuordnung; Crevetten: Crevetten, Art, Land und Haltung nicht angegeben, Logos ASC und MSC auf der Packung ohne Zuordnung; Surimi: Surimi, Fischarten nicht angegeben, Logos ASC und MSC auf der Packung ohne Zuordnung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land und Haltung nicht angegeben, Logos ASC und MSC auf der Packung ohne Zuordnung; Crevetten: Crevetten, Art, Land und Haltung nicht angegeben, Logos ASC und MSC auf der Packung ohne Zuordnung; Surimi: Surimi, Fischarten nicht angegeben, Logos ASC und MSC auf der Packung ohne Zuordnung.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13219/s/sushi-box-tokyo-style-0114168/category/57/"
    ],
@@ -70352,7 +70464,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land und Label nicht angegeben.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19853/s/asia-4-you-poke-bowl-salmon-chicken-1002341/category/57/"
    ],
@@ -70579,7 +70691,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten, Art, Land und Label nicht angegeben; Fisch: Fisch-Erzeugnis (laut Allergenliste), Art und Fanggebiet nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Crevetten, Art, Land und Label nicht angegeben; Fisch: Fisch-Erzeugnis (laut Allergenliste), Art und Fanggebiet nicht angegeben.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16306/s/nissin-cup-noodles-0183835/category/170/",
     "https://de.nissin-foods.eu/products/nissin-cup-noodles-shrimps",
@@ -70685,7 +70797,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label nicht gesehen; Crevetten: Crevetten, Art, Land, Haltung und Label nicht gesehen.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label nicht gesehen; Crevetten: Crevetten, Art, Land, Haltung und Label nicht gesehen.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16528/s/sushi4you-manami-sora-box-0218512/category/57/"
    ],
@@ -70798,7 +70910,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land und Label nicht angegeben.",
    "evidence": [
     "https://www.denner.ch/de/aktionen/mowi-sushi-set~p1103646"
    ],
@@ -70826,7 +70938,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs roh, Art, Land und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs roh, Art, Land und Label nicht angegeben.",
    "evidence": [
     "https://www.denner.ch/fr/actions/mowi-onigiri-saumon-teryiaki~p1103439",
     "https://www.knuspr.de/94643-mowi-onigiri-teriyaki-100g"
@@ -70918,7 +71030,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label nicht angegeben; Crevetten: Crevetten, Art, Land, Haltung und Label nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Lachs, Art, Land, Haltung und Label nicht angegeben; Crevetten: Crevetten, Art, Land, Haltung und Label nicht angegeben.",
    "evidence": [
     "https://www.aktionis.ch/deals/sushi-4-you-satoru"
    ],
@@ -74705,7 +74817,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch (Echter Bonito): MSC, Fanggebiet auf Migipedia nicht genannt. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch (Echter Bonito): MSC, Fanggebiet auf Migipedia nicht genannt. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/162541900000"
    ],
@@ -77076,7 +77188,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon (Listao) 15 %: Indischer Ozean, MSC.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon (Listao) 15 %: Indischer Ozean, MSC.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613356048096"
    ],
@@ -81485,7 +81597,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch: Thunfisch mit MSC. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung. Lidl führt sie auf derselben Seite wie die Sorte Spinat. Diese steht beim Eintrag ohne Fleisch.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch: Thunfisch mit MSC. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung. Lidl führt sie auf derselben Seite wie die Sorte Spinat. Diese steht beim Eintrag ohne Fleisch.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21768/s/steinofen-pizza-thunfisch-spinat-1026881/category/67/"
    ],
@@ -108844,7 +108956,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Fisch (MSC): Fanggebiet nicht gelesen.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Fisch (MSC): Fanggebiet nicht gelesen.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/findus-msc-schlemmerfilets-protein/p/7585358"
    ],
@@ -109936,7 +110048,7 @@
    "examples": "High Protein Nordic Salmon Bowl",
    "packName": "Coop High Protein Nordic Salmon Bowl",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -109945,7 +110057,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs geräuchert: Norwegen, Zucht (Etikett). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Lachs geräuchert: Norwegen, Zucht (Etikett). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627538510554"
    ],
@@ -109953,7 +110065,25 @@
    "sorts": [
     "protein-snack"
    ],
-   "search": null
+   "search": null,
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
+   }
   },
   {
    "id": "co00d97998",
@@ -116102,7 +116232,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Schottland, Zucht (Etikette); Gelbflossenthun: Westpazifik, Fang mit Haken und Langleinen (Etikette).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Schottland, Zucht (Etikette); Gelbflossenthun: Westpazifik, Fang mit Haken und Langleinen (Etikette).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613404756690"
    ],
@@ -116612,10 +116742,10 @@
    ],
    "search": "Crevettes decortiquées crues",
    "fish": {
-    "code": "--",
+    "code": "?-",
     "stunning": [
      {
-      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Indien haben wir keine Pflicht gefunden.",
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
      }
     ],
@@ -116808,10 +116938,10 @@
    ],
    "search": "Pangasius donuts",
    "fish": {
-    "code": "-?",
+    "code": "??",
     "stunning": [
      {
-      "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "text": "ASC verlangt es bei Pangasius erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
      }
     ],
@@ -116896,7 +117026,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312010853",
     "https://world.openfoodfacts.org/product/7613404067048"
@@ -117011,7 +117141,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7617027787925"
    ],
@@ -117051,7 +117181,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186591877"
    ],
@@ -117159,7 +117289,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/158538800000",
     "https://world.openfoodfacts.org/product/3838471029476",
@@ -117367,7 +117497,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186791635",
     "https://world.openfoodfacts.org/product/7613404342992",
@@ -117402,7 +117532,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Rauchlachs: ASC-Logo auf der Packung, Land nicht angezeigt; Thon: MSC, Fanggebiet nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Rauchlachs: ASC-Logo auf der Packung, Land nicht angezeigt; Thon: MSC, Fanggebiet nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186788499"
    ],
@@ -117522,7 +117652,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7640104173151",
     "https://world.openfoodfacts.org/product/7640104173229"
@@ -118248,7 +118378,7 @@
     "code": "-+",
     "stunning": [
      {
-      "text": "Naturland, das Bio Suisse hier verlangt, lässt bei Crevetten Eis als Betäubung gelten.",
+      "text": "Bio Suisse verlangt hier Naturland. Naturland schreibt eine Betäubung vor, lässt bei Crevetten aber Eis gelten. Das zählen wir nicht.",
       "url": "https://www.naturland.de/images/01_naturland/documents/Naturland-Richtlinien_Aquakultur.pdf"
      }
     ],
@@ -118369,7 +118499,7 @@
     ],
     "density": [
      {
-      "text": "Bio Suisse erlaubt höchstens 20 Kilo Fisch pro Kubikmeter Wasser, in Becken mit starkem Durchfluss 30.",
+      "text": "Bio Suisse erlaubt höchstens 20 Kilo Fisch pro Kubikmeter Wasser, in Becken mit starkem Durchfluss etwas mehr.",
       "url": "https://gemma.bio-suisse.ch/dam/jcr:b7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf"
      }
     ]
@@ -118803,7 +118933,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627538251037",
     "https://world.openfoodfacts.org/product/7627534693930",
@@ -119012,7 +119142,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/277624841883757250000570"
    ],
@@ -119046,7 +119176,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627536317728",
     "https://world.openfoodfacts.org/product/7627537352810",
@@ -119373,10 +119503,10 @@
    ],
    "search": null,
    "fish": {
-    "code": "--",
+    "code": "?-",
     "stunning": [
      {
-      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
      }
     ],
@@ -119609,7 +119739,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Cocktail: Nordwestatlantik (Packung); übrige nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Cocktail: Nordwestatlantik (Packung); übrige nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841089104",
     "https://world.openfoodfacts.org/product/7627534509323",
@@ -119728,10 +119858,10 @@
    ],
    "search": null,
    "fish": {
-    "code": "-?",
+    "code": "??",
     "stunning": [
      {
-      "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "text": "ASC verlangt es bei Pangasius erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
      }
     ],
@@ -119827,7 +119957,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610162402425"
    ],
@@ -119948,7 +120078,7 @@
    "sourceUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/",
    "basis": null,
    "basisUrl": null,
-   "note": "fair-fish gibt Echtem Bonito aus Angelruten- und Handleinenfang 1 von 10 Punkten, mit bester Praxis 3. Die Angelrute gilt als tierfreundlichste Fangmethode. Haken verletzen aber das Maul, und auf den meisten Schiffen fehlt eine Betäubung. Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch (Skipjack): Westlicher Indischer Ozean (FAO 51); Olivenöl-Dose auch westlicher Pazifik (Zutatenliste).",
+   "note": "fair-fish gibt Echtem Bonito aus Angelruten- und Handleinenfang 1 von 10 Punkten, mit bester Praxis 3. Die Angelrute gilt als tierfreundlichste Fangmethode. Haken verletzen aber das Maul, und auf den meisten Schiffen fehlt eine Betäubung. Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch (Skipjack): Westlicher Indischer Ozean (FAO 51); Olivenöl-Dose auch westlicher Pazifik (Zutatenliste).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610846874968",
     "https://world.openfoodfacts.org/product/7627536369581",
@@ -120092,7 +120222,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627534147297",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/fairtrade-gelbflossen-thunfischfilet-ca/p/6702734"
@@ -120133,7 +120263,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fisch-paniert/fish-sticks-dorsch-msc-10-stueck/p/5884468"
    ],
@@ -120248,7 +120378,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/bell-paw-patrol-fish-stick/p/7516337"
    ],
@@ -120578,7 +120708,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/prix-garantie-eglifilet-mit-haut-ca/p/7095882"
    ],
@@ -120890,7 +121020,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch: Indischer Ozean (Zutatenliste Brötchen). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch: Indischer Ozean (Zutatenliste Brötchen). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841548915",
     "https://world.openfoodfacts.org/product/0694147548015",
@@ -120926,7 +121056,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch: Westlicher Indischer Ozean (Etikett).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch: Westlicher Indischer Ozean (Etikett).",
    "evidence": [
     "https://world.openfoodfacts.org/product/0581762007204",
     "https://world.openfoodfacts.org/product/7627536234605"
@@ -120955,7 +121085,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/0581730006956"
    ],
@@ -121127,7 +121257,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627536234605"
    ],
@@ -121806,7 +121936,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061463785688",
     "https://www.aldi-suisse.ch/de/produkt/golden-seafood-fisch-nuggets-000000000000653952"
@@ -122129,7 +122259,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/4099200075549"
    ],
@@ -122648,7 +122778,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13397/s/msc-kabeljaufilets-0062527/category/67/"
    ],
@@ -122682,7 +122812,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/2823630002927",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16425/s/msc-kabeljaufilets-fish-chips-art-5618089/category/57/"
@@ -122723,7 +122853,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21295/s/msc-calamari-alla-romana-5114219/category/57/"
    ],
@@ -122757,7 +122887,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14839/s/msc-cocktailcrevetten-0170580/category/67/"
    ],
@@ -122791,7 +122921,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13626/s/msc-wildlachsfilet-0026947/category/67/"
    ],
@@ -122825,7 +122955,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Sockeye-Wildlachs: Alaska (USA).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Sockeye-Wildlachs: Alaska (USA).",
    "evidence": [
     "https://world.openfoodfacts.org/product/4056489580324",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13536/s/msc-wildlachs-sockeye-0063452/category/170/"
@@ -122933,7 +123063,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16494/s/msc-weisser-thunfisch-0193805/category/57/",
     "https://world.openfoodfacts.org/product/4056489882879"
@@ -123074,7 +123204,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16406/s/sardellenfilets-in-olivenoel-5714789/category/57/"
    ],
@@ -123108,7 +123238,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/4056489417583"
    ],
@@ -123181,7 +123311,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14114/s/msc-thunfischsalat-0140445/category/57/",
     "https://world.openfoodfacts.org/product/20203528",
@@ -123483,7 +123613,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Sockeye-Wildlachs: Alaska (USA).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Sockeye-Wildlachs: Alaska (USA).",
    "evidence": [
     "https://world.openfoodfacts.org/product/4260630710427"
    ],
@@ -123665,7 +123795,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029225303"
    ],
@@ -123699,7 +123829,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029192803"
    ],
@@ -123733,7 +123863,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029214451"
    ],
@@ -127454,7 +127584,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13513/s/weggli-0002491/category/170/"
    ],
@@ -130834,7 +130964,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/golden-seafood-kabeljaufilets-000000000000689996"
    ],
@@ -130868,7 +130998,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/cucina-nobile-antipasti-di-mare-meeresfruechtesalat-000000000656820001",
     "https://www.aldi-suisse.ch/de/produkt/cucina-nobile-antipasti-di-mare-meeresfruechte-nach-venezianischer-art-000000000656820002",
@@ -130966,7 +131096,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsteak-000000000000530945"
    ],
@@ -131888,7 +132018,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsalate-linse-000000000591612001",
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-thunfischsalate-pasta-000000000591612002",
@@ -133068,7 +133198,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung kennen wir nicht für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung kennen wir nicht für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/de/baby-kind/babynahrung/fertige-kindergerichte/hipp-nudeln-mit-wildlachs-in-kraeuterrahmsauce-ab-12-monate/p/7401271",
     "https://www.coop.ch/de/baby-kind/babynahrung/glasmahlzeiten/glasmahlzeiten-12-monaten-/hipp-spaghetti-alaska-seelachsfilet-ab-12-monate/p/6373582",
@@ -133108,7 +133238,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/baby-kind/babynahrung/fertige-kindergerichte/hipp-karotten-kartoffeln-feinem-wildlachs-ab-12-monate/p/7401273",
     "https://www.coop.ch/de/baby-kind/babynahrung/glasmahlzeiten/glasmahlzeiten-5-monaten-/hipp-wildlachs-zubereitung-gemuese-ab-5-monate/p/6721219",
@@ -156773,7 +156903,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Miesmuscheln: Herkunftsland nicht genannt.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Miesmuscheln: Herkunftsland nicht genannt.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/naturaplan-bio-miesmuscheln-bouchot/p/5648595"
    ],
@@ -156807,7 +156937,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Kaviar (Stör): Schweiz (Produktname, Coop-Liste).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Kaviar (Stör): Schweiz (Produktname, Coop-Liste).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/fine-food-fresh-swiss-alpine-caviar/p/6455037",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/fine-food-fresh-swiss-alpine-caviar/p/6367917",
@@ -156854,7 +156984,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Schweiz (Produktname, Coop-Liste).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Schweiz (Produktname, Coop-Liste).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/swiss-alpine-lachsfilet/p/6292595"
    ],
@@ -156888,7 +157018,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/froya-sashimi-lachsfilet-ca/p/7050510",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/froyas-lachsrueckenfilet/p/4677181"
@@ -156927,7 +157057,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/geraeucherter-fisch/labeyrie-sashimi-lachs/p/4113560"
    ],
@@ -156961,7 +157091,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/lachsstreifen-ca/p/5777299"
    ],
@@ -156995,7 +157125,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/fischspiessli-royal-mariniert-lachs-dorschfilet/p/7174433"
    ],
@@ -157030,7 +157160,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/forelle-ganz/p/6387612"
    ],
@@ -157064,7 +157194,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/gelbflossen-thunfischfilet-ohne-haut-mariniert/p/7174431"
    ],
@@ -157098,7 +157228,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/schwertfischfilet-mariniert/p/7174432",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/schwertfischfilet-ohne-haut/p/6564922"
@@ -157135,7 +157265,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/dorschfilet-nordstar/p/7250117",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/dorschrueckenfilet-royal/p/7250118"
@@ -157174,7 +157304,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/prix-garantie-dorschfilet/p/7250120"
    ],
@@ -157249,7 +157379,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/seeteufelfilets-ohne-haut/p/7069617"
    ],
@@ -157281,7 +157411,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/fine-food-langustenschwaenze-roh/p/4772203",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/langusten-gekocht/p/4528199"
@@ -157318,7 +157448,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/sepia-ganz/p/4772206",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/tintenfischringe/p/4774213"
@@ -157357,7 +157487,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/seppia-ganz-geputzt-ca/p/5992545",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/riesenkalamar-tentakeltranche-ca/p/5830123",
@@ -157401,7 +157531,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Venusmuscheln: Italien (Coop-Liste).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Venusmuscheln: Italien (Coop-Liste).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/vongole-verace/p/6018504"
    ],
@@ -157435,7 +157565,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/miesmuscheln-stmichel/p/6022098"
    ],
@@ -157469,7 +157599,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/meeresfruechtemischung/p/6589554"
    ],
@@ -157503,7 +157633,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/sapori-d-italia-frittierte-kalamarringe/p/7141466",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/sapori-d-italia-gegrillte-miesmuscheln/p/6745182",
@@ -157567,7 +157697,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/prix-garantie-meeresfruechtesalat/p/6548118"
    ],
@@ -157601,7 +157731,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/austern-gillardeau-nr3/p/7382130",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/austern-gillardeau-nr3-12-stueck/p/7440329",
@@ -157665,7 +157795,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/escal-weinbergschnecken/p/4367387"
    ],
@@ -157741,7 +157871,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/fischspezialitaeten-rogen/prix-garantie-surimi-staebchen/p/7516351",
     "https://world.openfoodfacts.org/product/7613379000132"
@@ -157782,7 +157912,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung kennen wir nicht für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung kennen wir nicht für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/nadler-sahne-heringsfilet/p/7541090"
    ],
@@ -157816,7 +157946,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/geraeucherter-fisch/nordsee-matjesfilet-geraeuchert/p/6835228"
    ],
@@ -157850,7 +157980,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/gold-star-crevetten-black-tiger-geschaelt-gekocht/p/6608722"
    ],
@@ -157884,7 +158014,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/mini-spiessli-mit-crevetten-jakobsnuesse-/p/5627318",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/mini-spiessli-mit-crevetten-jakobsnuesse-mariniert/p/6825170"
@@ -157924,7 +158054,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/pasteten-terrinen-mettwurst/guyader-lachs-terrine-2x60g/p/4670364",
     "https://world.openfoodfacts.org/product/3276770006185"
@@ -157997,7 +158127,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/paniertes-pfannenfertiges/fleisch-fisch/sapori-d-italia-pulpo-carpaccio/p/6571089"
    ],
@@ -158116,7 +158246,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fisch-paniert/prix-garantie-msc-knusperfilet-spinat/p/6554298"
    ],
@@ -158150,7 +158280,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/bergquellfisch-knusperli/p/7434943"
    ],
@@ -158240,7 +158370,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/frosta-paella-msc-asc/p/7218079"
    ],
@@ -158272,7 +158402,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/swiss-lachs-knusperli/p/7323959",
     "https://www.srf.ch/news/schweiz/nachhaltiger-schweizer-lachs-zweite-indoor-lachszucht-in-lostallo"
@@ -158346,7 +158476,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/schalentiere-meeresfruechte/arbi-kalmare-calamari-puliti/p/3447845"
    ],
@@ -158380,7 +158510,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/schalentiere-meeresfruechte/arbi-misto-scoglio-asc-msc/p/7023388"
    ],
@@ -158414,7 +158544,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/schalentiere-meeresfruechte/calamaresringe-ca/p/4386232",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/schalentiere-meeresfruechte/kalmarringe-im-teig/p/4170344"
@@ -158453,7 +158583,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Kalmar, Riesenkalmar, Muscheln, Crevetten: Südwestatlantik, Südostpazifik, Chile, Ecuador, Vietnam, Indien.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Kalmar, Riesenkalmar, Muscheln, Crevetten: Südwestatlantik, Südostpazifik, Chile, Ecuador, Vietnam, Indien.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/schalentiere-meeresfruechte/meeresfruechte-cocktail/p/4359045",
     "https://world.openfoodfacts.org/product/7610848358053"
@@ -158495,7 +158625,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/schalentiere-meeresfruechte/prix-garantie-meeresfruechtemischung/p/6542613"
    ],
@@ -158529,7 +158659,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/schalentiere-meeresfruechte/sea-gold-hummer-msc-ganz-gekocht/p/6671685"
    ],
@@ -158561,7 +158691,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/schalentiere-meeresfruechte/venusmuscheln/p/7298113"
    ],
@@ -158649,7 +158779,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/traiteur-torten/fischplatten/gourmet-fischplatte/p/6491033",
     "https://www.coop.ch/de/lebensmittel/traiteur-torten/fischplatten/rauchfischplatte/p/6490980",
@@ -158693,7 +158823,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/argeta-msc-thunfischaufstrich-pikant/p/7297790",
     "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/argeta-thunfisch-aufstrich/p/3843171",
@@ -158740,7 +158870,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/le-parfait-brotaufstrich-mit-thon/p/3383194",
     "https://world.openfoodfacts.org/product/7610100028618"
@@ -158775,7 +158905,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch: Westlicher Indischer Ozean (Thunfisch-Mousse). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch: Westlicher Indischer Ozean (Thunfisch-Mousse). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/thonmousse-msc/p/6877452",
     "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/thunfisch-mousse/p/3022117",
@@ -158815,7 +158945,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/cantabrico-msc-sardellenfilet-kapern/p/5689466",
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/cantabrico-sardellenfilet/p/3642384",
@@ -158865,7 +158995,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/fine-food-msc-sardellenfilets/p/7485769"
    ],
@@ -158899,7 +159029,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/gefilte-fisch-nach-ungarischer-art-koscher/p/3376084"
    ],
@@ -158931,7 +159061,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/makrelenfilets-in-oel/p/3020378"
    ],
@@ -158965,7 +159095,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/marie-elisabeth-sardinen/p/3020351",
     "https://world.openfoodfacts.org/product/5600324610012"
@@ -159000,7 +159130,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/nautilus-jakobsmuscheln-nature/p/7543600"
    ],
@@ -159034,7 +159164,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/sapori-d-italia-marinierte-sardellenfilets/p/6296844"
    ],
@@ -159109,7 +159239,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/tintenfisch-in-olivenoel/p/7487072"
    ],
@@ -159143,7 +159273,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-mit-oel/dagim-thon-in-sonnenblumenoel-koscher/p/4043807"
    ],
@@ -159177,7 +159307,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Weisser Thunfisch (Bonito del Norte): Nordostatlantik.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Weisser Thunfisch (Bonito del Norte): Nordostatlantik.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-mit-oel/fine-food-thonfilets-msc-ventresca/p/7245909",
     "https://world.openfoodfacts.org/product/7627536608833"
@@ -159218,7 +159348,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-ohne-oel/serrats-thunfisch-in-tomatensauce/p/3020368",
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-mit-oel/serrats-thunfisch-filets-in-oel/p/3020367"
@@ -159257,7 +159387,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/oliven-apero/oliven/hugo-reitzel-oliven-gruen-mit-sardellen/p/7402662"
    ],
@@ -159291,7 +159421,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/kalte-saucen/dip-saucen-apero/blini-tarama-rauchlachs/p/3587168"
    ],
@@ -159325,7 +159455,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-mit-oel/thon-weiss-in-olivenoel/p/6665458"
    ],
@@ -163457,7 +163587,7 @@
    "examples": "Betty Bossi Crispy Shrimps",
    "packName": "Betty Bossi Crispy Shrimps",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -163466,7 +163596,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten (Penaeus vannamei): Vietnam (Zucht).",
+   "note": "Laut Produktangaben: Crevetten (Penaeus vannamei): Vietnam (Zucht).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/betty-bossi-crispy-shrimps/p/7305834",
     "https://world.openfoodfacts.org/product/7610849657995"
@@ -163474,6 +163604,20 @@
    "confidence": "medium",
    "sorts": [],
    "search": null,
+   "fish": {
+    "code": "--",
+    "stunning": [
+     {
+      "text": "Kein Label ist angegeben, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://english.luatvietnam.vn/law-no-79-2015-qh13-dated-june-19-2015-of-the-national-assembly-on-animal-health-96363-doc1.html"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     }
+    ]
+   },
    "links": [
     {
      "name": "Betty Bossi Crispy Shrimps",
@@ -165045,7 +165189,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/fertigsalate/heringsstuecke-mit-randen-msc/p/5868410"
    ],
@@ -166048,7 +166192,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/chips-popcorn/spezial-chips/chips-a-la-crevette/p/7451009",
     "https://world.openfoodfacts.org/product/3760020821821"
@@ -166089,7 +166233,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/chips-popcorn/spezial-chips/nongshim-shrimp-cracker-hot/p/6064844"
    ],
@@ -166897,7 +167041,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Kabeljaupulver 7 %, Krebs, Weichtierextrakt: Nordostatlantik (Kabeljau).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Kabeljaupulver 7 %, Krebs, Weichtierextrakt: Nordostatlantik (Kabeljau).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/bouillons-gewuerze/bouillons-fonds/spezial-bouillon-fonds/fine-food-fisch-bouillon/p/6015511",
     "https://world.openfoodfacts.org/product/7610827655357"
@@ -166932,7 +167076,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/bouillons-gewuerze/bouillons-fonds/spezial-bouillon-fonds/lacroix-fisch-fond/p/3022898",
     "https://world.openfoodfacts.org/product/4009062800203"
@@ -166973,7 +167117,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/bouillons-gewuerze/fluessige-wuerze-pasten/blue-elephant-thai-fish-sauce/p/3698170",
     "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/kalte-saucen/chutney-spezial-saucen/blue-elephant-sauce-thai-oyster/p/3698171"
@@ -167446,7 +167590,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/suppen/fisch-fleischsuppen/fish-tales-fischsuppe-msc/p/4887825"
    ],
@@ -167549,7 +167693,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Hummer und Fisch (MSC), 12 % Hummer: Nordostatlantik, Kanada. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Hummer und Fisch (MSC), 12 % Hummer: Nordostatlantik, Kanada. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/suppen/fisch-fleischsuppen/select-maree-bisque-de-homard-msc/p/6725301",
     "https://world.openfoodfacts.org/product/3272640140027"
@@ -169564,7 +169708,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Fischsauce 0,9 % (Stolephorus-Sardellen): Fanggebiet nicht angegeben.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Fischsauce 0,9 % (Stolephorus-Sardellen): Fanggebiet nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/131128900000",
     "https://www.migros.ch/de/product/131128900000"
@@ -169599,7 +169743,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/158515400000"
    ],
@@ -170130,7 +170274,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/521075600000"
    ],
@@ -170409,7 +170553,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/521085100000"
    ],
@@ -182648,7 +182792,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/165062000000",
     "https://www.migros.ch/de/product/165062000000"
@@ -182689,7 +182833,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Miesmuscheln: Chile, Aquakultur; Venusmuscheln: Mittlerer Westpazifik, Wildfang mit Dredgen; Crevetten: Vietnam, Aquakultur.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Miesmuscheln: Chile, Aquakultur; Venusmuscheln: Mittlerer Westpazifik, Wildfang mit Dredgen; Crevetten: Vietnam, Aquakultur.",
    "evidence": [
     "https://migipedia.migros.ch/de/165061900000",
     "https://www.migros.ch/de/product/165061900000"
@@ -182731,7 +182875,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Riesenkalmar und Oktopus: Pazifik und Atlantik, Wildfang; Miesmuscheln: Spanien, Zucht; Crevetten: Vietnam, Zucht.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Riesenkalmar und Oktopus: Pazifik und Atlantik, Wildfang; Miesmuscheln: Spanien, Zucht; Crevetten: Vietnam, Zucht.",
    "evidence": [
     "https://migipedia.migros.ch/de/251455101100",
     "https://www.migros.ch/de/product/251455101100"
@@ -182803,7 +182947,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Miesmuscheln: Spanien (Tomatensauce: Spanien oder Griechenland), Aquakultur. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Miesmuscheln: Spanien (Tomatensauce: Spanien oder Griechenland), Aquakultur. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/250406003000",
     "https://www.migros.ch/de/product/250406003000",
@@ -182950,7 +183094,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/165013900000",
     "https://www.migros.ch/de/product/165013900000"
@@ -183430,7 +183574,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/165042500000",
     "https://www.migros.ch/de/product/165042500000"
@@ -183867,7 +184011,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Egli: Estland und Ostsee. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Egli: Estland und Ostsee. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/165042900000",
     "https://www.migros.ch/de/product/165042900000"
@@ -184027,7 +184171,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/155011200000",
     "https://migipedia.migros.ch/de/155919300000",
@@ -184071,7 +184215,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/155011300000"
    ],
@@ -184224,7 +184368,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/155959200000"
    ],
@@ -184264,7 +184408,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/155994400000"
    ],
@@ -184768,7 +184912,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 16 % (Echter Bonito), MSC: Wildfang, westlicher und östlicher Pazifik, westlicher Indischer Ozean. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 16 % (Echter Bonito), MSC: Wildfang, westlicher und östlicher Pazifik, westlicher Indischer Ozean. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/106606700000"
    ],
@@ -185911,7 +186055,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/165014000000",
     "https://www.migros.ch/de/product/165014000000"
@@ -186251,7 +186395,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch (Echter Bonito, Katsuwonus pelamis, Thonerzeugnis 9 %): Wildfang (Migipedia: Label MSC), Fanggebiet nicht angegeben. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch (Echter Bonito, Katsuwonus pelamis, Thonerzeugnis 9 %): Wildfang (Migipedia: Label MSC), Fanggebiet nicht angegeben. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/160101300000",
     "https://www.migros.ch/de/product/160101300000"
@@ -187759,7 +187903,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/156025900000"
    ],
@@ -188129,7 +188273,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Sardellenpaste (Engraulis spp.): Fanggebiet nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Sardellenpaste (Engraulis spp.): Fanggebiet nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/130641300000",
     "https://www.migros.ch/de/product/130641300000"
@@ -188362,7 +188506,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/106630300000"
    ],
@@ -188553,7 +188697,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
     "https://migipedia.migros.ch/de/158569500000"
    ],
@@ -193717,7 +193861,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Saibling: Aus der Region, Zucht oder Fang nicht angegeben. Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Saibling: Aus der Region, Zucht oder Fang nicht angegeben. Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/250203503000",
     "https://migipedia.migros.ch/de/251320000001"
@@ -193756,7 +193900,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Felchen (Coregonus candidus palea): Schweiz (Binnenfischerei). Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Felchen (Coregonus candidus palea): Schweiz (Binnenfischerei). Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/250204130000"
    ],
@@ -193790,7 +193934,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Felchen: Aus der Region, Zucht oder Fang nicht angegeben. Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Felchen: Aus der Region, Zucht oder Fang nicht angegeben. Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/250204110100"
    ],
@@ -193868,7 +194012,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Forelle: Aus der Region. Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Forelle: Aus der Region. Auf Migipedia fehlt die Zutatenliste, die Angaben stammen aus dem Namen und den Zeichen auf der Seite. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/251311200100"
    ],

@@ -136,7 +136,8 @@ export default function Quellen() {
             <dd className="text-muted">
               Zuchtfisch hat keinen Tierwohl-Wert. Zwei Fragen lassen sich belegen: Ist die Betäubung vor dem Töten vorgeschrieben, durch
               Gesetz oder Label? Und schreibt das Label eine feste Höchstdichte vor, also wie viele Tiere höchstens im Wasser sein dürfen?
-              Bei jedem Eintrag steht die Antwort mit Quelle, auch wo wir es nicht wissen. Es sind Vorschriften, ob ein Betrieb sie einhält,
+              Die Antwort steht bei jedem Eintrag, dessen Fisch ganz aus der Zucht stammt, auch wo wir es nicht wissen. Mischungen mit Wildfang und
+              Muscheln haben keine. Es sind Vorschriften, ob ein Betrieb sie einhält,
               wissen wir nicht. Zusammengezählt werden die Antworten nicht: Bio-Crevetten, die auf Eis getötet werden dürfen, stünden sonst
               gleich da wie betäubte Forellen. Das ASC-Logo belegt die Betäubung noch nicht: Der neue Standard verlangt sie bei Fischen, gilt
               aber erst ab Mai 2028 für alle Betriebe. Bei Crevetten verlangt er sie nicht. Gesetzliche Höchstdichten, etwa in der Schweiz und

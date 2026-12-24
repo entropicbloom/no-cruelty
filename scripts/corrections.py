@@ -748,8 +748,7 @@ def _mix_entry(r, category):
                         f"Laut Produktangaben: {facts}." + side_note)
     elif main is fish and not meat:
         facts = "; ".join(f"{i['ingredient']}: {i['origin']}" for i in fish if _stated(i.get("origin")))
-        e.update(ratingKind="none", noteDe="Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC "
-                 "für alle Fische im Produkt (siehe Fisch und Meeresfrüchte)."
+        e.update(ratingKind="none", noteDe="Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte)."
                  + (f" Laut Produktangaben: {facts}." if facts else "") + side_note)
     else:
         made = r.get("producedIn") or _PRODUCED.get(entry_id(e))

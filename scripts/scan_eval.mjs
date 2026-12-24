@@ -28,7 +28,7 @@ try {
     const c = (rows[key] ??= { n: 0, first: 0, shown: 0, sameRating: 0, wrong: 0, other: 0, none: 0 });
     c.n++;
     const pos = r.hits.findIndex((h) => t.ids.includes(h.product.id));
-    const same = (h) => t.ids.some((i) => (by[i].p ?? null) === (h.product.p ?? null) && (by[i].a ?? null) === (h.product.a ?? null) && by[i].k === h.product.k);
+    const same = (h) => t.ids.some((i) => (by[i].p ?? null) === (h.product.p ?? null) && (by[i].f ?? null) === (h.product.f ?? null) && by[i].k === h.product.k);
     const what = r.other ? (t.ids.length ? "other" : "none") : !r.hits.length ? (r.other && t.ids.length ? "other" : "none") : pos === 0 ? "first" : t.ids.length && same(r.hits[0]) ? "sameRating" : pos > 0 ? "shown" : "wrong";
     c[what]++;
     if (process.env.V && what !== "first" && (what !== "none" || t.ids.length))

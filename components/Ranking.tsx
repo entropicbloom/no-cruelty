@@ -302,7 +302,7 @@ function Farmed({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; srcUr
           ))}
         </p>
       ))}
-      <p className="text-muted">Das sind Vorschriften, gelesen am 24. Dezember 2026. Ob der Betrieb sie einhält, wissen wir nicht.</p>
+      <p className="text-muted">Das sind Vorschriften, Stand Dezember 2026. Ob der Betrieb sie einhält, wissen wir nicht.</p>
       {it.aliScore != null && (
         <p className="text-muted">
           <a href={srcUrl ?? undefined} target="_blank" rel="noreferrer" className={A}>

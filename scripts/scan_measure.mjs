@@ -43,7 +43,7 @@ try {
   }
   const NEXT = { migros: "coop", coop: "migros", aldi: "lidl", lidl: "aldi", denner: "migros" };
   const modes = { "ohne Laden": () => null, "richtiger Laden": (t) => t.shop, "falscher Laden": (t) => NEXT[t.shop] ?? "coop" };
-  const rating = (p) => `${p?.p ?? "-"}/${p?.a ?? "-"}`;
+  const rating = (p) => `${p?.p ?? "-"}/${p?.f ?? "-"}`;
   async function run(t, inShop) {
     const r = reads[t.n], pack = { ...r.pack, inShop };
     const names = m.findProducts(index, others, pack);
