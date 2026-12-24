@@ -8,7 +8,7 @@ import { setShop, useShop } from "../lib/useShop";
 export default function ShopButtons() {
   const shop = useShop();
   return (
-    <div role="group" aria-labelledby="laden" className="flex flex-col gap-2">
+    <div data-nosnippet="" role="group" aria-labelledby="laden" className="flex flex-col gap-2">
       <p id="laden" className="px-1 text-[15px] text-muted">
         Wo kaufst du ein?
       </p>

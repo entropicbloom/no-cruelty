@@ -36,7 +36,8 @@ export default function Start() {
       </Link>
 
       <p className="mt-auto px-1 pt-8 text-[13px] leading-relaxed text-muted">
-        Unabhängiges Projekt ohne Verbindung zu den Detailhändlern. Bewertungen vom Schweizer Tierschutz STS und weiteren
+        Welches Label ist für die Tiere am besten? Verglichen sind Fleisch, Wurst, Eier, Milch, Käse und Fisch bei Migros, Coop, Aldi, Lidl und
+        Denner. Unabhängiges Projekt ohne Verbindung zu den Detailhändlern. Bewertungen vom Schweizer Tierschutz STS und weiteren
         genannten Quellen.{" "}
         <Link href="/quellen" className="text-ink underline decoration-line underline-offset-2">
           Quellen und Methode
@@ -46,8 +47,11 @@ export default function Start() {
         data={{
           "@context": "https://schema.org",
           "@type": "WebSite",
+          "@id": `${SITE}/#website`,
+          // the name Google shows above a result; without it the one of flaessig.com
           name: SITE_NAME,
-          url: SITE,
+          alternateName: "tierwohl.flaessig.com",
+          url: `${SITE}/`,
           inLanguage: "de-CH",
           description: DESCRIPTION,
         }}

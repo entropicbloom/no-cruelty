@@ -9,7 +9,15 @@ const DESCRIPTION =
   "Welches Label im Regal ist für die Tiere am besten? Nach Laden und Produkt sortiert, mit Bewertungen des Schweizer Tierschutz STS.";
 
 export const metadata: Metadata = {
-  icons: { icon: "/icon.svg", apple: "/apple-icon.png" },
+  // Google shows the icon beside a result: a .ico and a PNG of at least 48 px besides the SVG
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+      { url: "/icon.svg", type: "image/svg+xml", sizes: "any" },
+    ],
+    apple: "/apple-icon.png",
+  },
   metadataBase: new URL(SITE),
   title: SITE_NAME,
   description: DESCRIPTION,
