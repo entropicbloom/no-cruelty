@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AnimalGlyph } from "../components/Animals";
+import { AnimalGlyph, CategoryGlyph } from "../components/Animals";
 import { JsonLd } from "../components/JsonLd";
 import { SITE, SITE_NAME, pageMetadata } from "../lib/seo";
 import { CATEGORIES, STORES, getView, itemsOf, ranking, type ShopItem } from "../lib/shop";
@@ -51,11 +51,16 @@ export default function Start() {
         <Groups groups={GROUPS} />
       </section>
 
-      <Link
-        href="/rangliste"
-        className="mt-6 flex h-12 items-center lg:hidden justify-center rounded-2xl border border-ink/20 text-[16px] font-medium active:translate-y-px"
-      >
-        Alle Ranglisten
+      <Link href="/rangliste" className="mt-9 flex h-16 items-center gap-3 rounded-xl bg-white pl-3 pr-4 active:translate-y-px lg:hidden">
+        <span className="flex items-center gap-1" aria-hidden>
+          <CategoryGlyph animal="hen" product="egg" size={30} />
+          <CategoryGlyph animal="cow" product="cheese" size={30} />
+          <CategoryGlyph animal="pig" product="sausage" size={30} />
+        </span>
+        <span className="flex-1 text-[16px] font-medium">Alle Ranglisten</span>
+        <svg width="16" height="14" viewBox="0 0 16 14" aria-hidden className="text-muted">
+          <path d="M1 7h13M9 1l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
       </Link>
 
       <p className="mt-auto px-1 pt-8 text-[13px] leading-relaxed text-muted">
