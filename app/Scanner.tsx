@@ -77,7 +77,9 @@ async function secondLook(pack: PackText, lines: string[]): Promise<number | nul
 }
 const categoryOf = (productType: string) => CATEGORIES.find((c) => c.id === productType);
 
-export default function Scanner() {
+/** beside: on wide screens its parts are cells of the start page's grid, shops left, photo and result right */
+export default function Scanner({ beside }: { beside?: boolean }) {
+  const right = beside ? "lg:col-start-2" : "";
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<Found | null>(() => last?.result ?? null);
   /** What is happening while the visitor waits, one line that changes */
@@ -150,8 +152,9 @@ export default function Scanner() {
   useEffect(() => {
     if (!result || looking || shown.current === result) return;
     shown.current = result;
-    resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-  }, [result, looking]);
+    // beside the search there is nothing to skip: move only if the result is out of sight
+    resultRef.current?.scrollIntoView({ behavior: "smooth", block: beside && matchMedia("(min-width: 1024px)").matches ? "nearest" : "start" });
+  }, [result, looking, beside]);
 
   /** A barcode alone: the product, or null when it does not settle it. */
   async function byCode(index: Found["index"], code: string): Promise<{ found: Found | null; named: PackText | null }> {
@@ -277,8 +280,8 @@ export default function Scanner() {
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
   const said = live ?? (waiting ? line : !view ? "" : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
   return (
-    <div className="flex flex-col gap-4">
-      <div ref={photoRef} className="scroll-mt-3">
+    <div className={`flex flex-col gap-4 ${beside ? "lg:contents" : ""}`}>
+      <div ref={photoRef} className={`scroll-mt-3 ${right} ${beside ? "lg:row-span-2 lg:row-start-1" : ""}`}>
         {live != null ? (
           <LiveCamera
             line={live}
@@ -297,7 +300,7 @@ export default function Scanner() {
             type="button"
             onClick={pick}
             aria-disabled={waiting}
-            className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-3xl text-center ${preview || waiting ? "aspect-[4/3] bg-line" : "min-h-[max(188px,35svh)] bg-ink px-6 py-4 text-paper active:translate-y-px"}`}
+            className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-3xl text-center ${preview || waiting ? "aspect-[4/3] bg-line" : "min-h-[max(188px,35svh)] lg:min-h-[210px] bg-ink px-6 py-4 text-paper active:translate-y-px"}`}
           >
             {preview || waiting ? (
               <>
@@ -335,7 +338,9 @@ export default function Scanner() {
         {said}
       </p>
 
-      <ShopButtons />
+      <div className={beside ? "lg:col-start-1 lg:row-start-1" : ""}>
+        <ShopButtons />
+      </div>
 
       {[fileRef, libraryRef].map((ref, i) => (
         <input
@@ -354,9 +359,13 @@ export default function Scanner() {
         />
       ))}
 
-      {error && <Notice error>{error}</Notice>}
+      {error && (
+        <div className={`${right} ${beside ? "lg:row-start-3 lg:mt-4" : ""}`}>
+          <Notice error>{error}</Notice>
+        </div>
+      )}
       {live == null && result && view && (
-        <div ref={resultRef} className={`scroll-mt-[104px] transition-opacity ${looking ? "opacity-50" : ""}`}>
+        <div ref={resultRef} className={`scroll-mt-[104px] transition-opacity ${right} ${beside ? "lg:row-start-4 lg:mt-4" : ""} ${looking ? "opacity-50" : ""}`}>
           <FoundPanel products={view} sureByCode={sureByCode} shop={shop} found={result} onPick={pick} onFront={() => open(true)} />
         </div>
       )}

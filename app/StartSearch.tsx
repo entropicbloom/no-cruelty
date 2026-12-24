@@ -76,8 +76,8 @@ export default function StartSearch() {
             setAll(false);
           }}
           autoComplete="off"
-          placeholder={name ? `Oder bei ${name} suchen` : "Oder in allen Läden suchen"}
-          className="search-input w-full bg-transparent text-[18px] outline-none placeholder:text-muted"
+          placeholder={name ? `Bei ${name} suchen` : "In allen Läden suchen"}
+          className="search-input w-full bg-transparent text-[18px] outline-none lg:text-[22px] placeholder:text-muted"
         />
       </label>
       {typed && failed && <p className="mt-4 text-[15px] text-muted">Die Suche konnte nicht geladen werden. Bitte nochmals tippen.</p>}
