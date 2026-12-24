@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { AnimalGlyph, CategoryGlyph } from "../components/Animals";
 import { JsonLd } from "../components/JsonLd";
-import { SITE, SITE_NAME, pageMetadata } from "../lib/seo";
+import { OLD_NAME, SITE, SITE_NAME, pageMetadata } from "../lib/seo";
 import { CATEGORIES, STORES, getView, itemsOf, ranking, type ShopItem } from "../lib/shop";
 import { isRegional, named, overallView, slugOf } from "../lib/overall";
 import Groups, { type GroupTile, type Top } from "./Groups";
@@ -9,9 +9,9 @@ import Scanner from "./Scanner";
 import StartSearch from "./StartSearch";
 
 const DESCRIPTION =
-  "Welches Label im Regal ist für die Tiere am besten? Labels und Marken bei Migros, Coop, Aldi, Lidl und Denner nach Tierwohl sortiert, mit Bewertungen des Schweizer Tierschutz STS.";
+  "Tierwohl im Laden: Welches Label im Regal ist für die Tiere am besten? Labels und Marken bei Migros, Coop, Aldi, Lidl und Denner nach Tierwohl sortiert, mit Bewertungen des Schweizer Tierschutz STS.";
 
-export const metadata = pageMetadata({ title: SITE_NAME, description: DESCRIPTION, path: "/", markdown: "/llms.txt" });
+export const metadata = pageMetadata({ title: `${SITE_NAME}: ${OLD_NAME} vergleichen`, description: DESCRIPTION, path: "/", markdown: "/llms.txt" });
 
 const top = (best: ShopItem[], label: string): Top => ({ label, more: best.length - 1, g: best[0].grade, p: best[0].points, a: best[0].aliScore, floor: best[0].kind === "floor" });
 const GROUPS: GroupTile[] = CATEGORIES.map((c) => {
@@ -83,9 +83,9 @@ export default function Start() {
           "@context": "https://schema.org",
           "@type": "WebSite",
           "@id": `${SITE}/#website`,
-          // the name Google shows above a result; without it the one of flaessig.com
+          // the name Google shows above a result; decided by Google in the end
           name: SITE_NAME,
-          alternateName: "tierwohl.flaessig.com",
+          alternateName: [OLD_NAME, "tierwohlcheck.ch"],
           url: `${SITE}/`,
           inLanguage: "de-CH",
           description: DESCRIPTION,

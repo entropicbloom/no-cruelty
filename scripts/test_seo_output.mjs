@@ -14,6 +14,13 @@ const app = join(root, ".next/server/app");
 const catalog = JSON.parse(readFileSync(join(root, "data/shop-catalog.json"), "utf8"));
 const fmt = (d) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
 
+// one address everywhere, the old one only in the redirect
+for (const f of ["sitemap.xml.body", "robots.txt.body"]) {
+  const text = readFileSync(join(app, f), "utf8");
+  assert.ok(text.includes("https://tierwohlcheck.ch/") && !text.includes("flaessig"), `${f}: address`);
+}
+assert.ok(!readFileSync(join(root, "public/llms.txt"), "utf8").includes("tierwohl.flaessig"), "llms.txt: address");
+
 const pages = [];
 const walk = (dir) => {
   for (const e of readdirSync(dir, { withFileTypes: true })) {

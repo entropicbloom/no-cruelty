@@ -4,14 +4,14 @@ Context for working on this project in future sessions. Keep this file updated w
 
 ## What this is
 
-Mobile web app «Tierwohl im Laden». The start page is above all the photo scanner (user decision 2026-12-23), then five shop buttons, a text search and one button to the lists (2026-12-24). `/rangliste` leads to the stores (Migros, Coop, Aldi, Lidl, Denner): there a product group (icons or search), then the labels and brands sold there ranked by animal welfare, as tiles. `/scan` shows the same scanner alone. A text version for AI agents starts at `/llms.txt`. Built solo, no commercial intent.
+Mobile web app «Tierwohl-Check» (until 2026-12-24 «Tierwohl im Laden», still in the title and description of the start page because people search for it). The start page is above all the photo scanner (user decision 2026-12-23), then five shop buttons, a text search and one button to the lists (2026-12-24). `/rangliste` leads to the stores (Migros, Coop, Aldi, Lidl, Denner): there a product group (icons or search), then the labels and brands sold there ranked by animal welfare, as tiles. `/scan` shows the same scanner alone. A text version for AI agents starts at `/llms.txt`. Built solo, no commercial intent.
 
 ## Live + infra
 
-- **URL**: https://tierwohl.flaessig.com (alias of `no-cruelty.pages.dev`)
+- **URL**: https://tierwohlcheck.ch (Pages project `no-cruelty`, zone at Cloudflare, registered at Hostpoint by the user). The old address https://tierwohl.flaessig.com stays a custom domain of the project; `middleware.ts` redirects it for good (308), do not remove either
 - **Repo**: https://github.com/entropicbloom/no-cruelty (auto-deploys on push to `main`)
 - **Hosting**: Cloudflare Pages via `@cloudflare/next-on-pages` adapter
-- **DNS for flaessig.com**: Netlify. CNAME `tierwohl` → `no-cruelty.pages.dev`
+- **DNS for flaessig.com** (old address): Netlify. CNAME `tierwohl` → `no-cruelty.pages.dev`
 - **Required Cloudflare compatibility flag**: `nodejs_compat` on Production + Preview. Without it the Anthropic SDK crashes at runtime.
 
 ## Architecture

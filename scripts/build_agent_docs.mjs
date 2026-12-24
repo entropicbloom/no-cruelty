@@ -14,7 +14,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const SITE = "https://tierwohl.flaessig.com";
+const SITE = "https://tierwohlcheck.ch";
 const REPO = "https://github.com/entropicbloom/no-cruelty";
 const catalog = JSON.parse(readFileSync(join(root, "data/shop-catalog.json"), "utf8"));
 const { stores, categories } = JSON.parse(readFileSync(join(root, "lib/taxonomy.json"), "utf8"));
@@ -314,7 +314,7 @@ ${COMPARE}`;
 
 write(
   "quellen.md",
-  `# Tierwohl im Laden: Quellen und Methode
+  `# Tierwohl-Check: Quellen und Methode
 
 ${METHOD}
 
@@ -346,7 +346,7 @@ for (const f of research) cpSync(join(root, "research", f), join(out, "recherche
 
 write(
   "llms.txt",
-  `# Tierwohl im Laden
+  `# Tierwohl-Check (früher «Tierwohl im Laden»)
 
 > Schweizer Web-App: Labels und Marken tierischer Produkte bei Migros, Coop, Aldi, Lidl und Denner, nach Tierwohl sortiert. Bewertungen vom Schweizer Tierschutz STS (STS-Label-Kompass, ältere STS-Punkte aus der Coop-Tierwohlmatrix 2023) und für Zuchtfisch vom Aquatic Life Institute. Alle Texte auf Deutsch. Sortiment Stand ${date}${laterParen}.
 

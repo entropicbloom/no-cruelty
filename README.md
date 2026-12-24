@@ -1,12 +1,12 @@
 # no-cruelty
 
-Mobile web app «Tierwohl im Laden»: photograph a pack or its barcode and see its animal welfare score, search by name, or choose a Swiss store (Migros, Coop, Aldi, Lidl, Denner) and a product group to see the products sold there ranked. A text version for AI agents starts at `/llms.txt`.
+Mobile web app «Tierwohl-Check» (until December 2026 «Tierwohl im Laden»): photograph a pack or its barcode and see its animal welfare score, search by name, or choose a Swiss store (Migros, Coop, Aldi, Lidl, Denner) and a product group to see the products sold there ranked. A text version for AI agents starts at `/llms.txt`.
 
-Live: https://tierwohl.flaessig.com
+Live: https://tierwohlcheck.ch
 
 ## Data
 
-Ratings come mainly from the [STS-Label-Kompass](https://sts-label-kompass.ch/) of Schweizer Tierschutz STS. Method, all sources and their limits: https://tierwohl.flaessig.com/quellen. Every result names its source, estimates are marked as such.
+Ratings come mainly from the [STS-Label-Kompass](https://sts-label-kompass.ch/) of Schweizer Tierschutz STS. Method, all sources and their limits: https://tierwohlcheck.ch/quellen. Every result names its source, estimates are marked as such.
 
 - `research/`: the researched assortment per product group, with evidence links, plus the rating tables. The `.md` next to a file says how it was made.
 - `scripts/build_shop_catalog.py`: turns it into `data/shop-catalog.json` (generated, never edited by hand) and the scanner source in `data/sources/`.

@@ -7,15 +7,17 @@ import {
   type ShopItem,
 } from "./shop";
 
-export const SITE = "https://tierwohl.flaessig.com";
-export const SITE_NAME = "Tierwohl im Laden";
+export const SITE = "https://tierwohlcheck.ch";
+export const SITE_NAME = "Tierwohl-Check";
+/** The name until 2026-12-24, still searched for: kept in the title and description of the start page */
+export const OLD_NAME = "Tierwohl im Laden";
 
 /** Link preview image (public/og-image.png). Set on every page: a page's openGraph replaces the layout's. */
 export const OG_IMAGE = {
   url: "/og-image.png",
   width: 1200,
   height: 630,
-  alt: "Tierwohl im Laden: Kuh, Schwein, Huhn und Schaf als Zeichnungen, darunter der Name der Seite und die Frage, welches Label im Regal für die Tiere am besten ist.",
+  alt: "Tierwohl-Check: Kuh, Schwein, Huhn und Schaf als Zeichnungen, darunter der Name der Seite und die Frage, was im Regal für die Tiere am besten ist.",
 };
 
 /**
