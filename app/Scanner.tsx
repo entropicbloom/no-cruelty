@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
 import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
-import { betterOption } from "@/lib/better";
+import { betterOption, type Better as BetterOne } from "@/lib/better";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { CameraIcon } from "../components/Animals";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
@@ -425,7 +425,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
       <div className="flex flex-col gap-3">
         {elsewhere}
         <ProductCard hit={first} big chosen={chosen} />
-        {better && <Better product={better} />}
+        {better && <Better better={better} />}
         {openFood && (
           <p className="px-1 text-[13px] leading-snug text-muted">
             Name laut{" "}
@@ -496,13 +496,13 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
 }
 
 /** One quiet line under a sure result: a clearly better product of the same kind in the same shop. */
-function Better({ product: p }: { product: ScanProduct }) {
+function Better({ better: { product: p, name, assumed } }: { better: BetterOne }) {
   return (
     <Link href={`/${p.s}/${p.c}#${p.id}`} className="flex items-center gap-3 px-3 py-1.5 pr-4 active:translate-y-px">
       <ScoreBox grade={p.g} points={p.p} floor={p.k === "floor"} />
       <span className="min-w-0 flex-1">
-        <span className="block text-[14px] text-muted">Besser bei {getStore(p.s)?.name}</span>
-        <span className="block text-[16.5px] font-medium leading-snug">{p.l}</span>
+        <span className="block text-[14px] text-muted">{assumed ? "Besser belegt" : "Besser"} bei {getStore(p.s)?.name}</span>
+        <span className="block text-[16.5px] font-medium leading-snug">{name}</span>
       </span>
       <LabelLogo item={{ label: p.l }} size={28} />
       <Arrow />
@@ -527,10 +527,11 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
     ? `${floor ? "mindestens " : ""}${GRADE_NAMES[p.g]}`
     : estimate ? "Geschätzt" : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? "Wildfang, kein Tierwohl-Wert" : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
+  const Body = p.gone ? "div" : "span"; // the folded part of a `gone` card is no inline content
   const body = (
     <>
       <ScoreBox grade={p.g} points={p.p} aliScore={p.a} floor={floor} estimate={estimate} big={big} />
-      <span className="min-w-0 flex-1">
+      <Body className="min-w-0 flex-1">
         <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{hit.article}</span>
         {/* the entry it counts to, where the article's name does not show the brand */}
         {firstWord(hit.article) !== firstWord(p.l) && <span className="block text-[14px] leading-snug text-muted">{p.l}</span>}
@@ -549,8 +550,8 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
         )}
         {p.gone && (
           <details className="mt-1 text-[14px] text-muted">
-            <summary className="cursor-pointer underline decoration-line underline-offset-2">Nicht mehr im Online-Sortiment</summary>
-            <span className="mt-1 block leading-snug">
+            <summary className="cursor-pointer underline decoration-line underline-offset-2">Zurzeit nicht online gefunden</summary>
+            <p className="mt-1 leading-snug">
               {value != null && p.r && `Bewertet als ${p.r}. `}
               {p.t}
               {p.u && (
@@ -561,10 +562,10 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
                   </a>
                 </>
               )}
-            </span>
+            </p>
           </details>
         )}
-      </span>
+      </Body>
       <LabelLogo item={{ label: p.l }} size={big ? 34 : 28} />
       {!p.gone && (
         <>

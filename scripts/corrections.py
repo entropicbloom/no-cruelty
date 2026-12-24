@@ -636,6 +636,9 @@ def _organic_meat(i):
     return {**i, "species": max(options, key=lambda s: _MP[(s, "RAUS")]), "unstated": True}
 
 
+# entry id -> kinds of meat and fish in it, as the research line names them; empty: none (for «Besser bei ...», lib/better.ts)
+MEATS = {}
+
 def _mix_entry(r, category):
     ings = [_organic_meat(_egg_housing(i)) for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
     meat = [i for i in ings if i["species"] in _MEAT]
@@ -661,6 +664,7 @@ def _mix_entry(r, category):
         + (" Enthält auch Fisch oder Meeresfrüchte, nicht in der Bewertung." if fish and meat else "") \
         + (" «Schweiz» stützt sich auf die Lidl-Marke Qualité Suisse: Lidl verspricht dafür mindestens 80 Prozent Schweizer Rohstoffe."
            if any(i["standard"] == "CH ohne Label" and "Qualité Suisse" in (i.get("origin") or "") for i in ings) else "")
+    MEATS[entry_id(e)] = sorted({i["species"] for i in r["ingredients"]} - {"milk", "eggs"})
     if r.get("noAnimal"):
         e.update(ratingKind="plant", noteDe="Die Zutatenliste nennt keine tierische Zutat. Ob ein Aroma tierischen Ursprungs ist, steht meist nicht dabei.")
     elif not main:

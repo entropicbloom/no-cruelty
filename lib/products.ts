@@ -19,6 +19,8 @@ export interface ScanProduct {
   /** names of its articles */ n?: string[];
   /** barcodes */ e?: string[];
   /** sorts (lib/taxonomy.json) */ o?: string[];
+  /** kinds of meat and fish in it, «-» for none; missing: not known */ m?: string;
+  /** shown to be sold in the shop now */ v?: 1;
   /** wild fish: catch method and fair-fish score, «-» when neither is known */ w?: string;
 }
 

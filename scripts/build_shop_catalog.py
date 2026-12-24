@@ -537,6 +537,19 @@ print(f"scanner source: {len(scan_entries)} entries")
 # ---------------------------------------------------------------------------
 _eans = json.loads((R / "article-eans.json").read_text())["articles"]
 _off = re.compile(r"openfoodfacts\.org/product/(\d{8,14})")
+_status = {k: e["status"] for a in AVAIL["stores"].values() for k, e in a["entries"].items()}
+_fresh = {"beef", "veal", "pork", "chicken", "turkey", "lamb"}
+_meatless = {"milk", "cream_butter", "cheese", "cream_cheese", "yogurt_quark", "milk_drinks", "eggs", "egg_products", "mayonnaise", "ice_cream", "chocolate", "sweets"}
+_meaty = re.compile(r"schinken|speck|wurst|fleisch|poulet|rind|kalb|lachs|thon|crevett|salami|prosciutto|jambon|lard", re.I)
+
+def _meats(i):
+    """Kinds of meat and fish in an entry, «-» for none, None when no source says."""
+    if i["category"] in _fresh:
+        return i["category"]
+    if i["id"] in C.MEATS:
+        return " ".join(C.MEATS[i["id"]]) or "-"
+    return "-" if i["category"] in _meatless and not _meaty.search(i["label"]) else None
+
 products = []
 for i in researched:
     arts = (i.get("links") or []) + unsold.get(i["id"], [])
@@ -547,6 +560,9 @@ for i in researched:
         "a": i.get("aliScore"), "gone": i["id"] in _h, "n": sorted({n.strip() for n in names if n.strip() and n.strip() != i["label"]}),
         # sorts, to find a better one of the same kind (lib/better.ts)
         "o": i.get("sorts"),
+        "m": _meats(i),
+        # shown to be sold in the shop now: in its own listing; Denner has none, there the proof of the research counts
+        "v": 1 if _status.get(i["id"]) == "listed" or (i["store"] == "denner" and i["confidence"] != "low") else None,
         # wild fish has no welfare score: how it was caught, if known, and the fair-fish score
         **({"w": " · ".join(filter(None, [f"Fang: {i['catch']}" if i.get("catch") else None, f"fair-fish: {i['fairFish']['score']} von 10" if i.get("fairFish") else None])) or "-"} if i.get("fishType") == "wild" and i["kind"] == "none" else {}),
         # no page of its own to link to: the card shows basis, note and source itself

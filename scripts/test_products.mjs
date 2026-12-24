@@ -196,22 +196,25 @@ try {
     const score = (p) => Math.round(100 * (1 - p.p / 54));
     let n = 0;
     for (const p of index) {
-      const b = betterOption(index, p, p.n?.[0]);
+      const b = betterOption(index, p, p.n?.[0])?.product;
       if (!b) continue;
       n++;
+      assert(b.v && p.k !== "floor" && p.c !== "baby" && b.m && p.m && (b.m === "-") === (p.m === "-") && b.m.split(" ").every((x) => p.m.split(" ").includes(x)), `${p.l} (${p.m}) -> ${b.l} (${b.m})`);
       assert(b.s === p.s && b.c === p.c && !b.gone && score(b) >= score(p) + GAIN && !["estimate", "none", "plant"].includes(b.k), `${p.l} -> ${b.l}`);
     }
-    assert(n > 1000, `${n} suggestions`);
+    assert(n > 700, `${n} suggestions`);
     const of = (s, l) => index.find((p) => p.s === s && p.l === l && !p.gone);
-    const better = (s, l) => betterOption(index, of(s, l))?.l ?? null;
+    const better = (s, l) => betterOption(index, of(s, l))?.name ?? null;
     assert.match(better("migros", "M-Budget Salami"), /Bio.*Salami/);
     assert.match(better("coop", "Philadelphia"), /Bio.*Frischkäse/);
     assert.equal(better("coop", "Coop Halloumi"), null, "paneer is no halloumi");
     assert.equal(better("migros", "Migros Bio Poulet"), null, "already the best");
     for (const p of index.filter((x) => /laktosefrei/i.test(x.l))) {
       const b = betterOption(index, p);
-      if (b) assert.match(`${b.l} ${(b.n ?? []).join(" ")}`, /laktosefrei|lactose|free from|aha/i, `${p.l} -> ${b.l}`);
+      if (b) assert.match(b.name + b.product.l, /laktosefrei|lactose|free from|aha/i, `${p.l} -> ${b.name}`);
     }
+    // meatless stays meatless, chicken is not swapped for pork
+    for (const p of index.filter((x) => /quorn|ohne Fleisch|plant kitchen/i.test(x.l))) assert(!/kalb|schwein|speck|schinken|poulet/i.test(betterOption(index, p)?.name ?? ""), p.l);
   }
 
   // nothing legible, nothing found
