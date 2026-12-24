@@ -69,7 +69,7 @@ export const offerOf = ({ product: b, name }: { product: Rated & { g?: Grade; i?
   const twin = norm(name) === norm(article) && name !== b.l;
   // «Migros Hackfleisch gemischt» of «IP-SUISSE Hackfleisch gemischt» says nothing more: the entry's name is enough
   const has = new Set(norm(b.l).split(" "));
-  if (norm(name).split(" ").every((w) => has.has(w) || STORES.some((s) => s.id === w))) name = b.l;
+  if (!twin && norm(name).split(" ").every((w) => has.has(w) || STORES.some((s) => s.id === w))) name = b.l;
   const known = name === b.l || b.i?.[3] === name;
   return { href: linkTo(b, article || name), name: twin ? b.l : name, label: [b.l, b.lg].filter(Boolean).join(" "), of: twin ? name : name === b.l || norm(name).split(" ")[0] === norm(b.l).split(" ")[0] ? undefined : b.l, g: b.g, p: b.p, k: b.k, img: known ? b.i : undefined };
 };
@@ -96,6 +96,9 @@ export function standing(index: Rated[], x: Rated, article = x.l): Standing | nu
   const kind = said[0] ?? pools[0];
   return make(x.c, group, kind && getView(kind.s)!.name);
 }
+
+/** What stands next to a suggestion: not the whole group after «nothing in this shop», not «none has a higher value» below one that has */
+export const shownStanding = (at: Standing | null, offer: { shop?: string } | null): Standing | null => (at && offer && (offer.shop ? at.few : !at.higher) ? null : at);
 
 /** «Salami bei Migros: 23 von 29 haben einen höheren Wert.» */
 export function standingText({ name, of, higher }: Standing, store: string, sure: boolean, value: number): string {

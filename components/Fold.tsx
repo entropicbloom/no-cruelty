@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { A, Chevron } from "./Chevron";
 import { AllOf, BothRules, Position, Suggest } from "./Compare";
 import { FISH_QUESTIONS, GRADE_NAMES, GRADE_TEXT, SIGN_WORD, getStore, welfareScore, type AnimalKey, type Answer, type Grade, type ShopItem } from "../lib/base";
-import type { Offer, Standing } from "../lib/compare";
+import { shownStanding, type Offer, type Standing } from "../lib/compare";
 
 interface Data {
   it: ShopItem;
@@ -51,12 +51,13 @@ function kindLine(it: ShopItem): string | null {
 
 /** What an opened card shows: one product with a higher value, the comparison, all of the kind; the reasons folded once more. */
 function Body({ it, at, offer, others, page, src, animal }: Data) {
-  if (!at && !others) return <Reasons it={it} src={src} />;
+  if (!at && !others && !offer) return <Reasons it={it} src={src} />;
+  const own = getStore(it.store)!.name, shown = shownStanding(at, offer);
   return (
     <>
-      {offer && <Suggest offer={offer} />}
-      {others && <BothRules form={it.fish!.others!.form} offers={others} />}
-      {at && <Position at={at} store={it.store} value={welfareScore(it.points!)} sure={it.kind !== "floor" && it.kind !== "estimate"} animal={animal} />}
+      {offer && <Suggest offer={offer} own={own} />}
+      {others && <BothRules form={it.fish!.others!.form} offers={others} own={own} />}
+      {shown && <Position at={shown} store={it.store} value={welfareScore(it.points!)} sure={it.kind !== "floor" && it.kind !== "estimate"} animal={animal} />}
       {at && at.view !== page && <AllOf store={it.store} view={at.view} name={at.name} />}
       <details className="group/why border-t border-line">
         <summary className="flex cursor-pointer items-center justify-between px-4 py-3 text-[15px] text-muted">

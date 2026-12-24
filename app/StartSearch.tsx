@@ -7,7 +7,7 @@ import { AllOf, Suggest } from "../components/Compare";
 import { STORE_LOGO } from "../components/StoreLogos";
 import { betterElsewhere, betterOption } from "../lib/better";
 import { linkTo, offerOf, standing } from "../lib/compare";
-import { getStore, norm, type StoreId } from "../lib/base";
+import { getStore, norm, welfareScore, type StoreId } from "../lib/base";
 import { searchIn, type SearchIndex, type SearchItem } from "../lib/search";
 import { useShop } from "../lib/useShop";
 import { FishSigns } from "../components/FishSigns";
@@ -65,12 +65,19 @@ export default function StartSearch() {
   // what the scan says about a product too: one with a higher value than the first hit, unless the hits show it already
   const first = useMemo(() => (items[0] ? products.find((p) => p.id === items[0].id) : undefined), [items, products]);
   const at = useMemo(() => (first ? standing(products, first) : null), [first, products]);
+  // with a shop chosen everything stays there
+  const own = useMemo(() => (first ? betterOption(products, first) : null), [first, products]);
+  const nothing = !!first && first.s === shop && !own && first.p != null && !["none", "plant", "fish"].includes(first.k) && welfareScore(first.p) < 50;
   const offer = useMemo(() => {
-    // with a shop chosen everything stays there
-    const b = first && (betterOption(products, first) ?? (shop ? null : betterElsewhere(products, first)));
-    return b && !items.slice(0, FIRST).some((i) => i.id === b.product.id) ? { ...offerOf(b), shop: b.product.s === first.s ? undefined : getStore(b.product.s)!.name } : null;
-  }, [first, items, products, shop]);
+    const b = own ?? (first && !shop ? betterElsewhere(products, first) : null);
+    return b && first && !items.slice(0, FIRST).some((i) => i.id === b.product.id) ? { ...offerOf(b, first.l), shop: b.product.s === first.s ? undefined : getStore(b.product.s)!.name } : null;
+  }, [first, own, items, products, shop]);
   const byId = useMemo(() => new Map(products.map((p) => [p.id, p])), [products]);
+  /** the article that was typed, where the entry's name does not say it: «Bio Weiderind Hackfleisch» */
+  const meant = (it: Item) => {
+    const toks = norm(r?.corrected ?? query).split(" ").filter(Boolean), says = (t: string) => toks.every((w) => norm(t).includes(w));
+    return says(it.label) ? undefined : byId.get(it.id)?.n?.find(says);
+  };
   // the logo says nothing new when every hit is from the chosen shop
   const logos = !shop || r !== found?.here;
 
@@ -121,6 +128,7 @@ export default function StartSearch() {
                 )}
                 <span className="min-w-0 flex-1 text-[16.5px] font-medium leading-snug">
                   {it.label}
+                  {meant(it) && <span className="block text-[13.5px] font-normal leading-snug text-muted">{meant(it)}</span>}
                   {it.f && <FishSigns code={it.f} />}
                 </span>
                 <Score it={it} />
@@ -129,10 +137,15 @@ export default function StartSearch() {
           ))}
         </ul>
       )}
-      {first && (offer || (at && shop)) && (
+      {first && (offer || nothing || (at && shop)) && (
         <div className="mt-4 overflow-hidden rounded-2xl border border-line bg-white">
           {offer && <Suggest offer={offer} plain head={`Höherer Wert als ${first.l}`} />}
-          {at && shop && <AllOf store={first.s} view={at.view} name={at.name} plain={!offer} />}
+          {nothing && (
+            <p className="px-4 py-3 text-[15px] leading-snug">
+              Nichts Passendes mit höherem Wert als {first.l} gefunden
+            </p>
+          )}
+          {at && shop && <AllOf store={first.s} view={at.view} name={at.name} plain={!offer && !nothing} />}
         </div>
       )}
       {!all && items.length > FIRST && (

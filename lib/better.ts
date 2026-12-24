@@ -179,5 +179,7 @@ export function betterOption(index: ScanProduct[], product: ScanProduct, article
   const odd = (x: { p: ScanProduct }) => Number(FLAVOUR.test(norm(x.p.l)) && !FLAVOUR.test(asked));
   // near the best a plain one, the one most like it, then the higher value; among equals the one with a photo
   const [first] = found.filter((x) => x.value >= top - 12).sort((a, b) => odd(a) - odd(b) || b.like - a.like || b.value - a.value || Number(!!b.p.i) - Number(!!a.p.i) || a.p.l.localeCompare(b.p.l, "de"));
+  // who buys mixed mince can take that of beef, where there is no better mixed one
+  if (!first && product.c === "beef" && /hackfleisch gemischt/.test(askedText)) return betterOption(index, product, "Rindshackfleisch", shop);
   return first ? { product: first.p, name: first.name, assumed, like: first.like } : null;
 }

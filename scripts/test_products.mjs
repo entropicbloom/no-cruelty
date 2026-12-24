@@ -215,7 +215,7 @@ try {
     assert.equal(better("migros", "Migros Bio Poulet"), null, "already the best");
     // where a product stands: salami with salami, only rated ones, the group where a kind has too few
     {
-      const { standing, standingText, linkTo } = await import(pathToFileURL(join(tmp, "compare.mjs")).href);
+      const { standing, standingText, shownStanding, linkTo } = await import(pathToFileURL(join(tmp, "compare.mjs")).href);
       const shown = index.filter((p) => !p.gone), at = (s, l, a) => standing(shown, of(s, l), a);
       const salami = at("migros", "Citterio Salami Milano");
       assert.equal(salami.view, "salami");
@@ -238,6 +238,15 @@ try {
       }
       assert(few > 300, `${few} fall back to the group`);
     }
+    // mixed mince: a better mixed one first, else that of beef from the same shop
+    for (const [id, name] of [["li4ca562e7", "Bio Weiderind Hackfleisch"], ["mi8dd3d88b", "Migros Hackfleisch Gemischt"]]) {
+      const b = betterOption(index.filter((p) => !p.gone), index.find((p) => p.id === id));
+      assert.equal(b?.name, name, id);
+    }
+    // next to a suggestion: no whole group after «nothing in this shop», no «none has a higher value» below one that has
+    assert.equal(shownStanding({ few: "Rind", higher: 4 }, { shop: "Migros" }), null);
+    assert.equal(shownStanding({ higher: 0 }, {}), null);
+    assert(shownStanding({ higher: 0 }, { shop: "Migros" }) && shownStanding({ higher: 3 }, {}) && shownStanding({ higher: 0 }, null));
     // old addresses of products that moved to another kind find them
     {
       const items = JSON.parse(readFileSync("data/shop-catalog.json")).items, byId = new Map(items.map((i) => [i.id, i]));

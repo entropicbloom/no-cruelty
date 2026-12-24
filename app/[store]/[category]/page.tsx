@@ -70,6 +70,9 @@ export default function RankingPage({ params }: { params: { store: string; categ
   const byKind = sorts.length > 2 && items.length > 12;
   const ordered = [...best, ...rest, ...farmed, ...plant, ...estimated, ...wild, ...unrated];
   const single = byKind ? ordered.filter((i) => !kindsOf({ o: i.sorts }).length) : [];
+  // said once above the list where all of them lack it for the same reason
+  const reasons = unrated.map((i) => (i.note ?? "").match(/^Die STS-Milchbewertung gilt nur für Kuhmilch/)?.[0]);
+  const why = reasons.length && reasons.every(Boolean) ? "Der Schweizer Tierschutz bewertet nur Kuhmilch. Für Schaf- und Ziegenmilch gibt es keinen Vergleich, auch nicht für Bio." : undefined;
   const signsOnly = !sts.length && !estimated.length;
 
   const sectionTitle = (text: string, more?: string) => (
@@ -118,7 +121,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
       )}
       {unrated.length > 0 && (
         <section className="mt-7">
-          {sectionTitle("Ohne Tierwohl-Wert")}
+          {sectionTitle("Ohne Tierwohl-Wert", why)}
           <Items items={unrated} page={view.id} />
         </section>
       )}

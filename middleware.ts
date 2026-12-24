@@ -3,9 +3,15 @@ import { NextRequest, NextResponse } from "next/server";
 /** also www, so that there is one address only */
 const OLD = new Set(["tierwohl.flaessig.com", "www.tierwohlcheck.ch"]);
 
+/** Kinds that have nothing left in a shop since the kinds were read through (2026-12-25): their group. The browser keeps the #id. */
+const MOVED: Record<string, string> = { "/lidl/landjaeger": "/lidl/charcuterie", "/lidl/glace-sandwich": "/lidl/ice_cream", "/denner/caramel": "/denner/sweets" };
+
 /** The address until December 2026: every link to it goes on to the same page at the new one, for good. */
 export function middleware(req: NextRequest) {
-  if (!OLD.has((req.headers.get("host") ?? "").split(":")[0])) return NextResponse.next();
+  if (!OLD.has((req.headers.get("host") ?? "").split(":")[0])) {
+    const [, path, md] = req.nextUrl.pathname.match(/^(.*?)(\.md)?$/)!;
+    return MOVED[path] ? NextResponse.redirect(`${req.nextUrl.origin}${MOVED[path]}${md ?? ""}`, 308) : NextResponse.next();
+  }
   // joined as text: read as a relative address, a path like //example.com would lead to that site
   return NextResponse.redirect(`https://tierwohlcheck.ch${req.nextUrl.pathname}${req.nextUrl.search}`, 308);
 }

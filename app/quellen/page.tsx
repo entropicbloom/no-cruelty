@@ -131,7 +131,8 @@ export default function Quellen() {
             <dd className="text-muted">
               Verglichen wird im gleichen Laden und in der engen Art, Salami mit Salami. Es zählen nur Werte des STS, keine Zuordnungen von
               uns. Hat eine Art weniger als drei, nehmen wir die ganze Gruppe und sagen es. Vorgeschlagen wird höchstens ein Produkt der
-              gleichen Art, das im Sortiment des Ladens steht und mindestens 10 Punkte mehr hat. Preis und Geschmack kennen wir nicht.
+              gleichen Art, das zurzeit im Sortiment steht und mindestens 10 Punkte mehr hat. Hat der Laden keines und liegt der Wert unter 50,
+              nennen wir eines aus einem anderen Laden mit mindestens 55. Preis und Geschmack kennen wir nicht.
             </dd>
           </div>
           <div>

@@ -20,6 +20,16 @@ try {
       assert.equal(r.to, `https://tierwohlcheck.ch${path}${search}`);
     }
   for (const host of ["tierwohlcheck.ch", "abc.no-cruelty.pages.dev", "localhost:3000", ""]) assert.equal(go(host, "/"), null, host);
+  // a kind without products leads to its group, unless it has some again
+  const at = (pathname) => middleware({ headers: new Map([["host", "tierwohlcheck.ch"]]), nextUrl: { pathname, search: "", origin: "https://tierwohlcheck.ch" } });
+  const items = JSON.parse(readFileSync("data/shop-catalog.json")).items;
+  for (const [path, group] of [["/lidl/landjaeger", "/lidl/charcuterie"], ["/lidl/glace-sandwich", "/lidl/ice_cream"], ["/denner/caramel", "/denner/sweets"]]) {
+    const [, shop, kind] = path.split("/");
+    assert(!items.some((i) => i.store === shop && i.sorts.includes(kind)), `${path} has products again: take it out of MOVED`);
+    assert.equal(at(path).to, `https://tierwohlcheck.ch${group}`);
+    assert.equal(at(`${path}.md`).to, `https://tierwohlcheck.ch${group}.md`);
+  }
+  assert.equal(at("/coop/landjaeger"), null);
   console.log("ok: redirects");
 } finally {
   rmSync(tmp, { recursive: true, force: true });

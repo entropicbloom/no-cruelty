@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
 import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import { betterElsewhere, betterOption } from "@/lib/better";
-import { linkTo, offerOf, pageOf, standing } from "@/lib/compare";
+import { shownStanding, linkTo, offerOf, pageOf, standing } from "@/lib/compare";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { AnimalGlyph, CameraIcon } from "../components/Animals";
 import { FishSigns } from "@/components/FishSigns";
@@ -286,7 +286,9 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     photoRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
   const pick = () => open(false);
-  const done = live == null && !waiting && !!result && !!view && (view.hits.length > 0 || !!view.other);
+  const done = live == null && !waiting && !!result && !!view;
+  // one button only: after an unclear photo it asks for the barcode
+  const retry = done && !view!.sure && !result!.unknownCode && !result!.photo?.pack.barcode;
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
   const said = live ?? (waiting ? line : !view ? "" : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
   return (
@@ -315,7 +317,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
             {done ? (
               <span className="flex items-center gap-2.5 text-[16px] font-medium">
                 <CameraIcon size={24} />
-                Nächstes Produkt
+                {retry ? "Strichcode probieren" : "Nächstes Produkt"}
               </span>
             ) : preview || waiting ? (
               <>
@@ -381,7 +383,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       )}
       {live == null && result && view && (
         <div ref={resultRef} className={`scroll-mt-[104px] transition-opacity ${right} ${beside ? "lg:row-start-4 lg:mt-4" : ""} ${looking ? "opacity-50" : ""}`}>
-          <FoundPanel products={view} sureByCode={sureByCode} shop={shop} found={result} onPick={pick} onFront={() => open(true)} />
+          <FoundPanel products={view} sureByCode={sureByCode} shop={shop} found={result} onFront={() => open(true)} />
         </div>
       )}
     </div>
@@ -405,7 +407,7 @@ function Again({ onPick, children }: { onPick: () => void; children: React.React
   );
 }
 
-function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo, openFood, unknownCode }, onPick, onFront }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onPick: () => void; onFront: () => void }) {
+function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo, openFood, unknownCode }, onFront }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onFront: () => void }) {
   const { sure, hits, other, shop, sign } = products;
   if (unknownCode && !sure && !hits.length)
     return (
@@ -424,28 +426,30 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
       <div className="flex flex-col gap-3">
         {elsewhere}
         {photo && <ResultPanel result={photo} shop={chosen} />}
-        <Again onPick={onPick}>Strichcode probieren</Again>
       </div>
     );
   if (sure && hits.length) {
     const [first, ...rest] = hits;
     const p = first.product, better = betterOption(index.products, p, first.article) ?? betterElsewhere(index.products, p, first.article), at = standing(index.products, p, first.article);
-    const estimated = p.k === "floor" || p.k === "estimate";
+    const own = getStore(p.s)!.name, offer = better && { ...offerOf(better, first.article), shop: better.product.s === p.s ? undefined : getStore(better.product.s)!.name };
+    // what is no longer sold is not among those compared: it cannot be the best of them
+    const shown = shownStanding(at, offer), sureValue = p.k !== "floor" && p.k !== "estimate" && !p.gone;
     return (
       <div className="flex flex-col gap-3">
         {elsewhere}
         <div className="overflow-hidden rounded-2xl border border-ink/30 bg-white">
           <ProductCard hit={first} big chosen={chosen} />
-          {better && <Suggest offer={{ ...offerOf(better, first.article), shop: better.product.s === p.s ? undefined : getStore(better.product.s)!.name }} />}
+          {offer && <Suggest offer={offer} own={own} />}
           {p.fo && (
             <BothRules
+              own={own}
               offers={p.fo.flatMap(([id, name]) => {
                 const to = index.products.find((x) => x.id === id);
                 return to ? [{ ...offerOf({ product: to, name }), p: null, of: undefined, img: to.i, shop: to.s === p.s ? undefined : getStore(to.s)!.name }] : [];
               })}
             />
           )}
-          {at && <Position at={at} store={p.s} value={welfareScore(p.p!)} sure={!estimated} animal={ratedAnimal(p.c, p.sp, p.k)} />}
+          {shown && <Position at={shown} store={p.s} value={welfareScore(p.p!)} sure={sureValue} animal={ratedAnimal(p.c, p.sp, p.k)} />}
           {at ? <AllOf store={p.s} view={at.view} name={at.name} /> : p.f && !p.gone && <AllOf store={p.s} view={pageOf(p, first.article)} name={getView(pageOf(p, first.article))!.name} />}
           {!p.gone && (
             <Link href={linkTo(p, first.article)} className="flex items-center gap-3 border-t border-line px-4 py-3 text-[15px] text-muted active:translate-y-px">
@@ -473,7 +477,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
         {rest.length > 0 && (
           <details>
             <summary className="cursor-pointer px-1 py-1 text-[15px] text-muted underline decoration-line underline-offset-2">
-              {sureByCode ? "Auch hier erfasst" : "Doch ein anderes Produkt?"}
+              {sureByCode ? "Weitere Einträge zu diesem Strichcode" : "Doch ein anderes Produkt?"}
             </summary>
             <div className="mt-2 flex flex-col gap-3">
               {rest.map((h) => (
@@ -518,7 +522,6 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
             </div>
           ))}
           {sign && hits.every(carries) && <p className="px-1 text-[15px] text-muted">Nein: Dann haben wir dieses Produkt nicht erfasst.</p>}
-          {!photo?.pack.barcode && <Again onPick={onPick}>Strichcode probieren</Again>}
         </>
       )}
       {other && photo && photo.matches.length > 0 && (
