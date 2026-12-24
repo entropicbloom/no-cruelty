@@ -19,8 +19,8 @@ export const Arrow = () => (
 export function Position({ at, store, value, sure, animal }: { at: Standing; store: StoreId; /** 0 to 100 */ value: number; sure: boolean; animal: AnimalKey }) {
   const size = 28, x = (v: number) => `calc((100% - ${size}px) * ${v / 100} + ${size / 2}px)`;
   return (
-    <div className="px-4 pb-3.5 pt-0.5">
-      <p className="text-[15.5px] leading-snug">{standingText(at, getStore(store)!.name, sure)}</p>
+    <div className="border-t border-line px-4 pb-3 pt-3">
+      <p className="text-[15.5px] leading-snug">{standingText(at, getStore(store)!.name, sure, value)}</p>
       {at.few && <p className="text-[13.5px] leading-snug text-muted">Zu wenige Werte für einen Vergleich nur mit {at.few}</p>}
       <div className="relative mt-1 h-[46px]" aria-hidden>
         <div className="absolute" style={{ left: `calc((100% - ${size}px) * ${value / 100})`, top: 0 }}>
@@ -41,22 +41,36 @@ export function Position({ at, store, value, sure, animal }: { at: Standing; sto
 /** The pack as it stands on the shelf, else the logo it carries, else nothing. Credit and licence of the photo stand on the product's own card. */
 function Look({ offer }: { offer: Offer }) {
   // eslint-disable-next-line @next/next/no-img-element
-  if (offer.img) return <img src={`/products/${offer.img[0]}.webp`} alt={`Packung: ${offer.img[3]}`} width={offer.img[1]} height={offer.img[2]} loading="lazy" className="h-20 w-[72px] shrink-0 rounded-md object-contain" />;
-  return labelLogoFor(offer) ? <LabelLogo item={offer} size={38} /> : null;
+  if (offer.img) return <img src={`/products/${offer.img[0]}.webp`} alt={`Packung: ${offer.img[3]}`} width={offer.img[1]} height={offer.img[2]} loading="lazy" className="h-24 w-20 shrink-0 rounded-md object-contain" />;
+  return labelLogoFor(offer) ? <LabelLogo item={offer} size={44} /> : null;
 }
 
 /** One product with a clearly higher value, of the same kind in the same shop: what to look for */
-export function Suggest({ offer, head = "Höherer Wert", plain }: { offer: Offer; head?: string; /** not below something else in the same card */ plain?: boolean }) {
+export function Suggest({ offer, head = "Höherer Wert", plain }: { offer: Offer; head?: string | null; /** not below something else in the same card */ plain?: boolean }) {
   return (
     <Link href={offer.href} className={`${ROW} ${plain ? "border-t-0" : ""}`}>
       {offer.p != null && <ScoreBox grade={offer.g} points={offer.p} floor={offer.k === "floor"} />}
       <span className="min-w-0 flex-1">
-        <span className="block text-[13.5px] leading-snug text-muted">{head}</span>
+        {(head || offer.shop) && <span className="block text-[13.5px] leading-snug text-muted">{[head, offer.shop && `bei ${offer.shop}`].filter(Boolean).join(" ").replace(/^b/, "B")}</span>}
         <span className="block text-[16.5px] font-medium leading-snug">{offer.name}</span>
+        {offer.of && <span className="block text-[13.5px] leading-snug text-muted">{offer.of}</span>}
       </span>
       <Look offer={offer} />
       <Arrow />
     </Link>
+  );
+}
+
+/** Farmed fish has no value: others for which both rules exist, and right below what that does not say */
+export function BothRules({ form, offers }: { form?: string; offers: Offer[] }) {
+  return (
+    <div className="border-t border-line pt-3">
+      <p className="px-4 text-[13.5px] leading-snug text-muted">{form ?? "Der gleiche Fisch"}, bei dem die Betäubung vorgeschrieben ist und das Label eine Höchstdichte festlegt:</p>
+      {offers.map((o, i) => (
+        <Suggest key={o.href} offer={o} head={null} plain={i === 0} />
+      ))}
+      <p className="px-4 pb-3 text-[13.5px] leading-snug text-muted">Das sind Vorschriften. Ob der Betrieb sie einhält, wissen wir nicht.</p>
+    </div>
   );
 }
 

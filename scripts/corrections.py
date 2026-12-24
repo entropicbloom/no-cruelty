@@ -20,9 +20,11 @@ def kompass(category, label):
 # Migros organic own brands, with or without the Knospe on the pack: Swiss raw materials come from farms certified by Bio Suisse
 MIGROS_BIO = "Schweizer Bio, Migros-Richtlinie"
 MIGROS_BIO_BASIS = {
-    "text": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+    "text": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe, die nach den Richtlinien der Bio Suisse zertifiziert sind (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Auf den Packungen, die wir kennen, ist keine Knospe sicher zu sehen.",
     "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
 }
+# no origin read for all of it: stays a minimum
+MIGROS_BIO_OPEN = ("Aus der Region Bio Cervelas", "Migros Bio Nuss-Stängeli Vollkorn, Choco Cookies und Zwieback")
 BIO_RAUS = (
     "Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt "
     "regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert."
@@ -732,7 +734,7 @@ def _organic_meat(i):
 
 def _migros_bio(i, r):
     """Swiss organic ingredient of a Migros organic own brand: the farm standard is that of the Knospe."""
-    own = r["store"] == "migros" and (re.match(r"(Migros|aha!) Bio\b", r["brandLabel"]) or re.search(r"Bio Richtlinien Migros|Migros Bio mit", r.get("note") or ""))
+    own = r["store"] == "migros" and r["brandLabel"] not in MIGROS_BIO_OPEN and (re.match(r"(Migros|aha!) Bio\b", r["brandLabel"]) or re.search(r"Bio Richtlinien Migros|Migros Bio mit", r.get("note") or ""))
     return {**i, "standard": MIGROS_BIO} if own and i["standard"] == "CH-Bio ohne Knospe" else i
 
 

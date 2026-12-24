@@ -1,5 +1,5 @@
 {
- "about": "Farmed fish: another product of the same species, in the same form and shop, for which both stunning and a fixed maximum density are prescribed (user, 2026-12-24). Read by hand; the build checks shop, availability and signs. No shrimp, never between wild and farmed. Not covered on purpose: sashimi, flamed, graved and Stremel salmon, prepared dishes, trout sold fresh, Lachsforelle, M-Classic ASC Lachs (fresh or frozen not known): the shop has nothing of the same form with both rules.",
+ "about": "Farmed fish: another product of the same species, in the same form and shop, for which both stunning and a fixed maximum density are prescribed (user, 2026-12-24). Read by hand; the build checks shop, availability and signs. No shrimp, never between wild and farmed. Not covered on purpose: sashimi, flamed, graved and Stremel salmon, prepared dishes, trout sold fresh, Lachsforelle, M-Classic ASC Lachs (fresh or frozen not known): the shop has nothing of the same form with both rules. `elsewhere`: the own shop has none, the group of another shop is named with that shop.",
  "checked": "2026-12-24",
  "groups": {
   "mf": {
@@ -144,5 +144,11 @@
   "alea3ccddc": "af",
   "liac3552d0": "lf",
   "de0b28b52f": "dr"
+ },
+ "elsewhere": {
+  "al2637014d": "cr",
+  "al40a7982a": "cr",
+  "libe48f4b1": "cr",
+  "de0c6dc8f2": "co"
  }
 }

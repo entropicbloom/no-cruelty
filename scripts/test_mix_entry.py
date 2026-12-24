@@ -534,7 +534,10 @@ class Published(unittest.TestCase):
         self.assertGreater(len(named), 20)
         for i, o in named:
             to = items[o["id"]]
-            self.assertEqual((to["store"], to["category"], to["fishType"], to["fish"]["code"]), (i["store"], i["category"], "farmed", "++"), (i["label"], o["name"]))
+            self.assertEqual((to["category"], to["fishType"], to["fish"]["code"]), (i["category"], "farmed", "++"), (i["label"], o["name"]))
+            # another shop only where the own one has none
+            if to["store"] != i["store"]:
+                self.assertIn(i["id"], json.loads((self.data.parent / "research" / "fish-alternatives.json").read_text())["elsewhere"])
             self.assertNotEqual(i["fish"]["code"], "++")
             self.assertTrue(set(i["sorts"]) & set(to["sorts"]), (i["label"], o["name"]))
             self.assertNotIn("crevetten", i["sorts"] + to["sorts"])

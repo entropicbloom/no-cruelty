@@ -101,7 +101,7 @@ export default function Quellen() {
               Ist ein Label gar nicht bewertet, steht das Produkt beim Wert, den die Herkunft mindestens garantiert: das
               Schweizer oder das EU-Gesetz. Für Bio ohne Knospe ist das RAUS, weil die Schweizer Bio-Verordnung regelmässigen
               Auslauf verlangt. Ausnahme sind die Bio-Eigenmarken der Migros: Ihre Schweizer Rohstoffe müssen von Betrieben mit
-              Bio-Suisse-Zertifikat stammen, sie erhalten den Wert der Knospe. Garantiert ein Händler selbst einen Mindeststandard, etwa Lidl für frisches Geflügel, steht
+              Bio-Suisse-Zertifikat stammen, Produkte daraus erhalten darum den Wert der Knospe. Garantiert ein Händler selbst einen Mindeststandard, etwa Lidl für frisches Geflügel, steht
               das Produkt bei diesem Wert, mit dem Hinweis, dass es eine Angabe des Händlers ist. Das «≥» heisst: kann besser sein.
             </dd>
           </div>

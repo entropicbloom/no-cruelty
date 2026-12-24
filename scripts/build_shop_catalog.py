@@ -516,7 +516,7 @@ print(f"{len(hidden)} entries hidden: not in the shop's listing")
 # Farmed fish: the same kind of fish in the same shop with both rules prescribed (research/fish-alternatives.json)
 _alt = json.loads((R / "fish-alternatives.json").read_text())
 _shown = {i["id"]: i for i in items}
-for iid, g in _alt["entries"].items():
+for iid, g, far in [(*x, False) for x in _alt["entries"].items()] + [(*x, True) for x in _alt["elsewhere"].items()]:
     it, g = _shown.get(iid), _alt["groups"][g]
     if it is None:
         problems.append(f"fish-alternatives.json: {iid} is not shown")
@@ -527,7 +527,7 @@ for iid, g in _alt["entries"].items():
         to = _shown.get(t["id"])
         # Denner has no listing to compare with
         sold = to and (to["store"] == "denner" or t["article"] in [l["name"] for l in to.get("links") or []])
-        if not sold or to["store"] != it["store"] or to["category"] != it["category"] or to["fishType"] != "farmed" or to["fish"]["code"] != "++":
+        if not sold or (to["store"] != it["store"]) != far or to["category"] != it["category"] or to["fishType"] != "farmed" or to["fish"]["code"] != "++":
             sys.exit(f"fish-alternatives.json: {iid} -> {t['id']} {t['article']}: other shop, not on sale or without both signs")
     it["fish"]["others"] = {"form": g["form"], "items": [{"id": t["id"], "name": t["name"]} for t in g["to"]]}
 
@@ -698,6 +698,16 @@ def _meats(i):
         return " ".join(C.MEATS[i["id"]]) or "-"
     return "-" if i["category"] in _meatless and not _meaty.search(i["label"]) else None
 
+def _logo(i):
+    """The label on the pack that carries the value, where the name does not say it: read on the pack or in its ingredients."""
+    rated = i.get("ratedAs") or ""
+    if i["store"] == "coop" and i["label"].startswith("Naturaplan") and rated.startswith("Knospe"):
+        return "Knospe"
+    # a Migros organic brand counts as Knospe without showing it; so does everything that is only mapped to a label
+    if i["kind"] != "derived" or i.get("basis") or not (i.get("note") or "").startswith("Laut Produktangaben"):
+        return None
+    return next((x for x in ("IP-Suisse", "Knospe", "Demeter", "Naturafarm", "Natura-Beef", "Natura-Veal", "Cura Porc") if x.lower() in rated.lower()), None)
+
 def _older(i):
     """What the STS gave the label itself in 2023, where today only a minimum is shown (named in the note)."""
     note = i.get("note") or ""
@@ -722,9 +732,9 @@ for i in researched:
         "sp": next((x for x in (i.get("ratedAs") or "").split(", ") if x in ("Rind", "Kalb", "Schwein", "Poulet", "Truthahn", "Lamm", "Eier", "Milch")), None),
         "q": _older(i),
         # Naturaplan from Swiss raw material carries the Knospe but for very few products: its logo is what to look for
-        "lg": "Knospe" if i["store"] == "coop" and i["label"].startswith("Naturaplan") and (i.get("ratedAs") or "").startswith("Knospe") else None,
+        "lg": _logo(i),
         # photo of the pack, shown with a suggestion: number in public/products, width, height, name of the photographed article
-        "i": [i["image"][k] for k in ("ean", "w", "h", "name")] if i.get("image") and i["id"] not in _h and _img[i["id"]].get("taken", "") >= "2022" else None,
+        "i": [i["image"][k] for k in ("ean", "w", "h", "name")] if i.get("image") and i["id"] not in _h and _img[i["id"]].get("taken", "") >= "2022" and _img[i["id"]].get("offer", True) else None,
         "fo": [[x["id"], x["name"]] for x in ((i.get("fish") or {}).get("others") or {}).get("items", [])],
         # shown to be sold in the shop now: in its own listing; Denner has none, there the proof of the research counts
         "v": 1 if _status.get(i["id"]) == "listed" or (i["store"] == "denner" and i["confidence"] != "low") else None,

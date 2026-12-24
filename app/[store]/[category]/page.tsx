@@ -5,10 +5,11 @@ import BackLink from "../../../components/BackLink";
 import { FishLegend } from "../../../components/FishSigns";
 import { Arrow } from "../../../components/Compare";
 import OpenTarget from "../../../components/OpenTarget";
-import { A, Items } from "../../../components/Ranking";
+import { A, Items, Rows } from "../../../components/Ranking";
 import { ScoreBox } from "../../../components/ScoreBox";
 import { Scale } from "../../../components/Rail";
 import { JsonLd } from "../../../components/JsonLd";
+import { kindsOf, linkTo, short } from "../../../lib/compare";
 import { isRegional, overallView, slugOf } from "../../../lib/overall";
 import { SITE, SITE_NAME, pageMetadata, rankingDescription, sourcesOf, verdictText } from "../../../lib/seo";
 import {
@@ -67,6 +68,8 @@ export default function RankingPage({ params }: { params: { store: string; categ
   const law = CH_LAW_POINTS[cat.id];
   // a group opens with its narrow kinds; a short one shows its products at once
   const byKind = sorts.length > 2 && items.length > 12;
+  const ordered = [...best, ...rest, ...farmed, ...plant, ...estimated, ...wild, ...unrated];
+  const single = byKind ? ordered.filter((i) => !kindsOf({ o: i.sorts }).length) : [];
   const signsOnly = !sts.length && !estimated.length;
 
   const sectionTitle = (text: string, more?: string) => (
@@ -145,10 +148,18 @@ export default function RankingPage({ params }: { params: { store: string; categ
 
       {byKind && <Kinds store={store.id} sorts={sorts} />}
       {byKind ? (
-        <details className="group/all mt-4">
-          <summary className="cursor-pointer py-2 text-[15px] underline decoration-line underline-offset-2">Alle {items.length} in einer Liste</summary>
-          {list}
-        </details>
+        <>
+          {single.length > 0 && (
+            <section className="mt-7">
+              {sectionTitle("Ohne eigene Art")}
+              <Items items={single} page={view.id} />
+            </section>
+          )}
+          <details className="mt-5">
+            <summary className="cursor-pointer py-2 text-[15px] underline decoration-line underline-offset-2">Alle {items.length} in einer Liste</summary>
+            <Rows items={ordered} />
+          </details>
+        </>
       ) : (
         list
       )}
@@ -219,12 +230,12 @@ export default function RankingPage({ params }: { params: { store: string; categ
             dateModified: standDate(store.id, cat.id),
             itemListOrder: `https://schema.org/${sts.length ? "ItemListOrderDescending" : "ItemListUnordered"}`,
             numberOfItems: items.length,
-            itemListElement: [...best, ...rest, ...farmed, ...plant, ...estimated, ...wild, ...unrated].map((it, i) => ({
+            itemListElement: ordered.map((it, i) => ({
               "@type": "ListItem",
               position: i + 1,
               name: it.label,
               description: verdictText(it),
-              url: `${SITE}/${store.id}/${view.id}#${it.id}`,
+              url: byKind ? SITE + linkTo(short(it)) : `${SITE}/${store.id}/${view.id}#${it.id}`,
             })),
             citation: sourcesOf(items).map((s) => ({ "@type": "CreativeWork", name: s.name, publisher: s.publisher, url: s.url })),
           }}
@@ -238,9 +249,9 @@ export default function RankingPage({ params }: { params: { store: string; categ
 function Kinds({ store, sorts }: { store: StoreId; sorts: ReturnType<typeof sortsWithItems> }) {
   return (
     <nav aria-label="Arten" className="mt-5">
-      <h2 className="text-[15px] font-medium text-muted">Das Beste pro Art</h2>
+      <h2 className="text-[15px] font-medium text-muted">Höchster Wert pro Art</h2>
       <ul className="mt-1 divide-y divide-line">
-        {sorts.map(({ view, count }) => {
+        {sorts.map(({ view }) => {
           const { best, estimated, farmed } = ranking(itemsOf(store, view));
           const first = best.find((i) => !isRegional(i)) ?? best[0] ?? (farmed[0]?.fish?.code === "++" ? farmed[0] : undefined) ?? estimated[0];
           return (
@@ -251,7 +262,6 @@ function Kinds({ store, sorts }: { store: StoreId; sorts: ReturnType<typeof sort
                   <span className="block text-[16.5px] font-medium leading-snug">{view.name}</span>
                   <span className="block text-[13.5px] leading-snug text-muted">{first ? first.label : "ohne Tierwohl-Wert"}</span>
                 </span>
-                <span className="text-[13px] tabular-nums text-muted">{count}</span>
                 <Arrow />
               </Link>
             </li>

@@ -1,9 +1,9 @@
 // For the pages built on the server: standing and offer of every catalog entry. The client has the same from the scan index.
 import productsJson from "../data/scan-products.json";
-import { betterOption } from "./better";
+import { betterElsewhere, betterOption } from "./better";
 import { offerOf, short, standing, type Offer, type Rated, type Standing } from "./compare";
 import type { ScanProduct } from "./products";
-import { catalog, type ShopItem } from "./shop";
+import { catalog, getStore, type ShopItem } from "./shop";
 
 const products = productsJson as unknown as ScanProduct[];
 const byId = new Map(products.map((p) => [p.id, p]));
@@ -17,13 +17,17 @@ const seen = new Map<string, Comparison>();
 export function compared(it: ShopItem): Comparison {
   let c = seen.get(it.id);
   if (!c) {
-    const p = byId.get(it.id), b = p && betterOption(products, p);
+    const p = byId.get(it.id), b = p && (betterOption(products, p) ?? betterElsewhere(products, p));
     c = {
       at: standing(rated as Rated[], short(it)),
-      offer: b ? offerOf(b) : null,
+      offer: b ? { ...offerOf(b, it.label), shop: b.product.s === it.store ? undefined : getStore(b.product.s)!.name } : null,
     };
     seen.set(it.id, c);
   }
   return c;
 }
-export const photoOf = (id: string) => byId.get(id)?.i;
+/** Farmed fish: another one, by hand (research/fish-alternatives.json) */
+export function offerFor(id: string, name: string, store: string): Offer {
+  const p = byId.get(id)!;
+  return { ...offerOf({ product: p, name }), p: null, of: undefined, img: p.i, shop: p.s === store ? undefined : getStore(p.s)!.name };
+}

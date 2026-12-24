@@ -5,7 +5,7 @@ import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import type { ScanProduct } from "@/lib/products";
 import { AllOf, Suggest } from "../components/Compare";
 import { STORE_LOGO } from "../components/StoreLogos";
-import { betterOption } from "../lib/better";
+import { betterElsewhere, betterOption } from "../lib/better";
 import { linkTo, offerOf, standing } from "../lib/compare";
 import { getStore, norm, type StoreId } from "../lib/base";
 import { searchIn, type SearchIndex, type SearchItem } from "../lib/search";
@@ -66,8 +66,8 @@ export default function StartSearch() {
   const first = useMemo(() => (items[0] ? products.find((p) => p.id === items[0].id) : undefined), [items, products]);
   const at = useMemo(() => (first ? standing(products, first) : null), [first, products]);
   const offer = useMemo(() => {
-    const b = first && betterOption(products, first);
-    return b && !items.slice(0, FIRST).some((i) => i.id === b.product.id) ? offerOf(b) : null;
+    const b = first && (betterOption(products, first) ?? betterElsewhere(products, first));
+    return b && !items.slice(0, FIRST).some((i) => i.id === b.product.id) ? { ...offerOf(b), shop: b.product.s === first.s ? undefined : getStore(b.product.s)!.name } : null;
   }, [first, items, products]);
   const byId = useMemo(() => new Map(products.map((p) => [p.id, p])), [products]);
   // the logo says nothing new when every hit is from the chosen shop
@@ -128,10 +128,10 @@ export default function StartSearch() {
           ))}
         </ul>
       )}
-      {first && (offer || at) && (
+      {first && (offer || (at && shop)) && (
         <div className="mt-4 overflow-hidden rounded-2xl border border-line bg-white">
           {offer && <Suggest offer={offer} plain head={`Höherer Wert als ${first.l}`} />}
-          {at && <AllOf store={first.s} view={at.view} name={at.name} plain={!offer} />}
+          {at && shop && <AllOf store={first.s} view={at.view} name={at.name} plain={!offer} />}
         </div>
       )}
       {!all && items.length > FIRST && (

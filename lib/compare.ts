@@ -18,7 +18,7 @@ export interface Rated {
   o?: string[];
   gone?: boolean;
 }
-export const short = (i: { id: string; store: StoreId; category: string; label: string; kind: RatingKind; points: number | null; sorts?: string[] }): Rated => ({ id: i.id, s: i.store, c: i.category, l: i.label, k: i.kind, p: i.points, o: i.sorts });
+export const short = (i: { id: string; store: StoreId; category: string; label: string; kind: RatingKind; points?: number | null; sorts?: string[] }): Rated => ({ id: i.id, s: i.store, c: i.category, l: i.label, k: i.kind, p: i.points, o: i.sorts });
 
 /** A value the STS gave to its label or to the law it meets, not our assignment */
 export const proven = (x: Rated) => !x.gone && x.p != null && !["none", "plant", "fish", "estimate"].includes(x.k);
@@ -53,12 +53,20 @@ export interface Offer {
   href: string;
   name: string;
   /** the entry, for the logo of its label */ label: string;
+  /** the entry, where one article of it is named that does not say so */ of?: string;
+  /** another shop, where the own one has nothing */ shop?: string;
   g?: Grade | null;
   p?: number | null;
   k?: RatingKind;
   img?: [string, number, number, string];
 }
-export const offerOf = ({ product: b, name }: { product: Rated & { g?: Grade; i?: Offer["img"]; lg?: string }; name: string }, article?: string): Offer => ({ href: linkTo(b, article ?? name), name, label: [b.l, b.lg].filter(Boolean).join(" "), g: b.g, p: b.p, k: b.k, img: b.i });
+// one article of an entry is meant («laktosefrei»): the photo may show another, and the entry's name stands below
+export const offerOf = ({ product: b, name }: { product: Rated & { g?: Grade; i?: Offer["img"]; lg?: string }; name: string }, article = ""): Offer => {
+  // the scanned product may have the very same name («Rindshackfleisch»): then the entry's name comes first
+  const twin = norm(name) === norm(article) && name !== b.l;
+  const known = name === b.l || b.i?.[3] === name;
+  return { href: linkTo(b, article || name), name: twin ? b.l : name, label: [b.l, b.lg].filter(Boolean).join(" "), of: twin ? name : name === b.l || norm(name).split(" ")[0] === norm(b.l).split(" ")[0] ? undefined : b.l, g: b.g, p: b.p, k: b.k, img: known ? b.i : undefined };
+};
 
 /** Null when there is nothing honest to say: no value, or too few rated ones even in the group. */
 export function standing(index: Rated[], x: Rated, article = x.l): Standing | null {
@@ -84,8 +92,9 @@ export function standing(index: Rated[], x: Rated, article = x.l): Standing | nu
 }
 
 /** «Salami bei Migros: 23 von 29 haben einen höheren Wert.» */
-export function standingText({ name, of, higher }: Standing, store: string, sure: boolean): string {
+export function standingText({ name, of, higher }: Standing, store: string, sure: boolean, value: number): string {
   const head = `${name} bei ${store}: `;
   if (higher) return `${head}${higher} von ${of} ${higher === 1 ? "hat" : "haben"} einen höheren Wert`;
-  return head + (sure ? `der höchste Wert von ${of}` : `keiner von ${of} hat einen höheren Wert`);
+  // «the highest» would praise a low value
+  return head + (sure && value >= 50 ? `beste Wahl, der höchste Wert von ${of}` : `keiner von ${of} hat einen höheren Wert`);
 }

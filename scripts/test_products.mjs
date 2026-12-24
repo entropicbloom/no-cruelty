@@ -220,9 +220,9 @@ try {
       const salami = at("migros", "Citterio Salami Milano");
       assert.equal(salami.view, "salami");
       assert(salami.of >= 20 && salami.higher > salami.of / 2 && salami.higher < salami.of && !salami.few, JSON.stringify(salami));
-      assert.match(standingText(salami, "Migros", false), /^Salami bei Migros: \d+ von \d+ haben einen höheren Wert$/);
-      assert.match(standingText({ ...salami, higher: 0 }, "Migros", true), /der höchste Wert von/);
-      assert.match(standingText({ ...salami, higher: 0 }, "Migros", false), /keiner von \d+ hat einen höheren/);
+      assert.match(standingText(salami, "Migros", false, 15), /^Salami bei Migros: \d+ von \d+ haben einen höheren Wert$/);
+      assert.match(standingText({ ...salami, higher: 0 }, "Migros", true, 69), /beste Wahl, der höchste Wert von/);
+      assert.match(standingText({ ...salami, higher: 0 }, "Migros", true, 22), /keiner von \d+ hat einen höheren/);
       assert.equal(linkTo(of("migros", "Citterio Salami Milano")).split("#")[0], "/migros/salami");
       // barn eggs stand among all eggs, not among barn eggs only
       const barn = shown.find((p) => p.s === "coop" && p.o?.includes("bodenhaltung") && !p.o.includes("gekochte-eier") && p.p != null);
@@ -238,7 +238,7 @@ try {
       }
       assert(few > 300, `${few} fall back to the group`);
     }
-    for (const p of index.filter((x) => /laktosefrei/i.test(x.l))) {
+    for (const p of index.filter((x) => /laktosefrei/i.test(x.l) && !/ und |,/.test(x.l))) {
       const b = betterOption(index, p);
       if (b) assert.match(b.name + b.product.l, /laktosefrei|lactose|free from|aha/i, `${p.l} -> ${b.name}`);
     }

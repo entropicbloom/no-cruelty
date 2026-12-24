@@ -8,7 +8,10 @@ export default function OpenTarget() {
     const open = () => {
       const target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
       if (!target) return;
-      for (let d = target.closest("details"); d; d = d.parentElement?.closest("details") ?? null) d.open = true;
+      // on the page of a group the card stands with its narrow kind
+      const page = target.dataset.page;
+      if (page) return location.replace(page);
+      for (let d = target.closest("details") as HTMLDetailsElement | null; d; d = d.parentElement?.closest("details") ?? null) d.open = true;
       const card = target.querySelector("details");
       if (card) card.open = true;
       target.scrollIntoView({ block: "start" });

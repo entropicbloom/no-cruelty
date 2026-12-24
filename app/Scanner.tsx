@@ -4,15 +4,15 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
 import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
-import { betterOption } from "@/lib/better";
-import { linkTo, offerOf, standing } from "@/lib/compare";
+import { betterElsewhere, betterOption } from "@/lib/better";
+import { linkTo, offerOf, pageOf, standing } from "@/lib/compare";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { AnimalGlyph, CameraIcon } from "../components/Animals";
 import { FishSigns } from "@/components/FishSigns";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
-import { AllOf, Arrow, Position, Suggest } from "../components/Compare";
+import { AllOf, Arrow, BothRules, Position, Suggest } from "../components/Compare";
 import { ScoreBox } from "../components/ScoreBox";
-import { CATEGORIES, GRADE_NAMES, OUR_CALL, getStore, ratedAnimal, welfareScore, type Grade, type StoreId } from "../lib/base";
+import { CATEGORIES, GRADE_NAMES, OUR_CALL, getStore, getView, ratedAnimal, welfareScore, type Grade, type StoreId } from "../lib/base";
 import gear from "@/data/gear.json";
 import { useShop } from "../lib/useShop";
 import LiveCamera, { canStream } from "./LiveCamera";
@@ -286,6 +286,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     photoRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
   const pick = () => open(false);
+  const done = live == null && !waiting && !!result && !!view && (view.hits.length > 0 || !!view.other);
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
   const said = live ?? (waiting ? line : !view ? "" : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
   return (
@@ -309,9 +310,14 @@ export default function Scanner({ beside }: { beside?: boolean }) {
             type="button"
             onClick={pick}
             aria-disabled={waiting}
-            className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-3xl text-center ${preview || waiting ? "aspect-[4/3] bg-line" : "min-h-[max(188px,35svh)] lg:min-h-[210px] bg-ink px-6 py-4 text-paper active:translate-y-px"}`}
+            className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-3xl text-center ${done ? "min-h-[54px] bg-ink px-6 text-paper active:translate-y-px" : preview || waiting ? "aspect-[4/3] bg-line" : "min-h-[max(188px,35svh)] lg:min-h-[210px] bg-ink px-6 py-4 text-paper active:translate-y-px"}`}
           >
-            {preview || waiting ? (
+            {done ? (
+              <span className="flex items-center gap-2.5 text-[16px] font-medium">
+                <CameraIcon size={24} />
+                Nächstes Produkt
+              </span>
+            ) : preview || waiting ? (
               <>
                 {preview && (
                   // eslint-disable-next-line @next/next/no-img-element
@@ -347,7 +353,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
         {said}
       </p>
 
-      <div className={beside ? "lg:col-start-1 lg:row-start-1" : ""}>
+      <div className={`${done ? "order-last lg:order-none" : ""} ${beside ? "lg:col-start-1 lg:row-start-1" : ""}`}>
         <ShopButtons />
       </div>
 
@@ -423,21 +429,24 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
     );
   if (sure && hits.length) {
     const [first, ...rest] = hits;
-    const p = first.product, better = betterOption(index.products, p, first.article), at = standing(index.products, p, first.article);
+    const p = first.product, better = betterOption(index.products, p, first.article) ?? betterElsewhere(index.products, p, first.article), at = standing(index.products, p, first.article);
     const estimated = p.k === "floor" || p.k === "estimate";
     return (
       <div className="flex flex-col gap-3">
         {elsewhere}
         <div className="overflow-hidden rounded-2xl border border-ink/30 bg-white">
           <ProductCard hit={first} big chosen={chosen} />
+          {better && <Suggest offer={{ ...offerOf(better, first.article), shop: better.product.s === p.s ? undefined : getStore(better.product.s)!.name }} />}
+          {p.fo && (
+            <BothRules
+              offers={p.fo.flatMap(([id, name]) => {
+                const to = index.products.find((x) => x.id === id);
+                return to ? [{ ...offerOf({ product: to, name }), p: null, of: undefined, img: to.i, shop: to.s === p.s ? undefined : getStore(to.s)!.name }] : [];
+              })}
+            />
+          )}
           {at && <Position at={at} store={p.s} value={welfareScore(p.p!)} sure={!estimated} animal={ratedAnimal(p.c, p.sp, p.k)} />}
-          {better && <Suggest offer={offerOf(better, first.article)} />}
-          {p.fo?.map(([id, name]) => {
-            const to = index.products.find((x) => x.id === id);
-            return to && <Suggest key={id} offer={{ ...offerOf({ product: to, name }), p: null }} head="Betäubung vorgeschrieben, Höchstdichte im Label" />;
-          })}
-          {p.fo && <p className="px-4 pb-3 text-[13.5px] leading-snug text-muted">Das sind Vorschriften. Ob der Betrieb sie einhält, wissen wir nicht.</p>}
-          {at && <AllOf store={p.s} view={at.view} name={at.name} />}
+          {at ? <AllOf store={p.s} view={at.view} name={at.name} /> : p.f && !p.gone && <AllOf store={p.s} view={pageOf(p, first.article)} name={getView(pageOf(p, first.article))!.name} />}
           {!p.gone && (
             <Link href={linkTo(p, first.article)} className="flex items-center gap-3 border-t border-line px-4 py-3 text-[15px] text-muted active:translate-y-px">
               <span className="flex-1">{p.p != null && p.k !== "none" ? "Warum dieser Wert?" : "Mehr zu diesem Produkt"}</span>
@@ -529,7 +538,7 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
   const p = hit.product.k === "none" ? { ...hit.product, p: undefined, f: undefined, g: undefined } : hit.product;
   const floor = p.k === "floor", estimate = p.k === "estimate";
   const value = p.p ?? null;
-  const word = estimate ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Kein Tierwohl-Wert" : floor ? "Mindestwert" : null;
+  const word = estimate ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Kein Tierwohl-Wert" : floor ? "Mindestwert, kann höher sein" : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
   const Body = p.gone || big ? "div" : "span"; // the folded part of a `gone` card is no inline content
   const body = (

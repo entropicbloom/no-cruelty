@@ -1,5 +1,5 @@
 {
- "about": "Pack photos from Open Food Facts (https://world.openfoodfacts.org/product/<ean>), licence CC BY-SA 3.0, turned upright and scaled down to public/products/<ean>.webp. One per entry, chosen by looking at each photo on 2026-12-22. `taken`: month of the newest photo of the product there (dump of December 2026); a suggestion shows none from before 2022.",
+ "about": "Pack photos from Open Food Facts (https://world.openfoodfacts.org/product/<ean>), licence CC BY-SA 3.0, turned upright and scaled down to public/products/<ean>.webp. One per entry, chosen by looking at each photo on 2026-12-22. `taken`: month of the newest photo of the product there (dump of December 2026); a suggestion shows none from before 2022. `offer: false`: right entry, but no help to find the product on the shelf (seen one by one on 2026-12-25).",
  "entries": {
   "al013de2fb": {
    "ean": "4061462875960",
@@ -1777,7 +1777,8 @@
    "name": "Caffè Latte High Protein",
    "w": 68,
    "h": 260,
-   "taken": "2026-11"
+   "taken": "2026-11",
+   "offer": false
   },
   "co06f5359c": {
    "ean": "8013399180019",
@@ -1945,7 +1946,8 @@
    "name": "Cordon bleu",
    "w": 192,
    "h": 171,
-   "taken": "2022-12"
+   "taken": "2022-12",
+   "offer": false
   },
   "co0ecbf91a": {
    "ean": "7611654197942",
@@ -3051,7 +3053,8 @@
    "name": "Ravioli Dose mit Eier",
    "w": 192,
    "h": 255,
-   "taken": "2023-05"
+   "taken": "2023-05",
+   "offer": false
   },
   "co48e08396": {
    "ean": "7627534561444",
@@ -5130,7 +5133,8 @@
    "name": "Bio magerquark",
    "w": 192,
    "h": 218,
-   "taken": "2025-10"
+   "taken": "2025-10",
+   "offer": false
   },
   "cob4b8fa64": {
    "ean": "7610848358053",
@@ -5872,7 +5876,8 @@
    "name": "",
    "w": 192,
    "h": 256,
-   "taken": "2026-07"
+   "taken": "2026-07",
+   "offer": false
   },
   "codae33abd": {
    "ean": "7627538242134",
@@ -6201,7 +6206,8 @@
    "name": "Chicken satay bowl",
    "w": 192,
    "h": 231,
-   "taken": "2025-03"
+   "taken": "2025-03",
+   "offer": false
   },
   "coefd65158": {
    "ean": "5202425000022",
@@ -7300,7 +7306,8 @@
    "name": "Escalope de porc",
    "w": 142,
    "h": 260,
-   "taken": "2023-01"
+   "taken": "2023-01",
+   "offer": false
   },
   "de9768d562": {
    "ean": "7610029210477",
@@ -7965,7 +7972,8 @@
    "name": "Kefir fraise",
    "w": 192,
    "h": 256,
-   "taken": "2026-08"
+   "taken": "2026-08",
+   "offer": false
   },
   "li250e088d": {
    "ean": "4056489553311",
@@ -9218,7 +9226,8 @@
    "name": "Energy Milk",
    "w": 187,
    "h": 260,
-   "taken": "2026-10"
+   "taken": "2026-10",
+   "offer": false
   },
   "mi00fffcb6": {
    "ean": "7613404099070",
@@ -9365,7 +9374,8 @@
    "name": "Saucisse de veau",
    "w": 147,
    "h": 260,
-   "taken": "2026-04"
+   "taken": "2026-04",
+   "offer": false
   },
   "mi0803eb09": {
    "ean": "7613312476383",
@@ -12172,7 +12182,8 @@
    "name": "Gnocchi Rigati",
    "w": 192,
    "h": 145,
-   "taken": "2026-11"
+   "taken": "2026-11",
+   "offer": false
   },
   "mi980f9fff": {
    "ean": "7617027199711",
@@ -13831,7 +13842,8 @@
    "name": "Poulet Nuggets",
    "w": 192,
    "h": 249,
-   "taken": "2023-01"
+   "taken": "2023-01",
+   "offer": false
   },
   "mie6417bd5": {
    "ean": "7610900044214",
@@ -14027,7 +14039,8 @@
    "name": "Caffè Latte High Protein",
    "w": 68,
    "h": 260,
-   "taken": "2026-11"
+   "taken": "2026-11",
+   "offer": false
   },
   "mif0aee68a": {
    "ean": "4260414151378",
