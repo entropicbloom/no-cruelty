@@ -14192,7 +14192,8 @@
  {
   "store": "lidl",
   "category": "ready_meal",
-  "brandLabel": "Trattoria Alfredo Steinofenpizza Thunfisch und Spinat",
+  "brandLabel": "Trattoria Alfredo Steinofenpizza Thunfisch",
+  "caveat": "Lidl führt sie auf derselben Seite wie die Sorte Spinat. Diese steht beim Eintrag ohne Fleisch.",
   "sorts": [
    "pizza"
   ],

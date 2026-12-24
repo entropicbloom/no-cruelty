@@ -635,7 +635,7 @@ def _housing(i):
 # the research has not seen the ingredient list or the origin: then «nicht angegeben» would be a claim about the pack
 _UNREAD = re.compile(r"[^.;]*(?:zutat|herkunft|rückseite|packung|angaben|haltung|herstellland|zusammensetzung|bild)[^.;]*\bnicht (?:\w+ )?(?:gelesen|gesehen|belegt|lesbar|gefunden)\b"
                      r"|\bungelesen\b|\b(?:keine?|ohne) (?:zutaten|zutatenliste|packungsfoto|packungsbild|bild|packung)\b"
-                     r"|\bnur (?:der |die )?(?:name|produktname|aktion|vorderseite)\b|nicht (?:zu sehen|sichtbar)|(?:zutatenliste|herkunft)[^.;]* fehl(?:t|en)\b", re.I)
+                     r"|\bnur (?:der |die )?(?:name|produktname|aktion|vorderseite)\b|nicht (?:zu sehen|sichtbar)|zutatenliste[^.;,]* fehl(?:t|en)\b", re.I)
 
 
 def _egg_housing(i):

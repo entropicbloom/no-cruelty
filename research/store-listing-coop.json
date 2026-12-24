@@ -39559,7 +39559,9 @@
   "store": "coop",
   "category": "egg_products",
   "brandLabel": "Fine Food Maccheroncini di Campofilone",
-  "sorts": [],
+  "sorts": [
+   "eierteigwaren"
+  ],
   "ingredients": [
    {
     "ingredient": "Eier",

@@ -19309,7 +19309,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). Herkunft oder Haltung kennen wir nicht für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Rindfleisch (Schweiz, ohne Label), Schweinefleisch (Schweiz, ohne Label). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/annas-best-rindsgulasch-mit-stock",
     "https://migipedia.migros.ch/de/annas-best-schweinsgeschnetzeltes-mit-spinat-und-tagliatelle",
@@ -42707,7 +42707,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft kennen wir nicht für: Milchprodukte. Hergestellt in Zypern. Angenommen ist das EU-Gesetz. Nicht bewertet: Schaf- oder Ziegenmilch.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in Zypern. Angenommen ist das EU-Gesetz. Nicht bewertet: Schaf- oder Ziegenmilch.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4002566011571",
     "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/processed-grilled-cheese/gazi-halloumi-grillkaese-natur/p/6455076",
@@ -66110,7 +66110,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft kennen wir nicht für: Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Herkunft oder Haltung kennen wir nicht für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://sushimania.ch/de/sushi-corner/sushi"
    ],
@@ -66627,7 +66627,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft kennen wir nicht für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613404602829",
     "https://sushimania.ch/de/supermarkt/asia-bowls"
@@ -70438,7 +70438,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft kennen wir nicht für: Poulet. Hergestellt in Ungarn. Angenommen ist das EU-Gesetz.",
+   "note": "Herkunft nicht angegeben für: Poulet. Hergestellt in Ungarn. Angenommen ist das EU-Gesetz.",
    "evidence": [
     "https://www.aktionis.ch/deals/nissin-instant-noodle-soup-demae-ramen-8",
     "https://migipedia.migros.ch/de/nissin-demae-ramen-chicken"
@@ -80945,13 +80945,13 @@
    "search": null
   },
   {
-   "id": "lia746f8c9",
+   "id": "li5e2e472b",
    "store": "lidl",
    "category": "ready_meal",
    "fishType": null,
-   "label": "Trattoria Alfredo Steinofenpizza Thunfisch und Spinat",
+   "label": "Trattoria Alfredo Steinofenpizza Thunfisch",
    "examples": "Steinofen-Pizza Thunfisch / Spinat",
-   "packName": "Trattoria Alfredo Steinofenpizza Thunfisch und Spinat",
+   "packName": "Trattoria Alfredo Steinofenpizza Thunfisch",
    "origin": null,
    "kind": "none",
    "grade": null,
@@ -80962,7 +80962,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch: Thunfisch mit MSC. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch: Thunfisch mit MSC. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung. Lidl führt sie auf derselben Seite wie die Sorte Spinat. Diese steht beim Eintrag ohne Fleisch.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21768/s/steinofen-pizza-thunfisch-spinat-1026881/category/67/"
    ],
@@ -86605,7 +86605,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft kennen wir nicht für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz. Angenommen ist das Schweizer Gesetz.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15361/s/rahmglace-vanille-5110387/category/67/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15362/s/rahmglace-schokolade-5110388/category/67/",
@@ -87437,7 +87437,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft kennen wir nicht für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
+   "note": "Herkunft nicht angegeben für: Milchprodukte. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/11229/s/choco-drink-0005350/category/62/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/17696/s/choco-drink-multipack-5109789/category/62/",
@@ -168215,7 +168215,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/fine-food-maccheroncini-di-campofilone/p/7407100"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "eierteigwaren"
+   ],
    "search": null,
    "links": [
     {
@@ -174231,7 +174233,7 @@
    "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-eu-gesetzgebung/",
    "basis": null,
    "basisUrl": null,
-   "note": "Herkunft kennen wir nicht für: Kalbfleisch, Poulet, Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung kennen wir nicht für: Eier; nicht in der Bewertung.",
+   "note": "Herkunft nicht angegeben für: Kalbfleisch, Poulet, Schweinefleisch. Hergestellt in der Schweiz, der Rohstoff kann aber importiert sein. Angenommen ist vorsichtig das EU-Gesetz. Gezeigt ist der schlechteste dieser Werte. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/236714504300",
     "https://www.migros.ch/de/product/236714504300",

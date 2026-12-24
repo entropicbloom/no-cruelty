@@ -413,6 +413,8 @@ class ScoreAudit(unittest.TestCase):
         for n in ("Nur Produktname, keine Zutatenliste online.", "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft.", "Nur die Vorderseite gelesen, Herkunft nicht angegeben.",
                   "Herkunft auf dem Foto nicht zu sehen.", "Zutatenliste und Herkunft fehlen.", "Nur der Name ist belegt."):
             self.assertIn("kennen wir nicht", C._mix_entry({**r, "note": n}, "cheese")["noteDe"], n)
+        for n in ("Migipedia-Seite gelesen, Herkunft fehlt.", "Zutatenliste gelesen, das Logo der letzten Packung fehlt."):  # read, and the pack is silent
+            self.assertIn("nicht angegeben", C._mix_entry({**r, "note": n}, "cheese")["noteDe"], n)
         r["note"] = "Migipedia: «Milch» ohne Land."
         self.assertIn("Herkunft nicht angegeben für: Milchprodukte.", C._mix_entry(r, "cheese")["noteDe"])
 
