@@ -42,6 +42,7 @@ type Looks = { of: Found | null; choice: Partial<Record<StoreId | "", number | n
 /** A message for the visitor; everything else that goes wrong gets a general one. */
 class Told extends Error {}
 const HOLD = "Strichcode ins Bild halten";
+const FRONT = "Vorderseite ins Bild halten";
 const EMPTY = { products: [] as ScanProduct[], others: {} as OtherArticles };
 /** Name and brand of a barcode we have no entry for (public/strichcodes, from Open Food Facts). */
 async function nameOf(barcode: string): Promise<PackText | null> {
@@ -89,6 +90,8 @@ export default function Scanner() {
   const openCode = useRef<{ code: string; named: PackText | null; picture?: string } | null>(null);
   /** counts openings and closings of the camera: a late answer belongs to its own opening only */
   const session = useRef(0);
+  /** a picture from the phone's library; the other input opens its camera at once */
+  const libraryRef = useRef<HTMLInputElement | null>(null);
   /** the line in the open camera, null: closed */
   const [live, setLive] = useState<string | null>(null);
   /** the camera cannot be used inside the page: take a photo with the phone's own camera */
@@ -117,7 +120,7 @@ export default function Scanner() {
     return candidates(result.index.products, result.index.others, { ...result.pack, inShop: shop });
   }, [result, names, shop]);
   const choice = looks.of === result ? looks.choice[shop ?? ""] : undefined;
-  const looking = list.length > 0 && choice === undefined;
+  const looking = live == null && list.length > 0 && choice === undefined;
   useEffect(() => {
     if (!result || !looking) return;
     let stale = false;
@@ -165,23 +168,28 @@ export default function Scanner() {
   }
 
   /** The open camera has read a barcode: the product at once, else ask for the front with the camera still open. */
-  async function handleCode(code: string, picture: string) {
-    const mine = session.current;
+  async function handleCode(code: string, picture: string): Promise<boolean> {
+    // each code counts anew: a slow answer to the one before must not overwrite it
+    const mine = ++session.current;
+    openCode.current = null;
     setLive("Strichcode erkannt");
     const index = await loadIndex().catch(() => null);
     const { found, named } = index ? await byCode(index, code) : { found: null, named: null };
-    if (mine !== session.current) return;
-    if (!index) return setLive("Keine Verbindung. Bitte nochmals versuchen.");
+    if (mine !== session.current) return true;
+    if (!index) {
+      setLive("Keine Verbindung. Bitte nochmals versuchen.");
+      return false;
+    }
     if (found) {
-      openCode.current = null;
       closeLive();
       setPreview(picture);
       setResult(found);
-      return;
+      return true;
     }
     openCode.current = { code, named, picture };
     const ours = byBarcode(index.products, code).length > 0;
     setLive(ours && !shop ? "Strichcode erkannt. Wähl den Laden oder fotografier die Vorderseite." : ours && byBarcode(index.products, code).some((p) => p.s === shop) ? "Strichcode erkannt. Fotografier noch die Vorderseite." : "Diesen Strichcode kennen wir noch nicht. Fotografier die Vorderseite.");
+    return true;
   }
   function closeLive() {
     session.current++;
@@ -224,7 +232,8 @@ export default function Scanner() {
       const seen = index.products.length > 0 ? await readBarcode((await resizeImage(dataUrl, 2000)).pixels) : null;
       const { found, named } = seen && seen !== before?.code ? await byCode(index, seen) : { found: null, named: seen ? before!.named : null };
       if (found) return setResult(found);
-      const barcode = seen ?? before?.code ?? null, borrowed = before?.named?.brand ?? null;
+      // a code from before may belong to another pack: it is never taken over. Only the brand helps to search, for a question at most
+      const barcode = seen, borrowed = !seen || seen === before?.code ? before?.named?.brand ?? null : null;
       setStep("Lese die Packung");
       const res = await fetch("/api/identify", {
         method: "POST",
@@ -241,7 +250,7 @@ export default function Scanner() {
       const brand = photo.pack.brand ? null : named?.brand ?? borrowed;
       const read = { ...photo.pack, barcode: photo.pack.barcode ?? barcode };
       const pack = legible || !named ? { ...read, brand: photo.pack.brand ?? brand } : named;
-      if (!legible && barcode) openCode.current = { code: barcode, named: named ?? before?.named ?? null };
+      if (!legible && barcode) openCode.current = { code: barcode, named };
       setResult({ index, pack, photo, at: shop, ask: !!brand || (!legible && !!named), openFood: !legible && !!named, unknownCode: !!barcode && !legible && !byBarcode(index.products, barcode).length });
     } catch (e) {
       console.error(e);
@@ -253,18 +262,18 @@ export default function Scanner() {
   }
 
   const waiting = busy || looking;
-  const choosePicture = () => fileRef.current?.click();
-  const pick = () => {
+  const open = (front: boolean) => {
     if (waiting) return;
-    if (noLive || !canStream()) return choosePicture();
+    // only «Vorderseite fotografieren» goes on with the code just asked about
+    if (!front) openCode.current = null;
+    if (noLive || !canStream()) return fileRef.current?.click();
     setError(null);
-    // the front of the pack whose barcode was just asked about: what is known of it counts
-    if (!result?.unknownCode) openCode.current = null;
     session.current++;
-    setLive(HOLD);
+    setLive(front ? FRONT : HOLD);
     void loadIndex().catch(() => {});
     photoRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
+  const pick = () => open(false);
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
   const said = live ?? (waiting ? line : !view ? "" : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
   return (
@@ -273,14 +282,14 @@ export default function Scanner() {
         {live != null ? (
           <LiveCamera
             line={live}
-            onCode={(code, picture) => void handleCode(code, picture)}
+            onCode={handleCode}
             onShot={(picture) => void handlePicture(picture)}
-            onPick={choosePicture}
+            onPick={() => libraryRef.current?.click()}
             onClose={closeLive}
             onFail={() => {
               setNoLive(true);
               closeLive();
-              setError("Die Kamera ist hier nicht verfügbar oder nicht erlaubt. Tippe nochmals, dann kannst du ein Foto aufnehmen oder wählen.");
+              setError("Die Kamera ist hier nicht verfügbar oder nicht erlaubt. Tippe nochmals für ein normales Foto.");
             }}
           />
         ) : (
@@ -328,23 +337,27 @@ export default function Scanner() {
 
       <ShopButtons />
 
-      <input
-        ref={fileRef}
-        type="file"
-        accept="image/*"
-        capture="environment"
-        className="hidden"
-        onChange={(e) => {
-          const f = e.target.files?.[0];
-          if (f) void handleFile(f);
-          e.target.value = "";
-        }}
-      />
+      {[fileRef, libraryRef].map((ref, i) => (
+        <input
+          key={i}
+          ref={ref}
+          type="file"
+          accept="image/*"
+          capture={i === 0 ? "environment" : undefined}
+          aria-label={i === 0 ? "Foto aufnehmen" : "Bild wählen"}
+          className="hidden"
+          onChange={(e) => {
+            const f = e.target.files?.[0];
+            if (f) void handleFile(f);
+            e.target.value = "";
+          }}
+        />
+      ))}
 
       {error && <Notice error>{error}</Notice>}
       {live == null && result && view && (
         <div ref={resultRef} className={`scroll-mt-[104px] transition-opacity ${looking ? "opacity-50" : ""}`}>
-          <FoundPanel products={view} sureByCode={sureByCode} shop={shop} found={result} onPick={pick} />
+          <FoundPanel products={view} sureByCode={sureByCode} shop={shop} found={result} onPick={pick} onFront={() => open(true)} />
         </div>
       )}
     </div>
@@ -368,13 +381,13 @@ function Again({ onPick, children }: { onPick: () => void; children: React.React
   );
 }
 
-function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFood, unknownCode }, onPick }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onPick: () => void }) {
+function FoundPanel({ products, sureByCode, shop: chosen, found: { photo, openFood, unknownCode }, onPick, onFront }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onPick: () => void; onFront: () => void }) {
   const { sure, hits, other, shop, sign } = products;
   if (unknownCode && !sure && !hits.length)
     return (
       <div className="flex flex-col gap-3">
         <h2 className="px-1 text-[19px] font-medium leading-snug">Diesen Strichcode kennen wir noch nicht.</h2>
-        <Again onPick={onPick}>Vorderseite fotografieren</Again>
+        <Again onPick={onFront}>Vorderseite fotografieren</Again>
       </div>
     );
   const elsewhere = shop && chosen && shop !== chosen && (
