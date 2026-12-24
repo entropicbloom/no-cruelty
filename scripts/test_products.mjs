@@ -247,6 +247,11 @@ try {
       const b = betterOption(index.filter((p) => !p.gone), index.find((p) => p.id === id));
       assert.equal(b?.name, name, id);
     }
+    // «Rindsalami Sticks»: who avoids pork is not shown any
+    {
+      const shown = index.filter((p) => !p.gone), sticks = shown.find((p) => p.id === "mi287d2a1e"), b = betterOption(shown, sticks, "Rindsalami Sticks") ?? betterElsewhere(shown, sticks, "Rindsalami Sticks");
+      assert(betterOption(shown, sticks) && !b?.product.m.includes("pork"), b?.name);
+    }
     // old addresses of products that moved to another kind find them
     {
       const items = JSON.parse(readFileSync("data/shop-catalog.json")).items, byId = new Map(items.map((i) => [i.id, i]));

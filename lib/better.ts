@@ -34,7 +34,7 @@ const KIND: [string[], RegExp][] = [
   [["beef"], /gemischt/], [["beef", "pork"], /pulled/], [["pork"], /spareribs/], [[...MEAT, "cheese", "ice_cream", "mayonnaise", "cream_butter", "cream_cheese"], /fettreduziert|\blight\b|\bleger\b|less tasty|halo top|balance|halbfett/], [["cream_butter"], /rapsol|\bbura\b|\brama\b|\bsoft\b/],
   [["breaded"], /gekocht|\bballs\b/], [["breaded", "ready_meal"], /quorn|tofu|seitan/], [["breaded"], /kase|cheese/], [["breaded"], /kebab/], [["breaded"], /bacon.*burger/],
   [["cheese"], /viertel ?laib|1 4 laib/], [["cheese"], /back ?camembert|zum backen/], [["cheese", "cream_butter", "cream_cheese"], /truff/], [["cheese"], /olive/], [["cheese"], /ecken\b/], [["cheese"], /mont d ?or/], [["cheese"], /meaux/], [["cheese"], /\bhot\b/], [["cheese"], /stick/],
-  [["cheese"], /reibkase|gerieben|\brape\b|gratin|pizza|grattugiat/], [["cheese"], /kasekuchen/], [["cheese"], /scamorza|gerauchert/], [["cheese"], /hobelkase/], [["cheese"], /aromatisiert|gefullt/], [["cheese"], /sbrinz|parmesan|parmigiano|\bgrana\b|grattugiat|parmino|extra hartkase/], [["cream_cheese"], /ananas|berry|feige|figue|preiselbeer/], [["cream_cheese", "cheese"], /ziger/], [["cream_cheese"], /meerrettich/], [["cream_cheese"], /krauter|herbes|\bail\b|knoblauch|tartare|cantadou/], [["cream_cheese"], /ring\b/],
+  [["cheese"], /reibkase|gerieben|\brape\b|gratin|pizza|grattugiat/], [["cheese"], /kasekuchen/], [["cheese"], /tex mex/], [["cheese"], /paniert/], [["chocolate"], /\bnoir\b|zartbitter|dunkel|\bdark\b/], [["cheese"], /scamorza|gerauchert/], [["cheese"], /hobelkase/], [["cheese"], /aromatisiert|gefullt/], [["cheese"], /sbrinz|gran d ?oro|parmesan|parmigiano|\bgrana\b|grattugiat|parmino|extra hartkase/], [["cream_cheese"], /ananas|berry|feige|figue|preiselbeer/], [["cream_cheese", "cheese"], /ziger/], [["cream_cheese"], /meerrettich/], [["cream_cheese"], /krauter|herbes|\bail\b|knoblauch|tartare|cantadou/], [["cream_cheese"], /ring\b/],
   [["bakery"], /teig\b|fertigmischung/], [["bakery"], /reiswaffel|maiswaffel|\breis\b/], [["bakery"], /schok|schoggi|choc|kakao|cacao|nutella|milka|cailler|rocher|ovomaltine|brownie|toblerone/], [["bakery"], /mikado|crepe/], [["bakery"], /dinkel/], [["bakery"], /linzer/], [["bakery"], /gue?t?zliteig|mailanderli/], [["bakery"], /berliner|cupcake/], [["bakery"], /laugen/], [["bakery"], /gefullt|milk cream/], [["bakery"], /twist/], [["bakery"], /spitzbub|amaretti|makron|nestli/], [["bakery"], /grittibanz/], [["bakery"], /mignon|cremefullung/], [["bakery"], /stangeli|vollkorn/],
   [["chocolate"], /kopfli|kiss/], [["chocolate"], /teddy|samichlaus|wichtel|uberraschung|\bhase|figur|schoko bons/], [["chocolate"], /spane|streusel|kuverture|glasur/], [["chocolate"], /kirsch|williams|likor|alkohol/], [["chocolate"], /country|puffreis|tender|daim/], [["chocolate"], /cheesecake|strawberry|erdbeer/], [["chocolate"], /nuss|noisette|nuts|mandel|pista/], [["chocolate"], /mousse/], [["chocolate"], /dubai/],
   [["egg_products"], /lasagne/], [["egg_products"], /\bfrische?\b|\brana\b/], [["egg_products"], /fideli/],
@@ -86,6 +86,8 @@ function sameKind(a: ScanProduct, b: ScanProduct, article: string, loose = false
   if (!b.m.split(" ").every(fits) || !b.m.split(" ").some((x) => meats.includes(x))) return false;
   const said = norm(article), named = ANIMALS.filter(([re]) => re.test(said)).map(([, m]) => m);
   if (named.length && a.m !== "-" && !b.m.split(" ").some((x) => named.includes(x))) return false;
+  // named after beef or poultry alone («Rindsalami»): who avoids pork gets none
+  if (named.length && named.every((x) => ["beef", "chicken", "turkey"].includes(x)) && b.m.includes("pork")) return false;
   if (!named.length && a.m !== "-" && MEATLESS.test(said)) return false;
   if (a.c === "eggs") return !!a.o?.includes("gekochte-eier") === !!b.o?.includes("gekochte-eier");
   if (a.c === "milk" && CREAM.test(norm(`${a.l} ${article}`)) !== CREAM.test(norm(b.l))) return false;
@@ -95,6 +97,8 @@ function sameKind(a: ScanProduct, b: ScanProduct, article: string, loose = false
   if (a.c === "ice_cream" && !sorts(b).every((s) => a.o?.includes(s))) return false;
   // all its sorts: a goat's cheese to spread is not any cheese to spread
   const mine = sorts(a), asked = loose ? mine.filter((s) => speaksOf(s, article)) : mine;
+  // a soft tomme is no semi-hard one
+  if (loose && a.o?.includes("weichkaese") && !b.o?.includes("weichkaese")) return false;
   return asked.length > 0 && asked.every((s) => b.o?.includes(s));
 }
 
