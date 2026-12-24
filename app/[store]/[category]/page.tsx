@@ -3,10 +3,13 @@ import { notFound } from "next/navigation";
 import { CategoryGlyph } from "../../../components/Animals";
 import BackLink from "../../../components/BackLink";
 import { FishLegend } from "../../../components/FishSigns";
+import { Arrow } from "../../../components/Compare";
+import OpenTarget from "../../../components/OpenTarget";
 import { A, Items } from "../../../components/Ranking";
+import { ScoreBox } from "../../../components/ScoreBox";
 import { Scale } from "../../../components/Rail";
 import { JsonLd } from "../../../components/JsonLd";
-import { overallView, slugOf } from "../../../lib/overall";
+import { isRegional, overallView, slugOf } from "../../../lib/overall";
 import { SITE, SITE_NAME, pageMetadata, rankingDescription, sourcesOf, verdictText } from "../../../lib/seo";
 import {
   bestTitle,
@@ -23,6 +26,7 @@ import {
   relatedSorts,
   sortsWithItems,
   standDate,
+  type StoreId,
 } from "../../../lib/shop";
 
 export const dynamicParams = false;
@@ -61,6 +65,62 @@ export default function RankingPage({ params }: { params: { store: string; categ
   const note = catalog.categoryNotes[cat.id];
   const usedSources = [...new Set(items.map((i) => i.sourceId).filter(Boolean))] as string[];
   const law = CH_LAW_POINTS[cat.id];
+  // a group opens with its narrow kinds; a short one shows its products at once
+  const byKind = sorts.length > 2 && items.length > 12;
+  const signsOnly = !sts.length && !estimated.length;
+
+  const sectionTitle = (text: string, more?: string) => (
+    <div className="mb-2">
+      <h2 className="text-[15px] font-medium text-muted">{text}</h2>
+      {more && <p className="text-[13.5px] leading-snug text-muted">{more}</p>}
+    </div>
+  );
+  const list = (
+    <>
+      {best.length > 0 && (
+        <section className="mt-5">
+          {sectionTitle(`${bestTitle(best[0].points)}${best.length > 1 ? ", gleich gut" : ""}`)}
+          <Items items={best} big page={view.id} />
+        </section>
+      )}
+      {rest.length > 0 && (
+        <section className="mt-7">
+          {sectionTitle("Weitere, nach Tierwohl")}
+          <Items items={rest} page={view.id} />
+        </section>
+      )}
+      {farmed.length > 0 && (
+        <section className={best.length ? "mt-7" : "mt-5"}>
+          {sectionTitle("Zuchtfisch, ohne Tierwohl-Wert", FISH_HEAD)}
+          <Items items={farmed} page={view.id} />
+        </section>
+      )}
+      {plant.length > 0 && (
+        <section className="mt-7">
+          {sectionTitle("Laut Packung ohne tierische Zutat")}
+          <Items items={plant} page={view.id} />
+        </section>
+      )}
+      {estimated.length > 0 && (
+        <section className="mt-7">
+          {sectionTitle("Vom STS nicht bewertet, von uns zugeordnet")}
+          <Items items={estimated} page={view.id} />
+        </section>
+      )}
+      {wild.length > 0 && (
+        <section className="mt-7">
+          {sectionTitle("Wildfang, ohne Tierwohl-Wert")}
+          <Items items={wild} page={view.id} />
+        </section>
+      )}
+      {unrated.length > 0 && (
+        <section className="mt-7">
+          {sectionTitle("Ohne Tierwohl-Wert")}
+          <Items items={unrated} page={view.id} />
+        </section>
+      )}
+    </>
+  );
 
   return (
     <main className="mx-auto w-full max-w-md px-5 pb-16 pt-4">
@@ -77,133 +137,77 @@ export default function RankingPage({ params }: { params: { store: string; categ
         <CategoryGlyph animal={view.animal} product={view.product} size={60} />
       </header>
 
-      {sorts.length > 1 && <Sorts store={store.id} sorts={sorts} />}
+      {items.length > 0 && !signsOnly && <p className="mt-2 text-[13.5px] text-muted">Tierwohl-Wert von 0 bis 100, mehr ist besser</p>}
 
       {items.length === 0 && (
         <p className="mt-10 text-[16px] text-muted">Für diese Produktgruppe haben wir bei {store.name} noch keine Labels erfasst.</p>
       )}
 
-      {best.length > 0 && (
-        <section className="mt-5">
-          <h2 className="mb-2 text-[15px] font-medium text-muted">{bestTitle(best[0].points)}{best.length > 1 ? ", gleich gut" : ""}</h2>
-          <Items items={best} big />
-        </section>
+      {byKind && <Kinds store={store.id} sorts={sorts} />}
+      {byKind ? (
+        <details className="group/all mt-4">
+          <summary className="cursor-pointer py-2 text-[15px] underline decoration-line underline-offset-2">Alle {items.length} in einer Liste</summary>
+          {list}
+        </details>
+      ) : (
+        list
       )}
 
-      {rest.length > 0 && (
-        <section className="mt-7">
-          <h2 className="mb-2 text-[15px] font-medium text-muted">Weitere, nach Tierwohl</h2>
-          <Items items={rest} />
-        </section>
-      )}
-
-      {farmed.length > 0 && (
-        <section className={best.length ? "mt-7" : "mt-5"}>
-          <h2 className="text-[15px] font-medium text-muted">Zuchtfisch, ohne Tierwohl-Wert</h2>
-          <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">{FISH_HEAD}</p>
-          <Items items={farmed} />
-        </section>
-      )}
-
-      {plant.length > 0 && (
-        <section className="mt-7">
-          <h2 className="text-[15px] font-medium text-muted">Laut Packung ohne tierische Zutat</h2>
-          <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">
-            Ob ein Aroma vom Tier stammt, steht meist nicht dabei.
-          </p>
-          <Items items={plant} />
-        </section>
-      )}
-
-      {estimated.length > 0 && (
-        <section className="mt-7">
-          <h2 className="text-[15px] font-medium text-muted">Von uns zugeordnet</h2>
-          <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">
-            Der STS hat diese Produkte nicht bewertet. Wonach wir sie zuordnen, steht bei jedem.
-          </p>
-          <Items items={estimated} />
-        </section>
-      )}
-
-      {wild.length > 0 && (
-        <section className="mt-7">
-          <h2 className="text-[15px] font-medium text-muted">Wildfang, ohne Tierwohl-Wert</h2>
-          <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">
-            MSC bewertet Bestände und Fischerei, nicht das Tierwohl.
-          </p>
-          <Items items={wild} />
-        </section>
-      )}
-
-      {unrated.length > 0 && (
-        <section className="mt-7">
-          <h2 className="mb-2 text-[15px] font-medium text-muted">Ohne Tierwohl-Bewertung</h2>
-          <Items items={unrated} />
-        </section>
-      )}
-
-      {(sts.length > 0 || farmed.length > 0 || estimated.length > 0) && (
-        <details className="mt-10 border-t border-line pt-3">
-          <summary className="cursor-pointer text-[15px] font-medium">{sts.length || estimated.length ? "So liest du den Tierwohl-Wert" : "So liest du die Zeichen"}</summary>
+      <details className="mt-10 border-t border-line pt-3">
+        <summary className="cursor-pointer text-[15px] font-medium">Werte und Quellen</summary>
+        <footer className="mt-2 space-y-3 text-[14px] leading-relaxed text-muted">
           {(sts.length > 0 || estimated.length > 0) && (
             <>
-              <p className="mt-1 text-[14px] leading-snug text-muted">
-                Tierwohl-Wert von 0 bis 100, mehr ist besser. 100 ist die Bestwertung des Schweizer Tierschutz STS. Ein «≥» heisst:
-                das Label selbst ist nicht bewertet, das Produkt erreicht mindestens diesen Wert. Ein «≈» heisst: Der STS hat das
-                Produkt nicht bewertet, wonach wir es zuordnen, steht dabei.
+              <p>
+                100 ist die Bestwertung des Schweizer Tierschutz STS. «≥» ist ein Mindestwert: Das Label selbst ist nicht bewertet, das
+                Produkt erreicht mindestens diesen Wert. «≈» mit gestricheltem Rand: Der STS hat das Produkt nicht bewertet, die Zuordnung
+                ist von uns. Manche Zahlen des STS sind von 2023 oder vom Mai 2026, das steht beim Produkt.
               </p>
-              <div className="mt-3">
-                <Scale animal={view.animal} law={law} />
-              </div>
+              <Scale animal={view.animal} law={law} />
             </>
           )}
           {farmed.length > 0 && <FishLegend />}
-        </details>
-      )}
-
-      <details className="mt-3 border-t border-line pt-3">
-        <summary className="cursor-pointer text-[15px] font-medium">Stand und Quellen</summary>
-      <footer className="mt-2 space-y-2 text-[14px] leading-relaxed text-muted">
-        {note && <p>{note}</p>}
-        <p>
-          Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Sortiment Stand{" "}
-          {new Date(standDate(store.id, cat.id)).toLocaleDateString("de-CH")}, kann je nach Filiale abweichen.
-        </p>
-        {usedSources.length > 0 && (
+          {note && <p>{note}</p>}
           <p>
-            Quellen:{" "}
-            {usedSources.map((id, i) => {
-              const s = sourceById.get(id);
-              return s ? (
-                <span key={id}>
-                  {i > 0 && ", "}
-                  <a href={s.url} target="_blank" rel="noreferrer" className={A}>
-                    {s.name}
-                  </a>
-                </span>
-              ) : null;
-            })}
-            .{" "}
-            <Link href="/quellen" className={A}>
-              Wie das Ranking entsteht
-            </Link>
+            Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Sortiment Stand{" "}
+            {new Date(standDate(store.id, cat.id)).toLocaleDateString("de-CH")}, kann je nach Filiale abweichen.
           </p>
-        )}
-        <p>
-          <a href={`/${store.id}/${view.id}.md`} className={A}>
-            Diese Liste als Text
-          </a>{" "}
-          mit allen Details, zum Beispiel für KI-Assistenten.
-        </p>
-        {!view.sort && overallView(cat.id) && (
+          {usedSources.length > 0 && (
+            <p>
+              Quellen:{" "}
+              {usedSources.map((id, i) => {
+                const s = sourceById.get(id);
+                return s ? (
+                  <span key={id}>
+                    {i > 0 && ", "}
+                    <a href={s.url} target="_blank" rel="noreferrer" className={A}>
+                      {s.name}
+                    </a>
+                  </span>
+                ) : null;
+              })}
+              .{" "}
+              <Link href="/quellen" className={A}>
+                Wie das Ranking entsteht
+              </Link>
+            </p>
+          )}
           <p>
-            <Link href={`/rangliste/${slugOf(cat)}`} className={A}>
-              {cat.name} in allen fünf Läden vergleichen
-            </Link>
+            <a href={`/${store.id}/${view.id}.md`} className={A}>
+              Diese Liste als Text
+            </a>{" "}
+            mit allen Details, zum Beispiel für KI-Assistenten.
           </p>
-        )}
-      </footer>
+        </footer>
       </details>
+      {!view.sort && overallView(cat.id) && (
+        <p className="mt-3 border-t border-line pt-3 text-[15px]">
+          <Link href={`/rangliste/${slugOf(cat)}`} className={A}>
+            {cat.name} in allen fünf Läden
+          </Link>
+        </p>
+      )}
+      <OpenTarget />
       {items.length > 0 && (
         <JsonLd
           data={{
@@ -230,32 +234,30 @@ export default function RankingPage({ params }: { params: { store: string; categ
   );
 }
 
-/** The kinds of product in this category, each with its own ranking; the most frequent ones first. */
-function Sorts({ store, sorts }: { store: string; sorts: ReturnType<typeof sortsWithItems> }) {
-  // taxonomy order puts the best-known sorts first; the rest alphabetically
-  const shown = sorts.slice(0, sorts.length > 14 ? 12 : 14);
-  const more = sorts.slice(shown.length).sort((a, b) => a.view.name.localeCompare(b.view.name, "de"));
-  const list = (xs: typeof sorts) => (
-    <ul className="flex flex-wrap gap-x-4">
-      {xs.map(({ view, count }) => (
-        <li key={view.id}>
-          <Link href={`/${store}/${view.id}`} className={`inline-block py-1.5 text-[15.5px] ${A}`}>
-            {view.name}
-            <span className="ml-1 text-[12.5px] tabular-nums text-muted">{count}</span>
-          </Link>
-        </li>
-      ))}
-    </ul>
-  );
+/** The narrow kinds of a group, each with the best of it: salami with salami, ham with ham. */
+function Kinds({ store, sorts }: { store: StoreId; sorts: ReturnType<typeof sortsWithItems> }) {
   return (
-    <nav aria-label="Sorten" className="mt-4 border-y border-line py-2">
-      {list(shown)}
-      {more.length > 0 && (
-        <details>
-          <summary className="cursor-pointer py-1.5 text-[14px] text-muted">{more.length} weitere Sorten</summary>
-          {list(more)}
-        </details>
-      )}
+    <nav aria-label="Arten" className="mt-5">
+      <h2 className="text-[15px] font-medium text-muted">Das Beste pro Art</h2>
+      <ul className="mt-1 divide-y divide-line">
+        {sorts.map(({ view, count }) => {
+          const { best, estimated, farmed } = ranking(itemsOf(store, view));
+          const first = best.find((i) => !isRegional(i)) ?? best[0] ?? (farmed[0]?.fish?.code === "++" ? farmed[0] : undefined) ?? estimated[0];
+          return (
+            <li key={view.id}>
+              <Link href={`/${store}/${view.id}`} className="flex items-center gap-3 py-2.5">
+                {first && !first.fish && <ScoreBox grade={first.grade} points={first.points} floor={first.kind === "floor"} estimate={first.kind === "estimate"} />}
+                <span className="min-w-0 flex-1">
+                  <span className="block text-[16.5px] font-medium leading-snug">{view.name}</span>
+                  <span className="block text-[13.5px] leading-snug text-muted">{first ? first.label : "ohne Tierwohl-Wert"}</span>
+                </span>
+                <span className="text-[13px] tabular-nums text-muted">{count}</span>
+                <Arrow />
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
     </nav>
   );
 }

@@ -2818,6 +2818,26 @@
   },
   {
    "productType": "milk",
+   "label": "aha! Bio Milch laktosefrei",
+   "tier": "GUT",
+   "metrics": {
+    "points": 19
+   },
+   "notes": "Bewertet als Knospe (Bio-Suisse), Milch. Zuordnung: Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "citations": [
+    {
+     "title": "STS-Label-Kompass",
+     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
+    },
+    {
+     "title": "Beleg für die Zuordnung",
+     "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf"
+    }
+   ],
+   "caveat": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat."
+  },
+  {
+   "productType": "milk",
    "label": "TerraSuisse Wiesenmilch",
    "tier": "GUT",
    "metrics": {

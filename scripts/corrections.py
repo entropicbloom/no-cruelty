@@ -17,6 +17,12 @@ def kompass(category, label):
 
 
 # Last ratings by Essen mit Herz (STS) before it was replaced, from research/emh-snapshot-2026-05.json
+# Migros organic own brands, with or without the Knospe on the pack: Swiss raw materials come from farms certified by Bio Suisse
+MIGROS_BIO = "Schweizer Bio, Migros-Richtlinie"
+MIGROS_BIO_BASIS = {
+    "text": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+}
 BIO_RAUS = (
     "Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt "
     "regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert."
@@ -417,7 +423,9 @@ def _cc_entry(r, category="cream_cheese"):
     e = {"store": r["store"], "category": category, "fishType": None, "brandLabel": r["brandLabel"],
          "origin": r.get("milkOrigin"), "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
          "evidence": r["evidence"]}
-    if std == "CH-Bio ohne Knospe" or (std == "Suisse Garantie" and r["store"] == "aldi" and "bio" in r["brandLabel"].lower()):
+    if std == "CH-Bio ohne Knospe" and r["store"] == "migros" and r["brandLabel"].startswith("Migros Bio"):
+        e.update(ratingKind="derived", derivedFrom=kompass("milk", "Knospe (Bio-Suisse)"), mappingBasis=MIGROS_BIO_BASIS, noteDe="Schweizer Bio-Milch laut Produktangaben. Übernommen von der Milch.")
+    elif std == "CH-Bio ohne Knospe" or (std == "Suisse Garantie" and r["store"] == "aldi" and "bio" in r["brandLabel"].lower()):
         # Swiss organic without Knospe: same rule as the other Aldi Bio dairy (floor at RAUS)
         e.update(ratingKind="floor", matrix={"category": "milk", "label": "RAUS"}, noteDe=f"{BIO_RAUS} Übernommen von der Milch.")
     elif std in _CC_KOMPASS:
@@ -476,6 +484,7 @@ _SP_DE = {"pork": "Schweinefleisch", "beef": "Rindfleisch", "veal": "Kalbfleisch
           "eggs": "Eier", "milk": "Milchprodukte", "fish": "Fisch", "other": "anderes Fleisch"}
 _STD_K = {
     "Knospe": {"eggs": "Knospe (Bio-Suisse)", "*": "Knospe (Bio-Suisse)"},
+    MIGROS_BIO: {"*": "Knospe (Bio-Suisse)"},  # set by _migros_bio()
     "Demeter": {"eggs": "Demeter (Hahn im Glück)", "*": "Demeter"},
     "KAGfreiland": {"*": "KAGfreiland"},
     "IP-Suisse": {"chicken": "IP-Suisse Freilandpoulet", "milk": "IP-Suisse Wiesenmilch", "*": "IP-Suisse"},
@@ -491,7 +500,7 @@ _STD_K = {
 }
 _STD_M = {"CH-Bio ohne Knospe": "RAUS", "EU-Bio": "EU-Bio", "swissmilk green": "Swiss Milk Green", "BTS": "BTS",
           "EU Freilandhaltung": "EU Freilandhaltung", "EU Bodenhaltung": "EU Bodenhaltung"}  # the last two: set by _egg_housing()
-_SWISS = ("Knospe", "Demeter", "KAGfreiland", "IP-Suisse", "Naturafarm", "Natura-Veal", "Natura-Beef", "Suisse Garantie", "CH-Bio ohne Knospe", "CH ohne Label", "swissmilk green", "Lidl Cura Porc", "BTS")
+_SWISS = ("Knospe", "Demeter", "KAGfreiland", "IP-Suisse", "Naturafarm", "Natura-Veal", "Natura-Beef", "Suisse Garantie", "CH-Bio ohne Knospe", MIGROS_BIO, "CH ohne Label", "swissmilk green", "Lidl Cura Porc", "BTS")
 _CH_MX = "Schweizer Tierschutzverordnung"
 # farmed fish: score of the certificate in the ALI benchmark (0 to 10, more is better)
 _STD_FISH = {"ASC": 7.95, "Naturland": 7.15, "GLOBALG.A.P.": 6.9}
@@ -721,6 +730,12 @@ def _organic_meat(i):
     return {**i, "species": max(options, key=lambda s: _MP[(s, "RAUS")]), "unstated": True}
 
 
+def _migros_bio(i, r):
+    """Swiss organic ingredient of a Migros organic own brand: the farm standard is that of the Knospe."""
+    own = r["store"] == "migros" and (re.match(r"(Migros|aha!) Bio\b", r["brandLabel"]) or re.search(r"Bio Richtlinien Migros|Migros Bio mit", r.get("note") or ""))
+    return {**i, "standard": MIGROS_BIO} if own and i["standard"] == "CH-Bio ohne Knospe" else i
+
+
 # entry id -> kinds of meat and fish in it, as the research line names them; empty: none (for «Besser bei ...», lib/better.ts)
 MEATS = {}
 
@@ -729,7 +744,7 @@ def _value(i):
 
 
 def _mix_entry(r, category):
-    ings = [_british(_earlier(_organic_meat(_egg_housing(i)), r)) for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
+    ings = [_british(_earlier(_migros_bio(_organic_meat(_egg_housing(i)), r), r)) for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
     meat = [i for i in ings if i["species"] in _MEAT]
     fish = [i for i in ings if i["species"] == "fish"]
     # without meat or fish: the dairy (cheese), and the egg only in egg sandwiches (else it is the egg yolk in the sauce)
@@ -823,9 +838,11 @@ def _mix_entry(r, category):
                     f" 2023 hatte der STS es mit {round(100 * (1 - old / 54))} von 100 bewertet." if worst_i["standard"] == "Naturafarm" and (old := _MP.get((worst_i["species"], "Coop Naturafarm"))) else "")
             if free_range:
                 e.update(assigned=True, mappingBasis=FREE_RANGE_BASIS)
+            if worst_i["standard"] == MIGROS_BIO:
+                e["mappingBasis"] = MIGROS_BIO_BASIS
             e.update(ratingKind="estimate" if free_range else "floor" if floor else "derived", **fields,
                      # not for EU-Bio: its logo also stands on imports from outside the EU
-                     origin="CH" if worst_i["standard"].startswith("CH") or worst_i.get("sts2026") else ("EU" if worst_i["standard"] == "EU ohne Label" else None),
+                     origin="CH" if worst_i["standard"].startswith("CH") or worst_i["standard"] == MIGROS_BIO or worst_i.get("sts2026") else ("EU" if worst_i["standard"] == "EU ohne Label" else None),
                      noteDe=f"Laut Produktangaben: {what}. " + (f"Gezeigt ist die schlechteste dieser Zutaten ({_what(worst_i)})." if len(parts) > 1 else "Übernommen von dieser Zutat.")
                             + why + side_note)
     # a brand's own welfare seal that STS has not rated: named in the note; the law of a stated origin becomes a minimum

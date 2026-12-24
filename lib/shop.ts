@@ -1,5 +1,6 @@
 import catalogJson from "../data/shop-catalog.json";
 import { STORES, CATEGORIES, getView, norm, type Grade, type ShopItem, type StoreId, type View } from "./base";
+import { pageOf } from "./compare";
 import type { SearchIndex } from "./search";
 
 export * from "./base";
@@ -92,7 +93,7 @@ export function ranking(items: ShopItem[]) {
 
 /** What the search of a store page needs, without the rest of the catalog. */
 export function searchIndex(store: StoreId): SearchIndex {
-  const cats: Record<string, number> = {}, sorts: Record<string, number> = {};
+  const cats: Record<string, number> = {}, sorts: Record<string, number> = {}, pages: string[] = [];
   const items = rank(itemsFor(store)).map((i) => {
     cats[i.category] = (cats[i.category] ?? 0) + 1;
     for (const s of i.sorts ?? []) sorts[s] = (sorts[s] ?? 0) + 1;
@@ -100,10 +101,12 @@ export function searchIndex(store: StoreId): SearchIndex {
     // without the words of the label, which the search reads from the label itself: keeps the index small
     const label = new Set(norm(i.label).split(" "));
     const t = [...new Set(norm([i.examples, i.search, ...names].filter(Boolean).join(" ")).split(" "))].filter((w) => w && !label.has(w)).join(" ");
-    return { id: i.id, cat: i.category, label: i.label, t, k: i.kind, g: i.grade ?? undefined, p: i.points ?? undefined, f: i.fish?.code };
+    const page = pageOf({ o: i.sorts, c: i.category, l: i.label });
+    if (page !== i.category && !pages.includes(page)) pages.push(page);
+    return { id: i.id, cat: i.category, pg: page === i.category ? undefined : pages.indexOf(page), label: i.label, t, k: i.kind, g: i.grade ?? undefined, p: i.points ?? undefined, f: i.fish?.code };
   });
   for (const c of CATEGORIES) if (c.collects) cats[c.id] = itemsOf(store, getView(c.id)!).length;
-  return { cats, sorts, items };
+  return { cats, sorts, pages, items };
 }
 
 /** Groups whose assortment was checked later than the catalog date: [ISO date, category names], oldest first. */

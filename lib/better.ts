@@ -1,4 +1,4 @@
-// «Besser bei Coop»: a clearly better product of the same kind in the same shop, for the card of a scanned one.
+// «Höherer Wert»: a product with a clearly higher value of the same kind in the same shop, for the card of a scanned one.
 // Pure, tested in scripts/test_products.mjs. It is advice: rather none than a crooked one, so everything unknown means none.
 import { CATEGORIES, norm, welfareScore } from "./base";
 import type { ScanProduct } from "./products";
@@ -38,8 +38,9 @@ function sameKind(a: ScanProduct, b: ScanProduct, article: string): boolean {
   // meat for meat of the same animals, meatless for meatless
   // («other»: game, horse, duck, gelatine ... which one is not said)
   if (!a.m || !b.m || /other/.test(a.m + b.m) || (a.m === "-") !== (b.m === "-")) return false;
-  const meats = a.m.split(" ");
-  if (!b.m.split(" ").every((x) => meats.includes(x))) return false;
+  // who buys pork may get a salami with beef in it, not the other way round
+  const meats = a.m.split(" "), fits = (x: string) => meats.includes(x) || (x === "beef" && meats.includes("pork") && a.c === "charcuterie");
+  if (!b.m.split(" ").every(fits)) return false;
   const said = norm(article), named = ANIMALS.filter(([re]) => re.test(said)).map(([, m]) => m);
   if (named.length && a.m !== "-" && !b.m.split(" ").some((x) => named.includes(x))) return false;
   if (!named.length && a.m !== "-" && MEATLESS.test(said)) return false;
@@ -56,17 +57,17 @@ function sameKind(a: ScanProduct, b: ScanProduct, article: string): boolean {
 export interface Better {
   product: ScanProduct;
   /** the article to name, the entry's own name unless a need decides */ name: string;
-  /** the scanned value is only an assumption: the other one is better proven, not proven to be better */ assumed: boolean;
+  /** the scanned value is a minimum or our assignment: the other one has a higher value, but is not proven to be better */ assumed: boolean;
 }
 
 /** The better one to show, null when there is none. article: the name the scan found, tells the closest among several. */
 export function betterOption(index: ScanProduct[], product: ScanProduct, article = product.l): Better | null {
-  // Fish has no score or another scale. Baby food depends on the age. A minimum may in truth be better than what it is compared with,
-  // and so may an organic product whose origin nobody states.
-  if (product.p == null || ["none", "plant", "floor"].includes(product.k) || product.c === "baby") return null;
-  const assumed = product.k === "estimate", mine = welfareScore(product.p), asked = norm(`${product.l} ${article}`);
+  // Fish has no score or another scale. Baby food depends on the age. An organic product whose origin nobody states may well be
+  // better than what it is compared with; so may a minimum: then what the STS once gave the label itself (`q`) must be topped too.
+  if (product.p == null || ["none", "plant"].includes(product.k) || product.c === "baby") return null;
+  const assumed = product.k === "estimate" || product.k === "floor", mine = Math.max(welfareScore(product.p), product.q ?? 0), asked = norm(`${product.l} ${article}`);
   if (OFFAL.test(asked)) return null;
-  if (assumed && /\bbio\b|\borganic\b/.test(asked)) return null;
+  if (product.k === "estimate" && /\bbio\b|\borganic\b/.test(asked)) return null;
   const needs = NEEDS.map((re) => re.test(asked)), needed = needs.some(Boolean);
   /** Its articles that have what the scanned one has, and nothing special beyond */
   const articles = (p: ScanProduct) => [p.l, ...(p.n ?? [])].filter((n) => !/Aus der Region/.test(n) && NEEDS.every((re, i) => (needs[i] ? re.test(norm(`${p.l} ${n}`)) : !re.test(norm(p.l)) && !re.test(norm(n)))));
@@ -82,7 +83,7 @@ export function betterOption(index: ScanProduct[], product: ScanProduct, article
     .filter((x): x is NonNullable<typeof x> => !!x && (!MIXED.has(product.c) || x.like > 0));
   const top = Math.max(...found.map((x) => x.value));
   const odd = (x: { p: ScanProduct }) => Number(FLAVOUR.test(norm(x.p.l)) && !FLAVOUR.test(asked));
-  // near the best a plain one, the one most like it, then the higher value
-  const [first] = found.filter((x) => x.value >= top - 12).sort((a, b) => odd(a) - odd(b) || b.like - a.like || b.value - a.value || a.p.l.localeCompare(b.p.l, "de"));
+  // near the best a plain one, the one most like it, then the higher value; among equals the one with a photo
+  const [first] = found.filter((x) => x.value >= top - 12).sort((a, b) => odd(a) - odd(b) || b.like - a.like || b.value - a.value || Number(!!b.p.i) - Number(!!a.p.i) || a.p.l.localeCompare(b.p.l, "de"));
   return first ? { product: first.p, name: first.name, assumed } : null;
 }

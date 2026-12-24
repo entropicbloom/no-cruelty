@@ -4,14 +4,15 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
 import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
-import { betterOption, type Better as BetterOne } from "@/lib/better";
+import { betterOption } from "@/lib/better";
+import { linkTo, offerOf, standing } from "@/lib/compare";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { AnimalGlyph, CameraIcon } from "../components/Animals";
 import { FishSigns } from "@/components/FishSigns";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
-import { Rail } from "../components/Rail";
+import { AllOf, Arrow, Position, Suggest } from "../components/Compare";
 import { ScoreBox } from "../components/ScoreBox";
-import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, OUR_CALL, getCategory, getStore, ratedAnimal, welfareScore, type Grade, type StoreId } from "../lib/base";
+import { CATEGORIES, GRADE_NAMES, OUR_CALL, getStore, ratedAnimal, welfareScore, type Grade, type StoreId } from "../lib/base";
 import gear from "@/data/gear.json";
 import { useShop } from "../lib/useShop";
 import LiveCamera, { canStream } from "./LiveCamera";
@@ -422,12 +423,28 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
     );
   if (sure && hits.length) {
     const [first, ...rest] = hits;
-    const better = betterOption(index.products, first.product, first.article);
+    const p = first.product, better = betterOption(index.products, p, first.article), at = standing(index.products, p, first.article);
+    const estimated = p.k === "floor" || p.k === "estimate";
     return (
       <div className="flex flex-col gap-3">
         {elsewhere}
-        <ProductCard hit={first} big chosen={chosen} />
-        {better && <Better better={better} />}
+        <div className="overflow-hidden rounded-2xl border border-ink/30 bg-white">
+          <ProductCard hit={first} big chosen={chosen} />
+          {at && <Position at={at} store={p.s} value={welfareScore(p.p!)} sure={!estimated} animal={ratedAnimal(p.c, p.sp, p.k)} />}
+          {better && <Suggest offer={offerOf(better, first.article)} />}
+          {p.fo?.map(([id, name]) => {
+            const to = index.products.find((x) => x.id === id);
+            return to && <Suggest key={id} offer={{ ...offerOf({ product: to, name }), p: null }} head="Betäubung vorgeschrieben, Höchstdichte im Label" />;
+          })}
+          {p.fo && <p className="px-4 pb-3 text-[13.5px] leading-snug text-muted">Das sind Vorschriften. Ob der Betrieb sie einhält, wissen wir nicht.</p>}
+          {at && <AllOf store={p.s} view={at.view} name={at.name} />}
+          {!p.gone && (
+            <Link href={linkTo(p, first.article)} className="flex items-center gap-3 border-t border-line px-4 py-3 text-[15px] text-muted active:translate-y-px">
+              <span className="flex-1">{p.p != null && p.k !== "none" ? "Warum dieser Wert?" : "Mehr zu diesem Produkt"}</span>
+              <Arrow />
+            </Link>
+          )}
+        </div>
         {first.product.x && gear[first.product.x as keyof typeof gear] && (
           <p className="px-1 text-[15px] leading-snug">
             {gear[first.product.x as keyof typeof gear].text}{" "}
@@ -505,39 +522,16 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
   );
 }
 
-/** One quiet line under a sure result: a clearly better product of the same kind in the same shop. */
-function Better({ better: { product: p, name, assumed } }: { better: BetterOne }) {
-  return (
-    <Link href={`/${p.s}/${p.c}#${p.id}`} className="flex items-center gap-3 px-3 py-1.5 pr-4 active:translate-y-px">
-      <ScoreBox grade={p.g} points={p.p} floor={p.k === "floor"} />
-      <span className="min-w-0 flex-1">
-        <span className="block text-[14px] text-muted">{assumed ? "Besser belegt" : "Besser"} bei {getStore(p.s)?.name}</span>
-        <span className="block text-[16.5px] font-medium leading-snug">{name}</span>
-      </span>
-      <LabelLogo item={{ label: p.l }} size={28} />
-      <Arrow />
-    </Link>
-  );
-}
-
-const Arrow = () => (
-  <svg width="16" height="14" viewBox="0 0 16 14" aria-hidden className="shrink-0 text-muted">
-    <path d="M1 7h13M9 1l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-  </svg>
-);
 const firstWord = (s: string) => s.toLowerCase().split(/[\s-]/)[0];
 
 /** A product of the rankings: leads to its place there, where reasons and sources stand. Says only what helps in front of the shelf. */
 function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /** the shop named above the card already */ chosen?: StoreId | null }) {
   const p = hit.product.k === "none" ? { ...hit.product, p: undefined, f: undefined, g: undefined } : hit.product;
-  const cat = getCategory(p.c);
   const floor = p.k === "floor", estimate = p.k === "estimate";
-  const value = p.p != null ? welfareScore(p.p) / 100 : null;
-  const word = p.g
-    ? `${floor ? "mindestens " : ""}${GRADE_NAMES[p.g]}`
-    : estimate ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
+  const value = p.p ?? null;
+  const word = estimate ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Kein Tierwohl-Wert" : floor ? "Mindestwert" : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
-  const Body = p.gone ? "div" : "span"; // the folded part of a `gone` card is no inline content
+  const Body = p.gone || big ? "div" : "span"; // the folded part of a `gone` card is no inline content
   const body = (
     <>
       {p.w || p.f ? (
@@ -554,14 +548,9 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
         {p.f && <FishSigns code={p.f} className="mt-0.5" />}
         {(word || shop) && (
           <span className="mt-0.5 block text-[14px] text-muted">
-            {word && <span className="font-medium" style={{ color: p.g ? GRADE_TEXT[p.g] : undefined }}>{word}</span>}
+            {word}
             {word && shop && ", "}
             {shop}
-          </span>
-        )}
-        {big && value != null && cat && (
-          <span className="mt-1.5 block">
-            <Rail animal={ratedAnimal(p.c, p.sp, p.k)} frac={value} floor={floor} estimate={estimate} size={24} />
           </span>
         )}
         {p.gone && (
@@ -583,7 +572,7 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
         )}
       </Body>
       <LabelLogo item={{ label: p.l }} size={big ? 34 : 28} />
-      {!p.gone && (
+      {!p.gone && !big && (
         <>
           <span className="sr-only">, Begründung und Quellen</span>
           <Arrow />
@@ -591,8 +580,8 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
       )}
     </>
   );
-  const box = `flex items-center gap-3 rounded-2xl border bg-white p-3 pr-4 ${big ? "border-ink/30" : "border-line"}`;
-  return p.gone ? <div className={box}>{body}</div> : <Link href={`/${p.s}/${p.c}#${p.id}`} className={box}>{body}</Link>;
+  const box = `flex items-center gap-3 p-3 pr-4 ${big ? "" : "rounded-2xl border border-line bg-white"}`;
+  return p.gone || big ? <div className={box}>{body}</div> : <Link href={linkTo(p, hit.article)} className={box}>{body}</Link>;
 }
 
 function ResultPanel({ result, shop }: { result: IdentifyResult; shop: StoreId | null }) {
@@ -641,15 +630,7 @@ function MatchCard({ match, big }: { match: LookupMatch; big?: boolean }) {
         <ScoreBox grade={grade} points={points} floor={floor} big={big} />
         <span className="min-w-0 flex-1">
           <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{match.entry.label}</span>
-          <span className="mt-0.5 block text-[13.5px] font-medium" style={{ color: grade ? GRADE_TEXT[grade] : undefined }}>
-            {grade ? `${floor ? "mindestens " : ""}${GRADE_NAMES[grade]}` : match.tier.label}
-            {cat && <span className="font-normal text-muted">, {cat.name}</span>}
-          </span>
-          {typeof points === "number" && cat && (
-            <span className="mt-1 block">
-              <Rail animal={cat.animal} frac={welfareScore(points) / 100} floor={floor} size={24} />
-            </span>
-          )}
+          <span className="mt-0.5 block text-[13.5px] text-muted">{[floor ? "Mindestwert" : typeof points === "number" ? null : match.tier.label, cat?.name].filter(Boolean).join(", ")}</span>
         </span>
         <LabelLogo item={match.entry} size={big ? 40 : 34} />
       </summary>

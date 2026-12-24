@@ -66,7 +66,7 @@ for (const f of all) {
   const html = readFileSync(join(app, "rangliste", f), "utf8").replace(/<!-- -->/g, "").replaceAll("&amp;", "&").replaceAll("&#x27;", "'");
   const md = readFileSync(join(root, "public/rangliste", `${slug}.md`), "utf8");
   const sentence = md.split("\n")[2];
-  check(`rangliste/${slug} same sentence`, () => assert.ok(html.includes(`>${sentence}</p>`), sentence));
+  check(`rangliste/${slug} same sentence`, () => assert.ok(html.includes(`"description":${JSON.stringify(sentence)}`), sentence));
   // fish has no value: signs in the table, those with both first and counted in the sentence, no number anywhere
   const signed = slug === "fisch-und-meeresfruechte";
   if (signed) {

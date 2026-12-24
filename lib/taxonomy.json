@@ -1226,6 +1226,22 @@
           "keywords": [
             "egg sandwich"
           ]
+        },
+        {
+          "id": "kaesesandwich",
+          "name": "Sandwich mit Käse"
+        },
+        {
+          "id": "lachssandwich",
+          "name": "Sandwich mit Lachs"
+        },
+        {
+          "id": "fleischsandwich",
+          "name": "Sandwiches mit Rind, Salami oder Fleischkäse",
+          "keywords": [
+            "burger",
+            "roastbeef"
+          ]
         }
       ]
     },
@@ -1301,6 +1317,21 @@
             "pasta salat",
             "nudelsalat"
           ]
+        },
+        {
+          "id": "kaesesalat",
+          "name": "Salate mit Käse",
+          "keywords": [
+            "griechischer salat",
+            "caprese"
+          ]
+        },
+        {
+          "id": "fischsalat",
+          "name": "Salate mit Crevetten oder Lachs",
+          "keywords": [
+            "crevettensalat"
+          ]
         }
       ]
     },
@@ -1359,6 +1390,29 @@
             "cracker",
             "käsestängeli",
             "flips"
+          ]
+        },
+        {
+          "id": "kaesesnacks",
+          "name": "Panierte Käsesnacks",
+          "keywords": [
+            "mozzarella sticks",
+            "chili cheese"
+          ]
+        },
+        {
+          "id": "riegel",
+          "name": "Getreideriegel",
+          "keywords": [
+            "riegel"
+          ]
+        },
+        {
+          "id": "antipasti",
+          "name": "Antipasti",
+          "keywords": [
+            "oliven",
+            "gefüllte peperoni"
           ]
         }
       ]
@@ -1553,6 +1607,66 @@
             "kartoffelgratin",
             "kroketten"
           ]
+        },
+        {
+          "id": "pastagerichte",
+          "name": "Pastagerichte",
+          "keywords": [
+            "spaghetti",
+            "carbonara",
+            "älplermagronen",
+            "hörnli",
+            "cannelloni",
+            "maultaschen"
+          ]
+        },
+        {
+          "id": "risotto",
+          "name": "Risotto und Paella",
+          "keywords": [
+            "reisgericht"
+          ]
+        },
+        {
+          "id": "fleischmenues",
+          "name": "Menüs mit Fleisch",
+          "keywords": [
+            "geschnetzeltes",
+            "fertigmenü"
+          ]
+        },
+        {
+          "id": "teigplaetzli",
+          "name": "Gefüllte Plätzli",
+          "keywords": [
+            "teigplätzli"
+          ]
+        },
+        {
+          "id": "pasteten",
+          "name": "Pasteten und Aufstriche",
+          "keywords": [
+            "pastete",
+            "leberaufstrich",
+            "le parfait",
+            "pâté",
+            "terrine"
+          ]
+        },
+        {
+          "id": "fleischkonserven",
+          "name": "Fleischkonserven",
+          "keywords": [
+            "corned beef",
+            "dosenfleisch"
+          ]
+        },
+        {
+          "id": "gemuesegerichte",
+          "name": "Gemüse mit Rahm, Käse oder Speck",
+          "keywords": [
+            "rahmspinat"
+          ]
         }
       ]
     },
@@ -1728,6 +1842,33 @@
           "keywords": [
             "dressing",
             "french dressing"
+          ]
+        },
+        {
+          "id": "pastasauce",
+          "name": "Pastasaucen",
+          "keywords": [
+            "sugo",
+            "tomatensauce"
+          ]
+        },
+        {
+          "id": "fertigsauce",
+          "name": "Hollandaise, Curry und andere Saucen",
+          "keywords": [
+            "hollandaise",
+            "béarnaise",
+            "currysauce",
+            "morchelsauce"
+          ]
+        },
+        {
+          "id": "dips",
+          "name": "Dips",
+          "keywords": [
+            "tzatziki",
+            "sour cream",
+            "guacamole"
           ]
         }
       ]
@@ -2045,6 +2186,32 @@
         {
           "id": "panettone",
           "name": "Panettone"
+        },
+        {
+          "id": "butterteig",
+          "name": "Blätterteig und Kuchenteig",
+          "keywords": [
+            "blätterteig",
+            "mürbteig"
+          ]
+        },
+        {
+          "id": "muesli",
+          "name": "Müesli und Cerealien",
+          "keywords": [
+            "cornflakes",
+            "cereals",
+            "knuspermüesli"
+          ]
+        },
+        {
+          "id": "brot",
+          "name": "Brot, Toast und Zwieback",
+          "keywords": [
+            "toastbrot",
+            "brezel",
+            "baguette"
+          ]
         }
       ]
     }

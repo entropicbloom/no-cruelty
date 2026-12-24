@@ -2,44 +2,10 @@ import { AnimalGlyph } from "./Animals";
 import { GRADE_COLOR, GRADE_THRESHOLDS, POINTS_MAX, welfareScore, type AnimalKey } from "../lib/base";
 
 /**
- * The welfare rail, worse on the left, better on the right (welfare score 0 to 100).
- * The category's animal stands at the item's position. A dashed trail to the right
- * marks a floor value: the real standard may be better; the label itself is not rated.
- * Band boundaries follow the point ranges observed in the STS-Label-Kompass data;
- * STS does not publish them, so they are drawn as orientation only.
+ * The welfare line, worse on the left, better on the right (score 0 to 100). Band boundaries follow the point ranges observed in
+ * the STS-Label-Kompass data; the STS does not publish them, so they are drawn as orientation only.
  */
-export function Rail({
-  animal,
-  frac,
-  floor = false,
-  estimate = false,
-  size = 34,
-}: {
-  animal: AnimalKey;
-  /** 0 = worst, 1 = best */
-  frac: number;
-  floor?: boolean;
-  estimate?: boolean;
-  size?: number;
-}) {
-  const f = Math.min(1, Math.max(0, frac));
-  return (
-    <div className="relative" style={{ height: size }} aria-hidden>
-      <Bands />
-      {floor && (
-        <div
-          className="absolute right-0 border-t-2 border-dashed border-ink/30"
-          style={{ left: `calc((100% - ${size}px) * ${f} + ${size - 4}px)`, bottom: Math.round(size * 0.26) }}
-        />
-      )}
-      <div className="absolute bottom-[3px]" style={{ left: `calc((100% - ${size}px) * ${f})`, opacity: floor || estimate ? 0.55 : 1 }}>
-        <AnimalGlyph animal={animal} size={size} />
-      </div>
-    </div>
-  );
-}
-
-function Bands() {
+export function Bands() {
   let prev = 0;
   const bands = GRADE_THRESHOLDS.map((t) => {
     const w = (t.maxPoints - prev) / POINTS_MAX;
@@ -55,7 +21,7 @@ function Bands() {
   );
 }
 
-/** Legend: the same rail with words at both ends and a tick where the Swiss legal minimum lies. */
+/** Legend: the same line with words at both ends and a tick where the Swiss legal minimum lies. */
 export function Scale({ animal, law }: { animal: AnimalKey; law?: number }) {
   const lawScore = law != null ? welfareScore(law) : null;
   return (

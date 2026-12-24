@@ -21,6 +21,10 @@ export interface ScanProduct {
   /** sorts (lib/taxonomy.json) */ o?: string[];
   /** kinds of meat and fish in it, «-» for none; missing: not known */ m?: string;
   /** the animal its value is about, when the group is mixed (as in `ratedAs`) */ sp?: string;
+  /** logo on the pack that the label does not name */ lg?: string;
+  /** photo of the pack: number, width, height, article */ i?: [string, number, number, string];
+  /** a minimum: the older STS value of its own label, 0 to 100 */ q?: number;
+  /** farmed fish: others with both signs, [id, name] */ fo?: [string, string][];
   /** shown to be sold in the shop now */ v?: 1;
   /** wild fish: its gear, when there is a sentence for it (data/gear.json) */ x?: string;
   /** wild fish: catch method and fair-fish score, «-» when neither is known */ w?: string;

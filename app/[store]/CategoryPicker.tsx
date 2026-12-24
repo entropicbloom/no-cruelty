@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { CategoryGlyph } from "../../components/Animals";
 import { FishSigns } from "../../components/FishSigns";
-import { GRADE_TEXT, bandOf, getCategory, welfareScore, type AnimalKey, type ProductKey, type StoreId } from "../../lib/base";
+import { ScoreBox } from "../../components/ScoreBox";
+import { getCategory, type AnimalKey, type ProductKey, type StoreId } from "../../lib/base";
 import { search, type SearchIndex, type SearchItem } from "../../lib/search";
 
 const GROUPS = ["Fleisch", "Milch und Eier", "Fisch", "Fertigprodukte", "Süsses"] as const;
@@ -85,7 +86,7 @@ export default function CategoryPicker({ store, index }: { store: StoreId; index
           <ul className="mt-2 divide-y divide-line border-y border-line">
             {items.map((it) => (
               <li key={it.id}>
-                <Link href={`/${store}/${it.cat}#${it.id}`} className="flex items-center justify-between gap-3 py-3">
+                <Link href={`/${store}/${it.pg == null ? it.cat : index.pages![it.pg]}#${it.id}`} className="flex items-center justify-between gap-3 py-3">
                   <span className="min-w-0">
                     <span className="block text-[17px] font-medium leading-snug">{it.label}</span>
                     {it.f && <FishSigns code={it.f} />}
@@ -127,15 +128,9 @@ function Tile({ href, name, animal, product }: { href: string; name: string; ani
   );
 }
 
-/** Welfare score of a hit in the same signs as on the ranking: «≥» floor, «≈» estimate, «?» not rated. */
+/** Welfare score of a hit, in the same box as in the lists */
 export function Score({ it }: { it: SearchItem }) {
   if (it.k === "plant") return <span className="w-24 shrink-0 text-right text-[13px] leading-tight text-muted">ohne tierische Zutat</span>;
   if (it.f) return null; // farmed fish: signs under the name instead
-  if (it.k === "none" || it.p == null) return <span className="shrink-0 text-[15px] text-ink/40">?</span>;
-  return (
-    <span className="shrink-0 text-[19px] font-semibold tabular-nums" style={{ color: GRADE_TEXT[it.g ?? bandOf(it.p)] }}>
-      {it.k === "floor" ? "≥" : it.k === "estimate" ? "≈" : ""}
-      {welfareScore(it.p)}
-    </span>
-  );
+  return <ScoreBox grade={it.g} points={it.k === "none" ? null : it.p} floor={it.k === "floor"} estimate={it.k === "estimate"} />;
 }

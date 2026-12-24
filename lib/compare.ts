@@ -1,0 +1,91 @@
+// Where a product stands among those of its narrow kind in the same shop: salami with salami, not with ham.
+// Pure, used by the ranking pages, the scanner and the search; tested in scripts/test_products.mjs.
+import { getView, norm, welfareScore, type Grade, type RatingKind, type StoreId } from "./base";
+
+/** Rated entries a kind needs in a shop; below that the group is taken, and the card says so */
+export const MIN_KIND = 3;
+/** Their sorts say how the hens live, or that milk is free of lactose: no kind of product, and comparing within them would hide the difference */
+const NO_KIND = new Set(["freilandeier", "bodenhaltung", "laktosefreie-milch"]);
+
+/** What the comparison reads: an entry of the scan index has these short keys, `short()` makes them from a catalog entry */
+export interface Rated {
+  id: string;
+  s: StoreId;
+  c: string;
+  l: string;
+  k: RatingKind;
+  p?: number | null;
+  o?: string[];
+  gone?: boolean;
+}
+export const short = (i: { id: string; store: StoreId; category: string; label: string; kind: RatingKind; points: number | null; sorts?: string[] }): Rated => ({ id: i.id, s: i.store, c: i.category, l: i.label, k: i.kind, p: i.points, o: i.sorts });
+
+/** A value the STS gave to its label or to the law it meets, not our assignment */
+export const proven = (x: Rated) => !x.gone && x.p != null && !["none", "plant", "fish", "estimate"].includes(x.k);
+
+export interface Standing {
+  /** page of the kind: /<shop>/<id> */ view: string;
+  name: string;
+  /** the group, because the narrow kind has too few rated entries: its name */ few?: string;
+  /** rated entries compared with */ of: number;
+  /** how many of them have a higher value */ higher: number;
+  /** all their values, 0 to 100 */ values: number[];
+}
+
+/** The kinds of a product, narrow ones only */
+export const kindsOf = (x: Pick<Rated, "o">) => (x.o ?? []).filter((s) => !NO_KIND.has(s) && getView(s));
+
+const named = (sort: string, text: string) => {
+  const { sort: s, name } = getView(sort)!;
+  const said = norm(text);
+  return [name, ...(s?.keywords ?? [])].some((n) => norm(n).split(" ").some((w) => w.length > 3 && said.includes(w)));
+};
+
+/** The page a product is shown on: its narrow kind, else the group. article: the name on the pack, where an entry holds several kinds. */
+export function pageOf(x: Pick<Rated, "o" | "c" | "l">, article = x.l): string {
+  const all = kindsOf(x);
+  return all.find((s) => named(s, article)) ?? all[0] ?? x.c;
+}
+export const linkTo = (x: Pick<Rated, "id" | "s" | "o" | "c" | "l">, article?: string) => `/${x.s}/${pageOf(x, article)}#${x.id}`;
+
+/** What a suggestion shows: name, value and what to look for on the shelf */
+export interface Offer {
+  href: string;
+  name: string;
+  /** the entry, for the logo of its label */ label: string;
+  g?: Grade | null;
+  p?: number | null;
+  k?: RatingKind;
+  img?: [string, number, number, string];
+}
+export const offerOf = ({ product: b, name }: { product: Rated & { g?: Grade; i?: Offer["img"]; lg?: string }; name: string }, article?: string): Offer => ({ href: linkTo(b, article ?? name), name, label: [b.l, b.lg].filter(Boolean).join(" "), g: b.g, p: b.p, k: b.k, img: b.i });
+
+/** Null when there is nothing honest to say: no value, or too few rated ones even in the group. */
+export function standing(index: Rated[], x: Rated, article = x.l): Standing | null {
+  if (x.p == null || ["none", "plant", "fish"].includes(x.k)) return null;
+  const mine = welfareScore(x.p);
+  const boiled = x.o?.includes("gekochte-eier");
+  const shop = index.filter((y) => y.s === x.s && proven(y));
+  const make = (view: string, list: Rated[], few?: string): Standing => ({
+    view, name: getView(view)!.name, few, of: list.length,
+    higher: list.filter((y) => welfareScore(y.p!) > mine).length,
+    values: [...new Set(list.map((y) => welfareScore(y.p!)))].sort((a, b) => a - b),
+  });
+  const pools = kindsOf(x).map((s) => ({ s, list: shop.filter((y) => y.o?.includes(s)) }));
+  const said = pools.filter(({ s }) => named(s, article));
+  // the narrowest one the name speaks of: Greek yoghurt before yoghurt
+  const pick = (ps: typeof pools) => ps.filter((q) => q.list.length >= MIN_KIND).sort((a, b) => a.list.length - b.list.length)[0];
+  const best = pick(said) ?? pick(pools);
+  if (best) return make(best.s, best.list);
+  const group = shop.filter((y) => y.c === x.c && (x.c !== "eggs" || !!y.o?.includes("gekochte-eier") === !!boiled));
+  if (group.length < MIN_KIND) return null;
+  const kind = said[0] ?? pools[0];
+  return make(x.c, group, kind && getView(kind.s)!.name);
+}
+
+/** «Salami bei Migros: 23 von 29 haben einen höheren Wert.» */
+export function standingText({ name, of, higher }: Standing, store: string, sure: boolean): string {
+  const head = `${name} bei ${store}: `;
+  if (higher) return `${head}${higher} von ${of} ${higher === 1 ? "hat" : "haben"} einen höheren Wert`;
+  return head + (sure ? `der höchste Wert von ${of}` : `keiner von ${of} hat einen höheren Wert`);
+}

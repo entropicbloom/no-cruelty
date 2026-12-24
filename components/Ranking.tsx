@@ -1,10 +1,11 @@
 // The cards of a ranking, shared by the page of one shop and the ranking over all shops.
 import { FishSigns } from "./FishSigns";
 import { LabelLogo } from "./LabelLogo";
-import { Rail } from "./Rail";
+import { AllOf, Position, Suggest } from "./Compare";
 import { ScoreBox } from "./ScoreBox";
 import { STORE_LOGO } from "./StoreLogos";
-import { FISH_QUESTIONS, GRADE_NAMES, SIGN_WORD, GRADE_TEXT, OUR_CALL, catalog, getCategory, getStore, ratedAnimal, welfareScore, type AnimalKey, type Answer, type Category, type Grade, type ShopItem } from "../lib/shop";
+import { FISH_QUESTIONS, GRADE_NAMES, SIGN_WORD, GRADE_TEXT, OUR_CALL, catalog, getStore, ratedAnimal, welfareScore, type AnimalKey, type Answer, type Grade, type ShopItem } from "../lib/shop";
+import { compared, photoOf } from "../lib/offers";
 
 const sourceById = new Map(catalog.sources.map((s) => [s.id, s]));
 export const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
@@ -35,22 +36,10 @@ function kindLine(it: ShopItem): string | null {
 /** For derived ratings the rail shows the animal the rating comes from (e.g. a beef Landjäger shows a cow). */
 const railAnimal = (it: ShopItem): AnimalKey => ratedAnimal(it.category, it.ratedAs, it.kind); // on a sort page the item may come from another category
 
-/** What an estimate assumes, in short (first part of ratedAs). */
-const ASSUMED: Record<string, string> = {
-  "CH-Gesetzgebung": "Schweizer Gesetz",
-  "EU Gesetzgebung": "EU-Gesetz",
-  "Weltweit ohne geprüfte Standards": "Land ohne geprüfte Standards",
-  "EU-Bio": "EU-Bio",
-  "EU Freilandhaltung": "EU-Freiland",
-  "EU Bodenhaltung": "EU-Bodenhaltung",
-  "BTS + RAUS (CH-Tierwohlprogramm)": "Schweizer Freiland",
-};
-
-/** Short verdict under the label name: the Label-Kompass grade, else what kind of value it is. */
-function verdict(it: ShopItem): { text: string; color?: string } | null {
-  if (it.grade) return { text: `${it.kind === "floor" ? "mindestens " : ""}${GRADE_NAMES[it.grade]}`, color: GRADE_TEXT[it.grade] };
-  if (it.kind === "estimate") return { text: `${ASSUMED[it.ratedAs?.split(", ")[0] ?? ""] ?? it.ratedAs}: ${OUR_CALL}` };
-  if (it.points != null) return { text: it.kind === "floor" ? "Mindestwert, ältere STS-Punkte" : "ältere STS-Punkte" };
+/** The one line under a name: only what the number alone would hide. Grade, year and basis stand behind «Warum dieser Wert?». */
+function verdict(it: ShopItem): { text: string } | null {
+  if (it.kind === "estimate") return { text: OUR_CALL };
+  if (it.points != null && it.kind === "floor") return { text: "Mindestwert" };
   if (it.catch) return { text: `Fang: ${it.catch}${it.fairFish ? ` (fair-fish: ${it.fairFish.score} von 10)` : ""}` };
   return null;
 }
@@ -65,7 +54,12 @@ function tieKey(it: ShopItem): string {
 const hasValue = (it: ShopItem) => it.kind !== "none" && it.points != null;
 
 /** A section of the ranking: three or more products in a row with the same value become one card with a line per product. */
-export function Items({ items, big, shops }: { items: ShopItem[]; big?: boolean; shops?: boolean }) {
+interface Look {
+  big?: boolean;
+  shops?: boolean;
+  /** id of the page: no link to itself */ page?: string;
+}
+export function Items({ items, big, shops, page }: Look & { items: ShopItem[] }) {
   const runs: ShopItem[][] = [];
   for (const it of items) {
     const last = runs[runs.length - 1];
@@ -75,7 +69,7 @@ export function Items({ items, big, shops }: { items: ShopItem[]; big?: boolean;
   const min = big ? 4 : 3;
   return (
     <div className="space-y-2.5">
-      {runs.map((run) => (run.length >= min ? <Group key={run[0].id} items={run} big={big} shops={shops} /> : run.map((it) => <Tile key={it.id} item={it} big={big} shops={shops} />)))}
+      {runs.map((run) => (run.length >= min ? <Group key={run[0].id} items={run} big={big} shops={shops} page={page} /> : run.map((it) => <Tile key={it.id} item={it} big={big} shops={shops} page={page} />)))}
     </div>
   );
 }
@@ -84,20 +78,20 @@ const CARD = "rounded-2xl border bg-white shadow-[0_1px_0_#cdd4c6]";
 
 function Chevron({ className }: { className?: string }) {
   return (
-    <svg width="14" height="14" viewBox="0 0 12 12" className={`shrink-0 text-ink/40 transition-transform group-open:rotate-180 ${className ?? ""}`} aria-label="Details">
+    <svg width="14" height="14" viewBox="0 0 12 12" className={`shrink-0 text-ink/40 transition-transform ${className ?? "group-open/card:rotate-180"}`} aria-label="Details">
       <path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
 
-function Box({ it, big }: { it: ShopItem; big?: boolean }) {
+function Box({ it, opens }: { it: ShopItem; opens?: boolean }) {
   return (
     <ScoreBox
       grade={it.grade}
       points={it.kind === "none" ? null : it.points}
       floor={it.kind === "floor"}
       estimate={it.kind === "estimate"}
-      big={big}
+      opens={opens}
     />
   );
 }
@@ -106,40 +100,28 @@ function Verdict({ it, className = "" }: { it: ShopItem; className?: string }) {
   const v = verdict(it);
   if (!v) return null;
   return (
-    <span className={`block text-[13.5px] font-medium ${v.color ? "" : "text-muted"} ${className}`} style={{ color: v.color }}>
-      {v.text}
-    </span>
+    <span className={`block text-[13.5px] leading-snug text-muted ${className}`}>{v.text}</span>
   );
 }
 
-function ItemRail({ it, animal }: { it: ShopItem; animal: AnimalKey }) {
-  if (!hasValue(it)) return null;
-  return (
-    <span className="mt-1 block">
-      <Rail animal={animal} frac={welfareScore(it.points!) / 100} floor={it.kind === "floor"} estimate={it.kind === "estimate"} size={24} />
-    </span>
-  );
-}
-
-function Group({ items, big, shops }: { items: ShopItem[]; big?: boolean; shops?: boolean }) {
+function Group({ items, big, shops, page }: Look & { items: ShopItem[] }) {
   const first = items[0];
   const rated = hasValue(first);
   return (
     <div className={`${CARD} overflow-hidden ${big ? "border-ink/30" : "border-line"}`}>
       {rated && (
         <div className="flex items-center gap-3 border-b border-line p-3">
-          <Box it={first} big={big} />
+          <Box it={first} />
           <span className="min-w-0 flex-1">
-            <Verdict it={first} className="text-[15px]" />
-            <span className="block text-[13.5px] text-muted">{items.length} Produkte</span>
-            <ItemRail it={first} animal={railAnimal(first)} />
+            <span className="block text-[15px] text-muted">{items.length} Produkte</span>
+            <Verdict it={first} />
           </span>
         </div>
       )}
       <ul className="divide-y divide-line">
         {items.map((it) => (
           <li key={it.id} id={it.id} className="scroll-mt-6">
-            <details className="group">
+            <details className="group/card">
               <summary className="flex min-h-[46px] cursor-pointer items-center gap-3 px-3.5 py-2">
                 {shops && <Shop it={it} />}
                 <span className="min-w-0 flex-1">
@@ -149,7 +131,7 @@ function Group({ items, big, shops }: { items: ShopItem[]; big?: boolean; shops?
                 <LabelLogo item={it} size={26} />
                 <Chevron />
               </summary>
-              <Body it={it} />
+              <Body it={it} page={page} />
             </details>
           </li>
         ))}
@@ -158,28 +140,54 @@ function Group({ items, big, shops }: { items: ShopItem[]; big?: boolean; shops?
   );
 }
 
-function Tile({ item: it, big, shops }: { item: ShopItem; big?: boolean; shops?: boolean }) {
+function Tile({ item: it, big, shops, page }: Look & { item: ShopItem }) {
   return (
     <div id={it.id} className="scroll-mt-6">
-      <details className={`group ${CARD} ${big ? "border-ink/30" : "border-line"}`}>
+      <details className={`group/card ${CARD} ${big ? "border-ink/30" : "border-line"}`}>
         <summary className="flex cursor-pointer items-center gap-3 p-3">
-          {!it.fish && <Box it={it} big={big} />}
+          {!it.fish && <Box it={it} opens />}
           <span className="min-w-0 flex-1">
             {shops && <Shop it={it} />}
-            <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{it.label}</span>
+            <span className={`block font-medium leading-snug text-[16.5px] group-open/card:text-[19px]`}>{it.label}</span>
             {it.fish ? <FishSigns code={it.fish.code} className="mt-0.5" /> : <Verdict it={it} className="mt-0.5" />}
-            <ItemRail it={it} animal={railAnimal(it)} />
           </span>
           <LabelLogo item={it} size={big ? 44 : 38} />
-          <Chevron className="self-start" />
+          <Chevron />
         </summary>
-        <Body it={it} />
+        <Body it={it} page={page} />
       </details>
     </div>
   );
 }
 
-function Body({ it }: { it: ShopItem }) {
+/** What an opened card shows: the comparison, one product with a higher value, all of the kind; the reasons folded once more. */
+function Body({ it, page }: { it: ShopItem; page?: string }) {
+  const { at, offer } = compared(it);
+  const others = it.fish?.others;
+  if (!at && !others) return <Reasons it={it} />;
+  return (
+    <>
+      {at && (
+        <div className="border-t border-line pt-3">
+          <Position at={at} store={it.store} value={welfareScore(it.points!)} sure={it.kind !== "floor" && it.kind !== "estimate"} animal={railAnimal(it)} />
+        </div>
+      )}
+      {offer && <Suggest offer={offer} />}
+      {others?.items.map((o) => <Suggest key={o.id} offer={{ href: `#${o.id}`, name: o.name, label: o.name, img: photoOf(o.id) }} head={`${others.form}: Betäubung vorgeschrieben, Höchstdichte im Label`} />)}
+      {others && <p className="px-4 pb-3 text-[13.5px] leading-snug text-muted">Das sind Vorschriften. Ob der Betrieb sie einhält, wissen wir nicht.</p>}
+      {at && at.view !== page && <AllOf store={it.store} view={at.view} name={at.name} />}
+      <details className="group/why border-t border-line">
+        <summary className="flex cursor-pointer items-center justify-between px-4 py-3 text-[15px] text-muted">
+          {it.fish ? "Warum diese Zeichen?" : "Warum dieser Wert?"}
+          <Chevron className="group-open/why:rotate-180" />
+        </summary>
+        <Reasons it={it} />
+      </details>
+    </>
+  );
+}
+
+function Reasons({ it }: { it: ShopItem }) {
   const src = it.sourceId ? sourceById.get(it.sourceId) : undefined;
   const meta = [it.origin, kindLine(it)].filter(Boolean).join(", ");
   return (
@@ -303,20 +311,6 @@ function Farmed({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; srcUr
           ))}
         </p>
       ))}
-      {it.fish!.others && (
-        <p>
-          {it.fish!.others.form} bei {getStore(it.store)?.name}, bei dem die Betäubung vorgeschrieben ist und das Label eine Höchstdichte festlegt:{" "}
-          {it.fish!.others.items.map((o, i) => (
-            <span key={o.id}>
-              {i > 0 && ", "}
-              <a href={`#${o.id}`} className={A}>
-                {o.name}
-              </a>
-            </span>
-          ))}
-          .
-        </p>
-      )}
       <p className="text-muted">Das sind Vorschriften, Stand Dezember 2026. Ob der Betrieb sie einhält, wissen wir nicht.</p>
       {it.aliScore != null && (
         <p className="text-muted">

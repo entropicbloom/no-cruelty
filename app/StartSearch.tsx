@@ -3,7 +3,10 @@
 import Link from "next/link";
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import type { ScanProduct } from "@/lib/products";
+import { AllOf, Suggest } from "../components/Compare";
 import { STORE_LOGO } from "../components/StoreLogos";
+import { betterOption } from "../lib/better";
+import { linkTo, offerOf, standing } from "../lib/compare";
 import { getStore, norm, type StoreId } from "../lib/base";
 import { searchIn, type SearchIndex, type SearchItem } from "../lib/search";
 import { useShop } from "../lib/useShop";
@@ -20,6 +23,7 @@ let lastWide = "";
 /** Text search in the chosen shop, else over all of them. The index is that of the scanner (about 0.4 MB compressed), loaded when the field is used. */
 export default function StartSearch() {
   const [index, setIndex] = useState<SearchIndex | null>(null);
+  const [products, setProducts] = useState<ScanProduct[]>([]);
   const [failed, setFailed] = useState(false);
   const [q, setQ] = useState(lastQuery);
   const [all, setAll] = useState(false);
@@ -35,6 +39,7 @@ export default function StartSearch() {
     try {
       const products = (await import("@/data/scan-products.json")).default as unknown as ScanProduct[];
       const value = (p: ScanProduct) => p.p ?? (p.f === "++" ? 60 : p.f ? 61 : 99); // farmed fish has no value
+      setProducts(products.filter((p) => !p.gone));
       const items: Item[] = products
         .filter((p) => !p.gone)
         .sort((x, y) => value(x) - value(y))
@@ -57,6 +62,14 @@ export default function StartSearch() {
   const r = found && (found.elsewhere && !others ? found.elsewhere : found.here);
   const items = (r?.items ?? []) as Item[];
   const name = shop && getStore(shop)?.name;
+  // what the scan says about a product too: one with a higher value than the first hit, unless the hits show it already
+  const first = useMemo(() => (items[0] ? products.find((p) => p.id === items[0].id) : undefined), [items, products]);
+  const at = useMemo(() => (first ? standing(products, first) : null), [first, products]);
+  const offer = useMemo(() => {
+    const b = first && betterOption(products, first);
+    return b && !items.slice(0, FIRST).some((i) => i.id === b.product.id) ? offerOf(b) : null;
+  }, [first, items, products]);
+  const byId = useMemo(() => new Map(products.map((p) => [p.id, p])), [products]);
   // the logo says nothing new when every hit is from the chosen shop
   const logos = !shop || r !== found?.here;
 
@@ -100,7 +113,7 @@ export default function StartSearch() {
         <ul ref={listRef} tabIndex={-1} aria-label="Treffer" className="mt-1 divide-y divide-line outline-none">
           {(all ? items.slice(0, 100) : items.slice(0, FIRST)).map((it) => (
             <li key={it.id}>
-              <Link href={`/${it.s}/${it.cat}#${it.id}`} className="flex items-center gap-3 py-3">
+              <Link href={byId.has(it.id) ? linkTo(byId.get(it.id)!) : `/${it.s}/${it.cat}#${it.id}`} className="flex items-center gap-3 py-2.5">
                 {logos && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={STORE_LOGO[it.s]} alt={getStore(it.s)?.name} className="h-5 w-12 shrink-0 object-contain object-left" />
@@ -114,6 +127,12 @@ export default function StartSearch() {
             </li>
           ))}
         </ul>
+      )}
+      {first && (offer || at) && (
+        <div className="mt-4 overflow-hidden rounded-2xl border border-line bg-white">
+          {offer && <Suggest offer={offer} plain head={`Höherer Wert als ${first.l}`} />}
+          {at && <AllOf store={first.s} view={at.view} name={at.name} plain={!offer} />}
+        </div>
       )}
       {!all && items.length > FIRST && (
         <button type="button" onClick={() => setAll(true)} className="mt-2 text-[15px] underline decoration-line underline-offset-2">

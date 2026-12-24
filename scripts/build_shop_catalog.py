@@ -698,6 +698,16 @@ def _meats(i):
         return " ".join(C.MEATS[i["id"]]) or "-"
     return "-" if i["category"] in _meatless and not _meaty.search(i["label"]) else None
 
+def _older(i):
+    """What the STS gave the label itself in 2023, where today only a minimum is shown (named in the note)."""
+    note = i.get("note") or ""
+    if i["kind"] != "floor":
+        return None
+    if m := re.search(r"2023 hatte der STS es mit (\d+) von 100", note):
+        return int(m.group(1))
+    m = re.search(r"STS bewertete Naturafarm-Rind 2023 mit (\d+) Punkten", note)
+    return round(100 * (1 - int(m.group(1)) / 54)) if m else None
+
 products = []
 for i in researched:
     arts = (i.get("links") or []) + unsold.get(i["id"], [])
@@ -710,6 +720,12 @@ for i in researched:
         "o": i.get("sorts"),
         "m": _meats(i),
         "sp": next((x for x in (i.get("ratedAs") or "").split(", ") if x in ("Rind", "Kalb", "Schwein", "Poulet", "Truthahn", "Lamm", "Eier", "Milch")), None),
+        "q": _older(i),
+        # Naturaplan from Swiss raw material carries the Knospe but for very few products: its logo is what to look for
+        "lg": "Knospe" if i["store"] == "coop" and i["label"].startswith("Naturaplan") and (i.get("ratedAs") or "").startswith("Knospe") else None,
+        # photo of the pack, shown with a suggestion: number in public/products, width, height, name of the photographed article
+        "i": [i["image"][k] for k in ("ean", "w", "h", "name")] if i.get("image") and i["id"] not in _h and _img[i["id"]].get("taken", "") >= "2022" else None,
+        "fo": [[x["id"], x["name"]] for x in ((i.get("fish") or {}).get("others") or {}).get("items", [])],
         # shown to be sold in the shop now: in its own listing; Denner has none, there the proof of the research counts
         "v": 1 if _status.get(i["id"]) == "listed" or (i["store"] == "denner" and i["confidence"] != "low") else None,
         # wild fish has no welfare score: how it was caught, if known, and the fair-fish score

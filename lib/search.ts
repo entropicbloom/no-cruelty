@@ -5,6 +5,7 @@ import { CATEGORIES, norm, type Category, type Grade, type RatingKind, type Sort
 export interface SearchItem {
   id: string;
   cat: string;
+  /** page of its narrow kind, a place in `SearchIndex.pages` */ pg?: number;
   label: string;
   /** Normalised words of all recorded product names and sorts that are not in the label */
   t: string;
@@ -18,6 +19,7 @@ export interface SearchIndex {
   /** Number of entries per category and per sort */
   cats: Record<string, number>;
   sorts: Record<string, number>;
+  pages?: string[];
   /** In ranking order, best first */
   items: SearchItem[];
 }

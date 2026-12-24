@@ -4,6 +4,7 @@ import { CategoryGlyph } from "../../../components/Animals";
 import BackLink from "../../../components/BackLink";
 import { FishLegend } from "../../../components/FishSigns";
 import { JsonLd } from "../../../components/JsonLd";
+import OpenTarget from "../../../components/OpenTarget";
 import { Scale } from "../../../components/Rail";
 import { A, Items } from "../../../components/Ranking";
 import { ScoreBox } from "../../../components/ScoreBox";
@@ -50,14 +51,13 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
     <main className="mx-auto w-full max-w-md px-5 pb-16 pt-4">
       <BackLink href="/rangliste">Ranglisten</BackLink>
       <header className="mt-2 flex items-center justify-between gap-4">
-        <h1 className="hyphens-auto text-[32px] font-semibold leading-none tracking-[-0.02em]">{view.name} {signs ? "im Vergleich" : "nach Tierwohl"}</h1>
+        <h1 className="hyphens-auto text-[32px] font-semibold leading-none tracking-[-0.02em]">{view.name}</h1>
         <CategoryGlyph animal={view.animal} product={view.product} size={60} />
       </header>
-      <p className="mt-4 text-[16px] leading-snug">{answer(o)}</p>
-      <p className="mt-1 text-[13.5px] text-muted">Sortiment Stand {standText(o)}.</p>
 
-      <section className="mt-7">
-        <h2 className="mb-1 text-[15px] font-medium text-muted">{signs ? "Beides vorgeschrieben" : "Das Beste in jedem Laden"}</h2>
+      <section className="mt-5">
+        <h2 className="text-[15px] font-medium text-muted">{signs ? "Betäubung und Höchstdichte im Label vorgeschrieben" : "Das Beste in jedem Laden"}</h2>
+        {!signs && <p className="mb-1 text-[13.5px] leading-snug text-muted">Tierwohl-Wert von 0 bis 100, mehr ist besser</p>}
         <ul className="divide-y divide-line">
           {perStore.filter((x) => x.best.length > 0).map(({ store, best: [first, ...more] }) => (
             <li key={store.id}>
@@ -66,7 +66,7 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
                 <img src={STORE_LOGO[store.id]} alt={store.name} className="h-6 w-14 shrink-0 object-contain object-left" />
                 <span className="min-w-0 flex-1 text-[16px] font-medium leading-snug">
                   {first.label}
-                  {more.length > 0 && <span className="block text-[13.5px] font-normal text-muted">und {others(more.length)}{!signs && ", gleich gut"}</span>}
+                  {more.length > 0 && <span className="block text-[13.5px] font-normal text-muted">und {others(more.length)}</span>}
                 </span>
                 {!signs && <ScoreBox grade={first.grade} points={first.points} floor={first.kind === "floor"} />}
               </Link>
@@ -97,11 +97,12 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
         </section>
       )}
 
-      <section className="mt-8">
-        <h2 className="mb-2 text-[15px] font-medium text-muted">{signs ? FISH_HEAD : "Rangliste über alle Läden"}</h2>
-        <Items items={shown} shops />
-      </section>
-
+      <details className="mt-6">
+        <summary className="cursor-pointer py-2 text-[15px] underline decoration-line underline-offset-2">{hidden > 0 ? `Die besten ${shown.length} aus allen Läden` : `Alle ${shown.length} aus allen Läden`}</summary>
+        {signs && <p className="mb-2 text-[13.5px] text-muted">{FISH_HEAD}</p>}
+        <div className="mt-2">
+          <Items items={shown} shops />
+        </div>
       <p className="mt-4 text-[14.5px] leading-snug text-muted">
         {left.length > 0 ? `Weitere Einträge, ${listDe(left)}, stehen in den Listen der Läden: ` : "Die Listen der Läden: "}
         {stores.map((s, i) => (
@@ -114,14 +115,15 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
         ))}
         .
       </p>
+      </details>
 
       <details className="mt-8 border-t border-line pt-3">
-        <summary className="cursor-pointer text-[15px] font-medium">{signs ? "So liest du die Zeichen" : "So liest du den Tierwohl-Wert"}</summary>
+        <summary className="cursor-pointer text-[15px] font-medium">Werte und Quellen</summary>
         {!signs ? (
           <>
             <p className="mt-1 text-[14px] leading-snug text-muted">
-              0 bis 100, mehr ist besser. 100 ist die Bestwertung des Schweizer Tierschutz STS. Ein «≥» heisst: Das Label selbst ist nicht
-              bewertet, das Produkt erreicht mindestens diesen Wert.
+              100 ist die Bestwertung des Schweizer Tierschutz STS. «≥» ist ein Mindestwert: Das Label selbst ist nicht bewertet, das Produkt
+              erreicht mindestens diesen Wert. Manche Zahlen des STS sind von 2023 oder vom Mai 2026, das steht beim Produkt.
             </p>
             <div className="mt-3">
               <Scale animal={view.animal} law={CH_LAW_POINTS[view.id]} />
@@ -130,13 +132,12 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
         ) : (
           <FishLegend />
         )}
-      </details>
-
-      <details className="mt-3 border-t border-line pt-3">
-        <summary className="cursor-pointer text-[15px] font-medium">Quellen und Methode</summary>
       <footer className="mt-2 space-y-2 text-[14px] leading-relaxed text-muted">
         {catalog.categoryNotes[view.id] && <p>{catalog.categoryNotes[view.id]}</p>}
-        <p>Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Das Angebot unterscheidet sich je nach Filiale.</p>
+        <p>
+          Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Sortiment Stand {standText(o)}. Das Angebot
+          unterscheidet sich je nach Filiale.
+        </p>
         <p>
           Quellen:{" "}
           {sources.map((s, i) => (
@@ -160,6 +161,7 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
         </p>
       </footer>
       </details>
+      <OpenTarget />
       <JsonLd
         data={{
           "@context": "https://schema.org",

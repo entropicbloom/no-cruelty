@@ -83,24 +83,26 @@ export default function Quellen() {
             <dt className="font-medium">Ältere STS-Punkte</dt>
             <dd className="text-muted">
               Manche Standards bewertet der aktuelle Label-Kompass nicht, etwa EU-Bio, BTS-Poulet oder Truthahn. Dafür zeigen
-              wir die STS-Punkte, die Coop 2023 in seiner Tierwohlmatrix veröffentlicht hat. Sie stehen ohne Stufe in der
-              Liste und sind mit «STS 2023» markiert. Der STS hat seine Punkte seither teils neu berechnet, der Vergleich mit
+              wir die STS-Punkte, die Coop 2023 in seiner Tierwohlmatrix veröffentlicht hat. Sie sehen in der
+              Liste gleich aus wie die heutigen, ohne Stufe, und unter «Warum dieser Wert?» steht «STS 2023». Der STS hat seine Punkte seither teils neu berechnet, der Vergleich mit
               aktuellen Werten ist deshalb nur ungefähr. Einige Labels wie Retour aux Sources, Optigal oder Coop Freiland
               hatte der STS bis Mai 2026 auf seiner Seite Essen mit Herz bewertet, der Label-Kompass führt sie nicht mehr. Dort
-              zeigen wir diese letzte Bewertung, markiert mit «STS 2026 (frühere Bewertung)».
+              zeigen wir diese letzte Bewertung, mit dem Vermerk «STS 2026 (frühere Bewertung)».
             </dd>
           </div>
           <div>
             <dt className="flex items-center gap-2 font-medium">
               Mindestwert
-              <span className="inline-block w-10 border-t-2 border-dashed border-ink/30" aria-hidden />
+              <span className="rounded-md bg-ink/60 px-1.5 text-[13px] leading-snug text-white" aria-hidden>
+                ≥
+              </span>
             </dt>
             <dd className="text-muted">
               Ist ein Label gar nicht bewertet, steht das Produkt beim Wert, den die Herkunft mindestens garantiert: das
               Schweizer oder das EU-Gesetz. Für Bio ohne Knospe ist das RAUS, weil die Schweizer Bio-Verordnung regelmässigen
-              Auslauf verlangt. Garantiert ein Händler selbst einen Mindeststandard, etwa Lidl für frisches Geflügel, steht
-              das Produkt bei diesem Wert, mit dem Hinweis, dass es eine Angabe des Händlers ist. Die gestrichelte Linie heisst:
-              kann besser sein.
+              Auslauf verlangt. Ausnahme sind die Bio-Eigenmarken der Migros: Ihre Schweizer Rohstoffe müssen von Betrieben mit
+              Bio-Suisse-Zertifikat stammen, sie erhalten den Wert der Knospe. Garantiert ein Händler selbst einen Mindeststandard, etwa Lidl für frisches Geflügel, steht
+              das Produkt bei diesem Wert, mit dem Hinweis, dass es eine Angabe des Händlers ist. Das «≥» heisst: kann besser sein.
             </dd>
           </div>
           <div>
@@ -122,6 +124,14 @@ export default function Quellen() {
               Freilandeier, sie erhalten den Wert für BTS und RAUS. Bio-Produkte erhalten den Wert von EU-Bio, Trutenfleisch aus der EU den von
               Poulet. Das ist unsere Annahme, keine Bewertung des STS. Solche Werte stehen in einer eigenen Liste, ohne Stufe,
               und sind nie die beste Wahl.
+            </dd>
+          </div>
+          <div>
+            <dt className="font-medium">Vergleich und Vorschlag</dt>
+            <dd className="text-muted">
+              Verglichen wird im gleichen Laden und in der engen Art, Salami mit Salami. Es zählen nur Werte des STS, keine Zuordnungen von
+              uns. Hat eine Art weniger als drei, nehmen wir die ganze Gruppe und sagen es. Vorgeschlagen wird höchstens ein Produkt der
+              gleichen Art, das im Sortiment des Ladens steht und mindestens 10 Punkte mehr hat. Preis und Geschmack kennen wir nicht.
             </dd>
           </div>
           <div>

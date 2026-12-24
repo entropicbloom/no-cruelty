@@ -10,7 +10,7 @@ import ts from "typescript";
 const tmp = mkdtempSync(join(tmpdir(), "tierwohl-products-"));
 try {
   writeFileSync(join(tmp, "taxonomy.json"), readFileSync("lib/taxonomy.json"));
-  for (const f of ["base", "products", "better"]) {
+  for (const f of ["base", "products", "better", "compare"]) {
     const js = ts.transpileModule(readFileSync(`lib/${f}.ts`, "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
     writeFileSync(join(tmp, `${f}.mjs`), js.replace(/from "\.\/(base|products)"/g, 'from "./$1.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
   }
@@ -199,16 +199,45 @@ try {
       const b = betterOption(index, p, p.n?.[0])?.product;
       if (!b) continue;
       n++;
-      assert(b.v && p.k !== "floor" && p.c !== "baby" && b.m && p.m && (b.m === "-") === (p.m === "-") && b.m.split(" ").every((x) => p.m.split(" ").includes(x)), `${p.l} (${p.m}) -> ${b.l} (${b.m})`);
-      assert(b.s === p.s && b.c === p.c && !b.gone && score(b) >= score(p) + GAIN && !["estimate", "none", "plant"].includes(b.k), `${p.l} -> ${b.l}`);
+      const may = (x) => p.m.split(" ").includes(x) || (x === "beef" && p.c === "charcuterie" && p.m.split(" ").includes("pork"));
+      assert(b.v && p.c !== "baby" && b.m && p.m && (b.m === "-") === (p.m === "-") && b.m.split(" ").every(may), `${p.l} (${p.m}) -> ${b.l} (${b.m})`);
+      assert(b.s === p.s && b.c === p.c && !b.gone && score(b) >= Math.max(score(p), p.q ?? 0) + GAIN && !["estimate", "none", "plant"].includes(b.k), `${p.l} -> ${b.l}`);
     }
     assert(n > 700, `${n} suggestions`);
     const of = (s, l) => index.find((p) => p.s === s && p.l === l && !p.gone);
     const better = (s, l) => betterOption(index, of(s, l))?.name ?? null;
     assert.match(better("migros", "M-Budget Salami"), /Bio.*Salami/);
     assert.match(better("coop", "Philadelphia"), /Bio.*Frischkäse/);
+    // a minimum gets one too, unless the STS once gave its label more
+    assert.match(better("migros", "Citterio Salami Milano"), /Salami/);
+    assert.equal(better("coop", "Naturafarm Kalbsbratwurst"), null, "83 of 100 in 2023");
     assert.equal(better("coop", "Coop Halloumi"), null, "paneer is no halloumi");
     assert.equal(better("migros", "Migros Bio Poulet"), null, "already the best");
+    // where a product stands: salami with salami, only rated ones, the group where a kind has too few
+    {
+      const { standing, standingText, linkTo } = await import(pathToFileURL(join(tmp, "compare.mjs")).href);
+      const shown = index.filter((p) => !p.gone), at = (s, l, a) => standing(shown, of(s, l), a);
+      const salami = at("migros", "Citterio Salami Milano");
+      assert.equal(salami.view, "salami");
+      assert(salami.of >= 20 && salami.higher > salami.of / 2 && salami.higher < salami.of && !salami.few, JSON.stringify(salami));
+      assert.match(standingText(salami, "Migros", false), /^Salami bei Migros: \d+ von \d+ haben einen höheren Wert$/);
+      assert.match(standingText({ ...salami, higher: 0 }, "Migros", true), /der höchste Wert von/);
+      assert.match(standingText({ ...salami, higher: 0 }, "Migros", false), /keiner von \d+ hat einen höheren/);
+      assert.equal(linkTo(of("migros", "Citterio Salami Milano")).split("#")[0], "/migros/salami");
+      // barn eggs stand among all eggs, not among barn eggs only
+      const barn = shown.find((p) => p.s === "coop" && p.o?.includes("bodenhaltung") && !p.o.includes("gekochte-eier") && p.p != null);
+      assert.equal(standing(shown, barn).view, "eggs");
+      let few = 0;
+      for (const p of shown) {
+        const x = standing(shown, p);
+        if (!x) continue;
+        assert(x.of >= 3 && x.higher <= x.of, p.l);
+        if (x.few) few++, assert.equal(x.view, p.c, p.l);
+        else assert(p.o?.includes(x.view) || x.view === p.c, `${p.l}: ${x.view}`);
+        assert(!["fish", "none", "plant"].includes(p.k), p.l);
+      }
+      assert(few > 300, `${few} fall back to the group`);
+    }
     for (const p of index.filter((x) => /laktosefrei/i.test(x.l))) {
       const b = betterOption(index, p);
       if (b) assert.match(b.name + b.product.l, /laktosefrei|lactose|free from|aha/i, `${p.l} -> ${b.name}`);

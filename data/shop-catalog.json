@@ -12179,16 +12179,16 @@
    "examples": "Migros Bio Frischkäse nature 120 g",
    "packName": "Migros Bio Frischkäse nature",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Übernommen von der Milch.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Schweizer Bio-Milch laut Produktangaben. Übernommen von der Milch.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613269741398"
    ],
@@ -16951,7 +16951,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "kaesesandwich"
+   ],
    "search": "Anna's Best Sandwich Gruyère (235 g)"
   },
   {
@@ -17055,7 +17057,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": null,
    "image": {
     "ean": "7613404831342",
@@ -17090,7 +17094,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "lachssandwich"
+   ],
    "search": "Anna's Best ASC Sandwich Lachs 190 g (Artikel 130431100000)",
    "fish": {
     "code": "+-",
@@ -17236,7 +17242,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "kaesesandwich"
+   ],
    "search": null,
    "image": {
     "ean": "7613404265567",
@@ -17269,7 +17277,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "kaesesandwich"
+   ],
    "search": "Bio Anna's Best Vegi Bagel mit Randen (155 g)"
   },
   {
@@ -17296,7 +17306,9 @@
     "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": "Betty Bossi Silser Fleischkäse 180 g (coop.ch Art. 3407142)"
   },
   {
@@ -17325,7 +17337,9 @@
     "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": "Butterweggli Fleischkäse (0580984004954, erfasst 2024, Gewichtsartikel) | Bürli Fleischkäse (7627538466325, erfasst 2026) | Bürli Salami (7627538466332, erfasst 2026)",
    "image": {
     "ean": "0580984004954",
@@ -17358,7 +17372,9 @@
     "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": "Betty Bossi Nussbrot Hobelfleisch & Käse 160 g (coop.ch Art. 6690852)"
   },
   {
@@ -17386,7 +17402,9 @@
     "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": "Sandwich triangle Bœuf (7627536616395, erfasst 2024) | Roasted Beef (7610846044064, erfasst 2017)",
    "image": {
     "ean": "7610846044064",
@@ -17419,7 +17437,9 @@
     "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": "Baguette au roastbeef nature (0581693008509, erfasst 2023)",
    "image": {
     "ean": "0581693008509",
@@ -17453,7 +17473,9 @@
     "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": "XXL Beef Burger (7624841016834, erfasst 2022) | XXL-Burger (0627830743930, erfasst 2024)",
    "image": {
     "ean": "0627830743930",
@@ -17485,7 +17507,9 @@
     "https://world.openfoodfacts.org/product/7627537126701"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": "Prix Garantie Cheese Burger (7627537126701, erfasst 2025)"
   },
   {
@@ -17512,7 +17536,9 @@
     "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": "Prix Garantie Cheese Burger (4032943700156, erfasst 2024)",
    "image": {
     "ean": "4032943700156",
@@ -17680,7 +17706,9 @@
     "https://www.coop.ch/content/dam/taten-statt-worte/TatenstattWorte_Relaunch/Hintergruende/labels-und-richtlinien/richtlinie-nachhaltige-beschaffung-de.pdf"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "lachssandwich"
+   ],
    "search": "Saumon (7624841093866, erfasst 2019) | sandwich saumon (7624841094313, 2021) | Polard Bread Salmon (7624841093859, 2020) | Sandwich al salmone (2380841093866, 2022)",
    "image": {
     "ean": "7624841093866",
@@ -18289,7 +18317,9 @@
     "https://world.openfoodfacts.org/product/7610029210477"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "kaesesandwich"
+   ],
    "search": null,
    "image": {
     "ean": "7610029210477",
@@ -18358,7 +18388,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": "Migros Daily Ciabatta Pastrami (240 g)"
   },
   {
@@ -18385,7 +18417,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": "M-Budget Sandwich mit Salami (165 g)"
   },
   {
@@ -19718,7 +19752,9 @@
     "https://migipedia.migros.ch/de/annas-best-kalbsgeschnetzeltes-an-pilzsauce-mit-nudeln"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -20028,7 +20064,9 @@
     "https://migipedia.migros.ch/de/migros-daily-xxl-carbonara"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischmenues"
+   ],
    "search": null
   },
   {
@@ -20054,7 +20092,9 @@
     "https://migipedia.migros.ch/de/frisch-zubereitet-spaetzli-mit-rind"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null
   },
   {
@@ -20446,16 +20486,16 @@
    "examples": "Bio Ravioli alla Napoletana mit Fleischfüllung 435 g",
    "packName": "Migros Bio Ravioli alla Napoletana (Dose)",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 31,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 22,
    "aliScore": null,
-   "ratedAs": "RAUS, Rind, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "ratedAs": "Knospe (Bio-Suisse), Rind",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Rindfleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/bio-ravioli-alla-napoletana-mit-fleischfuellung",
     "https://migipedia.migros.ch/de/forum/allgemein/migros-biolabel-schlechter-als-das-knospebiosuisse"
@@ -20531,7 +20571,9 @@
     "https://migipedia.migros.ch/de/m-classic-fleischbraetkuegeli-154010200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -20571,7 +20613,9 @@
     "https://migipedia.migros.ch/de/m-budget-pastetenfuellung-mit-champignons-und-fleisch"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -20604,7 +20648,9 @@
     "https://migipedia.migros.ch/de/malbuner-hackbraten-schweizer-fleisch"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischkonserven"
+   ],
    "search": null,
    "links": [
     {
@@ -20642,7 +20688,9 @@
     "https://migipedia.migros.ch/de/malbuner-fleischkaese-mit-kalbfleisch-154023000000"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischkonserven"
+   ],
    "search": null,
    "links": [
     {
@@ -20715,7 +20763,9 @@
     "https://migipedia.migros.ch/de/cow-brand-corned-beef-154001200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fleischkonserven"
+   ],
    "search": null,
    "links": [
     {
@@ -20752,7 +20802,9 @@
     "https://migipedia.migros.ch/de/simmenthal-rindfleisch-in-gelee-154002500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fleischkonserven"
+   ],
    "search": null,
    "links": [
     {
@@ -20814,16 +20866,16 @@
    "examples": "Bio Gerstensuppe 500 ml",
    "packName": "Migros Bio Gerstensuppe",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 30,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 17,
    "aliScore": null,
-   "ratedAs": "RAUS, Schwein, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "ratedAs": "Knospe (Bio-Suisse), Schwein",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/bio-gerstensuppe",
     "https://migipedia.migros.ch/de/forum/allgemein/migros-biolabel-schlechter-als-das-knospebiosuisse"
@@ -21735,7 +21787,9 @@
     "https://world.openfoodfacts.org/product/7627535411069"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischmenues"
+   ],
    "search": null,
    "links": [
     {
@@ -22321,7 +22375,9 @@
     "https://world.openfoodfacts.org/product/7610800018223"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -23463,7 +23519,9 @@
     "https://www.findus.ch/de-ch/produkte/plaetzli/plaetzli-kaese"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -23496,7 +23554,9 @@
     "https://www.aldi-suisse.ch/de/produkt/alpina-pouletfleischkaese-000000000287842002"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fleischkonserven"
+   ],
    "search": null,
    "links": [
     {
@@ -23568,7 +23628,9 @@
     "https://www.findus.ch/de-ch/produkte/gratins-gerichte/cannelloni-fiorentina"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": "Findus Cannelloni Fiorentina, 600 g (Lidl Artikel 5106385)",
    "links": [
     {
@@ -23601,7 +23663,9 @@
     "https://www.findus.ch/de-ch/produkte/plaetzli/plaetzli-bolognese"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -23634,7 +23698,9 @@
     "https://www.findus.ch/de-ch/produkte/plaetzli/plaetzli-kaese"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": "Findus Plätzli Käse (Lidl Artikel 0002855)",
    "links": [
     {
@@ -23783,7 +23849,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/20073/s/pastagerichte-0183613/"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": "Chef Select Spaghetti bolognese, 350 g (EAN 20162986)",
    "links": [
     {
@@ -24122,7 +24190,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13528/s/buerger-schwaebische-maultaschen-7701096/"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": "Bürger Schwäbische Maultaschen vegan, Poulet, Gemüse (Lidl Artikel 7701096)",
    "links": [
     {
@@ -24371,7 +24441,9 @@
     "https://www.denner.ch/de/aktionen-und-sortiment/mmmh-spaghetti-alla-bolognese~p905680"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": "Mmmh Spaghetti alla bolognese, 350 g (EAN 7610029221831)"
   },
   {
@@ -24502,7 +24574,9 @@
     "https://world.openfoodfacts.org/product/7610029192513"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": "Mmmh Fiori pesto rosso, 250 g (EAN 7610029192513)",
    "image": {
     "ean": "7610029192513",
@@ -24656,7 +24730,9 @@
     "https://world.openfoodfacts.org/product/7610162330490"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischmenues"
+   ],
    "search": null,
    "links": [
     {
@@ -24783,7 +24859,9 @@
     "https://migipedia.migros.ch/de/130340700000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaesesalat"
+   ],
    "search": "Migros Daily Bowl Gemüse & Bohnen mit Hüttenkäse & Edamame (290 g) | Migros Daily Muhammara Style Bowl mit Safran-Tabouleh & Tzatziki (300 g) | Migros Daily Bowl Gemüse & Bohnen mit Hüttenkäse & Edamame 290 g | Migros Daily Muhammara Style Bowl mit Safran-Tabouleh & Tzatziki 300 g",
    "image": {
     "ean": "7623186644603",
@@ -24880,7 +24958,9 @@
     "https://migipedia.migros.ch/de/131352300000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaesesalat"
+   ],
    "search": "Migros Daily Salatbowl Tomaten & Mozzarella (295 g) | Migros Daily Salatbowl Tomaten & Mozzarella 295 g"
   },
   {
@@ -24939,7 +25019,9 @@
     "https://migipedia.migros.ch/de/131362100000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaesesalat"
+   ],
    "search": "Migros Daily Salatbowl Griechisch (300 g) | Migros Daily Salatbowl Greek mit Feta & schwarzen Oliven (330 g) | Migros Daily Salatbowl Protein mit Edamame, Quinoa & Feta (190 g) | Migros Daily Bowl Lentil & Pumpkin (290 g) | Migros Daily Greek Orzo (210 g) | Migros Daily Salatbowl Griechisch 300 g | Migros Daily Salatbowl Greek mit Feta & schwarzen Oliven 330 g | Migros Daily Salatbowl Protein mit Edamame, Quinoa & Feta 190 g | Migros Daily Bowl Lentil & Pumpkin 290 g | Migros Daily Greek Orzo 210 g",
    "image": {
     "ean": "7613404863879",
@@ -25002,7 +25084,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fischsalat"
+   ],
    "search": "Migros Daily Smoked Salmon Bowl mit Hülsenfrüchten, Hüttenkäse & Ei (300 g) | Migros Daily Smoked Salmon Bowl mit Hülsenfrüchten, Hüttenkäse & Ei 300 g"
   },
   {
@@ -25056,7 +25140,9 @@
     "https://migipedia.migros.ch/de/130324800000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaesesalat"
+   ],
    "search": "Migros Griechischer Salat Balsamico Dressing (300 g) | Migros Griechischer Salat Balsamico Dressing 300 g",
    "image": {
     "ean": "7613404238028",
@@ -25116,7 +25202,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaesesalat"
+   ],
    "search": "Migros Salat Schinken & Gruyère (260 g) | Migros Salat Schinken & Gruyère 260 g"
   },
   {
@@ -25210,7 +25298,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "eiersalat"
+   ],
    "search": "Migros Country Salat French Dressing (320 g) | Migros Deluxe Salad French Dressing (Nüsslisalat mit Ei, 170 g) | Migros Country Salat French Dressing 320 g | Migros Deluxe Salad French Dressing 170 g",
    "links": [
     {
@@ -25242,7 +25332,9 @@
     "https://migipedia.migros.ch/de/130340500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaesesalat"
+   ],
    "search": "Neni Zaatar-Bulgur & Tzatziki Salat (200 g) | Neni Zaatar-Bulgur & Tzatziki Salat 200 g"
   },
   {
@@ -25353,7 +25445,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fischsalat"
+   ],
    "search": "Anna's Best Crevettensalat (190 g) | Anna's Best Crevettensalat 190 g",
    "links": [
     {
@@ -25518,7 +25612,9 @@
     "https://images.openfoodfacts.org/images/products/762/753/668/2826/1.jpg"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "kaesesalat"
+   ],
    "search": "Betty Bossi Caprese, Mischsalat mit Tomaten und Mozzarella 230 g plus Sauce 50 g (EAN 7627536682826) | Betty Bossi Caprese 230 g + Sauce 50 g",
    "image": {
     "ean": "7627536682826",
@@ -25610,7 +25706,9 @@
     "https://images.openfoodfacts.org/images/products/762/484/186/2042/3.jpg"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaesesalat"
+   ],
    "search": "Coop Greek Salad 305 g, Mischsalat mit Gemüse, Weichkäse, Oliven und Salatsauce (EAN 7624841862042, Hersteller Eisberg AG)",
    "image": {
     "ean": "7624841862042",
@@ -25645,7 +25743,9 @@
     "https://images.openfoodfacts.org/images/products/762/753/493/4569/3.jpg"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "eiersalat"
+   ],
    "search": "Coop Mischsalat & Ei 200 g (EAN 7627534934569, Linie «freshly made with love», 6.95 Fr.)",
    "assigned": true,
    "image": {
@@ -25752,7 +25852,9 @@
     "https://images.openfoodfacts.org/images/products/762/753/804/9337/1.jpg"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "eiersalat"
+   ],
    "search": "Coop Salade Niçoise 260 g (EAN 7627538049337, Etikett 2025, 8.95 Fr.)"
   },
   {
@@ -25969,7 +26071,9 @@
     "https://images.openfoodfacts.org/images/products/761/337/917/1368/2.jpg"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fischsalat"
+   ],
    "search": "Coop Crevettencocktail 200 g, Crevettenerzeugnis mit Sauce (EAN 7613379171368, früher Qualité & Prix)",
    "image": {
     "ean": "7613379171368",
@@ -26037,7 +26141,9 @@
     "https://images.openfoodfacts.org/images/products/406/146/383/0012/4.jpg"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "kaesesalat"
+   ],
    "search": null
   },
   {
@@ -26100,7 +26206,9 @@
     "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5109620_SaladBowlGreek_KI_PSXX.jpg"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "kaesesalat"
+   ],
    "search": "Chef Select Salad Bowl Greek mit Salatkäse, Portion, 300 g (Artikel 5109620 «Nicoise / Greek Salad Bowl») | Lidl Chef Select Salad Bowl Greek 300 g (Art. 5109620)",
    "links": [
     {
@@ -26208,7 +26316,9 @@
     "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5114148_FrischerSalatmitGruyereSchinkenE_PSXXi.jpg"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "eiersalat"
+   ],
    "search": "Chef Select Salad Box Gruyère-Schinken mit French Dressing, 300 g (Artikel 5114148) | Lidl Chef Select Salad Box Gruyère-Schinken 300 g (Art. 5114148)",
    "links": [
     {
@@ -26527,7 +26637,9 @@
     "https://images.openfoodfacts.org/images/products/761/002/919/2094/5.jpg"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fischsalat"
+   ],
    "search": "Denner Mmmh to go Crevettensalat 200 g",
    "image": {
     "ean": "7610029192094",
@@ -26874,7 +26986,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaesesnacks"
+   ],
    "search": "Boule d'or Pao de queijo Appenzeller 340 g (tiefgekühlt) | Boule d'or Pao de queijo Appenzeller 340 g (Migros Art. 160102500000)",
    "links": [
     {
@@ -26912,7 +27026,9 @@
     "https://migipedia.migros.ch/de/m-budget-mozzarella-sticks-mit-red-pepper-dip"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaesesnacks"
+   ],
    "search": "M-Budget Mozzarella Sticks mit Red Pepper Dip 250 g, 10 Stück (tiefgekühlt) | M-Budget Mozzarella Sticks mit Red Pepper Dip 250 g (Migros Art. 160139100000)",
    "links": [
     {
@@ -26978,7 +27094,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaesesnacks"
+   ],
    "search": "M-Classic Crispy & Cheesy Mozzarella Sticks 170 g (gekühlt) | M-Classic Crispy & Cheesy Mozzarella Sticks 170 g (Migros Art. 200704500000)",
    "links": [
     {
@@ -27379,7 +27497,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "quiche"
+   ],
    "search": "M-Budget Chäs-Chüechli 560 g (tiefgekühlt) | M-Budget Chäs-Chüechli 560 g (Migros Art. 160123600000)",
    "links": [
     {
@@ -27415,7 +27535,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "quiche"
+   ],
    "search": "M-Classic Chäs-Chüechli 4 x 70 g (tiefgekühlt) | M-Classic Chäs-Chüechli 12 x 70 g (tiefgekühlt) | M-Classic Spinat-Chüechli 4 x 70 g (tiefgekühlt) | M-Classic Champignons-Chüechli 4 x 70 g (tiefgekühlt) | M-Classic Chäs-Chüechli 4 x 70 g (Migros Art. 160123000000) | M-Classic Chäs-Chüechli 12 x 70 g (Migros Art. 160123100000) | M-Classic Spinat-Chüechli 4 x 70 g (Migros Art. 160176000000) | M-Classic Champignons-Chüechli 4 x 70 g (Migros Art. 160110500000)",
    "links": [
     {
@@ -27466,7 +27588,9 @@
     "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "quiche"
+   ],
    "search": "M-Classic Gruyère-Chüechli 4 x 70 g (tiefgekühlt) | M-Classic Gruyère-Chüechli 4 x 70 g (Migros Art. 160188100000)",
    "links": [
     {
@@ -27589,7 +27713,9 @@
     "https://www.coop.ch/fr/nourriture/surgeles/plats-cuisines/plus-de-plats-surgeles/mini-ramequins-gourmet/p/7311035"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "quiche"
+   ],
    "search": "Mini-ramequins Gourmet 260 g: Käse, Zwiebel-Speck, Spinat (coop.ch Art. 7311035) | Mini-ramequins Gourmet 260 g (coop.ch Art. 7311035)",
    "links": [
     {
@@ -27692,7 +27818,9 @@
     "https://www.coop.ch/en/food/frozen/ready-made-products/more-frozen-meals/prix-garantie-mozzarella-sticks/p/6536814"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "kaesesnacks"
+   ],
    "search": "Prix Garantie Mozzarella Sticks 250 g mit Peperonisauce (coop.ch Art. 6536814) | Prix Garantie Mozzarella Sticks 250 g (coop.ch Art. 6536814)",
    "links": [
     {
@@ -27876,7 +28004,9 @@
     "https://world.openfoodfacts.org/product/7627535480201"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "quiche"
+   ],
    "search": "Champignons-Chüechli 4 x 70 g, 280 g (coop.ch Art. 6538242) | Spinat-Chüechli 4 x 70 g (coop.ch Art. 7080235; Open Food Facts 7627535480201, Foto 2023) | Spinat-Chüechli 6 x 70 g, 420 g (coop.ch Art. 6561723) | Qualité & Prix Champignons-Chüechli 4 x 70 g, 280 g (coop.ch Art. 6538242) | Qualité & Prix Spinat-Chüechli 4 x 70 g (coop.ch Art. 7080235) | Qualité & Prix Spinat-Chüechli 6 x 70 g, 420 g (coop.ch Art. 6561723)",
    "links": [
     {
@@ -27916,7 +28046,9 @@
     "https://www.coop.ch/fr/nourriture/plats-cuisines-surgeles/plats-cuisines-surgeles/amuse-bouches-surgeles/ramequins-au-fromage-surgeles-20x70g/p/6554293"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "quiche"
+   ],
    "search": "Chäs-Chüechli 4 x 70 g, 280 g (coop.ch Art. 7080234) | Chäs-Chüechli TK 12 x 70 g, 840 g (coop.ch Art. 6554291) | Chäs-Chüechli TK 20 x 70 g, 1400 g (coop.ch Art. 6554293) | Qualité & Prix Chäs-Chüechli 4 x 70 g, 280 g (coop.ch Art. 7080234) | Qualité & Prix Chäs-Chüechli 12 x 70 g, 840 g (coop.ch Art. 6554291) | Qualité & Prix Chäs-Chüechli 20 x 70 g, 1400 g (coop.ch Art. 6554293)",
    "links": [
     {
@@ -27982,7 +28114,9 @@
     "https://www.coop.ch/fr/nourriture/plats-cuisines-surgeles/plats-cuisines-surgeles/amuse-bouches-surgeles/prix-garantie-ramequins-au-fromage-16x70g/p/6706831"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "quiche"
+   ],
    "search": "Prix Garantie Chäs-Chüechli 16 x 70 g, 1120 g (coop.ch Art. 6706831)",
    "links": [
     {
@@ -28596,7 +28730,9 @@
     "https://images.openfoodfacts.org/images/products/761/002/913/7903/8.jpg"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "quiche"
+   ],
    "search": "Denner Chäs-Chüechli / Ramequins, 8 Stück (1 Stück ca. 70 g) | Denner Chäs-Chüechli / Ramequins 8 Stück",
    "image": {
     "ean": "7610029137903",
@@ -29190,7 +29326,9 @@
     "https://migipedia.migros.ch/de/bio-sauce-cinque-pi"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pastasauce"
+   ],
    "search": "Bio Sauce Cinque Pi 280 ml (Art. 130607200000)",
    "links": [
     {
@@ -30425,7 +30563,9 @@
     "https://world.openfoodfacts.org/product/7610800016816"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pastasauce"
+   ],
    "search": "Coop Tomatensauce mit gehacktem Rindfleisch 210 g (Art. 3020319)",
    "links": [
     {
@@ -30459,7 +30599,9 @@
     "https://www.coop.ch/en/food/pantry/pasta-warm-sauces/pesto-pasta-sauces/tomato-sauce-with-meat/fine-food-salsa-luganiga/p/6878012"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pastasauce"
+   ],
    "search": "Fine Food Sugo alla Toscana 280 g (Art. 5800661) | Fine Food Tomatensauce Amatriciana 280 g (Art. 5800648) | Fine Food Salsa Luganiga 280 g (Art. 6878012)",
    "links": [
     {
@@ -30894,7 +31036,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/pastasaucen-warme-saucen/saucen-gemischt/thomy-hollandaise-lactosefrei/p/7337539"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": "THOMY Les Sauces Hollandaise 300 ml (Art. 7241856) | THOMY Hollandaise 250 ml (Art. 3022359) | THOMY Hollandaise im Glas 250 ml (Art. 6711494) | THOMY Hollandaise laktosefrei 250 ml (Art. 7337539)",
    "links": [
     {
@@ -31278,7 +31422,9 @@
     "https://www.aldi-suisse.ch/de/produkt/barilla-sauce-ricotta-000000000290560002"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastasauce"
+   ],
    "search": "Barilla Sauce Ricotta 400 g (Aldi-Artikel 290560002)",
    "links": [
     {
@@ -31311,7 +31457,9 @@
     "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/800/3318f77f-90b8-43e1-8ca2-8e9b7a4c2f65/Sugo%20Frischkse"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastasauce"
+   ],
    "search": "Cucina Sugo, Frischkäse 475 g (Aldi-Artikel 631644003)",
    "links": [
     {
@@ -31388,7 +31536,9 @@
     "https://images.openfoodfacts.org/images/products/761/110/006/4750/9.jpg"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": "Knorr Saucen Trio, Rahm 90 g (3 Beutel, Aktion ab 21.12.2026) | Knorr Saucen Trio, Rahm 90 g (Aldi-Artikel 513108002)"
   },
   {
@@ -31678,7 +31828,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13584/s/barilla-bolognese-ricotta-sauce-0003353/"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastasauce"
+   ],
    "search": "Barilla Ricotta Sauce 400 g (Lidl-Artikel 0003353)",
    "links": [
     {
@@ -31792,7 +31944,9 @@
     "https://thomy.ch/de/produkte/warme-saucen/bearnaise-sauce/"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": "Thomy Sauce Béarnaise 250 ml (Bild im Lidl-Artikel «Thomy Sauce diverse Sorten») | Thomy Sauce Béarnaise 250 ml (Lidl-Artikel 0001868)",
    "links": [
     {
@@ -31932,7 +32086,9 @@
     "https://world.openfoodfacts.org/product/7616800800165"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "gemuesegerichte"
+   ],
    "search": "M-Classic Linsen mit Speck 440 g (Artikel 157232000000, GTIN 7616800800165) | M-Classic Linsen mit Speck 880 g (Artikel 157230000000, GTIN 7616800800172) | M-Classic Linsen mit Speck 440 g (Artikel 157232000000) | M-Classic Linsen mit Speck 880 g (Artikel 157230000000)",
    "links": [
     {
@@ -31976,7 +32132,9 @@
     "https://world.openfoodfacts.org/product/22097316"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischkonserven"
+   ],
    "search": "Malbuner Fleischkäse Truten 115 g (Artikel 154018000000)",
    "links": [
     {
@@ -32016,7 +32174,9 @@
     "https://www.leparfait.ch/blog/swissness"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Le Parfait Original, Brotaufstrich mit Leber, Tube (Migros Online, Artikel 101753) | Le Parfait Original, Brotaufstrich mit Leber, Tube (Migros Online Artikel 101753)"
   },
   {
@@ -32044,7 +32204,9 @@
     "https://world.openfoodfacts.org/product/7613312483183"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Crème Sandwich, 3 Tuben im Karton (Artikel 154304700000) | Crème Sandwich, Tube (Artikel 154321600000)",
    "links": [
     {
@@ -32077,7 +32239,9 @@
     "https://world.openfoodfacts.org/product/7613312426586"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Leberpains, Tube (Artikel 154322000000, GTIN 7613312426586) | Leberpains, Tube (Artikel 154322000000)",
    "links": [
     {
@@ -32118,7 +32282,9 @@
     "https://www.coop.ch/en/food/pantry/canned-conserved/meat/bell-sliced-deli-meat/p/3021154"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Bell Delikatess Pastete 115 g (Frontfoto 2023: «Delikatess Fleischkäse»), 3 x 115 g (nur coop.ch-Snippet) | Bell Delikatess Pastete 115 g (Coop Art. 3020105) | Bell Fleischkäse Pastete 115 g (Coop Art. 3021154)",
    "links": [
     {
@@ -32227,7 +32393,9 @@
     "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischkonserven"
+   ],
    "search": "Naturaplan Bio Corned Beef 115 g (Coop Art. 3438060)",
    "links": [
     {
@@ -32260,7 +32428,9 @@
     "https://www.coop.ch/en/food/pantry/canned-conserved/meat/simmenthal/p/4768323"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fleischkonserven"
+   ],
    "search": "Simmenthal 140 g (Coop Art. 3020379) | Simmenthal 270 g (Coop Art. 4768323)",
    "links": [
     {
@@ -32296,7 +32466,9 @@
     "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/ham-cold-cuts/meat-loaf/bell-chicken-pate/p/6230168"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Bell Geflügel-Pastete 115 g (Coop Art. 6230168)",
    "links": [
     {
@@ -32328,7 +32500,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fleisch/bell-pastete-mit-kalbfleisch/p/3020106"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Bell Pastete mit Kalbfleisch 115 g (Coop Art. 3020106)",
    "links": [
     {
@@ -32363,7 +32537,9 @@
     "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Naturaplan Bio Kalbfleisch Pastete 115 g (Coop Art. 3395939)",
    "links": [
     {
@@ -32400,7 +32576,9 @@
     "https://www.leparfait.ch/blog/swissness"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Le Parfait mit Leber (coop.ch Artikel 3022375, 4105146, 3022863; Grössen laut Suchsnippets 100 g, 200 g, 300 g) | Le Parfait Brotaufstrich mit Leber 2 x 200 g (Artikel 3434068) | Le Parfait mit Leber (Coop Art. 3022375) | Le Parfait mit Leber (Coop Art. 4105146) | Le Parfait mit Leber (Coop Art. 3022863) | Le Parfait Brotaufstrich mit Leber 2 x 200 g (Coop Art. 3434068)",
    "links": [
     {
@@ -32444,7 +32622,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/prix-garantie-gefluegelaufstrich/p/7388131"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Prix Garantie Geflügelaufstrich 115 g (Coop Art. 7388131)",
    "links": [
     {
@@ -32478,7 +32658,9 @@
     "https://www.leparfait.ch/blog/swissness"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Le Parfait Original 200 g (Tube) | Le Parfait Original 200 g, Tube (Aldi Artikel 288313)",
    "links": [
     {
@@ -32510,7 +32692,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19463/s/gefluegelaufstrich-5113361/"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Geflügelaufstrich 115 g (Lidl Artikel 5113361) | Qualité Suisse Geflügelaufstrich 115 g (Lidl Artikel 5113361)",
    "links": [
     {
@@ -32580,7 +32764,9 @@
     "https://www.leparfait.ch/blog/swissness"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Le Parfait Brotaufstrich Original mit Leber 2 x 200 g (Denner Artikel 1023512) | Le Parfait Brotaufstrich Léger mit Leber 200 g (Denner Artikel 1023513)"
   },
   {
@@ -34324,16 +34510,16 @@
    "examples": "Migros Bio Tomme 120 g, Migros Bio Tomme Vaudoise",
    "packName": "Migros Bio Tomme (Vaudoise, Rahm)",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/210521200000",
     "https://world.openfoodfacts.org/product/7613269461777"
@@ -34365,16 +34551,16 @@
    "examples": "Migros Bio Camembert 125 g, Migros Bio Brie",
    "packName": "Migros Bio Camembert und Brie",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/210502700000",
     "https://migipedia.migros.ch/de/210500806500"
@@ -50481,16 +50667,16 @@
    "examples": "Bio Salami",
    "packName": "Migros Bio Salami",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 30,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 17,
    "aliScore": null,
-   "ratedAs": "RAUS, Schwein, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Schwein",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/232300185420"
    ],
@@ -50515,16 +50701,16 @@
    "examples": "Bio Bündnerfleisch, Bio Möckli",
    "packName": "Migros Bio Bündnerfleisch und Möckli",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 31,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 22,
    "aliScore": null,
-   "ratedAs": "RAUS, Rind, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Rind",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Rindfleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/233000183300",
     "https://migipedia.migros.ch/de/233000182500"
@@ -50564,16 +50750,16 @@
    "examples": "Bio Kräuterspeck",
    "packName": "Migros Bio Kräuterspeck",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 30,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 17,
    "aliScore": null,
-   "ratedAs": "RAUS, Schwein, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Schwein",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/233110281600"
    ],
@@ -50598,16 +50784,16 @@
    "examples": "Migros Bio Coppa",
    "packName": "Migros Bio Coppa",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 30,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 17,
    "aliScore": null,
-   "ratedAs": "RAUS, Schwein, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Schwein",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186208751"
    ],
@@ -50638,16 +50824,16 @@
    "examples": "Migros Bio Rohschinken",
    "packName": "Migros Bio Rohschinken",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 30,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 17,
    "aliScore": null,
-   "ratedAs": "RAUS, Schwein, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Schwein",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186728013"
    ],
@@ -64438,7 +64624,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21212/s/streichleberwurst-mettwurst-5114305/category/58/"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -94826,16 +95014,16 @@
    "examples": "Demi crème bio, Crème entière, Vollrahm",
    "packName": "Migros Bio Rahm",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://corporate.migros.ch/en/news/migros-focuses-on-swiss-organic-farming",
     "https://world.openfoodfacts.org/product/7613404615638",
@@ -97270,16 +97458,16 @@
    "examples": "Aha Vollmilch, Lait entier bio sans lactose",
    "packName": "aha! Bio Milch laktosefrei",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613404710432",
     "https://world.openfoodfacts.org/product/7613404890448"
@@ -112758,16 +112946,16 @@
    "examples": "Migros Bio Knöpfli mit Ei",
    "packName": "Migros Bio Knöpfli mit Ei",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "SEHR_GUT",
+   "points": 6,
    "aliScore": null,
-   "ratedAs": "RAUS, Eier, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Eier (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Eier",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Eier (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/bio-knoepfli-mit-ei",
     "https://world.openfoodfacts.org/product/7623186686399",
@@ -114299,16 +114487,16 @@
    "examples": "Migros Bio Haselnuss-Stängeli Vollkorn, Migros Bio Choco Cookies, Migros Bio Zwieback",
    "packName": "Migros Bio Nuss-Stängeli Vollkorn, Choco Cookies und Zwieback",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7617400037623",
     "https://world.openfoodfacts.org/product/7617400037784",
@@ -114716,7 +114904,9 @@
     "https://world.openfoodfacts.org/product/4104420112209"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "gemuesegerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -114743,12 +114933,14 @@
    "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
    "basis": null,
    "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (EU-Bio), Milchprodukte (Schweizer Bio ohne Knospe). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte).",
+   "note": "Laut Produktangaben: Milchprodukte (EU-Bio), Milchprodukte (Schweizer Bio, Migros-Richtlinie). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613404636800"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "risotto"
+   ],
    "search": null,
    "image": {
     "ean": "7613404636800",
@@ -114824,7 +115016,9 @@
     "https://world.openfoodfacts.org/product/7613404738948"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "kaesesandwich"
+   ],
    "search": null,
    "image": {
     "ean": "7613404738948",
@@ -114842,16 +115036,16 @@
    "examples": "Migros Bio Gruyère-Plätzli",
    "packName": "Migros Bio Gruyère-Plätzli",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Eier (Schweizer Bio ohne Knospe), Milchprodukte (Schweizer Bio ohne Knospe). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte). Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Eier (Schweizer Bio, Migros-Richtlinie), Milchprodukte (Schweizer Bio, Migros-Richtlinie). Gezeigt ist die schlechteste dieser Zutaten (Milchprodukte).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312339350"
    ],
@@ -115020,7 +115214,9 @@
     "https://world.openfoodfacts.org/product/4104420212794"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": null,
    "links": [
     {
@@ -115061,7 +115257,9 @@
     "https://www.coop.ch/de/lebensmittel/brot-backwaren/baeckerei/bio-tessinerbrot/p/7180433"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -115913,7 +116111,9 @@
     "https://world.openfoodfacts.org/product/7624841549233"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "dips"
+   ],
    "search": null,
    "image": {
     "ean": "7624841549233",
@@ -117460,7 +117660,9 @@
     "https://world.openfoodfacts.org/product/7617100231147"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischmenues"
+   ],
    "search": "Schweinefilet im Teig",
    "image": {
     "ean": "7617100231147",
@@ -117587,7 +117789,9 @@
     "https://world.openfoodfacts.org/product/7613404147542"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "lachssandwich"
+   ],
    "search": "Sandwich Daily saumon fumé | Baguette mit Lachs",
    "image": {
     "ean": "7613404342992",
@@ -117654,7 +117858,9 @@
     "https://world.openfoodfacts.org/product/7613404890806"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "lachssandwich"
+   ],
    "search": "Baguette Salmon | Roll saumon fumé",
    "fish": {
     "code": "+-",
@@ -118070,7 +118276,9 @@
     "https://world.openfoodfacts.org/product/7610848973126"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -121124,7 +121332,9 @@
     "https://world.openfoodfacts.org/product/7627538438285"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fischsalat"
+   ],
    "search": null,
    "fish": {
     "code": "?-",
@@ -121294,7 +121504,9 @@
     "https://world.openfoodfacts.org/product/0581730006956"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "lachssandwich"
+   ],
    "search": null,
    "image": {
     "ean": "0581730006956",
@@ -123482,7 +123694,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13516/s/traditionelle-fertiggerichte-0085644/category/170/"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": "Traditionelle Fertiggerichte",
    "links": [
     {
@@ -123949,7 +124163,9 @@
     "https://world.openfoodfacts.org/product/7610029202588"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischmenues"
+   ],
    "search": null,
    "image": {
     "ean": "7610029202588",
@@ -123981,7 +124197,9 @@
     "https://world.openfoodfacts.org/product/8004030915022"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischkonserven"
+   ],
    "search": null,
    "image": {
     "ean": "8004030915022",
@@ -124081,7 +124299,9 @@
     "https://world.openfoodfacts.org/product/7610029214451"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "lachssandwich"
+   ],
    "search": null,
    "image": {
     "ean": "7610029214451",
@@ -124848,7 +125068,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15724/s/terra-natura-butterbrezel-5110979/category/55/"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -124989,7 +125211,9 @@
     "https://world.openfoodfacts.org/product/7610032000010"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -125758,7 +125982,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15414/s/leberwurst-blutwurst-0001893/category/58/"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -125892,7 +126118,9 @@
     "https://world.openfoodfacts.org/product/7610100166853"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -125930,7 +126158,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21109/s/le-patron-apero-teller-hauspastete-5113009/category/170/"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -127267,7 +127497,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16479/s/buerger-schwaebische-maultaschen-7701090/category/170/"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -127299,7 +127531,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13516/s/traditionelle-fertiggerichte-0085644/category/170/"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": "Traditionelle Fertiggerichte",
    "links": [
     {
@@ -127433,7 +127667,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19646/s/gemuesemischungen-bohnen-mit-speck-0204530/category/67/"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "gemuesegerichte"
+   ],
    "search": "Gemüsemischungen / Bohnen mit Speck",
    "links": [
     {
@@ -127533,7 +127769,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14786/s/pfannengerichte-0012045/category/67/"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "risotto"
+   ],
    "search": "Pfannengerichte",
    "links": [
     {
@@ -127566,7 +127804,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13852/s/plaetzli-spinat-5106783/category/67/"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -127602,7 +127842,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15577/s/risotto-6001161/category/61/"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "risotto"
+   ],
    "search": null,
    "links": [
     {
@@ -127634,7 +127876,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14200/s/fertignudeln-6001772/category/61/"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -127666,7 +127910,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15721/s/antipasti-0166211/category/170/"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "kaesesalat"
+   ],
    "search": null,
    "links": [
     {
@@ -127771,7 +128017,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13513/s/weggli-0002491/category/170/"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fleischsandwich"
+   ],
    "search": null,
    "links": [
     {
@@ -128399,7 +128647,9 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21272/s/knorr-supreme-morchel-sauce-1800725/category/61/"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": null,
    "links": [
     {
@@ -128432,7 +128682,9 @@
     "https://www.galaxus.ch/en/s7/product/knorr-supreme-morel-sauce-warm-sauces-10147114"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": null,
    "links": [
     {
@@ -128466,7 +128718,9 @@
     "https://world.openfoodfacts.org/product/7611100052979"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": null,
    "links": [
     {
@@ -128499,7 +128753,9 @@
     "https://world.openfoodfacts.org/product/7611100064743"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": null,
    "links": [
     {
@@ -128533,7 +128789,9 @@
     "https://world.openfoodfacts.org/product/7611100179751"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": null,
    "links": [
     {
@@ -128973,7 +129231,9 @@
     "https://www.aldi-suisse.ch/de/produkt/bio-knusperscheiben-tomate-kaese-sesam-000000000721691004"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -129192,7 +129452,9 @@
     "https://world.openfoodfacts.org/product/4061459593594"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -129591,7 +129853,9 @@
     "https://www.aldi-suisse.ch/de/produkt/panetteria-butterbrezel-000000000000469172"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -131666,7 +131930,9 @@
     "https://world.openfoodfacts.org/product/7613030013648"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -131705,7 +131971,9 @@
     "https://world.openfoodfacts.org/product/7613030013600"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -131743,7 +132011,9 @@
     "https://www.aldi-suisse.ch/de/produkt/la-finesse-gefuellte-plaetzli-kaese-000000000287832003"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -131775,7 +132045,9 @@
     "https://www.aldi-suisse.ch/de/produkt/la-finesse-gefuellte-plaetzli-bolognese-000000000287832004"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -132028,7 +132300,9 @@
     "https://www.aldi-suisse.ch/de/produkt/all-seasons-rahmspinat-000000000000664674"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "gemuesegerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -132094,7 +132368,9 @@
     "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-krautspezialitaeten-sauerkraut-mit-speck-verfeinert-000000000269131001"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "gemuesegerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -132197,7 +132473,9 @@
     "https://world.openfoodfacts.org/product/3838471037839"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -132287,7 +132565,9 @@
     "https://www.aldi-suisse.ch/de/produkt/wonnemeyer-kirschpaprika-gelbe-kirschpaprika-mit-frischkaese-000000000204376004"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "antipasti"
+   ],
    "search": null,
    "links": [
     {
@@ -132327,7 +132607,9 @@
     "https://www.aldi-suisse.ch/de/produkt/no-brand-roesti-snack-gruyere-000000000000680274"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "kaesesnacks"
+   ],
    "search": null,
    "links": [
     {
@@ -134362,7 +134644,9 @@
     "https://www.coop.ch/de/lebensmittel/brot-backwaren/haltbare-brote/toastbrote-buns/buttertoast/p/7512439"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -135373,7 +135657,9 @@
     "https://www.coop.ch/de/lebensmittel/brot-backwaren/teig-tortenboden/tortenboden-pastetli/betty-bossi-butterpastetli/p/5836746"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "butterteig"
+   ],
    "search": null,
    "links": [
     {
@@ -135413,7 +135699,9 @@
     "https://www.coop.ch/de/lebensmittel/brot-backwaren/teig-tortenboden/tortenboden-pastetli/aemmitaler-butterpastetli-2-stueck/p/4423439"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "butterteig"
+   ],
    "search": null,
    "links": [
     {
@@ -162917,7 +163205,9 @@
     "https://www.coop.ch/de/lebensmittel/brot-backwaren/kuchen-suessgebaeck/kuchen-toertchen/suter-pate-vaudois/p/6637490"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -162950,7 +163240,9 @@
     "https://world.openfoodfacts.org/product/7610026007711"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -162989,7 +163281,9 @@
     "https://world.openfoodfacts.org/product/7613312247174"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -163740,7 +164034,9 @@
     "https://world.openfoodfacts.org/product/7627535696831"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -164043,7 +164339,9 @@
     "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/betty-bossi-wild-hacktaetschli-mit-knoepfli/p/6166573"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fleischmenues"
+   ],
    "search": null,
    "links": [
     {
@@ -164198,7 +164496,9 @@
     "https://world.openfoodfacts.org/product/4008366007417"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -164399,7 +164699,9 @@
     "https://world.openfoodfacts.org/product/7611100431958"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -164431,7 +164733,9 @@
     "https://www.coop.ch/de/lebensmittel/fertiggerichte/haltbare-fertiggerichte/uebrige-haltbare-fertiggerichte/maggi-quick-lunch-hoernli-kaesesauce/p/6100868"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -164464,7 +164768,9 @@
     "https://world.openfoodfacts.org/product/7613036356848"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischmenues"
+   ],
    "search": null,
    "links": [
     {
@@ -164503,7 +164809,9 @@
     "https://world.openfoodfacts.org/product/7613036356909"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -164575,7 +164883,9 @@
     "https://www.coop.ch/de/lebensmittel/fertiggerichte/haltbare-fertiggerichte/uebrige-haltbare-fertiggerichte/prix-garantie-spaghetti-tomaten-sauce-kaese/p/7320942"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -164610,7 +164920,9 @@
     "https://world.openfoodfacts.org/product/7613034329035"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "gemuesegerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -164652,7 +164964,9 @@
     "https://world.openfoodfacts.org/product/7610849537655"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "gemuesegerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -164695,7 +165009,9 @@
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fruechte-gemuese/gemuese-kartoffelprodukte/sortenreine-gemuese/schweizer-rahmspinat/p/6472956"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "gemuesegerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -164766,7 +165082,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/bouillons-gewuerze/gewuerze/gewuerzmischungen/knorr-huettenlunch-chaes-spaetzli/p/3022001"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -164801,7 +165119,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/argeta-huehnerfleisch-aufstrich-halal/p/5903005"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Argeta Hühnerfleisch Aufstrich Halal | Argeta Hühnerfleisch Aufstrich pikant",
    "links": [
     {
@@ -164849,7 +165169,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/argeta-jagdaufstrich/p/7047392"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -164881,7 +165203,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/del-maitre-mousse-gefluegel-portwein/p/7408768"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -164913,7 +165237,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/le-parfait-brotaufstrich-mit-gefluegelleber/p/3020929"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -164946,7 +165272,9 @@
     "https://world.openfoodfacts.org/product/7627535159336"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "gemuesegerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -165126,7 +165454,9 @@
     "https://world.openfoodfacts.org/product/7611100429467"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "risotto"
+   ],
    "search": null,
    "links": [
     {
@@ -165159,7 +165489,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fleisch/bego-corned-beef/p/7378596"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fleischkonserven"
+   ],
    "search": null,
    "links": [
     {
@@ -165240,7 +165572,9 @@
     "https://world.openfoodfacts.org/product/3850104020803"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "fleischkonserven"
+   ],
    "search": null,
    "links": [
     {
@@ -165273,7 +165607,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fleisch/prix-garantie-pastetenfuellung/p/3528409"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -165309,7 +165645,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/gemuese/bohnen-huelsenfruechte/bud-power-fagioli-alla-bud-spencer-mit-speck/p/7410862"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "gemuesegerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -165410,7 +165748,9 @@
     "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/fertigsalate/heringsstuecke-mit-randen-msc/p/5868410"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fischsalat"
+   ],
    "search": null,
    "links": [
     {
@@ -165552,7 +165892,9 @@
     "https://www.coop.ch/de/lebensmittel/traiteur-torten/partybrote/partybrot-rustico-mit-antipasti-tomatemozzarella/p/7162072"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "kaesesandwich"
+   ],
    "search": null,
    "links": [
     {
@@ -165919,7 +166261,9 @@
     "https://world.openfoodfacts.org/product/7630537404762"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -165963,7 +166307,9 @@
     "https://world.openfoodfacts.org/product/7613030013686"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -166010,7 +166356,9 @@
     "https://world.openfoodfacts.org/product/7613030013525"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -166049,7 +166397,9 @@
     "https://world.openfoodfacts.org/product/7610314366216"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "kaesesnacks"
+   ],
    "search": null,
    "links": [
     {
@@ -166179,7 +166529,9 @@
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/uebrige-tiefkuehlgerichte/prix-garantie-chaes-plaetzli/p/6665606"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -166757,7 +167109,9 @@
     "https://world.openfoodfacts.org/product/7627534189457"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "riegel"
+   ],
    "search": null,
    "links": [
     {
@@ -166799,7 +167153,9 @@
     "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/getreideriegel/riegel-ohne-schokolade/prix-garantie-riegel-yogurt-strawberry-8x25g/p/7539336"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "riegel"
+   ],
    "search": null,
    "links": [
     {
@@ -167339,7 +167695,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/kalte-saucen/chutney-spezial-saucen/blue-elephant-sauce-thai-oyster/p/3698171"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": null,
    "links": [
     {
@@ -167522,7 +167880,9 @@
     "https://world.openfoodfacts.org/product/8076809525220"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pastasauce"
+   ],
    "search": null,
    "links": [
     {
@@ -167554,7 +167914,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/pastasaucen-warme-saucen/pesto-pastasaucen/sugo-pelati/mutti-salsa-parmigiano/p/7433935"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastasauce"
+   ],
    "search": null,
    "links": [
     {
@@ -167587,7 +167949,9 @@
     "https://www.coop.ch/de/lebensmittel/vorraete/pastasaucen-warme-saucen/pesto-pastasaucen/sugo-pelati/sapori-d-italia-sugo-al-mascarpone/p/7292602"
    ],
    "confidence": "low",
-   "sorts": [],
+   "sorts": [
+    "pastasauce"
+   ],
    "search": null,
    "links": [
     {
@@ -167624,7 +167988,9 @@
     "https://world.openfoodfacts.org/product/8076809530668"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "pastasauce"
+   ],
    "search": null,
    "links": [
     {
@@ -167745,7 +168111,9 @@
     "https://world.openfoodfacts.org/product/4000515007057"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "dips"
+   ],
    "search": null,
    "links": [
     {
@@ -170961,7 +171329,9 @@
     "https://migipedia.migros.ch/de/115024500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "butterteig"
+   ],
    "search": null,
    "links": [
     {
@@ -171137,7 +171507,9 @@
     "https://migipedia.migros.ch/de/115071100000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "butterteig"
+   ],
    "search": null,
    "links": [
     {
@@ -171429,7 +171801,9 @@
     "https://migipedia.migros.ch/de/102504000000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "butterteig"
+   ],
    "search": null,
    "links": [
     {
@@ -171574,7 +171948,9 @@
     "https://migipedia.migros.ch/de/111961200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -171955,7 +172331,9 @@
     "https://migipedia.migros.ch/de/111200500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "brot"
+   ],
    "search": null,
    "links": [
     {
@@ -172813,7 +173191,9 @@
     "https://migipedia.migros.ch/de/104280200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "muesli"
+   ],
    "search": null,
    "links": [
     {
@@ -172855,7 +173235,9 @@
     "https://migipedia.migros.ch/de/104204400000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "muesli"
+   ],
    "search": null,
    "links": [
     {
@@ -172894,7 +173276,9 @@
     "https://migipedia.migros.ch/de/104232300000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "muesli"
+   ],
    "search": null,
    "links": [
     {
@@ -172937,7 +173321,9 @@
     "https://migipedia.migros.ch/de/104268400000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "muesli"
+   ],
    "search": null,
    "links": [
     {
@@ -172973,7 +173359,9 @@
     "https://migipedia.migros.ch/de/104281500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "muesli"
+   ],
    "search": null,
    "links": [
     {
@@ -173013,7 +173401,9 @@
     "https://migipedia.migros.ch/de/104221600000"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "muesli"
+   ],
    "search": null,
    "links": [
     {
@@ -175940,7 +176330,9 @@
     "https://www.migros.ch/de/product/236711802910"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": "Rapelli Morchelpastete geschnitten, handgemacht | Rapelli Hauspastete Apéro handgemacht | Rapelli Hauspastete",
    "links": [
     {
@@ -176001,7 +176393,9 @@
     "https://www.migros.ch/de/product/236795071000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -176438,16 +176832,16 @@
    "examples": "Bio Pouletbrust",
    "packName": "Migros Bio Pouletbrust",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 23,
+   "kind": "derived",
+   "grade": "SEHR_GUT",
+   "points": 8,
    "aliScore": null,
-   "ratedAs": "RAUS, Poulet, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Poulet (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Poulet",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Poulet (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/231525586100",
     "https://www.migros.ch/de/product/231525586100"
@@ -177236,16 +177630,16 @@
    "examples": "Bio Bauernspeck Midi",
    "packName": "Migros Bio Bauernspeck",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 30,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 17,
    "aliScore": null,
-   "ratedAs": "RAUS, Schwein, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Schwein",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/233110166800",
     "https://www.migros.ch/de/product/233110166800"
@@ -177616,16 +178010,16 @@
    "examples": "Speckwürfel",
    "packName": "Migros Bio Speckwürfel",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 30,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 17,
    "aliScore": null,
-   "ratedAs": "RAUS, Schwein, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Schwein",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/233520183000",
     "https://www.migros.ch/de/product/233520183000"
@@ -186103,7 +186497,9 @@
     "https://migipedia.migros.ch/de/130921000000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fleischmenues"
+   ],
    "search": null,
    "links": [
     {
@@ -186304,7 +186700,9 @@
     "https://www.migros.ch/de/product/165014000000"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "risotto"
+   ],
    "search": null,
    "links": [
     {
@@ -186337,7 +186735,9 @@
     "https://www.migros.ch/de/product/165062200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "fish": {
     "code": "?-",
@@ -186576,7 +186976,9 @@
     "https://www.migros.ch/de/product/162050500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -186678,7 +187080,9 @@
     "https://migipedia.migros.ch/de/104446300000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "risotto"
+   ],
    "search": null,
    "links": [
     {
@@ -186761,7 +187165,9 @@
     "https://migipedia.migros.ch/de/157201700000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -186796,7 +187202,9 @@
     "https://migipedia.migros.ch/de/157202200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pastagerichte"
+   ],
    "search": "Migros Pasta Broccoli",
    "links": [
     {
@@ -186849,7 +187257,9 @@
     "https://migipedia.migros.ch/de/157202800000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "risotto"
+   ],
    "search": "Migros Risotto Asparagi",
    "links": [
     {
@@ -186899,7 +187309,9 @@
     "https://migipedia.migros.ch/de/157212700000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "risotto"
+   ],
    "search": null,
    "links": [
     {
@@ -187034,7 +187446,9 @@
     "https://migipedia.migros.ch/de/157273100000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "gemuesegerichte"
+   ],
    "search": null,
    "links": [
     {
@@ -187072,7 +187486,9 @@
     "https://migipedia.migros.ch/de/158537000000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "pasteten"
+   ],
    "search": null,
    "links": [
     {
@@ -187146,7 +187562,9 @@
     "https://www.migros.ch/de/product/131182500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "dips"
+   ],
    "search": null,
    "links": [
     {
@@ -187185,7 +187603,9 @@
     "https://www.migros.ch/de/product/131190100000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "antipasti"
+   ],
    "search": null,
    "links": [
     {
@@ -187265,7 +187685,9 @@
     "https://www.migros.ch/de/product/251322500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "dips"
+   ],
    "search": null,
    "links": [
     {
@@ -187298,7 +187720,9 @@
     "https://www.migros.ch/de/product/160180200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "kaesesnacks"
+   ],
    "search": null,
    "links": [
     {
@@ -187331,7 +187755,9 @@
     "https://www.migros.ch/de/product/160559300000"
    ],
    "confidence": "medium",
-   "sorts": [],
+   "sorts": [
+    "kaesesnacks"
+   ],
    "search": null,
    "links": [
     {
@@ -187415,7 +187841,9 @@
     "https://www.migros.ch/de/product/162540400000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -187462,7 +187890,9 @@
     "https://www.migros.ch/de/product/162540300000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -187501,7 +187931,9 @@
     "https://www.migros.ch/de/product/162510400000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "teigplaetzli"
+   ],
    "search": null,
    "links": [
     {
@@ -187883,7 +188315,9 @@
     "https://migipedia.migros.ch/de/104247500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "riegel"
+   ],
    "search": "Farmer Classic Crunchy Pretzel Schokolade | Farmer Classic Soft Brownie | Farmer Classic Soft Choc Apfel | Farmer Classic Soft Choc Kokos | Farmer Classic Soft Choc Orange | Farmer Classic Soft Cinnamon Roll | Farmer Classic Soft Joghurt | Farmer Classic Soft Milch & Erdbeer | Farmer Classic Soft Vanille & Himbeer | Farmer Soft Choc Marroni",
    "links": [
     {
@@ -187972,7 +188406,9 @@
     "https://migipedia.migros.ch/de/104292200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "riegel"
+   ],
    "search": "Farmer aha! Soft Choco Chips Peanut",
    "links": [
     {
@@ -188151,7 +188587,9 @@
     "https://migipedia.migros.ch/de/156025900000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "antipasti"
+   ],
    "search": null,
    "links": [
     {
@@ -188318,7 +188756,9 @@
     "https://migipedia.migros.ch/de/104702100000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "riegel"
+   ],
    "search": null,
    "links": [
     {
@@ -188440,7 +188880,9 @@
     "https://www.migros.ch/de/product/130611200000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "dips"
+   ],
    "search": null,
    "links": [
     {
@@ -188754,7 +189196,9 @@
     "https://migipedia.migros.ch/de/106630300000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": null,
    "links": [
     {
@@ -188788,7 +189232,9 @@
     "https://migipedia.migros.ch/de/158511400000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": null,
    "links": [
     {
@@ -188869,7 +189315,9 @@
     "https://migipedia.migros.ch/de/158560600000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "dips"
+   ],
    "search": null,
    "links": [
     {
@@ -188945,7 +189393,9 @@
     "https://migipedia.migros.ch/de/158569500000"
    ],
    "confidence": "high",
-   "sorts": [],
+   "sorts": [
+    "fertigsauce"
+   ],
    "search": null,
    "links": [
     {
@@ -190651,16 +191101,16 @@
    "examples": "Petit Suisse Bio Frischkäse Frucht",
    "packName": "Migros Bio Petit Suisse",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/200601300000",
     "https://www.migros.ch/de/product/200601300000",
@@ -190776,16 +191226,16 @@
    "examples": "Bio Joghurt Banane",
    "packName": "Migros Bio Joghurt Banane",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/205021800000",
     "https://www.migros.ch/de/product/205021800000"
@@ -190811,16 +191261,16 @@
    "examples": "Joghurt Mango, griechischer Art",
    "packName": "Migros Bio Joghurt Mango griechischer Art",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/205025000000",
     "https://www.migros.ch/de/product/205025000000"
@@ -190852,16 +191302,16 @@
    "examples": "Joghurt Fruitmix, ohne Zuckerzusatz, laktosefrei",
    "packName": "aha! Bio Joghurt Fruitmix laktosefrei",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat.",
    "evidence": [
     "https://migipedia.migros.ch/de/205055600000",
     "https://www.migros.ch/de/product/205055600000"
@@ -191729,16 +192179,16 @@
    "examples": "Bio Aus der Region Lyoner",
    "packName": "Aus der Region Bio Lyoner",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 31,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 22,
    "aliScore": null,
-   "ratedAs": "RAUS, Rind, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Fleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "ratedAs": "Knospe (Bio-Suisse), Rind",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Fleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat. Die Tierart ist nicht angegeben, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/231013056000"
    ],
@@ -192225,16 +192675,16 @@
    "examples": "Cervelas",
    "packName": "Aus der Region Bio Cervelas",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 31,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 22,
    "aliScore": null,
-   "ratedAs": "RAUS, Rind, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Fleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Die Tierart kennen wir nicht, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "ratedAs": "Knospe (Bio-Suisse), Rind",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Fleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat. Die Tierart kennen wir nicht, gerechnet mit dem schlechteren Wert von Schwein und Rind. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/230500151201"
    ],
@@ -192259,16 +192709,16 @@
    "examples": "Bio Aus der Region Lozärnerchnebeli, Bio Aus der Region Nusswurst",
    "packName": "Aus der Region Bio Chnebeli und Nusswurst",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 31,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 22,
    "aliScore": null,
-   "ratedAs": "RAUS, Rind, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Rindfleisch (Schweizer Bio ohne Knospe), Schweinefleisch (Schweizer Bio ohne Knospe). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "ratedAs": "Knospe (Bio-Suisse), Rind",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Rindfleisch (Schweizer Bio, Migros-Richtlinie), Schweinefleisch (Schweizer Bio, Migros-Richtlinie). Gezeigt ist die schlechteste dieser Zutaten (Rindfleisch). Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/232104266000",
     "https://migipedia.migros.ch/de/232368086000"
@@ -192828,16 +193278,16 @@
    "examples": "Bio Aus der Region Meersalzschinken",
    "packName": "Aus der Region Bio Rohschinken",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 30,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 17,
    "aliScore": null,
-   "ratedAs": "RAUS, Schwein, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "ratedAs": "Knospe (Bio-Suisse), Schwein",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/233011092000"
    ],
@@ -193047,16 +193497,16 @@
    "examples": "Salami",
    "packName": "Aus der Region Bio Salami",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 30,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 17,
    "aliScore": null,
-   "ratedAs": "RAUS, Schwein, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "ratedAs": "Knospe (Bio-Suisse), Schwein",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Schweinefleisch (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/232358481001"
    ],
@@ -193819,16 +194269,16 @@
    "examples": "Bio Aus der Region Beurre de baratte gerührt",
    "packName": "Aus der Region Bio Beurre de baratte",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/204215700900"
    ],
@@ -194578,16 +195028,16 @@
    "examples": "Bio Aus der Region Camembert Jersey, Bio Aus der Region Brie",
    "packName": "Aus der Region Bio Weichkäse ohne Knospe",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/210510500100",
     "https://migipedia.migros.ch/de/210595802500",
@@ -194629,16 +195079,16 @@
    "examples": "Bio Aus der Region Churfirstenkäse, Bio Aus der Region Obwaldner Alpkäse, Bio Aus der Region Bündnerbergkäse",
    "packName": "Aus der Region Bio Bergkäse und Mutschli ohne Knospe",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Bei 3 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat. Bei 3 von 5 Artikeln fehlt die Zutatenliste auf Migipedia, sie tragen die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/210403324800",
     "https://migipedia.migros.ch/de/210623902500",
@@ -195801,16 +196251,16 @@
    "examples": "Bio Aus der Region Joghurt Nature",
    "packName": "Aus der Region Baselbieter Bio Joghurt",
    "origin": "Schweiz",
-   "kind": "floor",
-   "grade": null,
-   "points": 25,
+   "kind": "derived",
+   "grade": "GUT",
+   "points": 19,
    "aliScore": null,
-   "ratedAs": "RAUS, Milch, STS 2023",
-   "sourceId": "coop-tierwohlmatrix-2023",
-   "sourceUrl": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf",
-   "basis": null,
-   "basisUrl": null,
-   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio ohne Knospe). Übernommen von dieser Zutat. Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "ratedAs": "Knospe (Bio-Suisse), Milch",
+   "sourceId": "sts-label-kompass",
+   "sourceUrl": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
+   "basis": "Migros verlangt für Schweizer Rohstoffe ihrer Bio-Eigenmarken Betriebe mit Bio-Suisse-Zertifikat (Bio Richtlinien Migros vom Juli 2026, 3.3.2). Die Knospe steht nicht auf der Packung.",
+   "basisUrl": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "note": "Laut Produktangaben: Milchprodukte (Schweizer Bio, Migros-Richtlinie). Übernommen von dieser Zutat. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/205018800300"
    ],

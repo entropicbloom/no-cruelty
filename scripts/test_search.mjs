@@ -14,12 +14,12 @@ const ok = (cond, name) => {
   console.log(`${cond ? "ok  " : "FAIL"} ${name}`);
 };
 try {
-  for (const f of ["base", "search", "shop"]) {
+  for (const f of ["base", "search", "compare", "shop"]) {
     let src = readFileSync(join(root, "lib", `${f}.ts`), "utf8")
       .replace('import taxonomy from "./taxonomy.json";', `const taxonomy = ${readFileSync(join(root, "lib/taxonomy.json"), "utf8")};`)
       .replace('import catalogJson from "../data/shop-catalog.json";', `const catalogJson = ${readFileSync(join(root, "data/shop-catalog.json"), "utf8")};`);
     const js = ts.transpileModule(src, { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
-    writeFileSync(join(dir, `${f}.mjs`), js.replace(/from "\.\/(base|search)"/g, 'from "./$1.mjs"'));
+    writeFileSync(join(dir, `${f}.mjs`), js.replace(/from "\.\/(base|search|compare)"/g, 'from "./$1.mjs"'));
   }
   const load = (f) => import(pathToFileURL(join(dir, `${f}.mjs`)).href);
   const { search, searchIn, distance } = await load("search");
@@ -117,7 +117,7 @@ try {
     }
   ok(true, "estimates and wild fish are kept apart, every item is shown once on every ranking");
   const size = Object.values(index).map((i) => Math.round(JSON.stringify(i).length / 1024));
-  ok(Math.max(...size) < 250, `search index per store stays small (${size.join(", ")} KB)`);
+  ok(Math.max(...size) < 280, `search index per store stays small (${size.join(", ")} KB)`);
   // links from the shops' own listings
   const all = JSON.parse(readFileSync(join(root, "data/shop-catalog.json"), "utf8")).items;
   const linked = all.filter((i) => i.links?.length);

@@ -17,6 +17,27 @@ def line(label, *ingredients, made=None):
             "ingredients": [{"ingredient": n, "species": sp, "standard": std, "origin": o} for n, sp, std, o in ingredients]}
 
 
+class MigrosBio(unittest.TestCase):
+    """Bio Richtlinien Migros, 3.3.2: Swiss raw materials of the organic own brands come from farms certified by Bio Suisse."""
+
+    def of(self, name, store="migros", note="", *more):
+        r = {**line(name, ("Schweinefleisch", "pork", "CH-Bio ohne Knospe", "Schweiz"), *more), "store": store, "note": note}
+        return C._mix_entry(r, "charcuterie")
+
+    def test_own_brand_counts_as_bio_suisse(self):
+        for e in (self.of("Migros Bio Salami"), self.of("Aus der Region Bio Salami", note="Zeichen «Bio Richtlinien Migros», keine Knospe.")):
+            self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"], e["origin"]), ("derived", "Knospe (Bio-Suisse)", "CH"))
+            self.assertEqual(e["mappingBasis"], C.MIGROS_BIO_BASIS)
+
+    def test_other_shops_and_brands_stay_a_minimum(self):
+        for e in (self.of("Qualité Suisse Bio Salami", "lidl"), self.of("Bio Rahmchäsli", note="Knospe nicht belegt")):
+            self.assertEqual(e["ratingKind"], "floor")
+
+    def test_a_worse_ingredient_still_decides(self):
+        e = self.of("Migros Bio Salami", "migros", "", ("Rindfleisch", "beef", "EU-Bio", "EU"))
+        self.assertEqual(e["matrix"]["label"], "EU-Bio")
+
+
 class FreeRangeWithoutLabel(unittest.TestCase):
     """Decided 2026-12-24: the STS value of the nearest rated standard that asks for no more than the pack states."""
 
