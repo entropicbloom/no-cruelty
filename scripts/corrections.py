@@ -786,7 +786,10 @@ def _mix_entry(r, category):
             open_names = lambda vague: ", ".join(sorted({named(i) if i["species"] != "other" else i["ingredient"] for i, _ in guess
                                                          if i["standard"] == "unbekannt" and _stated(i.get("origin")) == vague}))
             missing, vague = open_names(False), open_names(True)
-            _, fields = max([(x[0], x[1]) for _, x in known + known_side + guess], key=lambda t: t[0])
+            worst_i, (_, fields) = max([(i, x[:2]) for i, x in known + known_side + guess], key=lambda t: t[1][0])
+            free_range = worst_i["standard"] == "CH Freilandhaltung"
+            if free_range:
+                e.update(assigned=True, mappingBasis=FREE_RANGE_BASIS)
             fields = {k: v for k, v in fields.items() if k != "_floor"}
             many = len({(i["species"], x[0]) for i, x in known + known_side + guess}) > 1
             e.update(ratingKind="estimate", **fields,
@@ -795,7 +798,8 @@ def _mix_entry(r, category):
                          f"Herkunft nicht genau angegeben für: {vague}." if vague else "",
                          _once(" ".join(x[2] for _, x in guess)),
                          f"Laut Produktangaben: {', '.join(facts)}." if facts else "",
-                         "Gezeigt ist der schlechteste dieser Werte." if many else ""])) + never_note + side_note)
+                         "Gezeigt ist der schlechteste dieser Werte." if many else "",
+                         FREE_RANGE_WHY if free_range else ""])) + never_note + side_note)
         else:
             rated = known + known_side
             worst_i, (pts, fields) = max(rated, key=lambda t: t[1][0])

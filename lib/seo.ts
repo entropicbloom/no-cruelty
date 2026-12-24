@@ -76,7 +76,7 @@ export function rankingDescription(storeName: string, name: string, items: ShopI
   if (!items.length) return `${head}: für diese Produktgruppe sind noch keine Labels erfasst.`;
   const n = `${items.length} ${items.length === 1 ? "Label oder Marke" : "Labels und Marken"}`;
   if (!best.length && items.some((i) => i.fish)) return `${head}: ${n}. Bei Zuchtfisch steht, ob die Betäubung und eine Höchstdichte vorgeschrieben sind, bei Wildfang die Fangmethode. Jede Angabe mit Quelle.`;
-  if (!best.length && estimated) return `${head}: ${n}. ${estimated === items.length ? "" : `Bei ${estimated} davon ist `}${estimated === items.length ? "Der Tierwohl-Wert ist" : "der Tierwohl-Wert"} geschätzt, weil die Herkunft oder Haltung nicht angegeben oder nicht bewertet ist.`;
+  if (!best.length && estimated) return `${head}: ${n}. ${estimated === items.length ? "" : `Bei ${estimated} davon ist `}${estimated === items.length ? "Der Tierwohl-Wert ist" : "der Tierwohl-Wert"} von uns zugeordnet, der STS hat ${estimated === 1 ? "das Produkt" : "die Produkte"} nicht bewertet.`;
   if (!best.length) return `${head}: ${n} erfasst, für keines gibt es eine Tierwohl-Bewertung der Labels.`;
   const grade = best[0].grade ? ` (${best[0].kind === "floor" ? "mindestens " : ""}${GRADE_NAMES[best[0].grade]})` : "";
   return `${head}: ${n} nach Tierwohl sortiert. ${bestTitle(best[0].points)}: ${best.slice(0, 3).map((i) => i.label).join(", ")}${best.length > 3 ? ` und ${best.length - 3} weitere` : ""}${grade}. Jede Bewertung mit Quelle.`;

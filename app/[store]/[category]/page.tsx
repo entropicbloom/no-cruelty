@@ -149,8 +149,8 @@ export default function RankingPage({ params }: { params: { store: string; categ
             <>
               <p className="mt-1 text-[14px] leading-snug text-muted">
                 Tierwohl-Wert von 0 bis 100, mehr ist besser. 100 ist die Bestwertung des Schweizer Tierschutz STS. Ein «≥» heisst:
-                das Label selbst ist nicht bewertet, das Produkt erreicht mindestens diesen Wert. Ein «≈» heisst: geschätzt, die
-                Annahme steht beim Produkt.
+                das Label selbst ist nicht bewertet, das Produkt erreicht mindestens diesen Wert. Ein «≈» heisst: Der STS hat das
+                Produkt nicht bewertet, wonach wir es zuordnen, steht dabei.
               </p>
               <div className="mt-3">
                 <Scale animal={view.animal} law={law} />

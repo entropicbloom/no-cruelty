@@ -100,8 +100,7 @@ export default function Quellen() {
               Schweizer oder das EU-Gesetz. Für Bio ohne Knospe ist das RAUS, weil die Schweizer Bio-Verordnung regelmässigen
               Auslauf verlangt. Garantiert ein Händler selbst einen Mindeststandard, etwa Lidl für frisches Geflügel, steht
               das Produkt bei diesem Wert, mit dem Hinweis, dass es eine Angabe des Händlers ist. Die gestrichelte Linie heisst:
-              kann besser sein. So auch bei Schweizer Freilandeiern ohne Label: Das Gesetz verlangt keinen Auslauf, einen eigenen
-              Wert hat der STS dafür nicht.
+              kann besser sein.
             </dd>
           </div>
           <div>

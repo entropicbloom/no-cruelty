@@ -206,7 +206,7 @@ Eine aufmerksame Leserin würde "80" neben "80" wohl für einen Fehler halten, o
 
 - [Aviforum](https://www.aviforum.ch/Portaldata/1/Resources/Wissen/Haltung/DE/FB_22_Haltungsformen_Eierproduktion_15.pdf) (Februar 2015): Freilandhaltung heisst Wintergarten und Weide, der Wintergarten ist "gemäss RAUS-Anforderung ebenfalls Vorschrift". Die Tabelle nennt die Spalte "Freilandhaltung (BTS+RAUS)".
 - [SRF](https://www.srf.ch/sendungen/kassensturz-espresso/espresso/kein-weidegang-weshalb-freiland-eier-noch-so-heissen-duerfen) (29.3.2023), Hinweistafel von Bund und Branche: "auf den für die Freilandhaltung vorgeschriebenen Aussenklimabereich oder Wintergarten beschränkt".
-- Suisse Garantie Freilandhaltung (52) verlangt laut Label-Kompass auch Futter ohne Gentechnik und engere Kontrollen. Das Wort "Freiland" belegt das nicht.
+- Suisse Garantie Freilandhaltung (52) verlangt laut Label-Kompass auch Futter ohne Gentechnik und engere Kontrollen. Das Wort "Freiland" belegt das nicht. Aviforum führt "ohne Gentechnik" in seiner Tabelle zwar bei jeder Schweizer Haltung auf, der Label-Kompass bewertet BTS + RAUS in diesem Punkt aber als unbefriedigend. Wir nehmen den tieferen der beiden Werte.
 - Den Verordnungstext haben wir nicht gelesen.
 
 **Andere Tiere:** Bei Schweizer Fleisch und Milch ohne Label nennt keine erfasste Zutat eine Haltung, dort bleibt das Gesetz. Für Poulet wäre "Freilandhaltung" durch die [Geflügelkennzeichnungsverordnung](https://www.lexfind.ch/tolv/141062/de) geschützt (Stand 2014, verlangt RAUS und mehr). Milch nach dem Branchenstandard erfüllt BTS oder RAUS, nicht beides, darum bleibt auch sie beim Gesetz.

@@ -36,6 +36,13 @@ class FreeRangeWithoutLabel(unittest.TestCase):
         e = C._mix_entry(line("Zopf", ("Freilandeier", "eggs", "CH ohne Label", "Schweiz"), ("Butter", "milk", "CH ohne Label", "Schweiz")), "bakery")
         self.assertEqual((e["ratingKind"], e.get("assigned"), e["derivedFrom"]["category"]), ("derived", None, "milk"))
 
+    def test_marked_too_beside_an_ingredient_nobody_rates(self):
+        r = line("Eiersalat", ("Freilandeier", "eggs", "CH ohne Label", "Schweiz"), ("Ziegenkäse", "milk", C._OTHER_MILK, "Schweiz"))
+        e = C._mix_entry(r, "salad")
+        self.assertEqual((e["ratingKind"], e.get("assigned"), e["derivedFrom"]["label"]), ("estimate", True, C.FREE_RANGE_CH))
+        self.assertIn("Nicht bewertet", e["noteDe"])
+        self.assertIn(C.FREE_RANGE_WHY, e["noteDe"])
+
     def test_suisse_garantie_free_range_is_rated_itself(self):
         e = C._mix_entry(line("Spätzli", ("Eier", "eggs", "Suisse Garantie", "Schweiz (Freilandhaltung)")), "egg_products")
         self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"]), ("derived", "Suisse Garantie Freilandhaltung"))
