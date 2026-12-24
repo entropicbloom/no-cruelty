@@ -297,6 +297,13 @@ ${COMPARE}`,
 
 const sourcesMd = catalog.sources.map((s) => `- ${s.name}, ${s.publisher}${s.year ? `, ${s.year}` : ""}: ${s.url}\n  Skala: ${s.scale}`).join("\n");
 
+const gears = Object.values(JSON.parse(readFileSync(join(root, "research/fish-gear.json"), "utf8")).gears).filter((g) => g.text);
+const FISH = `## Fangmethoden bei Wildfang
+
+Wildfang hat keinen Tierwohl-Wert. Wo Packung, Hersteller oder Migipedia die Fangmethode nennen, steht sie beim Eintrag, mit einem Satz dazu, was sie für die Fische bedeutet. Die Sätze beschreiben die Methode allgemein, nicht den Fang des einzelnen Produkts, und sind keine Rangliste. Belege pro Produkt: ${SITE}/recherche/fish-facts-2026-12-24.json
+
+${gears.map((g) => `- ${g.name}: ${g.text}\n${g.sources.map((q) => `  Quelle: ${q.title}, ${q.url}, gelesen am ${fmt(q.checked)}: «${q.quote}»`).join("\n")}\n  Was die Quelle nicht sagt: ${g.notSaid}`).join("\n")}`;
+
 const METHOD = `## Was bewertet wird
 
 Die Ranglisten vergleichen die Vorgaben der Labels: Auslauf, Platz, Transport, Schlachtung und mehr. Sie sagen nichts über einzelne Betriebe oder ein bestimmtes Produkt aus. Hauptquelle ist der STS-Label-Kompass des Schweizer Tierschutz STS (Nachfolger von «Essen mit Herz»). Er bewertet Rind, Kalb, Schwein, Poulet, Eier und Milch in vier Stufen (Sehr gut, Gut, Ausreichend, Unbefriedigend) und zählt die Punkte, die einem Label bis zur Bestwertung fehlen. Weniger Punkte sind besser.
@@ -317,6 +324,8 @@ write(
   `# Tierwohl-Check: Quellen und Methode
 
 ${METHOD}
+
+${FISH}
 
 ## Quellen der Bewertungen
 

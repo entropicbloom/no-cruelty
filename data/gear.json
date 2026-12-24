@@ -1,0 +1,26 @@
+{
+ "trawl": {
+  "text": "Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+  "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl"
+ },
+ "gillnet": {
+  "text": "Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
+  "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet"
+ },
+ "purse_seine": {
+  "text": "Ein ganzer Schwarm wird eingekreist und im Netz immer enger zusammengedrängt. Das ist vermutlich sehr belastend.",
+  "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/purse-seine"
+ },
+ "longline": {
+  "text": "Die Fische hängen Stunden oder Tage am Haken. Als Köder dienen oft lebende Fische.",
+  "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing"
+ },
+ "pole_line": {
+  "text": "Der Fang mit der Angel ist kurz. Meist werden dafür lebende Köderfische ins Wasser geworfen.",
+  "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/pole-and-line-fishing"
+ },
+ "hooks_lines_category": {
+  "text": "Das kann die Angel heissen oder die Langleine, an der die Fische Stunden oder Tage am Haken hängen.",
+  "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing"
+ }
+}

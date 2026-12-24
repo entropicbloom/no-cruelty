@@ -2218,6 +2218,7 @@
    "search": null,
    "catch": "Kiemennetze",
    "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet",
+   "gear": "gillnet",
    "links": [
     {
      "name": "Migros Wildlachs Sockeye Alaska",
@@ -2251,13 +2252,19 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Alaska-Seelachs gibt es keine Punktzahl. Laut Migros gefangen mit Schleppnetzen. Laut fishcount kann ein Schleppzug viele Stunden dauern, die Fische werden im Netz zusammengedrückt.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze, Wadennetze oder Haken und Langleinen, je nach Packung.",
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-msc-fish-fingers-alaska-pollack",
     "https://migipedia.migros.ch/en/pelican-filets-gourmet-msc-bordelaise-alaska-pollack",
     "https://migipedia.migros.ch/en/forum/general/russland-boykott",
     "https://fair-fish.net/page/QK6/which-labels",
-    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish",
+    "https://migipedia.migros.ch/de/165013100000",
+    "https://migipedia.migros.ch/de/165000800000",
+    "https://migipedia.migros.ch/de/165013500000",
+    "https://migipedia.migros.ch/de/165014200000",
+    "https://migipedia.migros.ch/de/165032410000",
+    "https://migipedia.migros.ch/de/165041300000"
    ],
    "confidence": "medium",
    "sorts": [
@@ -2265,8 +2272,7 @@
     "kabeljau"
    ],
    "search": null,
-   "catch": "Schleppnetze",
-   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
+   "catch": "Schleppnetze, Wadennetze oder Haken und Langleinen, je nach Packung",
    "links": [
     {
      "name": "Pelican Filets Gourmet Bordelaise Alaska Seelachs",
@@ -2312,20 +2318,22 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Kabeljau gibt es keine Punktzahl. Das Rückenfilet stammt laut Migros aus Schleppnetzen, der Dorsch in den Fischstäbchen aus Schleppnetzen, Wadennetzen oder von Haken und Langleinen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze, Kiemennetze, Haken und Langleinen oder Wadennetze, je nach Packung.",
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-msc-cod-atlantic-back-fillet-165004700000",
     "https://migipedia.migros.ch/en/pelican-fish-fingers-breaded-atlantic-cod",
     "https://fair-fish.net/page/QK6/which-labels",
-    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish",
+    "https://migipedia.migros.ch/de/252000300000",
+    "https://migipedia.migros.ch/de/252100300000",
+    "https://migipedia.migros.ch/de/165042600000"
    ],
    "confidence": "medium",
    "sorts": [
     "kabeljau"
    ],
    "search": null,
-   "catch": "Schleppnetze, Fischstäbchen auch Wadennetze oder Langleinen",
-   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
+   "catch": "Schleppnetze, Kiemennetze, Haken und Langleinen oder Wadennetze, je nach Packung",
    "links": [
     {
      "name": "Pelican Dorschfilets",
@@ -2712,18 +2720,20 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Egli aus Wildfang gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Kiemennetze, Wadennetze oder Reusen und Fallen, je nach Packung.",
    "evidence": [
     "https://migipedia.migros.ch/en/msc-eglifilets-500g-block",
     "https://fair-fish.net/page/QK6/which-labels",
-    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish",
+    "https://migipedia.migros.ch/de/252360100000",
+    "https://migipedia.migros.ch/de/165052200000"
    ],
    "confidence": "low",
    "sorts": [
     "suesswasserfisch"
    ],
    "search": null,
-   "catch": null,
+   "catch": "Kiemennetze, Wadennetze oder Reusen und Fallen, je nach Packung",
    "links": [
     {
      "name": "Pelican Eglifilets mit Haut",
@@ -8005,20 +8015,20 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildlachs gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden. In Kiemennetzen hängen Fische laut fishcount viele Stunden oder sogar Tage, an Schleppangeln kommen sie schneller an Bord.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden oder Reusen und Fallen, je nach Packung.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041",
     "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504",
     "https://fair-fish.net/page/QK6/which-labels",
-    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish",
+    "https://world.openfoodfacts.org/product/4061461968915"
    ],
    "confidence": "medium",
    "sorts": [
     "lachs"
    ],
    "search": null,
-   "catch": null,
-   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet",
+   "catch": "Ringwaden oder Reusen und Fallen, je nach Packung",
    "links": [
     {
      "name": "Wildlachsfilets",
@@ -10673,19 +10683,21 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildlachs gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden. Alaska-Lachs aus MSC-Fischereien wird mit Kiemennetzen, Ringwaden und Schleppangeln gefangen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
    "evidence": [
     "https://www.denner.ch/de/aktionen/ancora-alaska-wildlachs~p1003584",
     "https://fair-fish.net/page/QK6/which-labels",
-    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish"
+    "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish",
+    "https://world.openfoodfacts.org/product/7617100318473"
    ],
    "confidence": "medium",
    "sorts": [
     "lachs"
    ],
    "search": null,
-   "catch": null,
-   "catchUrl": "https://fisheries.msc.org/en/fisheries/@@search?q=Oncorhynchus+nerka"
+   "catch": "Kiemennetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet",
+   "gear": "gillnet"
   },
   {
    "id": "dec2c4694f",
@@ -17957,6 +17969,7 @@
     "best": 3,
     "url": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/"
    },
+   "gear": "hooks_lines_category",
    "links": [
     {
      "name": "Migros Thon Rosa salzreduziert",
@@ -17988,22 +18001,25 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Weissen Thun gibt es keine Punktzahl. Haken und Leinen kann Angelrute, Schleppangel oder Langleine heissen. Bei der Angelrute ist der Fang kurz, an der Langleine hängen Fische laut fishcount viele Stunden oder sogar Tage. Art: Weisser Thun (Thunnus alalunga). Fanggebiet: Pazifik (laut Suchsnippet). Fangmethode: Haken und Leinen (laut Suchsnippet). Zertifikat: MSC.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Haken und Langleinen. Das kann die Angel heissen oder die Langleine, an der die Fische Stunden oder Tage am Haken hängen.",
    "evidence": [
     "https://produkte.migros.ch/m-classic-msc-weisser-thon",
     "https://world.openfoodfacts.org/product/7613269093787",
     "https://world.openfoodfacts.org/product/7613312307502",
     "https://migusto.migros.ch/de/tipps-und-tricks/glossar/thunfisch.html",
     "https://migipedia.migros.ch/de/migros-rosa-thon-in-salzwasser-155133700000?community=qanda",
-    "https://www.migros.ch/de/unternehmen/medien/mitteilungen/show/news/medienmitteilungen/2013/thunfisch_nachhaltig.html"
+    "https://www.migros.ch/de/unternehmen/medien/mitteilungen/show/news/medienmitteilungen/2013/thunfisch_nachhaltig.html",
+    "https://migipedia.migros.ch/de/155140700000",
+    "https://migipedia.migros.ch/de/155130800000"
    ],
    "confidence": "medium",
    "sorts": [
     "thunfisch"
    ],
    "search": null,
-   "catch": "Haken und Leinen",
+   "catch": "Haken und Langleinen",
    "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
+   "gear": "hooks_lines_category",
    "links": [
     {
      "name": "Migros Weisser Thon In Salzlake",
@@ -18054,6 +18070,7 @@
    "search": null,
    "catch": "Haken und Langleinen",
    "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
+   "gear": "hooks_lines_category",
    "links": [
     {
      "name": "Sélection Thon Filets Albacore",
@@ -18139,18 +18156,18 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fangmethode online nicht gefunden. Für Sardinen aus Ringwaden gibt fair-fish 0 von 10 Punkten. Ob diese Sardinen so gefangen wurden, ist nicht belegt. Art: Sardine. Fanggebiet: laut Kundenantwort Marokko. Kein Zertifikat belegt.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Umschliessungsnetze.",
    "evidence": [
     "https://migipedia.migros.ch/en/migros-sardines-skin-boneless-in-olive-oil?community=qanda",
-    "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
+    "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood",
+    "https://migipedia.migros.ch/de/155013400000"
    ],
    "confidence": "low",
    "sorts": [
     "sardinen"
    ],
    "search": null,
-   "catch": null,
-   "catchUrl": "https://fair-fish-database.net/db/species/sardina-pilchardus/catch/welfarecheck/purse-seines/",
+   "catch": "Umschliessungsnetze",
    "links": [
     {
      "name": "Migros Sardinen Ohne Haut & Gräten, in Olivenöl",
@@ -18267,20 +18284,20 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fangmethode online nicht gefunden. MSC-Hering aus dem Nordostatlantik stammt vor allem aus Schleppnetzen und Ringwaden. Für Ringwaden steht bei fair-fish in einer Vorabversion 0 von 10 Punkten, für Schleppnetze gibt es keine Punktzahl. Art: Atlantischer Hering (Clupea harengus). Fanggebiet: Nordostatlantik (FAO 27). Zertifikat: MSC.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze oder Umschliessungsnetze, je nach Packung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7617100242310",
     "https://world.openfoodfacts.org/product/7617100242327",
     "https://world.openfoodfacts.org/product/7617100242303",
-    "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood"
+    "https://corporate.migros.ch/en/responsibility/sustainability/sustainable-products/fish-and-seafood",
+    "https://migipedia.migros.ch/de/251501030000"
    ],
    "confidence": "low",
    "sorts": [
     "hering"
    ],
    "search": null,
-   "catch": null,
-   "catchUrl": "https://fair-fish-database.net/db/species/clupea-harengus/catch/welfarecheck/purse-seines/",
+   "catch": "Schleppnetze oder Umschliessungsnetze, je nach Packung",
    "links": [
     {
      "name": "M-Classic Rollmops",
@@ -18312,7 +18329,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die Thunfischart haben wir online nicht gefunden. Nur für Echten Bonito von Angelrute und Handleine gibt es eine Punktzahl (fair-fish: 1 von 10). Rio Mare zeigt Art und Fangmethode online pro Dose. Art: Thunfisch, Art auf den gesehenen Seiten nicht angegeben. Fangmethode: Thonfisch ohne Öl: «mit der Angel gefangen» (Suchsnippet). Zertifikat: Dolphin Safe (Thon in Olivenöl 104 g), MSC bei 1 von 12 Artikeln laut Filter. Marke: Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia und Packung: Haken und Langleinen oder Ringwaden, je nach Packung.",
    "evidence": [
     "https://produkte.migros.ch/rio-mare-thonfisch-ohne-oel-155127600000",
     "https://migipedia.migros.ch/en/tuna-rose-rio-mare-104g",
@@ -18323,15 +18340,20 @@
     "https://qualitaresponsabile.riomare.it/en/fishing/wwf/",
     "https://migusto.migros.ch/de/tipps-und-tricks/glossar/thunfisch.html",
     "https://migipedia.migros.ch/de/migros-rosa-thon-in-salzwasser-155133700000?community=qanda",
-    "https://www.migros.ch/de/unternehmen/medien/mitteilungen/show/news/medienmitteilungen/2013/thunfisch_nachhaltig.html"
+    "https://www.migros.ch/de/unternehmen/medien/mitteilungen/show/news/medienmitteilungen/2013/thunfisch_nachhaltig.html",
+    "https://migipedia.migros.ch/de/155127600000",
+    "https://migipedia.migros.ch/de/155128600000",
+    "https://migipedia.migros.ch/de/155129100000",
+    "https://world.openfoodfacts.org/product/8004030381681",
+    "https://world.openfoodfacts.org/product/8004030102033",
+    "https://world.openfoodfacts.org/product/8004030271418"
    ],
    "confidence": "low",
    "sorts": [
     "thunfisch"
    ],
    "search": null,
-   "catch": null,
-   "catchUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/",
+   "catch": "Haken und Langleinen oder Ringwaden, je nach Packung",
    "links": [
     {
      "name": "Rio Mare Thunfisch in Salzwasser",
@@ -18553,7 +18575,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fangmethode online nicht gefunden. Nur für Echten Bonito von Angelrute und Handleine gibt es eine Punktzahl (fair-fish: 1 von 10). Echter Bonito wird aber auch häufig mit Ringwaden gefangen, dafür gibt es noch keine. Art: Insalatissime: «Euthynnus (Katsuwonus) pelamis»; übrige: nicht angegeben. Fanggebiet: Thon in Olivenöl 104 g: «Indian Ocean, Eastern» (FAO 57); Insalatissime: «Pazifik, West Zentral» (FAO 71). Zertifikat: MSC unklar; Coop-MSC-Filter listet Rio Mare, einzelne Artikel nicht bestätigt. Marke: Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden oder Haken und Langleinen, je nach Packung.",
    "evidence": [
     "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-in-oil/rio-mare-thon-in-olivenoel/p/3465974",
     "https://www.coop.ch/en/food/pantry/canned-conserved/fish/tuna-without-oil/rio-mare-thon-au-naturel/p/3466299",
@@ -18563,15 +18585,15 @@
     "https://world.openfoodfacts.org/product/8004030101029",
     "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
     "https://qualitaresponsabile.riomare.it/en/fishing/wwf/",
-    "https://wwf.ch/en/partner/partnership-with-coop-2023"
+    "https://wwf.ch/en/partner/partnership-with-coop-2023",
+    "https://world.openfoodfacts.org/product/8004030381681"
    ],
    "confidence": "low",
    "sorts": [
     "thunfisch"
    ],
    "search": null,
-   "catch": null,
-   "catchUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/",
+   "catch": "Ringwaden oder Haken und Langleinen, je nach Packung",
    "links": [
     {
      "name": "Rio Mare Thon au naturel",
@@ -18878,21 +18900,23 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Thunfischart und Fangmethode haben wir online nicht gefunden, darum keine Punktzahl. Rio Mare zeigt Art und Fangmethode online pro Dose. Zertifikat: MSC. Marke: Bolton (Rio Mare, Saupiquet): seit 2017 WWF-Partnerschaft; Ziel 100 % Gelbflossen- und Skipjack-Thun aus MSC-Fischereien oder glaubwürdigen FIPs bis 2024, erreicht 99,7 %; für Rio Mare 100 % MSC bis 2030. Online-Rückverfolgung (Art, Fangmethode, FAO-Gebiet, Schiff) für Rio Mare und Saupiquet.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden. Ein ganzer Schwarm wird eingekreist und im Netz immer enger zusammengedrängt. Das ist vermutlich sehr belastend.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14824/s/rio-mare-msc-thunfisch-5109900/category/2/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/20326/s/rio-mare-insalatissime-msc-5113738/category/2/",
     "https://qualitaresponsabile.riomare.it/en/fishing/the-marine-stewardship-council-certification-msc/",
     "https://qualitaresponsabile.riomare.it/en/fishing/wwf/",
-    "https://www.wwf.ch/en/partner/partnership-with-lidl-switzerland-2025"
+    "https://www.wwf.ch/en/partner/partnership-with-lidl-switzerland-2025",
+    "https://world.openfoodfacts.org/product/8004030860025"
    ],
    "confidence": "medium",
    "sorts": [
     "thunfisch"
    ],
    "search": null,
-   "catch": null,
-   "catchUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/",
+   "catch": "Ringwaden",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/purse-seine",
+   "gear": "purse_seine",
    "links": [
     {
      "name": "Rio Mare MSC Thunfisch",
@@ -18991,7 +19015,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Fangmethode online nicht gefunden. Nur für Echten Bonito von Angelrute und Handleine gibt es eine Punktzahl (fair-fish: 1 von 10). Echter Bonito wird aber auch häufig mit Ringwaden gefangen, dafür gibt es noch keine. Art: Echter Bonito («thon listao»). Fanggebiet: Indischer Ozean (OFF, ältere Packung). Zertifikat: MSC.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Haken und Langleinen. Das kann die Angel heissen oder die Langleine, an der die Fische Stunden oder Tage am Haken hängen.",
    "evidence": [
     "https://www.denner.ch/de/aktionen-und-sortiment/denner-rosa-thon~p1002690",
     "https://www.denner.ch/de/aktionen/denner-thon-rosa~p1002689",
@@ -19005,8 +19029,9 @@
     "thunfisch"
    ],
    "search": null,
-   "catch": null,
-   "catchUrl": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/",
+   "catch": "Haken und Langleinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
+   "gear": "hooks_lines_category",
    "image": {
     "ean": "7610029167351",
     "name": "ROSA THON",
@@ -115943,15 +115968,19 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Pazifische Kliesche: Pazifik (Name), MSC.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Pazifische Kliesche: Pazifik (Name), MSC.",
    "evidence": [
-    "https://world.openfoodfacts.org/product/7613404310038"
+    "https://world.openfoodfacts.org/product/7613404310038",
+    "https://migipedia.migros.ch/de/251339950000"
    ],
    "confidence": "medium",
    "sorts": [
     "fischstaebchen"
    ],
    "search": "Pazifische Klesche Filets",
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Anna's Best Pazifische Kliesche Filets Müllerinnenart",
@@ -115983,16 +116012,20 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Alaska-Seelachs: Pazifik, Wildfang mit Schleppnetzen (Packung).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Alaska-Seelachs: Pazifik, Wildfang mit Schleppnetzen (Packung).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312438701",
-    "https://world.openfoodfacts.org/product/7613312353431"
+    "https://world.openfoodfacts.org/product/7613312353431",
+    "https://migipedia.migros.ch/de/165040700000"
    ],
    "confidence": "high",
    "sorts": [
     "fischstaebchen"
    ],
    "search": "bâtonnets de poisson",
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Migros Fischstäbchen",
@@ -116024,15 +116057,19 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
    "evidence": [
-    "https://world.openfoodfacts.org/product/7613312333464"
+    "https://world.openfoodfacts.org/product/7613312333464",
+    "https://migipedia.migros.ch/de/165043000000"
    ],
    "confidence": "medium",
    "sorts": [
     "fischstaebchen"
    ],
    "search": "aha! MSC Fischstäbchen (glutenfrei) | aha! Fischstäbchen 300 g",
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Aha Fischstäbchen",
@@ -116309,19 +116346,23 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Sardinen: Nordostatlantik (eine Sorte, Zutatenseite), sonst nicht angegeben.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Ringwaden. Ein ganzer Schwarm wird eingekreist und im Netz immer enger zusammengedrängt. Das ist vermutlich sehr belastend. Laut Produktangaben: Sardinen: Nordostatlantik (eine Sorte, Zutatenseite), sonst nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/3263670115819",
     "https://world.openfoodfacts.org/product/3263670016420",
     "https://world.openfoodfacts.org/product/3263670162219",
     "https://world.openfoodfacts.org/product/3263670128413",
-    "https://www.migros.ch/de/product/155011400000"
+    "https://www.migros.ch/de/product/155011400000",
+    "https://connetable.com/nos-engagements/"
    ],
    "confidence": "medium",
    "sorts": [
     "sardinen"
    ],
    "search": "Sardines à l’huile d’olive | Sardines de Bretagne huile d'olive | Plain Sardines | Sardines généreuses sauce tomate sans huile | Connétable Sardines sans huile Rondelle de citron frais | Connétable Sardinen Ohne Haut & Gräten | Connétable Sardines sans huile Sauce tomate & basilic | Connétable La Sardine Nature | Connétable Sardines de Bretagne Au Piment d'Espelette | Connétable Sardines de Bretagne À l'huile d'olive vierge extra",
+   "gear": "purse_seine",
+   "catch": "Ringwaden",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/purse-seine",
    "links": [
     {
      "name": "Connétable Sardines sans huile Rondelle de citron frais",
@@ -116489,13 +116530,16 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Seelachsfilet: Wildfang (Naturland Wildfish im Datensatz).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Seelachsfilet: Wildfang (Naturland Wildfish im Datensatz).",
    "evidence": [
     "https://world.openfoodfacts.org/product/4104420230460"
    ],
    "confidence": "low",
    "sorts": [],
    "search": "Schlemmerfilet Bordelaise (Tk)",
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Alnatura Schlemmerfilet à la Bordelaise Mit 100% Seelachsfilet",
@@ -116527,17 +116571,22 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thon (Echter Bonito): MSC, Fanggebiet nicht gelesen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Haken und Langleinen. Das kann die Angel heissen oder die Langleine, an der die Fische Stunden oder Tage am Haken hängen. Laut Produktangaben: Thon (Echter Bonito): MSC, Fanggebiet nicht gelesen.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312451342",
     "https://world.openfoodfacts.org/product/7613312386002",
-    "https://world.openfoodfacts.org/product/7613312385982"
+    "https://world.openfoodfacts.org/product/7613312385982",
+    "https://migipedia.migros.ch/de/155110700000",
+    "https://migipedia.migros.ch/de/155110800000"
    ],
    "confidence": "high",
    "sorts": [
     "thonsalat"
    ],
    "search": "Salade de thon | Salade de thon WESTERN | Salade de thon mexican",
+   "gear": "hooks_lines_category",
+   "catch": "Haken und Langleinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
    "links": [
     {
      "name": "Migros Thonsalat Mexican",
@@ -116675,7 +116724,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten: Nordostatlantik, Schleppnetze (Packung).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Laut Produktangaben: Crevetten: Nordostatlantik, Schleppnetze (Packung).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312304327"
    ],
@@ -116684,6 +116733,7 @@
     "chips"
    ],
    "search": "Chop Stick Kroepoek (Krabbenchips) | Kroepoek - Chips aux crevettes",
+   "catch": "Schleppnetze",
    "image": {
     "ean": "7613312304327",
     "name": "Kroepoek - Chips aux crevettes",
@@ -118062,15 +118112,20 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs (Sockeye): Alaska (Produktname).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Lachs (Sockeye): Alaska (Produktname).",
    "evidence": [
-    "https://world.openfoodfacts.org/product/7627534622695"
+    "https://world.openfoodfacts.org/product/7627534622695",
+    "https://world.openfoodfacts.org/product/7613331319760",
+    "https://world.openfoodfacts.org/product/7610849704668"
    ],
    "confidence": "medium",
    "sorts": [
     "lachs"
    ],
    "search": null,
+   "gear": "gillnet",
+   "catch": "Kiemennetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet",
    "links": [
     {
      "name": "Rauchlachs MSC Sockeye",
@@ -118100,7 +118155,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs (Sockeye): Pazifik (Packung).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Lachs (Sockeye): Pazifik (Packung).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610848595038"
    ],
@@ -118109,6 +118164,9 @@
     "lachs"
    ],
    "search": null,
+   "gear": "gillnet",
+   "catch": "Kiemennetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet",
    "links": [
     {
      "name": "Fine Food Kenai Wild Red Salmon MSC",
@@ -118140,15 +118198,17 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs (Keta): Kanada, Pazifik (Packung).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden oder Kiemennetze, je nach Packung. Laut Produktangaben: Lachs (Keta): Kanada, Pazifik (Packung).",
    "evidence": [
-    "https://world.openfoodfacts.org/product/277611654555292500000545"
+    "https://world.openfoodfacts.org/product/277611654555292500000545",
+    "https://world.openfoodfacts.org/product/7611654555292"
    ],
    "confidence": "medium",
    "sorts": [
     "lachs"
    ],
    "search": null,
+   "catch": "Ringwaden oder Kiemennetze, je nach Packung",
    "links": [
     {
      "name": "Fine Food Wildlachs aus Kanada geräuchert MSC",
@@ -118458,17 +118518,19 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627536520708",
     "https://world.openfoodfacts.org/product/7624841226868",
-    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/prix-garantie-crevetten-msc-geschaelt-gekocht-in-suesssaurer-lake/p/5829349"
+    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/krustentiere-muscheln/prix-garantie-crevetten-msc-geschaelt-gekocht-in-suesssaurer-lake/p/5829349",
+    "https://world.openfoodfacts.org/product/7613356587052"
    ],
    "confidence": "low",
    "sorts": [
     "crevetten"
    ],
    "search": null,
+   "catch": "Schleppnetze",
    "image": {
     "ean": "7627536520708",
     "name": "Shrimp",
@@ -118636,15 +118698,17 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Langleinen oder Haken und Langleinen, je nach Packung.",
    "evidence": [
-    "https://world.openfoodfacts.org/product/7613356680067"
+    "https://world.openfoodfacts.org/product/7613356680067",
+    "https://world.openfoodfacts.org/product/7610845795714"
    ],
    "confidence": "medium",
    "sorts": [
     "kabeljau"
    ],
    "search": null,
+   "catch": "Langleinen oder Haken und Langleinen, je nach Packung",
    "links": [
     {
      "name": "Dorschfilet Royal Pazifik MSC 2 Stück",
@@ -118714,7 +118778,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch (Skipjack): Westlicher Indischer Ozean (Zutatenliste).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Haken und Langleinen. Das kann die Angel heissen oder die Langleine, an der die Fische Stunden oder Tage am Haken hängen. Laut Produktangaben: Thunfisch (Skipjack): Westlicher Indischer Ozean (Zutatenliste).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627537764590",
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/thunfisch-mit-oel/prix-garantie-msc-thon-rose-sonnenblumenoel/p/7401646"
@@ -118724,6 +118788,9 @@
     "thunfisch"
    ],
    "search": null,
+   "gear": "hooks_lines_category",
+   "catch": "Haken und Langleinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
    "links": [
     {
      "name": "Prix Garantie MSC Thon rosé Sonnenblumenöl",
@@ -118759,7 +118826,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch (Skipjack): Westlicher Indischer Ozean (Zutatenliste 7613413939978).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Haken und Langleinen. Das kann die Angel heissen oder die Langleine, an der die Fische Stunden oder Tage am Haken hängen. Laut Produktangaben: Thunfisch (Skipjack): Westlicher Indischer Ozean (Zutatenliste 7613413939978).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627536370204",
     "https://world.openfoodfacts.org/product/7613413939978",
@@ -118770,6 +118837,9 @@
     "thunfisch"
    ],
    "search": null,
+   "gear": "hooks_lines_category",
+   "catch": "Haken und Langleinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
    "image": {
     "ean": "7627536370204",
     "name": "Thon Rosa · rosé",
@@ -118823,6 +118893,7 @@
     "best": 3,
     "url": "https://fair-fish-database.net/db/species/katsuwonus-pelamis/catch/welfarecheck/hand-lines-and-pole-lines/"
    },
+   "gear": "hooks_lines_category",
    "links": [
     {
      "name": "Qualité & Prix Thon rosé in Sonnenblumenöl 6x155g",
@@ -118878,7 +118949,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Weissen Thun gibt es keine Punktzahl. Haken und Leinen kann Angelrute, Schleppangel oder Langleine heissen. Bei der Angelrute ist der Fang kurz, an der Langleine hängen Fische laut fishcount viele Stunden oder sogar Tage. Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Weisser Thunfisch: Südwestpazifik (FAO 81) oder Nordostpazifik (FAO 67), laut Zutatenliste.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Angel. Der Fang mit der Angel ist kurz. Meist werden dafür lebende Köderfische ins Wasser geworfen.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613356472907",
     "https://world.openfoodfacts.org/product/7627534513528",
@@ -118897,8 +118968,9 @@
     "thunfisch"
    ],
    "search": "Qualité & Prix Weisser Thon nature | Qualité & Prix Weisser Thon | Qualité & Prix Thon blanc | Thon weiss in Öl | Thon weiss naturel",
-   "catch": "Haken und Leinen",
-   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
+   "catch": "Angel",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/pole-and-line-fishing",
+   "gear": "pole_line",
    "links": [
     {
      "name": "Thon weiss in Öl",
@@ -119014,7 +119086,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Schleppnetze oder Kiemennetze, je nach Packung.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fisch-paniert/findus-fishsticks-msc-15-stueck/p/3349114",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fisch-paniert/findus-fishsticks-msc-24-stueck/p/3276724",
@@ -119023,13 +119095,20 @@
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fisch-paniert/findus-fischnuggets-msc/p/6279967",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fisch-paniert/findus-knusper-filets-msc/p/6034535",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fisch-paniert/findus-crunchy-filet-msc/p/7041158",
-    "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fisch-paniert/findus-egli-knusperli-msc/p/6472918"
+    "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fisch-paniert/findus-egli-knusperli-msc/p/6472918",
+    "https://www.findus.ch/de-ch/produkte/fisch-meeresfruechte/15er-fisch-sticks-msc",
+    "https://www.findus.ch/de-ch/produkte/fisch-meeresfruechte/24er-fisch-sticks-msc",
+    "https://www.findus.ch/de-ch/produkte/fisch-meeresfruechte/10er-crack-sticks-msc",
+    "https://www.findus.ch/de-ch/produkte/fisch-meeresfruechte/fisch-nuggets",
+    "https://www.findus.ch/de-ch/produkte/fisch-meeresfruechte/knusper-filets",
+    "https://www.findus.ch/de-ch/produkte/fisch-meeresfruechte/findus-egli-fischknusperli"
    ],
    "confidence": "low",
    "sorts": [
     "fischstaebchen"
    ],
    "search": "Findus Crack-Sticks MSC 10 Stück | Findus Fischnuggets MSC | Findus Knusper Filets MSC | Findus Crunchy Filet MSC | Findus Egli Knusperli MSC",
+   "catch": "Schleppnetze oder Kiemennetze, je nach Packung",
    "links": [
     {
      "name": "Findus Fishsticks MSC 15 Stück",
@@ -119121,10 +119200,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/prix-garantie-msc-seelachs-paniert-2x140g/p/7342427",
-    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/alaska-seelachs-msc-paniert/p/6756920"
+    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/alaska-seelachs-msc-paniert/p/6756920",
+    "https://world.openfoodfacts.org/product/7627534374556"
    ],
    "confidence": "low",
    "sorts": [
@@ -119132,6 +119212,9 @@
     "kabeljau"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Prix Garantie MSC Seelachs paniert 2x140g",
@@ -119161,16 +119244,20 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/schlemmerfilet-bordelaise-msc/p/5853402",
-    "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/prix-garantie-schlemmerfilet-bordelaise-msc/p/6631727"
+    "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/prix-garantie-schlemmerfilet-bordelaise-msc/p/6631727",
+    "https://world.openfoodfacts.org/product/7613331640871"
    ],
    "confidence": "low",
    "sorts": [
     "fischstaebchen"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Schlemmerfilet Bordelaise MSC",
@@ -119200,17 +119287,23 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/findus-schlemmerfilet-provencale-msc/p/3640114",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/findus-schlemmerfilet-julienne-msc/p/3682100",
-    "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/findus-schlemmerfilet-bordelaise-msc/p/7128538"
+    "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/findus-schlemmerfilet-bordelaise-msc/p/7128538",
+    "https://www.findus.ch/de-ch/produkte/fisch-meeresfruechte/schlemmerfilet-julienne-msc",
+    "https://www.findus.ch/de-ch/produkte/fisch-meeresfruechte/schlemmerfilet-provencale-msc",
+    "https://www.findus.ch/de-ch/produkte/fisch-meeresfruechte/schlemmerfilet-bordelaise-msc"
    ],
    "confidence": "low",
    "sorts": [
     "fischstaebchen"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Findus Schlemmerfilet Provençale MSC",
@@ -119293,16 +119386,18 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Alaska (Produktname).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Umschliessungsnetze, Kiemennetze oder Haken und Langleinen, je nach Packung. Laut Produktangaben: Lachs: Alaska (Produktname).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/geraeucherter-fisch/labeyrie-rauchlachs-alaska-msc/p/5802087",
-    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/geraeucherter-fisch/labeyrie-rauchlachs-alaska-msc/p/5672170"
+    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/geraeucherter-fisch/labeyrie-rauchlachs-alaska-msc/p/5672170",
+    "https://world.openfoodfacts.org/product/3033610078005"
    ],
    "confidence": "medium",
    "sorts": [
     "lachs"
    ],
    "search": null,
+   "catch": "Umschliessungsnetze, Kiemennetze oder Haken und Langleinen, je nach Packung",
    "links": [
     {
      "name": "Labeyrie Rauchlachs Alaska MSC",
@@ -120288,7 +120383,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Sockeye-Wildlachs: Nordostpazifik.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Umschliessungsnetze oder Kiemennetze, je nach Packung. Laut Produktangaben: Sockeye-Wildlachs: Nordostpazifik.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4069365200704",
     "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-sockeye-wildlachs-000000000000693428"
@@ -120298,6 +120393,7 @@
     "lachs"
    ],
    "search": "Sockeye Wildlachs",
+   "catch": "Umschliessungsnetze oder Kiemennetze, je nach Packung",
    "links": [
     {
      "name": "Sockeye Wildlachs",
@@ -120329,7 +120425,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden oder Reusen und Fallen, je nach Packung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4099200158136",
     "https://world.openfoodfacts.org/product/4099200124483"
@@ -120339,6 +120435,7 @@
     "lachs"
    ],
    "search": null,
+   "catch": "Ringwaden oder Reusen und Fallen, je nach Packung",
    "image": {
     "ean": "4099200158136",
     "name": "2 filets de saumon sauvage du pacifique",
@@ -120364,16 +120461,20 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Langleinen. Die Fische hängen Stunden oder Tage am Haken. Als Köder dienen oft lebende Fische.",
    "evidence": [
     "https://world.openfoodfacts.org/product/60420299",
-    "https://world.openfoodfacts.org/product/4099200416410"
+    "https://world.openfoodfacts.org/product/4099200416410",
+    "https://world.openfoodfacts.org/product/2312755002689"
    ],
    "confidence": "medium",
    "sorts": [
     "kabeljau"
    ],
    "search": null,
+   "gear": "longline",
+   "catch": "Langleinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
    "image": {
     "ean": "4099200416410",
     "name": "Filets de cabillaud / Citron panes a la chapelure",
@@ -120399,7 +120500,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061463657435"
    ],
@@ -120408,6 +120509,7 @@
     "crevetten"
    ],
    "search": null,
+   "catch": "Schleppnetze",
    "image": {
     "ean": "4061463657435",
     "name": "Cocktail Crevetten",
@@ -120474,7 +120576,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden. Ein ganzer Schwarm wird eingekreist und im Netz immer enger zusammengedrängt. Das ist vermutlich sehr belastend.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4099200011059",
     "https://world.openfoodfacts.org/product/4099200011301",
@@ -120488,6 +120590,9 @@
     "thunfisch"
    ],
    "search": "Mini Dosen Thunfisch, in Saft & Aufguss | Mini Dosen Thunfisch, in Sonnenblumenöl | Thunfisch in Olivenöl",
+   "gear": "purse_seine",
+   "catch": "Ringwaden",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/purse-seine",
    "links": [
     {
      "name": "Thunfischfilets in Sonnenblumenöl",
@@ -120531,7 +120636,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden. Ein ganzer Schwarm wird eingekreist und im Netz immer enger zusammengedrängt. Das ist vermutlich sehr belastend.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061459284980",
     "https://world.openfoodfacts.org/product/4061462285219",
@@ -120543,6 +120648,9 @@
     "thunfisch"
    ],
    "search": "Thunfischfilets",
+   "gear": "purse_seine",
+   "catch": "Ringwaden",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/purse-seine",
    "image": {
     "ean": "4061459284980",
     "name": "Thunfisch Filets in Sonnenblumenöl",
@@ -120568,20 +120676,22 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze oder Umschliessungsnetze, je nach Packung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061459205848",
     "https://world.openfoodfacts.org/product/4099200011516",
     "https://world.openfoodfacts.org/product/4099200011486",
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-heringsfilet-tomatocreme-tomatensauce-000000000110697001",
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-heringsfilet-in-tomatocreme-asia-cock-000000000110697002",
-    "https://www.aldi-suisse.ch/de/produkt/almare-seafood-heringsfilet-in-tomatocreme-curry-ananas-000000000110697003"
+    "https://www.aldi-suisse.ch/de/produkt/almare-seafood-heringsfilet-in-tomatocreme-curry-ananas-000000000110697003",
+    "https://world.openfoodfacts.org/product/4099200011509"
    ],
    "confidence": "high",
    "sorts": [
     "hering"
    ],
    "search": "Heringsfilet Tomatocreme, Tomatensauce | Heringsfilet in Tomatocreme, Asia-Cock | Heringsfilet in Tomatocreme, Curry/Ananas",
+   "catch": "Schleppnetze oder Umschliessungsnetze, je nach Packung",
    "links": [
     {
      "name": "Heringsfilet Tomatocreme, Tomatensauce",
@@ -121047,7 +121157,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13399/s/msc-fischstaebchen-0112834/category/67/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13395/s/msc-fischstaebchen-0012139/category/67/",
@@ -121058,6 +121168,9 @@
     "fischstaebchen"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "MSC Fischstäbchen",
@@ -121093,16 +121206,20 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/17679/s/findus-fischstaebchen-5106379/category/67/",
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/13652/s/findus-msc-fischstaebchen-0001086/category/67/"
+    "https://sortiment.lidl.ch/de/catalog/product/view/id/13652/s/findus-msc-fischstaebchen-0001086/category/67/",
+    "https://www.findus.ch/de-ch/produkte/fisch-meeresfruechte/15er-fisch-sticks-msc"
    ],
    "confidence": "high",
    "sorts": [
     "fischstaebchen"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Findus Fischstäbchen",
@@ -121132,11 +121249,12 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15978/s/msc-alaska-seelachsfilet-0190905/category/67/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13407/s/msc-schlemmerfilet-0031304/category/67/",
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/13406/s/msc-knusperfilet-0122475/category/67/"
+    "https://sortiment.lidl.ch/de/catalog/product/view/id/13406/s/msc-knusperfilet-0122475/category/67/",
+    "https://world.openfoodfacts.org/product/20162559"
    ],
    "confidence": "high",
    "sorts": [
@@ -121144,6 +121262,9 @@
     "kabeljau"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "MSC Alaska Seelachsfilet",
@@ -121395,7 +121516,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden. Ein ganzer Schwarm wird eingekreist und im Netz immer enger zusammengedrängt. Das ist vermutlich sehr belastend.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14457/s/msc-thunfisch-skipjack-0160534/category/57/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14455/s/msc-thunfisch-in-eigenem-saft-0152887/category/57/",
@@ -121404,13 +121525,17 @@
     "https://sortiment.lidl.ch/de/catalog/product/view/id/20516/s/msc-thunfisch-xxl-in-sonnenblumenoel-0200047/category/57/",
     "https://world.openfoodfacts.org/product/4056489100737",
     "https://world.openfoodfacts.org/product/4056489100720",
-    "https://world.openfoodfacts.org/product/4056489379874"
+    "https://world.openfoodfacts.org/product/4056489379874",
+    "https://world.openfoodfacts.org/product/4056489254683"
    ],
    "confidence": "high",
    "sorts": [
     "thunfisch"
    ],
    "search": "MSC Thunfisch im eigenen Saft | MSC Thunfisch XXL in Sonnenblumenöl | Tuna | Thunfisch Tuna Steak | Thon listao huile d’olive",
+   "gear": "purse_seine",
+   "catch": "Ringwaden",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/purse-seine",
    "links": [
     {
      "name": "MSC Thunfisch Skipjack",
@@ -121499,7 +121624,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze, Umschliessungsnetze oder Kiemennetze, je nach Packung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4056489199908"
    ],
@@ -121508,6 +121633,7 @@
     "sardinen"
    ],
    "search": null,
+   "catch": "Schleppnetze, Umschliessungsnetze oder Kiemennetze, je nach Packung",
    "image": {
     "ean": "4056489199908",
     "name": "Sardines in olive oil",
@@ -121533,7 +121659,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze oder Ringwaden, je nach Packung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/20106294"
    ],
@@ -121541,7 +121667,8 @@
    "sorts": [
     "sardinen"
    ],
-   "search": null
+   "search": null,
+   "catch": "Schleppnetze oder Ringwaden, je nach Packung"
   },
   {
    "id": "li879a0482",
@@ -121561,15 +121688,17 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze oder Umschliessungsnetze, je nach Packung.",
    "evidence": [
-    "https://sortiment.lidl.ch/de/catalog/product/view/id/11283/s/msc-heringsfilets-0012408/category/57/"
+    "https://sortiment.lidl.ch/de/catalog/product/view/id/11283/s/msc-heringsfilets-0012408/category/57/",
+    "https://world.openfoodfacts.org/product/4056489147107"
    ],
    "confidence": "high",
    "sorts": [
     "hering"
    ],
    "search": null,
+   "catch": "Schleppnetze oder Umschliessungsnetze, je nach Packung",
    "links": [
     {
      "name": "MSC Heringsfilets",
@@ -122038,7 +122167,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029147476"
    ],
@@ -122047,6 +122176,9 @@
     "fischstaebchen"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "image": {
     "ean": "7610029147476",
     "name": "Sticks de poisson",
@@ -155479,14 +155611,18 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/echte-rotzungenfilets/p/3066718",
-    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/echte-rotzungenfilets-ca/p/5929239"
+    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/echte-rotzungenfilets-ca/p/5929239",
+    "https://world.openfoodfacts.org/product/2112107014052"
    ],
    "confidence": "medium",
    "sorts": [],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Echte Rotzungenfilets",
@@ -155964,7 +156100,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden. Ein ganzer Schwarm wird eingekreist und im Netz immer enger zusammengedrängt. Das ist vermutlich sehr belastend.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/fischspezialitaeten-rogen/fine-food-wild-salmon-roe/p/7126869",
     "https://world.openfoodfacts.org/product/7610818961399"
@@ -155974,6 +156110,9 @@
     "lachs"
    ],
    "search": null,
+   "gear": "purse_seine",
+   "catch": "Ringwaden",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/purse-seine",
    "links": [
     {
      "name": "Fine Food Wild Salmon Roe",
@@ -156223,15 +156362,19 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
    "evidence": [
-    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/paniertes-pfannenfertiges/fleisch-fisch/fisch-nuggets-msc/p/6365519"
+    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/paniertes-pfannenfertiges/fleisch-fisch/fisch-nuggets-msc/p/6365519",
+    "https://world.openfoodfacts.org/product/7613413769490"
    ],
    "confidence": "low",
    "sorts": [
     "fischstaebchen"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Fisch Nuggets MSC",
@@ -156291,11 +156434,12 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Alaska-Seelachs 48 %: Nordostpazifik und Nordwestpazifik (laut Schwesterpackung).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Alaska-Seelachs 48 %: Nordostpazifik und Nordwestpazifik (laut Schwesterpackung).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fleisch-gefluegel/findus-fish-chips/p/7193929",
     "https://world.openfoodfacts.org/product/7630537402751",
-    "https://world.openfoodfacts.org/product/7630537402416"
+    "https://world.openfoodfacts.org/product/7630537402416",
+    "https://www.findus.ch/de-ch/produkte/fisch-meeresfruechte/fish-chips-filet"
    ],
    "confidence": "medium",
    "sorts": [
@@ -156303,6 +156447,9 @@
     "kabeljau"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Findus Fish & Chips",
@@ -156334,7 +156481,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Goldbutt (Scholle) 65 %: Nordostatlantik.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Goldbutt (Scholle) 65 %: Nordostatlantik.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fisch-paniert/goldbuttfilets-paniert-msc-2-stueck/p/4480693",
     "https://world.openfoodfacts.org/product/7610848941323"
@@ -156344,6 +156491,9 @@
     "fischstaebchen"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Goldbuttfilets paniert MSC 2 Stück",
@@ -156546,15 +156696,19 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
    "evidence": [
-    "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/ganze-fische-filets/riberalves-bacalaoportionen-msc/p/4181687"
+    "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/ganze-fische-filets/riberalves-bacalaoportionen-msc/p/4181687",
+    "https://world.openfoodfacts.org/product/5601809350669"
    ],
    "confidence": "low",
    "sorts": [
     "kabeljau"
    ],
    "search": null,
+   "gear": "gillnet",
+   "catch": "Kiemennetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet",
    "links": [
     {
      "name": "Riberalves Bacalaoportionen MSC",
@@ -157287,16 +157441,18 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Umschliessungsnetze.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/sardellen-filets-msc/p/4948644",
-    "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/sardellen-filets-gerollt-msc/p/4948647"
+    "https://www.coop.ch/de/lebensmittel/vorraete/konserven/fisch/eingelegte-fische-muscheln/sardellen-filets-gerollt-msc/p/4948647",
+    "https://world.openfoodfacts.org/product/7613331314253"
    ],
    "confidence": "low",
    "sorts": [
     "sardinen"
    ],
    "search": null,
+   "catch": "Umschliessungsnetze",
    "links": [
     {
      "name": "Sardellen-Filets MSC",
@@ -180451,7 +180607,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Kammmuschel (Placopecten magellanicus): Nordwestatlantik, Wildfang mit Dredgen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Dredgen. Laut Produktangaben: Kammmuschel (Placopecten magellanicus): Nordwestatlantik, Wildfang mit Dredgen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165052700000",
     "https://www.migros.ch/de/product/165052700000"
@@ -180461,6 +180617,7 @@
     "muscheln"
    ],
    "search": null,
+   "catch": "Dredgen",
    "links": [
     {
      "name": "Pelican Jakobsnüsse Roh",
@@ -180492,7 +180649,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Patagonische Kammmuschel: Südwestatlantik, Wildfang mit Schleppnetzen. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Laut Produktangaben: Patagonische Kammmuschel: Südwestatlantik, Wildfang mit Schleppnetzen. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/165061200000",
     "https://www.migros.ch/de/product/165061200000"
@@ -180502,6 +180659,7 @@
     "muscheln"
    ],
    "search": null,
+   "catch": "Schleppnetze",
    "links": [
     {
      "name": "Pelican Jakobsnüsse Bretonische Art",
@@ -180533,7 +180691,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Hummer: Nordwestatlantik (Kanada), Wildfang mit Reusen und Fallen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Reusen und Fallen. Laut Produktangaben: Hummer: Nordwestatlantik (Kanada), Wildfang mit Reusen und Fallen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165054400000",
     "https://www.migros.ch/de/product/165054400000"
@@ -180541,6 +180699,7 @@
    "confidence": "high",
    "sorts": [],
    "search": null,
+   "catch": "Reusen und Fallen",
    "links": [
     {
      "name": "Sélection Hummerschwänze Roh",
@@ -180566,7 +180725,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Oktopus (Octopus vulgaris): Mittlerer Ostatlantik, Wildfang mit Haken und Langleinen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Haken und Langleinen. Laut Produktangaben: Oktopus (Octopus vulgaris): Mittlerer Ostatlantik, Wildfang mit Haken und Langleinen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165053000000",
     "https://www.migros.ch/de/product/165053000000"
@@ -180576,6 +180735,7 @@
     "muscheln"
    ],
    "search": null,
+   "catch": "Haken und Langleinen",
    "links": [
     {
      "name": "Pelican Oktopus Ausgenommen",
@@ -180601,7 +180761,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Oktopus (Octopus vulgaris): Mittlerer Ostatlantik, Wildfang mit Reusen und Fallen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Reusen und Fallen. Laut Produktangaben: Oktopus (Octopus vulgaris): Mittlerer Ostatlantik, Wildfang mit Reusen und Fallen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165055500000",
     "https://www.migros.ch/de/product/165055500000",
@@ -180613,6 +180773,7 @@
     "muscheln"
    ],
    "search": null,
+   "catch": "Reusen und Fallen",
    "links": [
     {
      "name": "Pelican Oktopus Stücke Gekocht",
@@ -180648,7 +180809,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Argentinischer Kalmar: Südwestatlantik, Wildfang mit Haken und Langleinen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Haken und Langleinen. Laut Produktangaben: Argentinischer Kalmar: Südwestatlantik, Wildfang mit Haken und Langleinen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165055600000",
     "https://www.migros.ch/de/product/165055600000"
@@ -180658,6 +180819,7 @@
     "muscheln"
    ],
    "search": null,
+   "catch": "Haken und Langleinen",
    "links": [
     {
      "name": "Pelican Tintenfischringe Gekocht",
@@ -180689,7 +180851,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Argentinischer Kalmar: Südwestatlantik, Wildfang mit Haken und Langleinen. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Haken und Langleinen. Laut Produktangaben: Argentinischer Kalmar: Südwestatlantik, Wildfang mit Haken und Langleinen. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/252201700000",
     "https://www.migros.ch/de/product/252201700000"
@@ -180700,6 +180862,7 @@
     "muscheln"
    ],
    "search": null,
+   "catch": "Haken und Langleinen",
    "links": [
     {
      "name": "Pelican Kalamare Römerinnen-Art im Backteig",
@@ -180850,7 +181013,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Krake (Octopus cyaneus): Westlicher Pazifik, Wildfang mit Haken und Langleinen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Haken und Langleinen. Laut Produktangaben: Krake (Octopus cyaneus): Westlicher Pazifik, Wildfang mit Haken und Langleinen.",
    "evidence": [
     "https://migipedia.migros.ch/de/251455201100",
     "https://www.migros.ch/de/product/251455201100"
@@ -180860,6 +181023,7 @@
     "muscheln"
    ],
    "search": null,
+   "catch": "Haken und Langleinen",
    "links": [
     {
      "name": "Oktopus-Salat",
@@ -181080,7 +181244,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Scholle: Nordostatlantik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Scholle: Nordostatlantik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165041500000",
     "https://www.migros.ch/de/product/165041500000",
@@ -181092,6 +181256,9 @@
     "fischstaebchen"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Pelican Goldbutt Leicht paniert",
@@ -181127,7 +181294,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Scholle: Nordostatlantik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Scholle: Nordostatlantik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/251100330000",
     "https://www.migros.ch/de/product/251100330000"
@@ -181135,6 +181302,9 @@
    "confidence": "high",
    "sorts": [],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Migros Goldbuttfilet ohne Haut",
@@ -181160,7 +181330,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Atlantische Kliesche: Nordwestatlantik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Atlantische Kliesche: Nordwestatlantik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165033200000",
     "https://www.migros.ch/de/product/165033200000"
@@ -181168,6 +181338,9 @@
    "confidence": "high",
    "sorts": [],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Pelican Kliesche Filets",
@@ -181199,7 +181372,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Kap-Seehecht: Südostatlantik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Kap-Seehecht: Südostatlantik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165032600000",
     "https://www.migros.ch/de/product/165032600000"
@@ -181209,6 +181382,9 @@
     "kabeljau"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Pelican Kap-Seehecht",
@@ -181240,16 +181416,20 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165011700000",
-    "https://www.migros.ch/de/product/165011700000"
+    "https://www.migros.ch/de/product/165011700000",
+    "https://world.openfoodfacts.org/product/5601809350669"
    ],
    "confidence": "high",
    "sorts": [
     "kabeljau"
    ],
    "search": null,
+   "gear": "gillnet",
+   "catch": "Kiemennetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet",
    "links": [
     {
      "name": "Riberalves Morue dessalée",
@@ -181275,7 +181455,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Kabeljau (Gadus morhua): Nordostatlantik, Wildfang mit Schleppnetzen, Waden- oder Kiemennetzen, Haken und Langleinen. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze, Haken und Langleinen, Kiemennetze oder Wadennetze, je nach Packung. Laut Produktangaben: Kabeljau (Gadus morhua): Nordostatlantik, Wildfang mit Schleppnetzen, Waden- oder Kiemennetzen, Haken und Langleinen. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/251104940100",
     "https://www.migros.ch/de/product/251104940100",
@@ -181287,6 +181467,7 @@
     "kabeljau"
    ],
    "search": null,
+   "catch": "Schleppnetze, Haken und Langleinen, Kiemennetze oder Wadennetze, je nach Packung",
    "links": [
     {
      "name": "Migros Kabeljau-Rückenfilet Mandeln und Pistazie",
@@ -181322,10 +181503,11 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Schleppnetze, Haken und Langleinen oder Reusen und Fallen, je nach Packung. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/251442710000",
-    "https://www.migros.ch/de/product/251442710000"
+    "https://www.migros.ch/de/product/251442710000",
+    "https://world.openfoodfacts.org/product/7613404246641"
    ],
    "confidence": "high",
    "sorts": [
@@ -181333,6 +181515,7 @@
     "kabeljau"
    ],
    "search": null,
+   "catch": "Schleppnetze, Haken und Langleinen oder Reusen und Fallen, je nach Packung",
    "links": [
     {
      "name": "Kabeljaufilets Für Fish & Chips",
@@ -181364,7 +181547,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Alaska-Seelachs: Nordostpazifik und Nordwestpazifik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Alaska-Seelachs: Nordostpazifik und Nordwestpazifik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/251621200000",
     "https://www.migros.ch/de/product/251621200000"
@@ -181375,6 +181558,9 @@
     "kabeljau"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "Anna's Best Alaska-Seelachs-Filet Paniert",
@@ -181406,7 +181592,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Alaska-Seelachs: Nordwest- oder Nordostpazifik, Wildfang mit Schleppnetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei. Laut Produktangaben: Alaska-Seelachs: Nordwest- oder Nordostpazifik, Wildfang mit Schleppnetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/165004200000",
     "https://www.migros.ch/de/product/165004200000"
@@ -181417,6 +181603,9 @@
     "kabeljau"
    ],
    "search": null,
+   "gear": "trawl",
+   "catch": "Schleppnetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
    "links": [
     {
      "name": "M-Budget Filet Gourmet À la Bordelaise",
@@ -181484,7 +181673,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Alaska-Seelachs oder Pazifischer Seehecht: Nordostpazifik oder Nordwestpazifik, Wildfang mit Schleppnetzen. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Laut Produktangaben: Alaska-Seelachs oder Pazifischer Seehecht: Nordostpazifik oder Nordwestpazifik, Wildfang mit Schleppnetzen. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/251446003000",
     "https://www.migros.ch/de/product/251446003000"
@@ -181494,6 +181683,7 @@
     "kabeljau"
    ],
    "search": null,
+   "catch": "Schleppnetze",
    "links": [
     {
      "name": "Migros Surimi Stäbchen",
@@ -181525,7 +181715,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Gelbflossenthun: Indischer Ozean oder Pazifik, Wildfang mit Haken und Langleinen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Haken und Langleinen. Das kann die Angel heissen oder die Langleine, an der die Fische Stunden oder Tage am Haken hängen. Laut Produktangaben: Gelbflossenthun: Indischer Ozean oder Pazifik, Wildfang mit Haken und Langleinen.",
    "evidence": [
     "https://migipedia.migros.ch/de/251114300000",
     "https://www.migros.ch/de/product/251114300000"
@@ -181535,6 +181725,9 @@
     "thunfisch"
    ],
    "search": null,
+   "gear": "hooks_lines_category",
+   "catch": "Haken und Langleinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
    "links": [
     {
      "name": "Migros Gelbflossenthunfischfilet",
@@ -181560,7 +181753,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Rotlachs (Oncorhynchus nerka): Nordostpazifik, Wildfang mit Kiemennetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Rotlachs (Oncorhynchus nerka): Nordostpazifik, Wildfang mit Kiemennetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/251362220000",
     "https://www.migros.ch/de/product/251362220000",
@@ -181574,6 +181767,9 @@
     "lachs"
    ],
    "search": null,
+   "gear": "gillnet",
+   "catch": "Kiemennetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet",
    "links": [
     {
      "name": "Sélection Wildlachs Mit Dill",
@@ -181613,7 +181809,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Ketalachs-Rogen: Nordostpazifik, Wildfang mit Wadennetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Wadennetze. Laut Produktangaben: Ketalachs-Rogen: Nordostpazifik, Wildfang mit Wadennetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/251514201000",
     "https://www.migros.ch/de/product/251514201000"
@@ -181623,6 +181819,7 @@
     "lachs"
    ],
    "search": null,
+   "catch": "Wadennetze",
    "links": [
     {
      "name": "Wildlachsrogen",
@@ -181648,7 +181845,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Seehasenrogen: Nordatlantik, Wildfang mit Kiemennetzen.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Kiemennetze. Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen. Laut Produktangaben: Seehasenrogen: Nordatlantik, Wildfang mit Kiemennetzen.",
    "evidence": [
     "https://migipedia.migros.ch/de/251505211000",
     "https://www.migros.ch/de/product/251505211000"
@@ -181656,6 +181853,9 @@
    "confidence": "high",
    "sorts": [],
    "search": null,
+   "gear": "gillnet",
+   "catch": "Kiemennetze",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet",
    "links": [
     {
      "name": "Migros Seehasenrogen",
@@ -182021,16 +182221,18 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Heringsfilets (Clupea harengus) 60 bis 76 %, MSC: MSC, Fanggebiet nicht genannt.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Hersteller: Schleppnetze oder Ringwaden, je nach Packung. Laut Produktangaben: Heringsfilets (Clupea harengus) 60 bis 76 %, MSC: MSC, Fanggebiet nicht genannt.",
    "evidence": [
     "https://migipedia.migros.ch/de/155023700000",
-    "https://migipedia.migros.ch/de/155023900000"
+    "https://migipedia.migros.ch/de/155023900000",
+    "https://www.appel-feinkost.de/"
    ],
    "confidence": "high",
    "sorts": [
     "hering"
    ],
    "search": null,
+   "catch": "Schleppnetze oder Ringwaden, je nach Packung",
    "links": [
     {
      "name": "Appel Hering zarte Filets In Tomatensauce",
@@ -182060,7 +182262,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 44 % (Echter Bonito, Katsuwonus pelamis), MSC: Westlicher Indischer Ozean.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Haken und Langleinen. Das kann die Angel heissen oder die Langleine, an der die Fische Stunden oder Tage am Haken hängen. Laut Produktangaben: Thunfisch 44 % (Echter Bonito, Katsuwonus pelamis), MSC: Westlicher Indischer Ozean.",
    "evidence": [
     "https://migipedia.migros.ch/de/155192100000"
    ],
@@ -182069,6 +182271,9 @@
     "thunfisch"
    ],
    "search": null,
+   "gear": "hooks_lines_category",
+   "catch": "Haken und Langleinen",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
    "links": [
     {
      "name": "Migros Thongericht Fixfertig",
@@ -182094,7 +182299,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Riesenkalmar (Dosidicus gigas) 72 %: Südostpazifik.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Haken und Langleinen. Laut Produktangaben: Riesenkalmar (Dosidicus gigas) 72 %: Südostpazifik.",
    "evidence": [
     "https://migipedia.migros.ch/de/155951900000"
    ],
@@ -182103,6 +182308,7 @@
     "muscheln"
    ],
    "search": null,
+   "catch": "Haken und Langleinen",
    "links": [
     {
      "name": "Migros Tintenfisch In Olivenöl",
@@ -185116,7 +185322,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Crevetten (Crangon crangon) 13 %, MSC: Nordostatlantik.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze. Laut Produktangaben: Crevetten (Crangon crangon) 13 %, MSC: Nordostatlantik.",
    "evidence": [
     "https://migipedia.migros.ch/de/158509300000"
    ],
@@ -185125,6 +185331,7 @@
     "chips"
    ],
    "search": null,
+   "catch": "Schleppnetze",
    "links": [
     {
      "name": "Tiger Kitchen Asian Style Kroepoek Crevettenchips",

@@ -6,11 +6,12 @@ import { readBarcode } from "@/lib/barcode";
 import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import { betterOption, type Better as BetterOne } from "@/lib/better";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
-import { CameraIcon } from "../components/Animals";
+import { AnimalGlyph, CameraIcon } from "../components/Animals";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
 import { Rail } from "../components/Rail";
 import { ScoreBox } from "../components/ScoreBox";
 import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, getCategory, getStore, welfareScore, type Grade, type StoreId } from "../lib/base";
+import gear from "@/data/gear.json";
 import { useShop } from "../lib/useShop";
 import LiveCamera, { canStream } from "./LiveCamera";
 import ShopButtons from "./ShopButtons";
@@ -426,6 +427,14 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
         {elsewhere}
         <ProductCard hit={first} big chosen={chosen} />
         {better && <Better better={better} />}
+        {first.product.x && gear[first.product.x as keyof typeof gear] && (
+          <p className="px-1 text-[15px] leading-snug">
+            {gear[first.product.x as keyof typeof gear].text}{" "}
+            <a href={gear[first.product.x as keyof typeof gear].url} target="_blank" rel="noreferrer" className={`text-[13px] text-muted ${A}`}>
+              Quelle: fishcount
+            </a>
+          </p>
+        )}
         {openFood && (
           <p className="px-1 text-[13px] leading-snug text-muted">
             Name laut{" "}
@@ -525,12 +534,18 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
   const value = p.p != null ? welfareScore(p.p) / 100 : p.a != null ? p.a / 10 : null;
   const word = p.g
     ? `${floor ? "mindestens " : ""}${GRADE_NAMES[p.g]}`
-    : estimate ? "Geschätzt" : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? "Wildfang, kein Tierwohl-Wert" : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
+    : estimate ? "Geschätzt" : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
   const Body = p.gone ? "div" : "span"; // the folded part of a `gone` card is no inline content
   const body = (
     <>
-      <ScoreBox grade={p.g} points={p.p} aliScore={p.a} floor={floor} estimate={estimate} big={big} />
+      {p.w ? (
+        <span className={`flex shrink-0 justify-center ${big ? "w-[68px]" : "w-14"}`}>
+          <AnimalGlyph animal="fish" size={big ? 52 : 42} />
+        </span>
+      ) : (
+        <ScoreBox grade={p.g} points={p.p} aliScore={p.a} floor={floor} estimate={estimate} big={big} />
+      )}
       <Body className="min-w-0 flex-1">
         <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{hit.article}</span>
         {/* the entry it counts to, where the article's name does not show the brand */}
@@ -542,7 +557,6 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
             {shop}
           </span>
         )}
-        {p.w && p.w !== "-" && <span className="block text-[14px] leading-snug text-muted">{p.w}</span>}
         {big && value != null && cat && (
           <span className="mt-1.5 block">
             <Rail animal={cat.animal} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />

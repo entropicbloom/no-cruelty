@@ -359,6 +359,43 @@ for w in json.loads((R / "wild-fish.json").read_text()):
     if w["fairFish"]:
         it.update(fairFish=w["fairFish"], sourceId="fair-fish-catch", sourceUrl=w["fairFish"]["url"])
 
+# Fishing gear read on packs and producer pages (research/fish-facts-2026-12-24.json), and one sourced sentence on what it
+# means for the fish (research/fish-gear.json). Rows for another article or for one species of a mixed entry do not count.
+GEAR = json.loads((R / "fish-gear.json").read_text())["gears"]
+_no_fish = re.compile(r"muschel|crevett|garnel|krebs|hummer|langust|krabb|tintenfisch|kalmar|calamar|o[ck]topus|pulpo|sepia|vongole|auster|jakobs|shrimp|scampi|surimi|krake", re.I)
+_facts = {}
+for r in json.loads((R / "fish-facts-2026-12-24.json").read_text())["rows"]:
+    if r.get("gearClass") and r["appliesTo"] == "entry":
+        _facts.setdefault(r["id"], []).append(r)
+for iid, rows in _facts.items():
+    it = _by_id.get(iid)
+    if it is None or it.get("fishType") != "wild" or it["kind"] != "none":
+        continue
+    classes = list(dict.fromkeys(c for r in rows for c in r["gearClass"]))
+    one = classes[0] if len(classes) == 1 else None
+    names = [GEAR[c]["name"] for c in classes]
+    fish = not _no_fish.search(" ".join([it["label"], *(str(r.get("species") or "") for r in rows)]))
+    if one and fish and "text" in GEAR[one]:
+        it["gear"] = one
+    said = it.get("catch")
+    if said and (it.get("fairFish") or one and GEAR[one]["name"].lower() in said.lower()):
+        continue  # written by hand in December and still right
+    # what else the note says about the product stays
+    rest = re.sub(r"Keine Bewertung: .*?\(siehe Fisch und Meeresfrüchte\)\.", "", it.get("note") or "")
+    for b in (C._WILD_BASE, C.WILD):
+        rest = rest.replace(b, "")
+    if "Punktzahl" in rest or "Fangmethode" in rest:
+        rest = ""
+    it["catch"] = names[0] if one else f"{', '.join(names[:-1])} oder {names[-1]}, je nach Packung"
+    it["evidence"] = list(dict.fromkeys([*it["evidence"], *(r["source"] for r in rows if r.get("source"))]))
+    what = GEAR[one]["text"] if it.get("gear") else ""
+    it["note"] = re.sub(r"\s+", " ", f"Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut {' und '.join(dict.fromkeys('Migipedia' if r['sourceType'] == 'Migipedia' else 'Packung' if 'Open Food Facts' in r['sourceType'] else 'Hersteller' for r in rows))}: {it['catch']}. {what} {rest}").strip()
+    if it.get("gear"):
+        it["catchUrl"] = GEAR[one]["sources"][-1]["url"]
+    else:
+        it.pop("catchUrl", None)
+(ROOT / "data" / "gear.json").write_text(json.dumps({k: {"text": v["text"], "url": v["sources"][-1]["url"]} for k, v in GEAR.items() if "text" in v}, ensure_ascii=False, indent=1) + "\n")
+
 # Availability (research/availability.json, matched entry by entry against the shops' own listings): the listing is the
 # authority for what a shop sells. Listed entries get the links; entries it does not contain are kept in the research
 # data but left out of the catalog. `store_only` (sandwiches, sushi: the online shop does not carry the group) and
@@ -564,7 +601,8 @@ for i in researched:
         # shown to be sold in the shop now: in its own listing; Denner has none, there the proof of the research counts
         "v": 1 if _status.get(i["id"]) == "listed" or (i["store"] == "denner" and i["confidence"] != "low") else None,
         # wild fish has no welfare score: how it was caught, if known, and the fair-fish score
-        **({"w": " · ".join(filter(None, [f"Fang: {i['catch']}" if i.get("catch") else None, f"fair-fish: {i['fairFish']['score']} von 10" if i.get("fairFish") else None])) or "-"} if i.get("fishType") == "wild" and i["kind"] == "none" else {}),
+        **({"w": " · ".join(filter(None, [i.get("catch"), f"fair-fish: {i['fairFish']['score']} von 10" if i.get("fairFish") else None])) or "-"} if i.get("fishType") == "wild" and i["kind"] == "none" else {}),
+        "x": i.get("gear"),
         # no page of its own to link to: the card shows basis, note and source itself
         **({"r": i.get("ratedAs"), "t": i.get("note") or i.get("basis"), "u": i.get("sourceUrl") or i.get("basisUrl")} if i["id"] in _h else {}),
         "e": sorted({e.lstrip("0") for e in eans}),

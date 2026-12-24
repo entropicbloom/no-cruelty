@@ -3,6 +3,7 @@ import BackLink from "../../components/BackLink";
 import { JsonLd } from "../../components/JsonLd";
 import { catalog, laterStands, listDe, listingText } from "../../lib/shop";
 import { SITE, SITE_NAME, pageMetadata } from "../../lib/seo";
+import fishGear from "../../research/fish-gear.json";
 
 const dateDe = (d: string) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
 
@@ -17,6 +18,13 @@ export const metadata = pageMetadata({
 });
 
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
+
+interface Gear {
+  name: string;
+  text: string;
+  sources: { url: string; title: string; checked: string; quote: string }[];
+}
+const GEARS = Object.values(fishGear.gears as Record<string, Partial<Gear>>).filter((g): g is Gear => !!g.text && !!g.sources);
 
 export default function Quellen() {
   return (
@@ -132,10 +140,33 @@ export default function Quellen() {
           <div>
             <dt className="font-medium">Wildfang</dt>
             <dd className="text-muted">
-              MSC prüft Bestände und Fischerei, macht aber keine Vorgaben zum Tierwohl beim Fang. Deshalb zeigen wir keinen
-              Tierwohl-Wert, sondern die Fangmethode, wenn der Händler sie nennt. fair-fish hat erst einzelne Fischarten mit einer
-              Fangmethode geprüft. Passt beides zum Produkt, steht die Punktzahl von 0 bis 10 beim Eintrag, etwa 1 für Bonito von
-              Angelrute und Handleine und 0 für Sardinen aus Ringwaden.
+              MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Wildfang hat deshalb keinen Tierwohl-Wert, sondern die Fangmethode, wo
+              Packung, Hersteller oder Migipedia sie nennen, und einen Satz dazu, was sie für die Fische bedeutet. fair-fish hat erst einzelne
+              Fischarten mit einer bestimmten Fangmethode geprüft, dort steht die Punktzahl von 0 bis 10 beim Eintrag.
+              <details className="mt-1">
+                <summary className="cursor-pointer underline decoration-line underline-offset-2">Die Sätze zu den Fangmethoden und ihre Quelle</summary>
+                <span className="mt-2 block">
+                  Sie beschreiben die Methode allgemein, nicht den Fang des einzelnen Produkts, und sind keine Rangliste. fishcount ist eine
+                  britische Tierschutz-Organisation.
+                </span>
+                <ul className="mt-2 space-y-3">
+                  {GEARS.map((g) => (
+                    <li key={g.name}>
+                      <span className="block text-ink">
+                        {g.name}: {g.text}
+                      </span>
+                      {g.sources.map((q) => (
+                        <span key={q.url} className="block text-[14px]">
+                          <a className={A} href={q.url} target="_blank" rel="noreferrer">
+                            {q.title}
+                          </a>
+                          , gelesen am {dateDe(q.checked)}: <span lang="en">«{q.quote}»</span>
+                        </span>
+                      ))}
+                    </li>
+                  ))}
+                </ul>
+              </details>
             </dd>
           </div>
           <div>

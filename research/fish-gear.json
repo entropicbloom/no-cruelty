@@ -1,0 +1,101 @@
+{
+ "about": "One sentence per fishing gear for wild fish, shown on the page with its source. It describes the gear in general, not the catch of the product, and gives no score and no order between gears (user decision 2026-12-24: words, no scale of our own). Only for fish: the source does not treat squid, shellfish or crustaceans. Facts per product: fish-facts-2026-12-24.json; how the sources were chosen: fish-welfare-2026-12-24.md.",
+ "gears": {
+  "trawl": {
+   "name": "Schleppnetze",
+   "text": "Die Fische werden bis zur Erschöpfung gejagt und im Netz zusammengedrückt, oft über viele Stunden. Manche ersticken dabei.",
+   "sources": [
+    {
+     "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/trawl",
+     "title": "fishcount.org.uk",
+     "checked": "2026-12-24",
+     "quote": "Fish caught by trawling are chased to exhaustion ... the fish will experience compression under the crush. This may stop some of them being able to move their gills in order to breathe, resulting in suffocation. ... The trawl tow may last for many hours."
+    }
+   ],
+   "notSaid": "Wie lange der Zug bei diesem Produkt dauert, wie tief das Netz war und wie die Fische an Bord getötet wurden."
+  },
+  "gillnet": {
+   "name": "Kiemennetze",
+   "text": "Die Fische bleiben mit dem Kopf im Netz stecken, viele Stunden oder sogar Tage. Manche können dabei kaum atmen.",
+   "sources": [
+    {
+     "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet",
+     "title": "fishcount.org.uk",
+     "checked": "2026-12-24",
+     "quote": "Fish of a certain size, swimming into a gill net, will get their heads stuck ... Constriction of the gills by the netting may also stop the fish being able to breathe properly. ... Fish may remain like this for many hours or even days."
+    }
+   ],
+   "notSaid": "Wie oft die Netze bei diesem Produkt geleert werden."
+  },
+  "purse_seine": {
+   "name": "Ringwaden",
+   "text": "Ein ganzer Schwarm wird eingekreist und im Netz immer enger zusammengedrängt. Das ist vermutlich sehr belastend.",
+   "sources": [
+    {
+     "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/purse-seine",
+     "title": "fishcount.org.uk",
+     "checked": "2026-12-24",
+     "quote": "a school of fish is gradually encircled by a long wall of netting ... the trapped fish are confined in a shrinking space of water and become increasingly crowded. ... This is likely to be very stressful"
+    }
+   ],
+   "notSaid": "Wie die Fische bei diesem Produkt an Bord kommen und getötet werden."
+  },
+  "longline": {
+   "name": "Langleinen",
+   "text": "Die Fische hängen Stunden oder Tage am Haken. Als Köder dienen oft lebende Fische.",
+   "sources": [
+    {
+     "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
+     "title": "fishcount.org.uk",
+     "checked": "2026-12-24",
+     "quote": "Fish caught on long lines are landed hours, or days, later when the gear is hauled up. ... it is common for live fish to be used as bait"
+    }
+   ],
+   "notSaid": "Welcher Köder bei diesem Produkt verwendet wurde."
+  },
+  "pole_line": {
+   "name": "Angel",
+   "text": "Der Fang mit der Angel ist kurz. Meist werden dafür lebende Köderfische ins Wasser geworfen.",
+   "sources": [
+    {
+     "url": "https://fishcount.org.uk/published/standard/fishcountsummaryrptSR.pdf",
+     "title": "fishcount.org.uk",
+     "checked": "2026-12-24",
+     "quote": "Table 1, pole and line, duration: \"Very short.\""
+    },
+    {
+     "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/pole-and-line-fishing",
+     "title": "fishcount.org.uk",
+     "checked": "2026-12-24",
+     "quote": "Chumming usually involves live bait fish. ... The use of live bait fish in this way, and in chumming, hugely adds to the suffering caused in this fishing method."
+    }
+   ],
+   "notSaid": "Ob bei diesem Produkt lebende Köder verwendet wurden."
+  },
+  "hooks_lines_category": {
+   "name": "Haken und Langleinen",
+   "text": "Das kann die Angel heissen oder die Langleine, an der die Fische Stunden oder Tage am Haken hängen.",
+   "sources": [
+    {
+     "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/long-line-fishing",
+     "title": "fishcount.org.uk",
+     "checked": "2026-12-24",
+     "quote": "Unlike the other hook and line fishing methods discussed, the duration of capture for long line fishing is very long. Fish caught on long lines are landed hours, or days, later"
+    }
+   ],
+   "notSaid": "Welche der beiden Methoden die Packung meint, die gesetzliche Kategorie umfasst beide."
+  },
+  "surrounding_category": {
+   "name": "Umschliessungsnetze"
+  },
+  "seine": {
+   "name": "Wadennetze"
+  },
+  "pots_traps": {
+   "name": "Reusen und Fallen"
+  },
+  "dredge": {
+   "name": "Dredgen"
+  }
+ }
+}
