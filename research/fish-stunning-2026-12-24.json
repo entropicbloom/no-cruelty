@@ -8,43 +8,12 @@
   "Eis genügt": "Crevetten: Eis zählt nach dieser Regel als Betäubung."
  },
  "summary": {
-  "entries": 95,
-  "status": {
-   "unbekannt": 42,
-   "vorgeschrieben": 41,
-   "nicht vorgeschrieben": 11,
-   "Eis genügt": 1
-  },
-  "partly": 8,
-  "withoutAliScore": {
-   "vorgeschrieben": 27,
-   "unbekannt": 4,
-   "nicht vorgeschrieben": 2
-  },
-  "perStore": {
-   "aldi": {
-    "unbekannt": 5,
-    "vorgeschrieben": 10
-   },
-   "coop": {
-    "unbekannt": 19,
-    "vorgeschrieben": 12,
-    "Eis genügt": 1,
-    "nicht vorgeschrieben": 4
-   },
-   "denner": {
-    "vorgeschrieben": 3,
-    "unbekannt": 4
-   },
-   "lidl": {
-    "unbekannt": 2,
-    "vorgeschrieben": 4
-   },
-   "migros": {
-    "unbekannt": 12,
-    "vorgeschrieben": 12,
-    "nicht vorgeschrieben": 7
-   }
+  "products": 135,
+  "signs": {
+   "unbekannt": 67,
+   "ja": 53,
+   "nein": 13,
+   "keine (Muscheln)": 2
   }
  },
  "rules": [
@@ -2394,10 +2363,10 @@
     "eu-bio-shrimp",
     "ec"
    ],
-   "reason": "Bio-Crevetten aus Ecuador, das Bio-Zeichen ist nicht näher bestimmt. Recht in Ecuador nicht geklärt.",
+   "reason": "Bio nach EU-Verordnung (DE-ÖKO-007), Crevetten aus Ecuador. EU-Bio nennt die Betäubung nur für Fische, das Recht in Ecuador ist nicht geklärt.",
    "sign": "unbekannt",
-   "text": "Welches Bio-Label die Zucht hat, wissen wir nicht.",
-   "rule": null
+   "text": "EU-Bio verlangt es bei Fischen, bei Crevetten haben wir keine Pflicht gefunden. Was das Gesetz in Ecuador verlangt, wissen wir nicht.",
+   "rule": "eu-bio-shrimp"
   },
   {
    "id": "al17801f00",

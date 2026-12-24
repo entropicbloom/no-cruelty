@@ -137,13 +137,13 @@ Regeln für die Zuteilung:
 | id | Laden | Eintrag | Grund |
 |---|---|---|---|
 | mi94235884 | migros | Migros ASC Black Tiger Crevetten Vietnam | Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung. |
-| mie45d0358 | migros | Pelican ASC Crevetten | Crevetten aus Indien mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom. Gesetz nur über eine Sekundärquelle. |
-| mi0977a5c8 | migros | M-Classic Pangasius-Knusperli | Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung. |
+| mie45d0358 | migros | Pelican ASC Crevetten | Jetzt unbekannt: Indien steht nur auf einem Foto von 2023 eines der Artikel, die übrigen nennen kein Zuchtland. |
+| mi0977a5c8 | migros | M-Classic Pangasius-Knusperli | Jetzt unbekannt: Vietnam und ASC stehen auf einer Packung von 2016, neuere Belege nennen kein Zuchtland. |
 | mi8c236168 | migros | M-Budget Pangasius Knusperli | Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung. |
 | co3388d3c3 | coop | Qualité & Prix Rauchlachs Scotland | Zucht in Schottland laut Eintrag, kein Zeichen. Das Gesetz verlangt nur, vermeidbares Leiden zu vermeiden, der Leitfaden der Regierung empfiehlt die Betäubung. Laut einer Studienarbeit (SLU 2025) erfüllten 2017 78 % der schottischen Lachszuchten die Regeln von RSPCA, die Praxis kann also strenger sein als das Gesetz. |
-| co00c0db98 | coop | Prix Garantie ASC Crevetten | Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung. |
+| co00c0db98 | coop | Prix Garantie ASC Crevetten | Jetzt unbekannt: Vietnam steht nur auf einer Packung von 2024, eine ältere nannte Thailand. Der heute gelistete Artikel nennt kein Zuchtland. |
 | co25b33675 | coop | Qualité & Prix ASC Pangasiusfilets | Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung. |
-| co7820bc5c | coop | Coop ASC Pangasius Knusperli | Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung. |
+| co7820bc5c | coop | Coop ASC Pangasius Knusperli | Jetzt unbekannt: Vietnam ist nur für das Produkt von Qualité & Prix belegt, nicht für das von Prix Garantie. |
 | mi5aa3a4ea | migros | Migros Miesmuscheln in Sauce | Miesmuscheln. Keine Regel gefunden, die Frage passt für Muscheln nicht. |
 | mib46faf8c | migros | J. Bank's ASC Tempura King Prawns | Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung. |
 | mid3ae74bd | migros | Pelican ASC Tilapiafilets paniert | Tilapia aus Indonesien mit ASC. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028. Gesetz nur über eine Sekundärquelle. |
