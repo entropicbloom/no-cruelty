@@ -2147,7 +2147,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio und bei Lachs und Forellen eine Betäubung mit Kopfschlag oder Strom.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio.",
    "evidence": [
     "https://migipedia.migros.ch/en/bio-salmon-fillet",
     "https://migipedia.migros.ch/en/migros-bio-lachsfilet-mit-haut-250230120000",
@@ -2162,6 +2162,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "Migros Bio verlangt bei Lachs und Forelle eine Betäubung mit Kopfschlag oder Strom. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf"
+   },
    "links": [
     {
      "name": "Bio Lachsfilet mit Haut",
@@ -2530,6 +2534,10 @@
     "forelle"
    ],
    "search": "Aus der Region Forellenfilets ohne Haut | Aus der Region Forellenfilet mit Haut | Forellenfilet | Aus der Region Lachsforellenfilet | Lachsforellenfilet | Weissforellenfilet | Aus der Region Forellenfilets mit Haut | Aus der Region Regenbogenforellen | Forelle weiss | M-Classic Aus der Region Forelle weiss",
+   "stunning": {
+    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   },
    "links": [
     {
      "name": "Aus der Region Forellenfilets ohne Haut",
@@ -2603,7 +2611,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio und bei Lachs und Forellen eine Betäubung mit Kopfschlag oder Strom.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio.",
    "evidence": [
     "https://migipedia.migros.ch/en/bio-forellenfilets",
     "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf",
@@ -2614,6 +2622,10 @@
     "forelle"
    ],
    "search": null,
+   "stunning": {
+    "text": "Migros Bio verlangt bei Lachs und Forelle eine Betäubung mit Kopfschlag oder Strom. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf"
+   },
    "links": [
     {
      "name": "Forellenfilets Geräuchert",
@@ -2650,6 +2662,10 @@
     "suesswasserfisch"
    ],
    "search": "Aus der Region Züri-Zanderfilet ohne Haut | Aus der Region Züri-Zanderfilet mit Haut",
+   "stunning": {
+    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   },
    "links": [
     {
      "name": "Aus der Region Züri-Zanderfilet ohne Haut",
@@ -7779,6 +7795,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "links": [
     {
      "name": "Norwegisches Lachsfilet, frisch",
@@ -7814,6 +7834,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   },
    "links": [
     {
      "name": "Frisches Lachsfilet mit Haut",
@@ -9416,6 +9440,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   },
    "links": [
     {
      "name": "Bio Lachsfilet Portionen",
@@ -9445,7 +9473,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung. In Norwegen verlangt das Gesetz eine Betäubung vor oder beim Töten und höchstens 25 kg Lachs pro m³. Packung auf ASC oder GGN prüfen.",
+   "note": "Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung. In Norwegen erlaubt das Gesetz höchstens 25 kg Lachs pro m³. Packung auf ASC oder GGN prüfen.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/20185/",
     "https://www.lidl.ch/p/de-CH/fisher-s-choice-xxl-lachsfilet/p10062618",
@@ -9456,7 +9484,11 @@
    "sorts": [
     "lachs"
    ],
-   "search": null
+   "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   }
   },
   {
    "id": "li69e5ee95",
@@ -10530,6 +10562,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "image": {
     "ean": "7610029175745",
     "name": "Filet de saumon norvégien",
@@ -10596,7 +10632,11 @@
    "sorts": [
     "lachs"
    ],
-   "search": null
+   "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   }
   },
   {
    "id": "de1a2590d1",
@@ -115852,6 +115892,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Island ist vorgeschrieben, Zuchtfische vor dem Entbluten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://island.is/reglugerdir/nr/0300-2018"
+   },
    "links": [
     {
      "name": "Migros Rauchlachs Island",
@@ -116228,6 +116272,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "links": [
     {
      "name": "Sélection Flammlachs",
@@ -116696,6 +116744,10 @@
    "confidence": "medium",
    "sorts": [],
    "search": "Baguette Salmon | Roll saumon fumé",
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "image": {
     "ean": "7613404831540",
     "name": "Baguette Salmon",
@@ -117251,7 +117303,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³ und eine Betäubung mit Strom, Schlag oder Nelkenöl.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610162370441",
     "https://world.openfoodfacts.org/product/2109609017155",
@@ -117268,6 +117320,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   },
    "links": [
     {
      "name": "Naturaplan Bio Lachsfilet 2 Filets",
@@ -117311,7 +117367,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³ und eine Betäubung mit Strom, Schlag oder Nelkenöl.",
+   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7611654537595",
     "https://world.openfoodfacts.org/product/7613379095848",
@@ -117327,6 +117383,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   },
    "links": [
     {
      "name": "Naturaplan Bio Irischer Rauchlachs",
@@ -117387,6 +117447,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   },
    "image": {
     "ean": "7627535891205",
     "name": "Saumon fumé",
@@ -117533,6 +117597,10 @@
     "forelle"
    ],
    "search": "Naturaplan Bio Forelle ganz ca. 350g",
+   "stunning": {
+    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   },
    "links": [
     {
      "name": "Naturaplan Bio Forelle ganz ca. 350g",
@@ -117758,6 +117826,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "links": [
     {
      "name": "Fine Food ASC Graved Salmon",
@@ -117920,6 +117992,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Grossbritannien ist die Betäubung bei Fischen nicht ausdrücklich vorgeschrieben. Was im Betrieb geschieht, wissen wir nicht.",
+    "url": "https://www.legislation.gov.uk/eur/2009/1099/article/1"
+   },
    "links": [
     {
      "name": "Rauchlachs Scotland",
@@ -117966,6 +118042,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   },
    "links": [
     {
      "name": "Fine Food Schweizer Alpenlachs geräuchert",
@@ -118006,6 +118086,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "image": {
     "ean": "8720289702960",
     "name": "Saumon à la flamme",
@@ -119506,6 +119590,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "links": [
     {
      "name": "Fish Tales Bio Rauchlachs",
@@ -120222,6 +120310,10 @@
     "forelle"
    ],
    "search": null,
+   "stunning": {
+    "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+   },
    "image": {
     "ean": "4099200041421",
     "name": "Truite saumonée",
@@ -120257,6 +120349,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "image": {
     "ean": "4061463057822",
     "name": "Räucherlachs",
@@ -120292,6 +120388,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "image": {
     "ean": "4088500732412",
     "name": "Saumon Atlantique fumé",
@@ -120325,7 +120425,11 @@
    "sorts": [
     "lachs"
    ],
-   "search": null
+   "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   }
   },
   {
    "id": "al7192341f",
@@ -120354,6 +120458,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   },
    "image": {
     "ean": "4088500746075",
     "name": "Bio Räucherlachs",
@@ -121020,6 +121128,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "Auf den Färöern ist vorgeschrieben, Zuchtfische vor dem Schlachten zu betäuben, ausser sie sterben sofort. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://logir.fo/Kunngerd/80-fra-14-06-2019-um-stovnan-og-sjukufyribyrgjandi-rakstur-av-alibrukum"
+   },
    "links": [
     {
      "name": "ASC Lachsfilet Portionen",
@@ -121112,6 +121224,10 @@
     "lachs"
    ],
    "search": "ASC Norwegischer Rauchlachs | ASC Lachsanschnitte | ASC Norwegisches Lachsrückenfilet",
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "links": [
     {
      "name": "ASC Norwegischer Rauchlachs",
@@ -122068,6 +122184,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "image": {
     "ean": "4260630710274",
     "name": "Räucherlachs",
@@ -129285,6 +129405,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "links": [
     {
      "name": "Norwegische Lachsfiletseite",
@@ -129320,6 +129444,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+   },
    "links": [
     {
      "name": "Lachsseite, Bourbon-Whiskey",
@@ -129437,6 +129565,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+   },
    "links": [
     {
      "name": "Grill-/Ofenlachs, Pfeffer",
@@ -155028,6 +155160,10 @@
     "forelle"
    ],
    "search": null,
+   "stunning": {
+    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   },
    "links": [
     {
      "name": "Bio 365 Forellenfilet geräuchert",
@@ -155067,6 +155203,10 @@
    "confidence": "medium",
    "sorts": [],
    "search": null,
+   "stunning": {
+    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   },
    "links": [
     {
      "name": "Naturaplan Bio Dorade Royal",
@@ -155104,6 +155244,10 @@
    "confidence": "low",
    "sorts": [],
    "search": null,
+   "stunning": {
+    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   },
    "links": [
     {
      "name": "Bio Wolfsbarsch",
@@ -168434,6 +168578,10 @@
     "babybrei"
    ],
    "search": null,
+   "stunning": {
+    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   },
    "links": [
     {
      "name": "Alnatura Karotte, Fenchel, Dinkelspaghetti & Lachs Brei Ab 8. Monat",
@@ -181891,6 +182039,10 @@
     "lachs"
    ],
    "search": "Migros Graved Lachs",
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "links": [
     {
      "name": "Migros Rauchlachs Atlantik Herzhaft",
@@ -181986,6 +182138,10 @@
     "fischstaebchen"
    ],
    "search": null,
+   "stunning": {
+    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   },
    "links": [
     {
      "name": "Pelican Beignets de Truite Forellen-Knusperli Im Backteig",
@@ -182102,6 +182258,10 @@
     "lachs"
    ],
    "search": null,
+   "stunning": {
+    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   },
    "links": [
     {
      "name": "Migros Zuchtlachs Atlantik Geräuchert, vorgeschnitten",
@@ -191718,6 +191878,10 @@
     "forelle"
    ],
    "search": null,
+   "stunning": {
+    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
+    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   },
    "links": [
     {
      "name": "Aus der Region Forellenfilets geräuchert",

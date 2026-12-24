@@ -105,6 +105,7 @@ function itemMd(i, place) {
   add("Herkunft", i.origin);
   add("Fangmethode", i.catch);
   add("Quelle zur Fangmethode", i.catchUrl);
+  add("Betäubung", i.stunning && `${i.stunning.text} Quelle: ${i.stunning.url}`);
   add("Beispielprodukte", i.examples);
   add("Weitere Produktnamen", i.search?.replaceAll(" | ", ", "));
   add("Hinweis", i.note);
@@ -139,7 +140,7 @@ const COMPARE = `So vergleichst du zwei Einträge:
 - Bei der Art «floor» (Mindestwert) sind die STS-Punkte eine Obergrenze und der Tierwohl-Wert eine Untergrenze: das Produkt ist mindestens so gut, vielleicht besser. Bei gleichen Punkten steht ein Mindestwert deshalb vor einer festen Bewertung.
 - Bei der Art «estimate» (geschätzt) ist die Herkunft oder Haltung nicht angegeben oder nicht bewertet. Die Annahme steht bei jedem Eintrag, meist ist es das EU-Gesetz. Solche Werte stehen in einer eigenen Liste und taugen nur für einen groben Vergleich.
 - Einträge «ohne Stufe» stammen aus der Coop-Tierwohlmatrix 2023 (ältere STS-Punkte). Der STS hat seine Methode seither teils angepasst, der Vergleich mit aktuellen Label-Kompass-Punkten ist nur ungefähr.
-- ALI-Punkte (Zuchtfisch, 0 bis 10, mehr ist besser) sind eine andere Skala und nicht mit STS-Punkten vergleichbar.
+- ALI-Punkte (Zuchtfisch, 0 bis 10, mehr ist besser) sind eine andere Skala und nicht mit STS-Punkten vergleichbar. Sie bewerten, was ein Zertifikat vorschreibt. fair-fish bewertet, wie gut eine Tierart in der Zucht überhaupt leben kann (Lachs und Forelle 0 bis 1 von 10), das ist eine andere Frage.
 - Wildfang hat keinen Tierwohl-Wert. Wo fair-fish die Fischart mit der angegebenen Fangmethode geprüft hat, steht dessen Punktzahl (0 bis 10) beim Eintrag, sie ist mit den anderen Skalen nicht vergleichbar. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.
 - Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Die Gründe für einen Punktunterschied (Auslauf, Platz, Transport, Schlachtung usw.) stehen auf der Seite des Labels im STS-Label-Kompass, verlinkt bei «Quelle der Bewertung».`;
 

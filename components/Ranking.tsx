@@ -229,6 +229,14 @@ function Body({ it }: { it: ShopItem }) {
         </p>
       )}
       {it.note && <p className="text-muted">{it.note}</p>}
+      {it.stunning && (
+        <p>
+          {it.stunning.text}{" "}
+          <a href={it.stunning.url} target="_blank" rel="noreferrer" className={`text-muted ${A}`}>
+            Quelle: {host(it.stunning.url)}
+          </a>
+        </p>
+      )}
       {it.catchUrl && (
         <p className="text-muted">
           Zur Fangmethode:{" "}

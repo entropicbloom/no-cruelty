@@ -51,6 +51,8 @@ export interface ShopItem {
   catch?: string | null;
   /** Wild fish: source on the catch method quoted in the note */
   catchUrl?: string | null;
+  /** Farmed fish: the rule on stunning before slaughter, with its source; absent where it is unknown */
+  stunning?: { text: string; url: string } | null;
   /** Wild fish: published fair-fish score (0 to 10) for this species and catch method */
   fairFish?: { score: number; best: number; url: string } | null;
   /** Ids of the sorts it belongs to (Brie, Pizza ...), may include sorts of other categories */

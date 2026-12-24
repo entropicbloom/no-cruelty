@@ -406,6 +406,24 @@ for iid, rows in _facts.items():
         it.pop("catchUrl", None)
 (ROOT / "data" / "gear.json").write_text(json.dumps({k: {"text": v["text"], "url": v["sources"][-1]["url"]} for k, v in GEAR.items() if "text" in v}, ensure_ascii=False, indent=1) + "\n")
 
+# Farmed fish: whether a rule prescribes stunning (research/fish-stunning-2026-12-24.json), one sentence with its source.
+# The rule is proven, not what happens in the plant; nothing is said where it is unknown.
+_stun = json.loads((R / "fish-stunning-2026-12-24.json").read_text())
+_rule_url, _say = {r["id"]: r["url"] for r in _stun["rules"]}, _stun["sentences"]
+for p in _stun["products"]:
+    it = _by_id.get(p["id"])
+    if it is None or it.get("fishType") != "farmed":
+        if p["id"] not in C.REPLACED:
+            problems.append(f"fish-stunning: {p['id']} {p['label']} is not a farmed fish of the catalog")
+        continue
+    if p["id"] in _say["silent"]:
+        continue
+    if p["status"] == "vorgeschrieben":
+        rule = next(k for k in _say["order"] if k in p["by"])
+        it["stunning"] = {"text": f"{_say['text'][rule]} Ob das eingehalten wird, wissen wir nicht.", "url": _rule_url[rule]}
+    elif p["status"] == "nicht vorgeschrieben" and (rule := next((k for k in _say["none"] if k in p["by"]), None)):
+        it["stunning"] = {"text": f"{_say['none'][rule]} Was im Betrieb geschieht, wissen wir nicht.", "url": _rule_url[rule]}
+
 # Availability (research/availability.json, matched entry by entry against the shops' own listings): the listing is the
 # authority for what a shop sells. Listed entries get the links; entries it does not contain are kept in the research
 # data but left out of the catalog. `store_only` (sandwiches, sushi: the online shop does not carry the group) and

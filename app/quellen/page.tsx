@@ -135,6 +135,10 @@ export default function Quellen() {
               Zertifikate wie ASC oder GLOBALG.A.P. bewertet das Aquatic Life Institute auf einer eigenen Skala von 0 bis 10.
               Diese Einträge stehen in einer eigenen Liste. Bio-Fisch ist dort nicht bewertet. Schreibt ein Label ein
               bewertetes Zertifikat vor, etwa Bio Suisse für Crevetten Naturland, gilt dessen Wert als Mindestwert.
+              Diese Zahl bewertet, was ein Zertifikat vorschreibt, nicht, wie gut es den Fischen geht. fair-fish beantwortet eine andere
+              Frage, nämlich wie gut eine Tierart in der Zucht überhaupt leben kann, und gibt Lachs und Forelle dort 0 bis 1 von 10
+              Punkten. Beides kann zugleich stimmen. Ob die Betäubung vor dem Schlachten vorgeschrieben ist, steht beim Produkt, wo Gesetz
+              oder Label es belegen. Das ASC-Logo belegt es noch nicht, der neue Standard gilt erst ab Mai 2028 für alle Betriebe.
             </dd>
           </div>
           <div>

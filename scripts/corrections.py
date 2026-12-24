@@ -149,9 +149,9 @@ SET = {
 
     # --- Organic farmed fish (research/missing-ratings-2026-11-29.json): no score anywhere, notes only ---
     **{i: {"noteDe": BIO_FISH} for i in ["mi749f88d7", "al8c970d48", "li7a8c380c", "lib03b60de", "de65e1d7e8"]},
-    **{i: {"noteDe": f"{BIO_FISH} Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio und bei Lachs und Forellen eine Betäubung mit Kopfschlag oder Strom."}
+    **{i: {"noteDe": f"{BIO_FISH} Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio."}
        for i in ["miaa8acc6a", "miab945758"]},
-    **{i: {"noteDe": f"{BIO_FISH} Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³ und eine Betäubung mit Strom, Schlag oder Nelkenöl."} for i in ["co94a9f86a", "co6bc206be"]},
+    **{i: {"noteDe": f"{BIO_FISH} Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³."} for i in ["co94a9f86a", "co6bc206be"]},
     "cod8781973": {"noteDe": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Für Knospe-Forellen gelten höchstens 20 kg Fisch pro m³ (im Durchfluss bis 30 kg), das Schweizer Gesetz erlaubt 80 kg."},
     # Knospe shrimp must be Naturland-certified (Bio Suisse Richtlinien 2026, Teil V 4.4.2); Coop: Naturaplan shrimp farms are Bio Suisse certified
     "cobc090106": {"ratingKind": "floor", "kompassLabel": None, "matrix": None, "aliScore": 7.15, "origin": "Vietnam", "confidence": "medium",
@@ -159,7 +159,7 @@ SET = {
                    "mappingBasis": {"text": "Laut Coop sind die Naturaplan-Crevettenzuchten in Vietnam nach Bio Suisse zertifiziert. Bio Suisse verlangt für Crevetten eine Naturland-Zertifizierung.",
                                     "url": "https://www.taten-statt-worte.ch/de/nachhaltigkeitsthemen/tierwohl/nachhaltiger-fisch/zucht.html"},
                    "noteDe": "Gezeigt ist der Naturland-Wert des Aquatic Life Institute als Mindestwert. Bio Suisse selbst ist dort nicht bewertet, ihre Zusatzregeln für Crevetten betreffen das Tierwohl kaum."},
-    "liac3552d0": {"noteDe": "Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung. In Norwegen verlangt das Gesetz eine Betäubung vor oder beim Töten und höchstens 25 kg Lachs pro m³. Packung auf ASC oder GGN prüfen."},
+    "liac3552d0": {"noteDe": "Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung. In Norwegen erlaubt das Gesetz höchstens 25 kg Lachs pro m³. Packung auf ASC oder GGN prüfen."},
 
     # --- Lidl: fresh poultry incl. imports at least STS-Tierwohlrating C (Lidl's claim) -> floor at Swiss law ---
     "licb7963a8": {"ratingKind": "floor", "kompassLabel": "CH-Gesetzgebung", "matrix": None, "derivedFrom": None, "noteDe": LIDL_C, "mappingBasis": LIDL_C_BASIS},

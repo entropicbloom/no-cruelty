@@ -1,0 +1,1721 @@
+{
+ "generated": "2026-12-24",
+ "about": "Betäubung vor dem Schlachten bei Zuchtfisch und Crevetten: was Standard oder Gesetz verlangt. Keine Aussage darüber, was im Betrieb geschieht. by verweist auf rules.id.",
+ "statusMeaning": {
+  "vorgeschrieben": "Ein für den Eintrag belegtes Zeichen oder das Recht des belegten Zuchtlandes verlangt die Betäubung oder die sofortige Bewusstlosigkeit.",
+  "nicht vorgeschrieben": "Weder das Zeichen noch das gelesene Recht des belegten Zuchtlandes verlangt sie heute.",
+  "unbekannt": "Zeichen oder Land reichen nicht für eine Aussage.",
+  "Eis genügt": "Crevetten: Eis zählt nach dieser Regel als Betäubung."
+ },
+ "summary": {
+  "entries": 95,
+  "status": {
+   "unbekannt": 42,
+   "vorgeschrieben": 41,
+   "nicht vorgeschrieben": 11,
+   "Eis genügt": 1
+  },
+  "partly": 8,
+  "withoutAliScore": {
+   "vorgeschrieben": 27,
+   "unbekannt": 4,
+   "nicht vorgeschrieben": 2
+  },
+  "perStore": {
+   "aldi": {
+    "unbekannt": 5,
+    "vorgeschrieben": 10
+   },
+   "coop": {
+    "unbekannt": 19,
+    "vorgeschrieben": 12,
+    "Eis genügt": 1,
+    "nicht vorgeschrieben": 4
+   },
+   "denner": {
+    "vorgeschrieben": 3,
+    "unbekannt": 4
+   },
+   "lidl": {
+    "unbekannt": 2,
+    "vorgeschrieben": 4
+   },
+   "migros": {
+    "unbekannt": 12,
+    "vorgeschrieben": 12,
+    "nicht vorgeschrieben": 7
+   }
+  }
+ },
+ "rules": [
+  {
+   "id": "asc-farm-fish",
+   "subject": "ASC Farm Standard",
+   "kind": "standard",
+   "species": "Fische",
+   "status": "vorgeschrieben",
+   "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf",
+   "version": "V1.0.1A2, gültig 5.8.2026 bis 31.1.2027",
+   "section": "4.1.3.2, S. 118",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "The UoC shall ensure all fish, including fish not destined for human consumption, are stunned prior to killing according to the methods and transition periods outlined in Appendix 12 (12.4, Table 5).",
+   "doesNotSay": "Gilt nur für Betriebe, die schon nach dem Farm Standard zertifiziert sind. Pflicht für alle erst ab 1.5.2028. Das Logo auf der Packung zeigt nicht, nach welchem Standard der Betrieb geprüft wurde. Übergang ab Ausgabedatum Mai 2025: Lachs sofort, Forelle 1 Jahr, Wolfsbarsch, Dorade, Pangasius, Tilapia und übrige 3 Jahre (Anhang 12.4, Tabelle 5, S. 238)."
+  },
+  {
+   "id": "asc-mandatory",
+   "subject": "ASC Farm Standard, Pflichtdatum",
+   "kind": "standard",
+   "species": "alle",
+   "status": "Datum",
+   "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf",
+   "version": "V1.0.1A2",
+   "section": "S. 3",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Recognising the need for farms to transition to the new ASC Farm Standard, it will only become mandatory on May 1st 2028. From this date, all audits must be against the ASC Farm Standard.",
+   "doesNotSay": "Wie viele oder welche Betriebe schon umgestellt haben."
+  },
+  {
+   "id": "asc-farm-11-fish",
+   "subject": "ASC Farm Standard, nächste Fassung",
+   "kind": "standard",
+   "species": "Fische",
+   "status": "vorgeschrieben",
+   "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/11/ASC-STD-001-ASC-Farm-Standard-V1.1-November-2026-1.pdf",
+   "version": "V1.1, veröffentlicht 1.11.2026, gültig ab 1.2.2027, Pflicht ab 1.5.2028",
+   "section": "4.1.3.2, S. 120; Tabelle 5, S. 246",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "The UoC shall ensure all fish, including fish not destined for human consumption, are stunned prior to killing.",
+   "doesNotSay": "Noch nicht in Kraft. Die erlaubten Methoden und die Wirkung bei 95 % der Fische gelten für Salmoniden heute, für Dorade, Wolfsbarsch, Pangasius und Tilapia erst ab Mai 2028."
+  },
+  {
+   "id": "asc-farm-11-table",
+   "subject": "ASC Farm Standard, Methoden je Art",
+   "kind": "standard",
+   "species": "Fische",
+   "status": "Datum",
+   "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/11/ASC-STD-001-ASC-Farm-Standard-V1.1-November-2026-1.pdf",
+   "version": "V1.1",
+   "section": "Anhang 12.5, Tabelle 5, S. 246",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "UoCs currently required to use permitted stunning methods UoCs required to use permitted stunning methods from May 2028",
+   "doesNotSay": "Welche Spalten zu welchem Satz gehören, ist aus dem Tabellenbild und der älteren Tabelle (Lachs sofort, Forelle 1 Jahr, übrige 3 Jahre) gelesen."
+  },
+  {
+   "id": "asc-farm-shrimp",
+   "subject": "ASC Farm Standard",
+   "kind": "standard",
+   "species": "Crevetten",
+   "status": "nicht vorgeschrieben",
+   "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf",
+   "version": "V1.0.1A2 (in V1.1 inhaltlich gleich)",
+   "section": "4.2.3.2, S. 128",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "The UoC shall ensure crustaceans are killed immediately after harvest: a. by immersion in an ice slurry bath; or b. through an electrical device followed by immersion in an ice slurry bath.",
+   "doesNotSay": "Strom vor dem Eisbad ist erlaubt, nicht verlangt. ASC selbst nennt das Eisbad im Handbuch V1.1 auch eine Betäubungsmethode für Krebstiere; bei Fischen gilt Eiswasser dort ausdrücklich nicht als Betäubung."
+  },
+  {
+   "id": "asc-species",
+   "subject": "ASC-Artenstandards (alte Standards, Prüfung danach noch bis 30.4.2028 möglich)",
+   "kind": "standard",
+   "species": "Lachs, Forelle, Pangasius, Tilapia, Dorade, Wolfsbarsch, Crevetten",
+   "status": "keine Aussage",
+   "url": "https://asc-aqua.org/producers/asc-standards/species-standards/",
+   "version": "Salmon and Cod V1.5 (13.10.2025), Freshwater Trout v1.2, Pangasius v1.2, Tilapia v1.2, Sea Bass, Seabream and Meagre v1.1, Shrimp v1.2.1",
+   "section": "ganzer Text",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": null,
+   "doesNotSay": "In keinem der sechs Standards kommt \"stun\" oder \"slaughter\" vor (Volltextsuche). Die zugehörigen Prüfhandbücher wurden nicht gelesen."
+  },
+  {
+   "id": "ggn",
+   "subject": "GLOBALG.A.P. IFA Aquaculture (Siegel GGN)",
+   "kind": "standard",
+   "species": "Fische; Text gilt für alle \"farmed aquatic species\"",
+   "status": "vorgeschrieben",
+   "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf",
+   "version": "IFA v6.0 Smart, Aug24, gültig ab 6.8.2024",
+   "section": "AQ-Smart 26.01.04 (Major Must), S. 87",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Farmed aquatic species shall be stunned using an effective stunning method and immediately become unconscious.",
+   "doesNotSay": "Nächster Satz, S. 88: \"If technology is available for a particular species and proven to be effective, the use of ice slurry or asphyxia shall be phased out.\" Eis bleibt also offen, wo es für eine Art keine erprobte Technik gibt, das betrifft vor allem Crevetten. Keine Frist. Kein eigener Punkt für Crevetten. Die Ausgabe GFS wurde nicht gelesen, laut GLOBALG.A.P. sind beide Ausgaben gleichwertig."
+  },
+  {
+   "id": "bap-farm",
+   "subject": "BAP Farm Standard",
+   "kind": "standard",
+   "species": "Fische ohne Lachs, Crevetten",
+   "status": "nicht vorgeschrieben",
+   "url": "https://www.bapcertification.org/Downloadables/pdf/BAP%20-%20BAP%20Farm%20Standard%20-%20Issue%203.1%20-%2007-February-2023.pdf",
+   "version": "Issue 3.1, gültig ab 7.3.2023",
+   "section": "4.12, S. 58; Erläuterung S. 60",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "If aquatic animals are slaughtered on-farm, the farm shall identify the humane slaughter method used, appropriate for the species.",
+   "doesNotSay": "Die Erläuterung (nicht nummerierte Pflicht) lässt das Eisbad zu: \"sub-optimal but is permissible for on-farm chill-kill of crustaceans and tropical fish species\"."
+  },
+  {
+   "id": "bap-salmon",
+   "subject": "BAP Salmon Farm Standard",
+   "kind": "standard",
+   "species": "Lachs",
+   "status": "vorgeschrieben",
+   "url": "https://www.bapcertification.org/Downloadables/pdf/BAP%20-%20Salmon%20Farm%20Standard%20-%20Issue%203.0%20-%204-August-2025%20(2).pdf",
+   "version": "Issue 3.0, 4.8.2025",
+   "section": "4.22",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "The SOP for slaughter shall ensure that fish be quickly rendered unconscious by humane means and slaughtered while unconscious.",
+   "doesNotSay": "Gilt für die Schlachtung auf der Farm. In unserem Katalog trägt kein Eintrag BAP."
+  },
+  {
+   "id": "bap-sps",
+   "subject": "BAP Seafood Processing Standard, Animal Welfare Module",
+   "kind": "standard",
+   "species": "Fische und Crevetten (ohne Weichtiere)",
+   "status": "vorgeschrieben",
+   "url": "https://www.bapcertification.org/Downloadables/pdf/GSA%20-%20Seafood%20Processing%20Standard%20-%20Animal%20Welfare%20Module%20-%20Issue%201.0%20-%2005-November-2025.pdf",
+   "version": "Issue 1.0, gültig ab 5.11.2025",
+   "section": "AW4",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "The Slaughter Standard Operating Procedure shall require stunning of the live animals (excluding mollusks), quickly rendering them unconscious and remaining unconscious until",
+   "doesNotSay": "Es ist ein Modul für Betriebe, die lebende Tiere schlachten. Ob das Modul für jeden BAP-Betrieb Pflicht ist, wurde nicht geklärt. Methode offen."
+  },
+  {
+   "id": "knospe-ch",
+   "subject": "Bio Suisse (Knospe), Schweiz",
+   "kind": "standard",
+   "species": "Fische",
+   "status": "vorgeschrieben",
+   "url": "https://gemma.bio-suisse.ch/dam/jcr:b7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf",
+   "version": "Fassung vom 15. April 2026",
+   "section": "Teil II, 5.7.7, S. 140",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Fische dürfen nur unter Betäubung getötet werden.",
+   "doesNotSay": "Betrifft Fische, nicht Crevetten."
+  },
+  {
+   "id": "knospe-import",
+   "subject": "Bio Suisse (Knospe), Ausland",
+   "kind": "standard",
+   "species": "Fische",
+   "status": "vorgeschrieben",
+   "url": "https://gemma.bio-suisse.ch/dam/jcr:b7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf",
+   "version": "Fassung vom 15. April 2026 (Fassung 2027 im Wortlaut gleich)",
+   "section": "Teil V, 4.4.2, S. 294",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Die Betäubung erfolgt durch Strom (bevorzugt im Medium Wasser) oder Schlagverfahren. Die Betäubung durch natürliche pflanzliche Präparate wie Nelkenöl ist ebenfalls zugelassen.",
+   "doesNotSay": "Ausnahme: Betriebe mit Umstellplan haben zwei Jahre Zeit, ihre Fische heissen dann \"in Umstellung\". Merkblatt der ICB AG 2025 (nicht für 2026 geprüft): Lachsfische nur Schlag oder Strom."
+  },
+  {
+   "id": "knospe-shrimp",
+   "subject": "Bio Suisse (Knospe), Crevetten",
+   "kind": "standard",
+   "species": "Crevetten",
+   "status": "verweist auf Naturland",
+   "url": "https://gemma.bio-suisse.ch/dam/jcr:b7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf",
+   "version": "Fassung vom 15. April 2026",
+   "section": "Teil V, 4.4.2, S. 295",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Es muss eine Zertifizierung nach den Richtlinien von Naturland e.V., DE-Gräfelfing(71) vorliegen.",
+   "doesNotSay": "Keine eigene Regel zur Betäubung von Crevetten. Ab 1.1.2027 sind auch eigene Bio-Suisse-Richtlinien als Grundlage möglich."
+  },
+  {
+   "id": "naturland-fish",
+   "subject": "Naturland Aquakultur",
+   "kind": "standard",
+   "species": "Fische",
+   "status": "vorgeschrieben",
+   "url": "https://www.naturland.de/images/01_naturland/documents/Naturland-Richtlinien_Aquakultur.pdf",
+   "version": "05/2026",
+   "section": "Teil B, I, 10.2, S. 22",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Alle Tiere sind vor der Schlachtung fachgerecht und sorgfältig zu betäuben.",
+   "doesNotSay": "Eis als Betäubung ist nur bei Wirbellosen genannt."
+  },
+  {
+   "id": "naturland-shrimp",
+   "subject": "Naturland Aquakultur",
+   "kind": "standard",
+   "species": "Crevetten und andere Wirbellose",
+   "status": "vorgeschrieben",
+   "url": "https://www.naturland.de/images/01_naturland/documents/Naturland-Richtlinien_Aquakultur.pdf",
+   "version": "05/2026",
+   "section": "Teil B, I, 10.2, S. 22",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Diese kann durch Kopfschlag, Elektronarkose39 und ggf. natürlich-pflanzliche Präparate, bei Wirbellosen auch durch Eis erfolgen, sofern nicht im Speziellen Teil für bestimmte Arten anders geregelt.",
+   "doesNotSay": "Eis genügt als Betäubung. Das ist dieselbe Methode, die ASC als Tötung ohne Strom zulässt. Der spezielle Teil zu Krebstieren sagt nichts zur Betäubung.",
+   "iceAllowed": true
+  },
+  {
+   "id": "eu-bio-fish",
+   "subject": "EU-Bio, Verordnung (EU) 2018/848",
+   "kind": "standard",
+   "species": "Fische",
+   "status": "vorgeschrieben",
+   "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2",
+   "version": "konsolidierte Fassung vom 1.1.2021, deutsch",
+   "section": "Anhang II, Teil III, 3.1.6.9",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Beim Schlachten wird darauf geachtet, dass die Fische sofort betäubt sind und keinen Schmerz empfinden.",
+   "doesNotSay": "Keine Methode genannt, gilt nur für Fische. Der englische Text sagt \"immediately unconscious\". Der Wortlaut von 2026 ist nicht am Original geprüft, EUR-Lex war nicht erreichbar. Grossbritannien: gleich lautende Regel in 889/2008 Art. 25h Abs. 5."
+  },
+  {
+   "id": "eu-bio-fish-no",
+   "subject": "EU-Bio, wiedergegeben von Mattilsynet",
+   "kind": "standard",
+   "species": "Fische",
+   "status": "vorgeschrieben",
+   "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/handtering-av-akvakulturdyr",
+   "version": "11.6.2024",
+   "section": "Bedøvelse og avliving",
+   "dateRead": "2026-12-24",
+   "sourceType": "amtliche Wiedergabe",
+   "quote": "Ved slakting skal fisken straks gjøres bevisstløs og følelsesløs.",
+   "doesNotSay": "Leitfaden der Behörde, nicht der Verordnungstext."
+  },
+  {
+   "id": "eu-bio-shrimp",
+   "subject": "EU-Bio, Verordnung (EU) 2018/848",
+   "kind": "standard",
+   "species": "Crevetten",
+   "status": "nicht vorgeschrieben",
+   "url": "https://www.legislation.gov.uk/eur/2018/848/annex/II/part/3/2020-01-31",
+   "version": "Fassung 31.1.2020 (britisches Archiv)",
+   "section": "Anhang II, Teil III, 3.1.6.7",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Any suffering shall be kept to a minimum during the entire life of the animal, including at the time of slaughter.",
+   "doesNotSay": "Die Pflicht zur sofortigen Bewusstlosigkeit (3.1.6.9) nennt nur Fische."
+  },
+  {
+   "id": "ch-bio",
+   "subject": "Schweizer Bio-Recht, SR 910.181",
+   "kind": "Gesetz",
+   "species": "Aquakulturtiere",
+   "status": "verweist auf EU-Bio",
+   "url": "https://juriup.ch/de/gesetze/rs-910-181/rs-910-181-2026-01-01.pdf",
+   "version": "Stand 1.1.2026",
+   "section": "Art. 16a Abs. 1",
+   "dateRead": "2026-12-24",
+   "sourceType": "Kopie des amtlichen Textes",
+   "quote": "die Tiergesundheit von Aquakulturtieren und die Haltungspraktiken sowie für die Kontrollverfahren müssen die Vorgaben nach Anhang II Teil III der Verordnung (EU) 2018/848 in der Fassung gemäss Anhang 3b eingehalten werden.",
+   "doesNotSay": "Die Schlachtung ist nicht ausdrücklich genannt. Gilt seit 2025 auch für Aquakultur (SR 910.18, Art. 1 Abs. 2bis). Kopie bei juriup.ch, nicht Fedlex."
+  },
+  {
+   "id": "migros-bio",
+   "subject": "Migros Bio, Richtlinie W7.4.50",
+   "kind": "standard",
+   "species": "Lachs, Saibling, Dorade, Wolfsbarsch, Forelle",
+   "status": "vorgeschrieben",
+   "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf",
+   "version": "Version 16, 6.7.2026",
+   "section": "3.3.4, S. 4",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Als Betäubungsverfahren bei Lachs (Salmo salar), Saibling (Salvelinus fontinali), Dorade (Sparus aurata), Wolfsbarsch (Dicentrarchus labrax) und Forelle (Oncorhynchus mykiss) muss Kopfschlag und/oder Elektrobetäubung angewendet werden.",
+   "doesNotSay": "Gilt für Ware mit EU-Bio, Debio oder Organic Food Federation. Ware mit Bio Suisse, Naturland, Bioland, Soil Association oder Bio Gro folgt deren Regeln. Für Crevetten keine Regel zur Betäubung."
+  },
+  {
+   "id": "fos",
+   "subject": "Friend of the Sea, FOS-Aqua Fish Welfare",
+   "kind": "standard",
+   "species": "Fische (eigene Listen je Art, darunter Lachs, Regenbogenforelle, Wolfsbarsch)",
+   "status": "vorgeschrieben",
+   "url": "https://friendofthesea.org/wp-content/uploads/FOS-Fish-Welfare-standards.pdf",
+   "version": "Rev. 1, 5.11.2021",
+   "section": "14.2, \"IMPORTANT (but w/ transition period)\"",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "The only permitted stunning and subsequent killing methods are: a) an effectively applied percussive blow, b) electronarcosis followed by bleeding, asphyxia or other slaughter method that must be applied while the fish are unconscious, c) electrocution (i.e. killing by electrical current).",
+   "doesNotSay": "Zusatzstandard zum Tierwohl, nicht das normale Siegel. Länge der Übergangsfrist und Gewicht der Stufe \"Important\" nicht geklärt. Kein Teil für Crevetten. In unserem Katalog trägt kein Eintrag dieses Zeichen."
+  },
+  {
+   "id": "ch",
+   "subject": "Schweiz, Tierschutzverordnung SR 455.1",
+   "kind": "Gesetz",
+   "species": "Fische und Panzerkrebse",
+   "status": "vorgeschrieben",
+   "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html",
+   "version": "Stand 1.2.2026",
+   "section": "Art. 178",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Wirbeltiere und Panzerkrebse dürfen nur unter Betäubung getötet werden.",
+   "doesNotSay": "Gilt nur, wo in der Schweiz getötet wird, nicht für Importe. Ausnahme Art. 178a: Methoden, die das Tier sofort empfindungslos machen. Technische Regeln in SR 455.110.2. Weiter im Artikel: \"Ist die Betäubung nicht möglich, so muss alles Notwendige unternommen werden, um Schmerzen, Leiden und Angst auf ein Minimum zu reduzieren.\""
+  },
+  {
+   "id": "no",
+   "subject": "Norwegen, Forskrift 2006-10-30-1250",
+   "kind": "Gesetz",
+   "species": "Fische",
+   "status": "vorgeschrieben",
+   "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250",
+   "version": "zuletzt geändert mit Wirkung ab 1.1.2015",
+   "section": "§ 14",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Fisk skal bedøves før eller samtidig med avliving og være bedøvd til døden inntrer.",
+   "doesNotSay": "Gilt für Schlachtbetriebe in Norwegen und seinen Gewässern. CO2 ist verboten. § 14 nennt nur Fische, keine Crevetten. Ausnahmen: § 2 (unter anderem Verarbeitung im Detailhandel) und § 17 (Bewilligung im Einzelfall). Dass es vorgeschrieben ist, heisst nicht, dass es überall klappt: Bei einer Kontrolle der Behörde 2022 hatten 60 % der Schlachtbetriebe Mängel rund um die Betäubung (https://mattilsynet.no/fisk-og-akvakultur/slakting-av-fisk/tilsynskampanje-godkjenninger-fiskehelse-og-dyrevelferd-pa-fiskeslakterier-2022). Das sind Mängel in Betrieben, nicht 60 % unbetäubte Fische."
+  },
+  {
+   "id": "uk",
+   "subject": "Schottland und England, Verordnung 1099/2009 (übernommen)",
+   "kind": "Gesetz",
+   "species": "Fische",
+   "status": "nicht vorgeschrieben",
+   "url": "https://www.legislation.gov.uk/eur/2009/1099/article/1",
+   "version": "abgerufen 24.12.2026",
+   "section": "Art. 1 Abs. 1; Art. 3 Abs. 1",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "However as regards fish, only the requirements laid down in Article 3(1) shall apply.",
+   "doesNotSay": "Art. 3 Abs. 1 verlangt nur: \"Animals shall be spared any avoidable pain, distress or suffering during their killing and related operations.\" Die Betäubungspflicht für andere Tiere gilt für Fische nicht."
+  },
+  {
+   "id": "scot-guidance",
+   "subject": "Schottland, Leitfaden der Regierung",
+   "kind": "Leitfaden",
+   "species": "Lachs",
+   "status": "empfohlen",
+   "url": "https://www.gov.scot/publications/scottish-government-guidance-welfare-time-killing-salmon-farming/pages/2/",
+   "version": "17.7.2025",
+   "section": "E",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "All farmed fish slaughtered for human consumption must be stunned before killing by a humane method specified in the table at annex A.",
+   "doesNotSay": "Der Leitfaden beschreibt gute Praxis (\"This guidance indicates expected good practice\"), Gerichte können ihn beiziehen. Er ist kein Gesetz."
+  },
+  {
+   "id": "eu",
+   "subject": "EU, Verordnung (EG) 1099/2009",
+   "kind": "Gesetz",
+   "species": "Fische",
+   "status": "nicht vorgeschrieben",
+   "url": "https://www.legislation.gov.uk/eur/2009/1099/article/1",
+   "version": "britisches Archiv, EUR-Lex nicht erreichbar",
+   "section": "Art. 1 Abs. 1",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "However as regards fish, only the requirements laid down in Article 3(1) shall apply.",
+   "doesNotSay": "Crevetten sind keine Wirbeltiere und fallen nicht darunter (Art. 2 Buchstabe c: \"any vertebrate animal, excluding reptiles and amphibians\"). Länder dürfen strenger sein."
+  },
+  {
+   "id": "de",
+   "subject": "Deutschland, Tierschutz-Schlachtverordnung",
+   "kind": "Gesetz",
+   "species": "Fische",
+   "status": "vorgeschrieben",
+   "url": "https://www.gesetze-im-internet.de/tierschlv_2013/BJNR298200012.html",
+   "version": "abgerufen 24.12.2026",
+   "section": "§ 12 Abs. 10; Anlage 1 Nr. 9",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Wer einen Fisch schlachtet oder tötet, muss diesen unmittelbar vor dem Schlachten oder Töten nach Maßgabe der Anlage 1 Nummer 9 betäuben.",
+   "doesNotSay": "Gilt nur für in Deutschland getötete Fische. Räuchern oder Packen in Deutschland genügt nicht. Krebstiere: kochendes Wasser oder Strom (§ 12 Abs. 11). Ausnahmen: Plattfische, Aale (bis 30 pro Tag), Massenfänge (§ 1 Abs. 3 Nr. 4)."
+  },
+  {
+   "id": "pl",
+   "subject": "Polen, Tierschutzgesetz",
+   "kind": "Gesetz",
+   "species": "Wirbeltiere in Schlachtbetrieben",
+   "status": "vorgeschrieben",
+   "url": "https://eli.gov.pl/api/acts/DU/2023/1580/text.html",
+   "version": "Dz.U. 2023 poz. 1580",
+   "section": "Art. 34 Abs. 1",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Zwierzę kręgowe w ubojni może zostać uśmiercone tylko po uprzednim pozbawieniu świadomości przez osoby posiadające odpowiednie kwalifikacje.",
+   "doesNotSay": "Fische sind nicht genannt. Ob ein Fischbetrieb als \"ubojnia\" gilt, ist nicht geklärt. Spätere Änderungen nicht geprüft. Kein Produkt stützt sich allein darauf."
+  },
+  {
+   "id": "dk",
+   "subject": "Dänemark, BEK 817/2023",
+   "kind": "Gesetz",
+   "species": "Fische",
+   "status": "nicht vorgeschrieben",
+   "url": "https://www.retsinformation.dk/eli/lta/2023/817/pdf",
+   "version": "15.6.2023",
+   "section": "§ 4",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Den, der vil aflive et dyr, skal sikre sig, at dyret aflives så hurtigt og så smertefrit som muligt.",
+   "doesNotSay": "Keine Pflicht zur Betäubung von Fischen gefunden. Fische sind nur beim Ertränken als Ausnahme genannt. Andere dänische Erlasse nicht durchsucht."
+  },
+  {
+   "id": "is",
+   "subject": "Island, Reglugerð 300/2018",
+   "kind": "Gesetz",
+   "species": "Fische",
+   "status": "vorgeschrieben",
+   "url": "https://island.is/reglugerdir/nr/0300-2018",
+   "version": "letzte Änderung 18.12.2021",
+   "section": "Art. 12",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Eldisfiskar skulu sviptir meðvitund áður en blóðtæming fer fram og skal meðvitundarleysið vara að minnsta kosti frá upphafi blóðtæmingar og allt til dauða.",
+   "doesNotSay": "Gilt für Zuchtfische in Island. Nichts zu Crevetten im gelesenen Artikel."
+  },
+  {
+   "id": "fo",
+   "subject": "Färöer, Kunngerð 80/2019",
+   "kind": "Gesetz",
+   "species": "Fische",
+   "status": "vorgeschrieben",
+   "url": "https://logir.fo/Kunngerd/80-fra-14-06-2019-um-stovnan-og-sjukufyribyrgjandi-rakstur-av-alibrukum",
+   "version": "zuletzt geändert durch Nr. 126 vom 23.7.2025",
+   "section": "§ 34 Stk. 1",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Loyvishavarin hevur ábyrgdina av, at fiskur, eisini hjálparfiskur, verður doyvdur áðrenn slátur ella burturbeining, soleiðis at fiskurin missir vitið, áðrenn farið verður undir at avlíva hann. Doyvingin skal vara inntil fiskurin er deyður.",
+   "doesNotSay": "Stk. 2: keine Betäubung nötig, wenn der Fisch im selben Augenblick stirbt."
+  },
+  {
+   "id": "tr",
+   "subject": "Türkei, Tierschutzgesetz 5199",
+   "kind": "Gesetz",
+   "species": "Tiere allgemein",
+   "status": "nicht vorgeschrieben",
+   "url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0962728624000071/resource/name/S0962728624000071sup010.pdf",
+   "version": "Gesetz von 2004, Tabelle S10, Stand 27.10.2023",
+   "section": "Anmerkung 19",
+   "dateRead": "2026-12-24",
+   "sourceType": "Sekundärquelle",
+   "quote": "When slaughtered for food, this must be done in the least painful manner taking into account the special conditions required by religious rules.",
+   "doesNotSay": "Keine Pflicht zur Betäubung genannt. Original nicht gelesen. Kein Eintrag im Katalog nennt die Türkei."
+  },
+  {
+   "id": "vn",
+   "subject": "Vietnam, Law on Animal Health 79/2015",
+   "kind": "Gesetz",
+   "species": "Fische und Crevetten",
+   "status": "nicht vorgeschrieben",
+   "url": "https://english.luatvietnam.vn/law-no-79-2015-qh13-dated-june-19-2015-of-the-national-assembly-on-animal-health-96363-doc1.html",
+   "version": "19.6.2015, inoffizielle Übersetzung",
+   "section": "Art. 21 Abs. 1 b",
+   "dateRead": "2026-12-24",
+   "sourceType": "original",
+   "quote": "Minimize pain and fear for animals and treat them humanely in farming or aquaculture, transportation, slaughter, destruction, disease prevention and combat, and scientific research.",
+   "doesNotSay": "Nichts zu Betäubung. Ausführungsvorschriften zu Wassertieren wurden nicht gefunden."
+  },
+  {
+   "id": "in",
+   "subject": "Indien, Tierschutzgesetz 1960",
+   "kind": "Gesetz",
+   "species": "alle Lebewesen ausser Mensch",
+   "status": "nicht vorgeschrieben",
+   "url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0962728624000071/resource/name/S0962728624000071sup010.pdf",
+   "version": "Tabelle S10, Stand 27.10.2023",
+   "section": "Anmerkung 6",
+   "dateRead": "2026-12-24",
+   "sourceType": "Sekundärquelle",
+   "quote": "Nothing in this section applies to killing an animal for food unless this was accompanied by the infliction of unnecessary pain or suffering.",
+   "doesNotSay": "Keine Pflicht zur Betäubung genannt. Original nicht gelesen."
+  },
+  {
+   "id": "id",
+   "subject": "Indonesien, Gesetz 18/2009 und Verordnung 95/2012",
+   "kind": "Gesetz",
+   "species": "Wirbeltiere und einige Wirbellose",
+   "status": "nicht vorgeschrieben",
+   "url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0962728624000071/resource/name/S0962728624000071sup010.pdf",
+   "version": "Tabelle S10, Stand 27.10.2023",
+   "section": "Anmerkungen 4 und 5",
+   "dateRead": "2026-12-24",
+   "sourceType": "Sekundärquelle",
+   "quote": "There are no fish-specific requirements",
+   "doesNotSay": "Verlangt schmerz- und angstfreies Töten, Betäubung von Fischen nicht genannt. Original nicht gelesen."
+  },
+  {
+   "id": "ec",
+   "subject": "Ecuador",
+   "kind": "Gesetz",
+   "species": "Crevetten",
+   "status": "unbekannt",
+   "url": "https://primicias.ec/noticias/economia/animales-proteccion-ley-asamblea-proyecto",
+   "version": "nur Suchergebnis",
+   "section": "",
+   "dateRead": "2026-12-24",
+   "sourceType": "nicht gelesen",
+   "quote": null,
+   "doesNotSay": "Keine geltende Pflicht gefunden. Ein Gesetzesentwurf wollte das Schlachten von Wassertieren ohne Betäubung verbieten, ob er in Kraft ist, wurde nicht geklärt. Die Seite wurde nicht geöffnet."
+  }
+ ],
+ "products": [
+  {
+   "id": "mib19a90cb",
+   "store": "migros",
+   "label": "Migros ASC Lachs",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+  },
+  {
+   "id": "mi0f048c8c",
+   "store": "migros",
+   "label": "M-Classic ASC Lachs",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+  },
+  {
+   "id": "mi83097b3a",
+   "store": "migros",
+   "label": "Pelican ASC Lachs",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+  },
+  {
+   "id": "mia41704fe",
+   "store": "migros",
+   "label": "Sélection ASC Sashimi-Lachs",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "no",
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Norwegen steht im Eintrag nur nach einer älteren Antwort im Migros-Forum zu Sushi-Lachs, nicht nach einer Packung. ASC allein genügt nicht."
+  },
+  {
+   "id": "miaa8acc6a",
+   "store": "migros",
+   "label": "Migros Bio Lachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "migros-bio"
+   ],
+   "reason": "Eigene Regel der Migros für Bio-Lachs und Bio-Forelle: Kopfschlag oder Strom. Zuchtland nicht nötig."
+  },
+  {
+   "id": "mife7b51ca",
+   "store": "migros",
+   "label": "M-Classic ASC Crevetten",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "certificateRequires": false
+  },
+  {
+   "id": "mi38025304",
+   "store": "migros",
+   "label": "M-Budget ASC Crevetten",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "certificateRequires": false
+  },
+  {
+   "id": "micb98a649",
+   "store": "migros",
+   "label": "ASC Pangasius",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Pangasius mit ASC, Zuchtland nicht genannt. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028.",
+   "certificateRequires": false
+  },
+  {
+   "id": "mib4d2e284",
+   "store": "migros",
+   "label": "Aus der Region Forelle",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "ch"
+   ],
+   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht."
+  },
+  {
+   "id": "miab945758",
+   "store": "migros",
+   "label": "Bio Forellenfilets",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "migros-bio"
+   ],
+   "reason": "Eigene Regel der Migros für Bio-Lachs und Bio-Forelle: Kopfschlag oder Strom. Zuchtland nicht nötig."
+  },
+  {
+   "id": "mi72b06b6c",
+   "store": "migros",
+   "label": "Aus der Region Zander",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "ch"
+   ],
+   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht."
+  },
+  {
+   "id": "coe2dabb40",
+   "store": "coop",
+   "label": "ASC-Fisch",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "no",
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Sammeleintrag mit mehreren Arten.",
+   "partly": "Lachs aus Norwegen: vorgeschrieben"
+  },
+  {
+   "id": "alb537f5ce",
+   "store": "aldi",
+   "label": "Almare Seafood ASC",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "ggn",
+    "asc-farm-fish",
+    "asc-farm-shrimp"
+   ],
+   "reason": "Sammeleintrag mit mehreren Arten.",
+   "partly": "Räucherlachs mit GGN: vorgeschrieben"
+  },
+  {
+   "id": "alea3ccddc",
+   "store": "aldi",
+   "label": "Golden Seafood Norwegischer Lachs (GGN)",
+   "aliScore": 6.9,
+   "status": "vorgeschrieben",
+   "by": [
+    "no",
+    "ggn"
+   ],
+   "reason": "Zucht in Norwegen und GGN laut Eintrag."
+  },
+  {
+   "id": "al8c970d48",
+   "store": "aldi",
+   "label": "Aldi Bio Lachsfilet",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "EU-Bio laut Eintrag. Schlachtung muss den Fisch sofort bewusstlos machen."
+  },
+  {
+   "id": "al8ceaedcc",
+   "store": "aldi",
+   "label": "Golden Seafood ASC Riesengarnelen",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "certificateRequires": false
+  },
+  {
+   "id": "alf7e575a9",
+   "store": "aldi",
+   "label": "Zuchtfisch ohne Label",
+   "aliScore": null,
+   "status": "unbekannt",
+   "by": [],
+   "reason": "Kein Zeichen, Zuchtland nicht genannt."
+  },
+  {
+   "id": "li68181d28",
+   "store": "lidl",
+   "label": "ASC-Fisch",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "no",
+    "asc-farm-fish",
+    "asc-farm-shrimp"
+   ],
+   "reason": "Sammeleintrag mit mehreren Arten und Ländern, keinem Land eindeutig zugeordnet."
+  },
+  {
+   "id": "li7a8c380c",
+   "store": "lidl",
+   "label": "Fisher's Choice Bio Lachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "EU-Bio laut Eintrag. Schlachtung muss den Fisch sofort bewusstlos machen."
+  },
+  {
+   "id": "liac3552d0",
+   "store": "lidl",
+   "label": "Fisher's Choice XXL Lachsfilet",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag."
+  },
+  {
+   "id": "defc70ba4b",
+   "store": "denner",
+   "label": "Denner ASC Lachs",
+   "aliScore": 7.95,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+  },
+  {
+   "id": "def0a31e76",
+   "store": "denner",
+   "label": "ASC Lachs und Forelle",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "no",
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Der Eintrag nennt Norwegen für Lachs und Forelle zusammen. Die Laschinger-Forelle eines anderen Eintrags stammt aus Dänemark, die Herkunft der Forelle hier ist deshalb zweifelhaft.",
+   "partly": "Lachs aus Norwegen: vorgeschrieben"
+  },
+  {
+   "id": "de65e1d7e8",
+   "store": "denner",
+   "label": "Seafood 4 You Bio Räucherlachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no",
+    "eu-bio-fish"
+   ],
+   "reason": "Zucht in Norwegen und Bio laut Eintrag."
+  },
+  {
+   "id": "de1a2590d1",
+   "store": "denner",
+   "label": "Denner ASC Pangasius, Dorade, Crevetten",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-farm-shrimp"
+   ],
+   "reason": "Sammeleintrag mit Pangasius, Dorade und Crevetten, Zuchtland nicht genannt. ASC verlangt bei keiner der drei heute eine erlaubte Betäubungsmethode.",
+   "certificateRequires": false
+  },
+  {
+   "id": "mi36c90d3c",
+   "store": "migros",
+   "label": "Migros Zuchtlachs Island geräuchert",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "is"
+   ],
+   "reason": "Zucht in Island laut Eintrag."
+  },
+  {
+   "id": "mi94235884",
+   "store": "migros",
+   "label": "Migros ASC Black Tiger Crevetten Vietnam",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-shrimp",
+    "vn"
+   ],
+   "reason": "Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung."
+  },
+  {
+   "id": "mie45d0358",
+   "store": "migros",
+   "label": "Pelican ASC Crevetten",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-shrimp",
+    "in"
+   ],
+   "reason": "Crevetten aus Indien mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom. Gesetz nur über eine Sekundärquelle."
+  },
+  {
+   "id": "mi0977a5c8",
+   "store": "migros",
+   "label": "M-Classic Pangasius-Knusperli",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-fish",
+    "asc-species",
+    "vn"
+   ],
+   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung."
+  },
+  {
+   "id": "mi8c236168",
+   "store": "migros",
+   "label": "M-Budget Pangasius Knusperli",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-fish",
+    "asc-species",
+    "vn"
+   ],
+   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung."
+  },
+  {
+   "id": "mib1589b75",
+   "store": "migros",
+   "label": "Migros Sélection Flammlachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag."
+  },
+  {
+   "id": "mi1b2be6cf",
+   "store": "migros",
+   "label": "Migros Daily Baguette und Roll mit Rauchlachs aus Norwegen",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag."
+  },
+  {
+   "id": "co94a9f86a",
+   "store": "coop",
+   "label": "Naturaplan Bio Lachsfilet",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio."
+  },
+  {
+   "id": "co6bc206be",
+   "store": "coop",
+   "label": "Naturaplan Bio Rauchlachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio."
+  },
+  {
+   "id": "coa20fc8a0",
+   "store": "coop",
+   "label": "Mövenpick Naturaplan Bio Rauchlachs Schottland",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio."
+  },
+  {
+   "id": "cobc090106",
+   "store": "coop",
+   "label": "Naturaplan Bio Crevetten",
+   "aliScore": 7.15,
+   "status": "Eis genügt",
+   "by": [
+    "knospe-shrimp",
+    "naturland-shrimp"
+   ],
+   "reason": "Bio Suisse verlangt Naturland, Naturland verlangt Betäubung, lässt bei Wirbellosen aber Eis gelten. Naturland steht nicht auf der Packung. Zählt nicht als vorgeschrieben.",
+   "iceAllowed": true
+  },
+  {
+   "id": "cod8781973",
+   "store": "coop",
+   "label": "Naturaplan Bio Forelle Schweiz",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "ch",
+    "knospe-ch"
+   ],
+   "reason": "Schweizer Zucht mit Knospe."
+  },
+  {
+   "id": "co627b25db",
+   "store": "coop",
+   "label": "Coop ASC Lachsfilet",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "no",
+    "fo",
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Herkunft je nach Charge. Norwegen und Färöer sind nur auf einzelnen Packungen belegt (Fotos 2022 bis 2025), die übrigen Artikel nennen kein Zuchtland.",
+   "partly": "Packungen mit Zuchtland Norwegen oder Färöer: vorgeschrieben"
+  },
+  {
+   "id": "co24ee2dc7",
+   "store": "coop",
+   "label": "Prix Garantie ASC Lachsfilet",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+  },
+  {
+   "id": "cof0367235",
+   "store": "coop",
+   "label": "Coop Rauchlachs ASC",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "no",
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nur für einen Teil der Packungen genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "partly": "Packungen mit Zuchtland Norwegen: vorgeschrieben"
+  },
+  {
+   "id": "co057a441b",
+   "store": "coop",
+   "label": "Fine Food Graved Salmon ASC",
+   "aliScore": 7.95,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+  },
+  {
+   "id": "co063e574f",
+   "store": "coop",
+   "label": "Prix Garantie ASC Rauchlachs, Stremellachs und Graved Lachs",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+  },
+  {
+   "id": "cocc576132",
+   "store": "coop",
+   "label": "Prix Garantie Lachs, ältere Packungen ohne ASC-Logo",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag."
+  },
+  {
+   "id": "co3388d3c3",
+   "store": "coop",
+   "label": "Qualité & Prix Rauchlachs Scotland",
+   "aliScore": null,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "uk",
+    "scot-guidance"
+   ],
+   "reason": "Zucht in Schottland laut Eintrag, kein Zeichen. Das Gesetz verlangt nur, vermeidbares Leiden zu vermeiden, der Leitfaden der Regierung empfiehlt die Betäubung. Laut einer Studienarbeit (SLU 2025) erfüllten 2017 78 % der schottischen Lachszuchten die Regeln von RSPCA, die Praxis kann also strenger sein als das Gesetz."
+  },
+  {
+   "id": "co06570093",
+   "store": "coop",
+   "label": "Fine Food Schweizer Alpenlachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "ch"
+   ],
+   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht."
+  },
+  {
+   "id": "co4c366a45",
+   "store": "coop",
+   "label": "Fish Tales ASC Flammlachs",
+   "aliScore": 7.95,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+  },
+  {
+   "id": "cocd18d508",
+   "store": "coop",
+   "label": "Prix Garantie ASC Forelle und Lachsforelle geräuchert",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "no",
+    "asc-farm-fish",
+    "asc-species",
+    "dk"
+   ],
+   "reason": "Forelle aus Dänemark mit ASC. Der neue ASC-Standard verlangt die Betäubung bei Forellen seit Mai 2026, der alte sagt nichts dazu. Im dänischen Recht wurde keine Pflicht gefunden.",
+   "partly": "Lachsforelle aus Norwegen: vorgeschrieben"
+  },
+  {
+   "id": "co0a4ef680",
+   "store": "coop",
+   "label": "Coop ASC Forellenfilet und Lachsforellenfilet",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species",
+    "dk",
+    "eu"
+   ],
+   "reason": "Forelle aus Dänemark mit ASC. Der neue ASC-Standard verlangt die Betäubung bei Forellen seit Mai 2026, der alte sagt nichts dazu. Im dänischen Recht wurde keine Pflicht gefunden. Weitere Herkunft Italien oder nicht genannt."
+  },
+  {
+   "id": "co00c0db98",
+   "store": "coop",
+   "label": "Prix Garantie ASC Crevetten",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-shrimp",
+    "vn"
+   ],
+   "reason": "Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung."
+  },
+  {
+   "id": "co387205e9",
+   "store": "coop",
+   "label": "Coop ASC Crevetten",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp",
+    "ec"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Recht in Ecuador nicht geklärt, Madagaskar nicht geprüft.",
+   "certificateRequires": false
+  },
+  {
+   "id": "cod4df3995",
+   "store": "coop",
+   "label": "Qualité & Prix ASC Shrimp Torpedos",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "certificateRequires": false
+  },
+  {
+   "id": "co25b33675",
+   "store": "coop",
+   "label": "Qualité & Prix ASC Pangasiusfilets",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-fish",
+    "asc-species",
+    "vn"
+   ],
+   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung."
+  },
+  {
+   "id": "co7820bc5c",
+   "store": "coop",
+   "label": "Coop ASC Pangasius Knusperli",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-fish",
+    "asc-species",
+    "vn"
+   ],
+   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung."
+  },
+  {
+   "id": "co37bb33a5",
+   "store": "coop",
+   "label": "Labeyrie Rauchlachs ASC",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+  },
+  {
+   "id": "cod0717930",
+   "store": "coop",
+   "label": "Gold Star ASC Crevetten",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "certificateRequires": false
+  },
+  {
+   "id": "co87332226",
+   "store": "coop",
+   "label": "Fish Tales Bio Rauchlachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no",
+    "eu-bio-fish"
+   ],
+   "reason": "Zucht in Norwegen und Bio laut Eintrag."
+  },
+  {
+   "id": "co1359c0f1",
+   "store": "coop",
+   "label": "Betty Bossi ASC Lachs-Teigwaren",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+  },
+  {
+   "id": "co8c36beaf",
+   "store": "coop",
+   "label": "Betty Bossi ASC Lachsgerichte",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "no",
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nur für einen Teil der Packungen genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "partly": "Packungen mit Zuchtland Norwegen: vorgeschrieben"
+  },
+  {
+   "id": "co498ccd76",
+   "store": "coop",
+   "label": "Coop Salmon & Yuzu-Edamame Guacamole ASC",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+  },
+  {
+   "id": "co06137b92",
+   "store": "coop",
+   "label": "Betty Bossi Canapé Lachs ASC",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+  },
+  {
+   "id": "al0ebbcdbf",
+   "store": "aldi",
+   "label": "Almare Räucherlachsforelle",
+   "aliScore": 6.9,
+   "status": "vorgeschrieben",
+   "by": [
+    "ggn"
+   ],
+   "reason": "GGN auf der Packung. Das polnische Gesetz wird nicht gebraucht."
+  },
+  {
+   "id": "al2637014d",
+   "store": "aldi",
+   "label": "Almare Räucherlachs",
+   "aliScore": 6.9,
+   "status": "vorgeschrieben",
+   "by": [
+    "no",
+    "ggn"
+   ],
+   "reason": "Zucht in Norwegen und GGN laut Eintrag."
+  },
+  {
+   "id": "al40a7982a",
+   "store": "aldi",
+   "label": "Almare Räucher- und Stremel-Lachs ASC",
+   "aliScore": 7.95,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+  },
+  {
+   "id": "alc76955a0",
+   "store": "aldi",
+   "label": "Almare Räucherlachs-Abschnitte",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag."
+  },
+  {
+   "id": "al7192341f",
+   "store": "aldi",
+   "label": "Nature Active Bio Räucherlachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "EU-Bio laut Zeichen auf der Packung (Open Food Facts). Schlachtung muss den Fisch sofort bewusstlos machen."
+  },
+  {
+   "id": "al96e78ee8",
+   "store": "aldi",
+   "label": "Golden Seafood ASC Pangasius",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Pangasius mit ASC, Zuchtland nicht genannt. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028.",
+   "certificateRequires": false
+  },
+  {
+   "id": "al1c2ba09a",
+   "store": "aldi",
+   "label": "Almare ASC Buntbarsch",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Tilapia mit ASC, Zuchtland nicht genannt. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028.",
+   "certificateRequires": false
+  },
+  {
+   "id": "li8baea44f",
+   "store": "lidl",
+   "label": "Ocean Sea ASC Lachs",
+   "aliScore": 7.95,
+   "status": "vorgeschrieben",
+   "by": [
+    "fo"
+   ],
+   "reason": "Zucht auf den Färöern laut Eintrag. Gesetz nur über Sekundärquellen belegt."
+  },
+  {
+   "id": "licaaa7814",
+   "store": "lidl",
+   "label": "Fisher's Choice ASC White Tiger Crevetten",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp",
+    "ec"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Recht in Ecuador nicht geklärt.",
+   "certificateRequires": false
+  },
+  {
+   "id": "libe48f4b1",
+   "store": "lidl",
+   "label": "nautica und Deluxe ASC Räucher- und Graved Lachs",
+   "aliScore": 7.95,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+  },
+  {
+   "id": "de0c6dc8f2",
+   "store": "denner",
+   "label": "Laschinger ASC Forellenfilet",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species",
+    "dk"
+   ],
+   "reason": "Forelle aus Dänemark mit ASC. Der neue ASC-Standard verlangt die Betäubung bei Forellen seit Mai 2026, der alte sagt nichts dazu. Im dänischen Recht wurde keine Pflicht gefunden."
+  },
+  {
+   "id": "de0b28b52f",
+   "store": "denner",
+   "label": "Fjordfisk ASC Räucherlachs",
+   "aliScore": 7.95,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+  },
+  {
+   "id": "ded857f5a6",
+   "store": "denner",
+   "label": "Harbour Salmon Co. Lachs-Trio",
+   "aliScore": null,
+   "status": "unbekannt",
+   "by": [],
+   "reason": "Kein Zeichen und kein Zuchtland im Eintrag. Das Packungsfoto bei Open Food Facts zeigt am linken Rand ein angeschnittenes gelbes Zeichen, das wie GGN aussieht. Bestätigt es sich, wäre die Betäubung vorgeschrieben."
+  },
+  {
+   "id": "al160ea274",
+   "store": "aldi",
+   "label": "Gourmet Finest Cuisine Norwegische Lachsfiletseite",
+   "aliScore": 6.9,
+   "status": "vorgeschrieben",
+   "by": [
+    "no",
+    "ggn"
+   ],
+   "reason": "Zucht in Norwegen und GGN laut Eintrag."
+  },
+  {
+   "id": "alce326152",
+   "store": "aldi",
+   "label": "Gourmet Finest Cuisine Lachsseite mariniert",
+   "aliScore": 6.9,
+   "status": "vorgeschrieben",
+   "by": [
+    "ggn"
+   ],
+   "reason": "GGN laut Eintrag (Verlässlichkeit des Eintrags: low). Zuchtland nicht genannt."
+  },
+  {
+   "id": "al7d67830f",
+   "store": "aldi",
+   "label": "BBQ Grill- und Ofenlachs",
+   "aliScore": 6.9,
+   "status": "vorgeschrieben",
+   "by": [
+    "ggn"
+   ],
+   "reason": "GGN laut Eintrag (Verlässlichkeit des Eintrags: low). Zuchtland nicht genannt."
+  },
+  {
+   "id": "co5ca040c7",
+   "store": "coop",
+   "label": "Bio 365 Forellenfilet geräuchert",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "EU-Bio laut Zeichen auf der Packung (Open Food Facts). Schlachtung muss den Fisch sofort bewusstlos machen."
+  },
+  {
+   "id": "cof19f3404",
+   "store": "coop",
+   "label": "Naturaplan Bio Dorade Royal",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio."
+  },
+  {
+   "id": "co7a4d4753",
+   "store": "coop",
+   "label": "Naturaplan Bio Wolfsbarsch",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio."
+  },
+  {
+   "id": "co4afcdd64",
+   "store": "coop",
+   "label": "Naturaplan Bio Lachs- und Crevettenspiess",
+   "aliScore": null,
+   "status": "unbekannt",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "Die Packung wurde nicht gesehen. Bio heisst mindestens EU-Bio, das deckt den Lachs, nicht die Crevetten.",
+   "partly": "Lachs: vorgeschrieben (EU-Bio)"
+  },
+  {
+   "id": "co73781c32",
+   "store": "coop",
+   "label": "Naturaplan Bio Miesmuscheln Bouchot",
+   "aliScore": null,
+   "status": "unbekannt",
+   "by": [
+    "naturland-shrimp"
+   ],
+   "reason": "Miesmuscheln. Der allgemeine Satz von Naturland nennt \"alle Tiere\", der Teil zu Muscheln nichts. Die Frage passt für Muscheln nicht.",
+   "notAFish": true
+  },
+  {
+   "id": "co362de9f1",
+   "store": "coop",
+   "label": "Findus Filets mit Kernen ASC",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Pangasius mit ASC, Zuchtland nicht genannt. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028.",
+   "certificateRequires": false
+  },
+  {
+   "id": "co15c696e1",
+   "store": "coop",
+   "label": "Coop ASC Tempura und Crunchy Crevetten",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "certificateRequires": false
+  },
+  {
+   "id": "mi1e9b4826",
+   "store": "migros",
+   "label": "Alnatura Bio Demeter Brei mit Lachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "Lachs \"aus biologischer Aquakultur\" laut Zutatenliste, hergestellt in Deutschland, also EU-Bio."
+  },
+  {
+   "id": "mi5aa3a4ea",
+   "store": "migros",
+   "label": "Migros Miesmuscheln in Sauce",
+   "aliScore": null,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "eu"
+   ],
+   "reason": "Miesmuscheln. Keine Regel gefunden, die Frage passt für Muscheln nicht.",
+   "notAFish": true
+  },
+  {
+   "id": "mi8ce27565",
+   "store": "migros",
+   "label": "Costa ASC Pacific Prawns",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "certificateRequires": false
+  },
+  {
+   "id": "mi3e4a3610",
+   "store": "migros",
+   "label": "Costa ASC Crevetten an Knoblauchsauce",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "certificateRequires": false
+  },
+  {
+   "id": "mib46faf8c",
+   "store": "migros",
+   "label": "J. Bank's ASC Tempura King Prawns",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-shrimp",
+    "vn"
+   ],
+   "reason": "Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung."
+  },
+  {
+   "id": "mi39fccf07",
+   "store": "migros",
+   "label": "Migros Rauchlachs, Graved und Stremellachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag."
+  },
+  {
+   "id": "mice4cc047",
+   "store": "migros",
+   "label": "Migros ASC Forellenfilets geräuchert",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species",
+    "dk"
+   ],
+   "reason": "Forelle aus Dänemark mit ASC. Der neue ASC-Standard verlangt die Betäubung bei Forellen seit Mai 2026, der alte sagt nichts dazu. Im dänischen Recht wurde keine Pflicht gefunden."
+  },
+  {
+   "id": "mi257bf736",
+   "store": "migros",
+   "label": "Pelican Forellen-Knusperli im Backteig",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "ch"
+   ],
+   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht."
+  },
+  {
+   "id": "mid3ae74bd",
+   "store": "migros",
+   "label": "Pelican ASC Tilapiafilets paniert",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-fish",
+    "asc-species",
+    "id"
+   ],
+   "reason": "Tilapia aus Indonesien mit ASC. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028. Gesetz nur über eine Sekundärquelle."
+  },
+  {
+   "id": "mi4357d2c6",
+   "store": "migros",
+   "label": "Migros Rauchlachs und Brötlilachs",
+   "aliScore": 6.9,
+   "status": "vorgeschrieben",
+   "by": [
+    "no",
+    "ggn"
+   ],
+   "reason": "Zucht in Norwegen und GGN laut Eintrag."
+  },
+  {
+   "id": "mi0dba162c",
+   "store": "migros",
+   "label": "Costa Tagliatelle Lachs",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+  },
+  {
+   "id": "mic3bf0f29",
+   "store": "migros",
+   "label": "Chips de crevettes",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "certificateRequires": false
+  },
+  {
+   "id": "mi5ad78e9f",
+   "store": "migros",
+   "label": "Aus der Region Forellenfilets geräuchert",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "ch"
+   ],
+   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht."
+  }
+ ],
+ "sentences": {
+  "about": "One sentence on the product page, for entries with status vorgeschrieben (the first rule of `order` the entry rests on), and for the rules under `none` where nothing is prescribed. It names the rule, not what happens in the plant. `silent`: entries without a sentence, with the reason.",
+  "order": [
+   "no",
+   "ch",
+   "is",
+   "fo",
+   "ggn",
+   "migros-bio",
+   "eu-bio-fish"
+  ],
+  "text": {
+   "no": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "ch": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+   "is": "In Island ist vorgeschrieben, Zuchtfische vor dem Entbluten zu betäuben.",
+   "fo": "Auf den Färöern ist vorgeschrieben, Zuchtfische vor dem Schlachten zu betäuben, ausser sie sterben sofort.",
+   "ggn": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten.",
+   "migros-bio": "Migros Bio verlangt bei Lachs und Forelle eine Betäubung mit Kopfschlag oder Strom.",
+   "eu-bio-fish": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind."
+  },
+  "none": {
+   "uk": "In Grossbritannien ist die Betäubung bei Fischen nicht ausdrücklich vorgeschrieben."
+  },
+  "silent": {
+   "cocc576132": "nur für alte Packungen belegt"
+  }
+ }
+}
