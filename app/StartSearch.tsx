@@ -66,9 +66,10 @@ export default function StartSearch() {
   const first = useMemo(() => (items[0] ? products.find((p) => p.id === items[0].id) : undefined), [items, products]);
   const at = useMemo(() => (first ? standing(products, first) : null), [first, products]);
   const offer = useMemo(() => {
-    const b = first && (betterOption(products, first) ?? betterElsewhere(products, first));
+    // with a shop chosen everything stays there
+    const b = first && (betterOption(products, first) ?? (shop ? null : betterElsewhere(products, first)));
     return b && !items.slice(0, FIRST).some((i) => i.id === b.product.id) ? { ...offerOf(b), shop: b.product.s === first.s ? undefined : getStore(b.product.s)!.name } : null;
-  }, [first, items, products]);
+  }, [first, items, products, shop]);
   const byId = useMemo(() => new Map(products.map((p) => [p.id, p])), [products]);
   // the logo says nothing new when every hit is from the chosen shop
   const logos = !shop || r !== found?.here;

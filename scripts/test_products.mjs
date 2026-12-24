@@ -222,7 +222,7 @@ try {
       assert(salami.of >= 20 && salami.higher > salami.of / 2 && salami.higher < salami.of && !salami.few, JSON.stringify(salami));
       assert.match(standingText(salami, "Migros", false, 15), /^Salami bei Migros: \d+ von \d+ haben einen höheren Wert$/);
       assert.match(standingText({ ...salami, higher: 0 }, "Migros", true, 69), /beste Wahl, der höchste Wert von/);
-      assert.match(standingText({ ...salami, higher: 0 }, "Migros", true, 22), /keiner von \d+ hat einen höheren/);
+      assert.match(standingText({ ...salami, higher: 0 }, "Migros", true, 22), /keines von \d+ hat einen höheren/);
       assert.equal(linkTo(of("migros", "Citterio Salami Milano")).split("#")[0], "/migros/salami");
       // barn eggs stand among all eggs, not among barn eggs only
       const barn = shown.find((p) => p.s === "coop" && p.o?.includes("bodenhaltung") && !p.o.includes("gekochte-eier") && p.p != null);
@@ -237,6 +237,11 @@ try {
         assert(!["fish", "none", "plant"].includes(p.k), p.l);
       }
       assert(few > 300, `${few} fall back to the group`);
+    }
+    // old addresses of products that moved to another kind find them
+    {
+      const items = JSON.parse(readFileSync("data/shop-catalog.json")).items, byId = new Map(items.map((i) => [i.id, i]));
+      for (const [id, page] of Object.entries(JSON.parse(readFileSync("data/moved.json")))) assert.equal(page, `/${byId.get(id)?.store}/${byId.get(id)?.category}`, id);
     }
     // what was read one by one: no wrong one comes back, the good ones stay
     {

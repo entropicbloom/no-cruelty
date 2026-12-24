@@ -51,7 +51,7 @@ export function Suggest({ offer, head = "Höherer Wert", plain }: { offer: Offer
     <Link href={offer.href} className={`${ROW} ${plain ? "border-t-0" : ""}`}>
       {offer.p != null && <ScoreBox grade={offer.g} points={offer.p} floor={offer.k === "floor"} />}
       <span className="min-w-0 flex-1">
-        {(head || offer.shop) && <span className="block text-[13.5px] leading-snug text-muted">{[head, offer.shop && `bei ${offer.shop}`].filter(Boolean).join(" ").replace(/^b/, "B")}</span>}
+        {(head || offer.shop) && <span className="block text-[13.5px] leading-snug text-muted">{offer.shop ? `Bei ${offer.shop}${head ? `, ${head[0].toLowerCase()}${head.slice(1)}` : ""}` : head}</span>}
         <span className="block text-[16.5px] font-medium leading-snug">{offer.name}</span>
         {offer.of && <span className="block text-[13.5px] leading-snug text-muted">{offer.of}</span>}
       </span>

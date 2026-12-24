@@ -218,7 +218,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
           </Link>
         </p>
       )}
-      <OpenTarget />
+      <OpenTarget group={view.sort ? `/${store.id}/${cat.id}` : undefined} />
       {items.length > 0 && (
         <JsonLd
           data={{

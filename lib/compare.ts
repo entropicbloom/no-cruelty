@@ -1,6 +1,6 @@
 // Where a product stands among those of its narrow kind in the same shop: salami with salami, not with ham.
 // Pure, used by the ranking pages, the scanner and the search; tested in scripts/test_products.mjs.
-import { getView, norm, welfareScore, type Grade, type RatingKind, type StoreId } from "./base";
+import { STORES, getView, norm, welfareScore, type Grade, type RatingKind, type StoreId } from "./base";
 
 /** Rated entries a kind needs in a shop; below that the group is taken, and the card says so */
 export const MIN_KIND = 3;
@@ -67,6 +67,9 @@ export interface Offer {
 export const offerOf = ({ product: b, name }: { product: Rated & { g?: Grade; i?: Offer["img"]; lg?: string }; name: string }, article = ""): Offer => {
   // the scanned product may have the very same name («Rindshackfleisch»): then the entry's name comes first
   const twin = norm(name) === norm(article) && name !== b.l;
+  // «Migros Hackfleisch gemischt» of «IP-SUISSE Hackfleisch gemischt» says nothing more: the entry's name is enough
+  const has = new Set(norm(b.l).split(" "));
+  if (norm(name).split(" ").every((w) => has.has(w) || STORES.some((s) => s.id === w))) name = b.l;
   const known = name === b.l || b.i?.[3] === name;
   return { href: linkTo(b, article || name), name: twin ? b.l : name, label: [b.l, b.lg].filter(Boolean).join(" "), of: twin ? name : name === b.l || norm(name).split(" ")[0] === norm(b.l).split(" ")[0] ? undefined : b.l, g: b.g, p: b.p, k: b.k, img: known ? b.i : undefined };
 };
@@ -99,5 +102,5 @@ export function standingText({ name, of, higher }: Standing, store: string, sure
   const head = `${name} bei ${store}: `;
   if (higher) return `${head}${higher} von ${of} ${higher === 1 ? "hat" : "haben"} einen höheren Wert`;
   // «the highest» would praise a low value
-  return head + (sure && value >= 50 ? `beste Wahl, der höchste Wert von ${of}` : `keiner von ${of} hat einen höheren Wert`);
+  return head + (sure && value >= 50 ? `beste Wahl, der höchste Wert von ${of}` : `keines von ${of} hat einen höheren Wert`);
 }

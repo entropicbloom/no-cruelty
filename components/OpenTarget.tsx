@@ -1,13 +1,18 @@
 "use client";
 
 import { useEffect } from "react";
+// products that left a kind of another group (kinds read through on 2026-12-25): their own group
+import moved from "../data/moved.json";
 
 /** A link to one product (`/coop/salami#id`) opens its card, and the folded list it may stand in. */
-export default function OpenTarget() {
+export default function OpenTarget({ group }: { /** page of the whole group, which knows where each of its products stands now */ group?: string }) {
   useEffect(() => {
     const open = () => {
-      const target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
-      if (!target) return;
+      if (location.hash.length < 2) return;
+      const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      // an old address whose product has moved to another kind
+      const home = (moved as Record<string, string>)[location.hash.slice(1)] ?? group;
+      if (!target) return void (home && location.pathname !== home && location.replace(home + location.hash));
       // on the page of a group the card stands with its narrow kind
       const page = target.dataset.page;
       if (page) return location.replace(page);
@@ -27,6 +32,6 @@ export default function OpenTarget() {
       window.removeEventListener("hashchange", open);
       document.removeEventListener("click", clicked);
     };
-  }, []);
+  }, [group]);
   return null;
 }
