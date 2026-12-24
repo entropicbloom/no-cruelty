@@ -1,9 +1,10 @@
 // The cards of a ranking, shared by the page of one shop and the ranking over all shops.
+import { FishSigns } from "./FishSigns";
 import { LabelLogo } from "./LabelLogo";
 import { Rail } from "./Rail";
 import { ScoreBox } from "./ScoreBox";
 import { STORE_LOGO } from "./StoreLogos";
-import { GRADE_NAMES, GRADE_TEXT, catalog, getCategory, getStore, ratedAnimal, welfareScore, type AnimalKey, type Category, type Grade, type ShopItem } from "../lib/shop";
+import { FISH_QUESTIONS, GRADE_NAMES, SIGN_WORD, GRADE_TEXT, catalog, getCategory, getStore, ratedAnimal, welfareScore, type AnimalKey, type Answer, type Category, type Grade, type ShopItem } from "../lib/shop";
 
 const sourceById = new Map(catalog.sources.map((s) => [s.id, s]));
 export const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
@@ -16,6 +17,8 @@ function Shop({ it }: { it: ShopItem }) {
 
 function kindLine(it: ShopItem): string | null {
   switch (it.kind) {
+    case "fish":
+      return null;
     case "estimate":
       return it.ratedAs ? `geschätzt nach ${it.ratedAs}` : null;
     case "mapped":
@@ -30,7 +33,7 @@ function kindLine(it: ShopItem): string | null {
 }
 
 /** For derived ratings the rail shows the animal the rating comes from (e.g. a beef Landjäger shows a cow). */
-const railAnimal = (it: ShopItem): AnimalKey => ratedAnimal(it.category, it.ratedAs, it.aliScore); // on a sort page the item may come from another category
+const railAnimal = (it: ShopItem): AnimalKey => ratedAnimal(it.category, it.ratedAs, it.kind); // on a sort page the item may come from another category
 
 /** What an estimate assumes, in short (first part of ratedAs). */
 const ASSUMED: Record<string, string> = {
@@ -48,17 +51,17 @@ function verdict(it: ShopItem): { text: string; color?: string } | null {
   if (it.kind === "estimate") return { text: `geschätzt: ${ASSUMED[it.ratedAs?.split(", ")[0] ?? ""] ?? it.ratedAs}` };
   if (it.points != null) return { text: it.kind === "floor" ? "Mindestwert, ältere STS-Punkte" : "ältere STS-Punkte" };
   if (it.catch) return { text: `Fang: ${it.catch}${it.fairFish ? ` (fair-fish: ${it.fairFish.score} von 10)` : ""}` };
-  if (it.aliScore != null) return { text: `${it.kind === "floor" ? "mindestens " : ""}Zertifikat ${it.ratedAs ?? ""}`.trim() };
   return null;
 }
 
-/** Same box and same verdict: such products share one card (wild fish and unrated products have no box at all). */
+/** Same box and same verdict: such products share one card (farmed fish with a line of signs each; wild fish and unrated products have no box at all). */
 function tieKey(it: ShopItem): string {
+  if (it.fish) return "fish";
   if (!hasValue(it)) return "none";
-  return [it.kind === "floor", it.kind === "estimate", it.points != null ? welfareScore(it.points) : `ali${it.aliScore}`, verdict(it)?.text].join("|");
+  return [it.kind === "floor", it.kind === "estimate", welfareScore(it.points!), verdict(it)?.text].join("|");
 }
 
-const hasValue = (it: ShopItem) => it.kind !== "none" && (it.points != null || it.aliScore != null);
+const hasValue = (it: ShopItem) => it.kind !== "none" && it.points != null;
 
 /** A section of the ranking: three or more products in a row with the same value become one card with a line per product. */
 export function Items({ items, big, shops }: { items: ShopItem[]; big?: boolean; shops?: boolean }) {
@@ -91,7 +94,6 @@ function Box({ it, big }: { it: ShopItem; big?: boolean }) {
     <ScoreBox
       grade={it.grade}
       points={it.kind === "none" ? null : it.points}
-      aliScore={it.kind === "none" ? null : it.aliScore}
       floor={it.kind === "floor"}
       estimate={it.kind === "estimate"}
       big={big}
@@ -111,10 +113,9 @@ function Verdict({ it, className = "" }: { it: ShopItem; className?: string }) {
 
 function ItemRail({ it, animal }: { it: ShopItem; animal: AnimalKey }) {
   if (!hasValue(it)) return null;
-  const frac = it.points != null ? welfareScore(it.points) / 100 : (it.aliScore ?? 0) / 10;
   return (
     <span className="mt-1 block">
-      <Rail animal={animal} frac={frac} floor={it.kind === "floor"} estimate={it.kind === "estimate"} kind={it.points != null ? "sts" : "ali"} size={24} />
+      <Rail animal={animal} frac={welfareScore(it.points!) / 100} floor={it.kind === "floor"} estimate={it.kind === "estimate"} size={24} />
     </span>
   );
 }
@@ -142,7 +143,7 @@ function Group({ items, big, shops }: { items: ShopItem[]; big?: boolean; shops?
                 {shops && <Shop it={it} />}
                 <span className="min-w-0 flex-1">
                   <span className="block text-[16px] font-medium leading-snug">{it.label}</span>
-                  {!rated && <Verdict it={it} />}
+                  {it.fish ? <FishSigns code={it.fish.code} className="mt-0.5" /> : !rated && <Verdict it={it} />}
                 </span>
                 <LabelLogo item={it} size={26} />
                 <Chevron />
@@ -161,11 +162,11 @@ function Tile({ item: it, big, shops }: { item: ShopItem; big?: boolean; shops?:
     <div id={it.id} className="scroll-mt-6">
       <details className={`group ${CARD} ${big ? "border-ink/30" : "border-line"}`}>
         <summary className="flex cursor-pointer items-center gap-3 p-3">
-          <Box it={it} big={big} />
+          {!it.fish && <Box it={it} big={big} />}
           <span className="min-w-0 flex-1">
             {shops && <Shop it={it} />}
             <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{it.label}</span>
-            <Verdict it={it} className="mt-0.5" />
+            {it.fish ? <FishSigns code={it.fish.code} className="mt-0.5" /> : <Verdict it={it} className="mt-0.5" />}
             <ItemRail it={it} animal={railAnimal(it)} />
           </span>
           <LabelLogo item={it} size={big ? 44 : 38} />
@@ -222,14 +223,6 @@ function Body({ it }: { it: ShopItem }) {
         </p>
       )}
       {it.note && <p className="text-muted">{it.note}</p>}
-      {it.stunning && (
-        <p>
-          {it.stunning.text}{" "}
-          <a href={it.stunning.url} target="_blank" rel="noreferrer" className={`text-muted ${A}`}>
-            Quelle: {host(it.stunning.url)}
-          </a>
-        </p>
-      )}
       {it.catchUrl && (
         <p className="text-muted">
           Zur Fangmethode:{" "}
@@ -288,8 +281,44 @@ function Body({ it }: { it: ShopItem }) {
   );
 }
 
+/** Farmed fish: both questions with answer, rule and source. The rules are proven, not what happens on the farm. */
+function Farmed({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; srcUrl?: string | null }) {
+  return (
+    <>
+      {[it.fish!.stunning, it.fish!.density].map((parts, i) => (
+        <p key={i}>
+          <span className="block font-medium">
+            {FISH_QUESTIONS[i].ask} {SIGN_WORD[it.fish!.code[i] as Answer].replace(/^./, (c) => c.toUpperCase())}.
+          </span>
+          {parts.map((p) => (
+            <span key={p.text}>
+              {p.text}{" "}
+              {p.url && (
+                <a href={p.url} target="_blank" rel="noreferrer" className={`text-muted ${A}`}>
+                  Quelle: {host(p.url)}
+                </a>
+              )}{" "}
+            </span>
+          ))}
+        </p>
+      ))}
+      <p className="text-muted">Das sind Vorschriften, gelesen am 24. Dezember 2026. Ob der Betrieb sie einhält, wissen wir nicht.</p>
+      {it.aliScore != null && (
+        <p className="text-muted">
+          <a href={srcUrl ?? undefined} target="_blank" rel="noreferrer" className={A}>
+            {srcName}
+          </a>
+          : {it.aliScore} von 10 Punkten für {it.ratedAs}
+          {it.ratedAs === "ASC" ? ", nach dem neuen Standard, der erst ab Mai 2028 für alle Betriebe gilt." : "."}
+        </p>
+      )}
+    </>
+  );
+}
+
 function Explanation({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; srcUrl?: string | null }) {
-  if (it.kind === "none" || (!it.grade && it.points == null && it.aliScore == null)) {
+  if (it.fish) return <Farmed it={it} srcName={srcName} srcUrl={srcUrl} />;
+  if (it.kind === "none" || (!it.grade && it.points == null)) {
     if (it.fairFish) {
       return (
         <p>
@@ -327,14 +356,6 @@ function Explanation({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; 
         {it.kind === "floor" ? "höchstens " : ""}
         {it.points} fehlende Punkte bis zur STS-Bestwertung
         {link && <> laut {link}</>}.
-      </p>
-    );
-  }
-  if (it.aliScore != null && !it.grade) {
-    return (
-      <p>
-        {it.kind === "floor" ? "Mindestens wie " : ""}
-        {it.ratedAs ?? it.label}: {it.aliScore} von 10 Punkten im Benchmark von {link}.
       </p>
     );
   }

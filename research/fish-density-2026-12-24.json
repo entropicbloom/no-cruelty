@@ -1,0 +1,948 @@
+{
+ "generated": "2026-12-24",
+ "question": "Schreibt das Label eine feste Höchstdichte vor?",
+ "about": "Zuchtfisch und Crevetten: ob das Label eine feste Zahl nennt, wie viele Tiere höchstens im Wasser sein dürfen. Es zählt das Label, nicht das Gesetz, das je nach Land eigene Höchstwerte kennt (laws, dort genannt, wo gelesen und das Zuchtland belegt ist). Keine Aussage über den Betrieb. Muscheln fehlen: Die Frage passt nicht.",
+ "rules": [
+  {
+   "id": "eu-bio-salmon",
+   "sign": "ja",
+   "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+   "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22",
+   "version": "gelesen 24.12.2026",
+   "section": "Del II",
+   "dateRead": "2026-12-24",
+   "quote": "Høyeste dyretetthet 10 kg/m3 i merder",
+   "doesNotSay": "Norwegische Wiedergabe von Anhang II der Verordnung (EU) 2020/464 durch Mattilsynet, der EU-Text selbst war nicht abrufbar. Im Süsswasser gelten für Lachs 20 kg/m3."
+  },
+  {
+   "id": "eu-bio-trout",
+   "sign": "ja",
+   "text": "EU-Bio erlaubt für Forellen im Süsswasser höchstens 25 Kilo Fisch pro Kubikmeter Wasser, im Meer 10.",
+   "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22",
+   "version": "gelesen 24.12.2026",
+   "section": "Del I und II",
+   "dateRead": "2026-12-24",
+   "quote": "Ørret og regnbueørret: 25 kg/m3",
+   "doesNotSay": "Norwegische Wiedergabe von Anhang II der Verordnung (EU) 2020/464 durch Mattilsynet, der EU-Text selbst war nicht abrufbar. "
+  },
+  {
+   "id": "eu-bio-bass",
+   "sign": "ja",
+   "text": "EU-Bio erlaubt für Dorade und Wolfsbarsch höchstens 15 Kilo Fisch pro Kubikmeter Wasser.",
+   "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22",
+   "version": "gelesen 24.12.2026",
+   "section": "Del III",
+   "dateRead": "2026-12-24",
+   "quote": "For annen fisk enn piggvar: 15 kg/m3",
+   "doesNotSay": "Norwegische Wiedergabe von Anhang II der Verordnung (EU) 2020/464 durch Mattilsynet, der EU-Text selbst war nicht abrufbar. In Erdteichen an der Küste gelten 4 kg/m3."
+  },
+  {
+   "id": "eu-bio-shrimp",
+   "sign": "ja",
+   "text": "EU-Bio erlaubt für Crevetten höchstens 240 Gramm pro Quadratmeter Teich.",
+   "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22",
+   "version": "gelesen 24.12.2026",
+   "section": "Del VII",
+   "dateRead": "2026-12-24",
+   "quote": "Utsetting: maksimalt 22 postlarver/m2 Maksimalt tillatte biomasse: 240 g/m2",
+   "doesNotSay": "Norwegische Wiedergabe von Anhang II der Verordnung (EU) 2020/464 durch Mattilsynet, der EU-Text selbst war nicht abrufbar. "
+  },
+  {
+   "id": "eu-bio-salmon-shrimp",
+   "sign": "ja",
+   "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo pro Kubikmeter Wasser, für Crevetten 240 Gramm pro Quadratmeter Teich.",
+   "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22",
+   "version": "gelesen 24.12.2026",
+   "section": "Del II und VII",
+   "dateRead": "2026-12-24",
+   "quote": "Høyeste dyretetthet 10 kg/m3 i merder",
+   "doesNotSay": "Norwegische Wiedergabe von Anhang II der Verordnung (EU) 2020/464 durch Mattilsynet, der EU-Text selbst war nicht abrufbar. "
+  },
+  {
+   "id": "knospe-ch",
+   "sign": "ja",
+   "text": "Bio Suisse erlaubt höchstens 20 Kilo Fisch pro Kubikmeter Wasser, in Becken mit starkem Durchfluss 30.",
+   "url": "https://gemma.bio-suisse.ch/dam/jcr:b7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf",
+   "version": "2026",
+   "section": "Teil II, 5.7.11.2",
+   "dateRead": "2026-12-24",
+   "quote": "20 kg/m3. In Fliesswasserteichen/-becken kann die Besatzdichte bis max. 30 kg/m3 erhöht werden, sofern maximal 100 kg Fisch pro l/sec Zufluss gehalten werden.",
+   "doesNotSay": "Die Fassung ab 1.1.2027 ist hier nicht berücksichtigt."
+  },
+  {
+   "id": "naturland-shrimp",
+   "sign": "ja",
+   "text": "Naturland, das Bio Suisse hier verlangt, erlaubt höchstens 1600 Kilo Crevetten pro Hektare Teich.",
+   "url": "https://www.naturland.de/images/01_naturland/documents/Naturland-Richtlinien_Aquakultur.pdf",
+   "version": "05/2026",
+   "section": "Teil B, V, 5.3, S. 31",
+   "dateRead": "2026-12-24",
+   "quote": "The biomass in the ponds shall not exceed 1600 kg/ha.",
+   "doesNotSay": "Zitat aus der englischen Fassung 05/2026."
+  },
+  {
+   "id": "ggn",
+   "sign": "nein",
+   "text": "GLOBALG.A.P. gibt keine feste Zahl vor: Der Betrieb legt die Dichte selbst fest und muss sie begründen.",
+   "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf",
+   "version": "v6.0, August 2024",
+   "section": "AQ-Smart 20.02.13, S. 61",
+   "dateRead": "2026-12-24",
+   "quote": "Where there are no corresponding legislative requirements, the farm shall show that limits are based on scientific evidence or industry best practices regarding health and welfare and food safety.",
+   "doesNotSay": "Gilt ein gesetzlicher Höchstwert, muss der Betrieb ihn einhalten."
+  },
+  {
+   "id": "asc",
+   "sign": "nein",
+   "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+   "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf",
+   "version": "V1.0.1A2",
+   "section": "4.1.1.12, S. 108; 4.2.1.11, S. 125",
+   "dateRead": "2026-12-24",
+   "quote": "The UoC calculate stocking densities, following the method outlined in Appendix 12 (12.5.4).",
+   "doesNotSay": "Auch die alten Artenstandards für Lachs (V1.5), Tilapia, Dorade und Wolfsbarsch sowie Crevetten nennen keinen Höchstwert."
+  },
+  {
+   "id": "asc-trout",
+   "sign": "nein",
+   "text": "ASC gibt für Forellen keine feste Zahl vor: Im alten Standard legt sie der Betrieb mit dem Tierarzt fest, im neuen muss er sie nur berechnen.",
+   "url": "https://asc-aqua.org/producers/asc-standards/species-standards/",
+   "version": "Freshwater Trout v1.2 (Juli 2019)",
+   "section": "4.1.8, S. 30",
+   "dateRead": "2026-12-24",
+   "quote": "Evidence that maximum stock density was determined jointly by the designated veterinarian",
+   "doesNotSay": "Neuer Standard wie bei der Regel asc."
+  },
+  {
+   "id": "asc-pangasius",
+   "sign": "unbekannt",
+   "text": "Der alte ASC-Standard nennt für Pangasius Höchstwerte, 80 Kilo pro Kubikmeter Wasser in Käfigen, der neue keine mehr. Welcher hier gilt, wissen wir nicht.",
+   "url": "https://asc-aqua.org/producers/asc-standards/species-standards/",
+   "version": "Pangasius v1.2 (Juni 2019)",
+   "section": "6.5.2 und 6.5.3, S. 36 f.",
+   "dateRead": "2026-12-24",
+   "quote": "Maximum fish density at any time for cages 80 kg/m3 for cages",
+   "doesNotSay": "Für Teiche und Gehege 38 kg pro m2."
+  },
+  {
+   "id": "asc-any",
+   "sign": "unbekannt",
+   "text": "Der Eintrag nennt nicht alle Arten. ASC gibt nur für Pangasius feste Höchstwerte vor, und nur im alten Standard.",
+   "url": "https://asc-aqua.org/producers/asc-standards/species-standards/",
+   "version": "Pangasius v1.2 (Juni 2019)",
+   "section": "6.5.2 und 6.5.3, S. 36 f.",
+   "dateRead": "2026-12-24",
+   "quote": "Maximum fish density at any time for cages 80 kg/m3 for cages",
+   "doesNotSay": ""
+  },
+  {
+   "id": "none",
+   "sign": "nein",
+   "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt.",
+   "url": null,
+   "version": null,
+   "section": null,
+   "dateRead": "2026-12-24",
+   "quote": null,
+   "doesNotSay": "Gesetzliche Höchstwerte stehen unter laws."
+  },
+  {
+   "id": "unclear",
+   "sign": "unbekannt",
+   "text": "Welches Bio-Label die Zucht hat, wissen wir nicht.",
+   "url": null,
+   "version": null,
+   "section": null,
+   "dateRead": "2026-12-24",
+   "quote": null,
+   "doesNotSay": ""
+  }
+ ],
+ "laws": [
+  {
+   "id": "no",
+   "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+   "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7",
+   "quote": "unntatt i slaktemerder og lukkede produksjonsenheter, skal uansett ikke overstige 25 kg/m3",
+   "dateRead": "2026-11-29"
+  },
+  {
+   "id": "ch",
+   "text": "Das Schweizer Gesetz erlaubt für Forellenartige höchstens 80 Kilo pro Kubikmeter.",
+   "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html",
+   "quote": "Maximale Besatzdichte pro Kubikmeter Wasser kg 80 c)",
+   "note": "Anhang 2 Tabelle 7, während höchstens 14 Tagen bis 100 kg.",
+   "dateRead": "2026-12-24"
+  }
+ ],
+ "products": [
+  {
+   "id": "mib19a90cb",
+   "store": "migros",
+   "label": "Migros ASC Lachs",
+   "rule": "asc"
+  },
+  {
+   "id": "mi0f048c8c",
+   "store": "migros",
+   "label": "M-Classic ASC Lachs",
+   "rule": "asc"
+  },
+  {
+   "id": "mi9185179d",
+   "store": "migros",
+   "label": "M-Budget ASC Lachs",
+   "rule": "asc"
+  },
+  {
+   "id": "mi83097b3a",
+   "store": "migros",
+   "label": "Pelican ASC Lachs",
+   "rule": "asc"
+  },
+  {
+   "id": "mia41704fe",
+   "store": "migros",
+   "label": "Sélection ASC Sashimi-Lachs",
+   "rule": "asc"
+  },
+  {
+   "id": "miaa8acc6a",
+   "store": "migros",
+   "label": "Migros Bio Lachs",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "mi749f88d7",
+   "store": "migros",
+   "label": "Alnatura Origin Bio-Lachs",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "mife7b51ca",
+   "store": "migros",
+   "label": "M-Classic ASC Crevetten",
+   "rule": "asc"
+  },
+  {
+   "id": "mi38025304",
+   "store": "migros",
+   "label": "M-Budget ASC Crevetten",
+   "rule": "asc"
+  },
+  {
+   "id": "micb98a649",
+   "store": "migros",
+   "label": "ASC Pangasius",
+   "rule": "asc-pangasius"
+  },
+  {
+   "id": "mib4d2e284",
+   "store": "migros",
+   "label": "Aus der Region Forelle",
+   "rule": "none",
+   "law": "ch"
+  },
+  {
+   "id": "miab945758",
+   "store": "migros",
+   "label": "Bio Forellenfilets",
+   "rule": "eu-bio-trout"
+  },
+  {
+   "id": "mi72b06b6c",
+   "store": "migros",
+   "label": "Aus der Region Zander",
+   "rule": "none"
+  },
+  {
+   "id": "coe2dabb40",
+   "store": "coop",
+   "label": "ASC-Fisch",
+   "rule": "asc-any"
+  },
+  {
+   "id": "alb537f5ce",
+   "store": "aldi",
+   "label": "Almare Seafood ASC",
+   "rule": "asc"
+  },
+  {
+   "id": "alea3ccddc",
+   "store": "aldi",
+   "label": "Golden Seafood Norwegischer Lachs (GGN)",
+   "rule": "ggn",
+   "law": "no"
+  },
+  {
+   "id": "al8c970d48",
+   "store": "aldi",
+   "label": "Aldi Bio Lachsfilet",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "al8ceaedcc",
+   "store": "aldi",
+   "label": "Golden Seafood ASC Riesengarnelen",
+   "rule": "asc"
+  },
+  {
+   "id": "alf7e575a9",
+   "store": "aldi",
+   "label": "Zuchtfisch ohne Label",
+   "rule": "none"
+  },
+  {
+   "id": "li68181d28",
+   "store": "lidl",
+   "label": "ASC-Fisch",
+   "rule": "asc-any"
+  },
+  {
+   "id": "li7a8c380c",
+   "store": "lidl",
+   "label": "Fisher's Choice Bio Lachs",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "lib03b60de",
+   "store": "lidl",
+   "label": "Blueyou Bio Black Tiger Garnelen",
+   "rule": "unclear"
+  },
+  {
+   "id": "liac3552d0",
+   "store": "lidl",
+   "label": "Fisher's Choice XXL Lachsfilet",
+   "rule": "none",
+   "law": "no"
+  },
+  {
+   "id": "defc70ba4b",
+   "store": "denner",
+   "label": "Denner ASC Lachs",
+   "rule": "asc",
+   "law": "no"
+  },
+  {
+   "id": "def0a31e76",
+   "store": "denner",
+   "label": "ASC Lachs und Forelle",
+   "rule": "asc"
+  },
+  {
+   "id": "de65e1d7e8",
+   "store": "denner",
+   "label": "Seafood 4 You Bio Räucherlachs",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "de1a2590d1",
+   "store": "denner",
+   "label": "Denner ASC Pangasius, Dorade, Crevetten",
+   "rule": "asc-pangasius"
+  },
+  {
+   "id": "mif6e7b136",
+   "store": "migros",
+   "label": "Anna's Best Dim Sum Sea Treasure mit Crevetten aus Vietnam",
+   "rule": "asc"
+  },
+  {
+   "id": "mic5c0088d",
+   "store": "migros",
+   "label": "Anna's Best Gyoza Shrimp und Dim Sum Shrimps & Gemüse mit Crevetten aus Vietnam",
+   "rule": "asc-pangasius"
+  },
+  {
+   "id": "mi865b584b",
+   "store": "migros",
+   "label": "Asia Snacks mit Crevetten und Pangasius aus Vietnam",
+   "rule": "asc-pangasius"
+  },
+  {
+   "id": "mif738358d",
+   "store": "migros",
+   "label": "Sushi Mania Sushi Corner Lachs-Sushi",
+   "rule": "asc"
+  },
+  {
+   "id": "mi76ccc691",
+   "store": "migros",
+   "label": "Sushi Mania Sushi Corner Bowls mit Lachs",
+   "rule": "asc"
+  },
+  {
+   "id": "mifce42faf",
+   "store": "migros",
+   "label": "Sushi Mania Sushi Corner Poké Bowl Shrimp",
+   "rule": "asc"
+  },
+  {
+   "id": "co31d46804",
+   "store": "coop",
+   "label": "Zenbu Sushi Snack",
+   "rule": "asc",
+   "law": "no"
+  },
+  {
+   "id": "co5248888b",
+   "store": "coop",
+   "label": "Zenbu Onigiri Shrimp",
+   "rule": "asc"
+  },
+  {
+   "id": "al8505bcfb",
+   "store": "aldi",
+   "label": "Urban Bites Smoked Salmon Bowl",
+   "rule": "asc",
+   "law": "no"
+  },
+  {
+   "id": "li7d5e26a7",
+   "store": "lidl",
+   "label": "Deluxe Sushi Japanese Style",
+   "rule": "asc"
+  },
+  {
+   "id": "li0fffe4d2",
+   "store": "lidl",
+   "label": "Lidl Sushi Wraps Lachs",
+   "rule": "asc",
+   "law": "no"
+  },
+  {
+   "id": "lia392c105",
+   "store": "lidl",
+   "label": "Sushi4You Onigiri Lachs Edamame",
+   "rule": "asc"
+  },
+  {
+   "id": "co8ec20410",
+   "store": "coop",
+   "label": "Qualité & Prix Lasagne Lachs",
+   "rule": "asc"
+  },
+  {
+   "id": "lidef02e83",
+   "store": "lidl",
+   "label": "Nonna Mia Ravioli al Salmone",
+   "rule": "asc"
+  },
+  {
+   "id": "mi36c90d3c",
+   "store": "migros",
+   "label": "Migros Zuchtlachs Island geräuchert",
+   "rule": "none"
+  },
+  {
+   "id": "mi94235884",
+   "store": "migros",
+   "label": "Migros ASC Black Tiger Crevetten Vietnam",
+   "rule": "asc"
+  },
+  {
+   "id": "mie45d0358",
+   "store": "migros",
+   "label": "Pelican ASC Crevetten",
+   "rule": "asc"
+  },
+  {
+   "id": "mi0e34bd9d",
+   "store": "migros",
+   "label": "Pelican ASC Regenbogenforelle",
+   "rule": "asc-trout"
+  },
+  {
+   "id": "mi0977a5c8",
+   "store": "migros",
+   "label": "M-Classic Pangasius-Knusperli",
+   "rule": "asc-pangasius"
+  },
+  {
+   "id": "mi8c236168",
+   "store": "migros",
+   "label": "M-Budget Pangasius Knusperli",
+   "rule": "asc-pangasius"
+  },
+  {
+   "id": "mib1589b75",
+   "store": "migros",
+   "label": "Migros Sélection Flammlachs",
+   "rule": "none",
+   "law": "no"
+  },
+  {
+   "id": "miac7f160e",
+   "store": "migros",
+   "label": "Migros Sélection Lachs Tataki",
+   "rule": "none",
+   "law": "no"
+  },
+  {
+   "id": "mi04b1c9c2",
+   "store": "migros",
+   "label": "Anna's Best Lachs mit Karottenreis",
+   "rule": "asc"
+  },
+  {
+   "id": "mi1b2be6cf",
+   "store": "migros",
+   "label": "Migros Daily Baguette und Roll mit Rauchlachs aus Norwegen",
+   "rule": "none",
+   "law": "no"
+  },
+  {
+   "id": "mi941471a9",
+   "store": "migros",
+   "label": "Anna's Best Shrimp Appetizers",
+   "rule": "asc"
+  },
+  {
+   "id": "co94a9f86a",
+   "store": "coop",
+   "label": "Naturaplan Bio Lachsfilet",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "co6bc206be",
+   "store": "coop",
+   "label": "Naturaplan Bio Rauchlachs",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "coa20fc8a0",
+   "store": "coop",
+   "label": "Mövenpick Naturaplan Bio Rauchlachs Schottland",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "cobc090106",
+   "store": "coop",
+   "label": "Naturaplan Bio Crevetten",
+   "rule": "naturland-shrimp"
+  },
+  {
+   "id": "cod8781973",
+   "store": "coop",
+   "label": "Naturaplan Bio Forelle Schweiz",
+   "rule": "knospe-ch"
+  },
+  {
+   "id": "co627b25db",
+   "store": "coop",
+   "label": "Coop ASC Lachsfilet",
+   "rule": "asc"
+  },
+  {
+   "id": "co24ee2dc7",
+   "store": "coop",
+   "label": "Prix Garantie ASC Lachsfilet",
+   "rule": "asc"
+  },
+  {
+   "id": "co0e83f180",
+   "store": "coop",
+   "label": "Bell ASC Salmon Filet mariniert",
+   "rule": "asc"
+  },
+  {
+   "id": "cof0367235",
+   "store": "coop",
+   "label": "Coop Rauchlachs ASC",
+   "rule": "asc"
+  },
+  {
+   "id": "co057a441b",
+   "store": "coop",
+   "label": "Fine Food Graved Salmon ASC",
+   "rule": "asc",
+   "law": "no"
+  },
+  {
+   "id": "co063e574f",
+   "store": "coop",
+   "label": "Prix Garantie ASC Rauchlachs, Stremellachs und Graved Lachs",
+   "rule": "asc"
+  },
+  {
+   "id": "cocc576132",
+   "store": "coop",
+   "label": "Prix Garantie Lachs, ältere Packungen ohne ASC-Logo",
+   "rule": "none"
+  },
+  {
+   "id": "co3388d3c3",
+   "store": "coop",
+   "label": "Qualité & Prix Rauchlachs Scotland",
+   "rule": "none"
+  },
+  {
+   "id": "co06570093",
+   "store": "coop",
+   "label": "Fine Food Schweizer Alpenlachs",
+   "rule": "none"
+  },
+  {
+   "id": "co4c366a45",
+   "store": "coop",
+   "label": "Fish Tales ASC Flammlachs",
+   "rule": "asc",
+   "law": "no"
+  },
+  {
+   "id": "cocd18d508",
+   "store": "coop",
+   "label": "Prix Garantie ASC Forelle und Lachsforelle geräuchert",
+   "rule": "asc-trout"
+  },
+  {
+   "id": "co0a4ef680",
+   "store": "coop",
+   "label": "Coop ASC Forellenfilet und Lachsforellenfilet",
+   "rule": "asc-trout"
+  },
+  {
+   "id": "co00c0db98",
+   "store": "coop",
+   "label": "Prix Garantie ASC Crevetten",
+   "rule": "asc"
+  },
+  {
+   "id": "co387205e9",
+   "store": "coop",
+   "label": "Coop ASC Crevetten",
+   "rule": "asc"
+  },
+  {
+   "id": "cod4df3995",
+   "store": "coop",
+   "label": "Qualité & Prix ASC Shrimp Torpedos",
+   "rule": "asc"
+  },
+  {
+   "id": "co25b33675",
+   "store": "coop",
+   "label": "Qualité & Prix ASC Pangasiusfilets",
+   "rule": "asc-pangasius"
+  },
+  {
+   "id": "co7820bc5c",
+   "store": "coop",
+   "label": "Coop ASC Pangasius Knusperli",
+   "rule": "asc-pangasius"
+  },
+  {
+   "id": "co5d27d719",
+   "store": "coop",
+   "label": "Qualité & Prix Sweet Chili Pangasius paniert",
+   "rule": "asc-pangasius"
+  },
+  {
+   "id": "co0f3e99e9",
+   "store": "coop",
+   "label": "Qualité & Prix Lachs im Brickteig ASC",
+   "rule": "asc"
+  },
+  {
+   "id": "co37bb33a5",
+   "store": "coop",
+   "label": "Labeyrie Rauchlachs ASC",
+   "rule": "asc"
+  },
+  {
+   "id": "cod0717930",
+   "store": "coop",
+   "label": "Gold Star ASC Crevetten",
+   "rule": "asc"
+  },
+  {
+   "id": "co87332226",
+   "store": "coop",
+   "label": "Fish Tales Bio Rauchlachs",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "co1359c0f1",
+   "store": "coop",
+   "label": "Betty Bossi ASC Lachs-Teigwaren",
+   "rule": "asc"
+  },
+  {
+   "id": "co8c36beaf",
+   "store": "coop",
+   "label": "Betty Bossi ASC Lachsgerichte",
+   "rule": "asc"
+  },
+  {
+   "id": "co5cc7ebb8",
+   "store": "coop",
+   "label": "Betty Bossi Salmone al Limone",
+   "rule": "none",
+   "law": "no"
+  },
+  {
+   "id": "co53ca889d",
+   "store": "coop",
+   "label": "Betty Bossi Feel Good Lemon Salmon ASC",
+   "rule": "asc"
+  },
+  {
+   "id": "co498ccd76",
+   "store": "coop",
+   "label": "Coop Salmon & Yuzu-Edamame Guacamole ASC",
+   "rule": "asc"
+  },
+  {
+   "id": "co06137b92",
+   "store": "coop",
+   "label": "Betty Bossi Canapé Lachs ASC",
+   "rule": "asc"
+  },
+  {
+   "id": "al0ebbcdbf",
+   "store": "aldi",
+   "label": "Almare Räucherlachsforelle",
+   "rule": "ggn"
+  },
+  {
+   "id": "al17801f00",
+   "store": "aldi",
+   "label": "Almare Lachsforellenfilet frisch",
+   "rule": "none"
+  },
+  {
+   "id": "al2637014d",
+   "store": "aldi",
+   "label": "Almare Räucherlachs",
+   "rule": "ggn",
+   "law": "no"
+  },
+  {
+   "id": "al40a7982a",
+   "store": "aldi",
+   "label": "Almare Räucher- und Stremel-Lachs ASC",
+   "rule": "asc",
+   "law": "no"
+  },
+  {
+   "id": "alc76955a0",
+   "store": "aldi",
+   "label": "Almare Räucherlachs-Abschnitte",
+   "rule": "none",
+   "law": "no"
+  },
+  {
+   "id": "al7192341f",
+   "store": "aldi",
+   "label": "Nature Active Bio Räucherlachs",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "al96e78ee8",
+   "store": "aldi",
+   "label": "Golden Seafood ASC Pangasius",
+   "rule": "asc-pangasius"
+  },
+  {
+   "id": "al1c2ba09a",
+   "store": "aldi",
+   "label": "Almare ASC Buntbarsch",
+   "rule": "asc"
+  },
+  {
+   "id": "li8baea44f",
+   "store": "lidl",
+   "label": "Ocean Sea ASC Lachs",
+   "rule": "asc"
+  },
+  {
+   "id": "licaaa7814",
+   "store": "lidl",
+   "label": "Fisher's Choice ASC White Tiger Crevetten",
+   "rule": "asc"
+  },
+  {
+   "id": "li9b520ce3",
+   "store": "lidl",
+   "label": "Fisher's Choice Bio Crevettenspiesse",
+   "rule": "eu-bio-shrimp"
+  },
+  {
+   "id": "libe48f4b1",
+   "store": "lidl",
+   "label": "nautica und Deluxe ASC Räucher- und Graved Lachs",
+   "rule": "asc",
+   "law": "no"
+  },
+  {
+   "id": "li31e4117e",
+   "store": "lidl",
+   "label": "Deluxe ASC Räucherlachs mit Pistazien",
+   "rule": "asc",
+   "law": "no"
+  },
+  {
+   "id": "li27aa132e",
+   "store": "lidl",
+   "label": "nautica Schottischer Räucherlachs",
+   "rule": "none"
+  },
+  {
+   "id": "de0c6dc8f2",
+   "store": "denner",
+   "label": "Laschinger ASC Forellenfilet",
+   "rule": "asc-trout"
+  },
+  {
+   "id": "de0b28b52f",
+   "store": "denner",
+   "label": "Fjordfisk ASC Räucherlachs",
+   "rule": "asc",
+   "law": "no"
+  },
+  {
+   "id": "ded857f5a6",
+   "store": "denner",
+   "label": "Harbour Salmon Co. Lachs-Trio",
+   "rule": "none"
+  },
+  {
+   "id": "li89b6fedb",
+   "store": "lidl",
+   "label": "Snack Day Chips mit Crevetten",
+   "rule": "asc"
+  },
+  {
+   "id": "al160ea274",
+   "store": "aldi",
+   "label": "Gourmet Finest Cuisine Norwegische Lachsfiletseite",
+   "rule": "ggn",
+   "law": "no"
+  },
+  {
+   "id": "alce326152",
+   "store": "aldi",
+   "label": "Gourmet Finest Cuisine Lachsseite mariniert",
+   "rule": "ggn"
+  },
+  {
+   "id": "al7d67830f",
+   "store": "aldi",
+   "label": "BBQ Grill- und Ofenlachs",
+   "rule": "ggn"
+  },
+  {
+   "id": "co5ca040c7",
+   "store": "coop",
+   "label": "Bio 365 Forellenfilet geräuchert",
+   "rule": "eu-bio-trout"
+  },
+  {
+   "id": "cof19f3404",
+   "store": "coop",
+   "label": "Naturaplan Bio Dorade Royal",
+   "rule": "eu-bio-bass"
+  },
+  {
+   "id": "co7a4d4753",
+   "store": "coop",
+   "label": "Naturaplan Bio Wolfsbarsch",
+   "rule": "eu-bio-bass"
+  },
+  {
+   "id": "co4afcdd64",
+   "store": "coop",
+   "label": "Naturaplan Bio Lachs- und Crevettenspiess",
+   "rule": "eu-bio-salmon-shrimp"
+  },
+  {
+   "id": "co362de9f1",
+   "store": "coop",
+   "label": "Findus Filets mit Kernen ASC",
+   "rule": "asc-pangasius"
+  },
+  {
+   "id": "co15c696e1",
+   "store": "coop",
+   "label": "Coop ASC Tempura und Crunchy Crevetten",
+   "rule": "asc"
+  },
+  {
+   "id": "mi1e9b4826",
+   "store": "migros",
+   "label": "Alnatura Bio Demeter Brei mit Lachs",
+   "rule": "eu-bio-salmon"
+  },
+  {
+   "id": "mi8ce27565",
+   "store": "migros",
+   "label": "Costa ASC Pacific Prawns",
+   "rule": "asc"
+  },
+  {
+   "id": "mi3e4a3610",
+   "store": "migros",
+   "label": "Costa ASC Crevetten an Knoblauchsauce",
+   "rule": "asc"
+  },
+  {
+   "id": "mib46faf8c",
+   "store": "migros",
+   "label": "J. Bank's ASC Tempura King Prawns",
+   "rule": "asc"
+  },
+  {
+   "id": "mi39fccf07",
+   "store": "migros",
+   "label": "Migros Rauchlachs, Graved und Stremellachs",
+   "rule": "none",
+   "law": "no"
+  },
+  {
+   "id": "mice4cc047",
+   "store": "migros",
+   "label": "Migros ASC Forellenfilets geräuchert",
+   "rule": "asc-trout"
+  },
+  {
+   "id": "mi257bf736",
+   "store": "migros",
+   "label": "Pelican Forellen-Knusperli im Backteig",
+   "rule": "none",
+   "law": "ch"
+  },
+  {
+   "id": "mid3ae74bd",
+   "store": "migros",
+   "label": "Pelican ASC Tilapiafilets paniert",
+   "rule": "asc"
+  },
+  {
+   "id": "mi4357d2c6",
+   "store": "migros",
+   "label": "Migros Rauchlachs und Brötlilachs",
+   "rule": "ggn",
+   "law": "no"
+  },
+  {
+   "id": "mi0dba162c",
+   "store": "migros",
+   "label": "Costa Tagliatelle Lachs",
+   "rule": "asc"
+  },
+  {
+   "id": "mic3bf0f29",
+   "store": "migros",
+   "label": "Chips de crevettes",
+   "rule": "asc"
+  },
+  {
+   "id": "mi5ad78e9f",
+   "store": "migros",
+   "label": "Aus der Region Forellenfilets geräuchert",
+   "rule": "none",
+   "law": "ch"
+  }
+ ]
+}

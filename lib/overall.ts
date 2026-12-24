@@ -12,31 +12,35 @@ export const categoryBySlug = (slug: string) => CATEGORIES.find((c) => slugOf(c)
 const SHOWN = 40;
 /** Articles only some branches sell (regional Migros goods, known from Migipedia) */
 export const isRegional = (i: ShopItem) => /^Aus der Region\b/.test(i.label) || (!!i.links?.length && i.links.every((l) => l.url.includes("//migipedia.migros.ch/")));
-const tied = (a: ShopItem, b: ShopItem) => a.points === b.points && a.aliScore === b.aliScore && (a.kind === "floor") === (b.kind === "floor");
+/** Farmed fish has no value: both rules prescribed, or in no order */
+const both = (i: ShopItem) => i.fish?.code === "++";
+const tied = (a: ShopItem, b: ShopItem) => a.points === b.points && both(a) === both(b) && (a.kind === "floor") === (b.kind === "floor");
 export const listDe = (n: string[]) => (n.length < 2 ? n.join("") : `${n.slice(0, -1).join(", ")} und ${n[n.length - 1]}`);
 
-/** Rated entries of all shops on one scale, best first, and the best of each shop; undefined when there are too few for a ranking. */
+/** Rated entries of all shops on one scale, best first, and the best of each shop; in a group without values the farmed fish
+ *  with its signs (`signs`), those with both rules prescribed first and as `best`; undefined when there are too few for a ranking. */
 export function overallView(categoryId: string) {
   const view = getView(categoryId);
   // a group that only collects entries of others («High Protein») is no kind of product
   if (!view || view.cat.collects) return undefined;
   const all = STORES.flatMap((s) => itemsOf(s.id, view));
-  const { main: ranked, sts, ali } = ranking(all);
+  const { sts, farmed } = ranking(all);
+  const signs = !sts.length, ranked = signs ? farmed : sts;
   if (ranked.length < MIN_INDEXED) return undefined;
   // among equals: what every branch may have before what only a region has
   const main = ranked.map((it, i) => ({ it, i })).sort((a, b) => (tied(a.it, b.it) ? Number(isRegional(a.it)) - Number(isRegional(b.it)) : 0) || a.i - b.i).map((x) => x.it);
-  const best = main.filter((i) => tied(i, main[0]));
+  const best = main.filter((i) => (signs ? both(i) : tied(i, main[0])));
   let shown = Math.min(main.length, Math.max(SHOWN, best.length));
   while (shown < main.length && tied(main[shown], main[shown - 1])) shown++;
   const stores = STORES.filter((s) => all.some((i) => i.store === s.id));
   const perStore = stores.map((store) => {
     const own = main.filter((i) => i.store === store.id);
-    return { store, best: own.filter((i) => tied(i, own[0])) };
+    return { store, best: own.filter((i) => (signs ? both(i) : tied(i, own[0]))) };
   });
   const stands = stores.map((s) => standDate(s.id, categoryId)).sort();
-  // farmed fish in a group rated by STS points is on a scale of its own
-  const fish = sts.length ? ali.length : 0;
-  return { view, main, best, shown: main.slice(0, shown), stores, perStore, fish, open: all.length - main.length - fish, from: stands[0], to: stands[stands.length - 1] };
+  // farmed fish in a group rated by STS points has a list of its own
+  const fish = signs ? 0 : farmed.length;
+  return { view, signs, main, best, shown: main.slice(0, shown), stores, perStore, fish, open: all.length - main.length - fish, from: stands[0], to: stands[stands.length - 1] };
 }
 export type Overall = NonNullable<ReturnType<typeof overallView>>;
 export const OVERALL = CATEGORIES.filter((c) => overallView(c.id));
@@ -47,11 +51,10 @@ export function named(it: ShopItem): string {
   const hint = [...(it.label.includes(store) ? [] : [store]), ...(isRegional(it) ? ["nur regional"] : [])];
   return hint.length ? `${it.label} (${hint.join(", ")})` : it.label;
 }
-const number = (it: ShopItem) => `${it.kind === "floor" ? "mindestens " : ""}${it.points == null ? `${it.aliScore} von 10` : `${welfareScore(it.points)} von 100`}`;
+const number = (it: ShopItem) => `${it.kind === "floor" ? "mindestens " : ""}${welfareScore(it.points!)} von 100`;
 /** «85 von 100, «Sehr gut» im STS-Label-Kompass»: the grade is only the product's own when the label itself is rated */
 export function valueText(items: ShopItem[]): string {
   const it = items[0];
-  if (it.points == null) return `${number(it)} für die Vorgaben des Zertifikats (Aquatic Life Institute)`;
   const basis = items.every((i) => i.ratedAs === it.ratedAs && i.kind === it.kind) ? it.ratedAs : null;
   const own = it.grade && items.every((i) => i.kind === "direct");
   return `${number(it)}${own ? `, «${GRADE_NAMES[it.grade!]}» im STS-Label-Kompass` : basis ? `, bewertet nach ${basis}` : ""}`;
@@ -59,14 +62,19 @@ export function valueText(items: ShopItem[]): string {
 /** Label or origin not clearly proven, as on the cards */
 const unsure = (best: ShopItem[]) => (best.every((i) => i.confidence === "low") ? " (unsicher belegt)" : "");
 /** The answer in one sentence, for people, search engines and language models. It names the shops, so that it stays true when quoted alone. */
-export function answer({ view, best, stores }: Overall): string {
+export function answer({ view, best, stores, signs }: Overall): string {
+  if (signs) return `${view.name} bei ${listDe(stores.map((s) => s.name))}: Einen Tierwohl-Wert gibt es nicht.${bothText(best)}`;
   const names = best.slice(0, best.length === 4 ? 4 : 3).map(named);
   const more = best.length - names.length;
   const list = more ? `${names.join(", ")} und ${more} weitere` : listDe(names);
   return `${view.name} bei ${listDe(stores.map((s) => s.name))}: Den höchsten Tierwohl-Wert ${best.length > 1 ? "haben" : "hat"} ${list}, ${best.length > 1 ? "je " : ""}${valueText(best)}${unsure(best)}.`;
 }
+/** « Betäubung und Höchstdichte im Label sind vorgeschrieben bei: A, B und 13 weiteren.» */
+const bothText = (best: ShopItem[], n = 3) =>
+  best.length ? ` Betäubung und Höchstdichte im Label sind vorgeschrieben bei: ${best.length > n ? `${best.slice(0, n).map(named).join(", ")} und ${best.length - n} weiteren` : listDe(best.map(named))}.` : "";
 /** The same for a search result: short */
-export function brief({ best }: Overall): string {
+export function brief({ best, signs }: Overall): string {
+  if (signs) return `Zuchtfisch: Wo sind die Betäubung und eine Höchstdichte vorgeschrieben?${bothText(best, 2)} Mit Quellen und Datum.`;
   const two = listDe(best.slice(0, 2).map(named));
   const list = best.length <= 2 && two.length < 90 ? two : `${named(best[0])}${best.length > 1 ? ` und ${others(best.length - 1)}` : ""}`;
   return `Höchster Tierwohl-Wert: ${list}, ${number(best[0])}${unsure(best)}. Rangliste mit Quellen und Datum.`;

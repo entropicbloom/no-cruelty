@@ -108,9 +108,11 @@ try {
   for (const s of shop.STORES)
     for (const id of [...shop.CATEGORIES.map((c) => c.id), ...shop.CATEGORIES.flatMap((c) => shop.sortsWithItems(s.id, c.id).map((x) => x.view.id))]) {
       const r = shop.ranking(shop.itemsOf(s.id, shop.getView(id)));
-      const shown = [...r.best, ...r.rest, ...(r.main === r.sts ? r.ali : []), ...r.plant, ...r.estimated, ...r.wild, ...r.unrated].map((i) => i.id);
+      const shown = [...r.best, ...r.rest, ...r.farmed, ...r.plant, ...r.estimated, ...r.wild, ...r.unrated].map((i) => i.id);
       if (r.best.some((i) => i.kind === "estimate") || r.estimated.some((i) => i.grade)) ok(false, `${s.id}/${id}: estimates are kept apart`);
       if (shown.length !== r.ranked.length || new Set(shown).size !== shown.length) ok(false, `${s.id}/${id}: every item is shown once`);
+      if (r.best.some((i) => i.fish) || r.farmed.some((i) => i.points != null || i.grade || !/^[-+?]{2}$/.test(i.fish.code) || !i.fish.stunning.length || !i.fish.density.length)) ok(false, `${s.id}/${id}: farmed fish has signs with a reason each, no value, and is never the best choice`);
+      if (r.farmed.some((i, n) => n && i.fish.code === "++" && r.farmed[n - 1].fish.code !== "++")) ok(false, `${s.id}/${id}: farmed fish with both rules prescribed comes first`);
       if (r.wild.some((i) => i.points != null || i.aliScore != null || i.grade)) ok(false, `${s.id}/${id}: wild fish has no score on our scales`);
     }
   ok(true, "estimates and wild fish are kept apart, every item is shown once on every ranking");

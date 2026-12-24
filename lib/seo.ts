@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import {
   bestTitle,
+  FISH_QUESTIONS,
   GRADE_NAMES,
+  SIGN_WORD,
   catalog,
   welfareScore,
   type ShopItem,
+  type Answer,
 } from "./shop";
 
 export const SITE = "https://tierwohlcheck.ch";
@@ -48,9 +51,13 @@ export function pageMetadata({
   };
 }
 
+/** «Betäubung vorgeschrieben: ja, Höchstdichte im Label vorgeschrieben: nein» */
+export const fishText = (code: string) => FISH_QUESTIONS.map((q, i) => `${q.long}: ${SIGN_WORD[code[i] as Answer]}`).join(", ");
+
 /** One line on how an item is rated, as on its tile: grade or score, what it is rated as, origin. */
 export function verdictText(it: ShopItem): string {
   if (it.fairFish) return `Wildfang, fair-fish: ${it.fairFish.score} von 10 Punkten für Fischart und Fangmethode`;
+  if (it.fish) return `Zuchtfisch, ${fishText(it.fish.code)}`;
   if (it.kind === "plant") return "Laut Zutatenliste ohne tierische Zutat, kein Tierwohl-Wert";
   if (it.kind === "none") return "Ohne Tierwohl-Bewertung";
   if (it.kind === "estimate") return `Tierwohl geschätzt, etwa ${welfareScore(it.points!)} von 100 (${it.ratedAs})`;
@@ -58,7 +65,6 @@ export function verdictText(it: ShopItem): string {
   const parts: string[] = [];
   if (it.grade) parts.push(`${min}${GRADE_NAMES[it.grade]} im STS-Label-Kompass`);
   if (it.points != null) parts.push(`Tierwohl ${min}${welfareScore(it.points)} von 100`);
-  else if (it.aliScore != null) parts.push(`Zertifikat ${min}${it.aliScore} von 10 (ALI-Benchmark)`);
   if (it.ratedAs && it.ratedAs !== it.label) parts.push(`bewertet als ${it.ratedAs}`);
   if (it.origin) parts.push(it.origin.startsWith("Herkunft") ? it.origin : `Herkunft ${it.origin}`);
   return parts.join(", ");
@@ -69,6 +75,7 @@ export function rankingDescription(storeName: string, name: string, items: ShopI
   const head = `${name} bei ${storeName}`;
   if (!items.length) return `${head}: für diese Produktgruppe sind noch keine Labels erfasst.`;
   const n = `${items.length} ${items.length === 1 ? "Label oder Marke" : "Labels und Marken"}`;
+  if (!best.length && items.some((i) => i.fish)) return `${head}: ${n}. Bei Zuchtfisch steht, ob die Betäubung und eine Höchstdichte vorgeschrieben sind, bei Wildfang die Fangmethode. Jede Angabe mit Quelle.`;
   if (!best.length && estimated) return `${head}: ${n}. ${estimated === items.length ? "" : `Bei ${estimated} davon ist `}${estimated === items.length ? "Der Tierwohl-Wert ist" : "der Tierwohl-Wert"} geschätzt, weil die Herkunft oder Haltung nicht angegeben oder nicht bewertet ist.`;
   if (!best.length) return `${head}: ${n} erfasst, für keines gibt es eine Tierwohl-Bewertung der Labels.`;
   const grade = best[0].grade ? ` (${best[0].kind === "floor" ? "mindestens " : ""}${GRADE_NAMES[best[0].grade]})` : "";

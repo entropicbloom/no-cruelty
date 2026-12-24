@@ -2,7 +2,7 @@ import Link from "next/link";
 import { AnimalGlyph, CategoryGlyph } from "../components/Animals";
 import { JsonLd } from "../components/JsonLd";
 import { OLD_NAME, SITE, SITE_NAME, pageMetadata } from "../lib/seo";
-import { CATEGORIES, STORES, getView, itemsOf, ranking, type ShopItem } from "../lib/shop";
+import { CATEGORIES, FISH_NOTE, STORES, getView, itemsOf, ranking, type ShopItem } from "../lib/shop";
 import { isRegional, named, overallView, slugOf } from "../lib/overall";
 import Groups, { type GroupTile, type Top } from "./Groups";
 import Scanner from "./Scanner";
@@ -13,19 +13,19 @@ const DESCRIPTION =
 
 export const metadata = pageMetadata({ title: `${SITE_NAME}: ${OLD_NAME} vergleichen`, description: DESCRIPTION, path: "/", markdown: "/llms.txt" });
 
-const top = (best: ShopItem[], label: string): Top => ({ label, more: best.length - 1, g: best[0].grade, p: best[0].points, a: best[0].aliScore, floor: best[0].kind === "floor" });
+const top = (best: ShopItem[], label: string): Top => ({ label, more: best.length - 1, g: best[0].grade, p: best[0].points, floor: best[0].kind === "floor" });
 const GROUPS: GroupTile[] = CATEGORIES.map((c) => {
   const over = overallView(c.id);
   const shops: GroupTile["shops"] = {};
   for (const s of STORES) {
     const items = itemsOf(s.id, getView(c.id)!);
     if (!items.length) continue;
-    const { best, estimated } = ranking(items);
+    const { best, estimated, farmed } = ranking(items);
     // among equals what every branch may have comes first
     const first = best.find((i) => !isRegional(i)) ?? best[0];
-    shops[s.id] = first ? top([first, ...best.filter((i) => i !== first)], first.label + (isRegional(first) ? " (nur regional)" : "")) : estimated.length ? "Nur Schätzungen" : "Ohne Bewertung";
+    shops[s.id] = first ? top([first, ...best.filter((i) => i !== first)], first.label + (isRegional(first) ? " (nur regional)" : "")) : farmed.length ? FISH_NOTE : estimated.length ? "Nur Schätzungen" : "Ohne Bewertung";
   }
-  return { id: c.id, slug: slugOf(c), name: c.name, animal: c.animal, product: c.product, all: over ? top(over.best, named(over.best[0])) : null, shops };
+  return { id: c.id, slug: slugOf(c), name: c.name, animal: c.animal, product: c.product, all: over ? over.signs ? FISH_NOTE : top(over.best, named(over.best[0])) : null, shops };
 });
 
 /** Phones: above all the photo field. Wide screens (`lg`): shops and search first, scanning beside them, all groups below. */

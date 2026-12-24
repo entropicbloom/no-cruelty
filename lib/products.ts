@@ -11,7 +11,7 @@ export interface ScanProduct {
   /** rating kind */ k: RatingKind;
   g?: Grade;
   p?: number;
-  a?: number;
+  /** farmed fish: both signs (`FishRules.code`) */ f?: string;
   /** no longer in the shop's listing: no page of its own */ gone?: boolean;
   /** only with `gone`: what it is rated as, note and source, shown on the card */ r?: string;
   t?: string;
@@ -481,9 +481,9 @@ export interface Verdict {
 }
 /** How careful: score needed, and how close a rival with another rating may come. Measured in research/scan-tests. */
 export const LEVELS = { streng: { min: 0.62, rival: 0.8 }, mittel: { min: 0.52, rival: 0.88 }, locker: { min: 0.42, rival: 0.95 } };
-const sameRating = (a: ScanProduct, b: ScanProduct) => a.p === b.p && a.a === b.a;
+const sameRating = (a: ScanProduct, b: ScanProduct) => a.p === b.p && a.f === b.f;
 
-const value = (p: ScanProduct) => p.k !== "none" && (p.p ?? p.a) != null;
+const value = (p: ScanProduct) => p.k !== "none" && (p.p ?? p.f) != null;
 /** Labels that go beyond IP-SUISSE and the like: such an entry need not name the smaller sign too */
 const HIGHER = /\b(bio|demeter|knospe|naturaplan|naturafarm|natura beef|natura veal|kagfreiland|silvestri)\b/;
 const ABROAD = /\b(import|paraguay|uruguay|brasilien|argentin\w*|irish|irland|australien|deutschland|osterreich|ungarn|polen|frankreich|eu)\b/;

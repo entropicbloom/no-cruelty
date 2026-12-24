@@ -68,7 +68,7 @@
   "salad": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiersalaten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Das Ei in der Mayonnaise zählt, wenn es die einzige tierische Zutat ist. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
   "snack": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Enthält ein Produkt Fleisch, zählt nur das Fleisch, Käse und Ei nennt der Hinweis. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
   "soup_sauce": "Bewertet nach dem Fleisch, bei Bouillon und Bratensauce nach Fleischextrakt oder Fett, ohne Fleisch nach Rahm, Käse oder Butter; bei mehreren Zutaten zählt die schlechteste. Fleischextrakt als Würze neben Fleisch oder Rahm zählt nicht. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), bei Suppen und Saucen ist sie deshalb selten angegeben.",
-  "asia": "Bewertet nach dem Fleisch, ohne Fleisch nach Ei oder Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Fisch und Crevetten haben nur einen Wert, wenn alle aus einer Zucht mit bewertetem Zertifikat wie ASC stammen (eigene Skala von 0 bis 10). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+  "asia": "Bewertet nach dem Fleisch, ohne Fleisch nach Ei oder Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Fisch und Crevetten haben keinen Tierwohl-Wert, bei Zuchtfisch steht, was für die Zucht vorgeschrieben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
   "breaded": "Bewertet nur nach dem Fleisch. Käse oder Milch in Füllung und Panade zählen nicht. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
   "baby": "Bewertet nach dem Fleisch, ohne Fleisch nach der Milch; bei mehreren Zutaten zählt die schlechteste.",
   "milk_drinks": "Milchgetränke übernehmen die Milch-Bewertung des Labels, ohne Label gilt das Gesetz des Landes, aus dem die Milch kommt.",
@@ -80,7 +80,7 @@
   "turkey": "Die Werte für Truthahn beruhen auf STS-Punkten von 2023 (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
   "lamb": "Die Werte für Lamm beruhen auf dem STS-Wert von 2023 für Schweizer Lamm (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
   "other_meat": "Für Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung von Labels.",
-  "fish_seafood": "Für Wildfang gibt es kaum Tierwohl-Bewertungen: fair-fish hat erst einzelne Arten mit einer Fangmethode geprüft, und MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Zuchtfisch-Zertifikate wie ASC bewertet das Aquatic Life Institute, Bio Suisse und EU-Bio sind dort nicht enthalten.",
+  "fish_seafood": "Für Wildfang gibt es kaum Tierwohl-Bewertungen: fair-fish hat erst einzelne Arten mit einer Fangmethode geprüft, und MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Zuchtfisch hat keinen Wert, sondern zwei Angaben: ob die Betäubung vorgeschrieben ist und ob das Label eine feste Höchstdichte nennt.",
   "cheese": "Käse, Butter und Joghurt übernehmen die Milch-Bewertung des Labels. Das gilt nur für Kuhmilch.",
   "cream_butter": "Butter und Rahm übernehmen die Milch-Bewertung des Labels.",
   "yogurt_quark": "Joghurt und Quark übernehmen die Milch-Bewertung des Labels.",
@@ -2000,7 +2000,7 @@
    "examples": null,
    "packName": "Migros ASC Lachsfilet (farmed)",
    "origin": "Import",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -2009,7 +2009,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://migipedia.migros.ch/en/migros-asc-salmon-fillet-with-skin",
     "https://migipedia.migros.ch/en/forum/general/lachs-bio-sushi-et-al",
@@ -2020,6 +2020,21 @@
     "lachs"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Migros Lachsfilet Ohne Haut",
@@ -2048,7 +2063,7 @@
    "examples": null,
    "packName": "M-Classic ASC Lachsfilets (farmed)",
    "origin": "Herkunft unklar",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -2057,7 +2072,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://migipedia.migros.ch/en/m-classic-asc-lachsfilets",
     "https://www.ali.fish/resource-library/benchmark-2026"
@@ -2066,7 +2081,22 @@
    "sorts": [
     "lachs"
    ],
-   "search": null
+   "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   }
   },
   {
    "id": "mi83097b3a",
@@ -2077,7 +2107,7 @@
    "examples": "tiefgekühlt",
    "packName": "Pelican ASC Lachsfilets (frozen, farmed)",
    "origin": "Herkunft unklar",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -2086,7 +2116,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-asc-salmon-fillets-252008600000",
     "https://www.ali.fish/resource-library/benchmark-2026"
@@ -2096,6 +2126,21 @@
     "lachs"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Pelican Lachsfilets",
@@ -2116,7 +2161,7 @@
    "examples": null,
    "packName": "Sélection ASC Sashimi Lachs (farmed)",
    "origin": "Norwegen",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -2125,7 +2170,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://migipedia.migros.ch/en/selection-asc-sashimi-lachs?id=4c2c47e0-151d-11ef-9596-313503c2b7c2",
     "https://migipedia.migros.ch/en/forum/general/lachs-bio-sushi-et-al",
@@ -2135,7 +2180,22 @@
    "sorts": [
     "lachs"
    ],
-   "search": null
+   "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   }
   },
   {
    "id": "miaa8acc6a",
@@ -2146,7 +2206,7 @@
    "examples": "Filet, Rauchlachs",
    "packName": "Migros Bio Lachsfilet (mit/ohne Haut, counter) / Bio Rauchlachs (farmed)",
    "origin": "Import",
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -2155,7 +2215,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio.",
+   "note": "Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio.",
    "evidence": [
     "https://migipedia.migros.ch/en/bio-salmon-fillet",
     "https://migipedia.migros.ch/en/migros-bio-lachsfilet-mit-haut-250230120000",
@@ -2170,9 +2230,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "Migros Bio verlangt bei Lachs und Forelle eine Betäubung mit Kopfschlag oder Strom. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "Migros Bio verlangt bei Lachs und Forelle eine Betäubung mit Kopfschlag oder Strom.",
+      "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "links": [
     {
@@ -2368,7 +2439,7 @@
    "examples": null,
    "packName": "M-Classic ASC Crevetten (gekocht, ganze, Black Tiger) (farmed)",
    "origin": "Import",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -2377,7 +2448,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://migipedia.migros.ch/en/m-classic-asc-crevetten-gekocht-251400832000",
     "https://migipedia.migros.ch/en/m-classic-asc-ganze-crevetten-gekocht",
@@ -2389,6 +2460,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Migros Crevetten Geschält, gekocht",
@@ -2413,7 +2499,7 @@
    "examples": null,
    "packName": "M-Budget ASC White Tiger Crevetten roh (farmed)",
    "origin": "Herkunft unklar",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -2422,7 +2508,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://migipedia.migros.ch/en/m-budget-asc-white-tiger-crevetten-roh",
     "https://www.ali.fish/resource-library/benchmark-2026"
@@ -2432,6 +2518,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "M-Budget Crevetten Roh, mit aufgeschnittener Schale",
@@ -2484,7 +2585,7 @@
    "examples": "M-Budget, Pelican Basa",
    "packName": "M-Budget ASC Pangasiusfilets / Pelican ASC Basa (farmed)",
    "origin": "Import",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -2493,7 +2594,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://migipedia.migros.ch/en/m-budget-asc-pangasiusfilets",
     "https://migipedia.migros.ch/en/pelican-asc-basa-in-a-light-lemon-coating",
@@ -2502,6 +2603,21 @@
    "confidence": "medium",
    "sorts": [],
    "search": null,
+   "fish": {
+    "code": "??",
+    "stunning": [
+     {
+      "text": "ASC verlangt es bei Pangasius erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "Der alte ASC-Standard nennt für Pangasius Höchstwerte, 80 Kilo pro Kubikmeter Wasser in Käfigen, der neue keine mehr. Welcher hier gilt, wissen wir nicht.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Pelican Pangasius in Leichter Zitronen Panade",
@@ -2522,7 +2638,7 @@
    "examples": "Filets, ganz, Lachsforelle",
    "packName": "Aus der Region Forellenfilets / Forelle ganz / Lachsforellenfilet (farmed)",
    "origin": "Schweiz",
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -2531,7 +2647,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/forellenfilets-mit-haut",
     "https://migipedia.migros.ch/en/forelle-ganz",
@@ -2542,9 +2658,23 @@
     "forelle"
    ],
    "search": "Aus der Region Forellenfilets ohne Haut | Aus der Region Forellenfilet mit Haut | Forellenfilet | Aus der Region Lachsforellenfilet | Lachsforellenfilet | Weissforellenfilet | Aus der Region Forellenfilets mit Haut | Aus der Region Regenbogenforellen | Forelle weiss | M-Classic Aus der Region Forelle weiss",
-   "stunning": {
-    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     },
+     {
+      "text": "Das Schweizer Gesetz erlaubt für Forellenartige höchstens 80 Kilo pro Kubikmeter.",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+     }
+    ]
    },
    "links": [
     {
@@ -2610,7 +2740,7 @@
    "examples": null,
    "packName": "Bio Forellenfilets (farmed)",
    "origin": "Herkunft unklar",
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -2619,7 +2749,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio.",
+   "note": "Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Migros Bio verlangt für Fisch aus dem Ausland mindestens EU-Bio.",
    "evidence": [
     "https://migipedia.migros.ch/en/bio-forellenfilets",
     "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf",
@@ -2630,9 +2760,20 @@
     "forelle"
    ],
    "search": null,
-   "stunning": {
-    "text": "Migros Bio verlangt bei Lachs und Forelle eine Betäubung mit Kopfschlag oder Strom. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "Migros Bio verlangt bei Lachs und Forelle eine Betäubung mit Kopfschlag oder Strom.",
+      "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Forellen im Süsswasser höchstens 25 Kilo Fisch pro Kubikmeter Wasser, im Meer 10.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "links": [
     {
@@ -2650,7 +2791,7 @@
    "examples": "Züri-Zander, Gotthard-Zander",
    "packName": "Aus der Region Züri-Zanderfilet / Zanderfilet Zucht / Gotthard Zander (farmed)",
    "origin": "Schweiz",
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -2659,7 +2800,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/en/zueri-zanderfilet-mit-haut",
     "https://migipedia.migros.ch/en/zanderfilet-zucht",
@@ -2670,9 +2811,19 @@
     "suesswasserfisch"
    ],
    "search": "Aus der Region Züri-Zanderfilet ohne Haut | Aus der Region Züri-Zanderfilet mit Haut",
-   "stunning": {
-    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     }
+    ]
    },
    "links": [
     {
@@ -6049,7 +6200,7 @@
    "examples": "auch Prix Garantie ASC",
    "packName": "ASC (Zucht; Lachs NO, Dorade, Pangasius), inkl. Prix Garantie ASC",
    "origin": "Norwegen und andere",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -6058,7 +6209,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://www.coop.ch/en/food/meat-fish/packaged-fish/packaged-fresh-fish/prix-garantie-salmon-fillet-with-skin-asc-2x140g/p/6876513",
     "https://www.ali.fish/resource-library/benchmark-2026"
@@ -6066,6 +6217,20 @@
    "confidence": "high",
    "sorts": [],
    "search": null,
+   "fish": {
+    "code": "??",
+    "stunning": [
+     {
+      "text": "Der Eintrag umfasst mehrere Arten oder Länder mit verschiedenen Regeln."
+     }
+    ],
+    "density": [
+     {
+      "text": "Der Eintrag nennt nicht alle Arten. ASC gibt nur für Pangasius feste Höchstwerte vor, und nur im alten Standard.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "ASC Doradefilet Royal ca. 200g",
@@ -7721,7 +7886,7 @@
    "examples": "Dorade, Räucherlachs, Crevetten",
    "packName": "Almare Seafood ASC (Dorade, Räucherlachs, Crevetten, Buntbarsch)",
    "origin": "Herkunft unklar",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -7730,7 +7895,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Räucherlachs zusätzlich GLOBALG.A.P.",
+   "note": "Räucherlachs zusätzlich GLOBALG.A.P.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041",
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-dorade-000000000000182075",
@@ -7743,6 +7908,20 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der Eintrag umfasst mehrere Arten oder Länder mit verschiedenen Regeln."
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Räucherlachs",
@@ -7767,7 +7946,7 @@
    "examples": null,
    "packName": "Golden Seafood Norwegisches Lachsfilet / Gourmet Norwegische Lachsfiletseite (GGN)",
    "origin": "Norwegen",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 6.9,
@@ -7776,7 +7955,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Siegel GGN steht für GLOBALG.A.P.",
+   "note": "Siegel GGN steht für GLOBALG.A.P.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/golden-seafood-norwegisches-lachsfilet-frisch-000000000000276454",
     "https://www.aldi-suisse.ch/de/produkte/fisch/k/1588161418433041",
@@ -7787,9 +7966,24 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "GLOBALG.A.P. gibt keine feste Zahl vor: Der Betrieb legt die Dichte selbst fest und muss sie begründen.",
+      "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "links": [
     {
@@ -7807,7 +8001,7 @@
    "examples": "EU-Bio",
    "packName": "BIO Frisches Lachsfilet (EU-Bio)",
    "origin": "Herkunft unklar",
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -7816,7 +8010,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht.",
+   "note": "Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/bio-frisches-lachsfilet-mit-haut-000000000000635479",
     "https://albert-schweitzer-stiftung.de/track/uploads/aquakultur-report_2026.pdf"
@@ -7826,9 +8020,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "links": [
     {
@@ -7846,7 +8051,7 @@
    "examples": null,
    "packName": "Golden Seafood ASC Riesengarnelen (tiefgekühlt)",
    "origin": "Herkunft unklar",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -7855,7 +8060,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504",
     "https://www.ali.fish/resource-library/benchmark-2026"
@@ -7865,6 +8070,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "ASC Riesengarnelen, nature",
@@ -7885,7 +8105,7 @@
    "examples": "Pangasius, Crevetten, Garnelen",
    "packName": "Ohne Label: Almare Pangasiusfilet, Golden Seafood Pangasius/Crevetten/White Tiger Garnelen, Gourmet King Prawns",
    "origin": "Herkunft unklar",
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -7894,7 +8114,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung.",
+   "note": null,
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-pangasiusfilet-000000000000288743",
     "https://www.aldi-suisse.ch/de/produkte/tiefgekuehlte-produkte/fisch-meeresfruechte/k/158816141843305504"
@@ -7904,6 +8124,19 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Weder ein Label noch das Zuchtland ist angegeben."
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     }
+    ]
+   },
    "links": [
     {
      "name": "Pangasiusfilet",
@@ -9329,7 +9562,7 @@
    "examples": "Fisher's Choice, Deluxe, Ocean Sea",
    "packName": "ASC (Lachs, Pangasius, Dorade, Crevetten, Garnelen) – Fisher's Choice / Deluxe / Ocean Sea",
    "origin": "Norwegen, Vietnam, Griechenland und andere",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -9338,7 +9571,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16171/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13777/",
@@ -9351,6 +9584,20 @@
    "confidence": "high",
    "sorts": [],
    "search": null,
+   "fish": {
+    "code": "??",
+    "stunning": [
+     {
+      "text": "Der Eintrag umfasst mehrere Arten oder Länder mit verschiedenen Regeln."
+     }
+    ],
+    "density": [
+     {
+      "text": "Der Eintrag nennt nicht alle Arten. ASC gibt nur für Pangasius feste Höchstwerte vor, und nur im alten Standard.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "ASC Lachsfilet mit Haut",
@@ -9407,7 +9654,7 @@
    "examples": "EU-Bio",
    "packName": "Fisher's Choice Bio Organic Lachsfilet (EU-Bio)",
    "origin": "Nicht-EU",
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -9416,7 +9663,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht.",
+   "note": "Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16102/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15150/",
@@ -9427,9 +9674,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "links": [
     {
@@ -9451,7 +9709,7 @@
    "examples": null,
    "packName": "Fisher's Choice XXL Lachsfilet (no ASC in name)",
    "origin": "Norwegen",
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -9460,7 +9718,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung. In Norwegen erlaubt das Gesetz höchstens 25 kg Lachs pro m³. Packung auf ASC oder GGN prüfen.",
+   "note": "Packung auf ASC oder GGN prüfen.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/20185/",
     "https://www.lidl.ch/p/de-CH/fisher-s-choice-xxl-lachsfilet/p10062618",
@@ -9472,9 +9730,23 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    }
   },
   {
@@ -10528,7 +10800,7 @@
    "examples": null,
    "packName": "Denner Lachsfilets ASC (farmed)",
    "origin": "Norwegen",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -10537,7 +10809,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://www.denner.ch/de/aktionen/denner-lachsfilets~p1002967",
     "https://world.openfoodfacts.org/product/7610029175745",
@@ -10549,9 +10821,24 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "image": {
     "ean": "7610029175745",
@@ -10569,7 +10856,7 @@
    "examples": "Laschinger, Seafood 4 You",
    "packName": "Laschinger Lachs / Seafood 4 You Forelle ASC (farmed)",
    "origin": "Norwegen",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -10578,7 +10865,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://www.denner.ch/de/aktionen/laschinger-lachs-mariniert-dill-lemon~p1101179",
     "https://www.denner.ch/de/aktionen/seafood-4-you-forellenfilets-geraeuchert~p1009350",
@@ -10589,7 +10876,22 @@
     "lachs",
     "forelle"
    ],
-   "search": null
+   "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   }
   },
   {
    "id": "de65e1d7e8",
@@ -10600,7 +10902,7 @@
    "examples": "EU-Bio",
    "packName": "Seafood 4 You Bio Räucherlachs (EU-Bio, farmed)",
    "origin": "Norwegen",
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -10609,7 +10911,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht.",
+   "note": "Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische.",
    "evidence": [
     "https://www.denner.ch/de/aktionen/seafood-4-you-bio-raeucherlachs~p1009059",
     "https://www.denner.ch/de/aktionen/seafood-4-you-bio-raeucherlachs~p1004038",
@@ -10620,9 +10922,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    }
   },
   {
@@ -10634,7 +10947,7 @@
    "examples": null,
    "packName": "Denner Pangasius / Dorade / Crevetten ASC (farmed)",
    "origin": "Herkunft unklar",
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -10643,7 +10956,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
+   "note": null,
    "evidence": [
     "https://world.openfoodfacts.org/product/7610029209716",
     "https://world.openfoodfacts.org/product/7617100311252",
@@ -10655,6 +10968,20 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "??",
+    "stunning": [
+     {
+      "text": "Der Eintrag umfasst mehrere Arten oder Länder mit verschiedenen Regeln."
+     }
+    ],
+    "density": [
+     {
+      "text": "Der alte ASC-Standard nennt für Pangasius Höchstwerte, 80 Kilo pro Kubikmeter Wasser in Käfigen, der neue keine mehr. Welcher hier gilt, wissen wir nicht.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "image": {
     "ean": "7617100311252",
     "name": "Filets de dorade",
@@ -26301,7 +26628,7 @@
    "examples": "Anna's Best Dim Sum Sea Treasure mit Shrimps 250 g",
    "packName": "Anna's Best Dim Sum Sea Treasure mit Crevetten aus Vietnam (ASC)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -26310,7 +26637,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten gekocht 40 %: Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC.",
+   "note": "Laut Produktangaben: Crevetten gekocht 40 %: Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC.",
    "evidence": [
     "https://migipedia.migros.ch/de/annas-best-dim-sum-sea-treasure-mit-shrimps-130531000000",
     "https://world.openfoodfacts.org/product/7613404762202"
@@ -26320,6 +26647,21 @@
     "gyoza"
    ],
    "search": "Anna's Best Dim Sum Sea Treasure mit Shrimps 250 g (gekühlt) | Anna's Best Dim Sum Sea Treasure mit Shrimps 250 g (Migros Art. 130531000000)",
+   "fish": {
+    "code": "--",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Anna's Best Dim Sum Sea Treasure Mit Shrimps",
@@ -26377,7 +26719,7 @@
    "examples": "Anna's Best Gyoza Shrimp 120 g, Anna's Best Dim Sum Shrimps & Gemüse 340 g",
    "packName": "Anna's Best Gyoza Shrimp und Dim Sum Shrimps & Gemüse mit Crevetten aus Vietnam (ASC)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -26386,7 +26728,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten 25 % (Gyoza), 9 bis 25 % je Sorte (Dim Sum): Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC; Pangasius 12 % (Dim Sum Cherry blossom, nur Dim Sum Shrimps & Gemüse): Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC. Das ASC-Logo steht für das ganze Produkt, nicht einzeln je Tierart.",
+   "note": "Laut Produktangaben: Crevetten 25 % (Gyoza), 9 bis 25 % je Sorte (Dim Sum): Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC; Pangasius 12 % (Dim Sum Cherry blossom, nur Dim Sum Shrimps & Gemüse): Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC. Das ASC-Logo steht für das ganze Produkt, nicht einzeln je Tierart.",
    "evidence": [
     "https://migipedia.migros.ch/de/annas-best-gyoza-shrimp",
     "https://migipedia.migros.ch/de/annas-best-dim-sum-shrimps-und-gemuese"
@@ -26396,6 +26738,21 @@
     "gyoza"
    ],
    "search": "Anna's Best Gyoza Shrimp 120 g (gekühlt) | Anna's Best Dim Sum Shrimps & Gemüse 340 g (gekühlt) | Anna's Best Gyoza Shrimp 120 g (Migros Art. 130534700000) | Anna's Best Dim Sum Shrimps & Gemüse 340 g (Migros Art. 130534800000)",
+   "fish": {
+    "code": "-?",
+    "stunning": [
+     {
+      "text": "ASC verlangt es bei Crevetten nicht und bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "Der alte ASC-Standard nennt für Pangasius Höchstwerte, 80 Kilo pro Kubikmeter Wasser in Käfigen, der neue keine mehr. Welcher hier gilt, wissen wir nicht.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Anna's Best Gyoza Shrimp",
@@ -26422,7 +26779,7 @@
    "examples": "Asia Snacks 640 g mit Sweet Chili Sauce",
    "packName": "Asia Snacks mit Crevetten und Pangasius aus Vietnam (ASC)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -26431,7 +26788,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten (Frühlingsrollen mit Crevetten 25 %, Samosas 10 %): Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC; Crevetten paniert 12 % (Crevetten 38 %): Crevetten, Zucht, Vietnam, ASC; Art laut Migipedia Penaeus vannamei, laut Packungsfoto April 2026 Riesengarnelen (Penaeus monodon); Pangasius 9 % (Samosas): Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC. Das ASC-Logo steht für das ganze Produkt, nicht einzeln je Tierart.",
+   "note": "Laut Produktangaben: Crevetten (Frühlingsrollen mit Crevetten 25 %, Samosas 10 %): Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC; Crevetten paniert 12 % (Crevetten 38 %): Crevetten, Zucht, Vietnam, ASC; Art laut Migipedia Penaeus vannamei, laut Packungsfoto April 2026 Riesengarnelen (Penaeus monodon); Pangasius 9 % (Samosas): Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC. Das ASC-Logo steht für das ganze Produkt, nicht einzeln je Tierart.",
    "evidence": [
     "https://migipedia.migros.ch/de/asia-snacks",
     "https://world.openfoodfacts.org/product/7617027949835"
@@ -26441,6 +26798,21 @@
     "fruehlingsrollen"
    ],
    "search": "Asia Snacks 640 g mit Sweet Chili Sauce (gekühlt) | Asia Snacks 640 g mit Sweet Chili Sauce (Migros Art. 130531600000)",
+   "fish": {
+    "code": "-?",
+    "stunning": [
+     {
+      "text": "ASC verlangt es bei Crevetten nicht und bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "Der alte ASC-Standard nennt für Pangasius Höchstwerte, 80 Kilo pro Kubikmeter Wasser in Käfigen, der neue keine mehr. Welcher hier gilt, wissen wir nicht.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Asia Snacks",
@@ -65899,7 +66271,7 @@
    "examples": "Sushi Akita 170 g, Sushi Seto, Sushi Seto Aburi 200 g",
    "packName": "Sushi Mania Sushi Corner Lachs-Sushi (Akita, Seto, Inzai, Kasai, Sano)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -65908,7 +66280,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
+   "note": "Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613404758137",
     "https://world.openfoodfacts.org/product/7613404757475",
@@ -65921,7 +66293,22 @@
    "sorts": [
     "sushi"
    ],
-   "search": "Sushi Inzai 250 g | Sushi Kasai 277 g | Sushi Sano 260 g | Sushi Sakura 220 g | Sushi Aomori 180 g"
+   "search": "Sushi Inzai 250 g | Sushi Kasai 277 g | Sushi Sano 260 g | Sushi Sakura 220 g | Sushi Aomori 180 g",
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   }
   },
   {
    "id": "mi031362d0",
@@ -66021,7 +66408,7 @@
    "examples": "Sushi Mania Chirashi Salmon 282 g, Poké Bowl Spicy Salmon 306 g, Poké Bowl Salmon Teriyaki 320 g",
    "packName": "Sushi Mania Sushi Corner Bowls mit Lachs (Chirashi Salmon, Poké Spicy Salmon, Poké Salmon Teriyaki)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -66030,7 +66417,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
+   "note": "Laut Produktangaben: Lachs: Lachs, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613404756614",
     "https://sushimania.ch/de/sushi-corner/asia-bowls",
@@ -66041,7 +66428,22 @@
     "sushi",
     "poke"
    ],
-   "search": null
+   "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   }
   },
   {
    "id": "mi77d08d63",
@@ -66505,7 +66907,7 @@
    "examples": "Poké Bowl Shrimp 307 g",
    "packName": "Sushi Mania Sushi Corner Poké Bowl Shrimp",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -66514,7 +66916,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten: Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
+   "note": "Laut Produktangaben: Crevetten: Crevetten, Zucht, ASC (laut Hersteller für die Sushi Corners), Art und Land nicht angegeben.",
    "evidence": [
     "https://sushimania.ch/de/sushi-corner/asia-bowls",
     "https://sushimania.ch/de/sushi-corner"
@@ -66523,7 +66925,22 @@
    "sorts": [
     "poke"
    ],
-   "search": null
+   "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   }
   },
   {
    "id": "mi33465404",
@@ -67634,7 +68051,7 @@
    "examples": "Zenbu Sushi Snack",
    "packName": "Zenbu Sushi Snack",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -67643,7 +68060,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht, Norwegen, ASC (Logo auf der Packung).",
+   "note": "Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht, Norwegen, ASC (Logo auf der Packung).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841142168",
     "https://www.zenbu.ch/sushi/sushi-snack/",
@@ -67655,6 +68072,25 @@
     "sushi"
    ],
    "search": null,
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
+   },
    "image": {
     "ean": "7624841142168",
     "name": "Sushisnack",
@@ -68232,7 +68668,7 @@
    "examples": "Zenbu Shrimp Onigiri",
    "packName": "Zenbu Onigiri Shrimp",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -68241,7 +68677,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten: Crevetten, Zucht, ASC («aus ASC-zertifizierter Zucht»), Art und Land nicht angegeben.",
+   "note": "Laut Produktangaben: Crevetten: Crevetten, Zucht, ASC («aus ASC-zertifizierter Zucht»), Art und Land nicht angegeben.",
    "evidence": [
     "https://www.zenbu.ch/sushi/onigiri/shrimp-onigiri/",
     "https://www.coop.ch/en/food/catering/sushi-platters/zenbu-classic-sushi-platter/p/6839260"
@@ -68250,7 +68686,22 @@
    "sorts": [
     "onigiri"
    ],
-   "search": null
+   "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   }
   },
   {
    "id": "co065514e3",
@@ -69465,7 +69916,7 @@
    "examples": "Urban Bites Smoked Salmon Bowl 380 g",
    "packName": "Urban Bites Smoked Salmon Bowl",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -69474,7 +69925,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Lachs geräuchert (Salmo salar), Zucht, Norwegen, ASC.",
+   "note": "Laut Produktangaben: Lachs: Lachs geräuchert (Salmo salar), Zucht, Norwegen, ASC.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061462928628"
    ],
@@ -69482,7 +69933,26 @@
    "sorts": [
     "poke"
    ],
-   "search": null
+   "search": null,
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
+   }
   },
   {
    "id": "al0d71ba18",
@@ -69665,7 +70135,7 @@
    "examples": "Deluxe Sushi Japanese Style 330 g",
    "packName": "Deluxe Sushi Japanese Style",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -69674,7 +70144,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht (intensive Aquakultur, Netzgehege), Norwegen, ASC; Crevetten: Crevetten (Litopenaeus vannamei), Zucht (intensive Aquakultur, Teichwirtschaft), Vietnam, ASC.",
+   "note": "Laut Produktangaben: Lachs: Lachs (Salmo salar), Zucht (intensive Aquakultur, Netzgehege), Norwegen, ASC; Crevetten: Crevetten (Litopenaeus vannamei), Zucht (intensive Aquakultur, Teichwirtschaft), Vietnam, ASC.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/13220/s/sushi-japanese-style-0122085/category/57/",
     "https://world.openfoodfacts.org/product/4056489668664"
@@ -69684,6 +70154,21 @@
     "sushi"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Beim Lachs aus Norwegen ist es Vorschrift, bei Crevetten aus Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Sushi Japanese Style",
@@ -69775,7 +70260,7 @@
    "examples": "Sushi4You Onigiri Lachs Edamame 100 g",
    "packName": "Sushi4You Onigiri Lachs Edamame",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -69784,7 +70269,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Lachs, Zucht, ASC auf der Packung, Art und Land nicht angegeben.",
+   "note": "Laut Produktangaben: Lachs: Lachs, Zucht, ASC auf der Packung, Art und Land nicht angegeben.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/20971/s/sushi-4-you-onigiri-1000249/category/57/"
    ],
@@ -69793,6 +70278,21 @@
     "onigiri"
    ],
    "search": "Sushi 4 You Onigiri 100 g",
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Sushi 4 You Onigiri",
@@ -80227,7 +80727,7 @@
    "examples": "Nonna Mia Ravioli al Salmone 250 g",
    "packName": "Nonna Mia Ravioli al Salmone",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -80236,7 +80736,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Zucht mit ASC-Logo bei Lidl, Land nicht angegeben. Herkunft oder Haltung kennen wir nicht für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Lachs: Zucht mit ASC-Logo bei Lidl, Land nicht angegeben. Herkunft oder Haltung kennen wir nicht für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/16851/s/girasoli-ravioli-6018166/category/170/"
    ],
@@ -80245,6 +80745,21 @@
     "ravioli"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Girasoli / Ravioli",
@@ -115975,7 +116490,7 @@
    "examples": "Migros Zuchtlachs Island geräuchert",
    "packName": "Migros Zuchtlachs Island geräuchert",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -115984,7 +116499,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Island, Aquakultur (Zutatenliste).",
+   "note": "Laut Produktangaben: Lachs: Island, Aquakultur (Zutatenliste).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186773143"
    ],
@@ -115993,9 +116508,19 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Island ist vorgeschrieben, Zuchtfische vor dem Entbluten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://island.is/reglugerdir/nr/0300-2018"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Island ist vorgeschrieben, Zuchtfische vor dem Entbluten zu betäuben.",
+      "url": "https://island.is/reglugerdir/nr/0300-2018"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     }
+    ]
    },
    "links": [
     {
@@ -116019,7 +116544,7 @@
    "examples": "Migros ASC Black Tiger Crevetten Vietnam",
    "packName": "Migros ASC Black Tiger Crevetten Vietnam",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -116028,7 +116553,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten: Vietnam, Aquakultur (Zutatenliste); ASC-Logo auf der Frontetikette.",
+   "note": "Laut Produktangaben: Crevetten: Vietnam, Aquakultur (Zutatenliste); ASC-Logo auf der Frontetikette.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186672002"
    ],
@@ -116037,6 +116562,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "--",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "image": {
     "ean": "7623186672002",
     "name": "Black Tiger Crevette",
@@ -116053,7 +116593,7 @@
    "examples": "Pelican ASC Crevetten",
    "packName": "Pelican ASC Crevetten",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -116062,7 +116602,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten: Indien, Zucht (Zutatenliste); ASC-Logo auf der Front.",
+   "note": "Laut Produktangaben: Crevetten: Indien, Zucht (Zutatenliste); ASC-Logo auf der Front.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312248928"
    ],
@@ -116071,6 +116611,21 @@
     "crevetten"
    ],
    "search": "Crevettes decortiquées crues",
+   "fish": {
+    "code": "--",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Indien haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Pelican Crevetten Geschält, roh",
@@ -116234,7 +116789,7 @@
    "examples": "M-Classic Pangasius-Knusperli",
    "packName": "M-Classic Pangasius-Knusperli",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -116243,7 +116798,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Pangasius: Vietnam, Zucht (Packung); ASC-Logo.",
+   "note": "Laut Produktangaben: Pangasius: Vietnam, Zucht (Packung); ASC-Logo.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613269535485"
    ],
@@ -116252,6 +116807,21 @@
     "fischstaebchen"
    ],
    "search": "Pangasius donuts",
+   "fish": {
+    "code": "-?",
+    "stunning": [
+     {
+      "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "Der alte ASC-Standard nennt für Pangasius Höchstwerte, 80 Kilo pro Kubikmeter Wasser in Käfigen, der neue keine mehr. Welcher hier gilt, wissen wir nicht.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Migros Pangasius Knusperli",
@@ -116268,7 +116838,7 @@
    "examples": "M-Budget Pangasius Knusperli",
    "packName": "M-Budget Pangasius Knusperli",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -116277,7 +116847,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Pangasius: Vietnam, Zucht (Zutatenliste); ASC-Logo auf der Front.",
+   "note": "Laut Produktangaben: Pangasius: Vietnam, Zucht (Zutatenliste); ASC-Logo auf der Front.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613312285442"
    ],
@@ -116286,6 +116856,21 @@
     "fischstaebchen"
    ],
    "search": null,
+   "fish": {
+    "code": "-?",
+    "stunning": [
+     {
+      "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "Der alte ASC-Standard nennt für Pangasius Höchstwerte, 80 Kilo pro Kubikmeter Wasser in Käfigen, der neue keine mehr. Welcher hier gilt, wissen wir nicht.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "image": {
     "ean": "7613312285442",
     "name": "Pangasius Knusperli",
@@ -116355,7 +116940,7 @@
    "examples": "Migros Sélection Flammlachs",
    "packName": "Migros Sélection Flammlachs",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -116364,7 +116949,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Norwegen, Aquakultur (Zutatenliste).",
+   "note": "Laut Produktangaben: Lachs: Norwegen, Aquakultur (Zutatenliste).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7623186785061"
    ],
@@ -116373,9 +116958,23 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "links": [
     {
@@ -116828,7 +117427,7 @@
    "examples": "Migros Daily Baguette und Roll mit Rauchlachs aus Norwegen",
    "packName": "Migros Daily Baguette und Roll mit Rauchlachs aus Norwegen",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -116837,7 +117436,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Rauchlachs: Norwegen, Zucht (Zutatenliste). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Rauchlachs: Norwegen, Zucht (Zutatenliste). Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613404831540",
     "https://world.openfoodfacts.org/product/7613404890806"
@@ -116845,9 +117444,23 @@
    "confidence": "medium",
    "sorts": [],
    "search": "Baguette Salmon | Roll saumon fumé",
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "image": {
     "ean": "7613404831540",
@@ -117395,7 +118008,7 @@
    "examples": "Naturaplan Bio Lachsfilet mit Haut, Naturaplan Bio Lachsfilet",
    "packName": "Naturaplan Bio Lachsfilet",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -117404,7 +118017,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³.",
+   "note": "Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610162370441",
     "https://world.openfoodfacts.org/product/2109609017155",
@@ -117421,9 +118034,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "links": [
     {
@@ -117459,7 +118083,7 @@
    "examples": "Naturaplan Bio Rauchlachs Ireland, Naturaplan Bio Rauchlachs, Mövenpick Naturaplan Bio Rauchlachs-Rückenfilet",
    "packName": "Naturaplan Bio Rauchlachs (auch Mövenpick)",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -117468,7 +118092,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische. Eine Punktzahl gibt es dafür nicht. Für Knospe-Lachs aus dem Ausland gelten höchstens 10 kg Fisch pro m³.",
+   "note": "Laut Albert Schweitzer Stiftung (2026) erfüllt EU-Bio wie ASC die grundlegenden Tierschutz-Empfehlungen für Zuchtfische.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7611654537595",
     "https://world.openfoodfacts.org/product/7613379095848",
@@ -117484,9 +118108,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "links": [
     {
@@ -117530,7 +118165,7 @@
    "examples": "Mövenpick Naturaplan Bio Rauchlachs Schottland",
    "packName": "Mövenpick Naturaplan Bio Rauchlachs Schottland",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -117539,7 +118174,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Schottland (Packung).",
+   "note": "Laut Produktangaben: Lachs: Schottland (Packung).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627535891205"
    ],
@@ -117548,9 +118183,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "image": {
     "ean": "7627535891205",
@@ -117568,7 +118214,7 @@
    "examples": "Naturaplan Bio Black Tiger Crevetten roh, Naturaplan Bio Crevetten Jumbo, Naturaplan Bio Jumbo Crevetten gekocht",
    "packName": "Naturaplan Bio Crevetten",
    "origin": "Vietnam",
-   "kind": "floor",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.15,
@@ -117577,7 +118223,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": "Laut Coop sind die Naturaplan-Crevettenzuchten in Vietnam nach Bio Suisse zertifiziert. Bio Suisse verlangt für Crevetten eine Naturland-Zertifizierung.",
    "basisUrl": "https://www.taten-statt-worte.ch/de/nachhaltigkeitsthemen/tierwohl/nachhaltiger-fisch/zucht.html",
-   "note": "Gezeigt ist der Naturland-Wert des Aquatic Life Institute als Mindestwert. Bio Suisse selbst ist dort nicht bewertet, ihre Zusatzregeln für Crevetten betreffen das Tierwohl kaum.",
+   "note": null,
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841540902",
     "https://world.openfoodfacts.org/product/7611654532514",
@@ -117598,6 +118244,21 @@
     "crevetten"
    ],
    "search": "Naturaplan Bio Crevettenspiess Garlic (Bell)",
+   "fish": {
+    "code": "-+",
+    "stunning": [
+     {
+      "text": "Naturland, das Bio Suisse hier verlangt, lässt bei Crevetten Eis als Betäubung gelten.",
+      "url": "https://www.naturland.de/images/01_naturland/documents/Naturland-Richtlinien_Aquakultur.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "Naturland, das Bio Suisse hier verlangt, erlaubt höchstens 1600 Kilo Crevetten pro Hektare Teich.",
+      "url": "https://www.naturland.de/images/01_naturland/documents/Naturland-Richtlinien_Aquakultur.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Naturaplan Crevetten Black Tiger gekocht Tail on ca. 120g",
@@ -117672,7 +118333,7 @@
    "examples": "Naturaplan Bio Schweizer Forellenfilets geräuchert, Naturaplan Bio Forelle ganz",
    "packName": "Naturaplan Bio Forelle Schweiz",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -117681,7 +118342,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet. Für Knospe-Forellen gelten höchstens 20 kg Fisch pro m³ (im Durchfluss bis 30 kg), das Schweizer Gesetz erlaubt 80 kg.",
+   "note": null,
    "evidence": [
     "https://world.openfoodfacts.org/product/2109294005154",
     "https://world.openfoodfacts.org/product/2109294005857",
@@ -117698,9 +118359,20 @@
     "forelle"
    ],
    "search": "Naturaplan Bio Forelle ganz ca. 350g",
-   "stunning": {
-    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+     }
+    ],
+    "density": [
+     {
+      "text": "Bio Suisse erlaubt höchstens 20 Kilo Fisch pro Kubikmeter Wasser, in Becken mit starkem Durchfluss 30.",
+      "url": "https://gemma.bio-suisse.ch/dam/jcr:b7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf"
+     }
+    ]
    },
    "links": [
     {
@@ -117728,7 +118400,7 @@
    "examples": "Coop ASC Lachsfilet ohne Haut, Qualité & Prix ASC Lachsfilet ohne Haut, Coop ASC Lachsfilet ohne Haut 2x200 g",
    "packName": "Coop ASC Lachsfilet (auch Qualité & Prix)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -117737,7 +118409,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Norwegen (Packung oder Open Food Facts); 1-kg-Beutel: Färöer (Zutatenliste).",
+   "note": "Laut Produktangaben: Lachs: Norwegen (Packung oder Open Food Facts); 1-kg-Beutel: Färöer (Zutatenliste).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627535896750",
     "https://world.openfoodfacts.org/product/2114494014158",
@@ -117753,6 +118425,21 @@
     "lachs"
    ],
    "search": "Coop ASC Lachsfilet mit Haut 2x200 g | Qualité & Prix ASC Lachsfilet mit Haut 140 g | Qualité & Prix ASC Lachsfilets 1 kg",
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Lachsfilet ASC ca. 250g",
@@ -117803,7 +118490,7 @@
    "examples": "Prix Garantie ASC Lachsfilet",
    "packName": "Prix Garantie ASC Lachsfilet",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -117812,7 +118499,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Lachs: Zuchtland nicht genannt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627534906542",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/ganze-fische-filets/prix-garantie-lachsfilet-asc/p/6466914"
@@ -117822,6 +118509,21 @@
     "lachs"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Prix Garantie Lachsfilet ASC",
@@ -117844,7 +118546,7 @@
    "examples": "Coop Rauchlachs kräftig geräuchert, Coop Toastlachs, Coop Stremellachs mit Pfeffer",
    "packName": "Coop Rauchlachs ASC (inkl. Toastlachs, Stremellachs)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -117853,7 +118555,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Norwegen (Etikett 250 g); übrige Packungen: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Lachs: Norwegen (Etikett 250 g); übrige Packungen: Zuchtland nicht genannt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627536586988",
     "https://world.openfoodfacts.org/product/7627537682214",
@@ -117870,6 +118572,21 @@
     "lachs"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "ASC Lachs Norske kräftig geräuchert",
@@ -117908,7 +118625,7 @@
    "examples": "Fine Food Graved Salmon gewürzt",
    "packName": "Fine Food Graved Salmon ASC",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -117917,7 +118634,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Norwegen (Zutatenliste).",
+   "note": "Laut Produktangaben: Lachs: Norwegen (Zutatenliste).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613413877447",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/geraeucherter-fisch/fine-food-asc-graved-salmon/p/6387449"
@@ -117927,9 +118644,24 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "links": [
     {
@@ -117953,7 +118685,7 @@
    "examples": "Prix Garantie Rauchlachs geschnitten, Prix Garantie Stremellachs heissgeräuchert",
    "packName": "Prix Garantie ASC Rauchlachs, Stremellachs und Graved Lachs",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -117962,7 +118694,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Lachs: Zuchtland nicht genannt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627537659414",
     "https://world.openfoodfacts.org/product/7627537659438",
@@ -117975,6 +118707,21 @@
     "lachs"
    ],
    "search": "Prix Garantie ASC Graved Lachs",
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Prix Garantie ASC Graved Lachs",
@@ -117997,7 +118744,7 @@
    "examples": "Prix Garantie Rauchlachs, Prix Garantie Stremellachs, Prix Garantie Graved Lachs",
    "packName": "Prix Garantie Lachs, ältere Packungen ohne ASC-Logo",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -118006,7 +118753,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Norwegen (Zutatenliste).",
+   "note": "Laut Produktangaben: Lachs: Norwegen (Zutatenliste).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627534040192",
     "https://world.openfoodfacts.org/product/7627534040185",
@@ -118017,6 +118764,20 @@
     "lachs"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist es vorgeschrieben, Norwegen ist aber nur für alte Packungen belegt.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     }
+    ]
+   },
    "image": {
     "ean": "7613379701664",
     "name": "Saumon fumé",
@@ -118075,7 +118836,7 @@
    "examples": "Qualité & Prix Rauchlachs Scotland",
    "packName": "Qualité & Prix Rauchlachs Scotland",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -118084,7 +118845,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Schottland (Zutatenliste).",
+   "note": "Laut Produktangaben: Lachs: Schottland (Zutatenliste).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610849799152"
    ],
@@ -118093,9 +118854,19 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Schottland schreibt das Gesetz die Betäubung bei Fischen nicht ausdrücklich vor, der Leitfaden der Regierung verlangt sie aber. Was im Betrieb geschieht, wissen wir nicht.",
-    "url": "https://www.gov.scot/publications/scottish-government-guidance-welfare-time-killing-salmon-farming/pages/2/"
+   "fish": {
+    "code": "--",
+    "stunning": [
+     {
+      "text": "In Schottland schreibt das Gesetz die Betäubung bei Fischen nicht ausdrücklich vor, der Leitfaden der Regierung verlangt sie aber.",
+      "url": "https://www.gov.scot/publications/scottish-government-guidance-welfare-time-killing-salmon-farming/pages/2/"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     }
+    ]
    },
    "links": [
     {
@@ -118125,7 +118896,7 @@
    "examples": "Fine Food Schweizer Alpenlachs geräuchert",
    "packName": "Fine Food Schweizer Alpenlachs",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -118134,7 +118905,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Schweiz (Packung: «Schweizer Alpenlachs», Zutaten: gezüchtet in der Schweiz).",
+   "note": "Laut Produktangaben: Lachs: Schweiz (Packung: «Schweizer Alpenlachs», Zutaten: gezüchtet in der Schweiz).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627535345371"
    ],
@@ -118143,9 +118914,19 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     }
+    ]
    },
    "links": [
     {
@@ -118169,7 +118950,7 @@
    "examples": "Fish Tales Flammlachs geräuchert",
    "packName": "Fish Tales ASC Flammlachs",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -118178,7 +118959,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Norwegen (Packung).",
+   "note": "Laut Produktangaben: Lachs: Norwegen (Packung).",
    "evidence": [
     "https://world.openfoodfacts.org/product/8720289702960"
    ],
@@ -118187,9 +118968,24 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "image": {
     "ean": "8720289702960",
@@ -118413,7 +119209,7 @@
    "examples": "Prix Garantie Forellenfilets heissgeräuchert, Prix Garantie Lachsforelle geräuchert",
    "packName": "Prix Garantie ASC Forelle und Lachsforelle geräuchert",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -118422,7 +119218,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Forelle: Dänemark (Forellenfilets, Zutatenliste); Norwegen (Lachsforelle, Zutatenliste).",
+   "note": "Laut Produktangaben: Forelle: Dänemark (Forellenfilets, Zutatenliste); Norwegen (Lachsforelle, Zutatenliste).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613356573192",
     "https://world.openfoodfacts.org/product/7627537344587",
@@ -118434,6 +119230,21 @@
     "forelle"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt für Forellen keine feste Zahl vor: Im alten Standard legt sie der Betrieb mit dem Tierarzt fest, im neuen muss er sie nur berechnen.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Prix Garantie ASC Forellenfilets geräuchert",
@@ -118460,7 +119271,7 @@
    "examples": "Qualité & Prix Forellenfilet heissgeräuchert, Coop ASC Lachsforellenfilet mit Haut 425 g, Coop ASC Lachsforellenfilet mit Haut 600 g",
    "packName": "Coop ASC Forellenfilet und Lachsforellenfilet (auch Qualité & Prix)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -118469,7 +119280,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Forelle: Dänemark (Forellenfilet, Zutatenliste); Italien (Lachsforellenfilet Theke, coop.ch); sonst nicht genannt.",
+   "note": "Laut Produktangaben: Forelle: Dänemark (Forellenfilet, Zutatenliste); Italien (Lachsforellenfilet Theke, coop.ch); sonst nicht genannt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613356573208",
     "https://world.openfoodfacts.org/product/7610162409233",
@@ -118483,6 +119294,21 @@
     "forelle"
    ],
    "search": "Lachsforellenfilet mit Haut ASC",
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt für Forellen keine feste Zahl vor: Im alten Standard legt sie der Betrieb mit dem Tierarzt fest, im neuen muss er sie nur berechnen.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Forellenfilet geräuchert & getrocknete Tomaten ASC",
@@ -118525,7 +119351,7 @@
    "examples": "Prix Garantie ASC Crevetten gekocht, Prix Garantie ASC Crevetten gekocht 325 g, Prix Garantie ASC Crevetten gekocht gesalzen",
    "packName": "Prix Garantie ASC Crevetten",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -118534,7 +119360,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten: Vietnam (Packung 2024); ältere Packung Thailand.",
+   "note": "Laut Produktangaben: Crevetten: Vietnam (Packung 2024); ältere Packung Thailand.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627536138200",
     "https://world.openfoodfacts.org/product/7627534181147",
@@ -118546,6 +119372,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "--",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Prix Garantie ASC Crevetten mit Schale roh",
@@ -118568,7 +119409,7 @@
    "examples": "Qualité & Prix Black Tiger Crevetten, Coop ASC Crevetten gekocht, Qualité & Prix Crevettenring",
    "packName": "Coop ASC Crevetten (auch Qualité & Prix, Betty Bossi)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -118577,7 +119418,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten: je nach Produkt: Ecuador, Madagaskar oder nicht angegeben.",
+   "note": "Laut Produktangaben: Crevetten: je nach Produkt: Ecuador, Madagaskar oder nicht angegeben.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7624841798228",
     "https://world.openfoodfacts.org/product/7624841309462",
@@ -118589,6 +119430,21 @@
     "crevetten"
    ],
    "search": "Qualité & Prix ASC Crevetten gekocht (Theke) | Betty Bossi Crevetten Knoblauch-Kräuter | Unima ASC Crevetten Madagaskar (Coop-Etikett)",
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Crevetten Black Tiger ASC gekocht 190g",
@@ -118651,7 +119507,7 @@
    "examples": "Qualité & Prix ASC Shrimp Torpedos paniert",
    "packName": "Qualité & Prix ASC Shrimp Torpedos",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -118660,7 +119516,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Crevetten: Zuchtland nicht genannt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/2114000008350"
    ],
@@ -118669,6 +119525,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "ASC Crevetten Torpedos paniert",
@@ -118779,7 +119650,7 @@
    "examples": "Qualité & Prix Pangasiusfilets tiefgekühlt",
    "packName": "Qualité & Prix ASC Pangasiusfilets",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -118788,7 +119659,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Pangasius: Vietnam (Zutatenliste).",
+   "note": "Laut Produktangaben: Pangasius: Vietnam (Zutatenliste).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7613331617118",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/ganze-fische-filets/pangasiusfilets-asc/p/5950489",
@@ -118799,6 +119670,21 @@
     "pangasius"
    ],
    "search": null,
+   "fish": {
+    "code": "-?",
+    "stunning": [
+     {
+      "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "Der alte ASC-Standard nennt für Pangasius Höchstwerte, 80 Kilo pro Kubikmeter Wasser in Käfigen, der neue keine mehr. Welcher hier gilt, wissen wir nicht.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Pangasiusfilets ASC",
@@ -118819,7 +119705,7 @@
    "examples": "Qualité & Prix Pangasius Knusperli, Prix Garantie Pangasius Knusperli",
    "packName": "Coop ASC Pangasius Knusperli (Qualité & Prix und Prix Garantie)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -118828,7 +119714,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Pangasius: Vietnam (Zutatenliste, Qualité & Prix).",
+   "note": "Laut Produktangaben: Pangasius: Vietnam (Zutatenliste, Qualité & Prix).",
    "evidence": [
     "https://world.openfoodfacts.org/product/7610848674658",
     "https://world.openfoodfacts.org/product/7627535071584",
@@ -118841,6 +119727,21 @@
     "pangasius"
    ],
    "search": null,
+   "fish": {
+    "code": "-?",
+    "stunning": [
+     {
+      "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "Der alte ASC-Standard nennt für Pangasius Höchstwerte, 80 Kilo pro Kubikmeter Wasser in Käfigen, der neue keine mehr. Welcher hier gilt, wissen wir nicht.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "ASC Pangasius Knusperli",
@@ -119509,7 +120410,7 @@
    "examples": "Labeyrie Rauchlachs ASC, Labeyrie Rauchlachs original ASC, ASC Labeyrie Coeur fil.saumon fumé",
    "packName": "Labeyrie Rauchlachs ASC",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -119518,7 +120419,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Lachs: Zuchtland nicht genannt.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/geraeucherter-fisch/labeyrie-rauchlachs-asc/p/7069614",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/geraeucherter-fisch/labeyrie-rauchlachs-original-asc/p/6738682",
@@ -119530,6 +120431,21 @@
     "lachs"
    ],
    "search": "ASC Labeyrie Raucher Lachssfilet",
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Labeyrie Rauchlachs ASC",
@@ -119599,7 +120515,7 @@
    "examples": "Gold Star ASC Crevetten roh, Gold Star ASC Black Tiger Crevetten mit Schale",
    "packName": "Gold Star ASC Crevetten",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -119608,7 +120524,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Crevetten: Zuchtland nicht genannt.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/schalentiere-meeresfruechte/gold-star-asc-crevetten-roh/p/6608725",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/gold-star-asc-black-tiger-crevetten-mit-schale/p/6608360"
@@ -119618,6 +120534,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Gold Star ASC Crevetten roh",
@@ -119672,7 +120603,7 @@
    "examples": "Fish Tales Bio Rauchlachs",
    "packName": "Fish Tales Bio Rauchlachs",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -119681,7 +120612,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Norwegen (Packung: Nordland und Troms og Finnmark).",
+   "note": "Laut Produktangaben: Lachs: Norwegen (Packung: Nordland und Troms og Finnmark).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/geraeucherter-fisch/fish-tales-bio-rauchlachs/p/7061042",
     "https://world.openfoodfacts.org/product/8720289702991"
@@ -119691,9 +120622,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "links": [
     {
@@ -119717,7 +120659,7 @@
    "examples": "Betty Bossi Fiori al salmone, Betty Bossi Stelle al salmone, Betty Bossi Stelle al salmone 250 g",
    "packName": "Betty Bossi ASC Lachs-Teigwaren (Fiori und Stelle al salmone)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -119726,7 +120668,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Zuchtland nicht genannt. Herkunft oder Haltung kennen wir nicht für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Lachs: Zuchtland nicht genannt. Herkunft oder Haltung kennen wir nicht für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627534525347",
     "https://world.openfoodfacts.org/product/277627534525354500000345",
@@ -119737,6 +120679,21 @@
     "tortellini"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Betty Bossi Stelle al Salmone ASC",
@@ -119759,7 +120716,7 @@
    "examples": "Betty Bossi Lachs an Zitronensauce mit Reis, Betty Bossi Lachs an Safransauce, Betty Bossi Nudeln mit Lachs und Spargeln",
    "packName": "Betty Bossi ASC Lachsgerichte",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -119768,7 +120725,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Norwegen (Zutatenliste Safransauce). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Lachs: Norwegen (Zutatenliste Safransauce). Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627534509163",
     "https://world.openfoodfacts.org/product/7627535127601",
@@ -119778,6 +120735,21 @@
    "confidence": "medium",
    "sorts": [],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Betty Bossi Lachs ASC Safran",
@@ -119804,7 +120776,7 @@
    "examples": "Coop Salmon & Yuzu-Edamame Guacamole",
    "packName": "Coop Salmon & Yuzu-Edamame Guacamole ASC",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -119813,13 +120785,28 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Lachs: Zuchtland nicht genannt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627538438285"
    ],
    "confidence": "high",
    "sorts": [],
-   "search": null
+   "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   }
   },
   {
    "id": "co403f5ae7",
@@ -120165,7 +121152,7 @@
    "examples": "Betty Bossi Canapé Lachs",
    "packName": "Betty Bossi Canapé Lachs ASC",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -120174,13 +121161,28 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Lachs: Zuchtland nicht genannt.",
    "evidence": [
     "https://world.openfoodfacts.org/product/7627537004610"
    ],
    "confidence": "high",
    "sorts": [],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "image": {
     "ean": "7627537004610",
     "name": "Canapé au saumon fumé",
@@ -120393,7 +121395,7 @@
    "examples": "Truite saumonée",
    "packName": "Almare Räucherlachsforelle (Polen, GGN)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 6.9,
@@ -120402,7 +121404,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachsforelle: Polen.",
+   "note": "Laut Produktangaben: Lachsforelle: Polen.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4099200041421"
    ],
@@ -120411,9 +121413,20 @@
     "forelle"
    ],
    "search": null,
-   "stunning": {
-    "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten.",
+      "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "GLOBALG.A.P. gibt keine feste Zahl vor: Der Betrieb legt die Dichte selbst fest und muss sie begründen.",
+      "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+     }
+    ]
    },
    "image": {
     "ean": "4099200041421",
@@ -120431,7 +121444,7 @@
    "examples": "Räucherlachs",
    "packName": "Almare Räucherlachs (Norwegen, GGN)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 6.9,
@@ -120440,7 +121453,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Norwegen.",
+   "note": "Laut Produktangaben: Lachs: Norwegen.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061463057822",
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-raeucherlachs-000000000000107223"
@@ -120450,9 +121463,24 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "GLOBALG.A.P. gibt keine feste Zahl vor: Der Betrieb legt die Dichte selbst fest und muss sie begründen.",
+      "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "image": {
     "ean": "4061463057822",
@@ -120470,7 +121498,7 @@
    "examples": "Saumon Atlantique fumé, Echter Stremel-Lachs",
    "packName": "Almare Räucher- und Stremel-Lachs ASC (Norwegen)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -120479,7 +121507,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Norwegen.",
+   "note": "Laut Produktangaben: Lachs: Norwegen.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4088500732412",
     "https://world.openfoodfacts.org/product/4088500736151"
@@ -120489,9 +121517,24 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "image": {
     "ean": "4088500732412",
@@ -120509,7 +121552,7 @@
    "examples": "Norvegese Norwegischer Räucherlachs Lachsabschnitte",
    "packName": "Almare Räucherlachs-Abschnitte (Norwegen)",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -120518,7 +121561,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Norwegen.",
+   "note": "Laut Produktangaben: Lachs: Norwegen.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4061459710847"
    ],
@@ -120527,9 +121570,23 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    }
   },
   {
@@ -120541,7 +121598,7 @@
    "examples": "Bio Räucherlachs",
    "packName": "Nature Active Bio Räucherlachs",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -120550,7 +121607,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Grossbritannien.",
+   "note": "Laut Produktangaben: Lachs: Grossbritannien.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4088500746075"
    ],
@@ -120559,9 +121616,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "image": {
     "ean": "4088500746075",
@@ -120925,7 +121993,7 @@
    "examples": "Pangasius-Filets",
    "packName": "Golden Seafood ASC Pangasius",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -120934,13 +122002,28 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Pangasius: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Pangasius: Zuchtland nicht genannt.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/golden-seafood-pangasius-filets-000000000000279506"
    ],
    "confidence": "medium",
    "sorts": [],
    "search": null,
+   "fish": {
+    "code": "??",
+    "stunning": [
+     {
+      "text": "ASC verlangt es bei Pangasius erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "Der alte ASC-Standard nennt für Pangasius Höchstwerte, 80 Kilo pro Kubikmeter Wasser in Käfigen, der neue keine mehr. Welcher hier gilt, wissen wir nicht.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Pangasius-Filets",
@@ -120957,7 +122040,7 @@
    "examples": "ASC Buntbarsch-Tenderloin",
    "packName": "Almare ASC Buntbarsch",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -120966,13 +122049,28 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Buntbarsch (Tilapia): Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Buntbarsch (Tilapia): Zuchtland nicht genannt.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/almare-seafood-asc-buntbarsch-tenderloin-000000000000759318"
    ],
    "confidence": "high",
    "sorts": [],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC verlangt es bei Tilapia erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "ASC Buntbarsch-Tenderloin",
@@ -121210,7 +122308,7 @@
    "examples": "ASC Lachsfilet Portionen, ASC Lachsspitzen",
    "packName": "Ocean Sea ASC Lachs (Färöer)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -121219,7 +122317,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Färöer.",
+   "note": "Laut Produktangaben: Lachs: Färöer.",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/14238/s/asc-lachsfilet-portionen-0158757/category/67/",
     "https://sortiment.lidl.ch/de/catalog/product/view/id/15901/s/asc-lachsspitzen-0152828/category/67/"
@@ -121229,9 +122327,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "Auf den Färöern ist vorgeschrieben, Zuchtfische vor dem Schlachten zu betäuben, ausser sie sterben sofort. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://logir.fo/Kunngerd/80-fra-14-06-2019-um-stovnan-og-sjukufyribyrgjandi-rakstur-av-alibrukum"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "Auf den Färöern ist vorgeschrieben, Zuchtfische vor dem Schlachten zu betäuben, ausser sie sterben sofort.",
+      "url": "https://logir.fo/Kunngerd/80-fra-14-06-2019-um-stovnan-og-sjukufyribyrgjandi-rakstur-av-alibrukum"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
    },
    "links": [
     {
@@ -121253,7 +122362,7 @@
    "examples": "White Tiger Crevetten",
    "packName": "Fisher's Choice ASC White Tiger Crevetten (Ecuador)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -121262,7 +122371,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten: Ecuador.",
+   "note": "Laut Produktangaben: Crevetten: Ecuador.",
    "evidence": [
     "https://world.openfoodfacts.org/product/2822350002484",
     "https://world.openfoodfacts.org/product/2822350002842",
@@ -121273,6 +122382,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "ASC White Tiger Crevetten",
@@ -121303,7 +122427,7 @@
    "examples": "Salmone affumicato, Saumon norvégien mariné",
    "packName": "nautica und Deluxe ASC Räucher- und Graved Lachs (Norwegen)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -121312,7 +122436,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Norwegen.",
+   "note": "Laut Produktangaben: Lachs: Norwegen.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4056489620044",
     "https://world.openfoodfacts.org/product/4056489799139",
@@ -121325,9 +122449,24 @@
     "lachs"
    ],
    "search": "ASC Norwegischer Rauchlachs | ASC Lachsanschnitte | ASC Norwegisches Lachsrückenfilet",
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "links": [
     {
@@ -122233,7 +123372,7 @@
    "examples": "Truite Fumé",
    "packName": "Laschinger ASC Forellenfilet (Dänemark)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -122242,7 +123381,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Forelle: Dänemark.",
+   "note": "Laut Produktangaben: Forelle: Dänemark.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4010871000609"
    ],
@@ -122251,6 +123390,21 @@
     "forelle"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt für Forellen keine feste Zahl vor: Im alten Standard legt sie der Betrieb mit dem Tierarzt fest, im neuen muss er sie nur berechnen.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "image": {
     "ean": "4010871000609",
     "name": "Truite Fumé",
@@ -122267,7 +123421,7 @@
    "examples": "Räucherlachs",
    "packName": "Fjordfisk ASC Räucherlachs (Norwegen)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -122276,7 +123430,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Norwegen.",
+   "note": "Laut Produktangaben: Lachs: Norwegen.",
    "evidence": [
     "https://world.openfoodfacts.org/product/4260630710274"
    ],
@@ -122285,9 +123439,24 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "image": {
     "ean": "4260630710274",
@@ -122339,7 +123508,7 @@
    "examples": "Harbour salmon",
    "packName": "Harbour Salmon Co. Lachs-Trio",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -122348,7 +123517,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": null,
    "evidence": [
     "https://world.openfoodfacts.org/product/4010871001972"
    ],
@@ -122357,6 +123526,19 @@
     "lachs"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Weder ein Label noch das Zuchtland ist angegeben."
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     }
+    ]
+   },
    "image": {
     "ean": "4010871001972",
     "name": "Harbour salmon",
@@ -126395,7 +127577,7 @@
    "examples": "Chips mit Crevetten",
    "packName": "Snack Day Chips mit Crevetten",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -126404,7 +127586,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten: Land nicht genannt (ASC-Logo auf der Packung).",
+   "note": "Laut Produktangaben: Crevetten: Land nicht genannt (ASC-Logo auf der Packung).",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/21276/s/chips-mit-crevetten-0191508/category/66/"
    ],
@@ -126413,6 +127595,21 @@
     "chips"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Chips mit Crevetten",
@@ -129520,7 +130717,7 @@
    "examples": "Norwegische Lachsfiletseite",
    "packName": "Gourmet Finest Cuisine Norwegische Lachsfiletseite",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 6.9,
@@ -129529,7 +130726,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: Norwegen (Produktname).",
+   "note": "Laut Produktangaben: Lachs: Norwegen (Produktname).",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-norwegische-lachsfiletseite-000000000000484618",
     "https://world.openfoodfacts.org/product/4061459526547"
@@ -129539,9 +130736,24 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "GLOBALG.A.P. gibt keine feste Zahl vor: Der Betrieb legt die Dichte selbst fest und muss sie begründen.",
+      "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "links": [
     {
@@ -129559,7 +130771,7 @@
    "examples": "Lachsseite, Bourbon-Whiskey, Lachsseite, Zitrone-Dill",
    "packName": "Gourmet Finest Cuisine Lachsseite mariniert (tiefgekühlt)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 6.9,
@@ -129568,7 +130780,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: nicht angegeben.",
+   "note": "Laut Produktangaben: Lachs: nicht angegeben.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-lachsseite-bourbon-whiskey-000000000444521001",
     "https://www.aldi-suisse.ch/de/produkt/gourmet-finest-cuisine-lachsseite-zitrone-dill-000000000444521002"
@@ -129578,9 +130790,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten.",
+      "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "GLOBALG.A.P. gibt keine feste Zahl vor: Der Betrieb legt die Dichte selbst fest und muss sie begründen.",
+      "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+     }
+    ]
    },
    "links": [
     {
@@ -129680,7 +130903,7 @@
    "examples": "Grill-/Ofenlachs, Pfeffer, Grill-/Ofenlachs, Honig-Balsamico",
    "packName": "BBQ Grill- und Ofenlachs",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 6.9,
@@ -129689,7 +130912,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachs: nicht angegeben.",
+   "note": "Laut Produktangaben: Lachs: nicht angegeben.",
    "evidence": [
     "https://www.aldi-suisse.ch/de/produkt/bbq-grill-ofenlachs-pfeffer-000000000729478001",
     "https://www.aldi-suisse.ch/de/produkt/bbq-grill-ofenlachs-honig-balsamico-000000000729478002"
@@ -129699,9 +130922,20 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten.",
+      "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "GLOBALG.A.P. gibt keine feste Zahl vor: Der Betrieb legt die Dichte selbst fest und muss sie begründen.",
+      "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+     }
+    ]
    },
    "links": [
     {
@@ -155318,7 +156552,7 @@
    "examples": "Bio 365 Forellenfilet geräuchert",
    "packName": "Bio 365 Forellenfilet geräuchert",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -155327,7 +156561,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Regenbogenforelle: Zuchtland laut Packung im Datierungsfeld, nicht gelesen.",
+   "note": "Laut Produktangaben: Regenbogenforelle: Zuchtland laut Packung im Datierungsfeld, nicht gelesen.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/geraeucherter-fisch/bio-365-forellenfilet-geraeuchert/p/7257737",
     "https://world.openfoodfacts.org/product/7627536633545"
@@ -155337,9 +156571,20 @@
     "forelle"
    ],
    "search": null,
-   "stunning": {
-    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Forellen im Süsswasser höchstens 25 Kilo Fisch pro Kubikmeter Wasser, im Meer 10.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "links": [
     {
@@ -155363,7 +156608,7 @@
    "examples": "Naturaplan Bio Dorade Royal, Naturaplan Bio Doradenfilet mit Haut",
    "packName": "Naturaplan Bio Dorade Royal",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -155372,7 +156617,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Dorade Royal: Griechenland oder Kroatien (Coop-Liste, ganzer Fisch; beim Filet nicht gelesen).",
+   "note": "Laut Produktangaben: Dorade Royal: Griechenland oder Kroatien (Coop-Liste, ganzer Fisch; beim Filet nicht gelesen).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/naturaplan-bio-dorade-royal/p/5645889",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/naturaplan-bio-doradenfilet-mit-haut/p/7389515"
@@ -155380,9 +156625,20 @@
    "confidence": "medium",
    "sorts": [],
    "search": null,
-   "stunning": {
-    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Dorade und Wolfsbarsch höchstens 15 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "links": [
     {
@@ -155404,7 +156660,7 @@
    "examples": "Bio Wolfsbarsch",
    "packName": "Naturaplan Bio Wolfsbarsch",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -155413,7 +156669,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Wolfsbarsch: Frankreich (Coop-Liste).",
+   "note": "Laut Produktangaben: Wolfsbarsch: Frankreich (Coop-Liste).",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/bio-wolfsbarsch/p/5648653",
     "https://world.openfoodfacts.org/product/2409678010300"
@@ -155421,9 +156677,20 @@
    "confidence": "low",
    "sorts": [],
    "search": null,
-   "stunning": {
-    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Dorade und Wolfsbarsch höchstens 15 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "links": [
     {
@@ -155447,7 +156714,7 @@
    "examples": "Naturaplan Bio Lachs & Crevettenspiess provencal",
    "packName": "Naturaplan Bio Lachs- und Crevettenspiess",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -155456,7 +156723,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Lachs: Zuchtland nicht genannt; Crevetten: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Lachs: Zuchtland nicht genannt; Crevetten: Zuchtland nicht genannt.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/fischtheke/naturaplan-bio-lachs-crevettenspiess-provencal/p/5627353"
    ],
@@ -155466,6 +156733,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?+",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt es beim Lachs, für die Crevetten wissen wir es nicht.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo pro Kubikmeter Wasser, für Crevetten 240 Gramm pro Quadratmeter Teich.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Naturaplan Bio Lachs & Crevettenspiess provencal",
@@ -156893,7 +158175,7 @@
    "examples": "Findus Filets mit Kernen ASC",
    "packName": "Findus Filets mit Kernen ASC",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -156902,7 +158184,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Pangasius 71 %: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Pangasius 71 %: Zuchtland nicht genannt.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/fischgerichte/findus-filets-mit-kernen-asc/p/6034496",
     "https://world.openfoodfacts.org/product/7613035525030"
@@ -156912,6 +158194,21 @@
     "fischstaebchen"
    ],
    "search": null,
+   "fish": {
+    "code": "??",
+    "stunning": [
+     {
+      "text": "ASC verlangt es bei Pangasius erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "Der alte ASC-Standard nennt für Pangasius Höchstwerte, 80 Kilo pro Kubikmeter Wasser in Käfigen, der neue keine mehr. Welcher hier gilt, wissen wir nicht.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Findus Filets mit Kernen ASC",
@@ -157289,7 +158586,7 @@
    "examples": "Tempura Crevetten ASC, Crunchy Crevetten ASC",
    "packName": "Coop ASC Tempura und Crunchy Crevetten",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -157298,7 +158595,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten: Zuchtland nicht genannt.",
+   "note": "Laut Produktangaben: Crevetten: Zuchtland nicht genannt.",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/schalentiere-meeresfruechte/tempura-crevetten-asc/p/7228424",
     "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fleisch-fisch/fisch-meeresfruechte/schalentiere-meeresfruechte/crunchy-crevetten-asc/p/6608747"
@@ -157308,6 +158605,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Tempura Crevetten ASC",
@@ -168849,7 +170161,7 @@
    "examples": "Alnatura Bio Demeter Karotte, Fenchel, Dinkelspaghetti & Lachs Brei ab 8. Monat",
    "packName": "Alnatura Bio Demeter Brei mit Lachs",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -168858,7 +170170,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte).",
+   "note": null,
    "evidence": [
     "https://migipedia.migros.ch/de/521142600000"
    ],
@@ -168867,9 +170179,20 @@
     "babybrei"
    ],
    "search": null,
-   "stunning": {
-    "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+   "fish": {
+    "code": "++",
+    "stunning": [
+     {
+      "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+      "url": "https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2"
+     }
+    ],
+    "density": [
+     {
+      "text": "EU-Bio erlaubt für Lachs im Meer höchstens 10 Kilo Fisch pro Kubikmeter Wasser.",
+      "url": "https://www.mattilsynet.no/fisk-og-akvakultur/veileder-om-okologisk-akvakultur/vedlegg-3-naermere-regler-for-dyretetthet-og-de-saerligene-egenskapene-ved-produksjonssystemer-og-inneslutningssystemer-for-akvakulturdyr-som-nevnt-i-artikkel-22"
+     }
+    ]
    },
    "links": [
     {
@@ -181512,7 +182835,7 @@
    "examples": "Costa Pacific Prawns Crevetten geschält, entdarmt",
    "packName": "Costa ASC Pacific Prawns",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -181521,7 +182844,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten (Litopenaeus vannamei): ASC, Zuchtland nicht angegeben.",
+   "note": "Laut Produktangaben: Crevetten (Litopenaeus vannamei): ASC, Zuchtland nicht angegeben.",
    "evidence": [
     "https://migipedia.migros.ch/de/165013800000",
     "https://www.migros.ch/de/product/165013800000"
@@ -181531,6 +182854,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Costa Pacific Prawns Crevetten Geschält, entdarmt",
@@ -181547,7 +182885,7 @@
    "examples": "Costa Frutti di Mare Crevetten an Knoblauchsauce",
    "packName": "Costa ASC Crevetten an Knoblauchsauce",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -181556,7 +182894,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten (Litopenaeus vannamei): ASC, Zuchtland nicht angegeben. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Crevetten (Litopenaeus vannamei): ASC, Zuchtland nicht angegeben. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/165001100000",
     "https://www.migros.ch/de/product/165001100000"
@@ -181566,6 +182904,21 @@
     "crevetten"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Costa Frutti di Mare Crevetten An Knoblauchsauce",
@@ -181624,7 +182977,7 @@
    "examples": "J.Bank's Tempura King Prawns  in knusprigem Teigmantel",
    "packName": "J. Bank's ASC Tempura King Prawns",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -181633,7 +182986,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten (Penaeus vannamei): Vietnam, Aquakultur, ASC.",
+   "note": "Laut Produktangaben: Crevetten (Penaeus vannamei): Vietnam, Aquakultur, ASC.",
    "evidence": [
     "https://migipedia.migros.ch/de/160152700000",
     "https://www.migros.ch/de/product/160152700000"
@@ -181644,6 +182997,21 @@
     "fischstaebchen"
    ],
    "search": null,
+   "fish": {
+    "code": "--",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "J.Bank's Tempura King Prawns In knusprigem Teigmantel",
@@ -182303,7 +183671,7 @@
    "examples": "Migros Rauchlachs Atlantik herzhaft, Migros Rauchlachs Rückenfilet, Migros Hot smoked salmon gewürzt",
    "packName": "Migros Rauchlachs, Graved und Stremellachs (Zucht Norwegen)",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -182312,7 +183680,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Atlantischer Lachs: Norwegen, Aquakultur.",
+   "note": "Laut Produktangaben: Atlantischer Lachs: Norwegen, Aquakultur.",
    "evidence": [
     "https://www.migros.ch/de/product/251360600200",
     "https://www.migros.ch/de/product/251364100100",
@@ -182328,9 +183696,23 @@
     "lachs"
    ],
    "search": "Migros Graved Lachs",
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "links": [
     {
@@ -182360,7 +183742,7 @@
    "examples": "Migros Forellenfilets geräuchert, Migros Forellenfilets Pepper",
    "packName": "Migros ASC Forellenfilets geräuchert (Dänemark)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -182369,7 +183751,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Regenbogenforelle: Dänemark, Aquakultur, ASC.",
+   "note": "Laut Produktangaben: Regenbogenforelle: Dänemark, Aquakultur, ASC.",
    "evidence": [
     "https://migipedia.migros.ch/de/251317100100",
     "https://www.migros.ch/de/product/251317100100",
@@ -182381,6 +183763,21 @@
     "forelle"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt für Forellen keine feste Zahl vor: Im alten Standard legt sie der Betrieb mit dem Tierarzt fest, im neuen muss er sie nur berechnen.",
+      "url": "https://asc-aqua.org/producers/asc-standards/species-standards/"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Migros Forellenfilets Geräuchert",
@@ -182407,7 +183804,7 @@
    "examples": "Pelican Beignets de Truite Forellen-Knusperli im Backteig",
    "packName": "Pelican Forellen-Knusperli im Backteig",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -182416,7 +183813,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Regenbogenforelle: Schweiz, Aquakultur. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Regenbogenforelle: Schweiz, Aquakultur. Herkunft oder Haltung nicht angegeben für: Eier; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/165042200000",
     "https://www.migros.ch/de/product/165042200000"
@@ -182427,9 +183824,23 @@
     "fischstaebchen"
    ],
    "search": null,
-   "stunning": {
-    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     },
+     {
+      "text": "Das Schweizer Gesetz erlaubt für Forellenartige höchstens 80 Kilo pro Kubikmeter.",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+     }
+    ]
    },
    "links": [
     {
@@ -182483,7 +183894,7 @@
    "examples": "Pelican Tilapia in leichter Salz- und Pfefferpanade paniert",
    "packName": "Pelican ASC Tilapiafilets paniert",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -182492,7 +183903,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Tilapia: Indonesien, Zucht, ASC. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Tilapia: Indonesien, Zucht, ASC. Herkunft oder Haltung nicht angegeben für: Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/165041100000",
     "https://www.migros.ch/de/product/165041100000"
@@ -182502,6 +183913,21 @@
     "fischstaebchen"
    ],
    "search": null,
+   "fish": {
+    "code": "--",
+    "stunning": [
+     {
+      "text": "ASC verlangt es bei Tilapia erst ab Mai 2028, und im Gesetz von Indonesien haben wir keine Pflicht gefunden.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Pelican Tilapia In leichter Salz- und Pfefferpanade paniert",
@@ -182524,7 +183950,7 @@
    "examples": "Migros Zuchtlachs Atlantik geräuchert, vorgeschnitten, Migros Rauchlachs",
    "packName": "Migros Rauchlachs und Brötlilachs (GLOBALG.A.P., Zucht Norwegen)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 6.9,
@@ -182533,7 +183959,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Atlantischer Lachs: Norwegen, Aquakultur; GGN-Logo auf der Packung.",
+   "note": "Laut Produktangaben: Atlantischer Lachs: Norwegen, Aquakultur; GGN-Logo auf der Packung.",
    "evidence": [
     "https://www.migros.ch/de/product/251305600000",
     "https://www.migros.ch/de/product/251360202400",
@@ -182547,9 +183973,24 @@
     "lachs"
    ],
    "search": null,
-   "stunning": {
-    "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+     }
+    ],
+    "density": [
+     {
+      "text": "GLOBALG.A.P. gibt keine feste Zahl vor: Der Betrieb legt die Dichte selbst fest und muss sie begründen.",
+      "url": "https://documents.globalgap.org/documents/240902_IFA_Smart_PCs_AQ_v6_0_Aug24_en.pdf"
+     },
+     {
+      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
+     }
+    ]
    },
    "links": [
     {
@@ -184494,7 +185935,7 @@
    "examples": "Costa Tagliatelle Lachs mit roten und gelben Möhren",
    "packName": "Costa Tagliatelle Lachs (ASC)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -184503,7 +185944,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Lachsfilet (Salmo salar) 16,8 %: Zucht (Migipedia: Produktionsmethode «Aquakultur», Label ASC), Land nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
+   "note": "Laut Produktangaben: Lachsfilet (Salmo salar) 16,8 %: Zucht (Migipedia: Produktionsmethode «Aquakultur», Label ASC), Land nicht angegeben. Herkunft oder Haltung nicht angegeben für: Eier, Milchprodukte; nicht in der Bewertung.",
    "evidence": [
     "https://migipedia.migros.ch/de/165062200000",
     "https://www.migros.ch/de/product/165062200000"
@@ -184511,6 +185952,21 @@
    "confidence": "high",
    "sorts": [],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Costa Tagliatelle Lachs Mit roten und gelben Möhren",
@@ -185791,7 +187247,7 @@
    "examples": "Chips de crevettes",
    "packName": "Chips de crevettes (ASC)",
    "origin": null,
-   "kind": "derived",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": 7.95,
@@ -185800,7 +187256,7 @@
    "sourceUrl": "https://www.ali.fish/resource-library/benchmark-2026",
    "basis": null,
    "basisUrl": null,
-   "note": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb. Laut Produktangaben: Crevetten (Penaeus monodon oder Litopenaeus vannamei) 15 %, ASC: ASC-zertifizierte Zucht, Land nicht genannt.",
+   "note": "Laut Produktangaben: Crevetten (Penaeus monodon oder Litopenaeus vannamei) 15 %, ASC: ASC-zertifizierte Zucht, Land nicht genannt.",
    "evidence": [
     "https://migipedia.migros.ch/de/158610900000"
    ],
@@ -185809,6 +187265,21 @@
     "chips"
    ],
    "search": null,
+   "fish": {
+    "code": "?-",
+    "stunning": [
+     {
+      "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ],
+    "density": [
+     {
+      "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
+     }
+    ]
+   },
    "links": [
     {
      "name": "Chips de crevettes",
@@ -192185,7 +193656,7 @@
    "examples": "Aus der Region Forellenfilets geräuchert",
    "packName": "Aus der Region Forellenfilets geräuchert",
    "origin": null,
-   "kind": "none",
+   "kind": "fish",
    "grade": null,
    "points": null,
    "aliScore": null,
@@ -192194,7 +193665,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Für Wildfang gibt es kaum Tierwohl-Bewertungen, Zuchtfisch nur mit einem bewerteten Zertifikat wie ASC für alle Fische im Produkt (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Regenbogenforelle: Schweiz (Zucht, aus der Region). Bei einem von 2 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
+   "note": "Laut Produktangaben: Regenbogenforelle: Schweiz (Zucht, aus der Region). Bei einem von 2 Artikeln fehlt die Zutatenliste auf Migipedia, er trägt die gleichen Zeichen. Regionale Artikel, auf Migipedia mit Preis geführt: nur in einem Teil der Migros-Filialen erhältlich.",
    "evidence": [
     "https://migipedia.migros.ch/de/251311600000"
    ],
@@ -192203,9 +193674,23 @@
     "forelle"
    ],
    "search": null,
-   "stunning": {
-    "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben. Ob das eingehalten wird, wissen wir nicht.",
-    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+   "fish": {
+    "code": "+-",
+    "stunning": [
+     {
+      "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+     }
+    ],
+    "density": [
+     {
+      "text": "Es ist kein Label angegeben, das eine Höchstdichte vorschreibt."
+     },
+     {
+      "text": "Das Schweizer Gesetz erlaubt für Forellenartige höchstens 80 Kilo pro Kubikmeter.",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/html/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-html-2.html"
+     }
+    ]
    },
    "links": [
     {

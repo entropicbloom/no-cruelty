@@ -11,7 +11,7 @@ export interface SearchItem {
   k: RatingKind;
   g?: Grade | null;
   p?: number | null;
-  a?: number | null;
+  /** farmed fish: both signs (`FishRules.code`) */ f?: string;
   /** the shop, only in an index over all shops */ s?: string;
 }
 export interface SearchIndex {

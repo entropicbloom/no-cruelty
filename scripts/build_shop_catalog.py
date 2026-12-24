@@ -118,7 +118,7 @@ CATEGORY_NOTES = {
     "salad": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiersalaten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Das Ei in der Mayonnaise zählt, wenn es die einzige tierische Zutat ist. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "snack": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Enthält ein Produkt Fleisch, zählt nur das Fleisch, Käse und Ei nennt der Hinweis. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "soup_sauce": "Bewertet nach dem Fleisch, bei Bouillon und Bratensauce nach Fleischextrakt oder Fett, ohne Fleisch nach Rahm, Käse oder Butter; bei mehreren Zutaten zählt die schlechteste. Fleischextrakt als Würze neben Fleisch oder Rahm zählt nicht. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), bei Suppen und Saucen ist sie deshalb selten angegeben.",
-    "asia": "Bewertet nach dem Fleisch, ohne Fleisch nach Ei oder Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Fisch und Crevetten haben nur einen Wert, wenn alle aus einer Zucht mit bewertetem Zertifikat wie ASC stammen (eigene Skala von 0 bis 10). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "asia": "Bewertet nach dem Fleisch, ohne Fleisch nach Ei oder Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Fisch und Crevetten haben keinen Tierwohl-Wert, bei Zuchtfisch steht, was für die Zucht vorgeschrieben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "breaded": "Bewertet nur nach dem Fleisch. Käse oder Milch in Füllung und Panade zählen nicht. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "baby": "Bewertet nach dem Fleisch, ohne Fleisch nach der Milch; bei mehreren Zutaten zählt die schlechteste.",
     "milk_drinks": "Milchgetränke übernehmen die Milch-Bewertung des Labels, ohne Label gilt das Gesetz des Landes, aus dem die Milch kommt.",
@@ -130,7 +130,7 @@ CATEGORY_NOTES = {
     "turkey": "Die Werte für Truthahn beruhen auf STS-Punkten von 2023 (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "lamb": "Die Werte für Lamm beruhen auf dem STS-Wert von 2023 für Schweizer Lamm (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "other_meat": "Für Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung von Labels.",
-    "fish_seafood": "Für Wildfang gibt es kaum Tierwohl-Bewertungen: fair-fish hat erst einzelne Arten mit einer Fangmethode geprüft, und MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Zuchtfisch-Zertifikate wie ASC bewertet das Aquatic Life Institute, Bio Suisse und EU-Bio sind dort nicht enthalten.",
+    "fish_seafood": "Für Wildfang gibt es kaum Tierwohl-Bewertungen: fair-fish hat erst einzelne Arten mit einer Fangmethode geprüft, und MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Zuchtfisch hat keinen Wert, sondern zwei Angaben: ob die Betäubung vorgeschrieben ist und ob das Label eine feste Höchstdichte nennt.",
     "cheese": "Käse, Butter und Joghurt übernehmen die Milch-Bewertung des Labels. Das gilt nur für Kuhmilch.",
     "cream_butter": "Butter und Rahm übernehmen die Milch-Bewertung des Labels.",
     "yogurt_quark": "Joghurt und Quark übernehmen die Milch-Bewertung des Labels.",
@@ -419,23 +419,43 @@ for iid, rows in _facts.items():
         it.pop("catchUrl", None)
 (ROOT / "data" / "gear.json").write_text(json.dumps({k: {"text": v["text"], "url": v["sources"][-1]["url"]} for k, v in GEAR.items() if "text" in v}, ensure_ascii=False, indent=1) + "\n")
 
-# Farmed fish: whether a rule prescribes stunning (research/fish-stunning-2026-12-24.json), one sentence with its source.
-# The rule is proven, not what happens in the plant; nothing is said where it is unknown.
-_stun = json.loads((R / "fish-stunning-2026-12-24.json").read_text())
-_rule_url, _say = {r["id"]: r["url"] for r in _stun["rules"]}, _stun["sentences"]
-for p in _stun["products"]:
-    it = _by_id.get(p["id"])
-    if it is None or it.get("fishType") != "farmed":
-        if p["id"] not in C.REPLACED:
-            problems.append(f"fish-stunning: {p['id']} {p['label']} is not a farmed fish of the catalog")
+# Farmed fish and shrimp: no welfare value, but two questions (user, 2026-12-24): is stunning prescribed, does the label
+# set a fixed maximum density? Signs and sentences with their sources: research/fish-stunning-2026-12-24.json and
+# research/fish-density-2026-12-24.json. The rule is proven, not what happens on the farm. Every entry must be listed
+# there, so that a new one is decided and not guessed; mussels have no signs.
+_stun, _dens = (json.loads((R / f"fish-{n}-2026-12-24.json").read_text()) for n in ("stunning", "density"))
+_SIGN = {"ja": "+", "nein": "-", "unbekannt": "?"}
+_stun_of, _dens_of = ({p["id"]: p for p in f["products"]} for f in (_stun, _dens))
+_stun_url = {r["id"]: r["url"] for r in _stun["rules"]}
+_dens_rule, _dens_law = ({r["id"]: r for r in _dens[k]} for k in ("rules", "laws"))
+_FISH_OLD = re.compile(
+    r"Bewertung des Aquatic Life Institute \(0 bis 10, höher ist besser\)[^.]*\.|Eine Punktzahl gibt es dafür nicht\.|Keine Bewertung: .*?\(siehe Fisch und Meeresfrüchte\)\."
+    r"|Ohne Zertifizierung gibt es für Zuchtfisch keine Tierwohl-Bewertung\.|Bio-Fischzucht ist im Tierwohl-Benchmark des Aquatic Life Institute nicht bewertet\."
+    r"|Für Knospe-(?:Lachs|Forellen)[^.]*\.|In Norwegen erlaubt das Gesetz höchstens 25 kg Lachs pro m³\.|Gezeigt ist der Naturland-Wert.*?kaum\.")
+for iid in [*_stun_of, *_dens_of]:
+    if iid not in _by_id and iid not in C.REPLACED:
+        problems.append(f"fish signs: {iid} is not in the catalog")
+for it in items:
+    ali = it.get("aliScore")
+    if it.get("fishType") != "farmed" and ali is None:
         continue
-    if p["id"] in _say["silent"]:
+    st, d = _stun_of.get(it["id"]), _dens_of.get(it["id"])
+    if st and st["sign"] is None:
         continue
-    if p["status"] == "vorgeschrieben":
-        rule = next(k for k in _say["order"] if k in p["by"])
-        it["stunning"] = {"text": f"{_say['text'][rule]} Ob das eingehalten wird, wissen wir nicht.", "url": _rule_url[rule]}
-    elif p["status"] == "nicht vorgeschrieben" and (rule := next((k for k in _say["none"] if k in p["by"]), None)):
-        it["stunning"] = {"text": f"{_say['none'][rule]} Was im Betrieb geschieht, wissen wir nicht.", "url": _rule_url[rule]}
+    if not st or not d:
+        sys.exit(f"farmed fish {it['id']} {it['label']}: add it to research/fish-stunning-2026-12-24.json and research/fish-density-2026-12-24.json")
+    if it.get("points") is not None:
+        sys.exit(f"farmed fish {it['id']} {it['label']} has STS points too")
+    rule, law = _dens_rule[d["rule"]], _dens_law.get(d.get("law"))
+    links = lambda *xs: [{"text": x["text"], **({"url": x["url"]} if x["url"] else {})} for x in xs if x]
+    it["fish"] = {
+        "code": _SIGN[st["sign"]] + _SIGN[rule["sign"]],
+        "stunning": links({"text": st["text"], "url": _stun_url.get(st["rule"])}),
+        "density": links(rule, law),
+    }
+    it["kind"] = "fish"
+    # what the two sentences, or the one on the ALI benchmark, say now
+    it["note"] = re.sub(r"\s+", " ", _FISH_OLD.sub("", it.get("note") or "")).strip() or None
 
 # Availability (research/availability.json, matched entry by entry against the shops' own listings): the listing is the
 # authority for what a shop sells. Listed entries get the links; entries it does not contain are kept in the research
@@ -660,7 +680,7 @@ for i in researched:
     eans = _off.findall(" ".join(i["evidence"] or [])) + [e for l in arts for e in _eans.get(l["url"], [])]
     products.append({k: v for k, v in {
         "id": i["id"], "s": i["store"], "c": i["category"], "l": i["label"], "k": i["kind"], "g": i.get("grade"), "p": i.get("points"),
-        "a": i.get("aliScore"), "gone": i["id"] in _h, "n": sorted({n.strip() for n in names if n.strip() and n.strip() != i["label"]}),
+        "f": (i.get("fish") or {}).get("code"), "gone": i["id"] in _h, "n": sorted({n.strip() for n in names if n.strip() and n.strip() != i["label"]}),
         # sorts, to find a better one of the same kind (lib/better.ts)
         "o": i.get("sorts"),
         "m": _meats(i),
@@ -679,13 +699,14 @@ for i in researched:
 SAME_CODE = {
     "7627538438292",  # Coop: ready meals without a line, Pesto Pasta & Chicken
     "7613404906989",  # Migros: Bio Joghurt, Bio Birchermüesli
+    "7623186672002",  # Migros: black tiger prawns from Vietnam, the M-Classic entry holds shrimp of unknown origin too
     "7610042061704",  # Stalden Choco-Lait: Suisse Garantie read at Migros only for this sort, the Coop entry holds others too
 }
 _codes = {}
 for p in products:
     for e in p.get("e", []):
         _codes.setdefault(e, []).append(p)
-_clash = {k: v for k, v in _codes.items() if len({(p.get("p"), p.get("a")) for p in v}) > 1 and k not in SAME_CODE}
+_clash = {k: v for k, v in _codes.items() if len({(p.get("p"), p.get("f")) for p in v}) > 1 and k not in SAME_CODE}
 if _clash:
     sys.exit("one barcode, two ratings: " + "; ".join(f"{e}: " + ", ".join(f"{p['id']} {p['l']} ({p.get('p')})" for p in v) for e, v in _clash.items()))
 (ROOT / "data" / "scan-products.json").write_text(json.dumps(products, ensure_ascii=False, separators=(",", ":")) + "\n")

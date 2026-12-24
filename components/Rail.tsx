@@ -13,7 +13,6 @@ export function Rail({
   frac,
   floor = false,
   estimate = false,
-  kind = "sts",
   size = 34,
 }: {
   animal: AnimalKey;
@@ -21,13 +20,12 @@ export function Rail({
   frac: number;
   floor?: boolean;
   estimate?: boolean;
-  kind?: "sts" | "ali";
   size?: number;
 }) {
   const f = Math.min(1, Math.max(0, frac));
   return (
     <div className="relative" style={{ height: size }} aria-hidden>
-      <Bands kind={kind} />
+      <Bands />
       {floor && (
         <div
           className="absolute right-0 border-t-2 border-dashed border-ink/30"
@@ -41,10 +39,7 @@ export function Rail({
   );
 }
 
-function Bands({ kind }: { kind: "sts" | "ali" }) {
-  if (kind === "ali") {
-    return <div className="absolute bottom-0 h-[3px] w-full rounded-full bg-ink/20" />;
-  }
+function Bands() {
   let prev = 0;
   const bands = GRADE_THRESHOLDS.map((t) => {
     const w = (t.maxPoints - prev) / POINTS_MAX;
@@ -66,7 +61,7 @@ export function Scale({ animal, law }: { animal: AnimalKey; law?: number }) {
   return (
     <div className="text-[12.5px] leading-tight text-muted">
       <div className="relative h-[34px]">
-        <Bands kind="sts" />
+        <Bands />
         <div className="absolute bottom-[3px] right-0" aria-hidden>
           <AnimalGlyph animal={animal} size={28} />
         </div>

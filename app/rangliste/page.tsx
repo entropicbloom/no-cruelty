@@ -5,7 +5,7 @@ import { ScoreBox } from "../../components/ScoreBox";
 import { STORE_LOGO } from "../../components/StoreLogos";
 import { OVERALL, named, others, overallView, slugOf } from "../../lib/overall";
 import { SITE_NAME, pageMetadata } from "../../lib/seo";
-import { STORES } from "../../lib/shop";
+import { FISH_NOTE, STORES } from "../../lib/shop";
 
 export const metadata = pageMetadata({
   title: `Ranglisten über alle Läden · ${SITE_NAME}`,
@@ -38,7 +38,7 @@ export default function OverallIndex() {
       <h2 className="mt-9 text-[15px] font-medium text-muted">Alle Läden im Vergleich, das Beste pro Gruppe</h2>
       <ul className="mt-1 divide-y divide-line">
         {OVERALL.map((c) => {
-          const { best } = overallView(c.id)!;
+          const { best, signs } = overallView(c.id)!;
           return (
             <li key={c.id}>
               <Link href={`/rangliste/${slugOf(c)}`} className="flex items-center gap-3 py-3">
@@ -46,11 +46,11 @@ export default function OverallIndex() {
                 <span className="min-w-0 flex-1">
                   <span className="block text-[17px] font-medium leading-snug">{c.name}</span>
                   <span className="block text-[13.5px] leading-snug text-muted">
-                    {named(best[0])}
-                    {best.length > 1 && ` und ${others(best.length - 1)}`}
+                    {signs ? FISH_NOTE : named(best[0])}
+                    {!signs && best.length > 1 && ` und ${others(best.length - 1)}`}
                   </span>
                 </span>
-                <ScoreBox grade={best[0].grade} points={best[0].points} aliScore={best[0].aliScore} floor={best[0].kind === "floor"} />
+                {!signs && <ScoreBox grade={best[0].grade} points={best[0].points} floor={best[0].kind === "floor"} />}
               </Link>
             </li>
           );

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CategoryGlyph } from "../../../components/Animals";
 import BackLink from "../../../components/BackLink";
+import { FishLegend } from "../../../components/FishSigns";
 import { A, Items } from "../../../components/Ranking";
 import { Scale } from "../../../components/Rail";
 import { JsonLd } from "../../../components/JsonLd";
@@ -11,6 +12,7 @@ import {
   bestTitle,
   CATEGORIES,
   CH_LAW_POINTS,
+  FISH_HEAD,
   STORES,
   catalog,
   MIN_INDEXED,
@@ -54,7 +56,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
   if (!store || !view) notFound();
   const { cat } = view;
 
-  const { ranked: items, sts, ali, plant, estimated, wild, unrated, best, rest } = ranking(itemsOf(store.id, view));
+  const { ranked: items, sts, farmed, plant, estimated, wild, unrated, best, rest } = ranking(itemsOf(store.id, view));
   const sorts = view.sort ? [] : [...sortsWithItems(store.id, cat.id), ...relatedSorts(store.id, cat.id)];
   const note = catalog.categoryNotes[cat.id];
   const usedSources = [...new Set(items.map((i) => i.sourceId).filter(Boolean))] as string[];
@@ -90,15 +92,16 @@ export default function RankingPage({ params }: { params: { store: string; categ
 
       {rest.length > 0 && (
         <section className="mt-7">
-          <h2 className="mb-2 text-[15px] font-medium text-muted">{sts.length ? "Weitere, nach Tierwohl" : "Weitere Zertifikate"}</h2>
+          <h2 className="mb-2 text-[15px] font-medium text-muted">Weitere, nach Tierwohl</h2>
           <Items items={rest} />
         </section>
       )}
 
-      {sts.length > 0 && ali.length > 0 && (
-        <section className="mt-7">
-          <h2 className="mb-2 text-[15px] font-medium text-muted">Zuchtfisch nach Zertifikat</h2>
-          <Items items={ali} />
+      {farmed.length > 0 && (
+        <section className={best.length ? "mt-7" : "mt-5"}>
+          <h2 className="text-[15px] font-medium text-muted">Zuchtfisch, ohne Tierwohl-Wert</h2>
+          <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">{FISH_HEAD}</p>
+          <Items items={farmed} />
         </section>
       )}
 
@@ -139,9 +142,9 @@ export default function RankingPage({ params }: { params: { store: string; categ
         </section>
       )}
 
-      {(sts.length > 0 || ali.length > 0 || estimated.length > 0) && (
+      {(sts.length > 0 || farmed.length > 0 || estimated.length > 0) && (
         <details className="mt-10 border-t border-line pt-3">
-          <summary className="cursor-pointer text-[15px] font-medium">So liest du den Tierwohl-Wert</summary>
+          <summary className="cursor-pointer text-[15px] font-medium">{sts.length || estimated.length ? "So liest du den Tierwohl-Wert" : "So liest du die Zeichen"}</summary>
           {(sts.length > 0 || estimated.length > 0) && (
             <>
               <p className="mt-1 text-[14px] leading-snug text-muted">
@@ -154,11 +157,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
               </div>
             </>
           )}
-          {ali.length > 0 && (
-            <p className="mt-2 text-[14px] leading-snug text-muted">
-              Zuchtfisch: Punkte von 0 bis 10 für die Tierwohl-Vorgaben des Zertifikats (Aquatic Life Institute). Mehr ist besser.
-            </p>
-          )}
+          {farmed.length > 0 && <FishLegend />}
         </details>
       )}
 
@@ -210,13 +209,13 @@ export default function RankingPage({ params }: { params: { store: string; categ
           data={{
             "@context": "https://schema.org",
             "@type": "ItemList",
-            name: `${view.name} bei ${store.name}, nach Tierwohl sortiert`,
+            name: `${view.name} bei ${store.name}${sts.length ? ", nach Tierwohl sortiert" : ""}`,
             url: `${SITE}/${store.id}/${view.id}`,
             inLanguage: "de-CH",
             dateModified: standDate(store.id, cat.id),
-            itemListOrder: "https://schema.org/ItemListOrderDescending",
+            itemListOrder: `https://schema.org/${sts.length ? "ItemListOrderDescending" : "ItemListUnordered"}`,
             numberOfItems: items.length,
-            itemListElement: [...best, ...rest, ...(sts.length ? ali : []), ...plant, ...estimated, ...wild, ...unrated].map((it, i) => ({
+            itemListElement: [...best, ...rest, ...farmed, ...plant, ...estimated, ...wild, ...unrated].map((it, i) => ({
               "@type": "ListItem",
               position: i + 1,
               name: it.label,

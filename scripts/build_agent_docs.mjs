@@ -25,12 +25,13 @@ const KIND = {
   mapped:
     "Bewertet als: Eigenmarke, die die Quelle nicht einzeln bewertet. Gezeigt ist die Bewertung des zertifizierten Labels, das die Marke trägt (Zuordnung durch dieses Projekt, nicht durch den STS).",
   derived:
-    "Abgeleitet: Bewertung des Rohstoffs übernommen (Milch für Milchprodukte, Fleisch der enthaltenen Tierart für Wurst, bei Mischungen die schlechteste Tierart, Eier für Teigwaren und Mayonnaise, bei Fertigprodukten, Asia-Gerichten, Babynahrung, Glace, Milchgetränken, Süssem und Gebäck die schlechteste Hauptzutat mit angegebener Herkunft; enthält ein Produkt Fleisch, zählt nur das Fleisch). Dieselbe Art haben auch Zuchtfisch und Meeresfrüchte, bewertet über ihr Zertifikat (ALI-Benchmark), und Truthahn und Lamm, bewertet über den Standard, den sie erfüllen (STS-Punkte aus der Coop-Tierwohlmatrix 2023).",
+    "Abgeleitet: Bewertung des Rohstoffs übernommen (Milch für Milchprodukte, Fleisch der enthaltenen Tierart für Wurst, bei Mischungen die schlechteste Tierart, Eier für Teigwaren und Mayonnaise, bei Fertigprodukten, Asia-Gerichten, Babynahrung, Glace, Milchgetränken, Süssem und Gebäck die schlechteste Hauptzutat mit angegebener Herkunft; enthält ein Produkt Fleisch, zählt nur das Fleisch). Dieselbe Art haben auch Truthahn und Lamm, bewertet über den Standard, den sie erfüllen (STS-Punkte aus der Coop-Tierwohlmatrix 2023).",
   floor:
-    "Mindestwert: das eigentliche Label ist nicht bewertet. Gezeigt ist der Wert, den die Herkunft mindestens garantiert (Schweizer oder EU-Gesetz, bei Schweizer Bio ohne Knospe RAUS, oder ein Mindeststandard, den der Händler selbst angibt, z. B. Lidl für frisches Geflügel; bei Zuchtfisch der ALI-Wert eines Zertifikats, das das Label vorschreibt). Das tatsächliche Tierwohl kann besser sein, die Punkte sind eine Obergrenze.",
+    "Mindestwert: das eigentliche Label ist nicht bewertet. Gezeigt ist der Wert, den die Herkunft mindestens garantiert (Schweizer oder EU-Gesetz, bei Schweizer Bio ohne Knospe RAUS, oder ein Mindeststandard, den der Händler selbst angibt, z. B. Lidl für frisches Geflügel). Das tatsächliche Tierwohl kann besser sein, die Punkte sind eine Obergrenze.",
   estimate:
     "Geschätzt: die Herkunft oder Haltung des tierischen Rohstoffs ist nicht angegeben oder nicht bewertet. Angenommen ist die Vorgabe, die im Herstellungsland mindestens gilt (Schweizer Gesetz bei Milchprodukten aus der Schweiz, ausser etwas deutet auf importierte Milch hin, und bei Schweizer Fleisch ohne angegebene Tierart, EU-Gesetz für die EU, bei Schweizer Produkten mit möglicherweise importiertem Rohstoff und ohne Angabe, EU-Gesetz auch für Grossbritannien, das der STS nicht bewertet, sonst ausserhalb der EU der STS-Wert für Länder ohne geprüfte Standards, EU-Bio bei Bio-Produkten, die EU-Vorgabe für Freiland- oder Bodenhaltung bei Eiern mit angegebener Haltung ohne Land). Trutenfleisch ist gerechnet wie Poulet. Der STS hat das Produkt nicht bewertet, eine Schätzung hat deshalb keine Stufe und ist nie die beste Wahl.",
   plant: "Ohne tierische Zutat: die Zutatenliste nennt nichts vom Tier, deshalb gibt es keinen Tierwohl-Wert. Woraus ein Aroma besteht, ist meist nicht angegeben.",
+  fish: "Zuchtfisch: kein Tierwohl-Wert. Gezeigt ist, ob die Betäubung vorgeschrieben ist (Gesetz oder Label) und ob das Label eine feste Höchstdichte vorschreibt.",
   none: "Ohne Bewertung: für dieses Produkt gibt es keine Tierwohl-Bewertung der Labels.",
 };
 const CONFIDENCE = {
@@ -65,17 +66,18 @@ const listingText =
 
 // Same ordering as rank() in lib/shop.ts
 const key = (i) =>
-  i.kind === "none" ? 10_000 : i.kind === "plant" ? 4_000 : i.kind === "estimate" ? 5_000 + i.points : i.points != null ? i.points - (i.kind === "floor" ? 0.5 : 0) : i.aliScore != null ? 1000 + (10 - i.aliScore) : 9_000;
+  i.kind === "none" ? 10_000 : isFish(i) ? (i.fish.code === "++" ? 1_000 : 1_001) : i.kind === "plant" ? 4_000 : i.kind === "estimate" ? 5_000 + i.points : i.points != null ? i.points - (i.kind === "floor" ? 0.5 : 0) : 9_000;
 const rank = (items) => [...items].sort((a, b) => key(a) - key(b) || a.label.localeCompare(b.label, "de"));
 const isPlant = (i) => i.kind === "plant";
 const isEst = (i) => i.kind === "estimate";
 const isSts = (i) => i.kind !== "none" && !isEst(i) && i.points != null;
-const isAli = (i) => i.kind !== "none" && i.points == null && i.aliScore != null;
+const isFish = (i) => i.kind === "fish";
+// Same words as FISH_QUESTIONS and SIGN_WORD in lib/base.ts
+const SIGN = { "+": "ja", "-": "nein", "?": "wissen wir nicht" };
+const signs = (i) => `Betäubung vorgeschrieben: ${SIGN[i.fish.code[0]]}, Höchstdichte im Label vorgeschrieben: ${SIGN[i.fish.code[1]]}`;
 
-/** "derived" also covers farmed fish (certificate) and turkey/lamb (standard from the Matrix 2023). */
+/** "derived" also covers turkey/lamb (standard from the Matrix 2023). */
 function kindText(i) {
-  if (i.kind === "derived" && isAli(i))
-    return "Zertifikat: der Fisch trägt ein Zuchtfisch-Zertifikat, dessen Tierwohl-Vorgaben das Aquatic Life Institute bewertet.";
   if (i.kind === "derived" && i.sourceId === "coop-tierwohlmatrix-2023")
     return "Abgeleitet: gezeigt sind die STS-Punkte des Standards oder Rohstoffs unter «Bewertet als», aus der Coop-Tierwohlmatrix 2023, weil der aktuelle Label-Kompass diesen Standard oder diese Tierart nicht bewertet.";
   if (i.sourceId === "essen-mit-herz-2026")
@@ -90,7 +92,7 @@ function score(i) {
     const ws = Math.round(100 * (1 - i.points / catalog.pointsMax));
     return `Tierwohl-Wert ${i.kind === "floor" ? "mindestens " : ""}${ws} von 100 (${i.kind === "floor" ? "höchstens " : ""}${i.points} fehlende STS-Punkte)${g}`;
   }
-  if (isAli(i)) return `${i.kind === "floor" ? "mindestens " : ""}${i.aliScore} von 10 Punkten (ALI-Benchmark, mehr ist besser)`;
+  if (isFish(i)) return signs(i);
   if (i.fairFish) return `${i.fairFish.score} von 10 Punkten bei fair-fish für Fischart und Fangmethode, mit bester Praxis ${i.fairFish.best} (eigene Skala)`;
   return isPlant(i) ? "keine, laut Zutatenliste ohne tierische Zutat" : "keine Bewertung";
 }
@@ -101,13 +103,18 @@ function itemMd(i, place) {
   const add = (k, v) => v && lines.push(`- ${k}: ${v}`);
   add("Bewertung", score(i));
   add("Art der Bewertung", kindText(i));
-  add("Bewertet als", i.ratedAs);
-  if (src) add("Quelle der Bewertung", `${src.name} (${src.publisher}), ${i.sourceUrl ?? src.url}`);
+  if (i.fish) {
+    const rule = (parts) => parts.map((p) => `${p.text}${p.url ? ` Quelle: ${p.url}` : ""}`).join(" ");
+    add("Betäubung", rule(i.fish.stunning));
+    add("Höchstdichte", rule(i.fish.density));
+    if (i.aliScore != null) add("Aquatic Life Institute", `${i.aliScore} von 10 Punkten für ${i.ratedAs}${i.ratedAs === "ASC" ? ", nach dem neuen Standard, der erst ab Mai 2028 für alle Betriebe gilt" : ""}. ${i.sourceUrl}`);
+  }
+  if (!isFish(i)) add("Bewertet als", i.ratedAs);
+  if (src && !isFish(i)) add("Quelle der Bewertung", `${src.name} (${src.publisher}), ${i.sourceUrl ?? src.url}`);
   add("Zuordnung", i.basis && `${i.basis}${i.basisUrl ? ` Beleg: ${i.basisUrl}` : ""}`);
   add("Herkunft", i.origin);
   add("Fangmethode", i.catch);
   add("Quelle zur Fangmethode", i.catchUrl);
-  add("Betäubung", i.stunning && `${i.stunning.text} Quelle: ${i.stunning.url}`);
   add("Beispielprodukte", i.examples);
   add("Weitere Produktnamen", i.search?.replaceAll(" | ", ", "));
   add("Hinweis", i.note);
@@ -142,7 +149,7 @@ const COMPARE = `So vergleichst du zwei Einträge:
 - Bei der Art «floor» (Mindestwert) sind die STS-Punkte eine Obergrenze und der Tierwohl-Wert eine Untergrenze: das Produkt ist mindestens so gut, vielleicht besser. Bei gleichen Punkten steht ein Mindestwert deshalb vor einer festen Bewertung.
 - Bei der Art «estimate» (geschätzt) ist die Herkunft oder Haltung nicht angegeben oder nicht bewertet. Die Annahme steht bei jedem Eintrag, meist ist es das EU-Gesetz. Solche Werte stehen in einer eigenen Liste und taugen nur für einen groben Vergleich.
 - Einträge «ohne Stufe» haben ältere STS-Punkte: aus der Coop-Tierwohlmatrix 2023 oder von Essen mit Herz, Stand Mai 2026. Der STS hat seine Methode seither teils angepasst, der Vergleich mit aktuellen Label-Kompass-Punkten ist nur ungefähr.
-- ALI-Punkte (Zuchtfisch, 0 bis 10, mehr ist besser) sind eine andere Skala und nicht mit STS-Punkten vergleichbar. Sie bewerten, was ein Zertifikat vorschreibt. fair-fish bewertet, wie gut eine Tierart in der Zucht überhaupt leben kann (Lachs und Forelle 0 bis 1 von 10), das ist eine andere Frage.
+- Zuchtfisch hat keinen Tierwohl-Wert. Bei jedem Eintrag steht, ob die Betäubung vorgeschrieben ist und ob das Label eine feste Höchstdichte vorschreibt. Das sind Vorschriften, ob ein Betrieb sie einhält, wissen wir nicht. Aus den zwei Angaben folgt keine Note. Die Punkte des Aquatic Life Institute (0 bis 10) bewerten, was ein Zertifikat vorschreibt, und stehen nur beim Eintrag. fair-fish bewertet, wie gut eine Tierart in der Zucht überhaupt leben kann (Lachs und Forelle 0 bis 1 von 10), das ist eine andere Frage.
 - Wildfang hat keinen Tierwohl-Wert. Wo fair-fish die Fischart mit der angegebenen Fangmethode geprüft hat, steht dessen Punktzahl (0 bis 10) beim Eintrag, sie ist mit den anderen Skalen nicht vergleichbar. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.
 - Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Die Gründe für einen Punktunterschied (Auslauf, Platz, Transport, Schlachtung usw.) stehen auf der Seite des Labels im STS-Label-Kompass, verlinkt bei «Quelle der Bewertung».`;
 
@@ -156,12 +163,12 @@ const write = (rel, text) => {
 };
 
 const index = [];
-const split = (items) => ({ sts: items.filter(isSts), ali: items.filter(isAli), plant: items.filter(isPlant), est: items.filter(isEst), rest: items.filter((i) => !isSts(i) && !isAli(i) && !isPlant(i) && !isEst(i)) });
+const split = (items) => ({ sts: items.filter(isSts), fish: items.filter(isFish), plant: items.filter(isPlant), est: items.filter(isEst), rest: items.filter((i) => !isSts(i) && !isFish(i) && !isPlant(i) && !isEst(i)) });
 
 /** One ranking file: a category, or one of its sorts (x). Returns the ranked items. */
 function writeRanking(s, c, x, list, sorts) {
   const items = rank(list);
-  const { sts, ali, plant, est, rest } = split(items);
+  const { sts, fish, plant, est, rest } = split(items);
   const rel = `${s.id}/${x.id}.md`;
   index.push({ s, c, x, rel, n: items.length });
   const note = catalog.categoryNotes[c.id];
@@ -181,7 +188,7 @@ function writeRanking(s, c, x, list, sorts) {
     for (const [i, p] of places(xs)) parts.push(itemMd(i, ranked ? p : null), "");
   };
   section("Rangliste nach STS-Punkten", sts, true);
-  section("Zuchtfisch nach Zertifikat (ALI-Benchmark)", ali, true);
+  section("Zuchtfisch: was für die Zucht vorgeschrieben ist", fish, false);
   section("Laut Zutatenliste ohne tierische Zutat", plant, false);
   section("Geschätzt, Herkunft oder Haltung nicht angegeben oder nicht bewertet", est, true);
   section("Ohne Tierwohl-Bewertung", rest, false);
@@ -205,11 +212,11 @@ for (const s of stores) {
     const items = writeRanking(s, c, c, ofStore.filter((i) => i.category === c.id || (c.collects && c.sorts.some((x) => i.sorts?.includes(x.id)))), [...sorts, ...related(s, c)]);
     for (const [x, list] of sorts) writeRanking(s, c, x, list, []);
     if (items.length) {
-      const { sts, ali, plant, est, rest } = split(items);
+      const { sts, fish, plant, est, rest } = split(items);
       storeParts.push("", `## ${c.name}`, "", `Details: ${SITE}/${s.id}/${c.id}.md`);
       if (sorts.length) storeParts.push("", `Einzelne Sorten: ${sorts.map(([x, l]) => `[${x.name}](${SITE}/${s.id}/${x.id}.md) (${l.length})`).join(", ")}`);
       if (sts.length) storeParts.push("", "Nach STS-Punkten:", "", table(sts));
-      if (ali.length) storeParts.push("", "Zuchtfisch nach ALI-Benchmark (eigene Skala):", "", table(ali));
+      if (fish.length) storeParts.push("", "Zuchtfisch, was für die Zucht vorgeschrieben ist (kein Tierwohl-Wert):", "", table(fish, false));
       if (plant.length) storeParts.push("", "Laut Zutatenliste ohne tierische Zutat:", "", table(plant, false));
       if (est.length) storeParts.push("", "Geschätzt, Herkunft oder Haltung nicht angegeben oder nicht bewertet:", "", table(est));
       if (rest.length) storeParts.push("", "Ohne Tierwohl-Bewertung:", "", table(rest, false));
@@ -229,10 +236,9 @@ const named = (i) => {
   const hint = [...(i.label.includes(storeName(i)) ? [] : [storeName(i)]), ...(isRegional(i) ? ["nur regional"] : [])];
   return hint.length ? `${i.label} (${hint.join(", ")})` : i.label;
 };
-const number = (i) => `${i.kind === "floor" ? "mindestens " : ""}${isSts(i) ? `${Math.round(100 * (1 - i.points / catalog.pointsMax))} von 100` : `${i.aliScore} von 10`}`;
+const number = (i) => `${i.kind === "floor" ? "mindestens " : ""}${Math.round(100 * (1 - i.points / catalog.pointsMax))} von 100`;
 const value = (items) => {
   const i = items[0];
-  if (!isSts(i)) return `${number(i)} für die Vorgaben des Zertifikats (Aquatic Life Institute)`;
   const basis = items.every((x) => x.ratedAs === i.ratedAs && x.kind === i.kind) ? i.ratedAs : null;
   const own = i.grade && items.every((x) => x.kind === "direct");
   return `${number(i)}${own ? `, «${GRADE[i.grade]}» im STS-Label-Kompass` : basis ? `, bewertet nach ${basis}` : ""}`;
@@ -251,46 +257,48 @@ const outside = (id) => {
 for (const c of categories) {
   if (c.collects) continue;
   const all = catalog.items.filter((i) => i.category === c.id);
-  const { sts, ali } = split(rank(all));
-  const scale = sts.length ? sts : ali;
+  const { sts, fish: farmed } = split(rank(all));
+  // a group without values: the farmed fish with its signs, as in lib/overall.ts
+  const signed = !sts.length, scale = signed ? farmed : sts;
   if (scale.length < 3) continue;
   // among equals: what every branch may have before what only a region has
   const main = scale.map((it, i) => ({ it, i })).sort((a, b) => (tied(a.it, b.it) ? Number(isRegional(a.it)) - Number(isRegional(b.it)) : 0) || a.i - b.i).map((x) => x.it);
-  const best = main.filter((i) => tied(i, main[0]));
+  const best = main.filter((i) => (signed ? i.fish.code === "++" : tied(i, main[0])));
   const here = stores.filter((s) => all.some((i) => i.store === s.id));
   const names = best.slice(0, best.length === 4 ? 4 : 3).map(named);
   const more = best.length - names.length;
   const list = more ? `${names.join(", ")} und ${more} weitere` : listUnd(names);
   const unsure = best.every((i) => i.confidence === "low") ? " (unsicher belegt)" : "";
-  const sentence = `${c.name} bei ${listUnd(here.map((s) => s.name))}: Den höchsten Tierwohl-Wert ${best.length > 1 ? "haben" : "hat"} ${list}, ${best.length > 1 ? "je " : ""}${value(best)}${unsure}.`;
+  const both = best.length ? ` Betäubung und Höchstdichte im Label sind vorgeschrieben bei: ${best.length > 3 ? `${best.slice(0, 3).map(named).join(", ")} und ${best.length - 3} weiteren` : listUnd(best.map(named))}.` : "";
+  const sentence = signed ? `${c.name} bei ${listUnd(here.map((s) => s.name))}: Einen Tierwohl-Wert gibt es nicht.${both}` : `${c.name} bei ${listUnd(here.map((s) => s.name))}: Den höchsten Tierwohl-Wert ${best.length > 1 ? "haben" : "hat"} ${list}, ${best.length > 1 ? "je " : ""}${value(best)}${unsure}.`;
   const slug = slugOf(c);
   overall.push({ c, slug, sentence });
   const cell = (t) => String(t ?? "").replaceAll("|", "/");
-  const fish = sts.length ? ali.length : 0, open = all.length - main.length - fish;
-  const left = [fish && `${fish} mit Zuchtfisch (eigene Skala)`, open && `${open} geschätzte oder nicht bewertete`].filter(Boolean);
+  const fish = signed ? 0 : farmed.length, open = all.length - main.length - fish;
+  const left = [fish && `${fish} mit Zuchtfisch (eigene Liste)`, open && `${open} ${signed ? "ohne diese Zeichen, vor allem Wildfang" : "geschätzte oder nicht bewertete"}`].filter(Boolean);
   const parts = [
-    `# ${c.name} nach Tierwohl: ${here.length} Läden im Vergleich`,
+    `# ${c.name} ${signed ? "und Tierwohl" : "nach Tierwohl"}: ${here.length} Läden im Vergleich`,
     "",
     sentence,
     "",
-    `${main.length} bewertete Labels und Marken, das Beste zuoberst.${left.length ? ` Nicht in dieser Liste, nur in denen der Läden: ${listUnd(left)}.` : ""} Webseite: ${SITE}/rangliste/${slug}. Methode und alle Quellen: ${SITE}/quellen.md`,
+    `${main.length} ${signed ? "Einträge mit Zuchtfisch, zuerst die mit beidem, die übrigen ohne Reihenfolge" : "bewertete Labels und Marken, das Beste zuoberst"}.${left.length ? ` Nicht in dieser Liste, nur in denen der Läden: ${listUnd(left)}.` : ""} Webseite: ${SITE}/rangliste/${slug}. Methode und alle Quellen: ${SITE}/quellen.md`,
     "",
-    "## Das Beste in jedem Laden",
+    signed ? "## Beides vorgeschrieben, nach Laden" : "## Das Beste in jedem Laden",
     "",
-    "| Laden | Label | Tierwohl-Wert | Sortiment Stand | Alle Einträge |",
+    `| Laden | Label | ${signed ? "Vorgeschrieben" : "Tierwohl-Wert"} | Sortiment Stand | Alle Einträge |`,
     "|---|---|---|---|---|",
     ...here.map((s) => {
-      const own = main.filter((i) => i.store === s.id), top = own.filter((i) => tied(i, own[0]));
-      const what = top.length ? `${top.slice(0, 3).map((i) => cell(i.label)).join("; ")}${top.length > 3 ? ` und ${top.length === 4 ? "ein weiteres" : `${top.length - 3} weitere`}` : ""} | ${number(top[0])}` : "kein bewerteter Eintrag | ";
+      const own = main.filter((i) => i.store === s.id), top = own.filter((i) => (signed ? i.fish.code === "++" : tied(i, own[0])));
+      const what = top.length ? `${top.slice(0, 3).map((i) => cell(i.label)).join("; ")}${top.length > 3 ? ` und ${top.length === 4 ? "ein weiteres" : `${top.length - 3} weitere`}` : ""} | ${signed ? "beides" : number(top[0])}` : `${signed ? "keiner mit beidem" : "kein bewerteter Eintrag"} | `;
       return `| ${s.name} | ${what} | ${standOf(s.id, c.id)} | ${SITE}/${s.id}/${c.id}.md |`;
     }),
     ...outside(c.id),
     "",
-    "## Rangliste",
+    signed ? "## Zuchtfisch: was für die Zucht vorgeschrieben ist" : "## Rangliste",
     "",
-    "| Rang | Laden | Label | Tierwohl-Wert | Bewertet als | Quelle der Bewertung | Hinweis | Eintrag |",
-    "|---|---|---|---|---|---|---|---|",
+    ...(signed ? ["| Laden | Label | Betäubung vorgeschrieben | Höchstdichte im Label vorgeschrieben | Hinweis | Eintrag |", "|---|---|---|---|---|---|"] : ["| Rang | Laden | Label | Tierwohl-Wert | Bewertet als | Quelle der Bewertung | Hinweis | Eintrag |", "|---|---|---|---|---|---|---|---|"]),
     ...places(main).map(([i, p]) => {
+      if (signed) return `| ${storeName(i)} | ${cell(i.label)} | ${SIGN[i.fish.code[0]]} | ${SIGN[i.fish.code[1]]} | ${hints(i)} | ${SITE}/${i.store}/${c.id}#${i.id} |`;
       const src = i.sourceId ? sourceById[i.sourceId] : null;
       return `| ${p} | ${storeName(i)} | ${cell(i.label)} | ${number(i)} | ${cell(i.ratedAs ?? i.label)} | ${src ? `[${cell(src.name)}](${i.sourceUrl ?? src.url})` : ""} | ${hints(i)} | ${SITE}/${i.store}/${c.id}#${i.id} |`;
     }),

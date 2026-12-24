@@ -7,6 +7,7 @@ import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop,
 import { betterOption, type Better as BetterOne } from "@/lib/better";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { AnimalGlyph, CameraIcon } from "../components/Animals";
+import { FishSigns } from "@/components/FishSigns";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
 import { Rail } from "../components/Rail";
 import { ScoreBox } from "../components/ScoreBox";
@@ -460,7 +461,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
   }
   const carries = (h: ProductHit) => !!sign && hitSigns(h.product, h.article).includes(sign);
   const logo = sign && labelLogoFor({ label: sign });
-  const same = hits.length > 1 && hits.every((h) => h.product.p === hits[0].product.p && h.product.a === hits[0].product.a && h.product.k === hits[0].product.k) && (hits[0].product.p ?? hits[0].product.a) != null;
+  const same = hits.length > 1 && hits.every((h) => h.product.p === hits[0].product.p && h.product.f === hits[0].product.f && h.product.k === hits[0].product.k) && (hits[0].product.p ?? hits[0].product.f) != null;
   return (
     <div className="flex flex-col gap-3">
       {elsewhere}
@@ -528,28 +529,29 @@ const firstWord = (s: string) => s.toLowerCase().split(/[\s-]/)[0];
 
 /** A product of the rankings: leads to its place there, where reasons and sources stand. Says only what helps in front of the shelf. */
 function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /** the shop named above the card already */ chosen?: StoreId | null }) {
-  const p = hit.product.k === "none" ? { ...hit.product, p: undefined, a: undefined, g: undefined } : hit.product;
+  const p = hit.product.k === "none" ? { ...hit.product, p: undefined, f: undefined, g: undefined } : hit.product;
   const cat = getCategory(p.c);
   const floor = p.k === "floor", estimate = p.k === "estimate";
-  const value = p.p != null ? welfareScore(p.p) / 100 : p.a != null ? p.a / 10 : null;
+  const value = p.p != null ? welfareScore(p.p) / 100 : null;
   const word = p.g
     ? `${floor ? "mindestens " : ""}${GRADE_NAMES[p.g]}`
-    : estimate ? "Geschätzt" : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
+    : estimate ? "Geschätzt" : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
   const Body = p.gone ? "div" : "span"; // the folded part of a `gone` card is no inline content
   const body = (
     <>
-      {p.w ? (
+      {p.w || p.f ? (
         <span className={`flex shrink-0 justify-center ${big ? "w-[68px]" : "w-14"}`}>
           <AnimalGlyph animal="fish" size={big ? 52 : 42} />
         </span>
       ) : (
-        <ScoreBox grade={p.g} points={p.p} aliScore={p.a} floor={floor} estimate={estimate} big={big} />
+        <ScoreBox grade={p.g} points={p.p} floor={floor} estimate={estimate} big={big} />
       )}
       <Body className="min-w-0 flex-1">
         <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{hit.article}</span>
         {/* the entry it counts to, where the article's name does not show the brand */}
         {firstWord(hit.article) !== firstWord(p.l) && <span className="block text-[14px] leading-snug text-muted">{p.l}</span>}
+        {p.f && <FishSigns code={p.f} className="mt-0.5" />}
         {(word || shop) && (
           <span className="mt-0.5 block text-[14px] text-muted">
             {word && <span className="font-medium" style={{ color: p.g ? GRADE_TEXT[p.g] : undefined }}>{word}</span>}
@@ -559,7 +561,7 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
         )}
         {big && value != null && cat && (
           <span className="mt-1.5 block">
-            <Rail animal={ratedAnimal(p.c, p.sp, p.a)} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />
+            <Rail animal={ratedAnimal(p.c, p.sp, p.k)} frac={value} floor={floor} estimate={estimate} size={24} />
           </span>
         )}
         {p.gone && (

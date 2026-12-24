@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CategoryGlyph } from "../../../components/Animals";
 import BackLink from "../../../components/BackLink";
+import { FishLegend } from "../../../components/FishSigns";
 import { JsonLd } from "../../../components/JsonLd";
 import { Scale } from "../../../components/Rail";
 import { A, Items } from "../../../components/Ranking";
@@ -9,7 +10,7 @@ import { ScoreBox } from "../../../components/ScoreBox";
 import { STORE_LOGO } from "../../../components/StoreLogos";
 import { OVERALL, answer, brief, categoryBySlug, elsewhere, elsewhereTitle, listDe, others, overallView, slugOf, standText } from "../../../lib/overall";
 import { SITE, pageMetadata, sourcesOf, verdictText } from "../../../lib/seo";
-import { CH_LAW_POINTS, GRADE_NAMES, catalog, getStore, welfareScore } from "../../../lib/shop";
+import { CH_LAW_POINTS, FISH_HEAD, GRADE_NAMES, catalog, getStore, welfareScore } from "../../../lib/shop";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => OVERALL.map((c) => ({ gruppe: slugOf(c) }));
@@ -23,7 +24,7 @@ export function generateMetadata({ params }: { params: { gruppe: string } }) {
   const o = load(params.gruppe);
   if (!o) return {};
   return pageMetadata({
-    title: `${o.view.name} nach Tierwohl: ${o.stores.length} Läden im Vergleich`,
+    title: `${o.view.name} ${o.signs ? "und Tierwohl" : "nach Tierwohl"}: ${o.stores.length} Läden im Vergleich`,
     description: brief(o),
     path: `/rangliste/${params.gruppe}`,
     markdown: `/rangliste/${params.gruppe}.md`,
@@ -33,14 +34,14 @@ export function generateMetadata({ params }: { params: { gruppe: string } }) {
 export default function OverallPage({ params }: { params: { gruppe: string } }) {
   const o = load(params.gruppe);
   if (!o) notFound();
-  const { view, main, shown, stores, perStore, fish, open } = o;
+  const { view, signs, main, shown, stores, perStore, fish, open } = o;
   const outside = elsewhere(view.id);
   const hidden = main.length - shown.length;
   const without = perStore.filter((x) => !x.best.length).map((x) => x.store.name);
   const left = [
     hidden > 0 && `${hidden} mit tieferem Wert`,
-    fish > 0 && `${fish} mit Zuchtfisch (eigene Skala)`,
-    open > 0 && `${open} geschätzte oder nicht bewertete`,
+    fish > 0 && `${fish} mit Zuchtfisch (eigene Liste)`,
+    open > 0 && `${open} ${signs ? "ohne diese Zeichen, vor allem Wildfang" : "geschätzte oder nicht bewertete"}`,
   ].filter((x): x is string => !!x);
   const sources = sourcesOf(main);
   const url = `${SITE}/rangliste/${params.gruppe}`;
@@ -49,14 +50,14 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
     <main className="mx-auto w-full max-w-md px-5 pb-16 pt-4">
       <BackLink href="/rangliste">Ranglisten</BackLink>
       <header className="mt-2 flex items-center justify-between gap-4">
-        <h1 className="hyphens-auto text-[32px] font-semibold leading-none tracking-[-0.02em]">{view.name} nach Tierwohl</h1>
+        <h1 className="hyphens-auto text-[32px] font-semibold leading-none tracking-[-0.02em]">{view.name} {signs ? "im Vergleich" : "nach Tierwohl"}</h1>
         <CategoryGlyph animal={view.animal} product={view.product} size={60} />
       </header>
       <p className="mt-4 text-[16px] leading-snug">{answer(o)}</p>
       <p className="mt-1 text-[13.5px] text-muted">Sortiment Stand {standText(o)}.</p>
 
       <section className="mt-7">
-        <h2 className="mb-1 text-[15px] font-medium text-muted">Das Beste in jedem Laden</h2>
+        <h2 className="mb-1 text-[15px] font-medium text-muted">{signs ? "Beides vorgeschrieben" : "Das Beste in jedem Laden"}</h2>
         <ul className="divide-y divide-line">
           {perStore.filter((x) => x.best.length > 0).map(({ store, best: [first, ...more] }) => (
             <li key={store.id}>
@@ -65,14 +66,14 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
                 <img src={STORE_LOGO[store.id]} alt={store.name} className="h-6 w-14 shrink-0 object-contain object-left" />
                 <span className="min-w-0 flex-1 text-[16px] font-medium leading-snug">
                   {first.label}
-                  {more.length > 0 && <span className="block text-[13.5px] font-normal text-muted">und {others(more.length)}, gleich gut</span>}
+                  {more.length > 0 && <span className="block text-[13.5px] font-normal text-muted">und {others(more.length)}{!signs && ", gleich gut"}</span>}
                 </span>
-                <ScoreBox grade={first.grade} points={first.points} aliScore={first.aliScore} floor={first.kind === "floor"} />
+                {!signs && <ScoreBox grade={first.grade} points={first.points} floor={first.kind === "floor"} />}
               </Link>
             </li>
           ))}
         </ul>
-        {without.length > 0 && <p className="mt-2 text-[14px] text-muted">{listDe(without)}: kein bewerteter Eintrag.</p>}
+        {without.length > 0 && <p className="mt-2 text-[14px] text-muted">{listDe(without)}: {signs ? "keiner mit beidem." : "kein bewerteter Eintrag."}</p>}
       </section>
 
       {outside.length > 0 && (
@@ -97,7 +98,7 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
       )}
 
       <section className="mt-8">
-        <h2 className="mb-2 text-[15px] font-medium text-muted">Rangliste über alle Läden</h2>
+        <h2 className="mb-2 text-[15px] font-medium text-muted">{signs ? FISH_HEAD : "Rangliste über alle Läden"}</h2>
         <Items items={shown} shops />
       </section>
 
@@ -115,8 +116,8 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
       </p>
 
       <details className="mt-8 border-t border-line pt-3">
-        <summary className="cursor-pointer text-[15px] font-medium">So liest du den Tierwohl-Wert</summary>
-        {main[0].points != null ? (
+        <summary className="cursor-pointer text-[15px] font-medium">{signs ? "So liest du die Zeichen" : "So liest du den Tierwohl-Wert"}</summary>
+        {!signs ? (
           <>
             <p className="mt-1 text-[14px] leading-snug text-muted">
               0 bis 100, mehr ist besser. 100 ist die Bestwertung des Schweizer Tierschutz STS. Ein «≥» heisst: Das Label selbst ist nicht
@@ -127,10 +128,7 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
             </div>
           </>
         ) : (
-          <p className="mt-1 text-[14px] leading-snug text-muted">
-            Zuchtfisch: 0 bis 10 Punkte für die Tierwohl-Vorgaben des Zertifikats (Aquatic Life Institute), mehr ist besser. Wildfang hat keinen
-            Tierwohl-Wert.
-          </p>
+          <FishLegend />
         )}
       </details>
 
@@ -166,12 +164,12 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
         data={{
           "@context": "https://schema.org",
           "@type": "ItemList",
-          name: `${view.name} nach Tierwohl bei ${listDe(stores.map((s) => s.name))}`,
+          name: `${view.name} ${signs ? "im Vergleich" : "nach Tierwohl"} bei ${listDe(stores.map((s) => s.name))}`,
           description: answer(o),
           url,
           inLanguage: "de-CH",
           dateModified: o.to,
-          itemListOrder: "https://schema.org/ItemListOrderDescending",
+          itemListOrder: `https://schema.org/${signs ? "ItemListUnordered" : "ItemListOrderDescending"}`,
           numberOfItems: shown.length,
           itemListElement: shown.map((it, i) => ({
             "@type": "ListItem",

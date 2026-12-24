@@ -565,7 +565,10 @@
     "asc-farm-fish",
     "asc-species"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "mi0f048c8c",
@@ -577,7 +580,10 @@
     "asc-farm-fish",
     "asc-species"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "mi83097b3a",
@@ -589,7 +595,10 @@
     "asc-farm-fish",
     "asc-species"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "mia41704fe",
@@ -602,7 +611,10 @@
     "asc-farm-fish",
     "asc-species"
    ],
-   "reason": "Norwegen steht im Eintrag nur nach einer älteren Antwort im Migros-Forum zu Sushi-Lachs, nicht nach einer Packung. ASC allein genügt nicht."
+   "reason": "Norwegen steht im Eintrag nur nach einer älteren Antwort im Migros-Forum zu Sushi-Lachs, nicht nach einer Packung. ASC allein genügt nicht.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "miaa8acc6a",
@@ -613,7 +625,10 @@
    "by": [
     "migros-bio"
    ],
-   "reason": "Eigene Regel der Migros für Bio-Lachs und Bio-Forelle: Kopfschlag oder Strom. Zuchtland nicht nötig."
+   "reason": "Eigene Regel der Migros für Bio-Lachs und Bio-Forelle: Kopfschlag oder Strom. Zuchtland nicht nötig.",
+   "sign": "ja",
+   "text": "Migros Bio verlangt bei Lachs und Forelle eine Betäubung mit Kopfschlag oder Strom.",
+   "rule": "migros-bio"
   },
   {
    "id": "mife7b51ca",
@@ -625,7 +640,10 @@
     "asc-farm-shrimp"
    ],
    "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "mi38025304",
@@ -637,7 +655,10 @@
     "asc-farm-shrimp"
    ],
    "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "micb98a649",
@@ -650,7 +671,10 @@
     "asc-species"
    ],
    "reason": "Pangasius mit ASC, Zuchtland nicht genannt. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "mib4d2e284",
@@ -661,7 +685,10 @@
    "by": [
     "ch"
    ],
-   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht."
+   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht.",
+   "sign": "ja",
+   "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+   "rule": "ch"
   },
   {
    "id": "miab945758",
@@ -672,7 +699,10 @@
    "by": [
     "migros-bio"
    ],
-   "reason": "Eigene Regel der Migros für Bio-Lachs und Bio-Forelle: Kopfschlag oder Strom. Zuchtland nicht nötig."
+   "reason": "Eigene Regel der Migros für Bio-Lachs und Bio-Forelle: Kopfschlag oder Strom. Zuchtland nicht nötig.",
+   "sign": "ja",
+   "text": "Migros Bio verlangt bei Lachs und Forelle eine Betäubung mit Kopfschlag oder Strom.",
+   "rule": "migros-bio"
   },
   {
    "id": "mi72b06b6c",
@@ -683,7 +713,10 @@
    "by": [
     "ch"
    ],
-   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht."
+   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht.",
+   "sign": "ja",
+   "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+   "rule": "ch"
   },
   {
    "id": "coe2dabb40",
@@ -697,7 +730,10 @@
     "asc-species"
    ],
    "reason": "Sammeleintrag mit mehreren Arten.",
-   "partly": "Lachs aus Norwegen: vorgeschrieben"
+   "partly": "Lachs aus Norwegen: vorgeschrieben",
+   "sign": "unbekannt",
+   "text": "Der Eintrag umfasst mehrere Arten oder Länder mit verschiedenen Regeln.",
+   "rule": null
   },
   {
    "id": "alb537f5ce",
@@ -711,7 +747,10 @@
     "asc-farm-shrimp"
    ],
    "reason": "Sammeleintrag mit mehreren Arten.",
-   "partly": "Räucherlachs mit GGN: vorgeschrieben"
+   "partly": "Räucherlachs mit GGN: vorgeschrieben",
+   "sign": "unbekannt",
+   "text": "Der Eintrag umfasst mehrere Arten oder Länder mit verschiedenen Regeln.",
+   "rule": null
   },
   {
    "id": "alea3ccddc",
@@ -723,7 +762,10 @@
     "no",
     "ggn"
    ],
-   "reason": "Zucht in Norwegen und GGN laut Eintrag."
+   "reason": "Zucht in Norwegen und GGN laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "al8c970d48",
@@ -734,7 +776,10 @@
    "by": [
     "eu-bio-fish"
    ],
-   "reason": "EU-Bio laut Eintrag. Schlachtung muss den Fisch sofort bewusstlos machen."
+   "reason": "EU-Bio laut Eintrag. Schlachtung muss den Fisch sofort bewusstlos machen.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
   },
   {
    "id": "al8ceaedcc",
@@ -746,7 +791,10 @@
     "asc-farm-shrimp"
    ],
    "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "alf7e575a9",
@@ -755,7 +803,10 @@
    "aliScore": null,
    "status": "unbekannt",
    "by": [],
-   "reason": "Kein Zeichen, Zuchtland nicht genannt."
+   "reason": "Kein Zeichen, Zuchtland nicht genannt.",
+   "sign": "unbekannt",
+   "text": "Weder ein Label noch das Zuchtland ist angegeben.",
+   "rule": null
   },
   {
    "id": "li68181d28",
@@ -768,7 +819,10 @@
     "asc-farm-fish",
     "asc-farm-shrimp"
    ],
-   "reason": "Sammeleintrag mit mehreren Arten und Ländern, keinem Land eindeutig zugeordnet."
+   "reason": "Sammeleintrag mit mehreren Arten und Ländern, keinem Land eindeutig zugeordnet.",
+   "sign": "unbekannt",
+   "text": "Der Eintrag umfasst mehrere Arten oder Länder mit verschiedenen Regeln.",
+   "rule": null
   },
   {
    "id": "li7a8c380c",
@@ -779,7 +833,10 @@
    "by": [
     "eu-bio-fish"
    ],
-   "reason": "EU-Bio laut Eintrag. Schlachtung muss den Fisch sofort bewusstlos machen."
+   "reason": "EU-Bio laut Eintrag. Schlachtung muss den Fisch sofort bewusstlos machen.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
   },
   {
    "id": "liac3552d0",
@@ -790,7 +847,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag."
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "defc70ba4b",
@@ -801,7 +861,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "def0a31e76",
@@ -815,7 +878,10 @@
     "asc-species"
    ],
    "reason": "Der Eintrag nennt Norwegen für Lachs und Forelle zusammen. Die Laschinger-Forelle eines anderen Eintrags stammt aus Dänemark, die Herkunft der Forelle hier ist deshalb zweifelhaft.",
-   "partly": "Lachs aus Norwegen: vorgeschrieben"
+   "partly": "Lachs aus Norwegen: vorgeschrieben",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "de65e1d7e8",
@@ -827,7 +893,10 @@
     "no",
     "eu-bio-fish"
    ],
-   "reason": "Zucht in Norwegen und Bio laut Eintrag."
+   "reason": "Zucht in Norwegen und Bio laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "de1a2590d1",
@@ -840,7 +909,10 @@
     "asc-farm-shrimp"
    ],
    "reason": "Sammeleintrag mit Pangasius, Dorade und Crevetten, Zuchtland nicht genannt. ASC verlangt bei keiner der drei heute eine erlaubte Betäubungsmethode.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "Der Eintrag umfasst mehrere Arten oder Länder mit verschiedenen Regeln.",
+   "rule": null
   },
   {
    "id": "mi36c90d3c",
@@ -851,7 +923,10 @@
    "by": [
     "is"
    ],
-   "reason": "Zucht in Island laut Eintrag."
+   "reason": "Zucht in Island laut Eintrag.",
+   "sign": "ja",
+   "text": "In Island ist vorgeschrieben, Zuchtfische vor dem Entbluten zu betäuben.",
+   "rule": "is"
   },
   {
    "id": "mi94235884",
@@ -863,7 +938,10 @@
     "asc-farm-shrimp",
     "vn"
    ],
-   "reason": "Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung."
+   "reason": "Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung.",
+   "sign": "nein",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "mie45d0358",
@@ -875,7 +953,10 @@
     "asc-farm-shrimp",
     "in"
    ],
-   "reason": "Crevetten aus Indien mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom. Gesetz nur über eine Sekundärquelle."
+   "reason": "Crevetten aus Indien mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom. Gesetz nur über eine Sekundärquelle.",
+   "sign": "nein",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Indien haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "mi0977a5c8",
@@ -888,7 +969,10 @@
     "asc-species",
     "vn"
    ],
-   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung."
+   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung.",
+   "sign": "nein",
+   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "mi8c236168",
@@ -901,7 +985,10 @@
     "asc-species",
     "vn"
    ],
-   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung."
+   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung.",
+   "sign": "nein",
+   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "mib1589b75",
@@ -912,7 +999,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag."
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "mi1b2be6cf",
@@ -923,7 +1013,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag."
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "co94a9f86a",
@@ -934,7 +1027,10 @@
    "by": [
     "eu-bio-fish"
    ],
-   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio."
+   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
   },
   {
    "id": "co6bc206be",
@@ -945,7 +1041,10 @@
    "by": [
     "eu-bio-fish"
    ],
-   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio."
+   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
   },
   {
    "id": "coa20fc8a0",
@@ -956,7 +1055,10 @@
    "by": [
     "eu-bio-fish"
    ],
-   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio."
+   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
   },
   {
    "id": "cobc090106",
@@ -969,7 +1071,10 @@
     "naturland-shrimp"
    ],
    "reason": "Bio Suisse verlangt Naturland, Naturland verlangt Betäubung, lässt bei Wirbellosen aber Eis gelten. Naturland steht nicht auf der Packung. Zählt nicht als vorgeschrieben.",
-   "iceAllowed": true
+   "iceAllowed": true,
+   "sign": "nein",
+   "text": "Naturland, das Bio Suisse hier verlangt, lässt bei Crevetten Eis als Betäubung gelten.",
+   "rule": "naturland-shrimp"
   },
   {
    "id": "cod8781973",
@@ -981,7 +1086,10 @@
     "ch",
     "knospe-ch"
    ],
-   "reason": "Schweizer Zucht mit Knospe."
+   "reason": "Schweizer Zucht mit Knospe.",
+   "sign": "ja",
+   "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+   "rule": "ch"
   },
   {
    "id": "co627b25db",
@@ -996,7 +1104,10 @@
     "asc-species"
    ],
    "reason": "Herkunft je nach Charge. Norwegen und Färöer sind nur auf einzelnen Packungen belegt (Fotos 2022 bis 2025), die übrigen Artikel nennen kein Zuchtland.",
-   "partly": "Packungen mit Zuchtland Norwegen oder Färöer: vorgeschrieben"
+   "partly": "Packungen mit Zuchtland Norwegen oder Färöer: vorgeschrieben",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "co24ee2dc7",
@@ -1008,7 +1119,10 @@
     "asc-farm-fish",
     "asc-species"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "cof0367235",
@@ -1022,7 +1136,10 @@
     "asc-species"
    ],
    "reason": "Lachs mit ASC, Zuchtland nur für einen Teil der Packungen genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
-   "partly": "Packungen mit Zuchtland Norwegen: vorgeschrieben"
+   "partly": "Packungen mit Zuchtland Norwegen: vorgeschrieben",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "co057a441b",
@@ -1033,7 +1150,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "co063e574f",
@@ -1045,7 +1165,10 @@
     "asc-farm-fish",
     "asc-species"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "cocc576132",
@@ -1056,7 +1179,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag."
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "unbekannt",
+   "text": "In Norwegen ist es vorgeschrieben, Norwegen ist aber nur für alte Packungen belegt.",
+   "rule": "no"
   },
   {
    "id": "co3388d3c3",
@@ -1068,7 +1194,10 @@
     "uk",
     "scot-guidance"
    ],
-   "reason": "Zucht in Schottland laut Eintrag, kein Zeichen. Das Gesetz verlangt nur, vermeidbares Leiden zu vermeiden, der Leitfaden der Regierung empfiehlt die Betäubung. Laut einer Studienarbeit (SLU 2025) erfüllten 2017 78 % der schottischen Lachszuchten die Regeln von RSPCA, die Praxis kann also strenger sein als das Gesetz."
+   "reason": "Zucht in Schottland laut Eintrag, kein Zeichen. Das Gesetz verlangt nur, vermeidbares Leiden zu vermeiden, der Leitfaden der Regierung empfiehlt die Betäubung. Laut einer Studienarbeit (SLU 2025) erfüllten 2017 78 % der schottischen Lachszuchten die Regeln von RSPCA, die Praxis kann also strenger sein als das Gesetz.",
+   "sign": "nein",
+   "text": "In Schottland schreibt das Gesetz die Betäubung bei Fischen nicht ausdrücklich vor, der Leitfaden der Regierung verlangt sie aber.",
+   "rule": "scot-guidance"
   },
   {
    "id": "co06570093",
@@ -1079,7 +1208,10 @@
    "by": [
     "ch"
    ],
-   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht."
+   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht.",
+   "sign": "ja",
+   "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+   "rule": "ch"
   },
   {
    "id": "co4c366a45",
@@ -1090,7 +1222,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "cocd18d508",
@@ -1105,7 +1240,10 @@
     "dk"
    ],
    "reason": "Forelle aus Dänemark mit ASC. Der neue ASC-Standard verlangt die Betäubung bei Forellen seit Mai 2026, der alte sagt nichts dazu. Im dänischen Recht wurde keine Pflicht gefunden.",
-   "partly": "Lachsforelle aus Norwegen: vorgeschrieben"
+   "partly": "Lachsforelle aus Norwegen: vorgeschrieben",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "co0a4ef680",
@@ -1119,7 +1257,10 @@
     "dk",
     "eu"
    ],
-   "reason": "Forelle aus Dänemark mit ASC. Der neue ASC-Standard verlangt die Betäubung bei Forellen seit Mai 2026, der alte sagt nichts dazu. Im dänischen Recht wurde keine Pflicht gefunden. Weitere Herkunft Italien oder nicht genannt."
+   "reason": "Forelle aus Dänemark mit ASC. Der neue ASC-Standard verlangt die Betäubung bei Forellen seit Mai 2026, der alte sagt nichts dazu. Im dänischen Recht wurde keine Pflicht gefunden. Weitere Herkunft Italien oder nicht genannt.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "co00c0db98",
@@ -1131,7 +1272,10 @@
     "asc-farm-shrimp",
     "vn"
    ],
-   "reason": "Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung."
+   "reason": "Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung.",
+   "sign": "nein",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "co387205e9",
@@ -1144,7 +1288,10 @@
     "ec"
    ],
    "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Recht in Ecuador nicht geklärt, Madagaskar nicht geprüft.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "cod4df3995",
@@ -1156,7 +1303,10 @@
     "asc-farm-shrimp"
    ],
    "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "co25b33675",
@@ -1169,7 +1319,10 @@
     "asc-species",
     "vn"
    ],
-   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung."
+   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung.",
+   "sign": "nein",
+   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "co7820bc5c",
@@ -1182,7 +1335,10 @@
     "asc-species",
     "vn"
    ],
-   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung."
+   "reason": "Pangasius aus Vietnam mit ASC. ASC verlangt erlaubte Betäubungsmethoden bei Pangasius erst ab Mai 2028, das Gesetz nennt keine Betäubung.",
+   "sign": "nein",
+   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "co37bb33a5",
@@ -1194,7 +1350,10 @@
     "asc-farm-fish",
     "asc-species"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "cod0717930",
@@ -1206,7 +1365,10 @@
     "asc-farm-shrimp"
    ],
    "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "co87332226",
@@ -1218,7 +1380,10 @@
     "no",
     "eu-bio-fish"
    ],
-   "reason": "Zucht in Norwegen und Bio laut Eintrag."
+   "reason": "Zucht in Norwegen und Bio laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "co1359c0f1",
@@ -1230,7 +1395,10 @@
     "asc-farm-fish",
     "asc-species"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "co8c36beaf",
@@ -1244,7 +1412,10 @@
     "asc-species"
    ],
    "reason": "Lachs mit ASC, Zuchtland nur für einen Teil der Packungen genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
-   "partly": "Packungen mit Zuchtland Norwegen: vorgeschrieben"
+   "partly": "Packungen mit Zuchtland Norwegen: vorgeschrieben",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "co498ccd76",
@@ -1256,7 +1427,10 @@
     "asc-farm-fish",
     "asc-species"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "co06137b92",
@@ -1268,7 +1442,10 @@
     "asc-farm-fish",
     "asc-species"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "al0ebbcdbf",
@@ -1279,7 +1456,10 @@
    "by": [
     "ggn"
    ],
-   "reason": "GGN auf der Packung. Das polnische Gesetz wird nicht gebraucht."
+   "reason": "GGN auf der Packung. Das polnische Gesetz wird nicht gebraucht.",
+   "sign": "ja",
+   "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten.",
+   "rule": "ggn"
   },
   {
    "id": "al2637014d",
@@ -1291,7 +1471,10 @@
     "no",
     "ggn"
    ],
-   "reason": "Zucht in Norwegen und GGN laut Eintrag."
+   "reason": "Zucht in Norwegen und GGN laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "al40a7982a",
@@ -1302,7 +1485,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "alc76955a0",
@@ -1313,7 +1499,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag."
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "al7192341f",
@@ -1324,7 +1513,10 @@
    "by": [
     "eu-bio-fish"
    ],
-   "reason": "EU-Bio laut Zeichen auf der Packung (Open Food Facts). Schlachtung muss den Fisch sofort bewusstlos machen."
+   "reason": "EU-Bio laut Zeichen auf der Packung (Open Food Facts). Schlachtung muss den Fisch sofort bewusstlos machen.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
   },
   {
    "id": "al96e78ee8",
@@ -1337,7 +1529,10 @@
     "asc-species"
    ],
    "reason": "Pangasius mit ASC, Zuchtland nicht genannt. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "al1c2ba09a",
@@ -1350,7 +1545,10 @@
     "asc-species"
    ],
    "reason": "Tilapia mit ASC, Zuchtland nicht genannt. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC verlangt es bei Tilapia erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "li8baea44f",
@@ -1361,7 +1559,10 @@
    "by": [
     "fo"
    ],
-   "reason": "Zucht auf den Färöern laut Eintrag. Gesetz im Original gelesen."
+   "reason": "Zucht auf den Färöern laut Eintrag. Gesetz im Original gelesen.",
+   "sign": "ja",
+   "text": "Auf den Färöern ist vorgeschrieben, Zuchtfische vor dem Schlachten zu betäuben, ausser sie sterben sofort.",
+   "rule": "fo"
   },
   {
    "id": "licaaa7814",
@@ -1374,7 +1575,10 @@
     "ec"
    ],
    "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Recht in Ecuador nicht geklärt.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "libe48f4b1",
@@ -1385,7 +1589,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "de0c6dc8f2",
@@ -1398,7 +1605,10 @@
     "asc-species",
     "dk"
    ],
-   "reason": "Forelle aus Dänemark mit ASC. Der neue ASC-Standard verlangt die Betäubung bei Forellen seit Mai 2026, der alte sagt nichts dazu. Im dänischen Recht wurde keine Pflicht gefunden."
+   "reason": "Forelle aus Dänemark mit ASC. Der neue ASC-Standard verlangt die Betäubung bei Forellen seit Mai 2026, der alte sagt nichts dazu. Im dänischen Recht wurde keine Pflicht gefunden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "de0b28b52f",
@@ -1409,7 +1619,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann."
+   "reason": "Zucht in Norwegen laut Eintrag. ASC allein würde nicht genügen, weil der Betrieb noch nach dem alten Standard geprüft sein kann.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "ded857f5a6",
@@ -1418,7 +1631,10 @@
    "aliScore": null,
    "status": "unbekannt",
    "by": [],
-   "reason": "Kein Zeichen und kein Zuchtland im Eintrag. Das Packungsfoto bei Open Food Facts zeigt am linken Rand ein angeschnittenes gelbes Zeichen, das wie GGN aussieht. Bestätigt es sich, wäre die Betäubung vorgeschrieben."
+   "reason": "Kein Zeichen und kein Zuchtland im Eintrag. Das Packungsfoto bei Open Food Facts zeigt am linken Rand ein angeschnittenes gelbes Zeichen, das wie GGN aussieht. Bestätigt es sich, wäre die Betäubung vorgeschrieben.",
+   "sign": "unbekannt",
+   "text": "Weder ein Label noch das Zuchtland ist angegeben.",
+   "rule": null
   },
   {
    "id": "al160ea274",
@@ -1430,7 +1646,10 @@
     "no",
     "ggn"
    ],
-   "reason": "Zucht in Norwegen und GGN laut Eintrag."
+   "reason": "Zucht in Norwegen und GGN laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "alce326152",
@@ -1441,7 +1660,10 @@
    "by": [
     "ggn"
    ],
-   "reason": "GGN laut Eintrag (Verlässlichkeit des Eintrags: low). Zuchtland nicht genannt."
+   "reason": "GGN laut Eintrag (Verlässlichkeit des Eintrags: low). Zuchtland nicht genannt.",
+   "sign": "ja",
+   "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten.",
+   "rule": "ggn"
   },
   {
    "id": "al7d67830f",
@@ -1452,7 +1674,10 @@
    "by": [
     "ggn"
    ],
-   "reason": "GGN laut Eintrag (Verlässlichkeit des Eintrags: low). Zuchtland nicht genannt."
+   "reason": "GGN laut Eintrag (Verlässlichkeit des Eintrags: low). Zuchtland nicht genannt.",
+   "sign": "ja",
+   "text": "GLOBALG.A.P. (GGN) verlangt eine wirksame Betäubung vor dem Schlachten.",
+   "rule": "ggn"
   },
   {
    "id": "co5ca040c7",
@@ -1463,7 +1688,10 @@
    "by": [
     "eu-bio-fish"
    ],
-   "reason": "EU-Bio laut Zeichen auf der Packung (Open Food Facts). Schlachtung muss den Fisch sofort bewusstlos machen."
+   "reason": "EU-Bio laut Zeichen auf der Packung (Open Food Facts). Schlachtung muss den Fisch sofort bewusstlos machen.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
   },
   {
    "id": "cof19f3404",
@@ -1474,7 +1702,10 @@
    "by": [
     "eu-bio-fish"
    ],
-   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio."
+   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
   },
   {
    "id": "co7a4d4753",
@@ -1485,7 +1716,10 @@
    "by": [
     "eu-bio-fish"
    ],
-   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio."
+   "reason": "Bio heisst mindestens EU-Bio. Dass jede Packung heute die Knospe trägt, ist nicht belegt, darum gilt hier nur die Regel von EU-Bio.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
   },
   {
    "id": "co4afcdd64",
@@ -1497,7 +1731,10 @@
     "eu-bio-fish"
    ],
    "reason": "Die Packung wurde nicht gesehen. Bio heisst mindestens EU-Bio, das deckt den Lachs, nicht die Crevetten.",
-   "partly": "Lachs: vorgeschrieben (EU-Bio)"
+   "partly": "Lachs: vorgeschrieben (EU-Bio)",
+   "sign": "unbekannt",
+   "text": "EU-Bio verlangt es beim Lachs, für die Crevetten wissen wir es nicht.",
+   "rule": "eu-bio-fish"
   },
   {
    "id": "co73781c32",
@@ -1509,7 +1746,8 @@
     "naturland-shrimp"
    ],
    "reason": "Miesmuscheln. Der allgemeine Satz von Naturland nennt \"alle Tiere\", der Teil zu Muscheln nichts. Die Frage passt für Muscheln nicht.",
-   "notAFish": true
+   "notAFish": true,
+   "sign": null
   },
   {
    "id": "co362de9f1",
@@ -1522,7 +1760,10 @@
     "asc-species"
    ],
    "reason": "Pangasius mit ASC, Zuchtland nicht genannt. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "co15c696e1",
@@ -1534,7 +1775,10 @@
     "asc-farm-shrimp"
    ],
    "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "mi1e9b4826",
@@ -1545,7 +1789,10 @@
    "by": [
     "eu-bio-fish"
    ],
-   "reason": "Lachs \"aus biologischer Aquakultur\" laut Zutatenliste, hergestellt in Deutschland, also EU-Bio."
+   "reason": "Lachs \"aus biologischer Aquakultur\" laut Zutatenliste, hergestellt in Deutschland, also EU-Bio.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
   },
   {
    "id": "mi5aa3a4ea",
@@ -1557,7 +1804,8 @@
     "eu"
    ],
    "reason": "Miesmuscheln. Keine Regel gefunden, die Frage passt für Muscheln nicht.",
-   "notAFish": true
+   "notAFish": true,
+   "sign": null
   },
   {
    "id": "mi8ce27565",
@@ -1569,7 +1817,10 @@
     "asc-farm-shrimp"
    ],
    "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "mi3e4a3610",
@@ -1581,7 +1832,10 @@
     "asc-farm-shrimp"
    ],
    "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "mib46faf8c",
@@ -1593,7 +1847,10 @@
     "asc-farm-shrimp",
     "vn"
    ],
-   "reason": "Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung."
+   "reason": "Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung.",
+   "sign": "nein",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "mi39fccf07",
@@ -1604,7 +1861,10 @@
    "by": [
     "no"
    ],
-   "reason": "Zucht in Norwegen laut Eintrag."
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "mice4cc047",
@@ -1617,7 +1877,10 @@
     "asc-species",
     "dk"
    ],
-   "reason": "Forelle aus Dänemark mit ASC. Der neue ASC-Standard verlangt die Betäubung bei Forellen seit Mai 2026, der alte sagt nichts dazu. Im dänischen Recht wurde keine Pflicht gefunden."
+   "reason": "Forelle aus Dänemark mit ASC. Der neue ASC-Standard verlangt die Betäubung bei Forellen seit Mai 2026, der alte sagt nichts dazu. Im dänischen Recht wurde keine Pflicht gefunden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "mi257bf736",
@@ -1628,7 +1891,10 @@
    "by": [
     "ch"
    ],
-   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht."
+   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht.",
+   "sign": "ja",
+   "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+   "rule": "ch"
   },
   {
    "id": "mid3ae74bd",
@@ -1641,7 +1907,10 @@
     "asc-species",
     "id"
    ],
-   "reason": "Tilapia aus Indonesien mit ASC. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028. Gesetz nur über eine Sekundärquelle."
+   "reason": "Tilapia aus Indonesien mit ASC. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028. Gesetz nur über eine Sekundärquelle.",
+   "sign": "nein",
+   "text": "ASC verlangt es bei Tilapia erst ab Mai 2028, und im Gesetz von Indonesien haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "mi4357d2c6",
@@ -1653,7 +1922,10 @@
     "no",
     "ggn"
    ],
-   "reason": "Zucht in Norwegen und GGN laut Eintrag."
+   "reason": "Zucht in Norwegen und GGN laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
   },
   {
    "id": "mi0dba162c",
@@ -1665,7 +1937,10 @@
     "asc-farm-fish",
     "asc-species"
    ],
-   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden."
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
   },
   {
    "id": "mic3bf0f29",
@@ -1677,7 +1952,10 @@
     "asc-farm-shrimp"
    ],
    "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
-   "certificateRequires": false
+   "certificateRequires": false,
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
   },
   {
    "id": "mi5ad78e9f",
@@ -1688,11 +1966,469 @@
    "by": [
     "ch"
    ],
-   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht."
+   "reason": "Zucht in der Schweiz laut Eintrag. Angenommen ist die Schlachtung in der Schweiz, der Eintrag nennt nur die Zucht.",
+   "sign": "ja",
+   "text": "In der Schweiz ist vorgeschrieben, Fische vor dem Töten zu betäuben.",
+   "rule": "ch"
+  },
+  {
+   "id": "mif6e7b136",
+   "store": "migros",
+   "label": "Anna's Best Dim Sum Sea Treasure mit Crevetten aus Vietnam",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-shrimp",
+    "vn"
+   ],
+   "reason": "Crevetten aus Vietnam mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, das Gesetz nennt keine Betäubung.",
+   "sign": "nein",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-shrimp"
+  },
+  {
+   "id": "mic5c0088d",
+   "store": "migros",
+   "label": "Anna's Best Gyoza Shrimp und Dim Sum Shrimps & Gemüse mit Crevetten aus Vietnam",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-shrimp",
+    "asc-farm-fish",
+    "asc-species",
+    "vn"
+   ],
+   "reason": "Crevetten und Pangasius aus Vietnam mit ASC. Bei Crevetten verlangt ASC keine Betäubung, bei Pangasius erlaubte Methoden erst ab Mai 2028, das Gesetz nennt keine Betäubung.",
+   "sign": "nein",
+   "text": "ASC verlangt es bei Crevetten nicht und bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "mi865b584b",
+   "store": "migros",
+   "label": "Asia Snacks mit Crevetten und Pangasius aus Vietnam",
+   "aliScore": 7.95,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "asc-farm-shrimp",
+    "asc-farm-fish",
+    "asc-species",
+    "vn"
+   ],
+   "reason": "Crevetten und Pangasius aus Vietnam mit ASC. Bei Crevetten verlangt ASC keine Betäubung, bei Pangasius erlaubte Methoden erst ab Mai 2028, das Gesetz nennt keine Betäubung.",
+   "sign": "nein",
+   "text": "ASC verlangt es bei Crevetten nicht und bei Pangasius erst ab Mai 2028, und im Gesetz von Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "co31d46804",
+   "store": "coop",
+   "label": "Zenbu Sushi Snack",
+   "aliScore": 7.95,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
+  },
+  {
+   "id": "al8505bcfb",
+   "store": "aldi",
+   "label": "Urban Bites Smoked Salmon Bowl",
+   "aliScore": 7.95,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
+  },
+  {
+   "id": "li0fffe4d2",
+   "store": "lidl",
+   "label": "Lidl Sushi Wraps Lachs",
+   "aliScore": 7.95,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
+  },
+  {
+   "id": "li31e4117e",
+   "store": "lidl",
+   "label": "Deluxe ASC Räucherlachs mit Pistazien",
+   "aliScore": 7.95,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
+  },
+  {
+   "id": "miac7f160e",
+   "store": "migros",
+   "label": "Migros Sélection Lachs Tataki",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
+  },
+  {
+   "id": "co5cc7ebb8",
+   "store": "coop",
+   "label": "Betty Bossi Salmone al Limone",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "no"
+   ],
+   "reason": "Zucht in Norwegen laut Eintrag.",
+   "sign": "ja",
+   "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
+   "rule": "no"
+  },
+  {
+   "id": "mifce42faf",
+   "store": "migros",
+   "label": "Sushi Mania Sushi Corner Poké Bowl Shrimp",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
+  },
+  {
+   "id": "co5248888b",
+   "store": "coop",
+   "label": "Zenbu Onigiri Shrimp",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
+  },
+  {
+   "id": "li89b6fedb",
+   "store": "lidl",
+   "label": "Snack Day Chips mit Crevetten",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
+  },
+  {
+   "id": "mi941471a9",
+   "store": "migros",
+   "label": "Anna's Best Shrimp Appetizers",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-shrimp"
+   ],
+   "reason": "Crevetten mit ASC. ASC erlaubt das Töten im Eisbad ohne Strom, verlangt also keine Betäubung vorher. Zuchtland nicht genannt, das Gesetz dort ist also offen.",
+   "sign": "unbekannt",
+   "text": "ASC erlaubt bei Crevetten das Töten im Eisbad ohne Betäubung. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-shrimp"
+  },
+  {
+   "id": "mif738358d",
+   "store": "migros",
+   "label": "Sushi Mania Sushi Corner Lachs-Sushi",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "mi76ccc691",
+   "store": "migros",
+   "label": "Sushi Mania Sushi Corner Bowls mit Lachs",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "lia392c105",
+   "store": "lidl",
+   "label": "Sushi4You Onigiri Lachs Edamame",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "lidef02e83",
+   "store": "lidl",
+   "label": "Nonna Mia Ravioli al Salmone",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "mi9185179d",
+   "store": "migros",
+   "label": "M-Budget ASC Lachs",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "co8ec20410",
+   "store": "coop",
+   "label": "Qualité & Prix Lasagne Lachs",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "mi04b1c9c2",
+   "store": "migros",
+   "label": "Anna's Best Lachs mit Karottenreis",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "co0e83f180",
+   "store": "coop",
+   "label": "Bell ASC Salmon Filet mariniert",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "co0f3e99e9",
+   "store": "coop",
+   "label": "Qualité & Prix Lachs im Brickteig ASC",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "co53ca889d",
+   "store": "coop",
+   "label": "Betty Bossi Feel Good Lemon Salmon ASC",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Lachs mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt bei Lachs Betäubung, der alte sagt nichts dazu, und bis 30.4.2028 darf noch nach dem alten geprüft werden.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "mi0e34bd9d",
+   "store": "migros",
+   "label": "Pelican ASC Regenbogenforelle",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Forelle mit ASC, Zuchtland nicht genannt. Der neue ASC-Standard verlangt die Betäubung, der alte sagt nichts dazu.",
+   "sign": "unbekannt",
+   "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "co5d27d719",
+   "store": "coop",
+   "label": "Qualité & Prix Sweet Chili Pangasius paniert",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "asc-farm-fish",
+    "asc-species"
+   ],
+   "reason": "Pangasius mit ASC, Zuchtland nicht genannt. ASC verlangt erlaubte Betäubungsmethoden erst ab Mai 2028.",
+   "sign": "unbekannt",
+   "text": "ASC verlangt es bei Pangasius erst ab Mai 2028. Was das Gesetz im Zuchtland verlangt, wissen wir nicht.",
+   "rule": "asc-farm-fish"
+  },
+  {
+   "id": "li7d5e26a7",
+   "store": "lidl",
+   "label": "Deluxe Sushi Japanese Style",
+   "aliScore": 7.95,
+   "status": "unbekannt",
+   "by": [
+    "no",
+    "asc-farm-shrimp",
+    "vn"
+   ],
+   "reason": "Lachs aus Norwegen und Crevetten aus Vietnam in einem Produkt: beim Lachs vorgeschrieben, bei den Crevetten nicht.",
+   "sign": "unbekannt",
+   "text": "Beim Lachs aus Norwegen ist es Vorschrift, bei Crevetten aus Vietnam haben wir keine Pflicht gefunden.",
+   "rule": "no"
+  },
+  {
+   "id": "mi749f88d7",
+   "store": "migros",
+   "label": "Alnatura Origin Bio-Lachs",
+   "aliScore": null,
+   "status": "vorgeschrieben",
+   "by": [
+    "eu-bio-fish"
+   ],
+   "reason": "Bio-Lachs, mindestens EU-Bio.",
+   "sign": "ja",
+   "text": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind.",
+   "rule": "eu-bio-fish"
+  },
+  {
+   "id": "lib03b60de",
+   "store": "lidl",
+   "label": "Blueyou Bio Black Tiger Garnelen",
+   "aliScore": null,
+   "status": "unbekannt",
+   "by": [
+    "eu-bio-shrimp"
+   ],
+   "reason": "Bio-Crevetten, das Bio-Zeichen ist nicht näher bestimmt. Zuchtland nicht genannt.",
+   "sign": "unbekannt",
+   "text": "Welches Bio-Label die Zucht hat, wissen wir nicht.",
+   "rule": null
+  },
+  {
+   "id": "li9b520ce3",
+   "store": "lidl",
+   "label": "Fisher's Choice Bio Crevettenspiesse",
+   "aliScore": null,
+   "status": "unbekannt",
+   "by": [
+    "eu-bio-shrimp",
+    "ec"
+   ],
+   "reason": "Bio-Crevetten aus Ecuador, das Bio-Zeichen ist nicht näher bestimmt. Recht in Ecuador nicht geklärt.",
+   "sign": "unbekannt",
+   "text": "Welches Bio-Label die Zucht hat, wissen wir nicht.",
+   "rule": null
+  },
+  {
+   "id": "al17801f00",
+   "store": "aldi",
+   "label": "Almare Lachsforellenfilet frisch",
+   "aliScore": null,
+   "status": "unbekannt",
+   "by": [],
+   "reason": "Kein Zeichen, Zuchtland nicht genannt.",
+   "sign": "unbekannt",
+   "text": "Weder ein Label noch das Zuchtland ist angegeben.",
+   "rule": null
+  },
+  {
+   "id": "li27aa132e",
+   "store": "lidl",
+   "label": "nautica Schottischer Räucherlachs",
+   "aliScore": null,
+   "status": "nicht vorgeschrieben",
+   "by": [
+    "uk",
+    "scot-guidance"
+   ],
+   "reason": "Zucht in Schottland laut Eintrag, kein Zeichen.",
+   "sign": "nein",
+   "text": "In Schottland schreibt das Gesetz die Betäubung bei Fischen nicht ausdrücklich vor, der Leitfaden der Regierung verlangt sie aber.",
+   "rule": "scot-guidance"
   }
  ],
  "sentences": {
-  "about": "One sentence on the product page, for entries with status vorgeschrieben (the first rule of `order` the entry rests on), and for the rules under `none` where nothing is prescribed. It names the rule, not what happens in the plant. `silent`: entries without a sentence, with the reason.",
+  "about": "Text of the first question on the product page, per rule (`text`, `none`); the finished sentence, the sign (ja, nein, unbekannt) and the rule it links to stand at each product. Mussels have no sign: the questions do not fit them.",
   "order": [
    "no",
    "ch",
@@ -1713,9 +2449,6 @@
   },
   "none": {
    "scot-guidance": "In Schottland schreibt das Gesetz die Betäubung bei Fischen nicht ausdrücklich vor, der Leitfaden der Regierung verlangt sie aber."
-  },
-  "silent": {
-   "cocc576132": "nur für alte Packungen belegt"
   }
  }
 }

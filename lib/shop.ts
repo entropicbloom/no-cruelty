@@ -59,36 +59,35 @@ export function relatedSorts(store: StoreId, categoryId: string) {
 /** A sort page with fewer entries than this is no real ranking: reachable, but not for search engines. */
 export const MIN_INDEXED = 3;
 
-/** Best first: STS points ascending, then ALI score descending, then products without an animal ingredient, estimates, unrated last. */
+/** Best first: STS points ascending, then farmed fish (both rules prescribed first, the others in no order), products without an animal ingredient, estimates, unrated last. */
 const sortKey = (i: ShopItem) => {
   if (i.kind === "none") return 10_000;
+  if (i.kind === "fish") return i.fish!.code === "++" ? 1_000 : 1_001;
   if (i.kind === "plant") return 4_000;
   if (i.kind === "estimate") return 5_000 + (i.points ?? 0);
   if (i.points != null) return i.points - (i.kind === "floor" ? 0.5 : 0);
-  if (i.aliScore != null) return 1000 + (10 - i.aliScore);
   return 9_000;
 };
 export function rank(items: ShopItem[]): ShopItem[] {
   return [...items].sort((a, b) => sortKey(a) - sortKey(b) || a.label.localeCompare(b.label, "de"));
 }
 
-/** Ranked items of one page, split as shown: STS-rated, farmed fish (ALI), estimates, wild fish, unrated, and the best choice. */
+/** Ranked items of one page, split as shown: STS-rated, farmed fish, estimates, wild fish, unrated, and the best choice. */
 export function ranking(items: ShopItem[]) {
   const ranked = rank(items);
-  const rated = ranked.filter((i) => i.kind !== "none" && i.kind !== "estimate" && i.kind !== "plant");
-  const sts = rated.filter((i) => i.points != null);
-  const ali = rated.filter((i) => i.points == null && i.aliScore != null);
+  const sts = ranked.filter((i) => i.points != null && i.kind !== "none" && i.kind !== "estimate" && i.kind !== "plant");
+  // Farmed fish: signs instead of a value, so never the best choice of anything
+  const farmed = ranked.filter((i) => i.kind === "fish");
   const estimated = ranked.filter((i) => i.kind === "estimate");
   const plant = ranked.filter((i) => i.kind === "plant");
-  const open = ranked.filter((i) => i.kind === "none" || (i.kind !== "plant" && i.points == null && i.aliScore == null));
+  const open = ranked.filter((i) => i.kind === "none" || (i.kind !== "plant" && i.kind !== "fish" && i.points == null));
   // Wild fish has no score on our scales: own section, the few with a fair-fish score first
   const isWild = (i: ShopItem) => i.fishType === "wild";
   const wild = open.filter(isWild).sort((a, b) => (b.fairFish?.score ?? 0) - (a.fairFish?.score ?? 0));
   const unrated = open.filter((i) => !isWild(i));
   // Best choice: everything tied with the first entry of the main list; never an estimate
-  const main = sts.length ? sts : ali;
-  const best = main.filter((i) => sortKey(i) === sortKey(main[0]));
-  return { ranked, sts, ali, plant, estimated, wild, unrated, main, best, rest: main.slice(best.length) };
+  const best = sts.filter((i) => sortKey(i) === sortKey(sts[0]));
+  return { ranked, sts, farmed, plant, estimated, wild, unrated, best, rest: sts.slice(best.length) };
 }
 
 /** What the search of a store page needs, without the rest of the catalog. */
@@ -101,7 +100,7 @@ export function searchIndex(store: StoreId): SearchIndex {
     // without the words of the label, which the search reads from the label itself: keeps the index small
     const label = new Set(norm(i.label).split(" "));
     const t = [...new Set(norm([i.examples, i.search, ...names].filter(Boolean).join(" ")).split(" "))].filter((w) => w && !label.has(w)).join(" ");
-    return { id: i.id, cat: i.category, label: i.label, t, k: i.kind, g: i.grade ?? undefined, p: i.points ?? undefined, a: i.aliScore ?? undefined };
+    return { id: i.id, cat: i.category, label: i.label, t, k: i.kind, g: i.grade ?? undefined, p: i.points ?? undefined, f: i.fish?.code };
   });
   for (const c of CATEGORIES) if (c.collects) cats[c.id] = itemsOf(store, getView(c.id)!).length;
   return { cats, sorts, items };

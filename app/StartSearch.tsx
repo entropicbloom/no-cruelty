@@ -7,6 +7,7 @@ import { STORE_LOGO } from "../components/StoreLogos";
 import { getStore, norm, type StoreId } from "../lib/base";
 import { searchIn, type SearchIndex, type SearchItem } from "../lib/search";
 import { useShop } from "../lib/useShop";
+import { FishSigns } from "../components/FishSigns";
 import { Score } from "./[store]/CategoryPicker";
 
 const FIRST = 8;
@@ -33,11 +34,11 @@ export default function StartSearch() {
     if (index) return;
     try {
       const products = (await import("@/data/scan-products.json")).default as unknown as ScanProduct[];
-      const value = (p: ScanProduct) => p.p ?? (p.a != null ? 54 - p.a * 5.4 : 99);
+      const value = (p: ScanProduct) => p.p ?? (p.f === "++" ? 60 : p.f ? 61 : 99); // farmed fish has no value
       const items: Item[] = products
         .filter((p) => !p.gone)
         .sort((x, y) => value(x) - value(y))
-        .map((p) => ({ id: p.id, s: p.s, cat: p.c, label: p.l, t: norm((p.n ?? []).join(" ")), k: p.k, g: p.g, p: p.p, a: p.a }));
+        .map((p) => ({ id: p.id, s: p.s, cat: p.c, label: p.l, t: norm((p.n ?? []).join(" ")), k: p.k, g: p.g, p: p.p, f: p.f }));
       setIndex({ cats: {}, sorts: {}, items });
       setFailed(false);
     } catch {
@@ -104,7 +105,10 @@ export default function StartSearch() {
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={STORE_LOGO[it.s]} alt={getStore(it.s)?.name} className="h-5 w-12 shrink-0 object-contain object-left" />
                 )}
-                <span className="min-w-0 flex-1 text-[16.5px] font-medium leading-snug">{it.label}</span>
+                <span className="min-w-0 flex-1 text-[16.5px] font-medium leading-snug">
+                  {it.label}
+                  {it.f && <FishSigns code={it.f} />}
+                </span>
                 <Score it={it} />
               </Link>
             </li>

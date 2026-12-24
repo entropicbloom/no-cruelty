@@ -11,7 +11,6 @@ export interface Top {
   /** more with the same value */ more: number;
   g?: Grade | null;
   p?: number | null;
-  a?: number | null;
   floor: boolean;
 }
 export interface GroupTile {
@@ -20,8 +19,8 @@ export interface GroupTile {
   name: string;
   animal: AnimalKey;
   product?: ProductKey;
-  /** the best over all shops, null: too few rated ones for a ranking */ all: Top | null;
-  /** the best of each shop that has the group; else what there is instead */ shops: Partial<Record<StoreId, Top | "Nur Schätzungen" | "Ohne Bewertung">>;
+  /** the best over all shops (farmed fish has none: a word on it), null: too few rated ones for a ranking */ all: Top | string | null;
+  /** the best of each shop that has the group; else what there is instead */ shops: Partial<Record<StoreId, Top | string>>;
 }
 
 /** Wide screens: every product group at once, for the chosen shop or over all of them. */
@@ -47,7 +46,7 @@ export default function Groups({ groups }: { groups: GroupTile[] }) {
                     {top ? `${top.label}${top.more ? ` und ${top.more === 1 ? "ein weiteres" : `${top.more} weitere`}` : ""}` : (best as string)}
                   </span>
                 </span>
-                {top && <ScoreBox grade={top.g} points={top.p} aliScore={top.a} floor={top.floor} />}
+                {top && <ScoreBox grade={top.g} points={top.p} floor={top.floor} />}
               </Link>
             </li>
           );

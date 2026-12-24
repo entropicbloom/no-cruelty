@@ -8,7 +8,7 @@ import fishGear from "../../research/fish-gear.json";
 const dateDe = (d: string) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
 
 const DESCRIPTION =
-  "Woher die Bewertungen stammen und wie Produkte zu einer Bewertung kommen: STS-Label-Kompass, Essen mit Herz, Coop-Tierwohlmatrix 2023, ALI-Benchmark für Zuchtfisch, Eigenmarken, Fertigprodukte und Mindestwerte.";
+  "Woher die Bewertungen stammen und wie Produkte zu einer Bewertung kommen: STS-Label-Kompass, Essen mit Herz, Coop-Tierwohlmatrix 2023, Vorschriften für Zuchtfisch, Eigenmarken, Fertigprodukte und Mindestwerte.";
 
 export const metadata = pageMetadata({
   title: `Quellen und Methode · ${SITE_NAME}`,
@@ -134,14 +134,15 @@ export default function Quellen() {
           <div>
             <dt className="font-medium">Zuchtfisch</dt>
             <dd className="text-muted">
-              Zertifikate wie ASC oder GLOBALG.A.P. bewertet das Aquatic Life Institute auf einer eigenen Skala von 0 bis 10.
-              Diese Einträge stehen in einer eigenen Liste. EU-Bio und Bio Suisse sind dort nicht bewertet. Schreibt ein Label ein
-              bewertetes Zertifikat vor, etwa Bio Suisse für Crevetten Naturland, gilt dessen Wert als Mindestwert.
-              Diese Zahl bewertet, was ein Zertifikat vorschreibt, nicht, wie gut es den Fischen geht. fair-fish beantwortet eine andere
-              Frage, nämlich wie gut eine Tierart in der Zucht überhaupt leben kann, und gibt Lachs und Forelle dort 0 bis 1 von 10
-              Punkten. Beides kann zugleich stimmen. Ob die Betäubung vor dem Schlachten vorgeschrieben ist, steht beim Produkt, wo Gesetz
-              oder Label es belegen. Das ASC-Logo belegt es noch nicht: Der neue Standard verlangt die Betäubung bei
-              Fischen, gilt aber erst ab Mai 2028 für alle Betriebe. Bei Crevetten verlangt er sie nicht.
+              Zuchtfisch hat keinen Tierwohl-Wert. Zwei Fragen lassen sich belegen: Ist die Betäubung vor dem Töten vorgeschrieben, durch
+              Gesetz oder Label? Und schreibt das Label eine feste Höchstdichte vor, also wie viele Tiere höchstens im Wasser sein dürfen?
+              Bei jedem Eintrag steht die Antwort mit Quelle, auch wo wir es nicht wissen. Es sind Vorschriften, ob ein Betrieb sie einhält,
+              wissen wir nicht. Zusammengezählt werden die Antworten nicht: Bio-Crevetten, die auf Eis getötet werden dürfen, stünden sonst
+              gleich da wie betäubte Forellen. Das ASC-Logo belegt die Betäubung noch nicht: Der neue Standard verlangt sie bei Fischen, gilt
+              aber erst ab Mai 2028 für alle Betriebe. Bei Crevetten verlangt er sie nicht. Gesetzliche Höchstdichten, etwa in der Schweiz und
+              in Norwegen, stehen beim Eintrag, soweit wir sie gelesen haben. Das Aquatic Life Institute bewertet Zertifikate von 0 bis 10, die
+              Zahl steht nur beim Eintrag. fair-fish beantwortet eine andere Frage, nämlich wie gut eine Tierart in der Zucht überhaupt leben
+              kann, und gibt Lachs und Forelle dort 0 bis 1 von 10 Punkten.
             </dd>
           </div>
           <div>

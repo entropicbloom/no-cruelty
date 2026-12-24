@@ -13,9 +13,28 @@ export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "saus
  * floor   : actual label is unrated; shown at the level the origin guarantees at minimum
  * estimate: origin of the raw material not stated; the legal standard of the producing country (or the EU) is assumed
  * plant   : the ingredient list names no animal ingredient (Korean ramyun, say); no rating, listed so the search finds it
+ * fish    : farmed fish and shrimp: no welfare value, but what law or label prescribe (`fish`)
  * none    : no welfare rating exists
  */
-export type RatingKind = "direct" | "mapped" | "derived" | "floor" | "estimate" | "plant" | "none";
+export type RatingKind = "direct" | "mapped" | "derived" | "floor" | "estimate" | "plant" | "fish" | "none";
+
+/** One answer on farmed fish: «+» yes, «-» no, «?» not known */
+export type Answer = "+" | "-" | "?";
+/** The two questions on farmed fish, in the order of the signs in `FishRules.code`; the page and the text files name them alike. */
+export const FISH_QUESTIONS = [
+  { short: "Betäubung", long: "Betäubung vorgeschrieben", ask: "Ist die Betäubung vor dem Töten vorgeschrieben?" },
+  { short: "Höchstdichte im Label", long: "Höchstdichte im Label vorgeschrieben", ask: "Schreibt das Label eine feste Höchstdichte vor?" },
+];
+/** Above a list of farmed fish, once */
+export const FISH_HEAD = "Was für die Zucht vorgeschrieben ist";
+/** Where other groups name their best */
+export const FISH_NOTE = "Zuchtfisch: was vorgeschrieben ist";
+export const SIGN_WORD: Record<Answer, string> = { "+": "ja", "-": "nein", "?": "wissen wir nicht" };
+export interface FishRules {
+  /** both signs: stunning, density */ code: string;
+  stunning: { text: string; url?: string }[];
+  density: { text: string; url?: string }[];
+}
 
 export interface ShopItem {
   id: string;
@@ -32,7 +51,7 @@ export interface ShopItem {
   grade?: Grade | null;
   /** STS points to best score, 0 = best */
   points?: number | null;
-  /** ALI benchmark 0-10, higher = better (farmed fish only) */
+  /** ALI benchmark 0-10 (farmed fish only): one sentence on the card, never a rank */
   aliScore?: number | null;
   /** Name of the label as the source rates it */
   ratedAs?: string | null;
@@ -51,8 +70,8 @@ export interface ShopItem {
   catch?: string | null;
   /** Wild fish: source on the catch method quoted in the note */
   catchUrl?: string | null;
-  /** Farmed fish: the rule on stunning before slaughter, with its source; absent where it is unknown */
-  stunning?: { text: string; url: string } | null;
+  /** Farmed fish: what is prescribed, with sources (kind `fish`) */
+  fish?: FishRules;
   /** Wild fish: published fair-fish score (0 to 10) for this species and catch method */
   fairFish?: { score: number; best: number; url: string } | null;
   /** Ids of the sorts it belongs to (Brie, Pizza ...), may include sorts of other categories */
@@ -188,11 +207,11 @@ export function welfareScore(points: number): number {
 
 const SPECIES_ANIMAL: Record<string, AnimalKey> = { Rind: "cow", Kalb: "calf", Schwein: "pig", Poulet: "hen", Truthahn: "turkey", Lamm: "sheep", Eier: "hen", Milch: "cow" };
 
-/** The animal a rating is about: the one named in `ratedAs` («EU Gesetzgebung, Poulet»), a fish for an ALI score, else the
+/** The animal a rating is about: the one named in `ratedAs` («EU Gesetzgebung, Poulet»), a fish for a farmed one, else the
  *  one of the group. Turkey is reckoned like chicken but stays a turkey. */
-export function ratedAnimal(category: string, ratedAs?: string | null, ali?: number | null): AnimalKey {
+export function ratedAnimal(category: string, ratedAs?: string | null, kind?: RatingKind): AnimalKey {
   const own = getCategory(category)!.animal;
-  if (ali != null) return "fish";
+  if (kind === "fish") return "fish";
   const species = ratedAs?.split(", ").find((part) => part in SPECIES_ANIMAL);
   return own === "turkey" || !species ? own : SPECIES_ANIMAL[species];
 }
