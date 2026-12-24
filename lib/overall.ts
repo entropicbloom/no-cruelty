@@ -74,7 +74,7 @@ const bothText = (best: ShopItem[], n = 3) =>
   best.length ? ` Betäubung und Höchstdichte im Label sind vorgeschrieben bei: ${best.length > n ? `${best.slice(0, n).map(named).join(", ")} und ${best.length - n} weiteren` : listDe(best.map(named))}.` : "";
 /** The same for a search result: short */
 export function brief({ best, signs }: Overall): string {
-  if (signs) return `Zuchtfisch: Wo sind die Betäubung und eine Höchstdichte vorgeschrieben?${bothText(best, 2)} Mit Quellen und Datum.`;
+  if (signs) return `Zuchtfisch.${bothText(best, 2)} Mit Quellen und Datum.`;
   const two = listDe(best.slice(0, 2).map(named));
   const list = best.length <= 2 && two.length < 90 ? two : `${named(best[0])}${best.length > 1 ? ` und ${others(best.length - 1)}` : ""}`;
   return `Höchster Tierwohl-Wert: ${list}, ${number(best[0])}${unsure(best)}. Rangliste mit Quellen und Datum.`;

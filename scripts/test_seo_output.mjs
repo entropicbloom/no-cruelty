@@ -67,13 +67,28 @@ for (const f of all) {
   const md = readFileSync(join(root, "public/rangliste", `${slug}.md`), "utf8");
   const sentence = md.split("\n")[2];
   check(`rangliste/${slug} same sentence`, () => assert.ok(html.includes(`>${sentence}</p>`), sentence));
-  check(`rangliste/${slug} best value`, () => {
+  // fish has no value: signs in the table, those with both first and counted in the sentence, no number anywhere
+  const signed = slug === "fisch-und-meeresfruechte";
+  if (signed) {
+    check(`rangliste/${slug} signs`, () => {
+      const table = md.split("## Zuchtfisch: was für die Zucht vorgeschrieben ist\n")[1];
+      const both = [...table.matchAll(/^\| [^|]+ \| [^|]+ \| (ja|nein|wissen wir nicht) \| (ja|nein|wissen wir nicht) \|/gm)].map((m) => m[1] === "ja" && m[2] === "ja");
+      const n = both.filter(Boolean).length;
+      assert.ok(both.length >= 3 && n > 3 && both.slice(0, n).every(Boolean), `${n} of ${both.length}`);
+      assert.ok(sentence.includes("Einen Tierwohl-Wert gibt es nicht.") && sentence.endsWith(` und ${n - 3} weiteren.`), sentence);
+      assert.ok(!/\d von 100\b/.test(sentence + table) && !md.includes("## Das Beste"), "a value for fish");
+      const list = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1])).find((d) => d["@type"] === "ItemList");
+      assert.equal(list.itemListOrder, "https://schema.org/ItemListUnordered");
+      assert.ok(!/\d von 100\b/.test(JSON.stringify(list)), "a value for fish in the structured data");
+    });
+  }
+  if (!signed) check(`rangliste/${slug} best value`, () => {
     const values = [...md.split("## Rangliste\n")[1].matchAll(/^\| \d+ \| [^|]+ \| [^|]+ \| (?:mindestens )?([\d.]+) von/gm)].map((m) => Number(m[1]));
     assert.ok(values.length >= 3 && values.every((v) => v <= values[0]), values.slice(0, 5).join());
     assert.match(sentence, new RegExp(`(?:mindestens )?${values[0]} von`));
   });
   // one scale per page, and every shop with an entry is named in the answer
-  check(`rangliste/${slug} one scale`, () => {
+  if (!signed) check(`rangliste/${slug} one scale`, () => {
     const scales = new Set([...md.split("## Das Beste")[1].split("So vergleichst du")[0].matchAll(/\| (?:mindestens )?[\d.]+ von (10|100) \|/g)].map((m) => m[1]));
     assert.equal(scales.size, 1);
   });
