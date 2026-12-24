@@ -141,7 +141,6 @@ SET = {
                    "evidence": ["https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/hard-semi-hard-cheese/alpine-cheese/pro-montagna-glarus-mountain-cheese/p/3447917"]},
     "coa911d7f2": sts2026("milk", "Pro Montagna", "Pro Montagna"),
     **{i: sts2026("milk", "Pro Montagna", "Pro Montagna", "derived", "Übernommen von der Milch.") for i in ("co6d102e2e", "co010ed6e2")},
-    "co2f7a77a1": sts2026("milk", "Heumilch Schweiz", "Heumilch Schweiz", "derived", "Übernommen von der Milch."),
     # Coop: eggs and Prix Garantie chicken
     "coe8047942": sts2026("eggs", "Coop Freiland", "Coop Freiland"),
     "co82773c19": sts2026("eggs", "Coop Bodenhaltung", "Coop Bodenhaltung"),

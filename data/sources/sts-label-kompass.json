@@ -3283,14 +3283,15 @@
    "metrics": {
     "points": 40
    },
-   "notes": "Bewertet als CH-Gesetzgebung, Eier.",
+   "notes": "Bewertet als CH-Gesetzgebung.",
    "citations": [
     {
      "title": "STS-Label-Kompass",
      "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
     }
    ],
-   "caveat": "Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat."
+   "floor": true,
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat. Für Schweizer Freilandeier ohne Label hat der STS keinen Wert, gezeigt ist das Schweizer Gesetz als Mindestwert."
   },
   {
    "productType": "eggs",
@@ -3299,14 +3300,15 @@
    "metrics": {
     "points": 40
    },
-   "notes": "Bewertet als CH-Gesetzgebung, Eier.",
+   "notes": "Bewertet als CH-Gesetzgebung.",
    "citations": [
     {
      "title": "STS-Label-Kompass",
      "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
     }
    ],
-   "caveat": "Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat."
+   "floor": true,
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat. Für Schweizer Freilandeier ohne Label hat der STS keinen Wert, gezeigt ist das Schweizer Gesetz als Mindestwert."
   },
   {
    "productType": "eggs",

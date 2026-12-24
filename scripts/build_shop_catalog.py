@@ -40,6 +40,7 @@ matrix = json.loads((R / "coop-tierwohlmatrix-2023.json").read_text())
 M = {(r["category"], r["label"]): r["points"] for r in matrix["ratings"]}
 # last values of the STS on its former page Essen mit Herz, same points, rows by product type and label
 EMH = {(r["productType"], r["label"]): r["metrics"]["steps"] for r in json.loads((R / "emh-snapshot-2026-05.json").read_text())["entries"]}
+EMH_PAGE = {"beef": "rindfleisch", "veal": "kalbfleisch", "pork": "schweinefleisch", "chicken": "poulet", "eggs": "eier", "milk": "milch"}  # the points stand on the page of the animal
 EMH_URL = "https://web.archive.org/web/20260515155254/https://essenmitherz.ch/label-und-marken/"  # the page itself is gone
 # Labels used in mapping.json for matrix rows -> row names in coop-tierwohlmatrix-2023.json
 MX_ALIAS = {
@@ -131,7 +132,7 @@ CATEGORY_NOTES = {
     "lamb": "Die Werte für Lamm beruhen auf dem STS-Wert von 2023 für Schweizer Lamm (Coop-Tierwohlmatrix), deshalb ohne Stufe.",
     "other_meat": "Für Kaninchen, Wild, Ziege, Pferd und Ente gibt es keine Tierwohl-Bewertung von Labels.",
     "fish_seafood": "Für Wildfang gibt es kaum Tierwohl-Bewertungen: fair-fish hat erst einzelne Arten mit einer Fangmethode geprüft, und MSC bewertet Bestände und Fischerei, nicht das Tierwohl. Zuchtfisch hat keinen Wert, sondern zwei Angaben: ob die Betäubung vorgeschrieben ist und ob das Label eine feste Höchstdichte nennt.",
-    "cheese": "Käse, Butter und Joghurt übernehmen die Milch-Bewertung des Labels. Das gilt nur für Kuhmilch.",
+    "cheese": "Käse, Butter und Joghurt übernehmen die Milch-Bewertung des Labels. Das gilt nur für Kuhmilch. Enthält ein Produkt Fleisch, etwa Speck, zählt nur das Fleisch.",
     "cream_butter": "Butter und Rahm übernehmen die Milch-Bewertung des Labels.",
     "yogurt_quark": "Joghurt und Quark übernehmen die Milch-Bewertung des Labels.",
     "cream_cheese": "Frischkäse übernimmt die Milch-Bewertung des Labels, bei Marken ohne Label die Herkunft der Milch, die der Hersteller angibt.",
@@ -292,7 +293,7 @@ for iid, e, label_fix in corrected_entries():
             if e.get("points") is not None and e["points"] != pts and iid not in C.SET:
                 problems.append(f"{iid} points in mapping {e['points']} != matrix {pts} ({mx})")
             name = MX_DISPLAY.get(mx["label"], mx["label"])
-            it.update(points=pts, sourceId="essen-mit-herz-2026" if old else "coop-tierwohlmatrix-2023", sourceUrl=EMH_URL if old else matrix["url"],
+            it.update(points=pts, sourceId="essen-mit-herz-2026" if old else "coop-tierwohlmatrix-2023", sourceUrl=EMH_URL.replace("label-und-marken", f"labels-{EMH_PAGE[mx['category']]}") if old else matrix["url"],
                       ratedAs=f"{name}{suffix}, STS 2026 (frühere Bewertung)" if old else f"{name}{suffix}, STS 2023")
     elif kind == "floor" and d.get("source") == "coop-tierwohlmatrix-2023":
         # floor from the 2023 matrix (lamb): points only, no grade
@@ -547,10 +548,11 @@ catalog = {
 _labels = json.loads((R / "elsewhere.json").read_text())["labels"]
 elsewhere = {}
 for t in ("beef", "veal", "pork", "chicken", "eggs", "milk"):
-    rated = [i for i in catalog["items"] if i["category"] == t and i.get("points") is not None and i["kind"] in ("direct", "mapped", "derived", "floor")
-             # the earlier STS values are no yardstick for today's: KAGfreiland and Retour aux Sources beef both had 6 points in May 2026
-             and i["sourceId"] != "essen-mit-herz-2026"]
-    top = min(i["points"] for i in rated)
+    rated = [i for i in catalog["items"] if i["category"] == t and i.get("points") is not None and i["kind"] in ("direct", "mapped", "derived", "floor")]
+    shown = min(i["points"] for i in rated)
+    # the earlier STS values are no yardstick for today's: KAGfreiland and Retour aux Sources beef both had 6 points in
+    # May 2026. Such a label is named all the same, but only «better» when it beats everything in the list.
+    top = min(i["points"] for i in rated if i["sourceId"] != "essen-mit-herz-2026")
     # by the names the label is rated under; one kind of a label on sale here counts for the label
     sold = {n for i in catalog["items"] if i["category"] == t for n in (i["label"], (i.get("ratedAs") or "").split(", ")[0])}
     sold |= {n for x in _labels if sold & set(x["kompass"]) for n in x["kompass"]}
@@ -563,7 +565,7 @@ for t in ("beef", "veal", "pork", "chicken", "eggs", "milk"):
             problems.append(f"elsewhere.json: {e['label']} ({t}, {e['points']} points) is missing")
         elif lab["name"] not in by_name or e["points"] < by_name[lab["name"]]["points"]:
             p = e["points"]
-            by_name[lab["name"]] = {"name": lab["name"], "points": p, "grade": GRADE_KEY[e["grade"]], "better": p < top, "where": lab["where"], "url": lab["url"], "rating": e["url"]}
+            by_name[lab["name"]] = {"name": lab["name"], "points": p, "grade": GRADE_KEY[e["grade"]], "better": p < shown, **({"lower": True} if p > shown else {}), "where": lab["where"], "url": lab["url"], "rating": e["url"]}
     if by_name:
         elsewhere[t] = sorted(by_name.values(), key=lambda x: x["points"])[:2]
 (ROOT / "data" / "elsewhere.json").write_text(json.dumps(elsewhere, ensure_ascii=False, indent=1) + "\n")

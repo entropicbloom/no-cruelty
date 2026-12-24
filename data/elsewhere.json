@@ -4,7 +4,8 @@
    "name": "KAGfreiland",
    "points": 8,
    "grade": "SEHR_GUT",
-   "better": true,
+   "better": false,
+   "lower": true,
    "where": "in Metzgereien, Hofläden und online",
    "url": "https://www.kagfreiland.ch/produkte/verkaufsstellen/",
    "rating": "https://sts-label-kompass.ch/label-produkt/rindfleisch-kag-freiland/"
@@ -77,7 +78,7 @@
    "name": "KAGfreiland",
    "points": 13,
    "grade": "SEHR_GUT",
-   "better": true,
+   "better": false,
    "where": "in Metzgereien, Hofläden und online",
    "url": "https://www.kagfreiland.ch/produkte/verkaufsstellen/",
    "rating": "https://sts-label-kompass.ch/label-produkt/milch-kag-freiland/"
