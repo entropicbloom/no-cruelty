@@ -90,6 +90,8 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   const fileRef = useRef<HTMLInputElement | null>(null);
   /** a barcode that did not settle it, and what Open Food Facts calls it: helps the photo of the front that follows */
   const openCode = useRef<{ code: string; named: PackText | null; picture?: string } | null>(null);
+  /** the code being looked up right now */
+  const pending = useRef<{ code: string; picture: string } | null>(null);
   /** counts openings and closings of the camera: a late answer belongs to its own opening only */
   const session = useRef(0);
   /** a picture from the phone's library; the other input opens its camera at once */
@@ -175,10 +177,12 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     // each code counts anew: a slow answer to the one before must not overwrite it
     const mine = ++session.current;
     openCode.current = null;
+    pending.current = { code, picture };
     setLive("Strichcode erkannt");
     const index = await loadIndex().catch(() => null);
     const { found, named } = index ? await byCode(index, code) : { found: null, named: null };
     if (mine !== session.current) return true;
+    pending.current = null;
     if (!index) {
       setLive("Keine Verbindung. Bitte nochmals versuchen.");
       return false;
@@ -196,11 +200,12 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   }
   function closeLive() {
     session.current++;
+    pending.current = null;
     setLive(null);
   }
   // goods sold by weight: the shop tells whose code it is, so choosing it may already settle it
   useEffect(() => {
-    const open = openCode.current;
+    const open = pending.current ?? openCode.current;
     if (live != null && open?.picture) void handleCode(open.code, open.picture);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [shop]);

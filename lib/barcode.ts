@@ -20,14 +20,27 @@ function nativeReader(): NativeDetector | null {
   return native;
 }
 let zxing: Promise<typeof import("zxing-wasm/reader")> | null = null;
+let retryAt = 0;
 function zxingReader() {
-  zxing ??= import("zxing-wasm/reader").then((z) => {
-    const wasm = new URL("zxing-wasm/reader/zxing_reader.wasm", import.meta.url).href;
-    z.prepareZXingModule({ overrides: { locateFile: (path: string, prefix: string) => (path.endsWith(".wasm") ? wasm : prefix + path) } });
-    return z;
-  });
-  // a failed download is tried again
-  zxing.catch(() => (zxing = null));
+  if (!zxing) {
+    if (Date.now() < retryAt) return Promise.reject(new Error("reader not loaded yet"));
+    zxing = import("zxing-wasm/reader").then(async (z) => {
+      const wasm = new URL("zxing-wasm/reader/zxing_reader.wasm", import.meta.url).href;
+      try {
+        // loaded here and not with the first picture, so that a failure is noticed
+        await z.prepareZXingModule({ overrides: { locateFile: (path: string, prefix: string) => (path.endsWith(".wasm") ? wasm : prefix + path) }, fireImmediately: true });
+      } catch (e) {
+        z.purgeZXingModule(); // it would keep the failure
+        throw e;
+      }
+      return z;
+    });
+    // no reception for a moment, common in shops: try again soon, not with every frame
+    zxing.catch(() => {
+      zxing = null;
+      retryAt = Date.now() + 1500;
+    });
+  }
   return zxing;
 }
 

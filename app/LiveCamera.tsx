@@ -129,6 +129,9 @@ export default function LiveCamera({
         <p key={text} className="scan-step text-[16px] leading-snug">
           {text}
         </p>
+        <span aria-live="polite" className="sr-only">
+          {several && text}
+        </span>
         <button
           type="button"
           onClick={shoot}

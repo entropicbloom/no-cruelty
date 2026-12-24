@@ -3,7 +3,7 @@ import { AnimalGlyph, CategoryGlyph } from "../components/Animals";
 import { JsonLd } from "../components/JsonLd";
 import { SITE, SITE_NAME, pageMetadata } from "../lib/seo";
 import { CATEGORIES, STORES, getView, itemsOf, ranking, type ShopItem } from "../lib/shop";
-import { named, overallView, slugOf } from "../lib/overall";
+import { isRegional, named, overallView, slugOf } from "../lib/overall";
 import Groups, { type GroupTile, type Top } from "./Groups";
 import Scanner from "./Scanner";
 import StartSearch from "./StartSearch";
@@ -20,8 +20,10 @@ const GROUPS: GroupTile[] = CATEGORIES.map((c) => {
   for (const s of STORES) {
     const items = itemsOf(s.id, getView(c.id)!);
     if (!items.length) continue;
-    const { best } = ranking(items);
-    shops[s.id] = best.length ? top(best, best[0].label) : null;
+    const { best, estimated } = ranking(items);
+    // among equals what every branch may have comes first
+    const first = best.find((i) => !isRegional(i)) ?? best[0];
+    shops[s.id] = first ? top([first, ...best.filter((i) => i !== first)], first.label + (isRegional(first) ? " (nur regional)" : "")) : estimated.length ? "Nur Schätzungen" : "Ohne Bewertung";
   }
   return { id: c.id, slug: slugOf(c), name: c.name, animal: c.animal, product: c.product, all: over ? top(over.best, named(over.best[0])) : null, shops };
 });

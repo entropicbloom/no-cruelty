@@ -21,7 +21,7 @@ export interface GroupTile {
   animal: AnimalKey;
   product?: ProductKey;
   /** the best over all shops, null: too few rated ones for a ranking */ all: Top | null;
-  /** the best of each shop that has the group; null: nothing rated there */ shops: Partial<Record<StoreId, Top | null>>;
+  /** the best of each shop that has the group; else what there is instead */ shops: Partial<Record<StoreId, Top | "Nur Schätzungen" | "Ohne Bewertung">>;
 }
 
 /** Wide screens: every product group at once, for the chosen shop or over all of them. */
@@ -35,7 +35,8 @@ export default function Groups({ groups }: { groups: GroupTile[] }) {
       </h2>
       <ul className="grid grid-cols-3 gap-x-8">
         {shown.map((g) => {
-          const top = shop ? g.shops[shop] : g.all;
+          const best = shop ? g.shops[shop] : g.all;
+            const top = typeof best === "object" ? best : null;
           return (
             <li key={g.id} className="border-t border-line">
               <Link href={shop ? `/${shop}/${g.id}` : `/rangliste/${g.slug}`} className="flex h-full items-center gap-3 py-3 hover:bg-white/60">
@@ -43,7 +44,7 @@ export default function Groups({ groups }: { groups: GroupTile[] }) {
                 <span className="min-w-0 flex-1">
                   <span className="block text-[17px] font-medium leading-snug">{g.name}</span>
                   <span className="block text-[13.5px] leading-snug text-muted">
-                    {top ? `${top.label}${top.more ? ` und ${top.more === 1 ? "ein weiteres" : `${top.more} weitere`}` : ""}` : "Ohne Bewertung"}
+                    {top ? `${top.label}${top.more ? ` und ${top.more === 1 ? "ein weiteres" : `${top.more} weitere`}` : ""}` : (best as string)}
                   </span>
                 </span>
                 {top && <ScoreBox grade={top.g} points={top.p} aliScore={top.a} floor={top.floor} />}
