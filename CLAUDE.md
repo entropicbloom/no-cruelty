@@ -105,7 +105,7 @@ Vision (Sonnet 5.5) cannot force a tool (`tool_choice` any/tool returns 400): it
 
 - Second look (`lib/choose.ts`): `claude-haiku-5-5`, effort `low`, answer as JSON schema (`output_config.format`).
 
-Cost ballpark: vision about $0.01 per scan, the second look an estimated $0.0001 to $0.0003 per unsure photo. The deep research feature (agentic web search for unknown labels) was removed on 2026-12-01.
+Cost ballpark: vision about $0.018 per scan (measured 2026-12-24 on 103 phone photos; Haiku 5.5 was tested the same day and gives too many wrong ratings, see `research/scan-tests/about.md`), the second look an estimated $0.0001 to $0.0003 per unsure photo. The deep research feature (agentic web search for unknown labels) was removed on 2026-12-01.
 
 ## Scanner UI (`/` and `/scan`)
 

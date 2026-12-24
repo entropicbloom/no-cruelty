@@ -20,3 +20,21 @@ Wiederholen: `node scripts/scan_measure.mjs <Ordner>` je Laden-Fall (`MODE=0`, `
 - **3-regional:** gleicher Code, dazu die übrigen regionalen Migros-Artikel (Milch, Käse, Eier, Fisch und weitere).
 
 Nach dem ersten Durchgang wurden Erwartungen auf neun Bildern zum Messen korrigiert, weil sie sichtbar etwas anderes zeigen (Kassenzettel, mehrere Preisschilder). Alle Läufe sind mit den korrigierten Erwartungen gerechnet.
+
+## Billigeres Modell geprüft: Sonnet bleibt (24. Dezember 2026)
+
+Das Lesen der Packung mit Claude Haiku 5.5 statt Claude Sonnet 5.5, gleiche Bilder, gleicher Prompt. Die Grenzen standen vor dem ersten Aufruf fest: höchstens eine falsche Bewertung mehr als Sonnet je Laden-Fall, «nicht erkannt» und «falsch, gleiche Bewertung» höchstens 2 Prozentpunkte mehr.
+
+Falsche Bewertungen bei 319 Bildern mit bekannter Antwort (ohne Laden / richtiger Laden / falscher Laden):
+
+| Modell | falsche Bewertung | Kosten pro Scan |
+|---|---|---|
+| Sonnet | 1 / 1 / 2 | $0.018 |
+| Haiku ohne Nachdenken | 8 / 8 / 8 | $0.0008 |
+| Haiku mit wenig Nachdenken | 4 / 4 / 6 | $0.0009 |
+| zuerst Haiku ohne Nachdenken, bei Unsicherheit Sonnet | 8 / 8 / 9 | etwa $0.008 |
+| zuerst Haiku mit wenig Nachdenken, bei Unsicherheit Sonnet | 4 / 4 / 6 | etwa $0.008 |
+
+Der gemischte Weg hilft nicht, weil Haiku sich bei diesen Fehlern sicher ist. Sonnet, auf den Handyfotos ein zweites Mal gefragt, wich bei der falschen Bewertung um höchstens ein Bild ab. Die Kosten von Sonnet sind auf 103 Handyfotos gemessen.
+
+**Regel:** Neue bezahlte Bildaufrufe nur, wenn Prompt, Modell oder Bild sich ändern. Alles danach (Suche, zweiter Blick, Entscheidung) rechnet auf den gespeicherten Antworten.
