@@ -547,6 +547,8 @@ for i in researched:
         "a": i.get("aliScore"), "gone": i["id"] in _h, "n": sorted({n.strip() for n in names if n.strip() and n.strip() != i["label"]}),
         # sorts, to find a better one of the same kind (lib/better.ts)
         "o": i.get("sorts"),
+        # wild fish has no welfare score: how it was caught, if known, and the fair-fish score
+        **({"w": " · ".join(filter(None, [f"Fang: {i['catch']}" if i.get("catch") else None, f"fair-fish: {i['fairFish']['score']} von 10" if i.get("fairFish") else None])) or "-"} if i.get("fishType") == "wild" and i["kind"] == "none" else {}),
         # no page of its own to link to: the card shows basis, note and source itself
         **({"r": i.get("ratedAs"), "t": i.get("note") or i.get("basis"), "u": i.get("sourceUrl") or i.get("basisUrl")} if i["id"] in _h else {}),
         "e": sorted({e.lstrip("0") for e in eans}),

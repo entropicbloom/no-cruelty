@@ -19,6 +19,7 @@ export interface ScanProduct {
   /** names of its articles */ n?: string[];
   /** barcodes */ e?: string[];
   /** sorts (lib/taxonomy.json) */ o?: string[];
+  /** wild fish: catch method and fair-fish score, «-» when neither is known */ w?: string;
 }
 
 /** What was read on the pack. */

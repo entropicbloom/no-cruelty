@@ -525,7 +525,7 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
   const value = p.p != null ? welfareScore(p.p) / 100 : p.a != null ? p.a / 10 : null;
   const word = p.g
     ? `${floor ? "mindestens " : ""}${GRADE_NAMES[p.g]}`
-    : estimate ? "Geschätzt" : p.k === "plant" ? "Ohne tierische Zutaten" : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
+    : estimate ? "Geschätzt" : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? "Wildfang, kein Tierwohl-Wert" : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
   const body = (
     <>
@@ -541,6 +541,7 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
             {shop}
           </span>
         )}
+        {p.w && p.w !== "-" && <span className="block text-[14px] leading-snug text-muted">{p.w}</span>}
         {big && value != null && cat && (
           <span className="mt-1.5 block">
             <Rail animal={cat.animal} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />
