@@ -12,9 +12,19 @@ const MIXED = new Set(["cheese", "bakery", "ready_meal", "snack", "asia", "soup_
 /** What someone needs or chose on purpose, and uses that differ: both must have it or neither */
 const NEEDS = [
   /\b(laktosefrei\w*|lactose|aha|free from)\b/, /\bglutenfrei\w*\b/, /\b(high )?protein\b/, /\b(ziege\w*|geiss\w*|schaf\w*|buffel\w*|bufala)\b/, /\bvega(n|ne|nes)\b/,
-  /\b(tiefgekuhlt|tk)\b/, /\bchinoise\b/, /\b(\w*hackfleisch|gehacktes|tatar|tartar)\b/, /(zunge|zungli|leber|herz|niere|kutteln|innereien|knochen)/, /\bkondensmilch\b/, /\bricotta\b/, /\bmascarpone\b/, /\bflan\b/, /pulver\b/,
+  /\b(tiefgekuhlt|tk)\b/, /\bchinoise\b/, /\b(\w*hackfleisch|gehacktes|tatar|tartar)\b/, /\bkondensmilch\b/, /\bricotta\b/, /\bmascarpone\b/, /\bflan\b/, /pulver\b/, /\bkos(ch|h)er\b/, /ohne zucker|zuckerfrei|sans sucre|sugar free/,
 ];
 const CREAM = /rahm\b/;
+/** Nothing compares with these */
+const OFFAL = /zunge|zungli|leber(?!kas)|herz(?!og|haft)|niere|magen|kutteln|innereien|knochen/;
+/** An entry can hold several articles: what the scanned one's own name says about the animal counts */
+const ANIMALS: [RegExp, string][] = [
+  [/poulet|huhn|hahnchen|chicken|geflugel|pollo|volaille/, "chicken"], [/trute|pute|dinde|turkey/, "turkey"], [/rind|beef|boeuf|manzo/, "beef"], [/kalb|veau|vitello/, "veal"],
+  [/schwein|pork|porc|maiale/, "pork"], [/\bthon\b|tonno|thunfisch|tuna|lachs|saumon|salmon|crevett|fisch|\bmsc\b/, "fish"],
+];
+const MEATLESS = /margherita|vegi\b|vegetar|verdur|formaggi|gemuse|spinat|ricotta/;
+/** One wants these or not: a plain one goes first */
+const FLAVOUR = /zwiebel|mocca|mokka|knoblauch|paprika|truffel|curry|chili|krauter/;
 /** Words that say nothing about the kind */
 const PLAIN = new Set("bio migros coop aldi lidl denner classic naturaplan naturafarm prix garantie budget qualite suisse schweiz schweizer region aus der die und mit von in g ca stuck ip".split(" "));
 
@@ -23,15 +33,18 @@ const ownSorts = new Map(CATEGORIES.map((c) => [c.id, new Set((c.sorts ?? []).ma
 /** Shown to be sold in every branch now (`v`), and with a proven value */
 const offered = (p: ScanProduct) => !!p.v && !p.gone && p.k !== "estimate" && p.k !== "none" && p.k !== "plant" && p.p != null && !/^Aus der Region\b/.test(p.l);
 
-function sameKind(a: ScanProduct, b: ScanProduct): boolean {
+function sameKind(a: ScanProduct, b: ScanProduct, article: string): boolean {
   if (a.c !== b.c) return false;
   // meat for meat of the same animals, meatless for meatless
   // («other»: game, horse, duck, gelatine ... which one is not said)
   if (!a.m || !b.m || /other/.test(a.m + b.m) || (a.m === "-") !== (b.m === "-")) return false;
   const meats = a.m.split(" ");
   if (!b.m.split(" ").every((x) => meats.includes(x))) return false;
+  const said = norm(article), named = ANIMALS.filter(([re]) => re.test(said)).map(([, m]) => m);
+  if (named.length && a.m !== "-" && !b.m.split(" ").some((x) => named.includes(x))) return false;
+  if (!named.length && a.m !== "-" && MEATLESS.test(said)) return false;
   if (a.c === "eggs") return !!a.o?.includes("gekochte-eier") === !!b.o?.includes("gekochte-eier");
-  if (a.c === "milk" && CREAM.test(norm(a.l)) !== CREAM.test(norm(b.l))) return false;
+  if (a.c === "milk" && CREAM.test(norm(`${a.l} ${article}`)) !== CREAM.test(norm(b.l))) return false;
   const own = ownSorts.get(a.c)!, sorts = (p: ScanProduct) => (p.o ?? []).filter((s) => own.has(s));
   if (ONE_KIND.has(a.c)) return !(a.o ?? []).length === !(b.o ?? []).length && (a.o ?? []).every((s) => b.o?.includes(s));
   // ice cream on a stick is no tub
@@ -52,6 +65,7 @@ export function betterOption(index: ScanProduct[], product: ScanProduct, article
   // and so may an organic product whose origin nobody states.
   if (product.p == null || ["none", "plant", "floor"].includes(product.k) || product.c === "baby") return null;
   const assumed = product.k === "estimate", mine = welfareScore(product.p), asked = norm(`${product.l} ${article}`);
+  if (OFFAL.test(asked)) return null;
   if (assumed && /\bbio\b|\borganic\b/.test(asked)) return null;
   const needs = NEEDS.map((re) => re.test(asked)), needed = needs.some(Boolean);
   /** Its articles that have what the scanned one has, and nothing special beyond */
@@ -60,14 +74,15 @@ export function betterOption(index: ScanProduct[], product: ScanProduct, article
   const same = (x: string, y: string) => x === y || (Math.min(x.length, y.length) >= 5 && (x.startsWith(y) || y.startsWith(x) || x.endsWith(y) || y.endsWith(x)));
   const alike = (n: string) => said.filter((w) => words(n).some((x) => same(w, x))).length;
   const found = index
-    .filter((p) => p.s === product.s && p.id !== product.id && offered(p) && welfareScore(p.p!) >= mine + GAIN && sameKind(product, p))
+    .filter((p) => p.s === product.s && p.id !== product.id && offered(p) && welfareScore(p.p!) >= mine + GAIN && sameKind(product, p, article))
     .map((p) => {
       const best = articles(p).map((n) => ({ n, like: alike(n) })).sort((a, b) => b.like - a.like)[0];
       return best && { p, value: welfareScore(p.p!), like: best.like, name: needed ? best.n : p.l };
     })
     .filter((x): x is NonNullable<typeof x> => !!x && (!MIXED.has(product.c) || x.like > 0));
   const top = Math.max(...found.map((x) => x.value));
-  // near the best the one most like it, then the higher value
-  const [first] = found.filter((x) => x.value >= top - 12).sort((a, b) => b.like - a.like || b.value - a.value || a.p.l.localeCompare(b.p.l, "de"));
+  const odd = (x: { p: ScanProduct }) => Number(FLAVOUR.test(norm(x.p.l)) && !FLAVOUR.test(asked));
+  // near the best a plain one, the one most like it, then the higher value
+  const [first] = found.filter((x) => x.value >= top - 12).sort((a, b) => odd(a) - odd(b) || b.like - a.like || b.value - a.value || a.p.l.localeCompare(b.p.l, "de"));
   return first ? { product: first.p, name: first.name, assumed } : null;
 }

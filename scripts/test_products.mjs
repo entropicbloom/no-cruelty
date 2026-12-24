@@ -213,6 +213,17 @@ try {
       const b = betterOption(index, p);
       if (b) assert.match(b.name + b.product.l, /laktosefrei|lactose|free from|aha/i, `${p.l} -> ${b.name}`);
     }
+    // an entry can hold several articles: the scanned one's own name decides
+    for (const p of index)
+      for (const a of p.n ?? []) {
+        const b = betterOption(index, p, a);
+        if (!b || p.m === "-") continue;
+        const meats = b.product.m.split(" ");
+        if (/margherita/i.test(a)) assert.fail(`${a} -> ${b.name}`);
+        if (/tonno|\bthon\b/i.test(a)) assert(meats.includes("fish"), `${a} -> ${b.name}`);
+        if (/rindfleischsalami/i.test(a)) assert(meats.includes("beef"), `${a} -> ${b.name}`);
+        if (/zunge|rindsherz|pouletm[aä]gen/i.test(a)) assert.fail(`${a} -> ${b.name}`);
+      }
     // meatless stays meatless, chicken is not swapped for pork
     for (const p of index.filter((x) => /quorn|ohne Fleisch|plant kitchen/i.test(x.l))) assert(!/kalb|schwein|speck|schinken|poulet/i.test(betterOption(index, p)?.name ?? ""), p.l);
   }
