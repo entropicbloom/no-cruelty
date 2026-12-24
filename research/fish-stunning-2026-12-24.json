@@ -144,7 +144,7 @@
    "dateRead": "2026-12-24",
    "sourceType": "original",
    "quote": "Farmed aquatic species shall be stunned using an effective stunning method and immediately become unconscious.",
-   "doesNotSay": "Nächster Satz, S. 88: \"If technology is available for a particular species and proven to be effective, the use of ice slurry or asphyxia shall be phased out.\" Eis bleibt also offen, wo es für eine Art keine erprobte Technik gibt, das betrifft vor allem Crevetten. Keine Frist. Kein eigener Punkt für Crevetten. Die Ausgabe GFS wurde nicht gelesen, laut GLOBALG.A.P. sind beide Ausgaben gleichwertig."
+   "doesNotSay": "Nächster Satz, S. 88: \"If technology is available for a particular species and proven to be effective, the use of ice slurry or asphyxia shall be phased out.\" Eis bleibt also offen, wo es für eine Art keine erprobte Technik gibt, das betrifft vor allem Crevetten. Keine Frist. Kein eigener Punkt für Crevetten. Gelesen ist die Ausgabe Smart. Laut GLOBALG.A.P. gibt es für Aquakultur \"no differences in the P&Cs of the two editions\", die Ausgabe GFS ist also gleich."
   },
   {
    "id": "bap-farm",
@@ -1361,7 +1361,7 @@
    "by": [
     "fo"
    ],
-   "reason": "Zucht auf den Färöern laut Eintrag. Gesetz nur über Sekundärquellen belegt."
+   "reason": "Zucht auf den Färöern laut Eintrag. Gesetz im Original gelesen."
   },
   {
    "id": "licaaa7814",
@@ -1712,7 +1712,7 @@
    "eu-bio-fish": "EU-Bio verlangt, dass Fische beim Schlachten sofort betäubt sind."
   },
   "none": {
-   "uk": "In Grossbritannien ist die Betäubung bei Fischen nicht ausdrücklich vorgeschrieben."
+   "scot-guidance": "In Schottland schreibt das Gesetz die Betäubung bei Fischen nicht ausdrücklich vor, der Leitfaden der Regierung verlangt sie aber."
   },
   "silent": {
    "cocc576132": "nur für alte Packungen belegt"

@@ -1,6 +1,6 @@
 # Fisch: Wo ist die Betäubung vor dem Schlachten vorgeschrieben?
 
-Stand 2026-12-24, alle Quellen an diesem Tag gelesen. Daten mit Zitat, Abschnitt und Fassung: `research/fish-stunning-2026-12-24.json`. Am Katalog und an der Seite wurde nichts geändert.
+Stand 2026-12-24, alle Quellen an diesem Tag gelesen. Daten mit Zitat, Abschnitt und Fassung: `research/fish-stunning-2026-12-24.json`. Die Sätze daraus stehen seit diesem Tag auf den Produktseiten.
 
 ## Ergebnis
 
@@ -25,7 +25,7 @@ Stand 2026-12-24, alle Quellen an diesem Tag gelesen. Daten mit Zitat, Abschnitt
 | BAP, Tierwohl-Modul für Schlachtbetriebe (seit 5.11.2025) | vorgeschrieben | vorgeschrieben, Methode offen | [AW4](https://www.bapcertification.org/Downloadables/pdf/GSA%20-%20Seafood%20Processing%20Standard%20-%20Animal%20Welfare%20Module%20-%20Issue%201.0%20-%2005-November-2025.pdf), ob das Modul Pflicht ist, blieb offen |
 | Bio Suisse, 15.4.2026 | vorgeschrieben, Schweiz und Import | verlangt Naturland | [Teil II 5.7.7, Teil V 4.4.2](https://gemma.bio-suisse.ch/dam/jcr:b7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf) |
 | Naturland 05/2026 | vorgeschrieben | vorgeschrieben, aber Eis genügt | [B.I.10.2](https://www.naturland.de/images/01_naturland/documents/Naturland-Richtlinien_Aquakultur.pdf) |
-| EU-Bio 2018/848 | Schlachtung muss Fische sofort bewusstlos machen | nur Leiden gering halten | [Anhang II, Teil III, 3.1.6.9 und 3.1.6.7](https://www.legislation.gov.uk/eur/2018/848/annex/II/part/3/2020-01-31) |
+| EU-Bio 2018/848 | Fische müssen beim Schlachten sofort betäubt sein | nur Leiden gering halten | [Anhang II, Teil III, 3.1.6.9 und 3.1.6.7](https://www.ble.de/SharedDocs/Downloads/DE/Landwirtschaft/OekologischerLandbau/VO_2018-848.pdf?__blob=publicationFile&v=2) |
 | Migros Bio, 6.7.2026 | Kopfschlag oder Strom bei Lachs, Saibling, Forelle, Dorade, Wolfsbarsch | keine Regel | [3.3.4](https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/3_Weitere_Label/Migros_Bio_Richtlinien_2026_de.pdf) |
 | Friend of the Sea, Zusatzstandard Tierwohl 2021 | Schlag oder Strom, mit Übergangsfrist | kein Teil für Crevetten | [14.2](https://friendofthesea.org/wp-content/uploads/FOS-Fish-Welfare-standards.pdf) |
 
@@ -44,7 +44,7 @@ BAP und Friend of the Sea kommen in unseren Einträgen nicht vor.
 - **Bio Suisse (Knospe), Ausland, Teil V, 4.4.2, S. 294:** "Die Betäubung erfolgt durch Strom (bevorzugt im Medium Wasser) oder Schlagverfahren. Die Betäubung durch natürliche pflanzliche Präparate wie Nelkenöl ist ebenfalls zugelassen."
 - **Naturland Aquakultur, Teil B, I, 10.2, S. 22:** "Alle Tiere sind vor der Schlachtung fachgerecht und sorgfältig zu betäuben."
 - **Naturland Aquakultur, Teil B, I, 10.2, S. 22:** "Diese kann durch Kopfschlag, Elektronarkose39 und ggf. natürlich-pflanzliche Präparate, bei Wirbellosen auch durch Eis erfolgen, sofern nicht im Speziellen Teil für bestimmte Arten anders geregelt."
-- **EU-Bio, Verordnung (EU) 2018/848, Anhang II, Teil III, 3.1.6.9:** "Slaughter techniques shall render fish immediately unconscious and insensible to pain."
+- **EU-Bio, Verordnung (EU) 2018/848, Anhang II, Teil III, 3.1.6.9:** "Beim Schlachten wird darauf geachtet, dass die Fische sofort betäubt sind und keinen Schmerz empfinden." (englisch: "Slaughter techniques shall render fish immediately unconscious and insensible to pain.")
 - **Migros Bio, Richtlinie W7.4.50, 3.3.4, S. 4:** "Als Betäubungsverfahren bei Lachs (Salmo salar), Saibling (Salvelinus fontinali), Dorade (Sparus aurata), Wolfsbarsch (Dicentrarchus labrax) und Forelle (Oncorhynchus mykiss) muss Kopfschlag und/oder Elektrobetäubung angewendet werden."
 
 Beim GGN folgt der Satz: "If technology is available for a particular species and proven to be effective, the use of ice slurry or asphyxia shall be phased out." Bei Lachs und Forelle gibt es die Technik, dort bleibt also kein Schlupfloch. Eine Frist steht nicht da. Alle Major Musts müssen erfüllt sein.
@@ -248,6 +248,5 @@ Was sonst dagegen spricht:
 - **Ecuador, Madagaskar, Thailand:** Recht nicht geklärt oder nicht geprüft.
 - **Dänemark:** nur die Verordnung über das Töten gelesen, nicht alle Erlasse.
 - **ASC:** Welche Betriebe schon umgestellt haben, wurde nicht gesucht. Die Prüfhandbücher der alten Standards wurden nicht gelesen.
-- **GLOBALG.A.P.:** nur die Ausgabe Smart gelesen, nicht GFS.
 - **Ort der Schlachtung:** steht auf keiner Packung ausdrücklich.
 - **Gesperrte Seiten:** fao.org, althingi.is und fibl.org verweigerten den Abruf (403), dort wurde abgebrochen. fair-fish-database.net und fishcount.org.uk wurden nicht angefragt. Seiten der Läden wurden nicht geöffnet.

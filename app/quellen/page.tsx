@@ -138,7 +138,8 @@ export default function Quellen() {
               Diese Zahl bewertet, was ein Zertifikat vorschreibt, nicht, wie gut es den Fischen geht. fair-fish beantwortet eine andere
               Frage, nämlich wie gut eine Tierart in der Zucht überhaupt leben kann, und gibt Lachs und Forelle dort 0 bis 1 von 10
               Punkten. Beides kann zugleich stimmen. Ob die Betäubung vor dem Schlachten vorgeschrieben ist, steht beim Produkt, wo Gesetz
-              oder Label es belegen. Das ASC-Logo belegt es noch nicht, der neue Standard gilt erst ab Mai 2028 für alle Betriebe.
+              oder Label es belegen. Das ASC-Logo belegt es noch nicht: Der neue Standard verlangt die Betäubung bei
+              Fischen, gilt aber erst ab Mai 2028 für alle Betriebe. Bei Crevetten verlangt er sie nicht.
             </dd>
           </div>
           <div>
