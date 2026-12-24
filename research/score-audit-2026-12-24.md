@@ -193,7 +193,7 @@ Eine aufmerksame Leserin würde "80" neben "80" wohl für einen Fehler halten, o
 
 ## 12. Fragen 1, 3 und 4 aus Abschnitt 9, umgesetzt am 24.12.2026
 
-- **Frage 1:** 44 Einträge haben den STS-Wert vom Mai 2026 (Essen mit Herz), ohne Stufe und mit "STS 2026 (frühere Bewertung)": Retour aux Sources, Lidl Bio-Eier, Nature Suisse Bio, Fairmilk, Optigal, Coop Freiland und Bodenhaltung, Prix Garantie (CH) bei Poulet und Eiern, Pro Montagna, Heumilch, Qualivo Kalb. Nicht übernommen: Naturafarm Rind und Kalb (stünde über Natura-Beef), M-Classic, M-Budget, Don Pollo und Qualité & Prix (Herkunft in der Zeile nicht genannt), Qualité Suisse Bio bei Lidl (bewertet war "Bio Organic").
+- **Frage 1:** 43 Einträge haben den STS-Wert vom Mai 2026 (Essen mit Herz), ohne Stufe und mit "STS 2026 (frühere Bewertung)": Retour aux Sources, Lidl Bio-Eier, Nature Suisse Bio, Fairmilk, Optigal, Coop Freiland und Bodenhaltung, Prix Garantie (CH) bei Poulet und Eiern, Pro Montagna, Qualivo Kalb. Nicht übernommen: Naturafarm Rind und Kalb (stünde über Natura-Beef), M-Classic, M-Budget, Don Pollo und Qualité & Prix (Herkunft in der Zeile nicht genannt), Qualité Suisse Bio bei Lidl (bewertet war "Bio Organic"), Heumilch Butter (kein Beleg, dass die Packung das bewertete Label "Heumilch Schweiz" trägt), Heidi Butter und Schokodrink (bewertet war "Heidi Milch", und die trägt heute IP-Suisse).
 - **Schweizer Freilandeier ohne Label:** Das Gesetz gilt jetzt als Mindestwert (≥26).
 - **Frage 3:** In allen Gruppen zählt bei Produkten mit Fleisch nur das Fleisch. Käse und Ei nennt der Hinweis.
 - **Frage 4:** Grossbritannien wird mit dem EU-Gesetz geschätzt, auch bei genannter Herkunft.

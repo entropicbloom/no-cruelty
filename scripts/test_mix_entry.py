@@ -477,5 +477,23 @@ class ScoreAudit(unittest.TestCase):
                         self.assertNotEqual(i["standard"], "CH-Bio ohne Knospe", (f.name, r["brandLabel"]))
 
 
+class Published(unittest.TestCase):
+    """The built files: run scripts/build_shop_catalog.py first."""
+    data = __import__("pathlib").Path(__file__).resolve().parent.parent / "data"
+
+    def test_labels_elsewhere_do_not_contradict_the_list(self):
+        import json
+        items = json.loads((self.data / "shop-catalog.json").read_text())["items"]
+        for cat, labels in json.loads((self.data / "elsewhere.json").read_text()).items():
+            best = min(i["points"] for i in items if i["category"] == cat and i.get("points") is not None and i["kind"] in ("direct", "mapped", "derived", "floor"))
+            for e in labels:
+                self.assertEqual((e["better"], e.get("lower", False)), (e["points"] < best, e["points"] > best), (cat, e["name"]))
+
+    def test_free_range_eggs_without_label_are_a_minimum(self):
+        import json
+        kind = {i["id"]: i["kind"] for i in json.loads((self.data / "shop-catalog.json").read_text())["items"]}
+        self.assertEqual([kind["co080d457c"], kind["coe684c9fe"]], ["floor", "floor"])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

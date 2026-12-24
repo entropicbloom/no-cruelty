@@ -82,9 +82,10 @@ export interface Elsewhere {
   points: number;
   grade: Grade;
   better: boolean;
+  /** below the best of the list, which has an earlier STS value: named, but not as better */ lower?: boolean;
   where: string | null;
   url: string | null;
   rating: string;
 }
 export const elsewhere = (categoryId: string) => (elsewhereJson as Record<string, Elsewhere[]>)[categoryId] ?? [];
-export const elsewhereTitle = (list: Elsewhere[]) => `${list.every((e) => e.better) ? "Noch besser" : list.some((e) => e.better) ? "Mindestens so gut" : "Gleich gut"}, in diesen Läden nicht gefunden`;
+export const elsewhereTitle = (list: Elsewhere[]) => `${list.some((e) => e.lower) ? "Heute mit hohem Wert" : list.every((e) => e.better) ? "Noch besser" : list.some((e) => e.better) ? "Mindestens so gut" : "Gleich gut"}, in diesen Läden nicht gefunden`;

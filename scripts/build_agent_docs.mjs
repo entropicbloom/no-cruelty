@@ -245,7 +245,7 @@ const elsewhereDate = fmt(JSON.parse(readFileSync(join(root, "research/elsewhere
 const outside = (id) => {
   const list = elsewhere[id];
   if (!list) return [];
-  const title = `${list.every((e) => e.better) ? "Noch besser" : list.some((e) => e.better) ? "Mindestens so gut" : "Gleich gut"}, in diesen Läden nicht gefunden`;
+  const title = `${list.some((e) => e.lower) ? "Heute mit hohem Wert" : list.every((e) => e.better) ? "Noch besser" : list.some((e) => e.better) ? "Mindestens so gut" : "Gleich gut"}, in diesen Läden nicht gefunden`;
   return ["", `## ${title}`, "", ...list.map((e) => `- ${e.name}: ${Math.round(100 * (1 - e.points / catalog.pointsMax))} von 100, «${GRADE[e.grade]}» im STS-Label-Kompass (${e.rating}). ${e.url ? `Verkaufsstellen des Labels (${e.where}): ${e.url}, gelesen am ${elsewhereDate}. Ob es dort gerade Produkte dieser Gruppe gibt, haben wir nicht geprüft.` : "Verkaufsstellen haben wir nicht gefunden."}`)];
 };
 for (const c of categories) {
