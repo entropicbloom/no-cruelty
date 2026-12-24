@@ -77,6 +77,19 @@ class Fetch(unittest.TestCase):
     def test_known_block(self):
         with self.assertRaises(fetch.Refused):
             fetch.get("https://www.fair-fish-database.net/x")
+        for host in ("fair-fish-database.net.", "shop.fair-fish-database.net", "FAIR-FISH-DATABASE.net"):
+            with self.assertRaises(fetch.Refused):
+                fetch.get(f"https://{host}/x")
+
+    def test_other_names_of_a_refusing_site(self):
+        for stored in ("example.ch", "gemma.example.ch"):
+            (Path(self.tmp.name) / f"{stored}.json").write_text('{"refused": "earlier"}')
+            for host in ("example.ch", "www.example.ch", "shop.example.ch", "example.ch."):
+                with self.assertRaisesRegex(fetch.Refused, "earlier"):
+                    fetch.get(f"http://{host}:1/x")
+            for f in Path(self.tmp.name).glob("*.json"):
+                f.unlink()
+        self.assertEqual(fetch._site("a.shop.co.uk"), "shop.co.uk")
 
 
 if __name__ == "__main__":

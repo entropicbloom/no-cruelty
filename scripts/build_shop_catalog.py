@@ -498,14 +498,16 @@ elsewhere = {}
 for t in ("beef", "veal", "pork", "chicken", "eggs", "milk"):
     rated = [i for i in catalog["items"] if i["category"] == t and i.get("points") is not None and i["kind"] in ("direct", "mapped", "derived", "floor")]
     top = min(i["points"] for i in rated)
-    sold = " | ".join(f"{i['label']}, {i.get('ratedAs')}" for i in catalog["items"] if i["category"] == t)
+    # by the names the label is rated under; one kind of a label on sale here counts for the label
+    sold = {n for i in catalog["items"] if i["category"] == t for n in (i["label"], (i.get("ratedAs") or "").split(", ")[0])}
+    sold |= {n for x in _labels if sold & set(x["kompass"]) for n in x["kompass"]}
     by_name = {}
     for e in kompass["ratings"]:
         if e["category"] != t or e["points"] > top or e["label"] in sold:
             continue
         lab = next((x for x in _labels if e["label"] in x["kompass"]), None)
         if lab is None:
-            problems.append(f"elsewhere.json: {e['label']} ({t}, {e['metrics']['points']} points) is missing")
+            problems.append(f"elsewhere.json: {e['label']} ({t}, {e['points']} points) is missing")
         elif lab["name"] not in by_name or e["points"] < by_name[lab["name"]]["points"]:
             p = e["points"]
             by_name[lab["name"]] = {"name": lab["name"], "points": p, "grade": GRADE_KEY[e["grade"]], "better": p < top, "where": lab["where"], "url": lab["url"], "rating": e["url"]}

@@ -243,7 +243,7 @@ const outside = (id) => {
   const list = elsewhere[id];
   if (!list) return [];
   const title = `${list.every((e) => e.better) ? "Noch besser" : list.some((e) => e.better) ? "Mindestens so gut" : "Gleich gut"}, in diesen Läden nicht gefunden`;
-  return ["", `## ${title}`, "", ...list.map((e) => `- ${e.name}: ${Math.round(100 * (1 - e.points / catalog.pointsMax))} von 100, «${GRADE[e.grade]}» im STS-Label-Kompass (${e.rating}). ${e.url ? `Erhältlich ${e.where}, Verkaufsstellen laut Label: ${e.url} (gelesen am ${elsewhereDate})` : "Verkaufsstellen haben wir nicht gefunden."}`)];
+  return ["", `## ${title}`, "", ...list.map((e) => `- ${e.name}: ${Math.round(100 * (1 - e.points / catalog.pointsMax))} von 100, «${GRADE[e.grade]}» im STS-Label-Kompass (${e.rating}). ${e.url ? `Verkaufsstellen des Labels (${e.where}): ${e.url}, gelesen am ${elsewhereDate}. Ob es dort gerade Produkte dieser Gruppe gibt, haben wir nicht geprüft.` : "Verkaufsstellen haben wir nicht gefunden."}`)];
 };
 for (const c of categories) {
   if (c.collects) continue;
@@ -351,7 +351,7 @@ ${listingText}
 
 Die Packungsfotos der Website und die Namen zu weiteren Strichcodes (/strichcodes/) stammen von Open Food Facts (https://ch.openfoodfacts.org/). Daten: Open Database License (https://opendatacommons.org/licenses/odbl/1-0/). Fotos: Lizenz CC BY-SA 3.0, verkleinert und wo nötig gedreht; die kleinen Fassungen stehen unter derselben Lizenz.
 
-Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner oder dem STS. Quellcode, Build-Skripte und alle Korrekturen: ${REPO}`,
+Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner, dem STS oder einem Label. Labels, die wir in diesen Läden nicht gefunden haben, nennen wir allein nach ihrer Bewertung, ohne Bezahlung. Quellcode, Build-Skripte und alle Korrekturen: ${REPO}`,
 );
 
 // Raw data and research

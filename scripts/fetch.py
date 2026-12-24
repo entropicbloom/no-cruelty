@@ -35,6 +35,15 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
+def _site(host):
+    """All names of one site together: shop.example.ch and example.ch are one, a refusal of one counts for all"""
+    host = host.lower().rstrip(".")
+    parts = host.split(".")
+    if re.fullmatch(r"[\d.]+", host) or len(parts) < 3:
+        return host
+    return ".".join(parts[-3 if len(parts[-1]) == 2 and parts[-2] in ("co", "com", "org", "gov", "ac", "net", "edu") else -2:])
+
+
 def _state():
     here = Path(__file__).resolve().parent
     common = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=here, capture_output=True, text=True, check=True).stdout.strip()
@@ -45,11 +54,11 @@ def _state():
 
 def _once(url, state, timeout):
     """(address to go on with or None, body) of one request"""
-    site = (urllib.parse.urlsplit(url).hostname or "").lower().removeprefix("www.")
+    site = _site(urllib.parse.urlsplit(url).hostname or "")
     if not re.fullmatch(r"[a-z0-9.-]+", site) or not url.startswith(("http://", "https://")):
         raise ValueError(f"no public address: {url}")
     for s, why in STOPPED.items():
-        if site == s or site.endswith("." + s):
+        if site == _site(s):
             raise Refused(f"{site}: {why}")
     with open(state / f"{site}.json", "a+") as f:
         fcntl.flock(f, fcntl.LOCK_EX)  # others wait their turn
@@ -62,6 +71,9 @@ def _once(url, state, timeout):
             json.dump(s, f)
             f.flush()
 
+        for other in state.glob("*.json"):  # kept per host name before
+            if other.stem != site and _site(other.stem) == site and not s.get("refused"):
+                s["refused"] = json.loads(other.read_text() or "{}").get("refused")
         if s.get("refused"):
             raise Refused(f"{site} refused before ({s['refused']}): do not go around it; see {f.name}")
         today = time.strftime("%Y-%m-%d")
