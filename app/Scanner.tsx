@@ -288,7 +288,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   const pick = () => open(false);
   const done = live == null && !waiting && !!result && !!view;
   // one button only: after an unclear photo it asks for the barcode
-  const retry = done && !view!.sure && !result!.unknownCode && !result!.photo?.pack.barcode;
+  const retry = done && !view!.sure && !result!.unknownCode && !result!.photo?.pack.barcode && !result!.pack.barcode;
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
   const said = live ?? (waiting ? line : !view ? "" : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
   return (
@@ -431,7 +431,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
   if (sure && hits.length) {
     const [first, ...rest] = hits;
     const p = first.product, better = betterOption(index.products, p, first.article) ?? betterElsewhere(index.products, p, first.article), at = standing(index.products, p, first.article);
-    const own = getStore(p.s)!.name, offer = better && { ...offerOf(better, first.article), shop: better.product.s === p.s ? undefined : getStore(better.product.s)!.name };
+    const offer = better && { ...offerOf(better, first.article), shop: better.product.s === p.s ? undefined : getStore(better.product.s)!.name };
     // what is no longer sold is not among those compared: it cannot be the best of them
     const shown = shownStanding(at, offer), sureValue = p.k !== "floor" && p.k !== "estimate" && !p.gone;
     return (
@@ -439,10 +439,9 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
         {elsewhere}
         <div className="overflow-hidden rounded-2xl border border-ink/30 bg-white">
           <ProductCard hit={first} big chosen={chosen} />
-          {offer && <Suggest offer={offer} own={own} />}
+          {offer && <Suggest offer={offer} />}
           {p.fo && (
             <BothRules
-              own={own}
               offers={p.fo.flatMap(([id, name]) => {
                 const to = index.products.find((x) => x.id === id);
                 return to ? [{ ...offerOf({ product: to, name }), p: null, of: undefined, img: to.i, shop: to.s === p.s ? undefined : getStore(to.s)!.name }] : [];

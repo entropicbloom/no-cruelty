@@ -1,6 +1,6 @@
 // «Höherer Wert»: a product with a clearly higher value of the same kind in the same shop, for the card of a scanned one.
 // Pure, tested in scripts/test_products.mjs. It is advice: rather none than a crooked one, so everything unknown means none.
-import { CATEGORIES, STORES, norm, welfareScore, type StoreId } from "./base";
+import { CATEGORIES, STORES, named as speaksOf, norm, welfareScore, type StoreId } from "./base";
 import type { ScanProduct } from "./products";
 
 /** Points out of 100 that make a difference worth a suggestion */
@@ -76,7 +76,7 @@ const ownSorts = new Map(CATEGORIES.map((c) => [c.id, new Set((c.sorts ?? []).ma
 /** Shown to be sold in every branch now (`v`), and with a proven value */
 const offered = (p: ScanProduct) => !!p.v && !p.gone && p.k !== "estimate" && p.k !== "none" && p.k !== "plant" && p.p != null && !/^Aus der Region\b/.test(p.l);
 
-function sameKind(a: ScanProduct, b: ScanProduct, article: string): boolean {
+function sameKind(a: ScanProduct, b: ScanProduct, article: string, loose = false): boolean {
   if (a.c !== b.c) return false;
   // meat for meat of the same animals, meatless for meatless
   // («other»: game, horse, duck, gelatine ... which one is not said)
@@ -94,7 +94,8 @@ function sameKind(a: ScanProduct, b: ScanProduct, article: string): boolean {
   // ice cream on a stick is no tub
   if (a.c === "ice_cream" && !sorts(b).every((s) => a.o?.includes(s))) return false;
   // all its sorts: a goat's cheese to spread is not any cheese to spread
-  return sorts(a).length > 0 && sorts(a).every((s) => b.o?.includes(s));
+  const mine = sorts(a), asked = loose ? mine.filter((s) => speaksOf(s, article)) : mine;
+  return asked.length > 0 && asked.every((s) => b.o?.includes(s));
 }
 
 /** Which of the things of KIND a text names. A bundle («Salametti und Sticks») is a snack stick only when each of its parts is one. */
@@ -123,6 +124,7 @@ export interface Better {
   /** the scanned value is a minimum or our assignment: the other one has a higher value, but is not proven to be better */ assumed: boolean;
 }
 
+const DAIRY = new Set(["cheese", "milk", "yogurt_quark", "cream_cheese"]);
 /** Worth another shop: a good value, not a little less bad */
 const FAR = 55;
 /** Where the own shop has nothing and the value is low: the same question in the other shops, the highest value wins. */
@@ -134,7 +136,7 @@ export function betterElsewhere(index: ScanProduct[], product: ScanProduct, arti
 }
 
 /** The better one to show, null when there is none. article: the name the scan found, tells the closest among several. */
-export function betterOption(index: ScanProduct[], product: ScanProduct, article = product.l, shop: StoreId = product.s): Better | null {
+export function betterOption(index: ScanProduct[], product: ScanProduct, article = product.l, shop: StoreId = product.s, loose = false): Better | null {
   // Fish has no score or another scale. Baby food depends on the age. An organic product whose origin nobody states may well be
   // better than what it is compared with; so may a minimum: then what the STS once gave the label itself (`q`) must be topped too.
   if (product.p == null || ["none", "plant"].includes(product.k) || product.c === "baby") return null;
@@ -166,7 +168,7 @@ export function betterOption(index: ScanProduct[], product: ScanProduct, article
   const pudding = product.o?.includes("pudding") && !product.o.some((x) => /joghurt|quark|kefir|skyr/.test(x));
   const clear = (product.o ?? []).some((x) => CLEAR.has(x));
   const found = index
-    .filter((p) => p.s === shop && p.id !== product.id && offered(p) && welfareScore(p.p!) >= mine + GAIN && sameKind(product, p, article))
+    .filter((p) => p.s === shop && p.id !== product.id && offered(p) && welfareScore(p.p!) >= mine + GAIN && sameKind(product, p, article, loose))
     .filter((p) => (!organic || ORGANIC.test(text(`${p.l} ${(p.n ?? []).join(" ")}`))) && !(pudding && p.o?.some((x) => x === "joghurt" || x === "kefir")))
     .map((p) => {
       const names = articles(p).map((n) => ({ n, like: alike(n) }));
@@ -181,5 +183,11 @@ export function betterOption(index: ScanProduct[], product: ScanProduct, article
   const [first] = found.filter((x) => x.value >= top - 12).sort((a, b) => odd(a) - odd(b) || b.like - a.like || b.value - a.value || Number(!!b.p.i) - Number(!!a.p.i) || a.p.l.localeCompare(b.p.l, "de"));
   // who buys mixed mince can take that of beef, where there is no better mixed one
   if (!first && product.c === "beef" && /hackfleisch gemischt/.test(askedText)) return betterOption(index, product, "Rindshackfleisch", shop);
+  // several sorts («Gruyère» with grated one): in its own shop the one its name speaks of is enough, for a value that is worth it.
+  // Not for bundles of different things («Würste und Speck»); two cheeses or milks are close enough
+  if (!first && !loose && shop === product.s && (product.o ?? []).length > 1 && (DAIRY.has(product.c) || !/,| und /.test(article))) {
+    const b = betterOption(index, product, article, shop, true);
+    return b && welfareScore(b.product.p!) >= 40 ? b : null;
+  }
   return first ? { product: first.p, name: first.name, assumed, like: first.like } : null;
 }

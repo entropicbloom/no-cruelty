@@ -52,11 +52,11 @@ function kindLine(it: ShopItem): string | null {
 /** What an opened card shows: one product with a higher value, the comparison, all of the kind; the reasons folded once more. */
 function Body({ it, at, offer, others, page, src, animal }: Data) {
   if (!at && !others && !offer) return <Reasons it={it} src={src} />;
-  const own = getStore(it.store)!.name, shown = shownStanding(at, offer);
+  const shown = shownStanding(at, offer);
   return (
     <>
-      {offer && <Suggest offer={offer} own={own} />}
-      {others && <BothRules form={it.fish!.others!.form} offers={others} own={own} />}
+      {offer && <Suggest offer={offer} />}
+      {others && <BothRules form={it.fish!.others!.form} offers={others} />}
       {shown && <Position at={shown} store={it.store} value={welfareScore(it.points!)} sure={it.kind !== "floor" && it.kind !== "estimate"} animal={animal} />}
       {at && at.view !== page && <AllOf store={it.store} view={at.view} name={at.name} />}
       <details className="group/why border-t border-line">

@@ -222,3 +222,10 @@ export function ratedAnimal(category: string, ratedAs?: string | null, kind?: Ra
   const species = ratedAs?.split(", ").find((part) => part in SPECIES_ANIMAL);
   return own === "turkey" || !species ? own : SPECIES_ANIMAL[species];
 }
+
+/** A text speaks of a sort: «Le Gruyère AOP» of gruyere, not of reibkaese */
+export const named = (sort: string, text: string) => {
+  const { sort: s, name } = getView(sort)!;
+  const said = norm(text);
+  return [name, ...(s?.keywords ?? [])].some((n) => norm(n).split(" ").some((w) => w.length > 3 && said.includes(w)));
+};

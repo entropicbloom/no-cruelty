@@ -1,6 +1,6 @@
 // Where a product stands among those of its narrow kind in the same shop: salami with salami, not with ham.
 // Pure, used by the ranking pages, the scanner and the search; tested in scripts/test_products.mjs.
-import { STORES, getView, norm, welfareScore, type Grade, type RatingKind, type StoreId } from "./base";
+import { STORES, getView, named, norm, welfareScore, type Grade, type RatingKind, type StoreId } from "./base";
 
 /** Rated entries a kind needs in a shop; below that the group is taken, and the card says so */
 export const MIN_KIND = 3;
@@ -34,12 +34,6 @@ export interface Standing {
 
 /** The kinds of a product, narrow ones only */
 export const kindsOf = (x: Pick<Rated, "o">) => (x.o ?? []).filter((s) => !NO_KIND.has(s) && getView(s));
-
-const named = (sort: string, text: string) => {
-  const { sort: s, name } = getView(sort)!;
-  const said = norm(text);
-  return [name, ...(s?.keywords ?? [])].some((n) => norm(n).split(" ").some((w) => w.length > 3 && said.includes(w)));
-};
 
 /** The article of an entry that is of this kind («Bio Reibkäse Gruyère» of «Migros Bio Gruyère»), where the entry's name does not say it */
 export const articleFor = (view: string, label: string, articles: string[]) => (named(view, label) ? label : (articles.find((n) => named(view, n)) ?? label));

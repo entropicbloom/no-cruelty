@@ -7,7 +7,7 @@ import { AllOf, Suggest } from "../components/Compare";
 import { STORE_LOGO } from "../components/StoreLogos";
 import { betterElsewhere, betterOption } from "../lib/better";
 import { linkTo, offerOf, standing } from "../lib/compare";
-import { getStore, norm, welfareScore, type StoreId } from "../lib/base";
+import { getStore, norm, type StoreId } from "../lib/base";
 import { searchIn, type SearchIndex, type SearchItem } from "../lib/search";
 import { useShop } from "../lib/useShop";
 import { FishSigns } from "../components/FishSigns";
@@ -67,7 +67,6 @@ export default function StartSearch() {
   const at = useMemo(() => (first ? standing(products, first) : null), [first, products]);
   // with a shop chosen everything stays there
   const own = useMemo(() => (first ? betterOption(products, first) : null), [first, products]);
-  const nothing = !!first && first.s === shop && !own && first.p != null && !["none", "plant", "fish"].includes(first.k) && welfareScore(first.p) < 50;
   const offer = useMemo(() => {
     const b = own ?? (first && !shop ? betterElsewhere(products, first) : null);
     return b && first && !items.slice(0, FIRST).some((i) => i.id === b.product.id) ? { ...offerOf(b, first.l), shop: b.product.s === first.s ? undefined : getStore(b.product.s)!.name } : null;
@@ -137,15 +136,10 @@ export default function StartSearch() {
           ))}
         </ul>
       )}
-      {first && (offer || nothing || (at && shop)) && (
+      {first && (offer || (at && shop)) && (
         <div className="mt-4 overflow-hidden rounded-2xl border border-line bg-white">
           {offer && <Suggest offer={offer} plain head={`Höherer Wert als ${first.l}`} />}
-          {nothing && (
-            <p className="px-4 py-3 text-[15px] leading-snug">
-              Nichts Passendes mit höherem Wert als {first.l} gefunden
-            </p>
-          )}
-          {at && shop && <AllOf store={first.s} view={at.view} name={at.name} plain={!offer && !nothing} />}
+          {at && shop && <AllOf store={first.s} view={at.view} name={at.name} plain={!offer} />}
         </div>
       )}
       {!all && items.length > FIRST && (

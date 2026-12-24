@@ -46,12 +46,12 @@ function Look({ offer }: { offer: Offer }) {
 }
 
 /** One product with a clearly higher value, of the same kind in the same shop: what to look for */
-export function Suggest({ offer, own, head = "Höherer Wert", plain }: { offer: Offer; /** the shop of the product, to say that it has nothing */ own?: string; head?: string | null; /** not below something else in the same card */ plain?: boolean }) {
+export function Suggest({ offer, head = "Höherer Wert", plain }: { offer: Offer; head?: string | null; /** not below something else in the same card */ plain?: boolean }) {
   return (
     <Link href={offer.href} className={`${ROW} ${plain ? "border-t-0" : ""}`}>
       {offer.p != null && <ScoreBox grade={offer.g} points={offer.p} floor={offer.k === "floor"} />}
       <span className="min-w-0 flex-1">
-        {(head || offer.shop) && <span className="block text-[13.5px] leading-snug text-muted">{offer.shop && own ? `Bei ${own} nichts Passendes gefunden. ` : ""}{offer.shop ? <span className="text-ink">{head ? `${head} bei ${offer.shop}` : `Bei ${offer.shop}`}</span> : head}</span>}
+        {(head || offer.shop) && <span className="block text-[13.5px] leading-snug text-muted">{offer.shop && <span className="font-medium text-ink">Bei {offer.shop}{head && ": "}</span>}{head}</span>}
         <span className="block text-[16.5px] font-medium leading-snug">{offer.name}</span>
         {offer.of && <span className="block text-[13.5px] leading-snug text-muted">{offer.of}</span>}
       </span>
@@ -62,11 +62,10 @@ export function Suggest({ offer, own, head = "Höherer Wert", plain }: { offer: 
 }
 
 /** Farmed fish has no value: others for which both rules exist, and right below what that does not say */
-export function BothRules({ form, offers, own }: { form?: string; offers: Offer[]; /** the shop of the product */ own: string }) {
+export function BothRules({ form, offers }: { form?: string; offers: Offer[] }) {
   return (
     <div className="border-t border-line pt-3">
       <p className="px-4 text-[13.5px] leading-snug text-muted">
-        {offers.every((o) => o.shop) && `Bei ${own} nichts Passendes gefunden. `}
         {form ?? "Der gleiche Fisch"}, Betäubung vorgeschrieben und Höchstdichte im Label:
       </p>
       {offers.map((o, i) => (
