@@ -2123,7 +2123,7 @@
    "label": "Pelican ASC Lachs",
    "examples": "tiefgekühlt",
    "packName": "Pelican ASC Lachsfilets (frozen, farmed)",
-   "origin": "Norwegen",
+   "origin": "Herkunft unklar",
    "kind": "fish",
    "grade": null,
    "points": null,
@@ -2136,30 +2136,25 @@
    "note": null,
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-asc-salmon-fillets-252008600000",
-    "https://www.ali.fish/resource-library/benchmark-2026",
-    "https://migipedia.migros.ch/de/252008600000"
+    "https://www.ali.fish/resource-library/benchmark-2026"
    ],
-   "confidence": "high",
+   "confidence": "medium",
    "sorts": [
     "lachs"
    ],
    "search": null,
    "fish": {
-    "code": "+-",
+    "code": "?-",
     "stunning": [
      {
-      "text": "In Norwegen ist vorgeschrieben, Zuchtfische vor oder beim Töten zu betäuben.",
-      "url": "https://lovdata.no/dokument/SF/forskrift/2006-10-30-1250"
+      "text": "Der neue ASC-Standard verlangt es, der alte sagt nichts dazu. Nach welchem die Zucht geprüft wurde, steht nicht auf der Packung.",
+      "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
      }
     ],
     "density": [
      {
       "text": "ASC gibt hier keine feste Zahl vor. Der neue Standard verlangt nur, die Dichte zu berechnen.",
       "url": "https://programme-centre.asc-aqua.org/app/uploads/2026/08/ASC-STD-001-ASC-Farm-Standard-V1.0.1A2-August-2026.pdf"
-     },
-     {
-      "text": "Das Gesetz in Norwegen erlaubt für Lachs höchstens 25 Kilo pro Kubikmeter.",
-      "url": "https://lovdata.no/dokument/SF/forskrift/2008-06-17-822/KAPITTEL_7"
      }
     ],
     "others": {
@@ -97068,8 +97063,8 @@
    "store": "migros",
    "category": "milk",
    "fishType": null,
-   "label": "Valflora Milch UHT und Hoch Past",
-   "examples": "Vollmilch UHT, Milch Drink UHT, Milch Hoch Past",
+   "label": "Valflora Milch",
+   "examples": "Lait entier PAST, Milch PAST",
    "packName": "Valflora Milch",
    "origin": "Schweiz",
    "kind": "derived",
@@ -97092,7 +97087,7 @@
     "vollmilch",
     "drinkmilch"
    ],
-   "search": "Lait entier PAST | Milch PAST | Milch 3,5% Fett | Milch Drink UHT 1,5% Milchfett | Lait UHT | UHT Milch Drink | Valflora lait partiellement écremé 2,5% de matière grasse",
+   "search": "Milch Hoch Past | Milch 3,5% Fett | Milch Drink UHT 1,5% Milchfett | Lait UHT | UHT Milch Drink | Valflora lait partiellement écremé 2,5% de matière grasse",
    "links": [
     {
      "name": "Valflora Milch Drink 1.5% Fett, UHT",

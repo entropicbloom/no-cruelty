@@ -305,7 +305,7 @@ function Farmed({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; srcUr
       ))}
       {it.fish!.others && (
         <p>
-          {it.fish!.others.form} bei {getStore(it.store)?.name} mit Vorschriften zu beidem:{" "}
+          {it.fish!.others.form} bei {getStore(it.store)?.name}, bei dem die Betäubung vorgeschrieben ist und das Label eine Höchstdichte festlegt:{" "}
           {it.fish!.others.items.map((o, i) => (
             <span key={o.id}>
               {i > 0 && ", "}

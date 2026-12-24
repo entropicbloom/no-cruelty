@@ -199,8 +199,7 @@
    "id": "mi83097b3a",
    "store": "migros",
    "label": "Pelican ASC Lachs",
-   "rule": "asc",
-   "law": "no"
+   "rule": "asc"
   },
   {
    "id": "mia41704fe",

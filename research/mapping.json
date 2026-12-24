@@ -1790,7 +1790,7 @@
    "category": "fish_seafood",
    "fishType": "farmed",
    "brandLabel": "Pelican ASC Lachsfilets (frozen, farmed)",
-   "origin": "NO",
+   "origin": "import, unknown country",
    "ratingKind": "derived",
    "kompassLabel": null,
    "points": null,
@@ -1803,11 +1803,10 @@
    },
    "mappingBasis": null,
    "noteDe": "Bewertung des Aquatic Life Institute (0 bis 10, höher ist besser) für den Standard auf Papier, nicht für den Betrieb.",
-   "confidence": "high",
+   "confidence": "medium",
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-asc-salmon-fillets-252008600000",
-    "https://www.ali.fish/resource-library/benchmark-2026",
-    "https://migipedia.migros.ch/de/252008600000"
+    "https://www.ali.fish/resource-library/benchmark-2026"
    ]
   },
   {
