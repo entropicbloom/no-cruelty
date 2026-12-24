@@ -10,7 +10,7 @@
       {
         "ingredient": "Crevetten gekocht 40 %",
         "species": "fish",
-        "standard": "unbekannt",
+        "standard": "ASC",
         "origin": "Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC"
       }
     ],
@@ -75,13 +75,13 @@
       {
         "ingredient": "Crevetten 25 % (Gyoza), 9 bis 25 % je Sorte (Dim Sum)",
         "species": "fish",
-        "standard": "unbekannt",
+        "standard": "ASC",
         "origin": "Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC"
       },
       {
         "ingredient": "Pangasius 12 % (Dim Sum Cherry blossom, nur Dim Sum Shrimps & Gemüse)",
         "species": "fish",
-        "standard": "unbekannt",
+        "standard": "ASC",
         "origin": "Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC"
       }
     ],
@@ -107,7 +107,8 @@
         "seen": "Migipedia-Seite mit Zutatenliste und Preis, abgerufen 2026-12-16",
         "checked": "2026-12-16"
       }
-    ]
+    ],
+    "caveat": "Das ASC-Logo steht für das ganze Produkt, nicht einzeln je Tierart."
   },
   {
     "store": "migros",
@@ -152,19 +153,19 @@
       {
         "ingredient": "Crevetten (Frühlingsrollen mit Crevetten 25 %, Samosas 10 %)",
         "species": "fish",
-        "standard": "unbekannt",
+        "standard": "ASC",
         "origin": "Crevetten (Penaeus vannamei), Zucht («in Aquakultur gewonnen»), Vietnam, ASC"
       },
       {
         "ingredient": "Crevetten paniert 12 % (Crevetten 38 %)",
         "species": "fish",
-        "standard": "unbekannt",
+        "standard": "ASC",
         "origin": "Crevetten, Zucht, Vietnam, ASC; Art laut Migipedia Penaeus vannamei, laut Packungsfoto April 2026 Riesengarnelen (Penaeus monodon)"
       },
       {
         "ingredient": "Pangasius 9 % (Samosas)",
         "species": "fish",
-        "standard": "unbekannt",
+        "standard": "ASC",
         "origin": "Pangasius (Pangasianodon hypophthalmus), Zucht («in Aquakultur gewonnen»), Vietnam, ASC"
       }
     ],
@@ -183,7 +184,8 @@
         "seen": "Migipedia-Seite mit Zutatenliste und Preis; OFF-Zutatenfoto April 2026",
         "checked": "2026-12-16"
       }
-    ]
+    ],
+    "caveat": "Das ASC-Logo steht für das ganze Produkt, nicht einzeln je Tierart."
   },
   {
     "store": "migros",
@@ -1704,13 +1706,13 @@
       {
         "ingredient": "Hartkäse 20 %",
         "species": "milk",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz, Bio (CH-BIO-006)"
       },
       {
         "ingredient": "Vollmilch, Vollmilchpulver",
         "species": "milk",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz, Bio (CH-BIO-006)"
       },
       {
@@ -1722,10 +1724,12 @@
     ],
     "retailerRule": "Coop Naturaplan: Coop schreibt, praktisch alle Naturaplan-Produkte erfüllten die Knospe-Richtlinien von Bio Suisse (Suchsnippet) https://www.coop.ch/en/brands-inspiration/own-brands/naturaplan/guidelines-partners.html",
     "evidence": [
-      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/naturaplan-organic-frozen-cheese-quiches-4x70g/p/4472498"
+      "https://www.coop.ch/en/food/frozen/ready-made-products/frozen-snacks/naturaplan-organic-frozen-cheese-quiches-4x70g/p/4472498",
+      "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
+      "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
     ],
     "confidence": "medium",
-    "note": "Nur Suchsnippet von coop.ch. Suchsnippets coop.ch (Zusammenfassungen der Suchmaschine, kein wörtlicher Seitentext; coop.ch antwortet mit 403), englische Seite: «WHEAT FLOUR, HARD CHEESE 20% (Switzerland), WHOLE MILK (homogenized, pasteurized [Switzerland]), WHOLE MILK POWDER (Switzerland)», pasteurisierte Eier ohne Land; alle landwirtschaftlichen Zutaten aus biologischer Produktion, Kontrollstelle CH-BIO-006. Knospe oder «Bio Suisse» ist im Snippet nicht genannt, daher Schweizer Bio ohne Knospe. Bitte am Regal prüfen.",
+    "note": "Nur Suchsnippet von coop.ch. Suchsnippets coop.ch (Zusammenfassungen der Suchmaschine, kein wörtlicher Seitentext; coop.ch antwortet mit 403), englische Seite: «WHEAT FLOUR, HARD CHEESE 20% (Switzerland), WHOLE MILK (homogenized, pasteurized [Switzerland]), WHOLE MILK POWDER (Switzerland)», pasteurisierte Eier ohne Land; alle landwirtschaftlichen Zutaten aus biologischer Produktion, Kontrollstelle CH-BIO-006. Knospe oder «Bio Suisse» ist im Snippet nicht genannt, daher Schweizer Bio ohne Knospe. Bitte am Regal prüfen. Gerechnet als Knospe: Schweizer Rohstoff, und laut dem Präsidenten von Bio Suisse «sind [es] ganz wenige, vereinzelte Produkte, welche die Knospe nicht tragen» (BauernZeitung, 8.3.2013) (Prüfung 2026-12-24).",
     "products": [
       {
         "name": "Naturaplan Bio Käseküchlein 4 x 70 g, 280 g (coop.ch Art. 4472498)",
@@ -1734,7 +1738,8 @@
         "seen": "coop.ch-Suchsnippet (Suchzusammenfassung, Seite selbst 403)",
         "checked": "2026-12-16"
       }
-    ]
+    ],
+    "caveat": "Naturaplan trägt laut Bio Suisse bis auf wenige Ausnahmen die Knospe (BauernZeitung, 2013). Auf einer heutigen Packung haben wir sie hier nicht gesehen."
   },
   {
     "store": "coop",

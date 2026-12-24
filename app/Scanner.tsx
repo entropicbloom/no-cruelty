@@ -10,7 +10,7 @@ import { AnimalGlyph, CameraIcon } from "../components/Animals";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
 import { Rail } from "../components/Rail";
 import { ScoreBox } from "../components/ScoreBox";
-import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, getCategory, getStore, welfareScore, type Grade, type StoreId } from "../lib/base";
+import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, getCategory, getStore, ratedAnimal, welfareScore, type Grade, type StoreId } from "../lib/base";
 import gear from "@/data/gear.json";
 import { useShop } from "../lib/useShop";
 import LiveCamera, { canStream } from "./LiveCamera";
@@ -559,7 +559,7 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
         )}
         {big && value != null && cat && (
           <span className="mt-1.5 block">
-            <Rail animal={cat.animal} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />
+            <Rail animal={ratedAnimal(p.c, p.sp)} frac={value} floor={floor} estimate={estimate} kind={p.p == null ? "ali" : "sts"} size={24} />
           </span>
         )}
         {p.gone && (

@@ -22015,11 +22015,12 @@
     "origin": "nicht angegeben (Bodenhaltung)"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
    "https://migipedia.migros.ch/de/205334800000",
-   "https://www.migros.ch/de/product/205334800000"
+   "https://www.migros.ch/de/product/205334800000",
+   "https://world.openfoodfacts.org/product/7613404416785"
   ],
   "products": [
    {
@@ -22032,7 +22033,7 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Zutaten: Vollmilch, Meringues mit Eiern aus Bodenhaltung; keine Länder angegeben, kein Produktionsland auf Migipedia."
+  "note": "Zutaten: Vollmilch, Meringues mit Eiern aus Bodenhaltung; keine Länder angegeben, kein Produktionsland auf Migipedia. Open Food Facts (7613404416785): hergestellt in der Schweiz."
  },
  {
   "store": "migros",
@@ -22310,5 +22311,41 @@
   ],
   "confidence": "high",
   "note": "Migipedia-Zutatenliste gelesen, Herkunft der Milch nicht genannt. Von dieser Sorte kein Packungsfoto gesehen, das Suisse-Garantie-Zeichen der anderen Sorten ist nicht übertragen."
+ },
+ {
+  "store": "migros",
+  "category": "charcuterie",
+  "brandLabel": "Justin Bridou Mini Hirtenstab Poulet",
+  "sorts": [
+   "poulet-aufschnitt",
+   "salami"
+  ],
+  "examples": [
+   "Justin Bridou Mini Hirtenstab Poulet"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Pouletfleisch",
+    "species": "chicken",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": "Frankreich",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.migros.ch/de/product/232363400300"
+  ],
+  "products": [
+   {
+    "name": "Justin Bridou Mini Hirtenstab Poulet",
+    "url": "https://www.migros.ch/de/product/232363400300",
+    "seen": "Onlineliste des Ladens 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Poulet laut Produktname, Zutaten und Herkunft nicht gelesen. Herstellungsland von den übrigen Produkten der Linie."
  }
 ]

@@ -2005,19 +2005,19 @@
       {
         "ingredient": "Rindfleisch 6 %",
         "species": "beef",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz"
       },
       {
         "ingredient": "Schweinefleisch 6 %",
         "species": "pork",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz"
       },
       {
         "ingredient": "Käse, Milch, Butter",
         "species": "milk",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz (Open Food Facts 2020)"
       },
       {
@@ -2031,10 +2031,13 @@
     "evidence": [
       "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/pasta-gerichte/lasagne/naturaplan-bio-lasagne-bolognese/p/6409666",
       "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/pasta-meals/lasagna/naturaplan-organic-lasagne-bolognese/p/7433865",
-      "https://world.openfoodfacts.org/product/7613413939121"
+      "https://world.openfoodfacts.org/product/7613413939121",
+      "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
+      "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
     ],
     "confidence": "medium",
-    "note": "Suchsnippets coop.ch: Rind und Schwein je 6 % aus der Schweiz, «alle landwirtschaftlichen Zutaten» biologisch. Open Food Facts 2020: «viande de bœuf 6% (Suisse), viande de porc 6% (Suisse), fromage (Suisse) … lait (Suisse), beurre (Suisse)», Kontrollstelle CH-BIO-006. Knospe-Logo für diese Packung nicht belegt, darum CH-Bio ohne Knospe als Mindeststand."
+    "note": "Suchsnippets coop.ch: Rind und Schwein je 6 % aus der Schweiz, «alle landwirtschaftlichen Zutaten» biologisch. Open Food Facts 2020: «viande de bœuf 6% (Suisse), viande de porc 6% (Suisse), fromage (Suisse) … lait (Suisse), beurre (Suisse)», Kontrollstelle CH-BIO-006. Knospe-Logo für diese Packung nicht belegt, darum CH-Bio ohne Knospe als Mindeststand. Gerechnet als Knospe: Schweizer Rohstoff, und laut dem Präsidenten von Bio Suisse «sind [es] ganz wenige, vereinzelte Produkte, welche die Knospe nicht tragen» (BauernZeitung, 8.3.2013) (Prüfung 2026-12-24).",
+    "caveat": "Naturaplan trägt laut Bio Suisse bis auf wenige Ausnahmen die Knospe (BauernZeitung, 2013). Auf einer heutigen Packung haben wir sie hier nicht gesehen."
   },
   {
     "store": "coop",
@@ -2207,24 +2210,9 @@
     "brandLabel": "Bell Fertiggerichte (Schweizer Fleisch)",
     "subcategory": "ready_meal",
     "examples": [
-      "Bell Boeuf Bourguignon 500 g",
-      "Bell Kalbs-Geschnetzeltes Zürcher ca. 280 g",
-      "Bell Rindsgeschnetzeltes Stroganoff ca. 300 g",
       "Bell Coq au vin"
     ],
     "ingredients": [
-      {
-        "ingredient": "Rindfleisch",
-        "species": "beef",
-        "standard": "CH ohne Label",
-        "origin": "Schweiz"
-      },
-      {
-        "ingredient": "Kalbfleisch (Zürcher Geschnetzeltes)",
-        "species": "veal",
-        "standard": "CH ohne Label",
-        "origin": "Schweiz"
-      },
       {
         "ingredient": "Pouletfleisch (Coq au vin)",
         "species": "chicken",
@@ -2234,14 +2222,10 @@
     ],
     "retailerRule": null,
     "evidence": [
-      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/more-fresh-ready-made-meals/bell-boeuf-bourguignon/p/6516803",
-      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/bell-kalbs-geschnetzeltes-zuercher-ca/p/6709735",
-      "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/bell-beef-stroganoff-approx/p/4375405",
-      "https://world.openfoodfacts.org/product/7610162330490",
       "https://www.coop.ch/de/p/6482496"
     ],
     "confidence": "medium",
-    "note": "Suchsnippets coop.ch: Boeuf Bourguignon «Rindfleisch (Switzerland) Rindfleischextrakt (Argentina, Brazil)», hergestellt in Liechtenstein; Kalbs-Geschnetzeltes Kalb Schweiz, Rindfleischextrakt Brasilien; Stroganoff Rind Schweiz; Coq au vin Pouletfleisch Schweiz (Artikel 6482496). Fleischextrakt ist eine Würzzutat und nicht in der Bewertung."
+    "note": "Suchsnippet coop.ch: Coq au vin mit Pouletfleisch aus der Schweiz (Artikel 6482496). Rinds- und Kalbsgerichte haben einen eigenen Eintrag."
   },
   {
     "store": "coop",
@@ -2925,23 +2909,26 @@
       {
         "ingredient": "Schinken 10 %",
         "species": "pork",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz"
       },
       {
         "ingredient": "Mozzarella",
         "species": "milk",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz"
       }
     ],
     "retailerRule": "Coop Naturaplan: Coop schreibt, praktisch alle Naturaplan-Produkte erfüllten die Knospe-Richtlinien von Bio Suisse (Suchsnippet) https://www.coop.ch/en/brands-inspiration/own-brands/naturaplan/guidelines-partners.html",
     "evidence": [
       "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/fresh-pizza/betty-bossi-naturaplan-organic-prosciutto-pizza/p/4460087",
-      "https://world.openfoodfacts.org/product/7610848743354"
+      "https://world.openfoodfacts.org/product/7610848743354",
+      "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
+      "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
     ],
     "confidence": "medium",
-    "note": "Suchsnippet coop.ch: Schinken 10 % aus Schweizer Schweinefleisch, Mozzarella aus Schweizer Milch, «All agricultural ingredients are organically produced». Open Food Facts: Kontrollstelle CH-BIO-006. Knospe-Logo nicht belegt."
+    "note": "Suchsnippet coop.ch: Schinken 10 % aus Schweizer Schweinefleisch, Mozzarella aus Schweizer Milch, «All agricultural ingredients are organically produced». Open Food Facts: Kontrollstelle CH-BIO-006. Knospe-Logo nicht belegt. Gerechnet als Knospe: Schweizer Rohstoff, und laut dem Präsidenten von Bio Suisse «sind [es] ganz wenige, vereinzelte Produkte, welche die Knospe nicht tragen» (BauernZeitung, 8.3.2013) (Prüfung 2026-12-24).",
+    "caveat": "Naturaplan trägt laut Bio Suisse bis auf wenige Ausnahmen die Knospe (BauernZeitung, 2013). Auf einer heutigen Packung haben wir sie hier nicht gesehen."
   },
   {
     "store": "coop",
@@ -4641,5 +4628,60 @@
     ],
     "confidence": "low",
     "note": "Denner-Seite laut Suchtreffer nur mit Name, Preis und Gewicht."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Bell Rinds- und Kalbsgerichte (Schweizer Fleisch)",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Bell Boeuf Bourguignon 500 g",
+      "Bell Kalbs-Geschnetzeltes Zürcher ca. 280 g",
+      "Bell Rindsgeschnetzeltes Stroganoff ca. 300 g"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Rindfleisch",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Kalbfleisch (Zürcher Geschnetzeltes)",
+        "species": "veal",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/en/food/ready-meals/fresh-ready-meals/more-fresh-ready-made-meals/bell-boeuf-bourguignon/p/6516803",
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/bell-kalbs-geschnetzeltes-zuercher-ca/p/6709735",
+      "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/beef/bell-beef-stroganoff-approx/p/4375405",
+      "https://world.openfoodfacts.org/product/7610162330490"
+    ],
+    "confidence": "medium",
+    "note": "Suchsnippets coop.ch: Boeuf Bourguignon «Rindfleisch (Switzerland) Rindfleischextrakt (Argentina, Brazil)», hergestellt in Liechtenstein; Kalbs-Geschnetzeltes Kalb Schweiz, Rindfleischextrakt Brasilien; Stroganoff Rind Schweiz. Fleischextrakt ist eine Würzzutat und nicht in der Bewertung."
+  },
+  {
+    "store": "coop",
+    "brandLabel": "Prix Garantie Butter Chicken",
+    "subcategory": "ready_meal",
+    "examples": [
+      "Prix Garantie Butter Chicken"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Poulet",
+        "species": "chicken",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/prix-garantie-butter-chicken/p/7533476"
+    ],
+    "confidence": "low",
+    "note": "Poulet laut Produktname, Zutaten und Herkunft nicht gelesen."
   }
 ]

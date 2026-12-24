@@ -5074,14 +5074,6 @@
       {
        "name": "Prix Garantie Älpler Magronen",
        "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/prix-garantie-aelpler-magronen/p/7250199"
-      },
-      {
-       "name": "Prix Garantie Butter Chicken",
-       "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/prix-garantie-butter-chicken/p/7533476"
-      },
-      {
-       "name": "Prix Garantie Red Thai Curry",
-       "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/asiatische-gerichte/prix-garantie-red-thai-curry/p/6605693"
       }
      ]
     },
@@ -9359,20 +9351,12 @@
        "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/malbuner-party-sticks-8x5g/p/3062167"
       },
       {
-       "name": "Malbuner Party Sticks Poulet Inferno",
-       "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/malbuner-party-sticks-poulet-inferno/p/7228552"
-      },
-      {
        "name": "Malbuner Party-Sticks Beef",
        "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/malbuner-party-sticks-beef/p/7302711"
       },
       {
        "name": "Malbuner Partysticks Tschugger",
        "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/malbuner-partysticks-tschugger/p/7333151"
-      },
-      {
-       "name": "Malbuner Party-Sticks Poulet",
-       "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/malbuner-party-sticks-poulet/p/5755360"
       },
       {
        "name": "Malbuner Party Big XXL 3x20g",
@@ -10348,10 +10332,6 @@
       {
        "name": "Naturafarm Lyoner Aufschnitt",
        "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/schinken-aufschnitt/aufschnitt/naturafarm-lyoner-aufschnitt/p/4163839"
-      },
-      {
-       "name": "Bell Naturafarm Kalbfleisch Lyoner",
-       "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/schinken-aufschnitt/aufschnitt/bell-naturafarm-kalbfleisch-lyoner/p/5927414"
       }
      ]
     },
@@ -21055,14 +21035,8 @@
      ]
     },
     "cocdb33192": {
-     "status": "listed",
-     "links": [
-      {
-       "name": "Bell Rindsgeschnetzeltes Stroganoff ca. 300g",
-       "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/rind/bell-rindsgeschnetzeltes-stroganoff-ca/p/4375405"
-      }
-     ],
-     "why": "Von Bell nur das Stroganoff gefunden; Bourguignon, Coq au vin, Zürcher nicht."
+     "status": "not_listed",
+     "why": "Coq au vin steht nicht in der Coop-Liste."
     },
     "cocdbb5bd8": {
      "status": "listed",
@@ -26085,6 +26059,46 @@
        "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/pudding-flan/high-protein-pudding-choco/p/6856075"
       }
      ]
+    },
+    "coa9d0078f": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Malbuner Party Sticks Poulet Inferno",
+       "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/malbuner-party-sticks-poulet-inferno/p/7228552"
+      },
+      {
+       "name": "Malbuner Party-Sticks Poulet",
+       "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/malbuner-party-sticks-poulet/p/5755360"
+      }
+     ]
+    },
+    "co1a725449": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Bell Naturafarm Kalbfleisch Lyoner",
+       "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/schinken-aufschnitt/aufschnitt/bell-naturafarm-kalbfleisch-lyoner/p/5927414"
+      }
+     ]
+    },
+    "co231e8988": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Bell Rindsgeschnetzeltes Stroganoff ca. 300g",
+       "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/rind/bell-rindsgeschnetzeltes-stroganoff-ca/p/4375405"
+      }
+     ]
+    },
+    "co05522ec2": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Prix Garantie Butter Chicken",
+       "url": "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/prix-garantie-butter-chicken/p/7533476"
+      }
+     ]
     }
    }
   },
@@ -28498,18 +28512,6 @@
       {
        "name": "Schweinssteak vom Nierstück",
        "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-schweinssteak-vom-nierstueck-000000000000290606"
-      },
-      {
-       "name": "Hackfleisch, gemischt, light",
-       "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-light-000000000000287853"
-      },
-      {
-       "name": "Hackfleisch, gemischt",
-       "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-000000000000288502"
-      },
-      {
-       "name": "Hackfleisch, gemischt",
-       "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-000000000000604122"
       }
      ]
     },
@@ -30704,6 +30706,23 @@
        "url": "https://www.aldi-suisse.ch/de/produkt/panetteria-jumbo-laugenbuttergipfel-000000000000288366"
       }
      ]
+    },
+    "alae0f067a": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Hackfleisch, gemischt, light",
+       "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-light-000000000000287853"
+      },
+      {
+       "name": "Hackfleisch, gemischt",
+       "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-000000000000288502"
+      },
+      {
+       "name": "Hackfleisch, gemischt",
+       "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-000000000000604122"
+      }
+     ]
     }
    }
   },
@@ -31663,10 +31682,6 @@
     "li1e2e6a6f": {
      "status": "listed",
      "links": [
-      {
-       "name": "Hackfleisch gemischt",
-       "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15983/s/hackfleisch-gemischt-5110555/category/58/"
-      },
       {
        "name": "Schweinsfilet am Stück",
        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/17801/s/schweinsfilet-am-stueck-5111385/category/58/"
@@ -38419,10 +38434,6 @@
        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21768/s/steinofen-pizza-thunfisch-spinat-1026881/category/67/"
       },
       {
-       "name": "Steinofen-Pizza Hawaii / Funghi",
-       "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14218/s/steinofen-pizza-hawaii-funghi-0142057/category/67/"
-      },
-      {
        "name": "Picco Pizzi 12 Stück",
        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/13383/s/picco-pizzi-12-stueck-0063013/category/67/"
       },
@@ -38640,6 +38651,15 @@
       {
        "name": "Poulet Wienerli im Teig mit Senf",
        "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21424/s/poulet-wienerli-im-teig-mit-senf-1017843/category/55/"
+      }
+     ]
+    },
+    "li4ca562e7": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Hackfleisch gemischt",
+       "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15983/s/hackfleisch-gemischt-5110555/category/58/"
       }
      ]
     }
@@ -48588,10 +48608,6 @@
       {
        "name": "Justin Bridou Mini Hirtenstab Pikant",
        "url": "https://www.migros.ch/de/product/232363400200"
-      },
-      {
-       "name": "Justin Bridou Mini Hirtenstab Poulet",
-       "url": "https://www.migros.ch/de/product/232363400300"
       }
      ]
     },
@@ -62747,6 +62763,27 @@
        "checked": "2026-12-23"
       }
      ]
+    },
+    "mi80801ea3": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Justin Bridou Mini Hirtenstab Poulet",
+       "url": "https://www.migros.ch/de/product/232363400300"
+      }
+     ]
+    },
+    "micc6e2f73": {
+     "status": "store_only"
+    },
+    "mi8c6be26c": {
+     "status": "store_only"
+    },
+    "mi7e2c3942": {
+     "status": "store_only"
+    },
+    "mia54fc32d": {
+     "status": "store_only"
     }
    }
   }

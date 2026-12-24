@@ -56,7 +56,7 @@ export default function Quellen() {
           <div>
             <dt className="font-medium">Direkt</dt>
             <dd className="text-muted">
-              Das Label auf der Packung ist selbst bewertet, zum Beispiel KAGfreiland oder IP-Suisse. Trägt Schweizer
+              Das Label auf der Packung ist selbst bewertet, zum Beispiel Knospe oder IP-Suisse. Trägt Schweizer
               Fleisch kein Label, gilt die Bewertung der Schweizer Gesetzgebung, bei Import die des Herkunftsrechts.
             </dd>
           </div>
@@ -99,7 +99,7 @@ export default function Quellen() {
               Auslauf verlangt. Garantiert ein Händler selbst einen Mindeststandard, etwa Lidl für frisches Geflügel, steht
               das Produkt bei diesem Wert, mit dem Hinweis, dass es eine Angabe des Händlers ist. Die gestrichelte Linie heisst:
               kann besser sein. Essen mit Herz hatte einige Bio-Linien bis
-              Mai 2026 deutlich besser bewertet, das steht beim Eintrag.
+              Mai 2026 deutlich besser bewertet.
             </dd>
           </div>
           <div>
@@ -133,7 +133,7 @@ export default function Quellen() {
             <dt className="font-medium">Zuchtfisch</dt>
             <dd className="text-muted">
               Zertifikate wie ASC oder GLOBALG.A.P. bewertet das Aquatic Life Institute auf einer eigenen Skala von 0 bis 10.
-              Diese Einträge stehen in einer eigenen Liste. Bio-Fisch ist dort nicht bewertet. Schreibt ein Label ein
+              Diese Einträge stehen in einer eigenen Liste. EU-Bio und Bio Suisse sind dort nicht bewertet. Schreibt ein Label ein
               bewertetes Zertifikat vor, etwa Bio Suisse für Crevetten Naturland, gilt dessen Wert als Mindestwert.
               Diese Zahl bewertet, was ein Zertifikat vorschreibt, nicht, wie gut es den Fischen geht. fair-fish beantwortet eine andere
               Frage, nämlich wie gut eine Tierart in der Zucht überhaupt leben kann, und gibt Lachs und Forelle dort 0 bis 1 von 10

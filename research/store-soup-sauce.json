@@ -1775,13 +1775,13 @@
       {
         "ingredient": "Rindsknochen (Brühe), Rinderfett 4 %, Rindfleischpulver 3 % (Bouillon), Rindfleischpulver 15 % (Bratensauce)",
         "species": "beef",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz"
       },
       {
         "ingredient": "Hühnerkarkassen (Geflügel-Brühe)",
         "species": "chicken",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz («chicken carcasses [Switzerland]»)"
       }
     ],
@@ -1790,10 +1790,12 @@
       "https://www.coop.ch/en/food/pantry/stocks-spices/bouillons-stocks/meat-stock/naturaplan-organic-beef-stock/p/6227376",
       "https://www.coop.ch/en/food/pantry/stocks-spices/bouillons-stocks/meat-stock/naturaplan-organic-poultry-stock/p/6227374",
       "https://www.coop.ch/en/food/pantry/stocks-spices/bouillons-stocks/meat-stock/naturaplan-organic-beef-stock/p/3721253",
-      "https://www.coop.ch/en/food/inventories/pasta-warm-sauces/gravy/naturaplan-organic-brown-sauce/p/6138578"
+      "https://www.coop.ch/en/food/inventories/pasta-warm-sauces/gravy/naturaplan-organic-brown-sauce/p/6138578",
+      "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
+      "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
     ],
     "confidence": "medium",
-    "note": "Nur Suchsnippets von coop.ch (Seiten antworten 403, bei der zweiten Prüfung nicht wieder gelesen). Rindsbouillon 250 g «Meersalz, Maltodextrin (Österreich), Rohrohrzucker, Rinderfett 4% (Schweiz), Rindfleischpulver 3% (Schweiz), ...», «Alle landwirtschaftlichen Zutaten stammen aus biologischem Anbau/Zucht», hergestellt in der Schweiz; Rinder-Brühe 230 ml: Rindsbrühe 66 % aus Rindsknochen aus der Schweiz; Geflügel-Brühe 230 ml: «chicken broth 66% (water, chicken carcasses [Switzerland], onions [Switzerland], ...)»; Bratensauce 200 g: Rindfleischpulver 15 % aus der Schweiz, Kontrollstelle CH-BIO-004. Knospe-Logo für diese Packungen nicht belegt, darum CH-Bio ohne Knospe als Mindeststand. Auf Open Food Facts kein Packungsfoto ab 2022 (Naturaplan Bratensauce nur 2019).",
+    "note": "Nur Suchsnippets von coop.ch (Seiten antworten 403, bei der zweiten Prüfung nicht wieder gelesen). Rindsbouillon 250 g «Meersalz, Maltodextrin (Österreich), Rohrohrzucker, Rinderfett 4% (Schweiz), Rindfleischpulver 3% (Schweiz), ...», «Alle landwirtschaftlichen Zutaten stammen aus biologischem Anbau/Zucht», hergestellt in der Schweiz; Rinder-Brühe 230 ml: Rindsbrühe 66 % aus Rindsknochen aus der Schweiz; Geflügel-Brühe 230 ml: «chicken broth 66% (water, chicken carcasses [Switzerland], onions [Switzerland], ...)»; Bratensauce 200 g: Rindfleischpulver 15 % aus der Schweiz, Kontrollstelle CH-BIO-004. Knospe-Logo für diese Packungen nicht belegt, darum CH-Bio ohne Knospe als Mindeststand. Auf Open Food Facts kein Packungsfoto ab 2022 (Naturaplan Bratensauce nur 2019). Gerechnet als Knospe: Schweizer Rohstoff, und laut dem Präsidenten von Bio Suisse «sind [es] ganz wenige, vereinzelte Produkte, welche die Knospe nicht tragen» (BauernZeitung, 8.3.2013) (Prüfung 2026-12-24).",
     "products": [
       {
         "name": "Naturaplan Bio CH-Rinder Brühe 230 ml (Art. 6227376)",
@@ -1823,7 +1825,8 @@
         "seen": "coop.ch-Suchsnippet aus der Recherche (Seite 403, nicht wieder gelesen)",
         "checked": "2026-12-16"
       }
-    ]
+    ],
+    "caveat": "Naturaplan trägt laut Bio Suisse bis auf wenige Ausnahmen die Knospe (BauernZeitung, 2013). Auf einer heutigen Packung haben wir sie hier nicht gesehen."
   },
   {
     "store": "coop",
@@ -2360,17 +2363,19 @@
       {
         "ingredient": "Rindfleisch 11 %",
         "species": "beef",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz"
       }
     ],
     "retailerRule": "Coop Naturaplan: Coop schreibt, praktisch alle Naturaplan-Produkte erfüllten die Knospe-Richtlinien von Bio Suisse (nur Suchsnippet, nicht als Knospe-Beleg verwendet) https://www.coop.ch/en/brands-inspiration/own-brands/naturaplan/guidelines-partners.html",
     "evidence": [
       "https://www.coop.ch/en/food/pantry/pasta-warm-sauces/pesto-pasta-sauces/tomato-sauce-with-meat/naturaplan-organic-bolognese-sauce/p/5620878",
-      "https://world.openfoodfacts.org/product/7613331632128"
+      "https://world.openfoodfacts.org/product/7613331632128",
+      "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
+      "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
     ],
     "confidence": "medium",
-    "note": "Nur Suchsnippet von coop.ch (Seite antwortet 403, bei der zweiten Prüfung nicht wieder gelesen): «Wasser, Tomatenpulpe 20% (Italien), Tomatenpüree 15% (Italien)», Rindfleisch 11 % (Schweiz), «Alle landwirtschaftlichen Zutaten stammen aus biologischer Produktion»; strukturierte Daten zeigten den Artikel zeitweise als nicht vorrätig. Open Food Facts (ältere Packung 2017): «Rindfleisch 10 % (Schweiz)», Kontrollstelle CH-BIO-006. Kein Packungsfoto ab 2022, Knospe-Logo nicht belegt, darum CH-Bio ohne Knospe als Mindeststand.",
+    "note": "Nur Suchsnippet von coop.ch (Seite antwortet 403, bei der zweiten Prüfung nicht wieder gelesen): «Wasser, Tomatenpulpe 20% (Italien), Tomatenpüree 15% (Italien)», Rindfleisch 11 % (Schweiz), «Alle landwirtschaftlichen Zutaten stammen aus biologischer Produktion»; strukturierte Daten zeigten den Artikel zeitweise als nicht vorrätig. Open Food Facts (ältere Packung 2017): «Rindfleisch 10 % (Schweiz)», Kontrollstelle CH-BIO-006. Kein Packungsfoto ab 2022, Knospe-Logo nicht belegt, darum CH-Bio ohne Knospe als Mindeststand. Gerechnet als Knospe: Schweizer Rohstoff, und laut dem Präsidenten von Bio Suisse «sind [es] ganz wenige, vereinzelte Produkte, welche die Knospe nicht tragen» (BauernZeitung, 8.3.2013) (Prüfung 2026-12-24).",
     "products": [
       {
         "name": "Naturaplan Bio Sauce Bolognese 400 g (Art. 5620878)",
@@ -2379,7 +2384,8 @@
         "seen": "coop.ch-Suchsnippet aus der Recherche (Seite 403, nicht wieder gelesen)",
         "checked": "2026-12-16"
       }
-    ]
+    ],
+    "caveat": "Naturaplan trägt laut Bio Suisse bis auf wenige Ausnahmen die Knospe (BauernZeitung, 2013). Auf einer heutigen Packung haben wir sie hier nicht gesehen."
   },
   {
     "store": "coop",
@@ -2860,17 +2866,19 @@
       {
         "ingredient": "Rahm 12 bis 15 %",
         "species": "milk",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz"
       }
     ],
     "retailerRule": "Coop Naturaplan: Coop schreibt, praktisch alle Naturaplan-Produkte erfüllten die Knospe-Richtlinien von Bio Suisse (nur Suchsnippet, nicht als Knospe-Beleg verwendet) https://www.coop.ch/en/brands-inspiration/own-brands/naturaplan/guidelines-partners.html",
     "evidence": [
       "https://www.coop.ch/en/food/pantry/soups/vegetable-mushroom-soups/naturaplan-organic-pumpkin-soup/p/6617595",
-      "https://www.coop.ch/de/inspiration-geschenke/saisonale-promotionen/baerlauch-und-spargeln/baerlauch/naturaplan-bio-baerlauchsuppe/p/6617594"
+      "https://www.coop.ch/de/inspiration-geschenke/saisonale-promotionen/baerlauch-und-spargeln/baerlauch/naturaplan-bio-baerlauchsuppe/p/6617594",
+      "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
+      "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
     ],
     "confidence": "medium",
-    "note": "Nur Suchsnippets von coop.ch (403, nicht wieder gelesen): Kürbissuppe «pumpkin 53%, water, CREAM 15% (Switzerland), onions, sea salt, nutmeg», alle landwirtschaftlichen Zutaten biologisch; Bärlauchsuppe «Wasser, Kartoffeln 17% (Schweiz), RAHM 12% (Schweiz), Bärlauch 8%, Knoblauch 3,5%, Zwiebeln, Meersalz, Gewürze», hergestellt in Liechtenstein, Kontrollstelle CH-BIO-006. Open Food Facts hat nur eine Kürbissuppe 300 ml mit Fotos 2018 bis 2020; Knospe-Logo für die heutigen Packungen nicht belegt, darum CH-Bio ohne Knospe als Mindeststand.",
+    "note": "Nur Suchsnippets von coop.ch (403, nicht wieder gelesen): Kürbissuppe «pumpkin 53%, water, CREAM 15% (Switzerland), onions, sea salt, nutmeg», alle landwirtschaftlichen Zutaten biologisch; Bärlauchsuppe «Wasser, Kartoffeln 17% (Schweiz), RAHM 12% (Schweiz), Bärlauch 8%, Knoblauch 3,5%, Zwiebeln, Meersalz, Gewürze», hergestellt in Liechtenstein, Kontrollstelle CH-BIO-006. Open Food Facts hat nur eine Kürbissuppe 300 ml mit Fotos 2018 bis 2020; Knospe-Logo für die heutigen Packungen nicht belegt, darum CH-Bio ohne Knospe als Mindeststand. Gerechnet als Knospe: Schweizer Rohstoff, und laut dem Präsidenten von Bio Suisse «sind [es] ganz wenige, vereinzelte Produkte, welche die Knospe nicht tragen» (BauernZeitung, 8.3.2013) (Prüfung 2026-12-24).",
     "products": [
       {
         "name": "Naturaplan Bio Kürbissuppe 310 g (Art. 6617595)",
@@ -2886,7 +2894,8 @@
         "seen": "coop.ch-Suchsnippet aus der Recherche (Seite 403, nicht wieder gelesen)",
         "checked": "2026-12-16"
       }
-    ]
+    ],
+    "caveat": "Naturaplan trägt laut Bio Suisse bis auf wenige Ausnahmen die Knospe (BauernZeitung, 2013). Auf einer heutigen Packung haben wir sie hier nicht gesehen."
   },
   {
     "store": "coop",

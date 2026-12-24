@@ -381,16 +381,18 @@
       {
         "ingredient": "Rindfleisch",
         "species": "beef",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz («BIO KN Rindfleisch (Schweiz)»)"
       }
     ],
     "retailerRule": null,
     "evidence": [
-      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/naturaplan-organic-corned-beef/p/3438060"
+      "https://www.coop.ch/en/food/pantry/canned-conserved/meat/naturaplan-organic-corned-beef/p/3438060",
+      "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
+      "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
     ],
     "confidence": "medium",
-    "note": "Nur Suchsnippet von coop.ch, Rohstoffherkunft: «BIO KN Rindfleisch (Schweiz)», Produktionsland Liechtenstein, Kontrollstelle CH-BIO-006, CHF 3.20. «KN» ist kein ausgeschriebener Hinweis auf die Knospe, und ein Packungsfoto ab 2022 mit Knospe-Logo oder «Bio Suisse» war nicht zu finden (kein Eintrag auf Open Food Facts), daher Schweizer Bio ohne Knospe. Laut Snippet Gelatine aus deutschem Schweinefleisch (kleine Menge, nicht erfasst). Anteil des Rindfleischs nicht gesehen.",
+    "note": "Nur Suchsnippet von coop.ch, Rohstoffherkunft: «BIO KN Rindfleisch (Schweiz)», Produktionsland Liechtenstein, Kontrollstelle CH-BIO-006, CHF 3.20. «KN» ist kein ausgeschriebener Hinweis auf die Knospe, und ein Packungsfoto ab 2022 mit Knospe-Logo oder «Bio Suisse» war nicht zu finden (kein Eintrag auf Open Food Facts), daher Schweizer Bio ohne Knospe. Laut Snippet Gelatine aus deutschem Schweinefleisch (kleine Menge, nicht erfasst). Anteil des Rindfleischs nicht gesehen. Gerechnet als Knospe: Schweizer Rohstoff, und laut dem Präsidenten von Bio Suisse «sind [es] ganz wenige, vereinzelte Produkte, welche die Knospe nicht tragen» (BauernZeitung, 8.3.2013) (Prüfung 2026-12-24).",
     "products": [
       {
         "name": "Naturaplan Bio Corned Beef 115 g (Coop Art. 3438060)",
@@ -399,7 +401,8 @@
         "seen": "nur Suchsnippet von coop.ch (aus der Recherche), Seite von hier nicht abrufbar (403)",
         "checked": "2026-12-16"
       }
-    ]
+    ],
+    "caveat": "Naturaplan trägt laut Bio Suisse bis auf wenige Ausnahmen die Knospe (BauernZeitung, 2013). Auf einer heutigen Packung haben wir sie hier nicht gesehen."
   },
   {
     "store": "coop",
@@ -558,29 +561,31 @@
       {
         "ingredient": "Kalbfleisch 42 %",
         "species": "veal",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz, biologisch («veal 42% (Switzerland)»)"
       },
       {
         "ingredient": "Speck 26 %",
         "species": "pork",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz, biologisch («bacon 26% (Switzerland)»)"
       },
       {
         "ingredient": "Milch 9 %",
         "species": "milk",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz, biologisch («MILK 9% (Switzerland)»)"
       }
     ],
     "retailerRule": null,
     "evidence": [
       "https://www.coop.ch/en/food/pantry/canned-conserved/meat/bio-kalbfleisch-pastete/p/3395939",
-      "https://world.openfoodfacts.org/product/7610807091724"
+      "https://world.openfoodfacts.org/product/7610807091724",
+      "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
+      "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
     ],
     "confidence": "medium",
-    "note": "Nur Suchsnippet der englischen coop.ch-Seite: «veal 42% (Switzerland), bacon 26% (Switzerland), water, MILK 9% (Switzerland)». Open Food Facts (GTIN 7610807091724, letzte Fotos Oktober 2021, deshalb nur ergänzend): «Viande de veau 42 % (Suisse), lard (Suisse), glace, lait 9 % (Suisse/Liechtenstein), viande de porc 8 % (Suisse)», alle Zutaten aus biologischer Landwirtschaft, Label «Bio Suisse» erfasst. Ein Packungsfoto ab 2022 mit Knospe-Logo oder «Bio Suisse» gibt es nicht, daher Schweizer Bio ohne Knospe.",
+    "note": "Nur Suchsnippet der englischen coop.ch-Seite: «veal 42% (Switzerland), bacon 26% (Switzerland), water, MILK 9% (Switzerland)». Open Food Facts (GTIN 7610807091724, letzte Fotos Oktober 2021, deshalb nur ergänzend): «Viande de veau 42 % (Suisse), lard (Suisse), glace, lait 9 % (Suisse/Liechtenstein), viande de porc 8 % (Suisse)», alle Zutaten aus biologischer Landwirtschaft, Label «Bio Suisse» erfasst. Ein Packungsfoto ab 2022 mit Knospe-Logo oder «Bio Suisse» gibt es nicht, daher Schweizer Bio ohne Knospe. Gerechnet als Knospe: Schweizer Rohstoff, und laut dem Präsidenten von Bio Suisse «sind [es] ganz wenige, vereinzelte Produkte, welche die Knospe nicht tragen» (BauernZeitung, 8.3.2013) (Prüfung 2026-12-24).",
     "products": [
       {
         "name": "Naturaplan Bio Kalbfleisch Pastete 115 g (Coop Art. 3395939)",
@@ -589,7 +594,8 @@
         "seen": "nur Suchsnippet von coop.ch; OFF-Fotos bis 2021",
         "checked": "2026-12-16"
       }
-    ]
+    ],
+    "caveat": "Naturaplan trägt laut Bio Suisse bis auf wenige Ausnahmen die Knospe (BauernZeitung, 2013). Auf einer heutigen Packung haben wir sie hier nicht gesehen."
   },
   {
     "store": "coop",

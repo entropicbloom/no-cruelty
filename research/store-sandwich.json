@@ -67,9 +67,6 @@
     "store": "migros",
     "brandLabel": "Migros Daily Sandwiches mit Schweizer Fleisch",
     "examples": [
-      "Migros Daily Weggli Schinken",
-      "Migros Daily Baguette HAM",
-      "Migros Daily Ciabatta Pastrami (240 g)",
       "Migros Daily Wrap Poulet Caesar (160 g)",
       "Migros Daily Chicken Kebab",
       "Migros Daily Schraubenbrot Poulet (250 g)",
@@ -77,18 +74,6 @@
       "Migros Daily Chicken Burger (215 g)"
     ],
     "ingredients": [
-      {
-        "ingredient": "Schinken / Hinterschinken",
-        "species": "pork",
-        "standard": "CH ohne Label",
-        "origin": "Schweinefleisch [Schweiz] / viande de porc [Suisse]"
-      },
-      {
-        "ingredient": "Fleischerzeugnis gekocht (Pastrami), Rindfleisch 89 %",
-        "species": "beef",
-        "standard": "CH ohne Label",
-        "origin": "Schweiz"
-      },
       {
         "ingredient": "Pouletfleischerzeugnis / Pouletschnitzel",
         "species": "chicken",
@@ -110,9 +95,6 @@
     ],
     "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
     "evidence": [
-      "https://world.openfoodfacts.org/product/7613404217450",
-      "https://world.openfoodfacts.org/product/7613404877104",
-      "https://produkte.migros.ch/migros-daily-ciabatta-pastrami",
       "https://produkte.migros.ch/migros-daily-wrap-poulet-caesar",
       "https://produkte.migros.ch/migros-daily-schraubenbrot-poulet",
       "https://www.migros.ch/de/product/131411401500",
@@ -220,9 +202,7 @@
     "brandLabel": "M-Budget Sandwiches mit Schweizer Fleisch",
     "examples": [
       "M-Budget Sandwich Chicken (205 g)",
-      "M-Budget Sandwich Chicken Curry (OFF 2025)",
-      "M-Budget Sandwich mit Salami (165 g)",
-      "M-Budget Zöpfli Vorderschinken (170 g)"
+      "M-Budget Sandwich Chicken Curry (OFF 2025)"
     ],
     "ingredients": [
       {
@@ -230,30 +210,6 @@
         "species": "chicken",
         "standard": "CH ohne Label",
         "origin": "Pouletfleisch 46% [Schweiz] / [Schweiz]"
-      },
-      {
-        "ingredient": "Salami 18 % (Schweinefleisch, Speck, Rindfleisch)",
-        "species": "pork",
-        "standard": "CH ohne Label",
-        "origin": "Schweinefleisch, Speck und Rindfleisch [Schweiz]"
-      },
-      {
-        "ingredient": "Salami 18 % (Rindfleisch)",
-        "species": "beef",
-        "standard": "CH ohne Label",
-        "origin": "Schweinefleisch, Speck und Rindfleisch [Schweiz]"
-      },
-      {
-        "ingredient": "Vorderschinken gekocht 29 %",
-        "species": "pork",
-        "standard": "CH ohne Label",
-        "origin": "Schweinefleisch [Schweiz]"
-      },
-      {
-        "ingredient": "Hartkäse 9 % (Salami-Sandwich)",
-        "species": "milk",
-        "standard": "unbekannt",
-        "origin": "nicht angegeben"
       },
       {
         "ingredient": "Vollei, Eigelb (Brot, Saucen)",
@@ -267,8 +223,6 @@
       "https://produkte.migros.ch/m-budget-sandwich-chicken",
       "https://world.openfoodfacts.org/product/7623186370236",
       "https://world.openfoodfacts.org/product/08801555",
-      "https://produkte.migros.ch/m-budget-sandwich-mit-salami",
-      "https://produkte.migros.ch/m-budget-zoepfli-vorderschinken",
       "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
     ],
     "confidence": "medium",
@@ -858,22 +812,25 @@
       {
         "ingredient": "Eierzeugnis 24% (Eier)",
         "species": "eggs",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz"
       },
       {
         "ingredient": "Käse 17% (Le Gruyère AOP, Milch)",
         "species": "milk",
-        "standard": "CH-Bio ohne Knospe",
+        "standard": "Knospe",
         "origin": "Schweiz"
       }
     ],
     "retailerRule": null,
     "evidence": [
-      "https://world.openfoodfacts.org/product/7627534203887"
+      "https://world.openfoodfacts.org/product/7627534203887",
+      "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
+      "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
     ],
     "confidence": "medium",
-    "note": "Packung 2021: «Eierzeugnis 24% (Eier (Schweiz) ...)», «Le Gruyère AOP [Milch [Schweiz] ...]», «Alle landwirtschaftlichen Zutaten stammen aus biologischer Produktion». Kontrollstelle CH-BIO-006. Ein Knospe-Logo ist für diese Packung in keiner Quelle belegt; Coop gibt an, dass Naturaplan-Produkte die Knospe tragen. Bitte am Regal prüfen."
+    "note": "Packung 2021: «Eierzeugnis 24% (Eier (Schweiz) ...)», «Le Gruyère AOP [Milch [Schweiz] ...]», «Alle landwirtschaftlichen Zutaten stammen aus biologischer Produktion». Kontrollstelle CH-BIO-006. Ein Knospe-Logo ist für diese Packung in keiner Quelle belegt; Coop gibt an, dass Naturaplan-Produkte die Knospe tragen. Bitte am Regal prüfen. Gerechnet als Knospe: Schweizer Rohstoff, und laut dem Präsidenten von Bio Suisse «sind [es] ganz wenige, vereinzelte Produkte, welche die Knospe nicht tragen» (BauernZeitung, 8.3.2013) (Prüfung 2026-12-24).",
+    "caveat": "Naturaplan trägt laut Bio Suisse bis auf wenige Ausnahmen die Knospe (BauernZeitung, 2013). Auf einer heutigen Packung haben wir sie hier nicht gesehen."
   },
   {
     "store": "coop",
@@ -1447,5 +1404,131 @@
     ],
     "confidence": "low",
     "note": "Stand 2022: «Fromage à pâte dure suisse 45%». «suisse» bezeichnet den Käse, die Milchherkunft ist nicht wörtlich genannt. Eier ohne Haltung."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Sandwiches mit Schweizer Schinken",
+    "examples": [
+      "Migros Daily Weggli Schinken",
+      "Migros Daily Baguette HAM"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Schinken / Hinterschinken",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch [Schweiz] / viande de porc [Suisse]"
+      },
+      {
+        "ingredient": "Eier, Vollei, Eigelb (Brot, Saucen)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Weggli Schinken: aus Bodenhaltung; Baguette HAM, Wrap Caesar, Chicken Kebab, Schraubenbrot: aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://world.openfoodfacts.org/product/7613404217450",
+      "https://world.openfoodfacts.org/product/7613404877104",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Weggli Schinken (Open Food Facts 2026): «Schinken 27% (Schweinefleisch [Schweiz]», Eier «von Eiern aus Bodenhaltung». Baguette HAM (OFF 2023): «viande de porc [Suisse]», Eier «d'élevage en plein air». Übrige Angaben aus Suchergebnis-Snippets von produkte.migros.ch (403/nicht erreichbar): Pastrami Rindfleisch 89 % Herkunft Schweiz; Pouletfleisch jeweils «(Schweiz)», z. B. Wrap Caesar «Pouletfleisch 93%», Chicken Burger «Pouletfleisch 46%». Land der Eier nirgends genannt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Migros Daily Ciabatta Pastrami",
+    "examples": [
+      "Migros Daily Ciabatta Pastrami (240 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Fleischerzeugnis gekocht (Pastrami), Rindfleisch 89 %",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweiz"
+      },
+      {
+        "ingredient": "Eier, Vollei, Eigelb (Brot, Saucen)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Weggli Schinken: aus Bodenhaltung; Baguette HAM, Wrap Caesar, Chicken Kebab, Schraubenbrot: aus Freilandhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/migros-daily-ciabatta-pastrami",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Weggli Schinken (Open Food Facts 2026): «Schinken 27% (Schweinefleisch [Schweiz]», Eier «von Eiern aus Bodenhaltung». Baguette HAM (OFF 2023): «viande de porc [Suisse]», Eier «d'élevage en plein air». Übrige Angaben aus Suchergebnis-Snippets von produkte.migros.ch (403/nicht erreichbar): Pastrami Rindfleisch 89 % Herkunft Schweiz; Pouletfleisch jeweils «(Schweiz)», z. B. Wrap Caesar «Pouletfleisch 93%», Chicken Burger «Pouletfleisch 46%». Land der Eier nirgends genannt."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Sandwich mit Salami",
+    "examples": [
+      "M-Budget Sandwich mit Salami (165 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Salami 18 % (Schweinefleisch, Speck, Rindfleisch)",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch, Speck und Rindfleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Salami 18 % (Rindfleisch)",
+        "species": "beef",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch, Speck und Rindfleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Hartkäse 9 % (Salami-Sandwich)",
+        "species": "milk",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      },
+      {
+        "ingredient": "Vollei, Eigelb (Brot, Saucen)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Brot: aus Bodenhaltung; Saucen teils Freiland, Chicken Curry Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/m-budget-sandwich-mit-salami",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Snippets produkte.migros.ch: Chicken «Pouletfleisch 46% [Schweiz]»; Salami «Salami 18 % (Schweinefleisch, Speck und Rindfleisch [Schweiz]»; Zöpfli «Vorderschinken gekocht 29 % (Schweinefleisch [Schweiz]». OFF 2025 Chicken Curry: «Pouletfleisch 24% und mechanisch getrenntes Pouletfleisch 23% [Schweiz]», Vollei und Eigelbpulver «aus Bodenhaltung»."
+  },
+  {
+    "store": "migros",
+    "brandLabel": "M-Budget Zöpfli Vorderschinken",
+    "examples": [
+      "M-Budget Zöpfli Vorderschinken (170 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Vorderschinken gekocht 29 %",
+        "species": "pork",
+        "standard": "CH ohne Label",
+        "origin": "Schweinefleisch [Schweiz]"
+      },
+      {
+        "ingredient": "Vollei, Eigelb (Brot, Saucen)",
+        "species": "eggs",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben (Brot: aus Bodenhaltung; Saucen teils Freiland, Chicken Curry Bodenhaltung)"
+      }
+    ],
+    "retailerRule": "Migros Tierwohl-Policy: «Keine Käfighaltung für Legehennen (für Herkunft Schweiz und Import)»; laut Policy für sämtliche Produkte tierischen Ursprungs, Zutaten werden nicht ausdrücklich genannt",
+    "evidence": [
+      "https://produkte.migros.ch/m-budget-zoepfli-vorderschinken",
+      "https://corporate.migros.ch/de/verantwortung/nachhaltigkeit/nachhaltigkeitsrichtlinien/tierwohl"
+    ],
+    "confidence": "medium",
+    "note": "Snippets produkte.migros.ch: Chicken «Pouletfleisch 46% [Schweiz]»; Salami «Salami 18 % (Schweinefleisch, Speck und Rindfleisch [Schweiz]»; Zöpfli «Vorderschinken gekocht 29 % (Schweinefleisch [Schweiz]». OFF 2025 Chicken Curry: «Pouletfleisch 24% und mechanisch getrenntes Pouletfleisch 23% [Schweiz]», Vollei und Eigelbpulver «aus Bodenhaltung»."
   }
 ]

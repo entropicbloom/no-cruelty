@@ -20,6 +20,7 @@ export interface ScanProduct {
   /** barcodes */ e?: string[];
   /** sorts (lib/taxonomy.json) */ o?: string[];
   /** kinds of meat and fish in it, «-» for none; missing: not known */ m?: string;
+  /** the animal its value is about, when the group is mixed (as in `ratedAs`) */ sp?: string;
   /** shown to be sold in the shop now */ v?: 1;
   /** wild fish: its gear, when there is a sentence for it (data/gear.json) */ x?: string;
   /** wild fish: catch method and fair-fish score, «-» when neither is known */ w?: string;

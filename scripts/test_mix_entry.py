@@ -383,5 +383,55 @@ class MixEntry(unittest.TestCase):
         self.assertEqual(lost, [])
 
 
+class ScoreAudit(unittest.TestCase):
+    """Findings of research/score-audit-2026-12-24.md."""
+
+    def test_french_housing_words_count(self):
+        # «d'élevage au sol» on a pack is Bodenhaltung
+        e = C._mix_entry(line("Eier-Sandwiches", ("Oeufs", "eggs", "unbekannt", "nicht angegeben (d'élevage au sol)")), "sandwich")
+        self.assertEqual(e["matrix"], {"category": "eggs", "label": "EU Bodenhaltung"})
+        e = C._mix_entry(line("Eier-Sandwiches", ("Oeufs d'élevage en plein air", "eggs", "EU ohne Label", "France")), "sandwich")
+        self.assertEqual(e["matrix"], {"category": "eggs", "label": "EU Freilandhaltung"})
+
+    def test_suisse_garantie_barn_eggs_are_rated(self):
+        # the Kompass has a row for them: a value, not a minimum
+        e = C._mix_entry(line("Schweizer Eier", ("Eier aus Bodenhaltung", "eggs", "Suisse Garantie", "Schweiz")), "eggs")
+        self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"]), ("derived", "Suisse Garantie Bodenhaltung"))
+        self.assertNotIn("nicht bewertet", e["noteDe"])
+        e = C._mix_entry(line("Schweizer Eier", ("Eier", "eggs", "Suisse Garantie", "Schweiz")), "eggs")
+        self.assertEqual(e["ratingKind"], "floor")
+        self.assertIn("Freilandhaltung, ist nicht angegeben", e["noteDe"])
+
+    def test_an_unread_pack_is_not_called_silent(self):
+        # «nicht angegeben» is a claim about the pack: only when somebody has read it
+        r = {**line("Irgendein Käse", ("Milch", "milk", "unbekannt", "nicht angegeben")), "note": "Zutaten und Herkunft nicht gelesen."}
+        e = C._mix_entry(r, "cheese")
+        self.assertNotIn("nicht angegeben", e["noteDe"])
+        self.assertIn("Herkunft kennen wir nicht für: Milchprodukte.", e["noteDe"])
+        meat = {**line("Irgendeine Wurst", ("Fleisch", "other", "unbekannt", "nicht angegeben")), "note": "Zutatenliste nicht gelesen."}
+        self.assertIn("Die Tierart kennen wir nicht,", C._mix_entry(meat, "charcuterie")["noteDe"])
+        r["note"] = "Migipedia: «Milch» ohne Land."
+        self.assertIn("Herkunft nicht angegeben für: Milchprodukte.", C._mix_entry(r, "cheese")["noteDe"])
+
+    def test_naturafarm_beef_is_a_minimum(self):
+        # the programme is on the pack, only not rated for beef: the Swiss law is what it meets at least
+        e = C._mix_entry(line("Naturafarm Roastbeef", ("Rindfleisch", "beef", "Naturafarm", "Schweiz")), "charcuterie")
+        self.assertEqual((e["ratingKind"], e["kompassLabel"]), ("floor", "CH-Gesetzgebung"))
+        self.assertIn("nicht bewertet", e["noteDe"])
+
+    def test_organic_from_eu_or_switzerland_is_at_least_eu_organic(self):
+        e = C.SET["li1051bfac"]
+        self.assertEqual((e["ratingKind"], e["matrix"]), ("floor", {"category": "chicken", "label": "EU-Bio"}))
+
+    def test_no_line_names_swiss_naturaplan_as_without_bud(self):
+        # Coop's fact sheet: Naturaplan products of Swiss origin are Knospe-certified
+        import json
+        for f in sorted(C._R.glob("store-*.json")):
+            for r in json.loads(f.read_text()):
+                if "naturaplan" in r["brandLabel"].lower() and "Vollrahm UHT" not in r["brandLabel"]:
+                    for i in r.get("ingredients") or []:
+                        self.assertNotEqual(i["standard"], "CH-Bio ohne Knospe", (f.name, r["brandLabel"]))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

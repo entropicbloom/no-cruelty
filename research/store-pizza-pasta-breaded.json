@@ -12721,13 +12721,11 @@
    "https://sortiment.lidl.ch/de/catalog/product/view/id/13369/s/steinofen-pizza-margherita-0012473/category/67/",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/21615/s/steinofen-pizza-mozzarella-4-kaese-1010191/category/67/",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/21768/s/steinofen-pizza-thunfisch-spinat-1026881/category/67/",
-   "https://sortiment.lidl.ch/de/catalog/product/view/id/14218/s/steinofen-pizza-hawaii-funghi-0142057/category/67/",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/13383/s/picco-pizzi-12-stueck-0063013/category/67/",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/14217/s/pizza-baguette-0062356/category/67/",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/14219/s/pizza-glutenfrei-0154508/category/67/",
    "https://world.openfoodfacts.org/product/20125356",
-   "https://world.openfoodfacts.org/product/20001650",
-   "https://world.openfoodfacts.org/product/4056489451037"
+   "https://world.openfoodfacts.org/product/20001650"
   ],
   "products": [
    {
@@ -12748,13 +12746,6 @@
     "name": "Trattoria Alfredo Spinat 2x390 g",
     "ean": null,
     "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/21768/s/steinofen-pizza-thunfisch-spinat-1026881/category/67/",
-    "seen": "sortiment.lidl.ch, 2026-12",
-    "checked": "2026-12-17"
-   },
-   {
-    "name": "Trattoria Alfredo Funghi 2x365 g",
-    "ean": null,
-    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14218/s/steinofen-pizza-hawaii-funghi-0142057/category/67/",
     "seen": "sortiment.lidl.ch, 2026-12",
     "checked": "2026-12-17"
    },

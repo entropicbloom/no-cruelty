@@ -252,8 +252,7 @@
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
-   "https://world.openfoodfacts.org/product/7613312303771",
-   "https://world.openfoodfacts.org/product/7613312303733"
+   "https://world.openfoodfacts.org/product/7613312303771"
   ],
   "products": [
    {
@@ -261,13 +260,6 @@
     "ean": "7613312303771",
     "url": "https://world.openfoodfacts.org/product/7613312303771",
     "seen": "Open Food Facts, Foto 2024-11",
-    "checked": "2026-12-17"
-   },
-   {
-    "name": "Petits Cœurs Zitrone",
-    "ean": "7613312303733",
-    "url": "https://world.openfoodfacts.org/product/7613312303733",
-    "seen": "Open Food Facts, Foto 2025-11",
     "checked": "2026-12-17"
    }
   ],
@@ -407,7 +399,7 @@
     "ingredient": "Eiweiss",
     "species": "eggs",
     "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "origin": "nicht angegeben (aus Bodenhaltung)"
    }
   ],
   "producedIn": null,
@@ -485,7 +477,7 @@
     "ingredient": "Vollei",
     "species": "eggs",
     "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "origin": "nicht angegeben (aus Bodenhaltung)"
    }
   ],
   "producedIn": null,
@@ -2266,7 +2258,7 @@
     "ingredient": "Eiweiss",
     "species": "eggs",
     "standard": "unbekannt",
-    "origin": "Europa"
+    "origin": "Europa (aus Bodenhaltung)"
    }
   ],
   "producedIn": "Schweiz",
@@ -2522,7 +2514,7 @@
     "ingredient": "Eipulver",
     "species": "eggs",
     "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "origin": "nicht angegeben (aus Freilandhaltung)"
    }
   ],
   "producedIn": "Schweiz",
@@ -5430,7 +5422,7 @@
     "ingredient": "Vollei",
     "species": "eggs",
     "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "origin": "nicht angegeben (aus Bodenhaltung)"
    }
   ],
   "producedIn": "Spanien",

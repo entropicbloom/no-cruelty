@@ -4264,7 +4264,6 @@
    "https://www.aldi-suisse.ch/de/produkt/haribo-fruchtgummis-goldbaeren-000000000673573003",
    "https://www.aldi-suisse.ch/de/produkt/haribo-fruchtgummis-happy-cola-000000000673573001",
    "https://www.aldi-suisse.ch/de/produkt/haribo-fruchtgummis-tropifrutti-000000000673573002",
-   "https://world.openfoodfacts.org/product/4001686011225",
    "https://world.openfoodfacts.org/product/9002975323321",
    "https://world.openfoodfacts.org/product/4001686322963"
   ],
@@ -4290,7 +4289,7 @@
   ],
   "replaces": [],
   "confidence": "low",
-  "note": "Zutatenlisten von Goldbären, Happy Cola und Tropifrutti auf Open Food Facts nennen Gelatine ohne Tierart. Herkunft nicht genannt."
+  "note": "Zutatenlisten von Goldbären, Happy Cola und Tropifrutti auf Open Food Facts nennen Gelatine ohne Tierart. Herkunft nicht genannt. Haribo Schweiz: «HARIBO Goldbären enthalten Schweinegelatine», für die anderen Sorten ist die Tierart offen."
  },
  {
   "store": "aldi",
@@ -4361,5 +4360,60 @@
   "replaces": [],
   "confidence": "low",
   "note": "Onlinesortiment Aldi Suisse ohne Zutaten und Herkunft."
+ },
+ {
+  "store": "aldi",
+  "category": "beef",
+  "brandLabel": "Saveurs Suisses Hackfleisch gemischt",
+  "sorts": [],
+  "examples": [
+   "Hackfleisch, gemischt, light",
+   "Hackfleisch, gemischt"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Linie «Saveurs Suisses»)"
+   },
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Linie «Saveurs Suisses»)"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-light-000000000000287853",
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-000000000000288502",
+   "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-000000000000604122"
+  ],
+  "products": [
+   {
+    "name": "Hackfleisch, gemischt, light",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-light-000000000000287853",
+    "seen": "Onlineliste des Ladens 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Hackfleisch, gemischt",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-000000000000288502",
+    "seen": "Onlineliste des Ladens 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Hackfleisch, gemischt",
+    "url": "https://www.aldi-suisse.ch/de/produkt/saveurs-suisses-hackfleisch-gemischt-000000000000604122",
+    "seen": "Onlineliste des Ladens 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Schweizer Linie laut Name. Rind und Schwein aus «gemischt» angenommen, Zutaten nicht gelesen.",
+  "caveat": "Dass Rind und Schwein darin sind, schliessen wir aus dem Namen."
  }
 ]

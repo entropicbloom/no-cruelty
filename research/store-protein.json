@@ -1933,17 +1933,18 @@
    {
     "ingredient": "Milchprotein, Magermilch",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Emmi-FAQ: nur Schweizer Rohmilch)"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/kaffeegetraenke-chai-latte/emmi-caffe-latte-high-protein/p/6548560",
    "https://world.openfoodfacts.org/product/7610900237654",
    "https://world.openfoodfacts.org/product/7610900876969",
-   "https://world.openfoodfacts.org/product/7610900876907"
+   "https://world.openfoodfacts.org/product/7610900876907",
+   "https://group.emmi.com/che/en/brands/faq/dairy-products"
   ],
   "products": [
    {
@@ -1977,7 +1978,7 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Zutatenlisten ohne Herkunft der Milch."
+  "note": "Zutatenlisten ohne Herkunft der Milch. Emmi: nur Schweizer Rohmilch, gleiche Strichcodes wie bei der Migros."
  },
  {
   "store": "coop",
@@ -6096,7 +6097,7 @@
     "origin": "nicht angegeben"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
    "https://sortiment.lidl.ch/de/catalog/product/view/id/22319/s/yaos-joghurt-high-protein-1801914/category/62/",
@@ -6120,7 +6121,7 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Herkunft der Milch nicht angegeben."
+  "note": "Herkunft der Milch nicht angegeben. Hergestellt in der Schweiz laut dem Eintrag desselben Strichcodes bei Coop."
  },
  {
   "store": "lidl",

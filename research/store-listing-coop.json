@@ -617,8 +617,8 @@
    {
     "ingredient": "Bio-Butter, Bio-Joghurt",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben (Bio-Produkt)"
+    "standard": "EU-Bio",
+    "origin": "Bio-Produkt (Herkunft der Zutat nicht genannt)"
    }
   ],
   "producedIn": null,
@@ -3185,7 +3185,7 @@
     "origin": "nicht angegeben"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Grossbritannien",
   "retailerRule": null,
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/suesses-snacks/guetzli-suessgebaeck/guetzli-mit-schokolade/schokolade-als-zutat/walker-s-guezli-shortbread-choco-glutenfrei/p/5625702",
@@ -3216,7 +3216,7 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Open Food Facts (0039047001824, 0039047010208): Butter ohne Herkunft."
+  "note": "Open Food Facts (0039047001824, 0039047010208): Butter ohne Herkunft. Gleicher Strichcode bei der Migros (0039047001824): hergestellt in Grossbritannien."
  },
  {
   "store": "coop",
@@ -7290,15 +7290,16 @@
    {
     "ingredient": "Rindfleisch",
     "species": "beef",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Pflichtenheft der IGP)"
    }
   ],
   "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-handgeschnitten/appenzeller-mostbroeckli/p/4691416",
-   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/trockenfleisch-salami/weiteres-trockenfleisch/appenzeller-mostbroeckli-ca/p/7457123"
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/trockenfleisch-salami/weiteres-trockenfleisch/appenzeller-mostbroeckli-ca/p/7457123",
+   "https://2021.aop-igp.ch/fileadmin/Dokumente/Pflichtenhefter/Appenzeller-Mostbroeckli-Pflichtenheft.pdf"
   ],
   "products": [
    {
@@ -7316,7 +7317,7 @@
   ],
   "replaces": [],
   "confidence": "low",
-  "note": "Im Coop-Onlineshop geführt (Liste vom 22.12.2026). Appenzeller Mostbröckli (IGP legt die Fleischherkunft nicht fest). Auf einer Coop-Packung steht die Herkunft nur im Datumsfeld (Open Food Facts 2174076005158), also nicht belegt."
+  "note": "Im Coop-Onlineshop geführt (Liste vom 22.12.2026). Appenzeller Mostbröckli. Auf einer Coop-Packung steht die Herkunft nur im Datumsfeld (Open Food Facts 2174076005158), also nicht belegt. Pflichtenheft der IGP, Art. 2 Abs. 2: «Die fleischbezogenen Rohmaterialen müssen zu 100% aus der Schweiz stammen.»"
  },
  {
   "store": "coop",
@@ -7692,20 +7693,21 @@
    {
     "ingredient": "Schweinefleisch",
     "species": "pork",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Pflichtenheft der IGP)"
    },
    {
     "ingredient": "Rindfleisch",
     "species": "beef",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz (Pflichtenheft der IGP)"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
-   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/wuerste/rauchwuerste-saucisson/berner-zungenwurst/p/6614184"
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/wuerste/rauchwuerste-saucisson/berner-zungenwurst/p/6614184",
+   "https://2021.aop-igp.ch/fileadmin/Dokumente/Pflichtenhefter/BZW_neues-PFH_2.2.24.pdf"
   ],
   "products": [
    {
@@ -7717,7 +7719,7 @@
   ],
   "replaces": [],
   "confidence": "low",
-  "note": "Im Coop-Onlineshop geführt (Liste vom 22.12.2026). Zutaten und Herkunft nicht gelesen."
+  "note": "Im Coop-Onlineshop geführt (Liste vom 22.12.2026). Zutaten und Herkunft nicht gelesen. Pflichtenheft der IGP, Art. 2: Geburt, Mast, Schlachtung und Zerlegung der Schweine und Rinder in der Schweiz."
  },
  {
   "store": "coop",
@@ -7883,7 +7885,7 @@
    {
     "ingredient": "Rindfleisch",
     "species": "beef",
-    "standard": "CH ohne Label",
+    "standard": "Naturafarm",
     "origin": "Schweiz (Naturafarm)"
    }
   ],
@@ -7996,7 +7998,7 @@
    {
     "ingredient": "Rindfleisch",
     "species": "beef",
-    "standard": "CH ohne Label",
+    "standard": "Naturafarm",
     "origin": "Schweiz (Naturafarm)"
    }
   ],
@@ -8032,7 +8034,7 @@
    {
     "ingredient": "Rindfleisch",
     "species": "beef",
-    "standard": "CH ohne Label",
+    "standard": "Naturafarm",
     "origin": "Schweiz (Naturafarm)"
    }
   ],
@@ -19473,7 +19475,12 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Packung der Loué-Pouletbrust (Open Food Facts, Foto 2020): Logo Label Rouge, «élevé en liberté», Frankreich. Der STS hat Label Rouge Poulet 2023 bewertet."
+  "note": "Packung der Loué-Pouletbrust (Open Food Facts, Foto 2020): Logo Label Rouge, «élevé en liberté», Frankreich. Der STS hat Label Rouge Poulet 2023 bewertet. Loué verkauft auch zertifiziertes Poulet ohne Label Rouge («Plein Champ», nur zum Zerlegen, reussir.fr). Darum nur Mindestwert, bis eine heutige Packung gesehen ist (Prüfung 2026-12-24).",
+  "seal": {
+   "name": "Label Rouge",
+   "text": "Eine Packung von 2020 zeigt Label Rouge, das der STS 2023 mit 61 von 100 bewertet hat. Ob die heutige es trägt, haben wir nicht gesehen.",
+   "url": "https://world.openfoodfacts.org/product/2109649011854"
+  }
  },
  {
   "store": "coop",
@@ -19901,8 +19908,7 @@
   "retailerRule": null,
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/gefluegel/loue-pouletschenkel/p/7332580",
-   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/gefluegel/loue-poulet-ganz/p/7332577",
-   "https://world.openfoodfacts.org/product/2109649011854"
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/gefluegel/loue-poulet-ganz/p/7332577"
   ],
   "products": [
    {
@@ -20314,7 +20320,6 @@
   "retailerRule": null,
   "evidence": [
    "https://camillebloch.ch/en/our-passion/production/",
-   "https://world.openfoodfacts.org/product/7610008711902",
    "https://www.coop.ch/de/lebensmittel/suesses-snacks/schokolade-suessigkeiten/tafelschokolade/milch-nuss/camille-bloch-ragusa-class-kosher/p/6652092",
    "https://www.coop.ch/de/lebensmittel/suesses-snacks/schokolade-suessigkeiten/tafelschokolade/milch/camille-bloch-tafelschokolade-milch-koscher/p/3001160",
    "https://www.coop.ch/de/lebensmittel/suesses-snacks/schokolade-suessigkeiten/tafelschokolade/milch/camille-bloch-tafelschokolade-torino-koscher/p/3001167",
@@ -24638,15 +24643,16 @@
    {
     "ingredient": "Rahm",
     "species": "milk",
-    "standard": "Suisse Garantie",
-    "origin": "Schweiz (Suisse Garantie auf der Packung)"
+    "standard": "swissmilk green",
+    "origin": "Schweiz (swissmilk green bei der Migros, gleicher Strichcode)"
    }
   ],
   "producedIn": "Schweiz",
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/butter-margarine/kochbutter-bratfett/die-butter-kochbutter/p/3080192",
    "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/butter-margarine/kochbutter-bratfett/die-butter-moedeli/p/3081185",
-   "https://world.openfoodfacts.org/product/7610128737127"
+   "https://world.openfoodfacts.org/product/7610128737127",
+   "https://migipedia.migros.ch/de/204241700000"
   ],
   "products": [
    {
@@ -24663,7 +24669,8 @@
    }
   ],
   "confidence": "medium",
-  "note": "Packungsfoto «Die Butter» 250 g mit Suisse-Garantie-Logo. Kochbutter nicht eigens auf einem Foto gesehen, gleiche Marke."
+  "note": "Packungsfoto «Die Butter» 250 g mit Suisse-Garantie-Logo. Kochbutter nicht eigens auf einem Foto gesehen, gleiche Marke. Migipedia nennt für 7610128737127 swissmilk green; das Foto mit Suisse Garantie ist die ältere Packung (Prüfung 2026-12-24).",
+  "caveat": "Das Zeichen swissmilk green ist für den gleichen Strichcode bei der Migros belegt."
  },
  {
   "store": "coop",
@@ -29969,22 +29976,17 @@
     "species": "eggs",
     "standard": "unbekannt",
     "origin": "nicht angegeben"
-   },
-   {
-    "ingredient": "Molkenpulver (Cocktail)",
-    "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Spanien",
   "retailerRule": null,
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/kalte-saucen/grill-chinoise-saucen/heinz-sauce-cocktail/p/3709794",
    "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/kalte-saucen/grill-chinoise-saucen/heinz-tartare-sauce/p/7406333",
    "https://world.openfoodfacts.org/product/8715700411231",
    "https://world.openfoodfacts.org/product/5000157075628",
-   "https://world.openfoodfacts.org/product/8410066145577"
+   "https://world.openfoodfacts.org/product/8410066145577",
+   "https://migipedia.migros.ch/de/106657100000"
   ],
   "products": [
    {
@@ -30003,7 +30005,7 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Open Food Facts: Tartare mit Eigelbpulver, Cocktail je nach Packung mit Eigelb oder Aroma mit Ei, teils Molkenpulver. Herkunft und Haltung nicht angegeben."
+  "note": "Open Food Facts: Tartare mit Eigelbpulver, Cocktail je nach Packung mit Eigelb oder Aroma mit Ei, teils Molkenpulver. Herkunft und Haltung nicht angegeben. Die Zutatenliste desselben Strichcodes auf Migipedia nennt Eigelb 1,8 % und kein Molkenpulver, hergestellt in Spanien."
  },
  {
   "store": "coop",
@@ -30079,7 +30081,6 @@
    "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/kalte-saucen/grill-chinoise-saucen/thomy-sauce-tartare/p/7286316",
    "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/mayonnaise/thomy-knobli-sauce/p/5623419",
    "https://world.openfoodfacts.org/product/7613034706751",
-   "https://world.openfoodfacts.org/product/7613036762779",
    "https://world.openfoodfacts.org/product/7613035327931"
   ],
   "products": [
@@ -30141,7 +30142,7 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Open Food Facts: Eigelb bzw. Ei in den Thomy-Saucen; einzelne Packungen nennen Freilandhaltung, kein Land. Knoblauch: Knobli-Zutatenliste mit Ei und Eigelb."
+  "note": "Open Food Facts: Eigelb bzw. Ei in den Thomy-Saucen; einzelne Packungen nennen Freilandhaltung, kein Land. Knoblauch: Knobli-Zutatenliste mit Ei und Eigelb. Die Tartare «Knackige Gurken» (7613036762779) mit Eigelb aus Freilandhaltung hat bei der Migros einen eigenen Eintrag."
  },
  {
   "store": "coop",
@@ -33444,8 +33445,8 @@
    {
     "ingredient": "Schweinefleisch",
     "species": "pork",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Schweinefleisch (CH)», gleicher Strichcode auf Migipedia)"
    }
   ],
   "producedIn": "Deutschland",
@@ -33453,7 +33454,8 @@
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/meica-curry-king/p/5854849",
    "https://www.coop.ch/de/lebensmittel/fertiggerichte/frische-fertiggerichte/uebrige-frische-fertiggerichte/meica-curry-king/p/4021927",
-   "https://world.openfoodfacts.org/product/4000503830001"
+   "https://world.openfoodfacts.org/product/4000503830001",
+   "https://migipedia.migros.ch/de/130524500000"
   ],
   "products": [
    {
@@ -33472,7 +33474,7 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Curry King: Open Food Facts nennt Bockwurst 55 % aus Schweinefleisch; Herkunft nicht angegeben."
+  "note": "Curry King: Open Food Facts nennt Bockwurst 55 % aus Schweinefleisch; Herkunft nicht angegeben. Migipedia nennt für denselben Strichcode «Schweinefleisch (CH)»."
  },
  {
   "store": "coop",
@@ -35809,17 +35811,30 @@
   ],
   "ingredients": [
    {
-    "ingredient": "Le Gruyère AOP",
+    "ingredient": "Gruyère 17 %",
     "species": "milk",
     "standard": "CH ohne Label",
-    "origin": "Schweiz (Le Gruyère AOP)"
+    "origin": "Schweiz («Gruyère Käse»; Gruyère ist eine AOP aus Schweizer Milch)"
+   },
+   {
+    "ingredient": "Milch teilentrahmt",
+    "species": "milk",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Eier",
+    "species": "eggs",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
    }
   ],
-  "producedIn": null,
+  "producedIn": "Schweiz",
   "retailerRule": null,
   "evidence": [
    "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/uebrige-tiefkuehlgerichte/boule-d-or-le-gruyere/p/7210456",
-   "https://world.openfoodfacts.org/product/7629999025776"
+   "https://world.openfoodfacts.org/product/7629999025776",
+   "https://migipedia.migros.ch/de/160559300000"
   ],
   "products": [
    {
@@ -35831,7 +35846,7 @@
   ],
   "replaces": [],
   "confidence": "low",
-  "note": "Le Gruyère AOP laut Name und Packungsfoto (Schweizer Milch), Pão de Queijo. Zutatenliste nicht gesehen, weitere tierische Zutaten offen."
+  "note": "Le Gruyère AOP laut Name und Packungsfoto (Schweizer Milch), Pão de Queijo. Zutatenliste nicht gesehen, weitere tierische Zutaten offen. Zutatenliste desselben Strichcodes auf Migipedia: Gruyère 17 %, teilentrahmte Milch und Eier ohne Land."
  },
  {
   "store": "coop",
@@ -39457,5 +39472,87 @@
   "replaces": [],
   "confidence": "medium",
   "note": "Coop führt das Getränk unter der Marke Emmi Energy Milk. Emmi-FAQ: für Produkte der Marke Emmi nur Rohmilch aus der Schweiz. Kein Label belegt."
+ },
+ {
+  "store": "coop",
+  "category": "charcuterie",
+  "brandLabel": "Malbuner Party-Sticks Poulet",
+  "sorts": [
+   "poulet-aufschnitt",
+   "salami"
+  ],
+  "examples": [
+   "Malbuner Party Sticks Poulet Inferno",
+   "Malbuner Party-Sticks Poulet"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Pouletfleisch",
+    "species": "chicken",
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Schweizer Fleisch» auf der Packung bei der Migros)"
+   }
+  ],
+  "producedIn": "Liechtenstein",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/malbuner-party-sticks-poulet-inferno/p/7228552",
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/malbuner-party-sticks-poulet/p/5755360",
+   "https://migipedia.migros.ch/de/232102611100",
+   "https://world.openfoodfacts.org/product/7613292335687"
+  ],
+  "products": [
+   {
+    "name": "Malbuner Party Sticks Poulet Inferno",
+    "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/malbuner-party-sticks-poulet-inferno/p/7228552",
+    "seen": "Onlineliste des Ladens 2026-12-22",
+    "checked": "2026-12-22"
+   },
+   {
+    "name": "Malbuner Party-Sticks Poulet",
+    "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/malbuner-party-sticks-poulet/p/5755360",
+    "seen": "Onlineliste des Ladens 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Gleiches Produkt wie bei der Migros (Packung 2024 «Schweizer Fleisch», 96% Pouletfleisch). Bisher am Eintrag mit Schwein und Rind."
+ },
+ {
+  "store": "coop",
+  "category": "charcuterie",
+  "brandLabel": "Bell Naturafarm Kalbfleisch Lyoner",
+  "sorts": [
+   "lyoner"
+  ],
+  "examples": [
+   "Bell Naturafarm Kalbfleisch Lyoner"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Kalbfleisch",
+    "species": "veal",
+    "standard": "Naturafarm",
+    "origin": "Schweiz (Naturafarm)"
+   }
+  ],
+  "producedIn": "Schweiz",
+  "retailerRule": null,
+  "evidence": [
+   "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/schinken-aufschnitt/aufschnitt/bell-naturafarm-kalbfleisch-lyoner/p/5927414"
+  ],
+  "products": [
+   {
+    "name": "Bell Naturafarm Kalbfleisch Lyoner",
+    "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/schinken-aufschnitt/aufschnitt/bell-naturafarm-kalbfleisch-lyoner/p/5927414",
+    "seen": "Onlineliste des Ladens 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Naturafarm und Kalb laut Produktname, Zutatenliste nicht gelesen.",
+  "caveat": "Die Zutatenliste haben wir nicht gelesen, die Tierart steht im Namen."
  }
 ]

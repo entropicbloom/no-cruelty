@@ -597,7 +597,7 @@
     "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
    },
    "mappingBasis": null,
-   "noteDe": "STS-Punkte aus der Coop-Tierwohlmatrix 2023, tiefer ist besser. Truten sind im Label-Kompass nicht bewertet. Fleischherkunft nur über Swissness belegt.",
+   "noteDe": "STS-Punkte aus der Coop-Tierwohlmatrix 2023. Truten sind im Label-Kompass nicht bewertet. Fleischherkunft nur über Swissness belegt.",
    "confidence": "low",
    "evidence": [
     "https://migipedia.migros.ch/de/migros-trutenschnitzel?id=4f1b4280-80d5-11ee-9550-818b23a4d806",
@@ -2650,14 +2650,14 @@
    "aliScore": null,
    "derivedFrom": null,
    "mappingBasis": {
-    "text": "Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-    "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    "text": "Naturaplan trägt laut dem damaligen Präsidenten von Bio Suisse bis auf ganz wenige Produkte die Knospe (BauernZeitung, 8.3.2013).",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf"
    },
    "noteDe": "Falls Natura-Veal Bio: im Label-Kompass nicht separat bewertet.",
    "confidence": "high",
    "evidence": [
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/kalb/naturaplan-bio-kalbssteak-nierstueck-1-stueck/p/3064610",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
     "https://sts-label-kompass.ch/label-produkt/kalbfleisch-knospe-bio-suisse/"
    ]
   },
@@ -2754,8 +2754,8 @@
    "aliScore": null,
    "derivedFrom": null,
    "mappingBasis": {
-    "text": "Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-    "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    "text": "Naturaplan trägt laut dem damaligen Präsidenten von Bio Suisse bis auf ganz wenige Produkte die Knospe (BauernZeitung, 8.3.2013).",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf"
    },
    "noteDe": null,
    "confidence": "high",
@@ -2763,7 +2763,7 @@
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/schwein/naturaplan-bio-schweinskotelette/p/6995972",
     "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/pork/naturaplan-organic-pork-fillet-ca/p/3064577",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/schwein/naturaplan-bio-schweinsspareribs-nature-ca/p/7127213",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
     "https://sts-label-kompass.ch/label-produkt/schweinefleisch-knospe-bio-suisse/"
    ]
   },
@@ -2861,8 +2861,8 @@
    "aliScore": null,
    "derivedFrom": null,
    "mappingBasis": {
-    "text": "Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-    "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    "text": "Naturaplan trägt laut dem damaligen Präsidenten von Bio Suisse bis auf ganz wenige Produkte die Knospe (BauernZeitung, 8.3.2013).",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf"
    },
    "noteDe": null,
    "confidence": "high",
@@ -2870,7 +2870,7 @@
     "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/naturaplan-organic-chicken-breast-approx/p/7134065",
     "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/gefluegel/naturaplan-bio-poulet-hackfleisch-ca/p/7090614",
     "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/naturaplan-organic-chicken-wings-5-pieces-ca/p/3064251",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
     "https://sts-label-kompass.ch/label-produkt/pouletfleisch-knospe-bio-suisse/"
    ]
   },
@@ -2886,14 +2886,14 @@
    "aliScore": null,
    "derivedFrom": null,
    "mappingBasis": {
-    "text": "Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-    "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    "text": "Naturaplan trägt laut dem damaligen Präsidenten von Bio Suisse bis auf ganz wenige Produkte die Knospe (BauernZeitung, 8.3.2013).",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf"
    },
    "noteDe": "Nur in ausgewählten Filialen; kein aktuelles Produkt gefunden.",
    "confidence": "low",
    "evidence": [
     "https://www.coop.ch/de/unternehmen/medien/medienmitteilungen/2021/coop-engagiert-sich-fuer-die-aufzucht-maennlicher-kueken.html",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
     "https://sts-label-kompass.ch/label-produkt/pouletfleisch-knospe-bio-suisse/"
    ]
   },
@@ -3060,7 +3060,7 @@
     "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
    },
    "mappingBasis": null,
-   "noteDe": "STS-Punkte aus der Coop-Tierwohlmatrix 2023, tiefer ist besser. Truten sind im Label-Kompass nicht bewertet.",
+   "noteDe": "STS-Punkte aus der Coop-Tierwohlmatrix 2023. Truten sind im Label-Kompass nicht bewertet.",
    "confidence": "medium",
    "evidence": [
     "https://www.coop.ch/en/food/meat-fish/packaged-fresh-meat/poultry/truten-tonnato-ca/p/6145882",
@@ -3344,15 +3344,15 @@
     "url": "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/"
    },
    "mappingBasis": {
-    "text": "Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-    "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    "text": "Naturaplan trägt laut dem damaligen Präsidenten von Bio Suisse bis auf ganz wenige Produkte die Knospe (BauernZeitung, 8.3.2013).",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf"
    },
    "noteDe": "Abgeleitet aus der Fleischbewertung der Tierart. Bei mehreren Tierarten gilt der schlechteste Wert. Reine Schweineprodukte: Knospe Schwein (Gut, 17).",
    "confidence": "high",
    "evidence": [
     "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/dried-meat-salami/salami-cold-cuts/naturaplan-organic-salami/p/3691388",
     "https://www.coop.ch/en/food/meat-fish/cold-cuts-sausage-products/sausages/wiener-white-sausages/naturaplan-organic-wienerli-sausages/p/6562538",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
     "https://sts-label-kompass.ch/label-produkt/rindfleisch-knospe-bio-suisse/"
    ]
   },
@@ -3560,8 +3560,8 @@
    "aliScore": null,
    "derivedFrom": null,
    "mappingBasis": {
-    "text": "Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-    "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    "text": "Naturaplan trägt laut dem damaligen Präsidenten von Bio Suisse bis auf ganz wenige Produkte die Knospe (BauernZeitung, 8.3.2013).",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf"
    },
    "noteDe": null,
    "confidence": "high",
@@ -3569,7 +3569,7 @@
     "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/naturaplan-organic-free-range-eggs-60g-6-pieces/p/3407652",
     "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/naturaplan-organic-free-range-eggs-switzerland-10-pieces-53g-/p/6622051",
     "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/naturaplan-organic-zurich-region-eggs-53g-6-pieces/p/4133079",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
     "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/"
    ]
   },
@@ -3585,14 +3585,14 @@
    "aliScore": null,
    "derivedFrom": null,
    "mappingBasis": {
-    "text": "Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-    "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    "text": "Naturaplan trägt laut dem damaligen Präsidenten von Bio Suisse bis auf ganz wenige Produkte die Knospe (BauernZeitung, 8.3.2013).",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf"
    },
    "noteDe": "Zweinutzungshuhn ist nicht separat bewertet; angezeigt ist die Knospe.",
    "confidence": "high",
    "evidence": [
     "https://www.coop.ch/en/food/dairy-products-eggs/eggs/raw-eggs/naturaplan-organic-eggs-from-dual-purpose-chicken-45-g-6-eggs/p/4849796",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
     "https://sts-label-kompass.ch/label-produkt/huhnereier-knospe-bio-suisse/"
    ]
   },
@@ -3764,8 +3764,8 @@
    "aliScore": null,
    "derivedFrom": null,
    "mappingBasis": {
-    "text": "Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-    "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    "text": "Naturaplan trägt laut dem damaligen Präsidenten von Bio Suisse bis auf ganz wenige Produkte die Knospe (BauernZeitung, 8.3.2013).",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf"
    },
    "noteDe": null,
    "confidence": "high",
@@ -3773,7 +3773,7 @@
     "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/naturaplan-organic-pasteurized-whole-milk-39-fat/p/3081654",
     "https://www.coop.ch/en/food/dairy-products-eggs/milk/uht-milk/naturaplan-organic-uht-whole-milk-39-fat/p/4407235",
     "https://www.coop.ch/en/food/dairy-products-eggs/milk/fresh-milk/naturaplan-organic-aargau-region-pasteurized-whole-milk-39-fat/p/3517038",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
     "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
    ]
   },
@@ -3934,8 +3934,8 @@
     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
    },
    "mappingBasis": {
-    "text": "Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-    "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    "text": "Naturaplan trägt laut dem damaligen Präsidenten von Bio Suisse bis auf ganz wenige Produkte die Knospe (BauernZeitung, 8.3.2013).",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf"
    },
    "noteDe": "Abgeleitet aus der Milchbewertung der Knospe. Bio Suisse verlangt Knospe-Milch auch für Milchprodukte.",
    "confidence": "high",
@@ -3943,7 +3943,7 @@
     "https://www.coop.ch/en/food/dairy-products-eggs/butter-margarine/unsalted-butter/naturaplan-organic-butter/p/3081476",
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-vollrahm-35-milchfett-pasteurisiert/p/3438342",
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/rahm/vollrahm-halbrahm/naturaplan-bio-halbrahm-28-milchfett-past/p/3438343",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
     "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
     "https://www.bio-suisse.ch/dam/jcr%3Ab7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf"
    ]
@@ -4088,8 +4088,8 @@
     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
    },
    "mappingBasis": {
-    "text": "Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-    "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    "text": "Naturaplan trägt laut dem damaligen Präsidenten von Bio Suisse bis auf ganz wenige Produkte die Knospe (BauernZeitung, 8.3.2013).",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf"
    },
    "noteDe": "Abgeleitet aus der Milchbewertung der Knospe. Bio Suisse verlangt Knospe-Milch auch für Milchprodukte.",
    "confidence": "high",
@@ -4097,7 +4097,7 @@
     "https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/hard-semi-hard-cheese/sbrinz-parmesan-gruyere/naturaplan-organic-le-gruyere-aop-medium-approx/p/7347061",
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/hartkaese-halbhartkaese/emmentaler-kaltbach/naturaplan-bio-emmentaler-mild-ca/p/3598585",
     "https://www.coop.ch/en/brands-inspiration/own-brands/naturaplan/naturaplan-cheese/c/m_1634",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
     "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
     "https://www.bio-suisse.ch/dam/jcr%3Ab7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf"
    ]
@@ -4286,8 +4286,8 @@
     "url": "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/"
    },
    "mappingBasis": {
-    "text": "Coop Naturaplan Bio-Produkte aus Schweizer Herkunft sind Knospe-zertifiziert (Faktenblatt 30 Jahre Naturaplan).",
-    "url": "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf"
+    "text": "Naturaplan trägt laut dem damaligen Präsidenten von Bio Suisse bis auf ganz wenige Produkte die Knospe (BauernZeitung, 8.3.2013).",
+    "url": "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf"
    },
    "noteDe": "Abgeleitet aus der Milchbewertung der Knospe. Bio Suisse verlangt Knospe-Milch auch für Milchprodukte.",
    "confidence": "high",
@@ -4295,7 +4295,7 @@
     "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/naturaplan-organic-plain-yoghurt/p/6665497",
     "https://www.coop.ch/en/food/dairy-products-eggs/yogurt/natural-yogurt/naturaplan-bio-skyr-nature/p/7396446",
     "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/joghurt/joghurt-mit-geschmack/gartenfruechte/naturaplan-bio-petit-suisse-6x50g/p/7293656",
-    "https://bioaktuell.ch/fileadmin/documents/ba/Aktuell/20230130_Faktenblatt_30_Jahre_Naturaplan_DE.pdf",
+    "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
     "https://sts-label-kompass.ch/label-produkt/milch-knospe-bio-suisse/",
     "https://www.bio-suisse.ch/dam/jcr%3Ab7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf"
    ]
@@ -6178,7 +6178,7 @@
     "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
    },
    "mappingBasis": null,
-   "noteDe": "STS-Punkte aus der Coop-Tierwohlmatrix 2023, tiefer ist besser. Truten sind im Label-Kompass nicht bewertet.",
+   "noteDe": "STS-Punkte aus der Coop-Tierwohlmatrix 2023. Truten sind im Label-Kompass nicht bewertet.",
    "confidence": "medium",
    "evidence": [
     "https://sortiment.lidl.ch/de/catalog/product/view/id/19092/",
@@ -7738,7 +7738,7 @@
     "url": "https://www.transgourmet.de/sites/default/files/2023-11/Tierwohlmatrix%20COOP.pdf"
    },
    "mappingBasis": null,
-   "noteDe": "STS-Punkte aus der Coop-Tierwohlmatrix 2023, tiefer ist besser. Nur über Open Food Facts belegt.",
+   "noteDe": "STS-Punkte aus der Coop-Tierwohlmatrix 2023. Nur über Open Food Facts belegt.",
    "confidence": "low",
    "evidence": [
     "https://world.openfoodfacts.org/product/7640109368897",

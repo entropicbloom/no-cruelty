@@ -782,7 +782,6 @@
   "retailerRule": null,
   "evidence": [
    "https://world.openfoodfacts.org/product/7610128737165",
-   "https://world.openfoodfacts.org/product/7617027159074",
    "https://world.openfoodfacts.org/product/7610128737172",
    "https://migipedia.migros.ch/en/die-butter-butter-204241700000"
   ],
@@ -795,13 +794,6 @@
     "checked": "2026-12-22"
    },
    {
-    "name": "Beurre de cuisine",
-    "ean": "7617027159074",
-    "url": "https://world.openfoodfacts.org/product/7617027159074",
-    "seen": "Open Food Facts, Foto 2022-11",
-    "checked": "2026-12-22"
-   },
-   {
     "name": "Le beurre de cuisine",
     "ean": "7610128737172",
     "url": "https://world.openfoodfacts.org/product/7610128737172",
@@ -811,7 +803,7 @@
   ],
   "replaces": [],
   "confidence": "high",
-  "note": "«Die Butter / Le Beurre». Logo swissmilk green auf den Packungen 7610128737165 und 7617027159074 (Fotos). Die ältere 500-g-Packung 7610128737172 zeigt Suisse Garantie und «aus Schweizer Rahm»."
+  "note": "«Die Butter / Le Beurre». Logo swissmilk green auf den Packungen 7610128737165 und 7617027159074 (Fotos). Die ältere 500-g-Packung 7610128737172 zeigt Suisse Garantie und «aus Schweizer Rahm». 7617027159074 zeigt auf einem Foto von 2022 «Die Butter» mit swissmilk green, heute führt die Migros unter diesem Strichcode die M-Classic Kochbutter."
  },
  {
   "store": "migros",
@@ -3176,7 +3168,8 @@
   ],
   "replaces": [],
   "confidence": "high",
-  "note": "IP-SUISSE nur mit Mengenausgleich (Massenbilanz) auf mehreren Zutatenlisten; deshalb nicht als IP-Suisse gewertet. Ein Teil der Packungen zeigt nur IP-SUISSE ohne Zusatz im Eintrag."
+  "note": "IP-SUISSE nur mit Mengenausgleich (Massenbilanz) auf mehreren Zutatenlisten; deshalb nicht als IP-Suisse gewertet. Ein Teil der Packungen zeigt nur IP-SUISSE ohne Zusatz im Eintrag.",
+  "caveat": "IP-SUISSE steht auf mehreren Packungen nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
  },
  {
   "store": "migros",
@@ -3326,7 +3319,8 @@
   ],
   "replaces": [],
   "confidence": "high",
-  "note": "Zutatenliste am Foto: «in IP-SUISSE Qualität mit Massenbilanz» bzw. «mit Mengenausgleich». IP-SUISSE nur mit Mengenausgleich."
+  "note": "Zutatenliste am Foto: «in IP-SUISSE Qualität mit Massenbilanz» bzw. «mit Mengenausgleich». IP-SUISSE nur mit Mengenausgleich.",
+  "caveat": "IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
  },
  {
   "store": "migros",
@@ -6399,9 +6393,7 @@
   "retailerRule": null,
   "evidence": [
    "https://world.openfoodfacts.org/product/7613404400913",
-   "https://world.openfoodfacts.org/product/7613404891988",
-   "https://world.openfoodfacts.org/product/7613404122600",
-   "https://world.openfoodfacts.org/product/7613404416785"
+   "https://world.openfoodfacts.org/product/7613404891988"
   ],
   "products": [
    {
@@ -6416,20 +6408,6 @@
     "ean": "7613404891988",
     "url": "https://world.openfoodfacts.org/product/7613404891988",
     "seen": "Open Food Facts, Foto 2023-01",
-    "checked": "2026-12-22"
-   },
-   {
-    "name": "Creme dessert chocolat",
-    "ean": "7613404122600",
-    "url": "https://world.openfoodfacts.org/product/7613404122600",
-    "seen": "Open Food Facts, Foto 2024-09",
-    "checked": "2026-12-22"
-   },
-   {
-    "name": "Chocolat meringues dessert crème",
-    "ean": "7613404416785",
-    "url": "https://world.openfoodfacts.org/product/7613404416785",
-    "seen": "Open Food Facts, Foto 2023-08",
     "checked": "2026-12-22"
    },
    {
@@ -7385,7 +7363,8 @@
    "co9940ac1a"
   ],
   "confidence": "high",
-  "note": "Zutatenlisten und Packungen: «IP-SUISSE Vollrahm (Schweiz), mit Mengenausgleich» (Halbrahm: IP-Suisse-Käfer mit Stern), darum nur CH ohne Label. Ersetzt den als IP-Suisse bewerteten Eintrag «Coop Rahm IP-SUISSE»."
+  "note": "Zutatenlisten und Packungen: «IP-SUISSE Vollrahm (Schweiz), mit Mengenausgleich» (Halbrahm: IP-Suisse-Käfer mit Stern), darum nur CH ohne Label. Ersetzt den als IP-Suisse bewerteten Eintrag «Coop Rahm IP-SUISSE».",
+  "caveat": "IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
  },
  {
   "store": "coop",
@@ -7455,7 +7434,8 @@
   ],
   "replaces": [],
   "confidence": "high",
-  "note": "Fotos: «IP-SUISSE Sauerrahm/Halbrahm (Schweiz), mit Mengenausgleich», darum nur CH ohne Label."
+  "note": "Fotos: «IP-SUISSE Sauerrahm/Halbrahm (Schweiz), mit Mengenausgleich», darum nur CH ohne Label.",
+  "caveat": "IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
  },
  {
   "store": "coop",
@@ -7535,7 +7515,8 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Fotos 2022: IP-Suisse-Käfer mit Stern. Die Fussnote selbst ist nicht abgebildet; derselbe Stern steht auf Coop-Rahm und Halbfettbutter für «mit Mengenausgleich», darum nur CH ohne Label."
+  "note": "Fotos 2022: IP-Suisse-Käfer mit Stern. Die Fussnote selbst ist nicht abgebildet; derselbe Stern steht auf Coop-Rahm und Halbfettbutter für «mit Mengenausgleich», darum nur CH ohne Label.",
+  "caveat": "IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
  },
  {
   "store": "coop",
@@ -10285,7 +10266,8 @@
    "cof6ea716c"
   ],
   "confidence": "high",
-  "note": "Zutatenliste (Foto 2026): «IP-SUISSE Magermilch (Schweiz), mit Mengenausgleich», darum nur CH ohne Label. Ein Foto von 2023 zeigt «High Protein». Ersetzt mit der Linie Rahmquark den als IP-Suisse bewerteten Sammeleintrag."
+  "note": "Zutatenliste (Foto 2026): «IP-SUISSE Magermilch (Schweiz), mit Mengenausgleich», darum nur CH ohne Label. Ein Foto von 2023 zeigt «High Protein». Ersetzt mit der Linie Rahmquark den als IP-Suisse bewerteten Sammeleintrag.",
+  "caveat": "IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
  },
  {
   "store": "coop",
@@ -10456,7 +10438,8 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Packungsfoto 2023: IP-Suisse-Käfer mit «Mengenausgleich», Schweizerkreuz; darum nur CH ohne Label."
+  "note": "Packungsfoto 2023: IP-Suisse-Käfer mit «Mengenausgleich», Schweizerkreuz; darum nur CH ohne Label.",
+  "caveat": "IP-SUISSE steht hier nur mit Mengenausgleich: Die Milch in der Packung muss nicht von IP-SUISSE-Höfen stammen."
  },
  {
   "store": "aldi",

@@ -2282,8 +2282,8 @@
    {
     "ingredient": "Voll- und Magermilchpulver, Butter",
     "species": "milk",
-    "standard": "unbekannt",
-    "origin": "nicht angegeben"
+    "standard": "CH ohne Label",
+    "origin": "Schweiz («Zutaten aus der Schweiz», gleicher Strichcode auf Migipedia)"
    },
    {
     "ingredient": "Eier",
@@ -2297,7 +2297,8 @@
   "evidence": [
    "https://sortiment.lidl.ch/de/catalog/product/view/id/20540/s/villars-schoko-koepfli-zartbitter-5113944/category/66/",
    "https://world.openfoodfacts.org/product/7610036004724",
-   "https://world.openfoodfacts.org/product/7610036004311"
+   "https://world.openfoodfacts.org/product/7610036004311",
+   "https://migipedia.migros.ch/de/101517900000"
   ],
   "products": [
    {
@@ -2309,7 +2310,7 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Zutaten der Zartbitter-Köpfli 4x30 g laut Open Food Facts (Foto 2024): Eiweiss, Milchpulver. Die Liste der Mini-Köpfli (7610036004311) kennzeichnet die Milch als schweizerisch, für die 4er-Packung nicht belegt."
+  "note": "Zutaten der Zartbitter-Köpfli 4x30 g laut Open Food Facts (Foto 2024): Eiweiss, Milchpulver. Die Liste der Mini-Köpfli (7610036004311) kennzeichnet die Milch als schweizerisch, für die 4er-Packung nicht belegt. Migipedia zeigt für denselben Strichcode (7610036004724) den Stern «Zutaten aus der Schweiz» bei den Milchpulvern."
  },
  {
   "store": "lidl",
@@ -4787,5 +4788,45 @@
   "replaces": [],
   "confidence": "medium",
   "note": "Open Food Facts (Foto 2025): «100% Gelatine», Tierart nicht gelesen."
+ },
+ {
+  "store": "lidl",
+  "category": "beef",
+  "brandLabel": "Hackfleisch gemischt",
+  "sorts": [],
+  "examples": [
+   "Hackfleisch gemischt"
+  ],
+  "ingredients": [
+   {
+    "ingredient": "Rindfleisch",
+    "species": "beef",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   },
+   {
+    "ingredient": "Schweinefleisch",
+    "species": "pork",
+    "standard": "unbekannt",
+    "origin": "nicht angegeben"
+   }
+  ],
+  "producedIn": null,
+  "retailerRule": null,
+  "evidence": [
+   "https://sortiment.lidl.ch/de/catalog/product/view/id/15983/s/hackfleisch-gemischt-5110555/category/58/"
+  ],
+  "products": [
+   {
+    "name": "Hackfleisch gemischt",
+    "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15983/s/hackfleisch-gemischt-5110555/category/58/",
+    "seen": "Onlineliste des Ladens 2026-12-22",
+    "checked": "2026-12-22"
+   }
+  ],
+  "replaces": [],
+  "confidence": "low",
+  "note": "Rind und Schwein aus «gemischt» angenommen, Zutaten und Herkunft nicht gelesen. Stand bisher bei Cura Porc, das ein Schweineprogramm ist.",
+  "caveat": "Dass Rind und Schwein darin sind, schliessen wir aus dem Namen."
  }
 ]

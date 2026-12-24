@@ -3,7 +3,7 @@ import { LabelLogo } from "./LabelLogo";
 import { Rail } from "./Rail";
 import { ScoreBox } from "./ScoreBox";
 import { STORE_LOGO } from "./StoreLogos";
-import { GRADE_NAMES, GRADE_TEXT, catalog, getCategory, getStore, welfareScore, type AnimalKey, type Category, type Grade, type ShopItem } from "../lib/shop";
+import { GRADE_NAMES, GRADE_TEXT, catalog, getCategory, getStore, ratedAnimal, welfareScore, type AnimalKey, type Category, type Grade, type ShopItem } from "../lib/shop";
 
 const sourceById = new Map(catalog.sources.map((s) => [s.id, s]));
 export const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
@@ -29,15 +29,8 @@ function kindLine(it: ShopItem): string | null {
   }
 }
 
-const SPECIES_ANIMAL: Record<string, AnimalKey> = { Rind: "cow", Kalb: "calf", Schwein: "pig", Poulet: "hen", Truthahn: "turkey", Lamm: "sheep", Eier: "hen", Milch: "cow" };
-const MIXED = new Set(["charcuterie", "sandwich", "salad", "snack", "asia", "ready_meal", "breaded", "soup_sauce", "baby", "sweets", "bakery"]);
-
 /** For derived ratings the rail shows the animal the rating comes from (e.g. a beef Landjäger shows a cow). */
-function railAnimal(it: ShopItem): AnimalKey {
-  const cat = getCategory(it.category) as Category; // on a sort page the item may come from another category
-  const species = it.ratedAs?.split(", ").find((part) => part in SPECIES_ANIMAL);
-  return (MIXED.has(cat.id) && species && SPECIES_ANIMAL[species]) || cat.animal;
-}
+const railAnimal = (it: ShopItem): AnimalKey => ratedAnimal(it.category, it.ratedAs); // on a sort page the item may come from another category
 
 /** What an estimate assumes, in short (first part of ratedAs). */
 const ASSUMED: Record<string, string> = {

@@ -9843,14 +9843,16 @@
    {
     "ingredient": "Milch",
     "species": "milk",
-    "standard": "CH-Bio ohne Knospe",
+    "standard": "Knospe",
     "origin": "Schweiz (Schweizer Kreuz auf der Packung)"
    }
   ],
   "producedIn": null,
   "retailerRule": null,
   "evidence": [
-   "https://world.openfoodfacts.org/product/7627536609571"
+   "https://world.openfoodfacts.org/product/7627536609571",
+   "https://www.bioaktuell.ch/fileadmin/documents/ba/medienspiegel/Medienspiegel-2013/maerz-2013/BauZ_Coop_2013-03-08.pdf",
+   "https://www.horizont.net/schweiz/nachrichten/bio-marke-coop-feiert-mit-kundinnen-und-kunden-30-jahre-naturaplan-205784"
   ],
   "products": [
    {
@@ -9863,7 +9865,8 @@
   ],
   "replaces": [],
   "confidence": "medium",
-  "note": "Foto 2024 zeigt Naturaplan Bio und Schweizer Kreuz. Der untere Teil des Etiketts ist abgeschnitten, die Knospe darum nicht belegt, obwohl die anderen fotografierten Schweizer Naturaplan-Käse sie tragen."
+  "note": "Foto 2024 zeigt Naturaplan Bio und Schweizer Kreuz. Der untere Teil des Etiketts ist abgeschnitten, die Knospe darum nicht belegt, obwohl die anderen fotografierten Schweizer Naturaplan-Käse sie tragen. Gerechnet als Knospe: Schweizer Rohstoff, und laut dem Präsidenten von Bio Suisse «sind [es] ganz wenige, vereinzelte Produkte, welche die Knospe nicht tragen» (BauernZeitung, 8.3.2013) (Prüfung 2026-12-24).",
+  "caveat": "Naturaplan trägt laut Bio Suisse bis auf wenige Ausnahmen die Knospe (BauernZeitung, 2013). Auf einer heutigen Packung haben wir sie hier nicht gesehen."
  },
  {
   "store": "coop",

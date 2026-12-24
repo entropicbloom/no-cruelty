@@ -185,3 +185,12 @@ export const CH_LAW_POINTS: Record<string, number> = {
 export function welfareScore(points: number): number {
   return Math.round(100 * (1 - points / POINTS_MAX));
 }
+
+const SPECIES_ANIMAL: Record<string, AnimalKey> = { Rind: "cow", Kalb: "calf", Schwein: "pig", Poulet: "hen", Truthahn: "turkey", Lamm: "sheep", Eier: "hen", Milch: "cow" };
+const MIXED = new Set(["charcuterie", "sandwich", "salad", "snack", "asia", "ready_meal", "breaded", "soup_sauce", "baby", "sweets", "bakery"]);
+
+/** The animal a rating is about: in a mixed group the one named in `ratedAs` («EU Gesetzgebung, Poulet»), else the one of the group. */
+export function ratedAnimal(category: string, ratedAs?: string | null): AnimalKey {
+  const species = ratedAs?.split(", ").find((part) => part in SPECIES_ANIMAL);
+  return (MIXED.has(category) && species && SPECIES_ANIMAL[species]) || getCategory(category)!.animal;
+}
