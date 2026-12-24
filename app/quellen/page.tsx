@@ -8,7 +8,7 @@ import fishGear from "../../research/fish-gear.json";
 const dateDe = (d: string) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
 
 const DESCRIPTION =
-  "Woher die Bewertungen stammen und wie Produkte zu einer Bewertung kommen: STS-Label-Kompass, Coop-Tierwohlmatrix 2023, ALI-Benchmark für Zuchtfisch, Eigenmarken, Fertigprodukte und Mindestwerte.";
+  "Woher die Bewertungen stammen und wie Produkte zu einer Bewertung kommen: STS-Label-Kompass, Essen mit Herz, Coop-Tierwohlmatrix 2023, ALI-Benchmark für Zuchtfisch, Eigenmarken, Fertigprodukte und Mindestwerte.";
 
 export const metadata = pageMetadata({
   title: `Quellen und Methode · ${SITE_NAME}`,
@@ -74,8 +74,8 @@ export default function Quellen() {
               Für Käse, Butter, Rahm und Joghurt übernehmen wir die Milch-Bewertung desselben Labels, nur bei Kuhmilch. Für
               Wurst die Fleisch-Bewertung der enthaltenen Tierart, bei Mischungen die schlechteste. Für Teigwaren und Mayonnaise die
               Bewertung der Eier, wenn der Hersteller sie angibt. Für Fertigprodukte, Asia-Gerichte, Babynahrung, Glace, Milchgetränke, Süsses und Gebäck die Bewertung der
-              Hauptzutat (Fleisch, sonst Milch oder Ei), bei mehreren die schlechteste, wenn ihre Herkunft angegeben ist. Bei Wurst und Paniertem
-              zählt nur das Fleisch. Bei Truthahn und Lamm die Bewertung des Standards, den das
+              Hauptzutat (Fleisch, sonst Milch oder Ei), bei mehreren die schlechteste, wenn ihre Herkunft angegeben ist. Enthält ein Produkt Fleisch,
+              zählt nur das Fleisch. Käse und Ei nennt der Hinweis. Bei Truthahn und Lamm die Bewertung des Standards, den das
               Fleisch erfüllt, zum Beispiel das Schweizer Gesetz.
             </dd>
           </div>
@@ -85,7 +85,9 @@ export default function Quellen() {
               Manche Standards bewertet der aktuelle Label-Kompass nicht, etwa EU-Bio, BTS-Poulet oder Truthahn. Dafür zeigen
               wir die STS-Punkte, die Coop 2023 in seiner Tierwohlmatrix veröffentlicht hat. Sie stehen ohne Stufe in der
               Liste und sind mit «STS 2023» markiert. Der STS hat seine Punkte seither teils neu berechnet, der Vergleich mit
-              aktuellen Werten ist deshalb nur ungefähr.
+              aktuellen Werten ist deshalb nur ungefähr. Einige Labels wie Retour aux Sources, Optigal oder Coop Freiland
+              hatte der STS bis Mai 2026 auf seiner Seite Essen mit Herz bewertet, der Label-Kompass führt sie nicht mehr. Dort
+              zeigen wir diese letzte Bewertung, markiert mit «STS 2026 (frühere Bewertung)».
             </dd>
           </div>
           <div>
@@ -98,8 +100,8 @@ export default function Quellen() {
               Schweizer oder das EU-Gesetz. Für Bio ohne Knospe ist das RAUS, weil die Schweizer Bio-Verordnung regelmässigen
               Auslauf verlangt. Garantiert ein Händler selbst einen Mindeststandard, etwa Lidl für frisches Geflügel, steht
               das Produkt bei diesem Wert, mit dem Hinweis, dass es eine Angabe des Händlers ist. Die gestrichelte Linie heisst:
-              kann besser sein. Essen mit Herz hatte einige Bio-Linien bis
-              Mai 2026 deutlich besser bewertet.
+              kann besser sein. So auch bei Schweizer Freilandeiern ohne Label: Das Gesetz verlangt keinen Auslauf, einen eigenen
+              Wert hat der STS dafür nicht.
             </dd>
           </div>
           <div>
@@ -111,7 +113,7 @@ export default function Quellen() {
             </dt>
             <dd className="text-muted">
               Bei vielen Fertigprodukten, Käsen und Süsswaren steht nicht auf der Packung, woher Fleisch, Milch oder Eier stammen.
-              Dann rechnen wir mit dem, was im Herstellungsland mindestens gilt: in der EU das EU-Gesetz, ausserhalb der EU der
+              Dann rechnen wir mit dem, was im Herstellungsland mindestens gilt: in der EU das EU-Gesetz, ebenso in Grossbritannien, dessen Regeln aus der EU stammen, sonst der
               STS-Wert für Länder ohne geprüfte Standards. In der Schweiz hergestellte Milchprodukte erhalten den Wert des Schweizer
               Gesetzes, ausser etwas deutet auf importierte Milch hin. Das Schweizer Gesetz gilt auch für Schweizer Fleisch, dessen Tierart
               nicht angegeben ist, mit dem schlechteren Wert von Schwein und Rind. Bei anderen Schweizer Produkten kann der Rohstoff importiert sein, deshalb gilt dort vorsichtig das EU-Gesetz,

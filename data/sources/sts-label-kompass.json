@@ -1852,22 +1852,6 @@
   },
   {
    "productType": "chicken",
-   "label": "Prix Garantie Poulet Schweiz",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 42
-   },
-   "notes": "Bewertet als CH-Gesetzgebung.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-ch-gesetzgebung/"
-    }
-   ],
-   "caveat": "Prix Garantie hat keinen eigenen Tierwohlstandard."
-  },
-  {
-   "productType": "chicken",
    "label": "Prix Garantie Poulet",
    "tier": "UNBEFRIEDIGEND",
    "metrics": {
@@ -2002,72 +1986,6 @@
    ]
   },
   {
-   "productType": "eggs",
-   "label": "Coop Freilandeier Schweiz",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 40
-   },
-   "notes": "Bewertet als CH-Gesetzgebung.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
-    }
-   ],
-   "floor": true,
-   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop-Freilandeier sind nicht bewertet. Falls Suisse Garantie Freiland auf der Packung: Ausreichend."
-  },
-  {
-   "productType": "eggs",
-   "label": "Coop Schweizer Eier Bodenhaltung",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 40
-   },
-   "notes": "Bewertet als CH-Gesetzgebung.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
-    }
-   ],
-   "floor": true,
-   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop-Bodenhaltung ist nicht bewertet. Falls Suisse Garantie auf der Packung: Ausreichend."
-  },
-  {
-   "productType": "eggs",
-   "label": "Prix Garantie Eier Bodenhaltung Schweiz",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 40
-   },
-   "notes": "Bewertet als CH-Gesetzgebung.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
-    }
-   ],
-   "caveat": "Prix Garantie hat keinen eigenen Tierwohlstandard."
-  },
-  {
-   "productType": "eggs",
-   "label": "Prix Garantie Picnic-Eier Freiland",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 40
-   },
-   "notes": "Bewertet als CH-Gesetzgebung.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
-    }
-   ],
-   "caveat": "Freilandhaltung ohne Label; für Schweizer Eier gilt das Gesetz als Grundlage."
-  },
-  {
    "productType": "milk",
    "label": "Naturaplan Demeter Bio Milch",
    "tier": "GUT",
@@ -2098,23 +2016,6 @@
    ],
    "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Coop-Milchprogramm ist nicht bewertet. Ob es noch gilt, ist unklar."
-  },
-  {
-   "productType": "milk",
-   "label": "Pro Montagna Bergmilch",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 39
-   },
-   "notes": "Bewertet als CH-Gesetzgebung.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/milch-ch-gesetzgebung/"
-    }
-   ],
-   "floor": true,
-   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Pro Montagna ist ein Herkunftszeichen und nicht bewertet. Angezeigt ist das Schweizer Gesetz."
   },
   {
    "productType": "milk",
@@ -3269,22 +3170,6 @@
   },
   {
    "productType": "eggs",
-   "label": "Coop Salat-Ei Pic-Nic Schweiz Bodenhaltung",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 40
-   },
-   "notes": "Bewertet als CH-Gesetzgebung, Eier.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
-    }
-   ],
-   "caveat": "Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat."
-  },
-  {
-   "productType": "eggs",
    "label": "Aldi Schweizer Eier Bodenhaltung",
    "tier": "AUSREICHEND",
    "metrics": {
@@ -3364,14 +3249,15 @@
    "metrics": {
     "points": 40
    },
-   "notes": "Bewertet als CH-Gesetzgebung, Eier.",
+   "notes": "Bewertet als CH-Gesetzgebung.",
    "citations": [
     {
      "title": "STS-Label-Kompass",
      "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
     }
    ],
-   "caveat": "Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat."
+   "floor": true,
+   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat. Für Schweizer Freilandeier ohne Label hat der STS keinen Wert, gezeigt ist das Schweizer Gesetz als Mindestwert."
   },
   {
    "productType": "chicken",

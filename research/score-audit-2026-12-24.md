@@ -190,3 +190,10 @@ Eine aufmerksame Leserin würde "80" neben "80" wohl für einen Fehler halten, o
 - **Strichcodes:** Der Bau bricht jetzt ab, wenn ein Strichcode zu zwei Werten führt, auch über zwei Läden. Drei begründete Ausnahmen bleiben.
 - **Scanner:** Die Linie zeigt das Tier, von dem der Wert stammt.
 - **Offen, weil sie von Abschnitt 9 abhängen:** Grana Padano und Parmigiano in drei Gerichten, Freilandeier, Grossbritannien, der Hinweis zu ASC und 2028. Ebenfalls offen: Naturafarm Kalb (co46f26090), Prix Garantie Red Thai Curry (Fleisch unbekannt, darum ohne Eintrag).
+
+## 12. Fragen 1, 3 und 4 aus Abschnitt 9, umgesetzt am 24.12.2026
+
+- **Frage 1:** 44 Einträge haben den STS-Wert vom Mai 2026 (Essen mit Herz), ohne Stufe und mit "STS 2026 (frühere Bewertung)": Retour aux Sources, Lidl Bio-Eier, Nature Suisse Bio, Fairmilk, Optigal, Coop Freiland und Bodenhaltung, Prix Garantie (CH) bei Poulet und Eiern, Pro Montagna, Heumilch, Qualivo Kalb. Nicht übernommen: Naturafarm Rind und Kalb (stünde über Natura-Beef), M-Classic, M-Budget, Don Pollo und Qualité & Prix (Herkunft in der Zeile nicht genannt), Qualité Suisse Bio bei Lidl (bewertet war "Bio Organic").
+- **Schweizer Freilandeier ohne Label:** Das Gesetz gilt jetzt als Mindestwert (≥26).
+- **Frage 3:** In allen Gruppen zählt bei Produkten mit Fleisch nur das Fleisch. Käse und Ei nennt der Hinweis.
+- **Frage 4:** Grossbritannien wird mit dem EU-Gesetz geschätzt, auch bei genannter Herkunft.

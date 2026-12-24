@@ -38,6 +38,9 @@ import sorts as SORTS  # noqa: E402
 mapping = json.loads((R / "mapping.json").read_text())
 matrix = json.loads((R / "coop-tierwohlmatrix-2023.json").read_text())
 M = {(r["category"], r["label"]): r["points"] for r in matrix["ratings"]}
+# last values of the STS on its former page Essen mit Herz, same points, rows by product type and label
+EMH = {(r["productType"], r["label"]): r["metrics"]["steps"] for r in json.loads((R / "emh-snapshot-2026-05.json").read_text())["entries"]}
+EMH_URL = "https://web.archive.org/web/20260515155254/https://essenmitherz.ch/label-und-marken/"  # the page itself is gone
 # Labels used in mapping.json for matrix rows -> row names in coop-tierwohlmatrix-2023.json
 MX_ALIAS = {
     "CH-Gesetz (Schweizer Tierschutzverordnung)": "Schweizer Tierschutzverordnung",
@@ -78,6 +81,14 @@ SOURCES = [
         "scale": "STS-Punkte bis zum Optimum, 0 bis 54, weniger ist besser, nach der Methode von Essen mit Herz. Verwendet für Truthahn und Lamm sowie für Standards, die der Label-Kompass nicht bewertet: Bio ohne Knospe (RAUS), EU-Bio, BTS- und Suisse-Garantie-Poulet, EU-Freilandeier. Ohne Stufe, weil die Farbskala der Matrix von Coop stammt.",
     },
     {
+        "id": "essen-mit-herz-2026",
+        "name": "Essen mit Herz",
+        "publisher": "Schweizer Tierschutz STS",
+        "url": EMH_URL,
+        "year": "Stand Mai 2026",
+        "scale": "STS-Punkte bis zum Optimum, 0 bis 54, weniger ist besser. Vorgänger des Label-Kompass. Nur für Labels, die der Label-Kompass nicht mehr bewertet, zum Beispiel Retour aux Sources, Optigal und Coop Freiland.",
+    },
+    {
         "id": "ali-benchmark-2026",
         "name": "Aquaculture Certification Schemes Benchmark",
         "publisher": "Aquatic Life Institute",
@@ -102,10 +113,10 @@ CATEGORY_STAND = {**dict.fromkeys(("salad", "snack", "soup_sauce"), "2026-12-16"
                   **dict.fromkeys(("protein",), "2026-12-22")}
 
 CATEGORY_NOTES = {
-    "sandwich": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
-    "ready_meal": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "sandwich": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Enthält ein Produkt Fleisch, zählt nur das Fleisch, Käse und Ei nennt der Hinweis. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "ready_meal": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiergerichten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Enthält ein Produkt Fleisch, zählt nur das Fleisch, Käse und Ei nennt der Hinweis. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "salad": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten und bei Eiersalaten nach dem Ei; bei mehreren Zutaten zählt die schlechteste. Das Ei in der Mayonnaise zählt, wenn es die einzige tierische Zutat ist. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
-    "snack": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Ei und Milchprodukte neben Fleisch zählen nur, wenn ihre Herkunft angegeben ist. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
+    "snack": "Bewertet nach dem Fleisch, ohne Fleisch nach Käse oder anderen Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Enthält ein Produkt Fleisch, zählt nur das Fleisch, Käse und Ei nennt der Hinweis. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "soup_sauce": "Bewertet nach dem Fleisch, bei Bouillon und Bratensauce nach Fleischextrakt oder Fett, ohne Fleisch nach Rahm, Käse oder Butter; bei mehreren Zutaten zählt die schlechteste. Fleischextrakt als Würze neben Fleisch oder Rahm zählt nicht. Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), bei Suppen und Saucen ist sie deshalb selten angegeben.",
     "asia": "Bewertet nach dem Fleisch, ohne Fleisch nach Ei oder Milchprodukten; bei mehreren Zutaten zählt die schlechteste. Fisch und Crevetten haben nur einen Wert, wenn alle aus einer Zucht mit bewertetem Zertifikat wie ASC stammen (eigene Skala von 0 bis 10). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
     "breaded": "Bewertet nur nach dem Fleisch. Käse oder Milch in Füllung und Panade zählen nicht. Fisch ist hier nicht bewertet (siehe Fisch und Meeresfrüchte). Die Herkunft einer Zutat muss erst ab 20 Prozent Anteil deklariert werden (LIV Art. 16), deshalb fehlt sie oft.",
@@ -271,7 +282,8 @@ for iid, e, label_fix in corrected_entries():
         mx = {"category": d.get("category"), "label": MX_ALIAS.get(d.get("label"), d.get("label"))}
     if mx and kind != "none":
         # older STS points from the Coop matrix 2023: points only, never a grade
-        pts = M.get((mx["category"], mx["label"]))
+        old = mx.get("year") == "2026"  # Essen mit Herz, May 2026
+        pts = (EMH if old else M).get((mx["category"], mx["label"]))
         if pts is None:
             problems.append(f"{iid} matrix value missing for {mx}")
             it["kind"] = "none"
@@ -280,7 +292,8 @@ for iid, e, label_fix in corrected_entries():
             if e.get("points") is not None and e["points"] != pts and iid not in C.SET:
                 problems.append(f"{iid} points in mapping {e['points']} != matrix {pts} ({mx})")
             name = MX_DISPLAY.get(mx["label"], mx["label"])
-            it.update(points=pts, sourceId="coop-tierwohlmatrix-2023", sourceUrl=matrix["url"], ratedAs=f"{name}{suffix}, STS 2023")
+            it.update(points=pts, sourceId="essen-mit-herz-2026" if old else "coop-tierwohlmatrix-2023", sourceUrl=EMH_URL if old else matrix["url"],
+                      ratedAs=f"{name}{suffix}, STS 2026 (frühere Bewertung)" if old else f"{name}{suffix}, STS 2023")
     elif kind == "floor" and d.get("source") == "coop-tierwohlmatrix-2023":
         # floor from the 2023 matrix (lamb): points only, no grade
         it.update(points=e["points"], sourceId=d["source"], sourceUrl=d.get("url"), ratedAs=d.get("label"))
@@ -514,7 +527,9 @@ catalog = {
 _labels = json.loads((R / "elsewhere.json").read_text())["labels"]
 elsewhere = {}
 for t in ("beef", "veal", "pork", "chicken", "eggs", "milk"):
-    rated = [i for i in catalog["items"] if i["category"] == t and i.get("points") is not None and i["kind"] in ("direct", "mapped", "derived", "floor")]
+    rated = [i for i in catalog["items"] if i["category"] == t and i.get("points") is not None and i["kind"] in ("direct", "mapped", "derived", "floor")
+             # the earlier STS values are no yardstick for today's: KAGfreiland and Retour aux Sources beef both had 6 points in May 2026
+             and i["sourceId"] != "essen-mit-herz-2026"]
     top = min(i["points"] for i in rated)
     # by the names the label is rated under; one kind of a label on sale here counts for the label
     sold = {n for i in catalog["items"] if i["category"] == t for n in (i["label"], (i.get("ratedAs") or "").split(", ")[0])}

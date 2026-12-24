@@ -185,8 +185,7 @@ class MixEntry(unittest.TestCase):
         self.assertEqual((e["ratingKind"], e["matrix"]), ("derived", {"category": "milk", "label": "Swiss Milk Green"}))
 
     def test_bts_poultry_uses_the_sts_value_of_2023(self):
-        # Optigal: same rating in nuggets and cold cuts as for the fresh poultry
-        e = C._mix_entry(line("Optigal Poulet Nuggets", ("Pouletfleisch", "chicken", "BTS", "Schweiz")), "breaded")
+        e = C._mix_entry(line("Irgendwelche Poulet Nuggets", ("Pouletfleisch", "chicken", "BTS", "Schweiz")), "breaded")
         self.assertEqual((e["ratingKind"], e["matrix"]), ("derived", {"category": "chicken", "label": "BTS"}))
         self.assertIn("BTS", e["noteDe"])
 
@@ -198,9 +197,12 @@ class MixEntry(unittest.TestCase):
         self.assertIn("Enthält auch Milchprodukte, nicht in der Bewertung.", e["noteDe"])
         e = C._mix_entry(line("Cordon bleu IP-SUISSE", ("Schweinefleisch", "pork", "IP-Suisse", "Schweiz"), ("Käse", "milk", "CH ohne Label", "Schweiz")), "breaded")
         self.assertEqual(e["derivedFrom"]["category"], "pork")
-        # pizza, sandwich and the like: the cheese is a main part, the worst ingredient still counts
-        e = C._mix_entry(r, "ready_meal")
-        self.assertEqual(e["derivedFrom"]["category"], "milk")
+        # the same in every group (decision of 2026-12-24): a dish that states its cheese must not look worse than one that says nothing
+        burger = line("Cheese Burger", ("Rindfleisch", "beef", "CH ohne Label", "Schweiz"), ("Käse", "milk", "EU ohne Label", "Deutschland"), ("Ei", "eggs", "EU ohne Label", "Italien"))
+        for group in ("ready_meal", "sandwich", "salad", "snack", "asia"):
+            e = C._mix_entry(burger, group)
+            self.assertEqual((e["ratingKind"], e["derivedFrom"]["category"], e["derivedFrom"]["label"]), ("derived", "beef", "CH-Gesetzgebung"))
+            self.assertIn("Enthält auch Eier und Milchprodukte, nicht in der Bewertung.", e["noteDe"])
 
     def test_build_step_leaves_decided_lines_alone(self):
         # horse meat has no rating: the build must not turn the «none» of _mix_entry into a number afterwards
@@ -233,10 +235,10 @@ class MixEntry(unittest.TestCase):
         horse = C._mix_entry(line("Pferdewurst", ("Pferdefleisch", "other", "IP-Suisse", "Schweiz")), "charcuterie")
         self.assertEqual(horse["ratingKind"], "none")
 
-    def test_estimate_counts_a_known_worse_side_ingredient(self):
+    def test_estimate_of_meat_ignores_the_cheese(self):
         e = C._mix_entry(line("Tortellini mit Rohschinken", ("Rohschinken", "pork", "unbekannt", "nicht angegeben"), ("Grana Padano", "milk", "EU ohne Label", "Italien"), made="Italien"), "ready_meal")
-        self.assertEqual((e["ratingKind"], e["derivedFrom"]["category"]), ("estimate", "milk"))
-        self.assertIn("Milchprodukte (EU, ohne Label)", e["noteDe"])
+        self.assertEqual((e["ratingKind"], e["derivedFrom"]["category"]), ("estimate", "pork"))
+        self.assertIn("Enthält auch Milchprodukte, nicht in der Bewertung.", e["noteDe"])
 
     def test_country_names_read_well_in_the_note(self):
         for made, text in (("Liechtenstein", "Hergestellt in Liechtenstein"), ("Niederlande", "Hergestellt in den Niederlanden"),
@@ -358,8 +360,43 @@ class MixEntry(unittest.TestCase):
         self.assertEqual(e["_label"][1], "Alpina Cervelas, Bell Cervelas")
 
     def test_zone(self):
-        self.assertEqual([C._zone(x) for x in ("Schweiz", "Italien", "Deutschland oder Polen", "EU", "Südkorea", "Grossbritannien", None, "Schweiz oder Deutschland")],
-                         ["CH", "EU", "EU", "EU", "WORLD", "WORLD", None, "EU"])
+        self.assertEqual([C._zone(x) for x in ("Schweiz", "Italien", "Deutschland oder Polen", "EU", "Südkorea", "Grossbritannien", None, "Schweiz oder Deutschland",
+                                                "Irland, Grossbritannien", "Grossbritannien oder Brasilien", "Vereinigtes Königreich", "Island")],
+                         ["CH", "EU", "EU", "EU", "WORLD", "GB", None, "EU", "GB", "WORLD", "GB", "WORLD"])
+
+    def test_british_goods_are_estimated_with_the_eu_law(self):
+        # the STS has no value for Great Britain: never a rating, also when the origin is stated
+        e = C._mix_entry(line("Cheddar", ("Milch", "milk", "Import ohne Label", "Grossbritannien (West Country)")), "cheese")
+        self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"]), ("estimate", "EU Gesetzgebung"))
+        self.assertIn("Der STS bewertet Grossbritannien nicht", e["noteDe"])
+        e = C._mix_entry(line("Quorn", ("Eier aus Freilandhaltung", "eggs", "unbekannt", "nicht angegeben"), made="Vereinigtes Königreich"), "protein")
+        self.assertEqual(e["matrix"], {"category": "eggs", "label": "EU Freilandhaltung"})
+        self.assertIn("Hergestellt in Grossbritannien.", e["noteDe"])
+        self.assertIn("Der STS bewertet Grossbritannien nicht", e["noteDe"])
+        e = C._mix_entry(line("Trockenfleisch", ("Rind", "beef", "Import ohne Label", "Argentinien oder Grossbritannien")), "charcuterie")
+        self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"]), ("derived", "Weltweit ohne geprüfte Standards"))
+
+    def test_labels_the_sts_rated_until_may_2026(self):
+        r = {**line("Retour aux Sources Bio Butter", ("Milch", "milk", "CH-Bio ohne Knospe", "Schweiz")), "store": "aldi"}
+        e = C._mix_entry(r, "cream_butter")
+        self.assertEqual((e["ratingKind"], e["matrix"]), ("derived", {"category": "milk", "label": "Retour aux Sources Aldi", "year": "2026"}))
+        self.assertIn("Bewertung des STS vom Mai 2026", e["noteDe"])
+        self.assertNotIn("Mindestwert", e["noteDe"])
+        # another organic line, another shop, imported meat of the same brand: not that label
+        self.assertEqual(C._mix_entry({**r, "brandLabel": "Bio Natura Butter"}, "cream_butter")["matrix"]["label"], "RAUS")
+        self.assertEqual(C._mix_entry({**r, "store": "migros"}, "cream_butter")["matrix"]["label"], "RAUS")
+        pg = {**line("Prix Garantie Poulet", ("Poulet", "chicken", "EU ohne Label", "Ungarn")), "store": "coop"}
+        self.assertEqual(C._mix_entry(pg, "charcuterie")["derivedFrom"]["label"], "EU Gesetzgebung")
+        # Naturafarm beef would stand above Natura-Beef: stays a minimum
+        nf = {**line("Naturafarm Roastbeef", ("Rind", "beef", "Naturafarm", "Schweiz")), "store": "coop"}
+        self.assertEqual(C._mix_entry(nf, "charcuterie")["ratingKind"], "floor")
+
+    def test_swiss_free_range_eggs_without_a_label_are_a_minimum(self):
+        e = C._mix_entry(line("Spätzli", ("Freilandeier", "eggs", "CH ohne Label", "Schweiz")), "egg_products")
+        self.assertEqual((e["ratingKind"], e["kompassLabel"]), ("floor", "CH-Gesetzgebung"))
+        self.assertIn("als Mindestwert", e["noteDe"])
+        e = C._mix_entry(line("Spätzli", ("Eier aus Bodenhaltung", "eggs", "CH ohne Label", "Schweiz")), "egg_products")
+        self.assertEqual(e["ratingKind"], "derived")
 
     def test_snails_get_no_meat_estimate(self):
         # found on 2026-12-22: snails were taken for meat of an unstated species

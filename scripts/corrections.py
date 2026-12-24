@@ -17,12 +17,20 @@ def kompass(category, label):
 
 
 # Last ratings by Essen mit Herz (STS) before it was replaced, from research/emh-snapshot-2026-05.json
-EMH_RAS = "Essen mit Herz (STS) bewertete Retour aux Sources bis Mai 2026 mit TOP"
-EMH_LIDL_BIO = "Essen mit Herz (STS) bewertete Lidl Bio Organic (CH) bis Mai 2026 mit"
 BIO_RAUS = (
     "Bio ohne Knospe: Der STS-Label-Kompass bewertet die Linie nicht. Die Schweizer Bio-Verordnung verlangt "
     "regelmässigen Auslauf, gezeigt sind die STS-Punkte für RAUS (2023) als Mindestwert."
 )
+# STS values of May 2026, shown only where today's Label-Kompass rates neither the label nor one it is mapped to
+# (decision of 2026-12-24, research/score-audit-2026-12-24.md, question 1)
+EARLIER = "Der heutige Label-Kompass des STS bewertet «{}» nicht. Gezeigt ist die Bewertung des STS vom Mai 2026 (Essen mit Herz)."
+
+
+def sts2026(category, label, name, kind="direct", more=""):
+    return {"ratingKind": kind, "matrix": {"category": category, "label": label, "year": "2026"}, "kompassLabel": None, "derivedFrom": None,
+            "noteDe": f"{EARLIER.format(name)} {more}".strip()}
+
+
 EU_BIO = "EU-Bio ist im aktuellen Label-Kompass nicht bewertet. Gezeigt sind die STS-Punkte für EU-Bio von 2023."
 
 BIO_FISH = (
@@ -44,30 +52,22 @@ DUCK = ("In der Schweiz sind Stopfen und Lebendrupf verboten, und Enten und Gän
 SET = {
     "mi7d378b2f": {"origin": "Pazifik, Atlantik"},  # Migipedia 2026-12-17: Gadus macrocephalus
     # --- Swiss organic without Knospe: floor at RAUS (matrix 2023) instead of CH law ---
-    "al35f797d8": {"ratingKind": "floor", "matrix": {"category": "beef", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} {EMH_RAS} (6 Schritte)."},
-    "al076cc31e": {"ratingKind": "floor", "matrix": {"category": "eggs", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} {EMH_RAS} (10 Schritte)."},
-    "al8ac95f1f": {"ratingKind": "floor", "matrix": {"category": "milk", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} {EMH_RAS} (13 Schritte)."},
-    "al5a100bd4": {"ratingKind": "floor", "matrix": {"category": "milk", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} Übernommen von der Milch. {EMH_RAS} (Milch, 13 Schritte)."},
-    "al16dba023": {"ratingKind": "floor", "matrix": {"category": "milk", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} Übernommen von der Milch. {EMH_RAS} (Milch, 13 Schritte)."},
-    "al1ebbce0b": {"ratingKind": "floor", "matrix": {"category": "milk", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} Übernommen von der Milch. {EMH_RAS} (Milch, 13 Schritte)."},
-    "alabe8ce2c": {"ratingKind": "floor", "matrix": {"category": "beef", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} Übernommen vom Rindfleisch. {EMH_RAS} (Rind, 6 Schritte)."},
-    "lia1e26589": {"ratingKind": "floor", "matrix": {"category": "eggs", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} {EMH_LIDL_BIO} TOP (12 Schritte)."},
+    "al35f797d8": sts2026("beef", "Retour aux Sources Aldi", "Retour aux Sources"),
+    "al076cc31e": sts2026("eggs", "Retour aux Sources Aldi", "Retour aux Sources"),
+    "al8ac95f1f": sts2026("milk", "Retour aux Sources Aldi", "Retour aux Sources"),
+    "al5a100bd4": sts2026("milk", "Retour aux Sources Aldi", "Retour aux Sources", "derived", "Übernommen von der Milch."),
+    "al16dba023": sts2026("milk", "Retour aux Sources Aldi", "Retour aux Sources", "derived", "Übernommen von der Milch."),
+    "al1ebbce0b": sts2026("milk", "Retour aux Sources Aldi", "Retour aux Sources", "derived", "Übernommen von der Milch."),
+    "alabe8ce2c": sts2026("beef", "Retour aux Sources Aldi", "Retour aux Sources", "derived", "Übernommen vom Rindfleisch."),
+    "lia1e26589": sts2026("eggs", "Lidl Bio organic (CH)", "Lidl Bio Organic (CH)"),
     "libae6b633": {"ratingKind": "floor", "matrix": {"category": "milk", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} Essen mit Herz (STS) bewertete Bio Organic Milch bis Mai 2026 mit OK (17 Schritte)."},
+                   "noteDe": BIO_RAUS},
     "lid9acce47": {"ratingKind": "floor", "matrix": {"category": "milk", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} Übernommen von der Milch. Essen mit Herz (STS) bewertete Bio Organic Milch bis Mai 2026 mit OK."},
+                   "noteDe": f"{BIO_RAUS} Übernommen von der Milch."},
     "li081942e5": {"ratingKind": "floor", "matrix": {"category": "milk", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} Übernommen von der Milch. Essen mit Herz (STS) bewertete Bio Organic Milch bis Mai 2026 mit OK."},
+                   "noteDe": f"{BIO_RAUS} Übernommen von der Milch."},
     "li0c7c21a0": {"ratingKind": "floor", "matrix": {"category": "milk", "label": "RAUS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": f"{BIO_RAUS} Übernommen von der Milch. Essen mit Herz (STS) bewertete Bio Organic Milch bis Mai 2026 mit OK."},
+                   "noteDe": f"{BIO_RAUS} Übernommen von der Milch."},
 
     # --- Lidl Bio Weiderind is the Silvestri Bio-Weiderind programme ---
     "li57282e6f": {"ratingKind": "mapped", "kompassLabel": "Silvestri Weiderind Bio", "matrix": None, "derivedFrom": None, "confidence": "medium",
@@ -89,8 +89,7 @@ SET = {
                    "noteDe": "Teils importiertes EU-Bio-Fleisch, gemischt Schwein und Rind. Gezeigt ist der schlechteste Wert (EU-Bio Rind, STS 2023). Schweizer Artikel mit Knospe wären Gut."},
 
     # --- BTS and Suisse Garantie poultry: STS points 2023 (32) ---
-    "mi48836b80": {"ratingKind": "mapped", "matrix": {"category": "chicken", "label": "BTS"}, "kompassLabel": None, "derivedFrom": None,
-                   "noteDe": "Optigal erfüllt BTS. Der Label-Kompass bewertet BTS-Poulet nicht, gezeigt sind die STS-Punkte für BTS von 2023. Umstellung auf IP-Suisse bis Ende 2027 angekündigt. Einzelne Artikel tragen das Zeichen schon. Bewertet ist unter IP-Suisse aber nur Freilandpoulet."},
+    "mi48836b80": sts2026("chicken", "Optigal", "Optigal", more="Umstellung auf IP-Suisse bis Ende 2027 angekündigt. Einzelne Artikel tragen das Zeichen schon. Bewertet ist unter IP-Suisse aber nur Freilandpoulet."),
     "co735b8102": {"ratingKind": "mapped", "matrix": {"category": "chicken", "label": "BTS"}, "kompassLabel": None, "derivedFrom": None,
                    "noteDe": "Coop-Standardpoulet erfüllt BTS. Der Label-Kompass bewertet BTS-Poulet nicht, gezeigt sind die STS-Punkte für BTS von 2023. «Mit Wintergarten» ist nicht separat bewertet."},
     "al45e19e5c": {"ratingKind": "direct", "matrix": {"category": "chicken", "label": "Suisse Garantie"}, "kompassLabel": None, "derivedFrom": None,
@@ -138,8 +137,17 @@ SET = {
     "mi505ce9c7": {"brandLabel": "Valflora Kaffeerahm", "noteDe": "Milchstandard nicht angegeben, gezeigt ist das Schweizer Gesetz.",
                    "evidence": ["https://migipedia.migros.ch/en/valflora-kaffeerahm-204126100000"]},
     # Pro Montagna cheese: the floor entry covers only non-organic cheese
-    "coab730f9c": {"brandLabel": "Pro Montagna Bergkäse / Alpkäse", "noteDe": "Pro Montagna ist kein Tierwohl-Label. Gezeigt ist das Schweizer Gesetz.",
+    "coab730f9c": {"brandLabel": "Pro Montagna Bergkäse / Alpkäse", **sts2026("milk", "Pro Montagna", "Pro Montagna", "derived", "Übernommen von der Milch."),
                    "evidence": ["https://www.coop.ch/en/food/dairy-products-eggs/packaged-cheese/hard-semi-hard-cheese/alpine-cheese/pro-montagna-glarus-mountain-cheese/p/3447917"]},
+    "coa911d7f2": sts2026("milk", "Pro Montagna", "Pro Montagna"),
+    **{i: sts2026("milk", "Pro Montagna", "Pro Montagna", "derived", "Übernommen von der Milch.") for i in ("co6d102e2e", "co010ed6e2")},
+    "co2f7a77a1": sts2026("milk", "Heumilch Schweiz", "Heumilch Schweiz", "derived", "Übernommen von der Milch."),
+    # Coop: eggs and Prix Garantie chicken
+    "coe8047942": sts2026("eggs", "Coop Freiland", "Coop Freiland"),
+    "co82773c19": sts2026("eggs", "Coop Bodenhaltung", "Coop Bodenhaltung"),
+    "co3dcd9256": sts2026("eggs", "Prix Garantie (CH)", "Prix Garantie (CH)"),
+    "co2507842a": sts2026("eggs", "Prix Garantie (CH)", "Prix Garantie (CH)", "floor", "Ob sie auch für Freilandeier galt, ist nicht angegeben, darum als Mindestwert."),
+    "co56c0d071": sts2026("chicken", "Prix Garantie (CH)", "Prix Garantie (CH)"),
     # Aldi: Rohschinken Anschnitte (Suisse Garantie) split off below
     "al4996ce39": {"brandLabel": "Charcuterie ohne Marke, Import (Schwarzwälder Schinken, Mostbröckli)"},
 
@@ -454,6 +462,7 @@ if _YO_PATH.exists():
 _R = _Path(__file__).resolve().parent.parent / "research"
 _KP = {(r["category"], r["label"]): r["points"] for r in _json.loads((_R / "label-kompass-2026-11.json").read_text())["ratings"]}
 _MP = {(r["category"], r["label"]): r["points"] for r in _json.loads((_R / "coop-tierwohlmatrix-2023.json").read_text())["ratings"]}
+_EP = {(r["productType"], r["label"]): r["metrics"]["steps"] for r in _json.loads((_R / "emh-snapshot-2026-05.json").read_text())["entries"]}
 _MEAT = ("pork", "beef", "veal", "chicken", "turkey", "other")  # other: game, unclear species; never rated
 _SP_DE = {"pork": "Schweinefleisch", "beef": "Rindfleisch", "veal": "Kalbfleisch", "chicken": "Poulet", "turkey": "Trutenfleisch",
           "eggs": "Eier", "milk": "Milchprodukte", "fish": "Fisch", "other": "anderes Fleisch"}
@@ -482,8 +491,32 @@ _STD_DE = {"CH ohne Label": "Schweiz, ohne Label", "BTS": "Schweizer Programm BT
            "EU-Bio": "EU-Bio", "EU Freilandhaltung": "EU, Freilandhaltung", "EU Bodenhaltung": "EU, Bodenhaltung", "Naturafarm": "Coop Naturafarm", "Import ohne Label": "Import von ausserhalb der EU, ohne Label"}
 
 
-def _rate(sp, std):
+# research lines whose own label the STS rated until May 2026 and today's Kompass does not:
+# (store, start of the line's name, species, standard in the line, housing of the eggs) -> (label in that table, name for the note)
+_STS26 = [
+    ("aldi", "Retour aux Sources", ("beef", "eggs", "milk"), "CH-Bio ohne Knospe", None, "Retour aux Sources Aldi", "Retour aux Sources"),
+    ("aldi", "Nature Suisse Bio", ("beef", "pork", "milk"), "CH-Bio ohne Knospe", None, "Nature Suisse Bio", "Nature Suisse Bio"),
+    ("aldi", "Fairmilk", ("milk",), "swissmilk green", None, "Fairmilk Aldi", "Fairmilk"),
+    ("migros", "Optigal", ("chicken",), "BTS", None, "Optigal", "Optigal"),
+    ("migros", "Aus der Region Qualivo", ("veal",), "CH ohne Label", None, "Qualivo", "Qualivo"),
+    ("coop", "Prix Garantie", ("chicken",), "CH ohne Label", None, "Prix Garantie (CH)", "Prix Garantie (CH)"),
+    ("coop", "Pro Montagna", ("milk",), "CH ohne Label", None, "Pro Montagna", "Pro Montagna"),
+    ("coop", "Coop Salat-Ei", ("eggs",), "CH ohne Label", {"boden"}, "Coop Bodenhaltung", "Coop Bodenhaltung"),
+]
+
+
+def _earlier(i, r):
+    """The ingredient with the STS value of May 2026 of the line's own label, if it had one."""
+    for store, start, species, std, housing, label, name in _STS26:
+        if r["store"] == store and r["brandLabel"].startswith(start) and i["species"] in species and i["standard"] == std and housing in (None, _housing(i)):
+            return {**i, "standard": name, "sts2026": label}
+    return i
+
+
+def _rate(sp, std, earlier=None):
     """(points, rating fields) for one ingredient, or None if the source gives no rating for it."""
+    if earlier:
+        return _EP[(sp, earlier)], {"matrix": {"category": sp, "label": earlier, "year": "2026"}}
     if sp == "turkey":
         lab = _STD_TURKEY.get(std)
         if not lab and std in _SWISS:  # Swiss label without a turkey row: the law is the floor
@@ -515,24 +548,29 @@ def _rate(sp, std):
 _DAIRY = {"milk", "cream_butter", "cheese", "cream_cheese", "yogurt_quark", "milk_drinks", "ice_cream"}
 _EU = ("eu|belgien|bulgarien|dänemark|deutschland|estland|finnland|frankreich|griechenland|irland|italien|kroatien|lettland|litauen|"
        "luxemburg|malta|niederlande|österreich|polen|portugal|rumänien|schweden|slowakei|slowenien|spanien|tschechien|ungarn|zypern").split("|")
-_ZONE_LAW = {"CH": "CH-Gesetzgebung", "EU": "EU Gesetzgebung", "WORLD": "Weltweit ohne geprüfte Standards"}
-_ZONE_DE = {"CH": "das Schweizer Gesetz", "EU": "das EU-Gesetz", "WORLD": "der STS-Wert für Länder ohne geprüfte Standards"}
+_GB = "grossbritannien|vereinigtes königreich|england|schottland|wales|nordirland".split("|")
+# Great Britain kept the EU rules for farm animals in its own law (Welfare of Farmed Animals (England) Regulations 2007,
+# legislation.gov.uk/uksi/2007/2078, in force as amended for the exit); the STS has no value for it, so this is always an estimate
+_ZONE_LAW = {"CH": "CH-Gesetzgebung", "EU": "EU Gesetzgebung", "GB": "EU Gesetzgebung", "WORLD": "Weltweit ohne geprüfte Standards"}
+_ZONE_DE = {"CH": "das Schweizer Gesetz", "EU": "das EU-Gesetz",
+            "GB": "das EU-Gesetz: Der STS bewertet Grossbritannien nicht, die Regeln dort stammen aus der EU", "WORLD": "der STS-Wert für Länder ohne geprüfte Standards"}
 _NO_RATING = re.compile(r"weinbergschneck|escargot|wild|hirsch|reh|pferd|lamm|schaf|ziege|gitzi|ente|gans|kaninchen|strauss|bison|büffel|insekt", re.I)
 
 
 def _zone(made):
-    """CH, EU or WORLD for a country name («Deutschland oder Polen» counts as EU), None when unknown."""
+    """CH, EU, GB or WORLD for a country name («Deutschland oder Polen» counts as EU), None when unknown."""
     if not made:
         return None
     parts = [p for p in re.split(r"\s*(?:,|/|\bund\b|\boder\b|\bsowie\b)\s*", re.sub(r"\(.*?\)", "", made).strip().lower()) if p]
-    zones = {"CH" if p in ("schweiz", "liechtenstein") else "EU" if p in _EU else "WORLD" for p in parts}
-    return "WORLD" if "WORLD" in zones else "EU" if "EU" in zones else "CH" if zones else None
+    zones = {"CH" if p in ("schweiz", "liechtenstein") else "EU" if p in _EU else "GB" if p in _GB else "WORLD" for p in parts}
+    return "WORLD" if "WORLD" in zones else "GB" if "GB" in zones else "EU" if "EU" in zones else "CH" if zones else None
 
 
 def _made_in(made):
     """«Frankreich oder Schweiz» -> «in Frankreich oder der Schweiz»."""
     art = {"schweiz": "der Schweiz", "slowakei": "der Slowakei", "türkei": "der Türkei", "niederlande": "den Niederlanden", "usa": "den USA"}
-    return "in " + "".join(art.get(w.lower(), w) for w in re.split(r"(\s+|,)", made.strip()))
+    made = re.sub("vereinigtes königreich", "Grossbritannien", made.strip(), flags=re.I)
+    return "in " + "".join(art.get(w.lower(), w) for w in re.split(r"(\s+|,)", made))
 
 
 def _estimate(ing, made, category, import_possible=False):
@@ -558,8 +596,8 @@ def _estimate(ing, made, category, import_possible=False):
     if std == "IP-Suisse" and sp == "other" and species != ["chicken"]:  # the label is stated, only the species is assumed
         pts, sp2 = max((_KP[(x, "IP-Suisse")], x) for x in species)
         return pts, {"derivedFrom": kompass(sp2, "IP-Suisse")}, f"Trägt IP-SUISSE.{extra}"
-    if std in ("EU ohne Label", "Import ohne Label") or std in _SWISS:
-        zone, why = ("CH" if std in _SWISS else "EU" if std.startswith("EU") else "WORLD"), f"Herkunft laut Produktangaben: {ing['origin']}. Angenommen ist"
+    if std in ("EU ohne Label", "GB ohne Label", "Import ohne Label") or std in _SWISS:
+        zone, why = ("CH" if std in _SWISS else "GB" if std.startswith("GB") else "EU" if std.startswith("EU") else "WORLD"), f"Herkunft laut Produktangaben: {ing['origin']}. Angenommen ist"
     else:
         zone = _zone(made)
         if zone == "CH" and (import_possible or not (sp == "milk" and category in _DAIRY)):
@@ -569,10 +607,10 @@ def _estimate(ing, made, category, import_possible=False):
         else:
             zone, why = "EU", "Angenommen ist"
     # eggs with a stated housing but no country: the EU rule for it, barn when both are named
-    housing = _housing(ing) if sp == "eggs" and zone == "EU" else None
+    housing = _housing(ing) if sp == "eggs" and zone in ("EU", "GB") else None
     if housing:
         row = "EU Freilandhaltung" if housing == {"freiland"} else "EU Bodenhaltung"
-        return _MP[("eggs", row)], {"matrix": {"category": "eggs", "label": row}}, f"{why} die EU-Vorgabe für {row[3:]}."
+        return _MP[("eggs", row)], {"matrix": {"category": "eggs", "label": row}}, f"{why} die EU-Vorgabe für {row[3:]}." + (" Der STS bewertet Grossbritannien nicht, die Regeln dort stammen aus der EU." if zone == "GB" else "")
     lab = _ZONE_LAW[zone]
     pts, sp2 = max((_KP[(x, lab)], x) for x in species)
     return pts, {"derivedFrom": kompass(sp2, lab)}, f"{why} {_ZONE_DE[zone]}.{extra}"
@@ -648,6 +686,12 @@ def _egg_housing(i):
     return {**i, "standard": "EU Freilandhaltung" if housing == {"freiland"} else "EU Bodenhaltung"} if housing else i
 
 
+def _british(i):
+    """British goods, alone or next to EU ones: no STS value fits, so they become an estimate."""
+    british = i["standard"] == "Import ohne Label" and i["species"] != "fish" and _zone(i.get("origin")) == "GB"
+    return {**i, "standard": "GB ohne Label"} if british else i
+
+
 def _organic_meat(i):
     """Swiss organic meat of unstated species: outdoor access is required for every species, so the RAUS value is a
     minimum; the worse one of pork and beef counts, poultry like chicken. Never for game, horse and the like."""
@@ -660,27 +704,31 @@ def _organic_meat(i):
 # entry id -> kinds of meat and fish in it, as the research line names them; empty: none (for «Besser bei ...», lib/better.ts)
 MEATS = {}
 
+def _value(i):
+    return _rate(i["species"], i["standard"], i.get("sts2026"))
+
+
 def _mix_entry(r, category):
-    ings = [_organic_meat(_egg_housing(i)) for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
+    ings = [_british(_earlier(_organic_meat(_egg_housing(i)), r)) for i in r["ingredients"] if i["species"] in _MEAT + ("eggs", "milk", "fish")]
     meat = [i for i in ings if i["species"] in _MEAT]
     fish = [i for i in ings if i["species"] == "fish"]
     # without meat or fish: the dairy (cheese), and the egg only in egg sandwiches (else it is the egg yolk in the sauce)
     egg_line = _EGG_LINE.search(r["brandLabel"])
     main = meat or fish or [i for i in ings if i["species"] == "milk" or egg_line] or ings
     side = [i for i in ings if i not in main and i["species"] != "fish"]
-    # sausage and breaded meat: the meat alone decides, not the milk powder or the cheese filling
-    minor = [i for i in side if _rate(i["species"], i["standard"])] if meat and category in ("charcuterie", "breaded") else []
+    # with meat the meat alone decides: cheese or egg of a stated origin must not make a dish look worse than one that says nothing
+    minor = [i for i in side if _value(i)] if meat else []
     side = [i for i in side if i not in minor]
     e = {"store": r["store"], "category": category, "fishType": r.get("fishKind") if r.get("fishKind") in ("wild", "farmed") else None, "brandLabel": r["brandLabel"],
          "origin": None, "kompassLabel": None, "derivedFrom": None, "confidence": r["confidence"],
          "evidence": r["evidence"] + ([r["retailerRule"]["url"]] if isinstance(r.get("retailerRule"), dict) and r["retailerRule"].get("url") else [])}
     # dairy can be listed twice, with and without an origin (e.g. Gruyère AOP and cream)
-    stated_names = {_what(i) for i in ings if _rate(i["species"], i["standard"])}
+    stated_names = {_what(i) for i in ings if _value(i)}
     named = lambda i: _what(i) + (" (teilweise)" if _what(i) in stated_names else "")
     other_milk = _other_milk(ings, r["brandLabel"])
     unread = bool(_UNREAD.search(r.get("note") or ""))
     not_stated = "kennen wir nicht" if unread else "nicht angegeben"
-    unknown_side = sorted({named(i) for i in side if _rate(i["species"], i["standard"]) is None and i["standard"] != _OTHER_MILK})
+    unknown_side = sorted({named(i) for i in side if _value(i) is None and i["standard"] != _OTHER_MILK})
     side_note = (f" Herkunft oder Haltung {not_stated} für: {', '.join(unknown_side)}; nicht in der Bewertung." if unknown_side else "") \
         + (f" Enthält {other_milk}, nicht in der Bewertung." if any(i["standard"] == _OTHER_MILK for i in side) else "") \
         + (f" Enthält auch {' und '.join(sorted({_what(i) for i in minor}))}, nicht in der Bewertung." if minor else "") \
@@ -707,17 +755,17 @@ def _mix_entry(r, category):
     else:
         made = r.get("producedIn") or _PRODUCED.get(entry_id(e))
         import_possible = r.get("importPossible") or _IMPORT_POSSIBLE.get(entry_id(e), False)
-        known = [(i, x) for i in main if (x := _rate(i["species"], i["standard"]))]
+        known = [(i, x) for i in main if (x := _value(i))]
         # an organic product without a stated origin meets at least the EU organic rules
         bio = re.search(r"\bbio\b", r["brandLabel"].split(" (")[0], re.I)
         as_bio = lambda i: {**i, "standard": "EU-Bio", "onlyIngredient": not bio} if i["standard"] == "unbekannt" and (
             bio or re.search(r"\bbio\b|biologisch", i["ingredient"], re.I)) else i
-        guess = [(i, x) for i in main if not _rate(i["species"], i["standard"]) and (x := _estimate(as_bio(i), made, category, import_possible))]
+        guess = [(i, x) for i in main if not _value(i) and (x := _estimate(as_bio(i), made, category, import_possible))]
         # sheep's or goat's milk, game, duck, horse: no source rates them
         never = [i for i in main if not any(i is k for k, _ in known + guess)]
         never_note = (f" Nicht bewertet: {', '.join(sorted({other_milk if i['standard'] == _OTHER_MILK else i['ingredient'] for i in never}))}."
                       if never and (known or guess) else "")
-        known_side = [(i, x) for i in side if (x := _rate(i["species"], i["standard"]))]
+        known_side = [(i, x) for i in side if (x := _value(i))]
         facts = sorted({f"{_what(i)} ({_std_de(i)})" for i, _ in known + known_side})
         if not known and not guess:
             e.update(ratingKind="none", noteDe=(f"Die STS-Milchbewertung gilt nur für Kuhmilch. Für {other_milk} gibt es keine Bewertung." if any(i["standard"] == _OTHER_MILK for i in never)
@@ -741,15 +789,19 @@ def _mix_entry(r, category):
             rated = known + known_side
             worst_i, (pts, fields) = max(rated, key=lambda t: t[1][0])
             floor = fields.pop("_floor", False)
+            # the Swiss law asks for no outdoor run, so eggs sold as free-range are better than its value
+            free_range = worst_i["species"] == "eggs" and worst_i["standard"] == "CH ohne Label" and _housing(worst_i) == {"freiland"}
             parts = sorted({f"{_what(i)} ({_std_de(i)})" for i, _ in rated})
             what = ", ".join(parts)
-            why = "" if not floor else f" {BIO_RAUS}" if worst_i["standard"] == "CH-Bio ohne Knospe" else \
+            why = f" {EARLIER.format(worst_i['standard'])}" if worst_i.get("sts2026") else \
+                " Für Schweizer Freilandeier ohne Label hat der STS keinen Wert, gezeigt ist das Schweizer Gesetz als Mindestwert." if free_range else \
+                "" if not floor else f" {BIO_RAUS}" if worst_i["standard"] == "CH-Bio ohne Knospe" else \
                 " Ob Boden- oder Freilandhaltung, ist nicht angegeben, gezeigt ist der tiefere Wert als Mindestwert." if worst_i["standard"] == "Suisse Garantie" and worst_i["species"] == "eggs" else \
                 " Der heutige Label-Kompass bewertet das Label für diese Tierart nicht, gezeigt ist der Mindestwert." + (
                     f" 2023 hatte der STS es mit {round(100 * (1 - old / 54))} von 100 bewertet." if worst_i["standard"] == "Naturafarm" and (old := _MP.get((worst_i["species"], "Coop Naturafarm"))) else "")
-            e.update(ratingKind="floor" if floor else "derived", **fields,
+            e.update(ratingKind="floor" if floor or free_range else "derived", **fields,
                      # not for EU-Bio: its logo also stands on imports from outside the EU
-                     origin="CH" if worst_i["standard"].startswith("CH") else ("EU" if worst_i["standard"] == "EU ohne Label" else None),
+                     origin="CH" if worst_i["standard"].startswith("CH") or worst_i.get("sts2026") else ("EU" if worst_i["standard"] == "EU ohne Label" else None),
                      noteDe=f"Laut Produktangaben: {what}. " + (f"Gezeigt ist die schlechteste dieser Zutaten ({_what(worst_i)})." if len(parts) > 1 else "Übernommen von dieser Zutat.")
                             + why + side_note)
     # a brand's own welfare seal that STS has not rated: named in the note; the law of a stated origin becomes a minimum

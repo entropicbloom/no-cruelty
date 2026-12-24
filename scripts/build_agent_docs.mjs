@@ -25,11 +25,11 @@ const KIND = {
   mapped:
     "Bewertet als: Eigenmarke, die die Quelle nicht einzeln bewertet. Gezeigt ist die Bewertung des zertifizierten Labels, das die Marke trägt (Zuordnung durch dieses Projekt, nicht durch den STS).",
   derived:
-    "Abgeleitet: Bewertung des Rohstoffs übernommen (Milch für Milchprodukte, Fleisch der enthaltenen Tierart für Wurst, bei Mischungen die schlechteste Tierart, Eier für Teigwaren und Mayonnaise, bei Fertigprodukten, Asia-Gerichten, Babynahrung, Glace, Milchgetränken, Süssem und Gebäck die schlechteste Hauptzutat mit angegebener Herkunft; bei Wurst und Paniertem zählt nur das Fleisch). Dieselbe Art haben auch Zuchtfisch und Meeresfrüchte, bewertet über ihr Zertifikat (ALI-Benchmark), und Truthahn und Lamm, bewertet über den Standard, den sie erfüllen (STS-Punkte aus der Coop-Tierwohlmatrix 2023).",
+    "Abgeleitet: Bewertung des Rohstoffs übernommen (Milch für Milchprodukte, Fleisch der enthaltenen Tierart für Wurst, bei Mischungen die schlechteste Tierart, Eier für Teigwaren und Mayonnaise, bei Fertigprodukten, Asia-Gerichten, Babynahrung, Glace, Milchgetränken, Süssem und Gebäck die schlechteste Hauptzutat mit angegebener Herkunft; enthält ein Produkt Fleisch, zählt nur das Fleisch). Dieselbe Art haben auch Zuchtfisch und Meeresfrüchte, bewertet über ihr Zertifikat (ALI-Benchmark), und Truthahn und Lamm, bewertet über den Standard, den sie erfüllen (STS-Punkte aus der Coop-Tierwohlmatrix 2023).",
   floor:
     "Mindestwert: das eigentliche Label ist nicht bewertet. Gezeigt ist der Wert, den die Herkunft mindestens garantiert (Schweizer oder EU-Gesetz, bei Schweizer Bio ohne Knospe RAUS, oder ein Mindeststandard, den der Händler selbst angibt, z. B. Lidl für frisches Geflügel; bei Zuchtfisch der ALI-Wert eines Zertifikats, das das Label vorschreibt). Das tatsächliche Tierwohl kann besser sein, die Punkte sind eine Obergrenze.",
   estimate:
-    "Geschätzt: die Herkunft oder Haltung des tierischen Rohstoffs ist nicht angegeben oder nicht bewertet. Angenommen ist die Vorgabe, die im Herstellungsland mindestens gilt (Schweizer Gesetz bei Milchprodukten aus der Schweiz, ausser etwas deutet auf importierte Milch hin, und bei Schweizer Fleisch ohne angegebene Tierart, EU-Gesetz für die EU, bei Schweizer Produkten mit möglicherweise importiertem Rohstoff und ohne Angabe, STS-Wert für Länder ohne geprüfte Standards ausserhalb der EU, EU-Bio bei Bio-Produkten, die EU-Vorgabe für Freiland- oder Bodenhaltung bei Eiern mit angegebener Haltung ohne Land). Trutenfleisch ist gerechnet wie Poulet. Der STS hat das Produkt nicht bewertet, eine Schätzung hat deshalb keine Stufe und ist nie die beste Wahl.",
+    "Geschätzt: die Herkunft oder Haltung des tierischen Rohstoffs ist nicht angegeben oder nicht bewertet. Angenommen ist die Vorgabe, die im Herstellungsland mindestens gilt (Schweizer Gesetz bei Milchprodukten aus der Schweiz, ausser etwas deutet auf importierte Milch hin, und bei Schweizer Fleisch ohne angegebene Tierart, EU-Gesetz für die EU, bei Schweizer Produkten mit möglicherweise importiertem Rohstoff und ohne Angabe, EU-Gesetz auch für Grossbritannien, das der STS nicht bewertet, sonst ausserhalb der EU der STS-Wert für Länder ohne geprüfte Standards, EU-Bio bei Bio-Produkten, die EU-Vorgabe für Freiland- oder Bodenhaltung bei Eiern mit angegebener Haltung ohne Land). Trutenfleisch ist gerechnet wie Poulet. Der STS hat das Produkt nicht bewertet, eine Schätzung hat deshalb keine Stufe und ist nie die beste Wahl.",
   plant: "Ohne tierische Zutat: die Zutatenliste nennt nichts vom Tier, deshalb gibt es keinen Tierwohl-Wert. Woraus ein Aroma besteht, ist meist nicht angegeben.",
   none: "Ohne Bewertung: für dieses Produkt gibt es keine Tierwohl-Bewertung der Labels.",
 };
@@ -78,6 +78,8 @@ function kindText(i) {
     return "Zertifikat: der Fisch trägt ein Zuchtfisch-Zertifikat, dessen Tierwohl-Vorgaben das Aquatic Life Institute bewertet.";
   if (i.kind === "derived" && i.sourceId === "coop-tierwohlmatrix-2023")
     return "Abgeleitet: gezeigt sind die STS-Punkte des Standards oder Rohstoffs unter «Bewertet als», aus der Coop-Tierwohlmatrix 2023, weil der aktuelle Label-Kompass diesen Standard oder diese Tierart nicht bewertet.";
+  if (i.sourceId === "essen-mit-herz-2026")
+    return (i.kind === "floor" ? "Mindestwert: " : "") + "Frühere Bewertung: gezeigt sind die STS-Punkte vom Mai 2026 (Essen mit Herz) für das Label unter «Bewertet als», weil der aktuelle Label-Kompass es nicht bewertet.";
   return KIND[i.kind];
 }
 
@@ -139,7 +141,7 @@ const COMPARE = `So vergleichst du zwei Einträge:
 - STS-Punkte zählen, was einem Label bis zur Bestwertung des Schweizer Tierschutz STS fehlt. Weniger Punkte sind besser, 0 ist die Bestwertung, 54 der höchste vergebene Wert. Zum Einordnen: das Schweizer Gesetz liegt je nach Tierart bei 35 bis 42 Punkten, das EU-Gesetz bei 45 bis 51, Produkte ohne geprüfte Standards weltweit bei 51 bis 54.
 - Bei der Art «floor» (Mindestwert) sind die STS-Punkte eine Obergrenze und der Tierwohl-Wert eine Untergrenze: das Produkt ist mindestens so gut, vielleicht besser. Bei gleichen Punkten steht ein Mindestwert deshalb vor einer festen Bewertung.
 - Bei der Art «estimate» (geschätzt) ist die Herkunft oder Haltung nicht angegeben oder nicht bewertet. Die Annahme steht bei jedem Eintrag, meist ist es das EU-Gesetz. Solche Werte stehen in einer eigenen Liste und taugen nur für einen groben Vergleich.
-- Einträge «ohne Stufe» stammen aus der Coop-Tierwohlmatrix 2023 (ältere STS-Punkte). Der STS hat seine Methode seither teils angepasst, der Vergleich mit aktuellen Label-Kompass-Punkten ist nur ungefähr.
+- Einträge «ohne Stufe» haben ältere STS-Punkte: aus der Coop-Tierwohlmatrix 2023 oder von Essen mit Herz, Stand Mai 2026. Der STS hat seine Methode seither teils angepasst, der Vergleich mit aktuellen Label-Kompass-Punkten ist nur ungefähr.
 - ALI-Punkte (Zuchtfisch, 0 bis 10, mehr ist besser) sind eine andere Skala und nicht mit STS-Punkten vergleichbar. Sie bewerten, was ein Zertifikat vorschreibt. fair-fish bewertet, wie gut eine Tierart in der Zucht überhaupt leben kann (Lachs und Forelle 0 bis 1 von 10), das ist eine andere Frage.
 - Wildfang hat keinen Tierwohl-Wert. Wo fair-fish die Fischart mit der angegebenen Fangmethode geprüft hat, steht dessen Punktzahl (0 bis 10) beim Eintrag, sie ist mit den anderen Skalen nicht vergleichbar. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.
 - Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Die Gründe für einen Punktunterschied (Auslauf, Platz, Transport, Schlachtung usw.) stehen auf der Seite des Labels im STS-Label-Kompass, verlinkt bei «Quelle der Bewertung».`;
@@ -324,7 +326,7 @@ Die Ranglisten vergleichen die Vorgaben der Labels: Auslauf, Platz, Transport, S
 Jeder Eintrag hat eine Art der Bewertung (Feld \`kind\` in katalog.json):
 ${Object.entries(KIND).map(([k, v]) => `- ${k}: ${v}`).join("\n")}
 
-Ältere STS-Punkte: Manche Standards bewertet der aktuelle Label-Kompass nicht, etwa EU-Bio, BTS-Poulet, Truthahn oder Lamm. Dafür gelten die STS-Punkte, die Coop 2023 in seiner Tierwohlmatrix veröffentlicht hat. Sie haben keine Stufe und sind mit «STS 2023» markiert.
+Ältere STS-Punkte: Manche Standards bewertet der aktuelle Label-Kompass nicht, etwa EU-Bio, BTS-Poulet, Truthahn oder Lamm. Dafür gelten die STS-Punkte, die Coop 2023 in seiner Tierwohlmatrix veröffentlicht hat. Sie haben keine Stufe und sind mit «STS 2023» markiert. Labels wie Retour aux Sources, Optigal oder Coop Freiland hat der STS bis Mai 2026 auf der Seite Essen mit Herz bewertet, der Label-Kompass führt sie nicht mehr. Dort gilt diese letzte Bewertung, markiert mit «STS 2026 (frühere Bewertung)», ebenfalls ohne Stufe.
 
 Stufen: Eine Stufe wird nur genannt, wenn der Label-Kompass sie selbst vergibt. Der STS veröffentlicht keine Punktgrenzen der Stufen. Aus den bewerteten Labels abgeleitet liegen sie ungefähr bei: Sehr gut bis ${catalog.gradeThresholds[0].maxPoints}, Gut bis ${catalog.gradeThresholds[1].maxPoints}, Ausreichend bis ${catalog.gradeThresholds[2].maxPoints}, Unbefriedigend darüber (Maximum ${catalog.pointsMax}).
 
@@ -368,7 +370,7 @@ write(
   "llms.txt",
   `# Tierwohl-Check (früher «Tierwohl im Laden»)
 
-> Schweizer Web-App: Labels und Marken tierischer Produkte bei Migros, Coop, Aldi, Lidl und Denner, nach Tierwohl sortiert. Bewertungen vom Schweizer Tierschutz STS (STS-Label-Kompass, ältere STS-Punkte aus der Coop-Tierwohlmatrix 2023) und für Zuchtfisch vom Aquatic Life Institute. Alle Texte auf Deutsch. Sortiment Stand ${date}${laterParen}.
+> Schweizer Web-App: Labels und Marken tierischer Produkte bei Migros, Coop, Aldi, Lidl und Denner, nach Tierwohl sortiert. Bewertungen vom Schweizer Tierschutz STS (STS-Label-Kompass, ältere STS-Punkte aus der Coop-Tierwohlmatrix 2023 und von Essen mit Herz 2026) und für Zuchtfisch vom Aquatic Life Institute. Alle Texte auf Deutsch. Sortiment Stand ${date}${laterParen}.
 
 Diese Dateien sind für KI-Agenten und andere Programme gedacht. Jede Rangliste gibt es als Markdown mit allen Details: Punkte, Stufe, wie die Bewertung zustande kam, Zuordnung mit Beleg, Hinweise und die Quellen fürs Sortiment. Damit lässt sich beantworten, warum ein Produkt vor einem anderen steht.
 
