@@ -347,6 +347,8 @@ for iid, e, label_fix in corrected_entries():
             it["kind"] = "none"
     if it["kind"] == "estimate":
         it["grade"] = None  # an assumption, not a rating of this product
+        if e.get("assigned"):
+            it["assigned"] = True  # stated way of keeping, value of the nearest rated standard (C.FREE_RANGE_CH)
     items.append(it)
 
 # Wild fish: catch method and what is known about it (research/wild-fish.json). No points on our scales;

@@ -11,7 +11,8 @@ export type ProductKey = "milk" | "cheese" | "butter" | "yogurt" | "egg" | "saus
  * mapped  : retailer brand, rated via the certified label it carries (basis given)
  * derived : rating of the same label for the raw material (milk for cheese, meat for sausage)
  * floor   : actual label is unrated; shown at the level the origin guarantees at minimum
- * estimate: origin of the raw material not stated; the legal standard of the producing country (or the EU) is assumed
+ * estimate: origin of the raw material not stated; the legal standard of the producing country (or the EU) is assumed.
+ *           Or `assigned`: no rated label, but the pack states the way of keeping; value of the nearest rated standard
  * plant   : the ingredient list names no animal ingredient (Korean ramyun, say); no rating, listed so the search finds it
  * fish    : farmed fish and shrimp: no welfare value, but what law or label prescribe (`fish`)
  * none    : no welfare rating exists
@@ -48,6 +49,8 @@ export interface ShopItem {
   packName?: string;
   origin?: string | null;
   kind: RatingKind;
+  /** Estimate from a stated way of keeping: the value is the STS's for another standard, the assignment ours */
+  assigned?: boolean;
   grade?: Grade | null;
   /** STS points to best score, 0 = best */
   points?: number | null;
@@ -176,6 +179,9 @@ export const GRADE_THRESHOLDS: { grade: Grade; maxPoints: number }[] = [
   { grade: "AUSREICHEND", maxPoints: 38.5 },
   { grade: "UNBEFRIEDIGEND", maxPoints: 54 },
 ];
+/** Said on every card whose value the STS gave to something else */
+export const OUR_CALL = "Zuordnung von uns, nicht vom STS";
+
 /** Band a number of STS points falls into: a colour for estimates, never a grade. */
 export function bandOf(points: number): Grade {
   return GRADE_THRESHOLDS.find((t) => points <= t.maxPoints)?.grade ?? "UNBEFRIEDIGEND";

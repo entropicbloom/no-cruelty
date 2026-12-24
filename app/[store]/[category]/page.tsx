@@ -117,9 +117,9 @@ export default function RankingPage({ params }: { params: { store: string; categ
 
       {estimated.length > 0 && (
         <section className="mt-7">
-          <h2 className="text-[15px] font-medium text-muted">Geschätzt</h2>
+          <h2 className="text-[15px] font-medium text-muted">Von uns zugeordnet</h2>
           <p className="mb-2 mt-0.5 text-[13.5px] leading-snug text-muted">
-            Herkunft oder Haltung ist nicht angegeben oder nicht bewertet. Die Annahme steht bei jedem Produkt.
+            Der STS hat diese Produkte nicht bewertet. Wonach wir sie zuordnen, steht bei jedem.
           </p>
           <Items items={estimated} />
         </section>

@@ -11,7 +11,7 @@ import { FishSigns } from "@/components/FishSigns";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
 import { Rail } from "../components/Rail";
 import { ScoreBox } from "../components/ScoreBox";
-import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, getCategory, getStore, ratedAnimal, welfareScore, type Grade, type StoreId } from "../lib/base";
+import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, OUR_CALL, getCategory, getStore, ratedAnimal, welfareScore, type Grade, type StoreId } from "../lib/base";
 import gear from "@/data/gear.json";
 import { useShop } from "../lib/useShop";
 import LiveCamera, { canStream } from "./LiveCamera";
@@ -535,7 +535,7 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
   const value = p.p != null ? welfareScore(p.p) / 100 : null;
   const word = p.g
     ? `${floor ? "mindestens " : ""}${GRADE_NAMES[p.g]}`
-    : estimate ? "Geschätzt" : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
+    : estimate ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Keine Tierwohl-Bewertung" : floor ? "Mindestwert" : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
   const Body = p.gone ? "div" : "span"; // the folded part of a `gone` card is no inline content
   const body = (

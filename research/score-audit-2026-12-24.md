@@ -126,7 +126,7 @@ Nach Häufigkeit im Laden und Güte des Belegs geordnet. Neue Quellen für Kanin
    - Nicht überschreiben, wo der heutige Label-Kompass einen Wert gibt, etwa Migros Weide-Beef (59 über IP-Suisse, früher 76).
    - Dagegen: Der STS hat die Seite ersetzt und die Werte nicht erneuert. Dasselbe gilt für die Matrix, die wir schon zeigen.
 2. **Schweizer Poulet ohne Label: 22, vielleicht 41.** Bis zu 97 Einträge. Der STS gab "Prix Garantie (CH)" im Mai 2026 32 Punkte (41), dem Gesetz 40. Für andere Marken fehlt der Beleg.
-3. **Schweizer Milch ohne Logo: 28.** 611 Einträge. Seit 2024 ist der Branchenstandard Pflicht (BTS oder RAUS), Ende 2024 erfüllten ihn 98.2 % der Milch (BO Milch, Gesuch 2025). Ausnahmen laufen bis Ende 2028. Der STS gibt Milch ohne Label trotzdem weiter den Wert des Gesetzes. Darum nur ein Satz in den Text, kein neuer Wert ohne Antwort des STS.
+3. **Schweizer Milch ohne Logo: 28.** 611 Einträge. Seit 2024 ist der Branchenstandard Pflicht (BTS oder RAUS), Ende 2024 erfüllten ihn 98.2 % der Milch (BO Milch, Gesuch 2025). Ausnahmen laufen bis Ende 2028. Der STS gibt Milch ohne Label trotzdem weiter den Wert des Gesetzes. Darum nur ein Satz in den Text, kein neuer Wert.
 4. **Strichcodes und Namen verknüpfen:** M-Classic Joghurt, Coop Frischpoulet und Rindfleisch, Frey, Lindt. Einträge dafür gibt es oft schon. Hilft vor allem dem Scanner.
 5. **456 offene Artikel** aus `open-2026-12-22.json` (181 davon Backwaren). Dafür braucht es Zutatenlisten.
 
@@ -170,12 +170,12 @@ Eine aufmerksame Leserin würde "80" neben "80" wohl für einen Fehler halten, o
 2. Zuchtfisch in Worten statt mit Zahl? Empfehlung: ja.
 3. Bei Gerichten mit Fleisch immer das Fleisch bewerten und Käse oder Ei nur erwähnen? Empfehlung: ja, 25 Einträge.
 4. Grossbritannien wie EU-Gesetz schätzen, mit "≈" und Hinweis? Empfehlung: ja, 26 Einträge.
-5. Den STS nach Milch ohne Logo, Poulet ohne Label und Freilandeiern fragen? Empfehlung: ja, eine Mail für alles.
+5. Den STS nach Milch ohne Logo, Poulet ohne Label und Freilandeiern fragen? Entschieden: nein, vorerst keine Mail. Für Schweizer Produkte ohne bewertetes Label bleibt der Wert des Gesetzes, Ausnahme in Abschnitt 13.
 
 ## 10. Nicht geprüft
 
 - Heutige Packungen im Laden und Produktseiten der Händler. Betrifft vor allem Loué, Naturaplan und Naturafarm.
-- Dass das Schweizer Lebensmittelrecht für "Freiland" bei Eiern nichts vorschreibt, weiss ich nur aus einem Suchergebnis, admin.ch hat den Zugriff abgelehnt.
+- Den Gesetzestext zu "Freiland" bei Eiern: admin.ch hat den Zugriff abgelehnt. Was der Begriff verlangt, steht in Abschnitt 13, aus anderen Quellen.
 - Pflichtenhefte der meisten Käse.
 - Backwaren und Schokolade habe ich nur teilweise einzeln gelesen, sonst per Programm.
 - Von Essen mit Herz sind die Schweinewerte nicht gegen das Webarchiv geprüft.
@@ -197,3 +197,18 @@ Eine aufmerksame Leserin würde "80" neben "80" wohl für einen Fehler halten, o
 - **Schweizer Freilandeier ohne Label:** Das Gesetz gilt jetzt als Mindestwert (≥26).
 - **Frage 3:** In allen Gruppen zählt bei Produkten mit Fleisch nur das Fleisch. Käse und Ei nennt der Hinweis.
 - **Frage 4:** Grossbritannien wird mit dem EU-Gesetz geschätzt, auch bei genannter Herkunft.
+
+## 13. Haltung angegeben, aber kein bewertetes Label
+
+**Regel (entschieden am 24.12.2026):** Steht auf Packung oder Produktseite die Haltung, erhält ein Schweizer Produkt ohne bewertetes Label den STS-Wert für den nächsten bewerteten Standard, der nicht mehr verlangt als angegeben. Passen zwei, gilt der tiefere. Die Zahl ist vom STS, die Zuordnung von uns, und das steht auf der Karte. Keine Stufe, nie die beste Wahl. Eigene Werte des STS gehen vor.
+
+**Schweizer Freilandeier: ≈46 (BTS + RAUS), vorher mindestens 26.**
+
+- [Aviforum](https://www.aviforum.ch/Portaldata/1/Resources/Wissen/Haltung/DE/FB_22_Haltungsformen_Eierproduktion_15.pdf) (Februar 2015): Freilandhaltung heisst Wintergarten und Weide, der Wintergarten ist "gemäss RAUS-Anforderung ebenfalls Vorschrift". Die Tabelle nennt die Spalte "Freilandhaltung (BTS+RAUS)".
+- [SRF](https://www.srf.ch/sendungen/kassensturz-espresso/espresso/kein-weidegang-weshalb-freiland-eier-noch-so-heissen-duerfen) (29.3.2023), Hinweistafel von Bund und Branche: "auf den für die Freilandhaltung vorgeschriebenen Aussenklimabereich oder Wintergarten beschränkt".
+- Suisse Garantie Freilandhaltung (52) verlangt laut Label-Kompass auch Futter ohne Gentechnik und engere Kontrollen. Das Wort "Freiland" belegt das nicht.
+- Den Verordnungstext haben wir nicht gelesen.
+
+**Andere Tiere:** Bei Schweizer Fleisch und Milch ohne Label nennt keine erfasste Zutat eine Haltung, dort bleibt das Gesetz. Für Poulet wäre "Freilandhaltung" durch die [Geflügelkennzeichnungsverordnung](https://www.lexfind.ch/tolv/141062/de) geschützt (Stand 2014, verlangt RAUS und mehr). Milch nach dem Branchenstandard erfüllt BTS oder RAUS, nicht beides, darum bleibt auch sie beim Gesetz.
+
+**Nicht geändert:** Prix Garantie Picnic-Eier Freiland behält den STS-Wert vom Mai 2026 als Mindestwert (≥43). Coop Bodenhaltung steht mit 46 gleich hoch wie Freiland ohne Label, weil der STS diese Eier im Mai 2026 so bewertet hat.

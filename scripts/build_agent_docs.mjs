@@ -29,7 +29,7 @@ const KIND = {
   floor:
     "Mindestwert: das eigentliche Label ist nicht bewertet. Gezeigt ist der Wert, den die Herkunft mindestens garantiert (Schweizer oder EU-Gesetz, bei Schweizer Bio ohne Knospe RAUS, oder ein Mindeststandard, den der Händler selbst angibt, z. B. Lidl für frisches Geflügel). Das tatsächliche Tierwohl kann besser sein, die Punkte sind eine Obergrenze.",
   estimate:
-    "Geschätzt: die Herkunft oder Haltung des tierischen Rohstoffs ist nicht angegeben oder nicht bewertet. Angenommen ist die Vorgabe, die im Herstellungsland mindestens gilt (Schweizer Gesetz bei Milchprodukten aus der Schweiz, ausser etwas deutet auf importierte Milch hin, und bei Schweizer Fleisch ohne angegebene Tierart, EU-Gesetz für die EU, bei Schweizer Produkten mit möglicherweise importiertem Rohstoff und ohne Angabe, EU-Gesetz auch für Grossbritannien, das der STS nicht bewertet, sonst ausserhalb der EU der STS-Wert für Länder ohne geprüfte Standards, EU-Bio bei Bio-Produkten, die EU-Vorgabe für Freiland- oder Bodenhaltung bei Eiern mit angegebener Haltung ohne Land). Trutenfleisch ist gerechnet wie Poulet. Der STS hat das Produkt nicht bewertet, eine Schätzung hat deshalb keine Stufe und ist nie die beste Wahl.",
+    "Geschätzt: die Herkunft oder Haltung des tierischen Rohstoffs ist nicht angegeben oder nicht bewertet. Angenommen ist die Vorgabe, die im Herstellungsland mindestens gilt (Schweizer Gesetz bei Milchprodukten aus der Schweiz, ausser etwas deutet auf importierte Milch hin, und bei Schweizer Fleisch ohne angegebene Tierart, EU-Gesetz für die EU, bei Schweizer Produkten mit möglicherweise importiertem Rohstoff und ohne Angabe, EU-Gesetz auch für Grossbritannien, das der STS nicht bewertet, sonst ausserhalb der EU der STS-Wert für Länder ohne geprüfte Standards, EU-Bio bei Bio-Produkten, die EU-Vorgabe für Freiland- oder Bodenhaltung bei Eiern mit angegebener Haltung ohne Land). Trutenfleisch ist gerechnet wie Poulet. Schweizer Freilandeier ohne bewertetes Label erhalten den STS-Wert für BTS und RAUS, den nächsten bewerteten Standard, der nicht mehr verlangt als angegeben. Der STS hat das Produkt nicht bewertet, die Zuordnung ist von uns, sie hat deshalb keine Stufe und ist nie die beste Wahl.",
   plant: "Ohne tierische Zutat: die Zutatenliste nennt nichts vom Tier, deshalb gibt es keinen Tierwohl-Wert. Woraus ein Aroma besteht, ist meist nicht angegeben.",
   fish: "Zuchtfisch: kein Tierwohl-Wert. Gezeigt ist, ob die Betäubung vorgeschrieben ist (Gesetz oder Label) und ob das Label eine feste Höchstdichte vorschreibt.",
   none: "Ohne Bewertung: für dieses Produkt gibt es keine Tierwohl-Bewertung der Labels.",
@@ -86,7 +86,7 @@ function kindText(i) {
 }
 
 function score(i) {
-  if (isEst(i)) return `Tierwohl-Wert geschätzt ${Math.round(100 * (1 - i.points / catalog.pointsMax))} von 100 (${i.points} fehlende STS-Punkte, angenommen: ${i.ratedAs})`;
+  if (isEst(i)) return `Tierwohl-Wert ${i.assigned ? "von uns zugeordnet" : "geschätzt"} ${Math.round(100 * (1 - i.points / catalog.pointsMax))} von 100 (${i.points} fehlende STS-Punkte, ${i.assigned ? "Wert des STS für" : "angenommen"}: ${i.ratedAs})`;
   if (isSts(i)) {
     const g = i.grade ? `, Stufe ${i.kind === "floor" ? "mindestens " : ""}${GRADE[i.grade]}` : ", ohne Stufe (ältere STS-Punkte)";
     const ws = Math.round(100 * (1 - i.points / catalog.pointsMax));
@@ -147,9 +147,9 @@ const COMPARE = `So vergleichst du zwei Einträge:
 - Die App zeigt einen Tierwohl-Wert von 0 bis 100, mehr ist besser: 100 × (1 − STS-Punkte / ${catalog.pointsMax}). Er ist nur eine Umrechnung der STS-Punkte und ändert die Reihenfolge nicht.
 - STS-Punkte zählen, was einem Label bis zur Bestwertung des Schweizer Tierschutz STS fehlt. Weniger Punkte sind besser, 0 ist die Bestwertung, 54 der höchste vergebene Wert. Zum Einordnen: das Schweizer Gesetz liegt je nach Tierart bei 35 bis 42 Punkten, das EU-Gesetz bei 45 bis 51, Produkte ohne geprüfte Standards weltweit bei 51 bis 54.
 - Bei der Art «floor» (Mindestwert) sind die STS-Punkte eine Obergrenze und der Tierwohl-Wert eine Untergrenze: das Produkt ist mindestens so gut, vielleicht besser. Bei gleichen Punkten steht ein Mindestwert deshalb vor einer festen Bewertung.
-- Bei der Art «estimate» (geschätzt) ist die Herkunft oder Haltung nicht angegeben oder nicht bewertet. Die Annahme steht bei jedem Eintrag, meist ist es das EU-Gesetz. Solche Werte stehen in einer eigenen Liste und taugen nur für einen groben Vergleich.
+- Bei der Art «estimate» (geschätzt) ist die Herkunft oder Haltung nicht angegeben oder nicht bewertet. Der Wert stammt vom STS, die Zuordnung von uns. Die Annahme steht bei jedem Eintrag, meist ist es das EU-Gesetz. Solche Werte stehen in einer eigenen Liste und taugen nur für einen groben Vergleich.
 - Einträge «ohne Stufe» haben ältere STS-Punkte: aus der Coop-Tierwohlmatrix 2023 oder von Essen mit Herz, Stand Mai 2026. Der STS hat seine Methode seither teils angepasst, der Vergleich mit aktuellen Label-Kompass-Punkten ist nur ungefähr.
-- Zuchtfisch hat keinen Tierwohl-Wert. Bei jedem Eintrag steht, ob die Betäubung vorgeschrieben ist und ob das Label eine feste Höchstdichte vorschreibt. Das sind Vorschriften, ob ein Betrieb sie einhält, wissen wir nicht. Aus den zwei Angaben folgt keine Note. Die Punkte des Aquatic Life Institute (0 bis 10) bewerten, was ein Zertifikat vorschreibt, und stehen nur beim Eintrag. fair-fish bewertet, wie gut eine Tierart in der Zucht überhaupt leben kann (Lachs und Forelle 0 bis 1 von 10), das ist eine andere Frage.
+- Zuchtfisch hat keinen Tierwohl-Wert. Bei Einträgen, deren Fisch ganz aus der Zucht stammt, steht, ob die Betäubung vorgeschrieben ist und ob das Label eine feste Höchstdichte vorschreibt. Das sind Vorschriften, ob ein Betrieb sie einhält, wissen wir nicht. Aus den zwei Angaben folgt keine Note. Die Punkte des Aquatic Life Institute (0 bis 10) bewerten, was ein Zertifikat vorschreibt, und stehen nur beim Eintrag. fair-fish bewertet, wie gut eine Tierart in der Zucht überhaupt leben kann (Lachs und Forelle 0 bis 1 von 10), das ist eine andere Frage.
 - Wildfang hat keinen Tierwohl-Wert. Wo fair-fish die Fischart mit der angegebenen Fangmethode geprüft hat, steht dessen Punktzahl (0 bis 10) beim Eintrag, sie ist mit den anderen Skalen nicht vergleichbar. MSC bewertet Bestände und Fischerei, nicht das Tierwohl.
 - Bewertet werden die Vorgaben eines Labels, nicht einzelne Betriebe oder Produkte. Die Gründe für einen Punktunterschied (Auslauf, Platz, Transport, Schlachtung usw.) stehen auf der Seite des Labels im STS-Label-Kompass, verlinkt bei «Quelle der Bewertung».`;
 
@@ -190,7 +190,7 @@ function writeRanking(s, c, x, list, sorts) {
   section("Rangliste nach STS-Punkten", sts, true);
   section("Zuchtfisch: was für die Zucht vorgeschrieben ist", fish, false);
   section("Laut Zutatenliste ohne tierische Zutat", plant, false);
-  section("Geschätzt, Herkunft oder Haltung nicht angegeben oder nicht bewertet", est, true);
+  section("Von uns zugeordnet, nicht vom STS bewertet", est, true);
   section("Ohne Tierwohl-Bewertung", rest, false);
   write(rel, parts.join("\n"));
   return items;
@@ -218,7 +218,7 @@ for (const s of stores) {
       if (sts.length) storeParts.push("", "Nach STS-Punkten:", "", table(sts));
       if (fish.length) storeParts.push("", "Zuchtfisch, was für die Zucht vorgeschrieben ist (kein Tierwohl-Wert):", "", table(fish, false));
       if (plant.length) storeParts.push("", "Laut Zutatenliste ohne tierische Zutat:", "", table(plant, false));
-      if (est.length) storeParts.push("", "Geschätzt, Herkunft oder Haltung nicht angegeben oder nicht bewertet:", "", table(est));
+      if (est.length) storeParts.push("", "Von uns zugeordnet, nicht vom STS bewertet:", "", table(est));
       if (rest.length) storeParts.push("", "Ohne Tierwohl-Bewertung:", "", table(rest, false));
     }
   }

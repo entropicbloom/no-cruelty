@@ -287,6 +287,15 @@ _MAYO = _json.loads((_Path(__file__).resolve().parent.parent / "research" / "sto
 _MX = "coop-tierwohlmatrix-2023"
 _HOUSING = {"Freiland": "Freilandeier", "Boden": "Eier aus Bodenhaltung"}
 
+# Swiss products without a rated label whose pack states a way of keeping take the STS value of the nearest rated standard that
+# asks for no more than what is stated (decided 2026-12-24). The number is the STS's, the assignment is ours: kind «estimate»,
+# no grade, never the best choice. So far only free-range eggs state one. In Switzerland that means winter garden and pasture,
+# as BTS and RAUS ask for; «Suisse Garantie Freilandhaltung» also asks for feed without genetic engineering, so it is too high.
+FREE_RANGE_CH = "BTS + RAUS (CH-Tierwohlprogramm)"
+FREE_RANGE_BASIS = {"text": "Freilandhaltung heisst bei Schweizer Eiern Wintergarten und Weide, wie es die Bundesprogramme BTS und RAUS verlangen.",
+                    "url": "https://www.aviforum.ch/Portaldata/1/Resources/Wissen/Haltung/DE/FB_22_Haltungsformen_Eierproduktion_15.pdf"}
+FREE_RANGE_WHY = "Dieses Produkt hat kein bewertetes Label. Angegeben ist Schweizer Freilandhaltung. Wir zeigen darum den Wert, den der STS für Eier nach BTS und RAUS vergeben hat."
+
 
 def _mayo_entry(r):
     std, housing = r["eggStandard"], (r.get("eggHousing") or "").split(" ")[0]
@@ -307,8 +316,8 @@ def _mayo_entry(r):
         e.update(ratingKind="derived", matrix={"category": "eggs", "label": "EU Bodenhaltung"}, origin="Europa",
                  noteDe="Je nach Sauce Freiland- oder Bodenhaltungseier aus Europa. Gezeigt ist die schlechtere Haltung, EU-Bodenhaltung (STS-Punkte von 2023).")
     elif std == "CH Freiland":
-        e.update(ratingKind="floor", kompassLabel="CH-Gesetzgebung", derivedFrom=kompass("eggs", "CH-Gesetzgebung"), origin="CH",
-                 noteDe="Schweizer Freilandeier laut Produktangaben, ohne bewertetes Label. Gezeigt ist das Schweizer Gesetz als Mindestwert.")
+        e.update(ratingKind="estimate", assigned=True, derivedFrom=kompass("eggs", FREE_RANGE_CH), origin="CH", mappingBasis=FREE_RANGE_BASIS,
+                 noteDe=f"{FREE_RANGE_WHY} Übernommen von den Eiern.")
     else:
         # housing only when stated for the whole line (no per-variant qualifier) and not from a weak source
         h = r.get("eggHousing") or ""
@@ -476,6 +485,7 @@ _STD_K = {
     "Lidl Cura Porc": {"pork": "Lidl Cura Porc"},
     "Suisse Garantie": {"beef": "Suisse Garantie", "pork": "Suisse Garantie", "veal": "Suisse Garantie", "milk": "Suisse Garantie"},
     "CH ohne Label": {"*": "CH-Gesetzgebung"},
+    "CH Freilandhaltung": {"eggs": FREE_RANGE_CH},  # set by _egg_housing()
     "EU ohne Label": {"*": "EU Gesetzgebung"},
     "Import ohne Label": {"*": "Weltweit ohne geprüfte Standards"},
 }
@@ -486,7 +496,7 @@ _CH_MX = "Schweizer Tierschutzverordnung"
 # farmed fish: score of the certificate in the ALI benchmark (0 to 10, more is better)
 _STD_FISH = {"ASC": 7.95, "Naturland": 7.15, "GLOBALG.A.P.": 6.9}
 _STD_TURKEY = {"CH ohne Label": "Schweizer Tierschutzverordnung", "Knospe": "Bio Suisse (Knospe) / Coop Naturaplan", "IP-Suisse": "IP-Suisse", "BTS": "BTS"}
-_STD_DE = {"CH ohne Label": "Schweiz, ohne Label", "BTS": "Schweizer Programm BTS", "EU ohne Label": "EU, ohne Label", "CH-Bio ohne Knospe": "Schweizer Bio ohne Knospe",
+_STD_DE = {"CH ohne Label": "Schweiz, ohne Label", "CH Freilandhaltung": "Schweiz, Freilandhaltung ohne Label", "BTS": "Schweizer Programm BTS", "EU ohne Label": "EU, ohne Label", "CH-Bio ohne Knospe": "Schweizer Bio ohne Knospe",
            "EU-Bio": "EU-Bio", "EU Freilandhaltung": "EU, Freilandhaltung", "EU Bodenhaltung": "EU, Bodenhaltung", "Naturafarm": "Coop Naturafarm", "Import ohne Label": "Import von ausserhalb der EU, ohne Label"}
 
 
@@ -523,7 +533,7 @@ def _rate(sp, std, earlier=None):
         return (_MP[("turkey", lab)], {"matrix": {"category": "turkey", "label": lab}}) if lab else None
     if std == "Suisse Garantie" and sp == "chicken":
         return _MP[(sp, std)], {"matrix": {"category": sp, "label": std}}
-    if std == "Suisse Garantie Bodenhaltung":  # set by _egg_housing()
+    if std in ("Suisse Garantie Bodenhaltung", "Suisse Garantie Freilandhaltung"):  # set by _egg_housing()
         return _KP[(sp, std)], {"derivedFrom": kompass(sp, std)}
     if std == "Suisse Garantie" and sp == "eggs":  # barn or free-range not stated: the weaker of the two rated rows
         return _KP[(sp, "Suisse Garantie Bodenhaltung")], {"derivedFrom": kompass(sp, "Suisse Garantie Bodenhaltung"), "_floor": True}
@@ -676,9 +686,12 @@ _UNREAD = re.compile(r"[^.;]*(?:zutat|herkunft|rückseite|packung|angaben|haltun
 
 
 def _egg_housing(i):
-    """EU eggs with a stated housing have a row of their own; barn when both are named."""
-    if i["species"] == "eggs" and i["standard"] == "Suisse Garantie" and _housing(i) == {"boden"}:
-        return {**i, "standard": "Suisse Garantie Bodenhaltung"}
+    """EU and Suisse Garantie eggs with a stated housing have a row of their own; barn when both are named.
+    Swiss free-range eggs without a label: see FREE_RANGE_CH."""
+    if i["species"] == "eggs" and i["standard"] == "Suisse Garantie" and len(_housing(i)) == 1:
+        return {**i, "standard": "Suisse Garantie Bodenhaltung" if _housing(i) == {"boden"} else "Suisse Garantie Freilandhaltung"}
+    if i["species"] == "eggs" and i["standard"] == "CH ohne Label" and _housing(i) == {"freiland"}:
+        return {**i, "standard": "CH Freilandhaltung"}
     if i["species"] != "eggs" or i["standard"] != "EU ohne Label":
         return i
     housing = _housing(i)
@@ -787,17 +800,18 @@ def _mix_entry(r, category):
             rated = known + known_side
             worst_i, (pts, fields) = max(rated, key=lambda t: t[1][0])
             floor = fields.pop("_floor", False)
-            # the Swiss law asks for no outdoor run, so eggs sold as free-range are better than its value
-            free_range = worst_i["species"] == "eggs" and worst_i["standard"] == "CH ohne Label" and _housing(worst_i) == {"freiland"}
+            free_range = worst_i["standard"] == "CH Freilandhaltung"
             parts = sorted({f"{_what(i)} ({_std_de(i)})" for i, _ in rated})
             what = ", ".join(parts)
             why = f" {EARLIER.format(worst_i['standard'])}" if worst_i.get("sts2026") else \
-                " Für Schweizer Freilandeier ohne Label hat der STS keinen Wert, gezeigt ist das Schweizer Gesetz als Mindestwert." if free_range else \
+                f" {FREE_RANGE_WHY}" if free_range else \
                 "" if not floor else f" {BIO_RAUS}" if worst_i["standard"] == "CH-Bio ohne Knospe" else \
                 " Ob Boden- oder Freilandhaltung, ist nicht angegeben, gezeigt ist der tiefere Wert als Mindestwert." if worst_i["standard"] == "Suisse Garantie" and worst_i["species"] == "eggs" else \
                 " Der heutige Label-Kompass bewertet das Label für diese Tierart nicht, gezeigt ist der Mindestwert." + (
                     f" 2023 hatte der STS es mit {round(100 * (1 - old / 54))} von 100 bewertet." if worst_i["standard"] == "Naturafarm" and (old := _MP.get((worst_i["species"], "Coop Naturafarm"))) else "")
-            e.update(ratingKind="floor" if floor or free_range else "derived", **fields,
+            if free_range:
+                e.update(assigned=True, mappingBasis=FREE_RANGE_BASIS)
+            e.update(ratingKind="estimate" if free_range else "floor" if floor else "derived", **fields,
                      # not for EU-Bio: its logo also stands on imports from outside the EU
                      origin="CH" if worst_i["standard"].startswith("CH") or worst_i.get("sts2026") else ("EU" if worst_i["standard"] == "EU ohne Label" else None),
                      noteDe=f"Laut Produktangaben: {what}. " + (f"Gezeigt ist die schlechteste dieser Zutaten ({_what(worst_i)})." if len(parts) > 1 else "Übernommen von dieser Zutat.")

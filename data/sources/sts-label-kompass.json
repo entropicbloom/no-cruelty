@@ -3243,23 +3243,6 @@
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Fleisch aus Österreich laut Packung, die das STS-Tierwohlrating C zeigt. Lidl gibt an, dass alles frische Geflügel, auch aus Import, seit 2023 mindestens das STS-Tierwohlrating C erreicht. Gezeigt ist deshalb das Schweizer Gesetz als Mindestwert. Das ist eine Angabe von Lidl, vom STS nicht geprüft."
   },
   {
-   "productType": "eggs",
-   "label": "Eier aus dem Wallis",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 40
-   },
-   "notes": "Bewertet als CH-Gesetzgebung.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
-    }
-   ],
-   "floor": true,
-   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat. Für Schweizer Freilandeier ohne Label hat der STS keinen Wert, gezeigt ist das Schweizer Gesetz als Mindestwert."
-  },
-  {
    "productType": "chicken",
    "label": "Loué Pouletbrust",
    "tier": "UNBEFRIEDIGEND",
@@ -3275,40 +3258,6 @@
    ],
    "floor": true,
    "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Eine Packung von 2020 zeigt Label Rouge, das der STS 2023 mit 61 von 100 bewertet hat. Ob die heutige es trägt, haben wir nicht gesehen. Gezeigt ist deshalb, was das Gesetz am Herkunftsort mindestens verlangt. Laut Produktangaben: Poulet (EU, ohne bewertetes Label). Übernommen von dieser Zutat."
-  },
-  {
-   "productType": "eggs",
-   "label": "Cocor Schweizer Freilandeier",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 40
-   },
-   "notes": "Bewertet als CH-Gesetzgebung.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
-    }
-   ],
-   "floor": true,
-   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat. Für Schweizer Freilandeier ohne Label hat der STS keinen Wert, gezeigt ist das Schweizer Gesetz als Mindestwert."
-  },
-  {
-   "productType": "eggs",
-   "label": "Golden Egg Freilandeier CH",
-   "tier": "UNBEFRIEDIGEND",
-   "metrics": {
-    "points": 40
-   },
-   "notes": "Bewertet als CH-Gesetzgebung.",
-   "citations": [
-    {
-     "title": "STS-Label-Kompass",
-     "url": "https://sts-label-kompass.ch/label-produkt/huhnereier-ch-gesetzgebung/"
-    }
-   ],
-   "floor": true,
-   "caveat": "Mindestwert: das Label selbst ist nicht bewertet, gezeigt ist, was die Herkunft mindestens garantiert. Kann besser sein. Laut Produktangaben: Eier (Schweiz, ohne Label). Übernommen von dieser Zutat. Für Schweizer Freilandeier ohne Label hat der STS keinen Wert, gezeigt ist das Schweizer Gesetz als Mindestwert."
   },
   {
    "productType": "eggs",

@@ -17,6 +17,30 @@ def line(label, *ingredients, made=None):
             "ingredients": [{"ingredient": n, "species": sp, "standard": std, "origin": o} for n, sp, std, o in ingredients]}
 
 
+class FreeRangeWithoutLabel(unittest.TestCase):
+    """Decided 2026-12-24: the STS value of the nearest rated standard that asks for no more than the pack states."""
+
+    def test_swiss_free_range_eggs_take_bts_raus(self):
+        for ing in (("Freilandeier", "eggs", "CH ohne Label", "Schweiz"), ("Eier", "eggs", "CH ohne Label", "Schweiz (Freilandhaltung)")):
+            e = C._mix_entry(line("Spätzli", ing), "egg_products")
+            self.assertEqual((e["ratingKind"], e.get("assigned"), e["derivedFrom"]["label"], e["origin"]), ("estimate", True, C.FREE_RANGE_CH, "CH"))
+            self.assertIn("kein bewertetes Label", e["noteDe"])
+            self.assertTrue(e["mappingBasis"]["url"])
+
+    def test_the_law_stays_without_a_statement_and_for_barn_eggs(self):
+        for origin in ("Schweiz", "Schweiz (Bodenhaltung)", "Schweiz (Boden- oder Freilandhaltung)"):
+            e = C._mix_entry(line("Spätzli", ("Eier", "eggs", "CH ohne Label", origin)), "egg_products")
+            self.assertEqual((e["ratingKind"], e.get("assigned"), e["derivedFrom"]["label"]), ("derived", None, "CH-Gesetzgebung"))
+
+    def test_a_worse_ingredient_still_decides(self):
+        e = C._mix_entry(line("Zopf", ("Freilandeier", "eggs", "CH ohne Label", "Schweiz"), ("Butter", "milk", "CH ohne Label", "Schweiz")), "bakery")
+        self.assertEqual((e["ratingKind"], e.get("assigned"), e["derivedFrom"]["category"]), ("derived", None, "milk"))
+
+    def test_suisse_garantie_free_range_is_rated_itself(self):
+        e = C._mix_entry(line("Spätzli", ("Eier", "eggs", "Suisse Garantie", "Schweiz (Freilandhaltung)")), "egg_products")
+        self.assertEqual((e["ratingKind"], e["derivedFrom"]["label"]), ("derived", "Suisse Garantie Freilandhaltung"))
+
+
 class MixEntry(unittest.TestCase):
     def test_eu_eggs_with_a_stated_housing_use_its_own_row(self):
         # EU eggs whose housing is stated have their own STS value of 2023, better than the bare EU law for free-range
@@ -391,12 +415,6 @@ class MixEntry(unittest.TestCase):
         nf = {**line("Naturafarm Roastbeef", ("Rind", "beef", "Naturafarm", "Schweiz")), "store": "coop"}
         self.assertEqual(C._mix_entry(nf, "charcuterie")["ratingKind"], "floor")
 
-    def test_swiss_free_range_eggs_without_a_label_are_a_minimum(self):
-        e = C._mix_entry(line("Spätzli", ("Freilandeier", "eggs", "CH ohne Label", "Schweiz")), "egg_products")
-        self.assertEqual((e["ratingKind"], e["kompassLabel"]), ("floor", "CH-Gesetzgebung"))
-        self.assertIn("als Mindestwert", e["noteDe"])
-        e = C._mix_entry(line("Spätzli", ("Eier aus Bodenhaltung", "eggs", "CH ohne Label", "Schweiz")), "egg_products")
-        self.assertEqual(e["ratingKind"], "derived")
 
     def test_snails_get_no_meat_estimate(self):
         # found on 2026-12-22: snails were taken for meat of an unstated species
@@ -489,10 +507,17 @@ class Published(unittest.TestCase):
             for e in labels:
                 self.assertEqual((e["better"], e.get("lower", False)), (e["points"] < best, e["points"] > best), (cat, e["name"]))
 
-    def test_free_range_eggs_without_label_are_a_minimum(self):
+    def test_assigned_values_are_marked_and_below_the_labels(self):
         import json
-        kind = {i["id"]: i["kind"] for i in json.loads((self.data / "shop-catalog.json").read_text())["items"]}
-        self.assertEqual([kind["co080d457c"], kind["coe684c9fe"]], ["floor", "floor"])
+        items = json.loads((self.data / "shop-catalog.json").read_text())["items"]
+        assigned = {i["id"]: i for i in items if i.get("assigned")}
+        self.assertIn("co080d457c", assigned)
+        self.assertIn("coe684c9fe", assigned)
+        # Suisse Garantie free-range is better than free-range without a label, imported free-range is worse
+        suisse, imported = (next(i["points"] for i in items if i["id"] == x) for x in ("ale5801598", "cof0a0b070"))
+        for i in assigned.values():
+            self.assertEqual((i["kind"], i["grade"], i["points"]), ("estimate", None, 29), i["label"])
+            self.assertTrue(suisse < i["points"] < imported and i["basisUrl"], i["label"])
 
 
 if __name__ == "__main__":

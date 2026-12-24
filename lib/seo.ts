@@ -60,7 +60,7 @@ export function verdictText(it: ShopItem): string {
   if (it.fish) return `Zuchtfisch, ${fishText(it.fish.code)}`;
   if (it.kind === "plant") return "Laut Zutatenliste ohne tierische Zutat, kein Tierwohl-Wert";
   if (it.kind === "none") return "Ohne Tierwohl-Bewertung";
-  if (it.kind === "estimate") return `Tierwohl geschätzt, etwa ${welfareScore(it.points!)} von 100 (${it.ratedAs})`;
+  if (it.kind === "estimate") return `Tierwohl ${it.assigned ? "von uns zugeordnet" : "geschätzt"}, etwa ${welfareScore(it.points!)} von 100 (${it.ratedAs}), nicht vom STS bewertet`;
   const min = it.kind === "floor" ? "mindestens " : "";
   const parts: string[] = [];
   if (it.grade) parts.push(`${min}${GRADE_NAMES[it.grade]} im STS-Label-Kompass`);

@@ -106,7 +106,7 @@ export default function Quellen() {
           </div>
           <div>
             <dt className="flex items-center gap-2 font-medium">
-              Geschätzt
+              Von uns zugeordnet
               <span className="rounded-md border-2 border-dashed border-ink/40 px-1.5 text-[13px] leading-snug" aria-hidden>
                 ≈
               </span>
@@ -118,8 +118,10 @@ export default function Quellen() {
               Gesetzes, ausser etwas deutet auf importierte Milch hin. Das Schweizer Gesetz gilt auch für Schweizer Fleisch, dessen Tierart
               nicht angegeben ist, mit dem schlechteren Wert von Schwein und Rind. Bei anderen Schweizer Produkten kann der Rohstoff importiert sein, deshalb gilt dort vorsichtig das EU-Gesetz,
               ebenso wenn das Herstellungsland fehlt. Eier mit angegebener Haltung, aber ohne Land, erhalten den Wert der EU-Vorgabe für
-              Freiland- oder Bodenhaltung. Bio-Produkte erhalten den Wert von EU-Bio, Trutenfleisch aus der EU den von
-              Poulet. Das ist unsere Annahme, keine Bewertung des STS. Geschätzte Werte stehen in einer eigenen Liste, ohne Stufe,
+              Freiland- oder Bodenhaltung. Hat ein Schweizer Produkt kein bewertetes Label, steht aber die Haltung auf der Packung, nehmen
+              wir den STS-Wert für den nächsten bewerteten Standard, der nicht mehr verlangt als angegeben. Bisher sind das nur Schweizer
+              Freilandeier, sie erhalten den Wert für BTS und RAUS. Bio-Produkte erhalten den Wert von EU-Bio, Trutenfleisch aus der EU den von
+              Poulet. Das ist unsere Annahme, keine Bewertung des STS. Solche Werte stehen in einer eigenen Liste, ohne Stufe,
               und sind nie die beste Wahl.
             </dd>
           </div>

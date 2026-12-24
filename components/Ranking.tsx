@@ -4,7 +4,7 @@ import { LabelLogo } from "./LabelLogo";
 import { Rail } from "./Rail";
 import { ScoreBox } from "./ScoreBox";
 import { STORE_LOGO } from "./StoreLogos";
-import { FISH_QUESTIONS, GRADE_NAMES, SIGN_WORD, GRADE_TEXT, catalog, getCategory, getStore, ratedAnimal, welfareScore, type AnimalKey, type Answer, type Category, type Grade, type ShopItem } from "../lib/shop";
+import { FISH_QUESTIONS, GRADE_NAMES, SIGN_WORD, GRADE_TEXT, OUR_CALL, catalog, getCategory, getStore, ratedAnimal, welfareScore, type AnimalKey, type Answer, type Category, type Grade, type ShopItem } from "../lib/shop";
 
 const sourceById = new Map(catalog.sources.map((s) => [s.id, s]));
 export const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
@@ -20,7 +20,7 @@ function kindLine(it: ShopItem): string | null {
     case "fish":
       return null;
     case "estimate":
-      return it.ratedAs ? `geschätzt nach ${it.ratedAs}` : null;
+      return it.ratedAs ? `${it.assigned ? "zugeordnet" : "geschätzt"} nach ${it.ratedAs}` : null;
     case "mapped":
       return it.ratedAs ? `bewertet als ${it.ratedAs}` : null;
     case "derived":
@@ -43,12 +43,13 @@ const ASSUMED: Record<string, string> = {
   "EU-Bio": "EU-Bio",
   "EU Freilandhaltung": "EU-Freiland",
   "EU Bodenhaltung": "EU-Bodenhaltung",
+  "BTS + RAUS (CH-Tierwohlprogramm)": "Schweizer Freiland",
 };
 
 /** Short verdict under the label name: the Label-Kompass grade, else what kind of value it is. */
 function verdict(it: ShopItem): { text: string; color?: string } | null {
   if (it.grade) return { text: `${it.kind === "floor" ? "mindestens " : ""}${GRADE_NAMES[it.grade]}`, color: GRADE_TEXT[it.grade] };
-  if (it.kind === "estimate") return { text: `geschätzt: ${ASSUMED[it.ratedAs?.split(", ")[0] ?? ""] ?? it.ratedAs}` };
+  if (it.kind === "estimate") return { text: `${ASSUMED[it.ratedAs?.split(", ")[0] ?? ""] ?? it.ratedAs}: ${OUR_CALL}` };
   if (it.points != null) return { text: it.kind === "floor" ? "Mindestwert, ältere STS-Punkte" : "ältere STS-Punkte" };
   if (it.catch) return { text: `Fang: ${it.catch}${it.fairFish ? ` (fair-fish: ${it.fairFish.score} von 10)` : ""}` };
   return null;
@@ -233,7 +234,7 @@ function Body({ it }: { it: ShopItem }) {
       )}
       {it.confidence !== "high" && (
         <p className="text-[13px] text-muted">
-          {it.confidence === "low" ? "Unsicher: Label oder Herkunft auf der Packung nicht eindeutig belegt." : "Teilweise belegt: bitte Packung prüfen."}
+          {it.confidence === "low" ? "Unsicher: Label oder Herkunft auf der Packung nicht eindeutig belegt." : "Label oder Herkunft sind nicht für alle Artikel belegt: bitte auf der Packung prüfen."}
         </p>
       )}
       {it.links && it.links.length > 0 && (
@@ -344,7 +345,7 @@ function Explanation({ it, srcName, srcUrl }: { it: ShopItem; srcName?: string; 
   if (it.kind === "estimate" && it.points != null) {
     return (
       <p>
-        Geschätzter Tierwohl-Wert {welfareScore(it.points)} von 100{it.ratedAs && <> ({it.ratedAs})</>}. Grundlage: {it.points} fehlende Punkte bis
+        {it.assigned ? "Von uns zugeordneter" : "Geschätzter"} Tierwohl-Wert {welfareScore(it.points)} von 100{it.ratedAs && <> ({it.ratedAs})</>}. Grundlage: {it.points} fehlende Punkte bis
         zur STS-Bestwertung{link && <> laut {link}</>}. Der STS hat dieses Produkt nicht bewertet.
       </p>
     );
