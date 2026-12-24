@@ -1,0 +1,86 @@
+{
+ "beef": [
+  {
+   "name": "KAGfreiland",
+   "points": 8,
+   "grade": "SEHR_GUT",
+   "better": true,
+   "where": "in Metzgereien, Hofläden und online",
+   "url": "https://www.kagfreiland.ch/produkte/verkaufsstellen/",
+   "rating": "https://sts-label-kompass.ch/label-produkt/rindfleisch-kag-freiland/"
+  }
+ ],
+ "veal": [
+  {
+   "name": "KAGfreiland",
+   "points": 11,
+   "grade": "SEHR_GUT",
+   "better": false,
+   "where": "in Metzgereien, Hofläden und online",
+   "url": "https://www.kagfreiland.ch/produkte/verkaufsstellen/",
+   "rating": "https://sts-label-kompass.ch/label-produkt/kalbfleisch-kag-freiland/"
+  }
+ ],
+ "pork": [
+  {
+   "name": "KAGfreiland",
+   "points": 9,
+   "grade": "SEHR_GUT",
+   "better": true,
+   "where": "in Metzgereien, Hofläden und online",
+   "url": "https://www.kagfreiland.ch/produkte/verkaufsstellen/",
+   "rating": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-kag-freiland/"
+  },
+  {
+   "name": "Silvestri",
+   "points": 12,
+   "grade": "SEHR_GUT",
+   "better": true,
+   "where": null,
+   "url": null,
+   "rating": "https://sts-label-kompass.ch/label-produkt/schweinefleisch-silvestri-alpschwein/"
+  }
+ ],
+ "chicken": [
+  {
+   "name": "Demeter",
+   "points": 6,
+   "grade": "SEHR_GUT",
+   "better": true,
+   "where": "in Biofachgeschäften und ab Hof",
+   "url": "https://demeter.ch/label/verkaufspunkte/",
+   "rating": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-demeter/"
+  },
+  {
+   "name": "KAGfreiland",
+   "points": 7,
+   "grade": "SEHR_GUT",
+   "better": true,
+   "where": "in Metzgereien, Hofläden und online",
+   "url": "https://www.kagfreiland.ch/produkte/verkaufsstellen/",
+   "rating": "https://sts-label-kompass.ch/label-produkt/pouletfleisch-kag-freiland/"
+  }
+ ],
+ "eggs": [
+  {
+   "name": "KAGfreiland",
+   "points": 5,
+   "grade": "SEHR_GUT",
+   "better": true,
+   "where": "in Metzgereien, Hofläden und online",
+   "url": "https://www.kagfreiland.ch/produkte/verkaufsstellen/",
+   "rating": "https://sts-label-kompass.ch/label-produkt/huhnereier-kag-freiland/"
+  }
+ ],
+ "milk": [
+  {
+   "name": "KAGfreiland",
+   "points": 13,
+   "grade": "SEHR_GUT",
+   "better": true,
+   "where": "in Metzgereien, Hofläden und online",
+   "url": "https://www.kagfreiland.ch/produkte/verkaufsstellen/",
+   "rating": "https://sts-label-kompass.ch/label-produkt/milch-kag-freiland/"
+  }
+ ]
+}

@@ -291,8 +291,8 @@
    "appliesTo": "entry"
   },
   {
-   "id": "mi9782b99a",
-   "label": "Pelican MSC Alaska-Seelachs",
+   "id": "mi7d378b2f",
+   "label": "Pelican MSC Kabeljau",
    "product": "Pelican Fischstäbchen paniert",
    "article": "165041300000",
    "species": "Kabeljau, Dorsch (Gadus morhua)",
@@ -308,8 +308,7 @@
     "seine",
     "hooks_lines_category"
    ],
-   "appliesTo": "other article",
-   "note": "Kabeljau, steht im Katalog beim Alaska-Seelachs"
+   "appliesTo": "entry"
   },
   {
    "id": "mi7d378b2f",

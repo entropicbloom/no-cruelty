@@ -7,9 +7,9 @@ import { Scale } from "../../../components/Rail";
 import { A, Items } from "../../../components/Ranking";
 import { ScoreBox } from "../../../components/ScoreBox";
 import { STORE_LOGO } from "../../../components/StoreLogos";
-import { OVERALL, answer, brief, categoryBySlug, listDe, others, overallView, slugOf, standText } from "../../../lib/overall";
+import { OVERALL, answer, brief, categoryBySlug, elsewhere, elsewhereTitle, listDe, others, overallView, slugOf, standText } from "../../../lib/overall";
 import { SITE, pageMetadata, sourcesOf, verdictText } from "../../../lib/seo";
-import { CH_LAW_POINTS, catalog, getStore } from "../../../lib/shop";
+import { CH_LAW_POINTS, GRADE_NAMES, catalog, getStore, welfareScore } from "../../../lib/shop";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => OVERALL.map((c) => ({ gruppe: slugOf(c) }));
@@ -34,6 +34,7 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
   const o = load(params.gruppe);
   if (!o) notFound();
   const { view, main, shown, stores, perStore, fish, open } = o;
+  const outside = elsewhere(view.id);
   const hidden = main.length - shown.length;
   const without = perStore.filter((x) => !x.best.length).map((x) => x.store.name);
   const left = [
@@ -73,6 +74,27 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
         </ul>
         {without.length > 0 && <p className="mt-2 text-[14px] text-muted">{listDe(without)}: kein bewerteter Eintrag.</p>}
       </section>
+
+      {outside.length > 0 && (
+        <section className="mt-6">
+          <h2 className="text-[15px] font-medium text-muted">{elsewhereTitle(outside)}</h2>
+          <ul className="mt-1 space-y-1">
+            {outside.map((e) => (
+              <li key={e.name} className="text-[15px] leading-snug">
+                <a href={e.rating} target="_blank" rel="noreferrer" className={`font-medium ${A}`}>
+                  {e.name}
+                </a>
+                , {welfareScore(e.points)} von 100, «{GRADE_NAMES[e.grade]}».{" "}
+                {e.url && (
+                  <a href={e.url} target="_blank" rel="noreferrer" className={`text-muted ${A}`}>
+                    Verkaufsstellen<span className="sr-only"> von {e.name}</span>
+                  </a>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="mt-8">
         <h2 className="mb-2 text-[15px] font-medium text-muted">Rangliste über alle Läden</h2>

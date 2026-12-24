@@ -1,0 +1,40 @@
+{
+ "about": "Labels the STS-Label-Kompass rates that none of the five shops sells in a product group. The build compares them with the best rated entry of the group (kinds direct, mapped, derived, floor) and writes data/elsewhere.json: the two best that are at least as good are named on the ranking of the group over all shops, by value only, the same rule for every label (user decision 2026-12-24, for KAGfreiland; extended to all labels so that it is no advertising). No payment, no contact. A label of the Kompass that would qualify and is missing here is reported by the build. `kompass`: names in the Kompass. `where`/`url`: where to buy by the label's own site; without one the link goes to the rating.",
+ "labels": [
+  {
+   "name": "KAGfreiland",
+   "kompass": [
+    "KAGfreiland"
+   ],
+   "where": "in Metzgereien, Hofläden und online",
+   "url": "https://www.kagfreiland.ch/produkte/verkaufsstellen/",
+   "quote": "Metzgereien und Hofläden mit KAGfreiland-Produkten",
+   "checked": "2026-12-24",
+   "notSaid": "Welche Stelle welches Fleisch gerade hat: KAGfreiland rät, vorher anzurufen."
+  },
+  {
+   "name": "Demeter",
+   "kompass": [
+    "Demeter",
+    "Demeter (Hahn im Glück)"
+   ],
+   "where": "in Biofachgeschäften und ab Hof",
+   "url": "https://demeter.ch/label/verkaufspunkte/",
+   "quote": "Demeter-Produkte finden Sie in unterschiedlicher Sortimentsbreite und -gestaltung in Biofachgeschäften, ausgewählten Filialen von Coop und Migros, direkt auf den Bauernhöfen und Weingütern",
+   "checked": "2026-12-24",
+   "notSaid": "Ob es dort Poulet oder Schweinefleisch gibt. Bei Coop und Migros haben wir beides nicht gefunden."
+  },
+  {
+   "name": "Silvestri",
+   "kompass": [
+    "Silvestri Freilandschwein",
+    "Silvestri Alpschwein",
+    "Silvestri Weiderind",
+    "Silvestri Weiderind Bio"
+   ],
+   "where": null,
+   "url": null,
+   "notSaid": "Wo es verkauft wird, haben wir nicht gefunden."
+  }
+ ]
+}

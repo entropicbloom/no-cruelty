@@ -27,7 +27,7 @@ npm run dev
 
 ```bash
 python3 scripts/build_shop_catalog.py
-python3 -m unittest scripts/test_mix_entry.py
+python3 -m unittest scripts/test_mix_entry.py scripts/test_fetch.py
 node scripts/test_search.mjs
 node scripts/test_products.mjs
 node scripts/test_middleware.mjs

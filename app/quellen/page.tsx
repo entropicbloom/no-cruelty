@@ -273,7 +273,8 @@ export default function Quellen() {
       </section>
 
       <p className="mt-10 text-[13px] text-muted">
-        Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner oder dem STS.
+        Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner, dem STS oder einem Label. Labels, die wir in diesen Läden
+        nicht gefunden haben, nennen wir allein nach ihrer Bewertung, ohne Bezahlung.
       </p>
       <JsonLd
         data={{

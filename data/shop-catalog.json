@@ -2203,7 +2203,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildlachs gibt es keine Punktzahl. Laut Migros gefangen mit Kiemennetzen. Darin bleiben die Fische mit dem Kopf stecken, laut fishcount viele Stunden oder sogar Tage.",
+   "note": "Für Wildlachs gibt es keine Punktzahl. Laut Migros gefangen mit Kiemennetzen. Darin bleiben die Fische mit dem Kopf stecken, laut fishcount manchmal viele Stunden oder sogar Tage.",
    "evidence": [
     "https://migipedia.migros.ch/de/migros-msc-wildlachsfilet-mit-haut",
     "https://migipedia.migros.ch/de/migros-wildlachs-sockeye-alaska?community=qanda",
@@ -2287,10 +2287,6 @@
      "url": "https://www.migros.ch/de/product/165014200000"
     },
     {
-     "name": "Pelican Fischstäbchen paniert",
-     "url": "https://www.migros.ch/de/product/165041300000"
-    },
-    {
      "name": "Migros Alaska Seelachs",
      "url": "https://www.migros.ch/de/product/165032410000"
     }
@@ -2314,12 +2310,13 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze, Kiemennetze, Haken und Langleinen oder Wadennetze, je nach Packung.",
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Migipedia: Schleppnetze, Wadennetze, Haken und Langleinen oder Kiemennetze, je nach Packung.",
    "evidence": [
     "https://migipedia.migros.ch/en/pelican-msc-cod-atlantic-back-fillet-165004700000",
     "https://migipedia.migros.ch/en/pelican-fish-fingers-breaded-atlantic-cod",
     "https://fair-fish.net/page/QK6/which-labels",
     "https://www.eurogroupforanimals.org/improving-catching-and-slaughter-wild-caught-fish",
+    "https://migipedia.migros.ch/de/165041300000",
     "https://migipedia.migros.ch/de/252000300000",
     "https://migipedia.migros.ch/de/252100300000",
     "https://migipedia.migros.ch/de/165042600000"
@@ -2329,8 +2326,12 @@
     "kabeljau"
    ],
    "search": null,
-   "catch": "Schleppnetze, Kiemennetze, Haken und Langleinen oder Wadennetze, je nach Packung",
+   "catch": "Schleppnetze, Wadennetze, Haken und Langleinen oder Kiemennetze, je nach Packung",
    "links": [
+    {
+     "name": "Pelican Fischstäbchen paniert",
+     "url": "https://www.migros.ch/de/product/165041300000"
+    },
     {
      "name": "Pelican Dorschfilets",
      "url": "https://www.migros.ch/de/product/252000300000"

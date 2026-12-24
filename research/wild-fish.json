@@ -8,7 +8,7 @@
   "methodSource": "Migros-Zutatentext: https://migipedia.migros.ch/de/migros-wildlachs-sockeye-alaska",
   "catch": "Kiemennetze",
   "fairFish": null,
-  "note": "Für Wildlachs gibt es keine Punktzahl. Laut Migros gefangen mit Kiemennetzen. Darin bleiben die Fische mit dem Kopf stecken, laut fishcount viele Stunden oder sogar Tage.",
+  "note": "Für Wildlachs gibt es keine Punktzahl. Laut Migros gefangen mit Kiemennetzen. Darin bleiben die Fische mit dem Kopf stecken, laut fishcount manchmal viele Stunden oder sogar Tage.",
   "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet"
  },
  {
@@ -92,7 +92,7 @@
   "methodSource": null,
   "catch": null,
   "fairFish": null,
-  "note": "Für Wildlachs gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden. In Kiemennetzen hängen Fische laut fishcount viele Stunden oder sogar Tage, an Schleppangeln kommen sie schneller an Bord.",
+  "note": "Für Wildlachs gibt es keine Punktzahl. Die Fangmethode haben wir online nicht gefunden. In Kiemennetzen hängen Fische laut fishcount manchmal viele Stunden oder sogar Tage, an Schleppangeln kommen sie schneller an Bord.",
   "url": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/gillnet"
  },
  {

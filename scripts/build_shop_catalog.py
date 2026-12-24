@@ -492,6 +492,27 @@ catalog = {
 }
 (ROOT / "data" / "shop-catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")
 
+# Labels as good as the best of the five shops or better that none of them sells in this group (research/elsewhere.json)
+_labels = json.loads((R / "elsewhere.json").read_text())["labels"]
+elsewhere = {}
+for t in ("beef", "veal", "pork", "chicken", "eggs", "milk"):
+    rated = [i for i in catalog["items"] if i["category"] == t and i.get("points") is not None and i["kind"] in ("direct", "mapped", "derived", "floor")]
+    top = min(i["points"] for i in rated)
+    sold = " | ".join(f"{i['label']}, {i.get('ratedAs')}" for i in catalog["items"] if i["category"] == t)
+    by_name = {}
+    for e in kompass["ratings"]:
+        if e["category"] != t or e["points"] > top or e["label"] in sold:
+            continue
+        lab = next((x for x in _labels if e["label"] in x["kompass"]), None)
+        if lab is None:
+            problems.append(f"elsewhere.json: {e['label']} ({t}, {e['metrics']['points']} points) is missing")
+        elif lab["name"] not in by_name or e["points"] < by_name[lab["name"]]["points"]:
+            p = e["points"]
+            by_name[lab["name"]] = {"name": lab["name"], "points": p, "grade": GRADE_KEY[e["grade"]], "better": p < top, "where": lab["where"], "url": lab["url"], "rating": e["url"]}
+    if by_name:
+        elsewhere[t] = sorted(by_name.values(), key=lambda x: x["points"])[:2]
+(ROOT / "data" / "elsewhere.json").write_text(json.dumps(elsewhere, ensure_ascii=False, indent=1) + "\n")
+
 print(f"{len(items)} items")
 print(Counter(i["kind"] for i in items))
 print(Counter(i["store"] for i in items))

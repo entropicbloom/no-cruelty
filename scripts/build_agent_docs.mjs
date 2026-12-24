@@ -236,6 +236,15 @@ const value = (items) => {
 };
 const hints = (i) => [isRegional(i) && "nur in einem Teil der Filialen", i.confidence === "low" && "unsicher belegt", i.kind === "floor" && "Mindestwert"].filter(Boolean).join(", ");
 const overall = [];
+const elsewhere = JSON.parse(readFileSync(join(root, "data/elsewhere.json"), "utf8"));
+const elsewhereDate = fmt(JSON.parse(readFileSync(join(root, "research/elsewhere.json"), "utf8")).labels[0].checked);
+/** Labels none of the five shops sells in this group, as on the page (lib/overall.ts) */
+const outside = (id) => {
+  const list = elsewhere[id];
+  if (!list) return [];
+  const title = `${list.every((e) => e.better) ? "Noch besser" : list.some((e) => e.better) ? "Mindestens so gut" : "Gleich gut"}, in diesen Läden nicht gefunden`;
+  return ["", `## ${title}`, "", ...list.map((e) => `- ${e.name}: ${Math.round(100 * (1 - e.points / catalog.pointsMax))} von 100, «${GRADE[e.grade]}» im STS-Label-Kompass (${e.rating}). ${e.url ? `Erhältlich ${e.where}, Verkaufsstellen laut Label: ${e.url} (gelesen am ${elsewhereDate})` : "Verkaufsstellen haben wir nicht gefunden."}`)];
+};
 for (const c of categories) {
   if (c.collects) continue;
   const all = catalog.items.filter((i) => i.category === c.id);
@@ -272,6 +281,7 @@ for (const c of categories) {
       const what = top.length ? `${top.slice(0, 3).map((i) => cell(i.label)).join("; ")}${top.length > 3 ? ` und ${top.length === 4 ? "ein weiteres" : `${top.length - 3} weitere`}` : ""} | ${number(top[0])}` : "kein bewerteter Eintrag | ";
       return `| ${s.name} | ${what} | ${standOf(s.id, c.id)} | ${SITE}/${s.id}/${c.id}.md |`;
     }),
+    ...outside(c.id),
     "",
     "## Rangliste",
     "",

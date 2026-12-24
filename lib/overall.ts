@@ -1,6 +1,7 @@
 // The ranking of one product group over all shops (/rangliste/<slug>).
 // scripts/build_agent_docs.mjs writes the same as text; scripts/test_seo_output.mjs holds the two against each other.
-import { CATEGORIES, GRADE_NAMES, MIN_INDEXED, STORES, getView, itemsOf, norm, ranking, standDate, welfareScore, type Category, type ShopItem } from "./shop";
+import elsewhereJson from "../data/elsewhere.json";
+import { CATEGORIES, GRADE_NAMES, MIN_INDEXED, STORES, getView, itemsOf, norm, ranking, standDate, welfareScore, type Category, type Grade, type ShopItem } from "./shop";
 
 /** «Käse» → kaese */
 export const slugOf = (c: Category) =>
@@ -74,3 +75,16 @@ export function brief({ best }: Overall): string {
 export const others = (n: number) => (n === 1 ? "ein weiteres" : `${n} weitere`);
 const dateText = (d: string) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
 export const standText = ({ from, to }: Overall) => (from === to ? dateText(to) : `${dateText(from)} bis ${dateText(to)}, je nach Laden`);
+
+/** A label none of the five shops sells in this group, at least as good as their best (research/elsewhere.json) */
+export interface Elsewhere {
+  name: string;
+  points: number;
+  grade: Grade;
+  better: boolean;
+  where: string | null;
+  url: string | null;
+  rating: string;
+}
+export const elsewhere = (categoryId: string) => (elsewhereJson as Record<string, Elsewhere[]>)[categoryId] ?? [];
+export const elsewhereTitle = (list: Elsewhere[]) => `${list.every((e) => e.better) ? "Noch besser" : list.some((e) => e.better) ? "Mindestens so gut" : "Gleich gut"}, in diesen Läden nicht gefunden`;
