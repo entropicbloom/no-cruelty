@@ -8,9 +8,10 @@ import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { CameraIcon } from "../components/Animals";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
 import { Rail } from "../components/Rail";
-import { STORE_LOGO } from "../components/StoreLogos";
 import { ScoreBox } from "../components/ScoreBox";
-import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, STORES, getCategory, getStore, welfareScore, type Grade, type StoreId } from "../lib/base";
+import { CATEGORIES, GRADE_NAMES, GRADE_TEXT, getCategory, getStore, welfareScore, type Grade, type StoreId } from "../lib/base";
+import { useShop } from "../lib/useShop";
+import ShopButtons from "./ShopButtons";
 
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
 const asGrade = (tier: string): Grade | null => (tier in GRADE_NAMES ? (tier as Grade) : null);
@@ -35,7 +36,7 @@ interface Found {
   unknownCode?: boolean;
 }
 /** The last result, for the way back from a product: lost only with a reload. */
-let last: { result: Found; preview: string | null; looks: Looks; shop: StoreId | null } | null = null;
+let last: { result: Found; preview: string | null; looks: Looks } | null = null;
 type Looks = { of: Found | null; choice: Partial<Record<StoreId | "", number | null>> };
 /** A message for the visitor; everything else that goes wrong gets a general one. */
 class Told extends Error {}
@@ -80,7 +81,7 @@ export default function Scanner() {
   const [step, setStep] = useState<string>("");
   const [error, setError] = useState<string | null>(null);
   const [preview, setPreview] = useState<string | null>(() => last?.preview ?? null);
-  const [shop, setShop] = useState<StoreId | null>(() => last?.shop ?? null);
+  const shop = useShop();
   const fileRef = useRef<HTMLInputElement | null>(null);
   /** the brand Open Food Facts names for a barcode we do not know: helps the photo of the front that follows */
   const brandOfCode = useRef<string | null>(null);
@@ -88,27 +89,10 @@ export default function Scanner() {
   /** Answers of the second look for this result, per chosen shop: the shop changes the list. */
   const [looks, setLooks] = useState<Looks>(() => last?.looks ?? { of: null, choice: {} });
   useEffect(() => {
-    last = result && { result, preview, looks, shop };
-  }, [result, preview, looks, shop]);
+    last = result && { result, preview, looks };
+  }, [result, preview, looks]);
   const photoRef = useRef<HTMLButtonElement | null>(null);
 
-  // the shop stays chosen for the next pack
-  useEffect(() => {
-    try {
-      setShop((getStore(localStorage.getItem("laden") ?? "")?.id as StoreId) ?? null);
-    } catch {
-      // storage switched off
-    }
-  }, []);
-  function choose(next: StoreId | null) {
-    setShop(next);
-    try {
-      if (next) localStorage.setItem("laden", next);
-      else localStorage.removeItem("laden");
-    } catch {
-      // storage switched off
-    }
-  }
   const names = useMemo(() => {
     if (!result) return null;
     const find = (inShop: StoreId | null) => findProducts(result.index.products, result.index.others, { ...result.pack, inShop });
@@ -150,7 +134,7 @@ export default function Scanner() {
   const view = products ?? (held.current?.of === result ? held.current?.products : null);
   const sureByCode = names?.by === "barcode";
 
-  // the result sits below the photo: bring it into view, once per photo
+  // the result sits below the photo: bring it into view with the shops above it, once per photo
   const shown = useRef<Found | null>(last?.result ?? null);
   useEffect(() => {
     if (!result || looking || shown.current === result) return;
@@ -226,13 +210,13 @@ export default function Scanner() {
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
   const said = waiting ? line : !view ? "" : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden";
   return (
-    <div className="flex flex-col gap-3">
+    <div className="flex flex-col gap-4">
       <button
         ref={photoRef}
         type="button"
         onClick={pick}
         aria-disabled={waiting}
-        className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-3xl text-center ${preview || waiting ? "aspect-[4/3] bg-line" : "min-h-[232px] bg-ink px-6 py-9 text-paper active:translate-y-px"}`}
+        className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-3xl text-center ${preview || waiting ? "aspect-[4/3] bg-line" : "min-h-[max(188px,35svh)] bg-ink px-6 py-4 text-paper active:translate-y-px"}`}
       >
         {preview || waiting ? (
           <>
@@ -268,21 +252,7 @@ export default function Scanner() {
         {said}
       </p>
 
-      <label className="flex items-center gap-2 self-start px-1 text-[15px] text-muted">
-        Ich bin bei
-        <select
-          value={shop ?? ""}
-          onChange={(e) => choose((e.target.value || null) as StoreId | null)}
-          className="rounded-lg border border-line bg-white py-2 pl-2.5 pr-1 text-[16px] font-medium text-ink"
-        >
-          <option value="">egal</option>
-          {STORES.map((s) => (
-            <option key={s.id} value={s.id}>
-              {s.name}
-            </option>
-          ))}
-        </select>
-      </label>
+      <ShopButtons />
 
       <input
         ref={fileRef}
@@ -299,7 +269,7 @@ export default function Scanner() {
 
       {error && <Notice error>{error}</Notice>}
       {result && view && (
-        <div ref={resultRef} className={`scroll-mt-4 transition-opacity ${looking ? "opacity-50" : ""}`}>
+        <div ref={resultRef} className={`scroll-mt-[104px] transition-opacity ${looking ? "opacity-50" : ""}`}>
           <FoundPanel products={view} sureByCode={sureByCode} shop={shop} found={result} onPick={pick} />
         </div>
       )}

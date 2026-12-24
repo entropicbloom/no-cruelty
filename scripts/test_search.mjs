@@ -22,7 +22,7 @@ try {
     writeFileSync(join(dir, `${f}.mjs`), js.replace(/from "\.\/(base|search)"/g, 'from "./$1.mjs"'));
   }
   const load = (f) => import(pathToFileURL(join(dir, `${f}.mjs`)).href);
-  const { search, distance } = await load("search");
+  const { search, searchIn, distance } = await load("search");
   const shop = await load("shop");
   const index = Object.fromEntries(shop.STORES.map((s) => [s.id, shop.searchIndex(s.id)]));
   const find = (store, q) => search(index[store], q);
@@ -36,6 +36,17 @@ try {
   ok(new Set([...shop.CATEGORIES.map((c) => c.id), ...shop.CATEGORIES.flatMap((c) => (c.sorts ?? []).map((s) => s.id))]).size ===
      shop.CATEGORIES.reduce((n, c) => n + 1 + (c.sorts?.length ?? 0), 0), "category and sort ids are unique");
   ok(shop.catalog.items.every((i) => (i.sorts ?? []).every((s) => shop.getView(s)?.sort)), "every sort of an item exists in the taxonomy");
+
+  // the start page: one index over all shops, the chosen shop filters it
+  const everywhere = { cats: {}, sorts: {}, items: shop.STORES.flatMap((s) => index[s.id].items.map((i) => ({ ...i, s: s.id }))) };
+  const free = searchIn(everywhere, null, "cervelas"), atCoop = searchIn(everywhere, "coop", "cervelas");
+  ok(new Set(free.here.items.map((i) => i.s)).size > 3 && !free.elsewhere, "no shop chosen: all shops");
+  ok(atCoop.here.items.length > 0 && atCoop.here.items.every((i) => i.s === "coop") && !atCoop.elsewhere, "a chosen shop: only that shop");
+  const other = searchIn(everywhere, "coop", "Milbona");
+  ok(!other.here.items.length && other.elsewhere?.items.some((i) => i.s === "lidl"), "nothing at Coop: what others have is offered, no similar spelling instead");
+  ok(!searchIn(everywhere, "coop", "xyzzyq").elsewhere, "nothing anywhere: nothing offered");
+  const typo = searchIn(everywhere, "coop", "cervleas");
+  ok(typo.here.corrected && typo.here.items.every((i) => i.s === "coop") && !typo.elsewhere, "a typo stays in the chosen shop");
 
   // the searches reported as missing on 2026-12-17
   ok(sort(find("coop", "Brie"), "brie"), "Coop: Brie has its own ranking");

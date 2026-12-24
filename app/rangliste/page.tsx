@@ -2,8 +2,10 @@ import Link from "next/link";
 import { CategoryGlyph } from "../../components/Animals";
 import BackLink from "../../components/BackLink";
 import { ScoreBox } from "../../components/ScoreBox";
+import { STORE_LOGO } from "../../components/StoreLogos";
 import { OVERALL, named, others, overallView, slugOf } from "../../lib/overall";
 import { SITE_NAME, pageMetadata } from "../../lib/seo";
+import { STORES } from "../../lib/shop";
 
 export const metadata = pageMetadata({
   title: `Ranglisten über alle Läden · ${SITE_NAME}`,
@@ -17,9 +19,24 @@ export default function OverallIndex() {
   return (
     <main className="mx-auto w-full max-w-md px-5 pb-16 pt-4">
       <BackLink href="/">Start</BackLink>
-      <h1 className="mt-2 text-[32px] font-semibold leading-none tracking-[-0.02em]">Alle Läden im Vergleich</h1>
-      <p className="mt-3 text-[15px] leading-snug text-muted">Das Beste pro Produktgruppe bei Migros, Coop, Aldi, Lidl und Denner.</p>
-      <ul className="mt-4 divide-y divide-line">
+      <h1 className="mt-2 text-[32px] font-semibold leading-none tracking-[-0.02em]">Ranglisten</h1>
+      <nav aria-labelledby="laden" className="mt-6">
+        <h2 id="laden" className="text-[15px] font-medium text-muted">
+          Ein Laden, alle Produkte
+        </h2>
+        <ul className="mt-2 grid grid-cols-6 gap-2">
+          {STORES.map((s, i) => (
+            <li key={s.id} className={i < 2 ? "col-span-3" : "col-span-2"}>
+              <Link href={`/${s.id}`} className="flex h-[60px] items-center justify-center rounded-2xl bg-white px-3 active:translate-y-px">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={STORE_LOGO[s.id]} alt={s.name} className="max-h-[34px] max-w-[80%] object-contain" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
+      <h2 className="mt-9 text-[15px] font-medium text-muted">Alle Läden im Vergleich, das Beste pro Gruppe</h2>
+      <ul className="mt-1 divide-y divide-line">
         {OVERALL.map((c) => {
           const { best } = overallView(c.id)!;
           return (

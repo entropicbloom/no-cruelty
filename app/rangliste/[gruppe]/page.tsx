@@ -46,7 +46,7 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
 
   return (
     <main className="mx-auto w-full max-w-md px-5 pb-16 pt-4">
-      <BackLink href="/rangliste">Alle Läden</BackLink>
+      <BackLink href="/rangliste">Ranglisten</BackLink>
       <header className="mt-2 flex items-center justify-between gap-4">
         <h1 className="hyphens-auto text-[32px] font-semibold leading-none tracking-[-0.02em]">{view.name} nach Tierwohl</h1>
         <CategoryGlyph animal={view.animal} product={view.product} size={60} />

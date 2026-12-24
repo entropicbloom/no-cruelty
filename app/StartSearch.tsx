@@ -5,7 +5,8 @@ import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import type { ScanProduct } from "@/lib/products";
 import { STORE_LOGO } from "../components/StoreLogos";
 import { getStore, norm, type StoreId } from "../lib/base";
-import { search, type SearchIndex, type SearchItem } from "../lib/search";
+import { searchIn, type SearchIndex, type SearchItem } from "../lib/search";
+import { useShop } from "../lib/useShop";
 import { Score } from "./[store]/CategoryPicker";
 
 const FIRST = 8;
@@ -14,12 +15,15 @@ type Item = SearchItem & { s: StoreId };
 /** What was typed, for the way back from a product */
 let lastQuery = "";
 
-/** Text search over all shops. The index is that of the scanner (about 0.4 MB compressed), loaded when the field is used. */
+/** Text search in the chosen shop, else over all of them. The index is that of the scanner (about 0.4 MB compressed), loaded when the field is used. */
 export default function StartSearch() {
   const [index, setIndex] = useState<SearchIndex | null>(null);
   const [failed, setFailed] = useState(false);
   const [q, setQ] = useState(lastQuery);
   const [all, setAll] = useState(false);
+  const shop = useShop();
+  /** the words and the shop for which the visitor asked for the other shops too */
+  const [wide, setWide] = useState("");
   const query = useDeferredValue(q);
   const typed = query.trim().length > 1;
 
@@ -43,8 +47,14 @@ export default function StartSearch() {
     if (q) void load();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q]);
-  const r = useMemo(() => (index && typed ? search(index, query) : null), [index, typed, query]);
+  const found = useMemo(() => (index && typed ? searchIn(index, shop, query) : null), [index, typed, shop, query]);
+  const key = `${shop} ${query}`;
+  const others = found?.elsewhere && wide !== key ? found.elsewhere.items.length : 0;
+  const r = found && (found.elsewhere && !others ? found.elsewhere : found.here);
   const items = (r?.items ?? []) as Item[];
+  const name = shop && getStore(shop)?.name;
+  // the logo says nothing new when every hit is from the chosen shop
+  const logos = !shop || !!found?.elsewhere;
 
   return (
     <section aria-label="Suche">
@@ -63,20 +73,30 @@ export default function StartSearch() {
             setAll(false);
           }}
           autoComplete="off"
-          placeholder="Oder Produkt suchen"
+          placeholder={name ? `Oder bei ${name} suchen` : "Oder in allen Läden suchen"}
           className="search-input w-full bg-transparent text-[18px] outline-none placeholder:text-muted"
         />
       </label>
       {typed && failed && <p className="mt-4 text-[15px] text-muted">Die Suche konnte nicht geladen werden. Bitte nochmals tippen.</p>}
       {r && r.corrected && <p className="mt-4 text-[15px] text-muted">Nichts zu «{query.trim()}». Ähnlich geschrieben:</p>}
-      {r && items.length === 0 && <p className="mt-4 text-[15px] text-muted">Zu «{query.trim()}» haben wir nichts erfasst.</p>}
+      {others > 0 && (
+        <p className="mt-4 text-[15px] text-muted">
+          Bei {name} nichts zu «{query.trim()}».{" "}
+          <button type="button" onClick={() => setWide(key)} className="py-1 text-ink underline decoration-line underline-offset-2">
+            {others === 1 ? "Ein Treffer" : `${others} Treffer`} in anderen Läden
+          </button>
+        </p>
+      )}
+      {r && !others && items.length === 0 && <p className="mt-4 text-[15px] text-muted">Zu «{query.trim()}» haben wir nichts erfasst.</p>}
       {items.length > 0 && (
         <ul className="mt-1 divide-y divide-line">
           {(all ? items.slice(0, 100) : items.slice(0, FIRST)).map((it) => (
             <li key={it.id}>
               <Link href={`/${it.s}/${it.cat}#${it.id}`} className="flex items-center gap-3 py-3">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={STORE_LOGO[it.s]} alt={getStore(it.s)?.name} className="h-5 w-12 shrink-0 object-contain object-left" />
+                {logos && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={STORE_LOGO[it.s]} alt={getStore(it.s)?.name} className="h-5 w-12 shrink-0 object-contain object-left" />
+                )}
                 <span className="min-w-0 flex-1 text-[16.5px] font-medium leading-snug">{it.label}</span>
                 <Score it={it} />
               </Link>

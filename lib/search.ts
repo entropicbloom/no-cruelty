@@ -12,6 +12,7 @@ export interface SearchItem {
   g?: Grade | null;
   p?: number | null;
   a?: number | null;
+  /** the shop, only in an index over all shops */ s?: string;
 }
 export interface SearchIndex {
   /** Number of entries per category and per sort */
@@ -118,4 +119,17 @@ export function search(index: SearchIndex, query: string): SearchResult {
   if (fixed.join(" ") === toks.join(" ")) return direct;
   const r = run(index, fixed);
   return found(r) ? { ...r, corrected: fixed.join(" ") } : direct;
+}
+
+/**
+ * Search over all shops, or only the chosen one. When that shop has nothing for the words as typed and others do,
+ * `elsewhere` holds what they have: to be offered, not shown unasked. It goes before a similar spelling in the chosen shop.
+ */
+export function searchIn(index: SearchIndex, shop: string | null, query: string): { here: SearchResult; elsewhere: SearchResult | null } {
+  if (!shop) return { here: search(index, query), elsewhere: null };
+  const here = search({ ...index, items: index.items.filter((i) => i.s === shop) }, query);
+  if (here.items.length && !here.corrected) return { here, elsewhere: null };
+  const all = search(index, query);
+  if (!all.items.length || (all.corrected && here.items.length)) return { here, elsewhere: null };
+  return { here: { cats: [], sorts: [], items: [] }, elsewhere: all };
 }
