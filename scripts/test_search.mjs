@@ -45,6 +45,14 @@ try {
   const other = searchIn(everywhere, "coop", "Milbona");
   ok(!other.here.items.length && other.elsewhere?.items.some((i) => i.s === "lidl"), "nothing at Coop: what others have is offered, no similar spelling instead");
   ok(!searchIn(everywhere, "coop", "xyzzyq").elsewhere, "nothing anywhere: nothing offered");
+  for (const [shopId, q, right] of [["denner", "jogurt", /joghurt/i], ["migros", "poulett", /poulet/i], ["migros", "lachss", /lachs/i]]) {
+    const r = searchIn(everywhere, shopId, q);
+    ok(r.here.corrected && r.here.items.length > 5 && right.test(r.here.items[0].label + r.here.items[0].t), `${q} at ${shopId}: similar spelling in that shop, too`);
+  }
+  for (const [shopId, q] of [["lidl", "patete"], ["aldi", "brcokli"], ["coop", "Milbona"], ["denner", "jogurt"]]) {
+    const r = searchIn(everywhere, shopId, q);
+    ok(!r.elsewhere || r.elsewhere.items.every((i) => i.s !== shopId), `${q}: «in anderen Läden» never counts ${shopId}`);
+  }
   const typo = searchIn(everywhere, "coop", "cervleas");
   ok(typo.here.corrected && typo.here.items.every((i) => i.s === "coop") && !typo.elsewhere, "a typo stays in the chosen shop");
 

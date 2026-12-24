@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useDeferredValue, useEffect, useMemo, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import type { ScanProduct } from "@/lib/products";
 import { STORE_LOGO } from "../components/StoreLogos";
 import { getStore, norm, type StoreId } from "../lib/base";
@@ -12,8 +12,9 @@ import { Score } from "./[store]/CategoryPicker";
 const FIRST = 8;
 type Item = SearchItem & { s: StoreId };
 
-/** What was typed, for the way back from a product */
+/** What was typed, and whether the other shops were asked for, for the way back from a product */
 let lastQuery = "";
+let lastWide = "";
 
 /** Text search in the chosen shop, else over all of them. The index is that of the scanner (about 0.4 MB compressed), loaded when the field is used. */
 export default function StartSearch() {
@@ -23,7 +24,8 @@ export default function StartSearch() {
   const [all, setAll] = useState(false);
   const shop = useShop();
   /** the words and the shop for which the visitor asked for the other shops too */
-  const [wide, setWide] = useState("");
+  const [wide, setWide] = useState(lastWide);
+  const listRef = useRef<HTMLUListElement | null>(null);
   const query = useDeferredValue(q);
   const typed = query.trim().length > 1;
 
@@ -44,9 +46,10 @@ export default function StartSearch() {
   }
   useEffect(() => {
     lastQuery = q;
+    lastWide = wide;
     if (q) void load();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [q]);
+  }, [q, wide]);
   const found = useMemo(() => (index && typed ? searchIn(index, shop, query) : null), [index, typed, shop, query]);
   const key = `${shop} ${query}`;
   const others = found?.elsewhere && wide !== key ? found.elsewhere.items.length : 0;
@@ -54,7 +57,7 @@ export default function StartSearch() {
   const items = (r?.items ?? []) as Item[];
   const name = shop && getStore(shop)?.name;
   // the logo says nothing new when every hit is from the chosen shop
-  const logos = !shop || !!found?.elsewhere;
+  const logos = !shop || r !== found?.here;
 
   return (
     <section aria-label="Suche">
@@ -78,18 +81,22 @@ export default function StartSearch() {
         />
       </label>
       {typed && failed && <p className="mt-4 text-[15px] text-muted">Die Suche konnte nicht geladen werden. Bitte nochmals tippen.</p>}
-      {r && r.corrected && <p className="mt-4 text-[15px] text-muted">Nichts zu «{query.trim()}». Ähnlich geschrieben:</p>}
       {others > 0 && (
         <p className="mt-4 text-[15px] text-muted">
           Bei {name} nichts zu «{query.trim()}».{" "}
-          <button type="button" onClick={() => setWide(key)} className="py-1 text-ink underline decoration-line underline-offset-2">
+          <button type="button" onClick={() => {
+              setWide(key);
+              // the button goes away: the list takes the focus
+              requestAnimationFrame(() => listRef.current?.focus());
+            }} className="py-1 text-ink underline decoration-line underline-offset-2">
             {others === 1 ? "Ein Treffer" : `${others} Treffer`} in anderen Läden
           </button>
         </p>
       )}
       {r && !others && items.length === 0 && <p className="mt-4 text-[15px] text-muted">Zu «{query.trim()}» haben wir nichts erfasst.</p>}
+      {r?.corrected && items.length > 0 && <p className="mt-4 text-[15px] text-muted">{others ? "Ähnlich geschrieben:" : `Nichts zu «${query.trim()}». Ähnlich geschrieben:`}</p>}
       {items.length > 0 && (
-        <ul className="mt-1 divide-y divide-line">
+        <ul ref={listRef} tabIndex={-1} aria-label="Treffer" className="mt-1 divide-y divide-line outline-none">
           {(all ? items.slice(0, 100) : items.slice(0, FIRST)).map((it) => (
             <li key={it.id}>
               <Link href={`/${it.s}/${it.cat}#${it.id}`} className="flex items-center gap-3 py-3">
