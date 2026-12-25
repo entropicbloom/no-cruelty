@@ -10,7 +10,7 @@ import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { AnimalGlyph, CameraIcon } from "../components/Animals";
 import { FishSigns } from "@/components/FishSigns";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
-import { AllOf, Arrow, BothRules, Position, Suggest } from "../components/Compare";
+import { AllOf, Arrow, BothRules, Position, SideBySide, Suggest } from "../components/Compare";
 import { ScoreBox } from "../components/ScoreBox";
 import { CATEGORIES, GRADE_NAMES, OUR_CALL, getStore, getView, ratedAnimal, welfareScore, type Grade, type StoreId } from "../lib/base";
 import gear from "@/data/gear.json";
@@ -434,12 +434,22 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
     const offer = better && { ...offerOf(better, first.article), shop: better.product.s === p.s ? undefined : getStore(better.product.s)!.name };
     // what is no longer sold is not among those compared: it cannot be the best of them
     const shown = shownStanding(at, offer), sureValue = p.k !== "floor" && p.k !== "estimate" && !p.gone;
+    // side by side says it all: the line with all values and the reasons stay on its card, a tap on the left side
+    const pair = !!offer && offer.p != null && p.p != null && !p.gone;
     return (
       <div className="flex flex-col gap-3">
         {elsewhere}
         <div className="overflow-hidden rounded-2xl border border-ink/30 bg-white">
-          <ProductCard hit={first} big chosen={chosen} />
-          {offer && <Suggest offer={offer} />}
+          {pair ? (
+            <SideBySide offer={offer!} href={linkTo(p, first.article)} name={first.article} box={<ScoreBox grade={p.g} points={p.p} floor={p.k === "floor"} estimate={p.k === "estimate"} big bare />}>
+              {firstWord(first.article) !== firstWord(p.l) && <span className="block text-[13.5px] leading-snug text-muted">{p.l}</span>}
+              {(p.k === "estimate" || p.k === "floor") && <span className="block text-[13.5px] leading-snug text-muted">{p.k === "floor" ? MINIMUM : OUR_CALL}</span>}
+              {p.s !== chosen && <span className="block text-[13.5px] leading-snug text-muted">{getStore(p.s)?.name}</span>}
+            </SideBySide>
+          ) : (
+            <ProductCard hit={first} big chosen={chosen} />
+          )}
+          {offer && !pair && <Suggest offer={offer} />}
           {p.fo && (
             <BothRules
               offers={p.fo.flatMap(([id, name]) => {
@@ -448,9 +458,9 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
               })}
             />
           )}
-          {shown && <Position at={shown} store={p.s} value={welfareScore(p.p!)} sure={sureValue} animal={ratedAnimal(p.c, p.sp, p.k)} />}
+          {shown && !pair && <Position at={shown} store={p.s} value={welfareScore(p.p!)} sure={sureValue} animal={ratedAnimal(p.c, p.sp, p.k)} />}
           {at ? <AllOf store={p.s} view={at.view} name={at.name} /> : p.f && !p.gone && <AllOf store={p.s} view={pageOf(p, first.article)} name={getView(pageOf(p, first.article))!.name} />}
-          {!p.gone && (
+          {!p.gone && !pair && (
             <Link href={linkTo(p, first.article)} className="flex items-center gap-3 border-t border-line px-4 py-3 text-[15px] text-muted active:translate-y-px">
               <span className="flex-1">{p.p != null && p.k !== "none" ? "Warum dieser Wert?" : "Mehr zu diesem Produkt"}</span>
               <Arrow />
@@ -533,6 +543,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
   );
 }
 
+const MINIMUM = "Mindestwert, kann höher sein";
 const firstWord = (s: string) => s.toLowerCase().split(/[\s-]/)[0];
 
 /** A product of the rankings: leads to its place there, where reasons and sources stand. Says only what helps in front of the shelf. */
@@ -540,7 +551,7 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
   const p = hit.product.k === "none" ? { ...hit.product, p: undefined, f: undefined, g: undefined } : hit.product;
   const floor = p.k === "floor", estimate = p.k === "estimate";
   const value = p.p ?? null;
-  const word = estimate ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Kein Tierwohl-Wert" : floor ? "Mindestwert, kann höher sein" : null;
+  const word = estimate ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Kein Tierwohl-Wert" : floor ? MINIMUM : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
   const Body = p.gone || big ? "div" : "span"; // the folded part of a `gone` card is no inline content
   const body = (

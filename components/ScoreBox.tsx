@@ -12,6 +12,7 @@ export function ScoreBox({
   estimate = false,
   big = false,
   opens = false,
+  bare = false,
 }: {
   grade?: Grade | null;
   points?: number | null;
@@ -19,6 +20,7 @@ export function ScoreBox({
   estimate?: boolean;
   /** with its scale: on the card of a scan */ big?: boolean;
   /** in the head of a card (`group/card`): small, big when it is opened */ opens?: boolean;
+  /** big without its scale: next to a second value */ bare?: boolean;
 }) {
   const size = big ? "h-[68px] w-[68px]" : opens ? "h-11 w-[54px] group-open/card:h-[68px] group-open/card:w-[68px]" : "h-11 w-[54px]";
   if (points == null) {
@@ -34,7 +36,7 @@ export function ScoreBox({
         {(floor || estimate) && <span className="mr-[0.14em] text-[0.8em]">{floor ? "≥" : "≈"}</span>}
         {welfareScore(points)}
       </span>
-      {big ? <span className="mt-0.5 text-[11px]">von 100</span> : opens ? <span className="mt-0.5 hidden text-[11px] group-open/card:block">von 100</span> : <span className="sr-only"> von 100</span>}
+      {big && !bare ? <span className="mt-0.5 text-[11px]">von 100</span> : opens ? <span className="mt-0.5 hidden text-[11px] group-open/card:block">von 100</span> : <span className="sr-only"> von 100</span>}
     </span>
   );
 }

@@ -13,6 +13,9 @@ const config: Config = {
         sheet: "#f6f8f2",
         muted: "#5d6a61",
         line: "#cdd4c6",
+        /** an alternative next to the scanned product */
+        alt: "#2b6432",
+        altbg: "#eef4ea",
         g1: "#3b7a3a",
         g2: "#86861c",
         g3: "#b5682b",

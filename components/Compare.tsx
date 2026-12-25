@@ -39,9 +39,9 @@ export function Position({ at, store, value, sure, animal }: { at: Standing; sto
 }
 
 /** The pack as it stands on the shelf, else the logo it carries, else nothing. Credit and licence of the photo stand on the product's own card. */
-function Look({ offer }: { offer: Offer }) {
+function Look({ offer, small }: { offer: Offer; small?: boolean }) {
   // eslint-disable-next-line @next/next/no-img-element
-  if (offer.img) return <img src={`/products/${offer.img[0]}.webp`} alt={`Packung: ${offer.img[3]}`} width={offer.img[1]} height={offer.img[2]} loading="lazy" className="h-24 w-20 shrink-0 rounded-md object-contain" />;
+  if (offer.img) return <img src={`/products/${offer.img[0]}.webp`} alt={`Packung: ${offer.img[3]}`} width={offer.img[1]} height={offer.img[2]} loading="lazy" className={`${small ? "h-[76px] w-[62px]" : "h-24 w-20"} shrink-0 rounded-md object-contain`} />;
   return labelLogoFor(offer) ? <LabelLogo item={offer} size={44} /> : null;
 }
 
@@ -58,6 +58,55 @@ export function Suggest({ offer, head = "Höherer Wert", plain }: { offer: Offer
       <Look offer={offer} />
       <Arrow />
     </Link>
+  );
+}
+
+/** «Alternative bei Coop»: the word that says it is another product */
+const Alternative = ({ offer }: { offer: Offer }) => (
+  <span className="font-semibold text-alt">
+    Alternative{offer.shop && ` bei ${offer.shop}`}
+    <span className="sr-only">, höherer Wert: </span>
+  </span>
+);
+
+/** Under a scan: this product on the left, the alternative on the right. Each leads to its card, where reasons and sources stand. */
+export function SideBySide({ offer, href, box, name, children }: { offer: Offer; /** card of the scanned one */ href: string; /** value of the scanned one */ box: React.ReactNode; name: string; /** small lines below its name */ children?: React.ReactNode }) {
+  const side = "flex min-w-0 flex-1 flex-col gap-2 p-3 [hyphens:auto] [overflow-wrap:anywhere]", title = "text-[16.5px] font-medium leading-snug";
+  return (
+    <div className="flex" lang="de">
+      <Link href={href} className={`${side} active:translate-y-px`}>
+        <span className="text-[13.5px] leading-snug text-muted">Dieses Produkt</span>
+        <span className="flex h-[76px] items-start">{box}</span>
+        <span>
+          <span className={title}>
+            {name}{" "}
+            <span className="inline-block align-[-1px]">
+              <Arrow />
+            </span>
+          </span>
+          {children}
+          <span className="sr-only">, Begründung und Quellen</span>
+        </span>
+      </Link>
+      <Link href={offer.href} className={`${side} border-l border-line bg-altbg active:translate-y-px`}>
+        <span className="text-[13.5px] leading-snug">
+          <Alternative offer={offer} />
+        </span>
+        <span className="flex h-[76px] items-start justify-between gap-2">
+          <ScoreBox grade={offer.g} points={offer.p} floor={offer.k === "floor"} big bare />
+          <Look offer={offer} small />
+        </span>
+        <span>
+          <span className={title}>
+            {offer.name}{" "}
+            <span className="inline-block align-[-1px]">
+              <Arrow />
+            </span>
+          </span>
+          {offer.of && <span className="block text-[13.5px] leading-snug text-muted">{offer.of}</span>}
+        </span>
+      </Link>
+    </div>
   );
 }
 
