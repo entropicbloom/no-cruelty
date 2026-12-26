@@ -1677,10 +1677,10 @@
     }
    ],
    "image": {
-    "ean": "7613404859117",
-    "name": "6 Schweizer Bio-Eier",
+    "ean": "7613404859124",
+    "name": "4 Schweizer Bio-Eier",
     "w": 192,
-    "h": 119
+    "h": 180
    }
   },
   {
@@ -8441,7 +8441,7 @@
     "ean": "4056489975052",
     "name": "Bio Weiderind Hackfleisch",
     "w": 192,
-    "h": 250
+    "h": 147
    }
   },
   {
@@ -11633,13 +11633,7 @@
      "name": "THOMY Bio Mayonnaise",
      "url": "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/mayonnaise/thomy-bio-mayonnaise/p/7050379"
     }
-   ],
-   "image": {
-    "ean": "7613034468086",
-    "name": "Thomy Bio Mayo",
-    "w": 110,
-    "h": 260
-   }
+   ]
   },
   {
    "id": "coa484be67",
@@ -34653,13 +34647,7 @@
      "name": "Bio Vacherin Mont Dor Klein",
      "url": "https://www.migros.ch/de/product/210526903000"
     }
-   ],
-   "image": {
-    "ean": "2157725012554",
-    "name": "Vacherin Mont-d'Or",
-    "w": 192,
-    "h": 95
-   }
+   ]
   },
   {
    "id": "mic2cb5451",
@@ -54658,13 +54646,7 @@
      "name": "Cipollata",
      "url": "https://www.migros.ch/de/product/230114080020"
     }
-   ],
-   "image": {
-    "ean": "7613269132271",
-    "name": "Cipollata",
-    "w": 163,
-    "h": 260
-   }
+   ]
   },
   {
    "id": "mi6980299c",
@@ -94207,13 +94189,7 @@
      "name": "Branches classic",
      "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16787/s/branches-classic-5112010/category/66/"
     }
-   ],
-   "image": {
-    "ean": "7613031084814",
-    "name": "Schweizer Alpenmilchschokolade",
-    "w": 192,
-    "h": 105
-   }
+   ]
   },
   {
    "id": "lif0a5d4f0",
@@ -95137,13 +95113,7 @@
    "sorts": [
     "milchschokolade"
    ],
-   "search": "Cailler Air 100 g",
-   "image": {
-    "ean": "7613031084814",
-    "name": "Schweizer Alpenmilchschokolade",
-    "w": 192,
-    "h": 105
-   }
+   "search": "Cailler Air 100 g"
   },
   {
    "id": "de160f3292",
@@ -152346,7 +152316,7 @@
     "ean": "8445291679030",
     "name": "Branches Crunchy Caramel",
     "w": 192,
-    "h": 144
+    "h": 256
    }
   },
   {
@@ -152498,13 +152468,7 @@
      "name": "Cailler Joy assortiert",
      "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/schokolade-suessigkeiten/schokoladen-pralinen/pralinen-kugeln-carres/cailler-joy-assortiert/p/7553384"
     }
-   ],
-   "image": {
-    "ean": "8445290683144",
-    "name": "Ambassador",
-    "w": 184,
-    "h": 260
-   }
+   ]
   },
   {
    "id": "co8ef51cb7",
@@ -152566,8 +152530,8 @@
    "image": {
     "ean": "7610008641001",
     "name": "Torino Lait",
-    "w": 157,
-    "h": 260
+    "w": 192,
+    "h": 116
    }
   },
   {
