@@ -361,7 +361,7 @@ ${listingText}
 
 ## Fotos
 
-Die Packungsfotos der Website und die Namen zu weiteren Strichcodes (/strichcodes/) stammen von Open Food Facts (https://ch.openfoodfacts.org/). Daten: Open Database License (https://opendatacommons.org/licenses/odbl/1-0/). Fotos: Lizenz CC BY-SA 3.0, verkleinert und wo nötig gedreht; die kleinen Fassungen stehen unter derselben Lizenz.
+Die Packungsfotos der Website und die Namen zu weiteren Strichcodes (/strichcodes/) stammen von Open Food Facts (https://ch.openfoodfacts.org/). Daten: Open Database License (https://opendatacommons.org/licenses/odbl/1-0/). Fotos: Lizenz CC BY-SA 3.0, verkleinert und wo nötig gedreht oder zugeschnitten; die kleinen Fassungen stehen unter derselben Lizenz.
 
 Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner, dem STS oder einem Label. Labels, die wir in diesen Läden nicht gefunden haben, nennen wir allein nach ihrer Bewertung, ohne Bezahlung. Quellcode, Build-Skripte und alle Korrekturen: ${REPO}`,
 );

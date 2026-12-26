@@ -1,5 +1,5 @@
 {
- "about": "Pack photos from Open Food Facts (https://world.openfoodfacts.org/product/<ean>), licence CC BY-SA 3.0, turned upright and scaled down to public/products/<ean>.webp. One per entry, chosen by looking at each photo on 2026-12-22. `taken`: month of the newest photo of the product there (dump of December 2026); a suggestion shows none from before 2022. `offer: false`: right entry, but no help to find the product on the shelf (seen one by one on 2026-12-25).",
+ "about": "Pack photos from Open Food Facts (https://world.openfoodfacts.org/product/<ean>), licence CC BY-SA 3.0, turned upright and scaled down to public/products/<ean>.webp. One per entry, chosen by looking at each photo on 2026-12-22. `taken`: month of the newest photo of the product there (dump of December 2026); a suggestion shows none from before 2022. `offer: false`: right entry, but no help to find the product on the shelf (seen one by one on 2026-12-25). Added on 2026-12-26 for products shown as a suggestion: the original photos of the same product pages from the Open Food Facts images dataset (https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/), same licence, cropped to the pack.",
  "entries": {
   "al013de2fb": {
    "ean": "4061462875960",
@@ -371,6 +371,13 @@
    "w": 192,
    "h": 101,
    "taken": "2025-06"
+  },
+  "al35f797d8": {
+   "ean": "2801371001966",
+   "name": "Saftplätzli vom Weiderind",
+   "w": 150,
+   "h": 260,
+   "taken": "2025-11"
   },
   "al365225f8": {
    "ean": "4069366312017",
@@ -1576,6 +1583,27 @@
    "h": 260,
    "taken": "2023-08"
   },
+  "alff56bfb3": {
+   "ean": "4061463864611",
+   "name": "Hüttenkäse Nature",
+   "w": 192,
+   "h": 183,
+   "taken": "2025-12"
+  },
+  "alffb59674": {
+   "ean": "0290490024642",
+   "name": "Bio Mayonnaise",
+   "w": 93,
+   "h": 260,
+   "taken": "2026-04"
+  },
+  "co0055e38f": {
+   "ean": "7613034468086",
+   "name": "Thomy Bio Mayo",
+   "w": 110,
+   "h": 260,
+   "taken": "2022-08"
+  },
   "co00646888": {
    "ean": "7627537676084",
    "name": "Bio Gnocchi Di Patate",
@@ -1900,11 +1928,18 @@
    "taken": "2026-11"
   },
   "co0cf30f1e": {
-   "ean": "7610900228065",
-   "name": "Toast'n'burger",
+   "ean": "7611700004217",
+   "name": "Toast Schmelzkäse",
    "w": 192,
-   "h": 256,
-   "taken": "2019-07"
+   "h": 179,
+   "taken": "2026-10"
+  },
+  "co0d033ef2": {
+   "ean": "7610042061766",
+   "name": "Crème saveur vanille",
+   "w": 142,
+   "h": 260,
+   "taken": "2024-05"
   },
   "co0d1ec05b": {
    "ean": "7614800994242",
@@ -2187,6 +2222,13 @@
    "h": 188,
    "taken": "2024-03"
   },
+  "co1ab8968f": {
+   "ean": "7610849681860",
+   "name": "St. Galler Spezialschüblig",
+   "w": 120,
+   "h": 260,
+   "taken": "2022-05"
+  },
   "co1ad138f2": {
    "ean": "7613413496853",
    "name": "Chalet Burger",
@@ -2355,6 +2397,13 @@
    "h": 260,
    "taken": "2025-09"
   },
+  "co23fca831": {
+   "ean": "7610849861200",
+   "name": "Bio Hörnli",
+   "w": 143,
+   "h": 260,
+   "taken": "2022-01"
+  },
   "co2433c66b": {
    "ean": "7613331946249",
    "name": "-70% Fat Cervelas",
@@ -2424,6 +2473,13 @@
    "w": 172,
    "h": 260,
    "taken": "2026-07"
+  },
+  "co273d670a": {
+   "ean": "7610502123393",
+   "name": "Chickpic",
+   "w": 192,
+   "h": 256,
+   "taken": "2022-05"
   },
   "co285eee14": {
    "ean": "7627534916657",
@@ -4001,6 +4057,13 @@
    "h": 190,
    "taken": "2021-04"
   },
+  "co7965e6af": {
+   "ean": "8445291679030",
+   "name": "Branches Crunchy Caramel",
+   "w": 192,
+   "h": 144,
+   "taken": "2026-03"
+  },
   "co79f8695d": {
    "ean": "7610089074774",
    "name": "Gelatine express",
@@ -4330,6 +4393,20 @@
    "h": 144,
    "taken": "2024-12"
   },
+  "co88071b95": {
+   "ean": "7610008700807",
+   "name": "Ragusa Classique",
+   "w": 134,
+   "h": 260,
+   "taken": "2024-12"
+  },
+  "co8825e7bb": {
+   "ean": "7610026007636",
+   "name": "Lasagne Verdi Bolognese",
+   "w": 192,
+   "h": 151,
+   "taken": "2022-12"
+  },
   "co88a19e0d": {
    "ean": "2111044004553",
    "name": "Terrine aux Morilles",
@@ -4434,6 +4511,13 @@
    "w": 192,
    "h": 145,
    "taken": "2022-11"
+  },
+  "co8ef51cb7": {
+   "ean": "7610008641001",
+   "name": "Torino Lait",
+   "w": 157,
+   "h": 260,
+   "taken": "2024-01"
   },
   "co8fe770a8": {
    "ean": "0581943009508",
@@ -5303,6 +5387,13 @@
    "w": 192,
    "h": 242,
    "taken": "2025-08"
+  },
+  "cobb09ebdb": {
+   "ean": "8445290683144",
+   "name": "Ambassador",
+   "w": 184,
+   "h": 260,
+   "taken": "2024-01"
   },
   "cobb62d092": {
    "ean": "7610807122039",
@@ -6202,12 +6293,11 @@
    "taken": "2022-06"
   },
   "coefba3808": {
-   "ean": "7627536629067",
-   "name": "Chicken satay bowl",
-   "w": 192,
-   "h": 231,
-   "taken": "2025-03",
-   "offer": false
+   "ean": "7613356147065",
+   "name": "Fairtrade Chicken Satay",
+   "w": 143,
+   "h": 260,
+   "taken": "2025-08"
   },
   "coefd65158": {
    "ean": "5202425000022",
@@ -6461,6 +6551,13 @@
    "h": 144,
    "taken": "2018-06"
   },
+  "cofad045eb": {
+   "ean": "7627536607874",
+   "name": "Bio Cottage Cheese",
+   "w": 192,
+   "h": 180,
+   "taken": "2024-08"
+  },
   "cofbde6022": {
    "ean": "8711327386334",
    "name": "Peanut Butter Ice Cream with Sweet & Salty Pretzel Swirls & Brownie Pieces",
@@ -6523,6 +6620,13 @@
    "w": 192,
    "h": 108,
    "taken": "2026-10"
+  },
+  "coff5d0617": {
+   "ean": "7610900232222",
+   "name": "Caffè Latte Balance",
+   "w": 153,
+   "h": 260,
+   "taken": "2026-06"
   },
   "coff6b6610": {
    "ean": "2115221001809",
@@ -6593,6 +6697,13 @@
    "w": 192,
    "h": 94,
    "taken": "2023-05"
+  },
+  "de0700b47f": {
+   "ean": "2265843014203",
+   "name": "Finest Beef Angus",
+   "w": 192,
+   "h": 97,
+   "taken": "2024-12"
   },
   "de0757d112": {
    "ean": "7610029196726",
@@ -6789,6 +6900,13 @@
    "w": 131,
    "h": 260,
    "taken": "2024-01"
+  },
+  "de2ab7d4c2": {
+   "ean": "7610029224078",
+   "name": "Crème Dessert Chocolat",
+   "w": 192,
+   "h": 223,
+   "taken": "2026-05"
   },
   "de2d88ff2d": {
    "ean": "7610029196641",
@@ -7245,6 +7363,13 @@
    "h": 246,
    "taken": "2025-04"
   },
+  "de8c33b6d9": {
+   "ean": "7610026007636",
+   "name": "Lasagne Verdi Bolognese",
+   "w": 192,
+   "h": 151,
+   "taken": "2022-12"
+  },
   "de8c51f865": {
    "ean": "7610502124888",
    "name": "Bündnerfleisch",
@@ -7279,6 +7404,13 @@
    "w": 97,
    "h": 260,
    "taken": "2023-02"
+  },
+  "de945a680e": {
+   "ean": "7613031084814",
+   "name": "Schweizer Alpenmilchschokolade",
+   "w": 192,
+   "h": 105,
+   "taken": "2025-08"
   },
   "de949aec66": {
    "ean": "7610029173468",
@@ -7862,6 +7994,13 @@
    "h": 174,
    "taken": "2024-03"
   },
+  "li1051bfac": {
+   "ean": "2820988003187",
+   "name": "Bio Pouletbrust",
+   "w": 192,
+   "h": 179,
+   "taken": "2026-06"
+  },
   "li10781cac": {
    "ean": "4056489216803",
    "name": "Potqge aux vermicelles et quenelles de viande",
@@ -8185,6 +8324,13 @@
    "h": 150,
    "taken": "2024-01"
   },
+  "li4d87bb46": {
+   "ean": "7613196007451",
+   "name": "Hüttenkäse Nature",
+   "w": 192,
+   "h": 245,
+   "taken": "2022-04"
+  },
   "li4e4645cb": {
    "ean": "20211387",
    "name": "Lasagne alla bolognese",
@@ -8262,6 +8408,13 @@
    "h": 260,
    "taken": "2026-11"
   },
+  "li57282e6f": {
+   "ean": "4056489975052",
+   "name": "Bio Weiderind Hackfleisch",
+   "w": 192,
+   "h": 250,
+   "taken": "2026-07"
+  },
   "li5bd3d24b": {
    "ean": "8719200053939",
    "name": "Rama mit Butter",
@@ -8324,6 +8477,13 @@
    "w": 192,
    "h": 196,
    "taken": "2026-07"
+  },
+  "li69e3dd98": {
+   "ean": "7613031084814",
+   "name": "Schweizer Alpenmilchschokolade",
+   "w": 192,
+   "h": 105,
+   "taken": "2025-08"
   },
   "li6c4975b4": {
    "ean": "4009700037107",
@@ -9116,6 +9276,13 @@
    "h": 260,
    "taken": "2026-11"
   },
+  "lif4efaad0": {
+   "ean": "7610900292837",
+   "name": "Caffè Latte Balance",
+   "w": 125,
+   "h": 260,
+   "taken": "2025-07"
+  },
   "lif6213195": {
    "ean": "4056489313250",
    "name": "Spätzli aux œufs",
@@ -9242,6 +9409,13 @@
    "w": 192,
    "h": 256,
    "taken": "2025-08"
+  },
+  "mi012d0884": {
+   "ean": "2171402005752",
+   "name": "Bio Grana Padano",
+   "w": 146,
+   "h": 260,
+   "taken": "2026-10"
   },
   "mi01e0aa3c": {
    "ean": "8013399180019",
@@ -9453,6 +9627,13 @@
    "w": 192,
    "h": 256,
    "taken": "2025-05"
+  },
+  "mi0bfab98e": {
+   "ean": "2168434004952",
+   "name": "Bio Bündner Bergkäse mild",
+   "w": 179,
+   "h": 260,
+   "taken": "2023-04"
   },
   "mi0c8be903": {
    "ean": "7623186243899",
@@ -9705,6 +9886,13 @@
    "w": 192,
    "h": 256,
    "taken": "2020-09"
+  },
+  "mi17e20348": {
+   "ean": "2157725012554",
+   "name": "Vacherin Mont-d'Or",
+   "w": 192,
+   "h": 95,
+   "taken": "2023-02"
   },
   "mi17f5c326": {
    "ean": "7613404555903",
@@ -10301,6 +10489,13 @@
    "h": 260,
    "taken": "2022-09"
   },
+  "mi38254b9d": {
+   "ean": "2185927007306",
+   "name": "Schweinsgeschnetzeltes",
+   "w": 192,
+   "h": 249,
+   "taken": "2024-09"
+  },
   "mi38a9dc59": {
    "ean": "7613404323274",
    "name": "",
@@ -10623,6 +10818,13 @@
    "h": 121,
    "taken": "2023-02"
   },
+  "mi4afa79fd": {
+   "ean": "2138057006008",
+   "name": "Bio Emmentaler mild",
+   "w": 119,
+   "h": 260,
+   "taken": "2023-08"
+  },
   "mi4b3700a5": {
    "ean": "7623186835490",
    "name": "Risotto Zafferano",
@@ -10707,12 +10909,26 @@
    "h": 144,
    "taken": "2026-05"
   },
+  "mi4f8fe949": {
+   "ean": "8445290560889",
+   "name": "Thomy Bio Mayo",
+   "w": 106,
+   "h": 260,
+   "taken": "2025-10"
+  },
   "mi4fef4ef4": {
    "ean": "4104420037366",
    "name": "Nuss Nougat Creme",
    "w": 192,
    "h": 256,
    "taken": "2024-01"
+  },
+  "mi507fadc3": {
+   "ean": "7613312495100",
+   "name": "Ravioli Napoli",
+   "w": 152,
+   "h": 260,
+   "taken": "2025-11"
   },
   "mi5081a17e": {
    "ean": "7617027153584",
@@ -10741,6 +10957,13 @@
    "w": 128,
    "h": 260,
    "taken": "2022-11"
+  },
+  "mi5307d35d": {
+   "ean": "2184252007500",
+   "name": "Bio Pouletschnitzel",
+   "w": 184,
+   "h": 260,
+   "taken": "2024-01"
   },
   "mi531d7ebf": {
    "ean": "7623186629419",
@@ -11042,6 +11265,13 @@
    "w": 170,
    "h": 260,
    "taken": "2026-05"
+  },
+  "mi6251131e": {
+   "ean": "2170391004609",
+   "name": "Bio Tilsiter Rahm",
+   "w": 186,
+   "h": 260,
+   "taken": "2026-07"
   },
   "mi6341614e": {
    "ean": "7613404179369",
@@ -11351,6 +11581,13 @@
    "h": 260,
    "taken": "2026-08"
   },
+  "mi71de25b8": {
+   "ean": "7613269132271",
+   "name": "Cipollata",
+   "w": 163,
+   "h": 260,
+   "taken": "2024-08"
+  },
   "mi720a971f": {
    "ean": "7613292335687",
    "name": "Party sticks",
@@ -11364,6 +11601,13 @@
    "w": 192,
    "h": 256,
    "taken": "2026-04"
+  },
+  "mi72547092": {
+   "ean": "2170249005055",
+   "name": "Bio Appenzeller mild",
+   "w": 182,
+   "h": 260,
+   "taken": "2025-01"
   },
   "mi72fa77dd": {
    "ean": "7613404555958",
@@ -11652,6 +11896,13 @@
    "h": 101,
    "taken": "2026-05"
   },
+  "mi81473e82": {
+   "ean": "7613312477007",
+   "name": "Choco Cookies",
+   "w": 171,
+   "h": 260,
+   "taken": "2026-04"
+  },
   "mi81608e77": {
    "ean": "7612100907603",
    "name": "ovomaltine CRUNCHY CREAM",
@@ -11686,6 +11937,13 @@
    "w": 155,
    "h": 260,
    "taken": "2021-08"
+  },
+  "mi82c97bf7": {
+   "ean": "7623186551765",
+   "name": "Bio Bratwurst",
+   "w": 165,
+   "h": 260,
+   "taken": "2026-03"
   },
   "mi82d170d1": {
    "ean": "4104420135321",
@@ -12227,6 +12485,13 @@
    "h": 168,
    "taken": "2022-04"
   },
+  "mi9a25ee35": {
+   "ean": "2164759005407",
+   "name": "Hackfleisch gemischt",
+   "w": 192,
+   "h": 225,
+   "taken": "2025-12"
+  },
   "mi9a2ca95f": {
    "ean": "3073780656511",
    "name": "Mini Babybel",
@@ -12240,6 +12505,13 @@
    "w": 109,
    "h": 260,
    "taken": "2022-11"
+  },
+  "mi9a5d02a3": {
+   "ean": "7623186208591",
+   "name": "Appenzeller Mostbröckli",
+   "w": 137,
+   "h": 260,
+   "taken": "2026-07"
   },
   "mi9a788dee": {
    "ean": "7616500130029",
@@ -12353,12 +12625,26 @@
    "h": 256,
    "taken": "2026-04"
   },
+  "mi9f8584aa": {
+   "ean": "7613404859117",
+   "name": "6 Schweizer Bio-Eier",
+   "w": 192,
+   "h": 119,
+   "taken": "2026-02"
+  },
   "mi9fa0920a": {
    "ean": "7610008631002",
    "name": "Kirsch - Schweizer Milchschokolade mit flüssiger Kirschfüllung & Zuckerkruste",
    "w": 192,
    "h": 256,
    "taken": "2024-10"
+  },
+  "mi9fa17837": {
+   "ean": "7613269462682",
+   "name": "Cervelas",
+   "w": 192,
+   "h": 254,
+   "taken": "2024-07"
   },
   "mi9fa9cf8c": {
    "ean": "7623186089817",
@@ -13298,6 +13584,13 @@
    "h": 260,
    "taken": "2026-07"
   },
+  "micb365db6": {
+   "ean": "7613404825259",
+   "name": "Mozzarella Kugel",
+   "w": 192,
+   "h": 169,
+   "taken": "2023-02"
+  },
   "micb61bc1c": {
    "ean": "7610900255825",
    "name": "Benecol ungezuckert",
@@ -13388,6 +13681,13 @@
    "w": 146,
    "h": 260,
    "taken": "2022-04"
+  },
+  "micf6a2ca5": {
+   "ean": "2182088012200",
+   "name": "Rindsgeschnetzeltes",
+   "w": 181,
+   "h": 260,
+   "taken": "2026-11"
   },
   "micfbf76f9": {
    "ean": "7613312330524",
@@ -13675,6 +13975,13 @@
    "w": 192,
    "h": 195,
    "taken": "2020-02"
+  },
+  "mie09321b0": {
+   "ean": "2150713007655",
+   "name": "Parmigiano Reggiano Bio",
+   "w": 122,
+   "h": 260,
+   "taken": "2024-07"
   },
   "mie09bd15c": {
    "ean": "4062300408944",

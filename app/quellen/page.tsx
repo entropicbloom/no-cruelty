@@ -259,7 +259,7 @@ export default function Quellen() {
           <a className={A} href="https://creativecommons.org/licenses/by-sa/3.0/deed.de" target="_blank" rel="noreferrer">
             CC BY-SA 3.0
           </a>
-          . Wir haben die Fotos verkleinert und wo nötig gedreht, die kleinen Fassungen stehen unter derselben Lizenz. Bei jedem
+          . Wir haben die Fotos verkleinert und wo nötig gedreht oder zugeschnitten, die kleinen Fassungen stehen unter derselben Lizenz. Bei jedem
           Foto ist das Produkt verlinkt. Es zeigt ein Beispiel aus dem Eintrag, die Packung kann inzwischen anders aussehen.
         </p>
       </section>

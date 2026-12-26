@@ -402,7 +402,13 @@
      "name": "Aus der Region Rindsentrecôtes",
      "url": "https://migipedia.migros.ch/de/220260010811"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2182088012200",
+    "name": "Rindsgeschnetzeltes",
+    "w": 181,
+    "h": 260
+   }
   },
   {
    "id": "mie12fc128",
@@ -842,7 +848,13 @@
      "name": "Schweinskotelette",
      "url": "https://www.migros.ch/de/product/220654010020"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2185927007306",
+    "name": "Schweinsgeschnetzeltes",
+    "w": 192,
+    "h": 249
+   }
   },
   {
    "id": "mi43dd02ca",
@@ -1153,7 +1165,13 @@
      "name": "Pouletschenkel",
      "url": "https://www.migros.ch/de/product/241104000000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2184252007500",
+    "name": "Bio Pouletschnitzel",
+    "w": 184,
+    "h": 260
+   }
   },
   {
    "id": "mi17d79218",
@@ -1657,7 +1675,13 @@
      "name": "Eier 63+ Freilandhaltung",
      "url": "https://www.migros.ch/de/product/196045000400"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7613404859117",
+    "name": "6 Schweizer Bio-Eier",
+    "w": 192,
+    "h": 119
+   }
   },
   {
    "id": "mid2983ec8",
@@ -1989,7 +2013,13 @@
      "name": "Bio Mozzarella Gewürfelt",
      "url": "https://www.migros.ch/de/product/200704100000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7613404825259",
+    "name": "Mozzarella Kugel",
+    "w": 192,
+    "h": 169
+   }
   },
   {
    "id": "mib19a90cb",
@@ -6467,7 +6497,13 @@
      "name": "Naturaplan Tagliatelle 3-Ei",
      "url": "https://www.coop.ch/de/lebensmittel/vorraete/grundnahrungsmittel/teigwaren/nudeln/naturaplan-tagliatelle-3-ei/p/7149849"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7610849861200",
+    "name": "Bio Hörnli",
+    "w": 143,
+    "h": 260
+   }
   },
   {
    "id": "al35f797d8",
@@ -6531,7 +6567,13 @@
      "name": "BIO-Hackfleisch vom Weiderind, light",
      "url": "https://www.aldi-suisse.ch/de/produkt/retour-aux-sources-bio-hackfleisch-vom-weiderind-light-000000000000447046"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2801371001966",
+    "name": "Saftplätzli vom Weiderind",
+    "w": 150,
+    "h": 260
+   }
   },
   {
    "id": "al7c791954",
@@ -8394,7 +8436,13 @@
      "name": "Bio Weiderind Filet Médaillons",
      "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14764/s/bio-weiderind-filet-medaillons-5109960/category/58/"
     }
-   ]
+   ],
+   "image": {
+    "ean": "4056489975052",
+    "name": "Bio Weiderind Hackfleisch",
+    "w": 192,
+    "h": 250
+   }
   },
   {
    "id": "li93d5f6b9",
@@ -8808,7 +8856,13 @@
      "name": "Bio Pouletbrust",
      "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/15671/s/bio-pouletbrust-5004860/category/58/"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2820988003187",
+    "name": "Bio Pouletbrust",
+    "w": 192,
+    "h": 179
+   }
   },
   {
    "id": "lid7ab07b6",
@@ -9888,7 +9942,13 @@
    ],
    "confidence": "medium",
    "sorts": [],
-   "search": null
+   "search": null,
+   "image": {
+    "ean": "2265843014203",
+    "name": "Finest Beef Angus",
+    "w": 192,
+    "h": 97
+   }
   },
   {
    "id": "de74899fae",
@@ -11358,7 +11418,13 @@
      "name": "Thomy Mayonnaise",
      "url": "https://www.migros.ch/de/product/106656600000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "8445290560889",
+    "name": "Thomy Bio Mayo",
+    "w": 106,
+    "h": 260
+   }
   },
   {
    "id": "mi3c778cab",
@@ -11567,7 +11633,13 @@
      "name": "THOMY Bio Mayonnaise",
      "url": "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/mayonnaise/thomy-bio-mayonnaise/p/7050379"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7613034468086",
+    "name": "Thomy Bio Mayo",
+    "w": 110,
+    "h": 260
+   }
   },
   {
    "id": "coa484be67",
@@ -11964,7 +12036,13 @@
      "name": "BIO Mayonnaise",
      "url": "https://www.aldi-suisse.ch/de/produkt/bio-mayonnaise-000000000000616562"
     }
-   ]
+   ],
+   "image": {
+    "ean": "0290490024642",
+    "name": "Bio Mayonnaise",
+    "w": 93,
+    "h": 260
+   }
   },
   {
    "id": "al895bae2f",
@@ -20581,7 +20659,13 @@
      "name": "Ravioli alla Napoletana Mit Fleischfüllung",
      "url": "https://www.migros.ch/de/product/157136200000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7613312495100",
+    "name": "Ravioli Napoli",
+    "w": 152,
+    "h": 260
+   }
   },
   {
    "id": "mi5ea5f6bf",
@@ -21634,7 +21718,13 @@
      "name": "Findus Lasagne glutenfrei & laktosefrei",
      "url": "https://www.coop.ch/de/lebensmittel/tiefgekuehlt/fertiggerichte/uebrige-tiefkuehlgerichte/findus-lasagne-glutenfrei-laktosefrei/p/6279970"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7610026007636",
+    "name": "Lasagne Verdi Bolognese",
+    "w": 192,
+    "h": 151
+   }
   },
   {
    "id": "coefdd49cd",
@@ -24429,7 +24519,13 @@
    "sorts": [
     "lasagne"
    ],
-   "search": null
+   "search": null,
+   "image": {
+    "ean": "7610026007636",
+    "name": "Lasagne Verdi Bolognese",
+    "w": 192,
+    "h": 151
+   }
   },
   {
    "id": "de6174282a",
@@ -34374,7 +34470,13 @@
      "name": "Bio Emmentaler Hartkäse Mild",
      "url": "https://www.migros.ch/de/product/210100824000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2138057006008",
+    "name": "Bio Emmentaler mild",
+    "w": 119,
+    "h": 260
+   }
   },
   {
    "id": "midc2fe305",
@@ -34465,7 +34567,13 @@
      "name": "Appenzeller Hartkäse Surchoix",
      "url": "https://www.migros.ch/de/product/210404124000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2170249005055",
+    "name": "Bio Appenzeller mild",
+    "w": 182,
+    "h": 260
+   }
   },
   {
    "id": "mi0bfab98e",
@@ -34505,7 +34613,13 @@
      "name": "Bio Bündner Bergkäse",
      "url": "https://www.migros.ch/de/product/210434224000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2168434004952",
+    "name": "Bio Bündner Bergkäse mild",
+    "w": 179,
+    "h": 260
+   }
   },
   {
    "id": "mi17e20348",
@@ -34539,7 +34653,13 @@
      "name": "Bio Vacherin Mont Dor Klein",
      "url": "https://www.migros.ch/de/product/210526903000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2157725012554",
+    "name": "Vacherin Mont-d'Or",
+    "w": 192,
+    "h": 95
+   }
   },
   {
    "id": "mic2cb5451",
@@ -34615,7 +34735,13 @@
      "name": "Bio Rahmtilsiter",
      "url": "https://www.migros.ch/de/product/210407424000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2170391004609",
+    "name": "Bio Tilsiter Rahm",
+    "w": 186,
+    "h": 260
+   }
   },
   {
    "id": "miee95d096",
@@ -34728,7 +34854,13 @@
      "name": "Parmigiano Reggiano Reibkäse DOP",
      "url": "https://www.migros.ch/de/product/212378700000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2150713007655",
+    "name": "Parmigiano Reggiano Bio",
+    "w": 122,
+    "h": 260
+   }
   },
   {
    "id": "mibca2e8f0",
@@ -50700,7 +50832,13 @@
      "name": "Bio Bratwurst",
      "url": "https://www.migros.ch/de/product/230110008120"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7623186551765",
+    "name": "Bio Bratwurst",
+    "w": 165,
+    "h": 260
+   }
   },
   {
    "id": "mi18fd88c9",
@@ -51031,7 +51169,13 @@
      "name": "Cervelas",
      "url": "https://www.migros.ch/de/product/230500151220"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7613269462682",
+    "name": "Cervelas",
+    "w": 192,
+    "h": 254
+   }
   },
   {
    "id": "mi5adf5e26",
@@ -54514,7 +54658,13 @@
      "name": "Cipollata",
      "url": "https://www.migros.ch/de/product/230114080020"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7613269132271",
+    "name": "Cipollata",
+    "w": 163,
+    "h": 260
+   }
   },
   {
    "id": "mi6980299c",
@@ -58656,7 +58806,13 @@
      "name": "St. Galler Schüblig spezial",
      "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/wuerste/rauchwuerste-saucisson/st-galler-schueblig-spezial/p/4786981"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7610849681860",
+    "name": "St. Galler Spezialschüblig",
+    "w": 120,
+    "h": 260
+   }
   },
   {
    "id": "codf429f80",
@@ -69407,10 +69563,10 @@
     }
    ],
    "image": {
-    "ean": "7627536629067",
-    "name": "Chicken satay bowl",
-    "w": 192,
-    "h": 231
+    "ean": "7613356147065",
+    "name": "Fairtrade Chicken Satay",
+    "w": 143,
+    "h": 260
    }
   },
   {
@@ -85933,7 +86089,13 @@
      "name": "Emmi Matcha Latte",
      "url": "https://www.coop.ch/de/lebensmittel/getraenke/kalte-milchgetraenke/kaffeegetraenke-chai-latte/emmi-matcha-latte/p/7507128"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7610900232222",
+    "name": "Caffè Latte Balance",
+    "w": 153,
+    "h": 260
+   }
   },
   {
    "id": "cocd2d209b",
@@ -88594,7 +88756,13 @@
      "name": "Emmi Caffé Latte double zero",
      "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16513/s/emmi-caffe-latte-double-zero-0189724/category/62/"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7610900292837",
+    "name": "Caffè Latte Balance",
+    "w": 125,
+    "h": 260
+   }
   },
   {
    "id": "li882d1f92",
@@ -89788,7 +89956,13 @@
    "sorts": [
     "pudding"
    ],
-   "search": null
+   "search": null,
+   "image": {
+    "ean": "7610029224078",
+    "name": "Crème Dessert Chocolat",
+    "w": 192,
+    "h": 223
+   }
   },
   {
    "id": "de1ecfd472",
@@ -94033,7 +94207,13 @@
      "name": "Branches classic",
      "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/16787/s/branches-classic-5112010/category/66/"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7613031084814",
+    "name": "Schweizer Alpenmilchschokolade",
+    "w": 192,
+    "h": 105
+   }
   },
   {
    "id": "lif0a5d4f0",
@@ -94957,7 +95137,13 @@
    "sorts": [
     "milchschokolade"
    ],
-   "search": "Cailler Air 100 g"
+   "search": "Cailler Air 100 g",
+   "image": {
+    "ean": "7613031084814",
+    "name": "Schweizer Alpenmilchschokolade",
+    "w": 192,
+    "h": 105
+   }
   },
   {
    "id": "de160f3292",
@@ -100883,7 +101069,13 @@
      "name": "Free From Bio Frischkäse nature",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/frischkaese-mozzarella/free-from-bio-frischkaese-nature/p/7213364"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7627536607874",
+    "name": "Bio Cottage Cheese",
+    "w": 192,
+    "h": 180
+   }
   },
   {
    "id": "co67ab1e98",
@@ -103449,7 +103641,13 @@
      "name": "Milsani Hüttenkäse, nature",
      "url": "https://www.aldi-suisse.ch/de/produkt/milsani-huettenkaese-nature-000000000000578243"
     }
-   ]
+   ],
+   "image": {
+    "ean": "4061463864611",
+    "name": "Hüttenkäse Nature",
+    "w": 192,
+    "h": 183
+   }
   },
   {
    "id": "al36ec6111",
@@ -105517,7 +105715,13 @@
      "name": "Nestlé Hirz Hüttenkäse Schnittlauch",
      "url": "https://sortiment.lidl.ch/de/catalog/product/view/id/14274/s/nestle-hirz-huettenkaese-schnittlauch-0008431/category/62/"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7613196007451",
+    "name": "Hüttenkäse Nature",
+    "w": 192,
+    "h": 245
+   }
   },
   {
    "id": "li0fd3c4c3",
@@ -114639,7 +114843,13 @@
      "name": "Zwieback Vollkorn",
      "url": "https://www.migros.ch/de/product/110301000000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7613312477007",
+    "name": "Choco Cookies",
+    "w": 171,
+    "h": 260
+   }
   },
   {
    "id": "mi99d06344",
@@ -141463,7 +141673,13 @@
      "name": "Grischuna Chickpic hot chili",
      "url": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/grischuna-chickpic-hot-chili/p/7103406"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7610502123393",
+    "name": "Chickpic",
+    "w": 192,
+    "h": 256
+   }
   },
   {
    "id": "co89e71127",
@@ -148057,10 +148273,10 @@
     }
    ],
    "image": {
-    "ean": "7610900228065",
-    "name": "Toast'n'burger",
+    "ean": "7611700004217",
+    "name": "Toast Schmelzkäse",
     "w": 192,
-    "h": 256
+    "h": 179
    }
   },
   {
@@ -152125,7 +152341,13 @@
      "name": "Cailler Branches Schokoladenriegel Crunchy Karamell 30x23g",
      "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/schokolade-suessigkeiten/schokoladen-riegel-snacks/schokoladenriegel/cailler-branches-schokoladenriegel-crunchy-karamell-30x23g/p/7435222"
     }
-   ]
+   ],
+   "image": {
+    "ean": "8445291679030",
+    "name": "Branches Crunchy Caramel",
+    "w": 192,
+    "h": 144
+   }
   },
   {
    "id": "cobb09ebdb",
@@ -152276,7 +152498,13 @@
      "name": "Cailler Joy assortiert",
      "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/schokolade-suessigkeiten/schokoladen-pralinen/pralinen-kugeln-carres/cailler-joy-assortiert/p/7553384"
     }
-   ]
+   ],
+   "image": {
+    "ean": "8445290683144",
+    "name": "Ambassador",
+    "w": 184,
+    "h": 260
+   }
   },
   {
    "id": "co8ef51cb7",
@@ -152334,7 +152562,13 @@
      "name": "Camille Bloch Torino",
      "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/schokolade-suessigkeiten/tafelschokolade/milch/camille-bloch-torino/p/3002424"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7610008641001",
+    "name": "Torino Lait",
+    "w": 157,
+    "h": 260
+   }
   },
   {
    "id": "co51b05068",
@@ -154216,7 +154450,13 @@
      "name": "Camille Bloch Tafel Berner Bär",
      "url": "https://www.coop.ch/de/lebensmittel/suesses-snacks/schokolade-suessigkeiten/tafelschokolade/milch/camille-bloch-tafel-berner-baer/p/4448000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7610008700807",
+    "name": "Ragusa Classique",
+    "w": 134,
+    "h": 260
+   }
   },
   {
    "id": "co2f519d1e",
@@ -170334,7 +170574,13 @@
      "name": "Stalden Crème Vanille",
      "url": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/desserts-creme/creme-mousse/stalden-creme-vanille/p/3030623"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7610042061766",
+    "name": "Crème saveur vanille",
+    "w": 142,
+    "h": 260
+   }
   },
   {
    "id": "cob501bb7f",
@@ -176190,7 +176436,13 @@
      "name": "Migros Hackfleisch Gemischt",
      "url": "https://www.migros.ch/de/product/220221000110"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2164759005407",
+    "name": "Hackfleisch gemischt",
+    "w": 192,
+    "h": 225
+   }
   },
   {
    "id": "mia371e7b1",
@@ -178207,7 +178459,13 @@
      "name": "Appenzeller Mostbröckli",
      "url": "https://www.migros.ch/de/product/233100280620"
     }
-   ]
+   ],
+   "image": {
+    "ean": "7623186208591",
+    "name": "Appenzeller Mostbröckli",
+    "w": 137,
+    "h": 260
+   }
   },
   {
    "id": "mi3ef432c3",
@@ -178955,7 +179213,13 @@
      "name": "Grana Padano DOP",
      "url": "https://www.migros.ch/de/product/212358924000"
     }
-   ]
+   ],
+   "image": {
+    "ean": "2171402005752",
+    "name": "Bio Grana Padano",
+    "w": 146,
+    "h": 260
+   }
   },
   {
    "id": "mi452122ea",
