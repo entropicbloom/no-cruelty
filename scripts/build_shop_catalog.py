@@ -688,6 +688,7 @@ _eans = json.loads((R / "article-eans.json").read_text())["articles"]
 _packs = json.loads((R / "pack-codes.json").read_text())["entries"]
 # weighing codes known from Open Food Facts only, matched to an entry by hand
 _weighed = json.loads((R / "off-weighed.json").read_text())["entries"]
+_fixed = json.loads((R / "off-fixed.json").read_text())["entries"]
 _off = re.compile(r"openfoodfacts\.org/product/(\d{8,14})")
 _status = {k: e["status"] for a in AVAIL["stores"].values() for k, e in a["entries"].items()}
 _fresh = {"beef", "veal", "pork", "chicken", "turkey", "lamb"}
@@ -739,7 +740,7 @@ products = []
 for i in researched:
     arts = (i.get("links") or []) + unsold.get(i["id"], [])
     names = [l["name"] for l in arts] + re.split(r" \| |, ", i.get("examples") or "") + (i.get("search") or "").split(" | ")
-    eans = _off.findall(" ".join(i["evidence"] or [])) + [e for l in arts for e in _eans.get(l["url"], [])] + [c["code"] for c in _packs.get(i["id"], []) + _weighed.get(i["id"], [])]
+    eans = _off.findall(" ".join(i["evidence"] or [])) + [e for l in arts for e in _eans.get(l["url"], [])] + [c["code"] for c in _packs.get(i["id"], []) + _weighed.get(i["id"], []) + _fixed.get(i["id"], [])]
     products.append({k: v for k, v in {
         "id": i["id"], "s": i["store"], "c": i["category"], "l": i["label"], "k": i["kind"], "g": i.get("grade"), "p": i.get("points"),
         "f": (i.get("fish") or {}).get("code"), "gone": i["id"] in _h, "n": sorted({n.strip() for n in names if n.strip() and n.strip() != i["label"]}),
@@ -776,9 +777,9 @@ _codes = {}
 for p in products:
     for e in p.get("e", []):
         _codes.setdefault(e, []).append(p)
-_unknown = (set(_packs) | set(_weighed)) - {p["id"] for p in products}
+_unknown = (set(_packs) | set(_weighed) | set(_fixed)) - {p["id"] for p in products}
 if _unknown:
-    sys.exit(f"pack-codes.json or off-weighed.json names entries that are not there: {_unknown}")
+    sys.exit(f"pack-codes.json, off-weighed.json or off-fixed.json names entries that are not there: {_unknown}")
 _clash = {k: v for k, v in _codes.items() if len({(p.get("p"), p.get("f")) for p in v}) > 1 and k not in SAME_CODE}
 if _clash:
     sys.exit("one barcode, two ratings: " + "; ".join(f"{e}: " + ", ".join(f"{p['id']} {p['l']} ({p.get('p')})" for p in v) for e, v in _clash.items()))

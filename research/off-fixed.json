@@ -1,0 +1,511 @@
+{
+ "about": "Ordinary barcodes from Open Food Facts (ODbL) that no shop page gives: entry id -> code and the name found there. The most scanned open ones, matched by hand on 2026-12-29, only where shop or brand, product and label are clear; no value of its own.",
+ "entries": {
+  "al02f9a67a": [
+   {
+    "code": "4099200177168",
+    "article": "Holland gauda · Milfina"
+   }
+  ],
+  "co0132c2de": [
+   {
+    "code": "7610845787207",
+    "article": "Drink : Teilentrahmte Milch · Coop Prix Garantie"
+   }
+  ],
+  "co05522ec2": [
+   {
+    "code": "7627538349543",
+    "article": "Butter Chicken mit Jasmin Reis · Coop Prix Garantie"
+   }
+  ],
+  "co1322e800": [
+   {
+    "code": "7610848395140",
+    "article": "Jogurt Bifidus Nature · Coop naturaplan"
+   }
+  ],
+  "co2207c17f": [
+   {
+    "code": "7611654691662",
+    "article": "Jogurt à la grecque Nature · Naturaplan"
+   }
+  ],
+  "co2c885e5b": [
+   {
+    "code": "6622530995591",
+    "article": "Magerquark · Coop"
+   }
+  ],
+  "co48b82e24": [
+   {
+    "code": "7610800125945",
+    "article": "Makrelenfilets in Olivenöl · Coop"
+   },
+   {
+    "code": "8001120706652",
+    "article": "Filetti di sgombro in olio di oliva · Coop"
+   }
+  ],
+  "co502a7eb9": [
+   {
+    "code": "7613379564795",
+    "article": "Glace double crème vanille · Naturaplan"
+   }
+  ],
+  "co59130d60": [
+   {
+    "code": "7613196014305",
+    "article": "Hirz Yogourt fraise lime · Nestlé"
+   }
+  ],
+  "co60369081": [
+   {
+    "code": "7610809048429",
+    "article": "Bio Beurre · Coop"
+   },
+   {
+    "code": "7610829593749",
+    "article": "Romandie Butter · Coop"
+   },
+   {
+    "code": "7627534572716",
+    "article": "Butter Bio · Coop"
+   }
+  ],
+  "co7ff502ff": [
+   {
+    "code": "7610848714217",
+    "article": "Lactose Free Milk 1.5% Fat · Coop Free From"
+   }
+  ],
+  "co8ffa3f6b": [
+   {
+    "code": "7610849485499",
+    "article": "Hinterschinken / Jambon arrière · naturafarm"
+   }
+  ],
+  "co9e809d12": [
+   {
+    "code": "7627536571397",
+    "article": "Hobelfleisch · Coop"
+   }
+  ],
+  "coa484be67": [
+   {
+    "code": "7627535893643",
+    "article": "Bio Mayo · Coop Naturplan"
+   },
+   {
+    "code": "7613034468086",
+    "article": "Naturaplan - Bio Mayo délicieuse et légère · Nestlé"
+   },
+   {
+    "code": "7610807017977",
+    "article": "Mayonnaise bio · Coop"
+   }
+  ],
+  "coa4c82fa6": [
+   {
+    "code": "7613356077188",
+    "article": "Sardines au naturel · Qualité & Prix"
+   },
+   {
+    "code": "7610800123323",
+    "article": "Sardines in Olive Oil · Coop"
+   }
+  ],
+  "coaf45fd19": [
+   {
+    "code": "7624841842280",
+    "article": "Skyr Nature · Coop"
+   },
+   {
+    "code": "7624841842242",
+    "article": "Skyr Choco · Qualité & Prix"
+   }
+  ],
+  "cob573f638": [
+   {
+    "code": "4009062800111",
+    "article": "Beef Broth · Lacroix"
+   }
+  ],
+  "cob734f98d": [
+   {
+    "code": "7613331313683",
+    "article": "Kantanabrische Sardellenfilets · Qualité & Prix"
+   }
+  ],
+  "cobe59e8c5": [
+   {
+    "code": "7630017664167",
+    "article": "Quality & price gran d'oro · Coop"
+   }
+  ],
+  "coc231132c": [
+   {
+    "code": "7610807091427",
+    "article": "Birchermuesli · Coop"
+   }
+  ],
+  "coc2e2b794": [
+   {
+    "code": "7610800973638",
+    "article": "Le Gruyère · Coop"
+   }
+  ],
+  "coc913a0ec": [
+   {
+    "code": "7610800021049",
+    "article": "Qualité & Prix Chocato Drink · Coop"
+   }
+  ],
+  "code18015d": [
+   {
+    "code": "7610800095408",
+    "article": "Jogurt bio nature · Coop"
+   },
+   {
+    "code": "7610809038734",
+    "article": "Yogourt au lait entier à la framboise bio · Naturaplan"
+   },
+   {
+    "code": "7610846189345",
+    "article": "Yaourt mûre bio · Naturaplan"
+   },
+   {
+    "code": "7613413103676",
+    "article": "Jogurt Vermicelles-Vanille · Coop"
+   },
+   {
+    "code": "0607830105174",
+    "article": "Yaourt nature · Naturaplan"
+   },
+   {
+    "code": "7610809012093",
+    "article": "Jogurt : Noisette · Naturaplan"
+   },
+   {
+    "code": "7613331248152",
+    "article": "Jogurt : Abricot · Naturaplan"
+   }
+  ],
+  "coec7dde6d": [
+   {
+    "code": "7610800021056",
+    "article": "Crème entière · Coop qualité & prix"
+   }
+  ],
+  "cof72c095f": [
+   {
+    "code": "7610818297542",
+    "article": "Qualité & Prix Jogurt Nature partiellement écrémé · Coop"
+   },
+   {
+    "code": "7613413180110",
+    "article": "jogurt naturalny · Qualité & Prix"
+   }
+  ],
+  "de03cbb8a7": [
+   {
+    "code": "7610029162059",
+    "article": "Joghurt, Birchermüesli · Denner"
+   }
+  ],
+  "li0b9f1684": [
+   {
+    "code": "4056489021445",
+    "article": "SKYR ICELANDIC STYLE NATURAL · Milbona"
+   }
+  ],
+  "li47a144e4": [
+   {
+    "code": "4335619254213",
+    "article": "Thon · Nixe"
+   }
+  ],
+  "li9dab1eec": [
+   {
+    "code": "4056489551836",
+    "article": "Vollmilch Terra Natura · Lidl"
+   }
+  ],
+  "liffd3c585": [
+   {
+    "code": "4056489109693",
+    "article": "Vanille pudding Cream · Milbona"
+   }
+  ],
+  "mi0350bf11": [
+   {
+    "code": "7617067020716",
+    "article": "Mélange de fromages pour pizza, gratin · M Budget"
+   }
+  ],
+  "mi08a10007": [
+   {
+    "code": "7613269501640",
+    "article": "Yogurt greek style · Migros"
+   },
+   {
+    "code": "7613269521792",
+    "article": "YOGURT GREEK STYLE · Migros"
+   },
+   {
+    "code": "7613404291979",
+    "article": "Yogurt greek style fraise · Migros"
+   }
+  ],
+  "mi147bebd0": [
+   {
+    "code": "7613269973973",
+    "article": "Burrata · Migros Selection"
+   }
+  ],
+  "mi17f5c326": [
+   {
+    "code": "7616600709712",
+    "article": "Lilibiggs Petit Suisse · Migros"
+   }
+  ],
+  "mi1a51d1eb": [
+   {
+    "code": "7613312037386",
+    "article": "Bouillon de poule granulé, sans graisse · Bon Chef"
+   }
+  ],
+  "mi1bd8a97c": [
+   {
+    "code": "7610200373311",
+    "article": "Lait Milch Latte - Hoch past · Elsa"
+   }
+  ],
+  "mi1c62ff95": [
+   {
+    "code": "7613312417225",
+    "article": "Sardellen (Anchovies) · M Classic"
+   }
+  ],
+  "mi362bfe91": [
+   {
+    "code": "7613269216599",
+    "article": "Moka Yogourt au lait de brebis · Migros"
+   }
+  ],
+  "mi3c9be1a0": [
+   {
+    "code": "7613269464457",
+    "article": "Crème De Semoule · Migros"
+   }
+  ],
+  "mi47b2b41e": [
+   {
+    "code": "7617100032164",
+    "article": "Se M clas Hamburger 12X90 · M Classic"
+   }
+  ],
+  "mi56b04673": [
+   {
+    "code": "7613269779650",
+    "article": "Vanille, M Classic · M Classic"
+   },
+   {
+    "code": "7613269779766",
+    "article": "Yogourt Caramel · M Classic"
+   },
+   {
+    "code": "7613404131718",
+    "article": "Yogourt pêche abricot · Migros"
+   },
+   {
+    "code": "7613404538975",
+    "article": "Joghurt Apfel-Mango · M-Classic - Migros Industrie"
+   },
+   {
+    "code": "7613269779940",
+    "article": "Yogourt Sirop d'érable · M classic"
+   },
+   {
+    "code": "7616600702409",
+    "article": "Saison Yogourt - Rhubarbe · Migros"
+   },
+   {
+    "code": "7613404539057",
+    "article": "Yaourt sucré avec Myrtille · M CLASSIC"
+   },
+   {
+    "code": "7613269780304",
+    "article": "Mokka/Schokolade · M-Classic"
+   },
+   {
+    "code": "7613404539002",
+    "article": "Yaourt citron · MClassic"
+   },
+   {
+    "code": "7613404162491",
+    "article": "Yogourt Rhubarbe/Vanille · M-Classic"
+   },
+   {
+    "code": "7613269780267",
+    "article": "Yogourt Rhubarbe/Vanille, M Classic · M Classic"
+   }
+  ],
+  "mi5a1178bf": [
+   {
+    "code": "7610200243430",
+    "article": "Whole milk · M-Budget"
+   }
+  ],
+  "mi617aede1": [
+   {
+    "code": "7613269780069",
+    "article": "Demi-crème pour sauces 25% matières grasses · Valflora"
+   }
+  ],
+  "mi6af42385": [
+   {
+    "code": "7613404572160",
+    "article": "Gouda · M Classic"
+   }
+  ],
+  "mi74d6aa37": [
+   {
+    "code": "7613404131558",
+    "article": "Yaourt Citron Gingembre · Migros Bio"
+   },
+   {
+    "code": "7613404449608",
+    "article": "Yogourt sirop d’érable · Migros Bio"
+   },
+   {
+    "code": "7613404520840",
+    "article": "Mango-Apfel Joghurt · Migros Bio"
+   },
+   {
+    "code": "7613404228838",
+    "article": "Poire vanille · Migros Bio"
+   }
+  ],
+  "mi7ece3794": [
+   {
+    "code": "7617400040258",
+    "article": "Vanilla · M Classic"
+   }
+  ],
+  "mi82c97bf7": [
+   {
+    "code": "7617100217806",
+    "article": "Sausage for roasting · Migros Bio"
+   }
+  ],
+  "mi851305ca": [
+   {
+    "code": "7613312063606",
+    "article": "Sardines · Migros"
+   }
+  ],
+  "mi8c8c2f13": [
+   {
+    "code": "7610200383068",
+    "article": "Riz Casimir - Emincé de poulet au curry avec riz · Anna's Best"
+   }
+  ],
+  "mi9185179d": [
+   {
+    "code": "7610200432346",
+    "article": "Saumon fumé · M-Budget"
+   }
+  ],
+  "mia783de65": [
+   {
+    "code": "7613269791133",
+    "article": "Yogos, Zitrusfrucht · Migros"
+   }
+  ],
+  "miaa8acc6a": [
+   {
+    "code": "7617027744638",
+    "article": "Salmon smoked in slices · MIGROS BIO"
+   }
+  ],
+  "miad0bb59b": [
+   {
+    "code": "7613312223024",
+    "article": "THON ROSE · MIGROS"
+   },
+   {
+    "code": "7613312222904",
+    "article": "Rosa Thon / Thon Rose / Tonno Rosy · M Classic"
+   },
+   {
+    "code": "7613312224526",
+    "article": "thon rosé · Migros"
+   },
+   {
+    "code": "7613312223017",
+    "article": "Thon rose · Migros"
+   }
+  ],
+  "mib44a0597": [
+   {
+    "code": "7616600701716",
+    "article": "Fit-Onnaise Classic · Léger"
+   }
+  ],
+  "mibca2e8f0": [
+   {
+    "code": "7623186463235",
+    "article": "Feta · Migros BIO"
+   },
+   {
+    "code": "7613269252597",
+    "article": "Feta · Migros"
+   }
+  ],
+  "mic04416f6": [
+   {
+    "code": "7616600380263",
+    "article": "Mayonnaise · Migros"
+   }
+  ],
+  "mic3977ae5": [
+   {
+    "code": "7616600711180",
+    "article": "bifidus Joghurt Céréales · bifidus Joghurt"
+   },
+   {
+    "code": "7613404064986",
+    "article": "Bifidus yogourt Vanille · Migros"
+   }
+  ],
+  "midc0de5e9": [
+   {
+    "code": "7613269475347",
+    "article": "Wild salmon dorsale · Migros sélection"
+   }
+  ],
+  "mide247b09": [
+   {
+    "code": "7613269779797",
+    "article": "Birchermüesli · M-Classic"
+   }
+  ],
+  "miea550d95": [
+   {
+    "code": "7613269539957",
+    "article": "Yogourt sucré avec vanille · M-Budget"
+   },
+   {
+    "code": "7613269540120",
+    "article": "M-budget Joghurt Himbeere · M Budget"
+   }
+  ],
+  "mieb9b6270": [
+   {
+    "code": "7617027951654",
+    "article": "Mozzarella di Bufala Campana D.O.P. · Fattorie Garofalo"
+   }
+  ]
+ }
+}
