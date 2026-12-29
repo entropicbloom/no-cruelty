@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { CategoryGlyph } from "../../components/Animals";
-import BackLink from "../../components/BackLink";
+import { PageField } from "../../components/Field";
 import { ScoreBox } from "../../components/ScoreBox";
 import { STORE_LOGO } from "../../components/StoreLogos";
 import { OVERALL, named, others, overallView, slugOf } from "../../lib/overall";
 import { SITE_NAME, pageMetadata } from "../../lib/seo";
 import { FISH_NOTE, STORES } from "../../lib/shop";
+import { FIELD } from "../../lib/base";
 
 export const metadata = pageMetadata({
   title: `Ranglisten über alle Läden · ${SITE_NAME}`,
@@ -15,11 +16,12 @@ export const metadata = pageMetadata({
   markdown: "/rangliste.md",
 });
 
+export const viewport = { themeColor: FIELD.hen };
+
 export default function OverallIndex() {
   return (
-    <main className="mx-auto w-full max-w-md px-5 pb-16 pt-4">
-      <BackLink href="/">Start</BackLink>
-      <h1 className="mt-2 text-[32px] font-semibold leading-none tracking-[-0.02em]">Ranglisten</h1>
+    <main className="mx-auto w-full max-w-md px-5 pb-16 sm:pt-2">
+      <PageField animal="hen" title="Ranglisten" back={{ href: "/", label: "Start" }} />
       <nav aria-labelledby="laden" className="mt-6">
         <h2 id="laden" className="text-[15px] font-medium text-muted">
           Ein Laden, alle Produkte
@@ -27,7 +29,7 @@ export default function OverallIndex() {
         <ul className="mt-2 grid grid-cols-6 gap-2">
           {STORES.map((s, i) => (
             <li key={s.id} className={i < 2 ? "col-span-3" : "col-span-2"}>
-              <Link href={`/${s.id}`} className="flex h-[60px] items-center justify-center rounded-2xl bg-white px-3 active:translate-y-px">
+              <Link href={`/${s.id}`} className="flex h-[60px] items-center justify-center rounded-2xl bg-soft px-3 active:translate-y-px">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={STORE_LOGO[s.id]} alt={s.name} className="max-h-[34px] max-w-[80%] object-contain" />
               </Link>

@@ -1,6 +1,7 @@
-import BackLink from "../../components/BackLink";
+import { PageField } from "../../components/Field";
 import { PHOTO_DAYS } from "@/lib/misses";
 import { SITE_NAME, pageMetadata } from "../../lib/seo";
+import { FIELD } from "../../lib/base";
 
 export const metadata = pageMetadata({
   title: `Datenschutz · ${SITE_NAME}`,
@@ -24,11 +25,14 @@ const Part = ({ title, children }: { title: string; children: React.ReactNode })
   </section>
 );
 
+export const viewport = { themeColor: FIELD.rabbit };
+
 export default function Page() {
   return (
-    <main className="mx-auto w-full max-w-md px-5 pb-12 pt-4 text-[15.5px] leading-relaxed">
-      <BackLink href="/">Start</BackLink>
-      <h1 className="mb-4 mt-2 text-[32px] font-semibold leading-none tracking-[-0.02em]">Datenschutz</h1>
+    <main className="mx-auto w-full max-w-md px-5 pb-12 sm:pt-2 text-[15.5px] leading-relaxed">
+      <div className="mb-4">
+        <PageField animal="rabbit" title="Datenschutz" back={{ href: "/", label: "Start" }} />
+      </div>
       <p>Kein Konto, keine Cookies, keine Werbung. Was trotzdem verarbeitet wird, steht hier.</p>
 
       <Part title="Wer verantwortlich ist">

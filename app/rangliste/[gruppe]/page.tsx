@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CategoryGlyph } from "../../../components/Animals";
-import BackLink from "../../../components/BackLink";
+import { PageField } from "../../../components/Field";
 import { FishLegend } from "../../../components/FishSigns";
 import { JsonLd } from "../../../components/JsonLd";
 import OpenTarget from "../../../components/OpenTarget";
@@ -12,6 +11,7 @@ import { STORE_LOGO } from "../../../components/StoreLogos";
 import { OVERALL, answer, brief, categoryBySlug, elsewhere, elsewhereTitle, listDe, others, overallView, slugOf, standText } from "../../../lib/overall";
 import { SITE, pageMetadata, sourcesOf, verdictText } from "../../../lib/seo";
 import { CH_LAW_POINTS, FISH_HEAD, GRADE_NAMES, catalog, getStore, welfareScore } from "../../../lib/shop";
+import { FIELD } from "../../../lib/base";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => OVERALL.map((c) => ({ gruppe: slugOf(c) }));
@@ -20,6 +20,11 @@ const load = (slug: string) => {
   const cat = categoryBySlug(slug);
   return cat && overallView(cat.id);
 };
+
+export function generateViewport({ params }: { params: { gruppe: string } }) {
+  const o = load(params.gruppe);
+  return o ? { themeColor: FIELD[o.view.animal] } : {};
+}
 
 export function generateMetadata({ params }: { params: { gruppe: string } }) {
   const o = load(params.gruppe);
@@ -48,12 +53,8 @@ export default function OverallPage({ params }: { params: { gruppe: string } }) 
   const url = `${SITE}/rangliste/${params.gruppe}`;
 
   return (
-    <main className="mx-auto w-full max-w-md px-5 pb-16 pt-4">
-      <BackLink href="/rangliste">Ranglisten</BackLink>
-      <header className="mt-2 flex items-center justify-between gap-4">
-        <h1 className="hyphens-auto text-[32px] font-semibold leading-none tracking-[-0.02em]">{view.name}</h1>
-        <CategoryGlyph animal={view.animal} product={view.product} size={60} />
-      </header>
+    <main className="mx-auto w-full max-w-md px-5 pb-16 sm:pt-2">
+      <PageField animal={view.animal} title={view.name} back={{ href: "/rangliste", label: "Ranglisten" }} />
 
       <section className="mt-5">
         <h2 className="text-[15px] font-medium text-muted">{signs ? "Betäubung und Höchstdichte im Label vorgeschrieben" : "Das Beste in jedem Laden"}</h2>

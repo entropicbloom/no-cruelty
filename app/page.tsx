@@ -1,8 +1,10 @@
 import Link from "next/link";
-import { AnimalGlyph, CategoryGlyph } from "../components/Animals";
+import { CategoryGlyph } from "../components/Animals";
+import { BigAnimal } from "../components/BigAnimals";
+import { BLEED } from "../components/Field";
 import { JsonLd } from "../components/JsonLd";
 import { OLD_NAME, SITE, SITE_NAME, pageMetadata } from "../lib/seo";
-import { CATEGORIES, FISH_NOTE, STORES, getView, itemsOf, ranking, type ShopItem } from "../lib/shop";
+import { CATEGORIES, FIELD, FISH_NOTE, STORES, getView, itemsOf, ranking, type ShopItem } from "../lib/shop";
 import { isRegional, named, overallView, slugOf } from "../lib/overall";
 import Groups, { type GroupTile, type Top } from "./Groups";
 import Scanner from "./Scanner";
@@ -31,14 +33,15 @@ const GROUPS: GroupTile[] = CATEGORIES.map((c) => {
 /** Phones: above all the photo field. Wide screens (`lg`): shops and search first, scanning beside them, all groups below. */
 export default function Start() {
   return (
-    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-5 pb-8 pt-5 lg:max-w-[1080px] lg:px-8 lg:pt-10">
-      <header className="mb-3 flex items-end justify-between px-1 lg:mb-10 lg:justify-start lg:gap-5 lg:px-0">
-        <h1 className="text-[clamp(19px,5.7vw,22px)] font-semibold lg:text-[34px] leading-none tracking-[-0.01em]">{SITE_NAME}</h1>
-        <span className="flex items-end gap-0.5" aria-hidden>
-          <AnimalGlyph animal="cow" size={34} />
-          <AnimalGlyph animal="pig" size={30} />
-          <AnimalGlyph animal="hen" size={25} />
-        </span>
+    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-5 pb-8 sm:pt-2 lg:max-w-[1080px] lg:px-8">
+      {/* gives way to the field of a result: one field per page (globals.css) */}
+      <header className={`home-field ${BLEED} relative flex h-[clamp(250px,40svh,380px)] flex-col overflow-hidden px-6 pt-6 lg:mb-10 lg:h-[300px] lg:px-10 lg:pt-10`} style={{ background: FIELD.cow }}>
+        <h1 className="relative z-10 text-[clamp(38px,12.5vw,50px)] font-extrabold leading-[0.94] tracking-[-0.025em] lg:text-[64px]">
+          Tierwohl-
+          <br />
+          Check
+        </h1>
+        <BigAnimal animal="cow" className="pointer-events-none absolute bottom-5 left-0 h-[57%] w-full max-w-[380px] lg:bottom-0 lg:left-auto lg:right-8 lg:h-full lg:max-w-[400px]" />
       </header>
 
       {/* on wide screens the parts of the scanner become cells of this grid (`lg:contents`) */}
@@ -53,13 +56,13 @@ export default function Start() {
         <Groups groups={GROUPS} />
       </section>
 
-      <Link href="/rangliste" className="mt-9 flex h-16 items-center gap-3 rounded-xl bg-white pl-3 pr-4 active:translate-y-px lg:hidden">
+      <Link href="/rangliste" className="mt-7 flex h-16 items-center gap-3 rounded-2xl bg-soft pl-3 pr-4 active:translate-y-px lg:hidden">
         <span className="flex items-center gap-1" aria-hidden>
           <CategoryGlyph animal="hen" product="egg" size={30} />
           <CategoryGlyph animal="cow" product="cheese" size={30} />
           <CategoryGlyph animal="pig" product="sausage" size={30} />
         </span>
-        <span className="flex-1 text-[16px] font-medium">Alle Ranglisten</span>
+        <span className="flex-1 text-[17px] font-bold">Alle Ranglisten</span>
         <svg width="16" height="14" viewBox="0 0 16 14" aria-hidden className="text-muted">
           <path d="M1 7h13M9 1l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
         </svg>

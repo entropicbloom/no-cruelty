@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { AnimalGlyph } from "../../components/Animals";
-import BackLink from "../../components/BackLink";
+import { PageField } from "../../components/Field";
 import { JsonLd } from "../../components/JsonLd";
 import { catalog, laterStands, listDe, listingText } from "../../lib/shop";
 import { SITE, SITE_NAME, pageMetadata } from "../../lib/seo";
 import fishGear from "../../research/fish-gear.json";
+import { FIELD } from "../../lib/base";
 
 const dateDe = (d: string) => new Date(d).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" });
 
@@ -27,11 +28,12 @@ interface Gear {
 }
 const GEARS = Object.values(fishGear.gears as Record<string, Partial<Gear>>).filter((g): g is Gear => !!g.text && !!g.sources);
 
+export const viewport = { themeColor: FIELD.calf };
+
 export default function Quellen() {
   return (
-    <main className="mx-auto w-full max-w-md px-6 pb-16 pt-4 text-[16px] leading-relaxed">
-      <BackLink href="/">Start</BackLink>
-      <h1 className="mt-3 text-[34px] font-semibold leading-[1.05] tracking-[-0.02em]">Quellen und Methode</h1>
+    <main className="mx-auto w-full max-w-md px-5 pb-16 sm:pt-2 text-[16px] leading-relaxed">
+      <PageField animal="calf" title="Quellen und Methode" back={{ href: "/", label: "Start" }} />
 
       <section className="mt-8 space-y-3">
         <h2 className="text-[20px] font-semibold tracking-[-0.01em]">Was bewertet wird</h2>

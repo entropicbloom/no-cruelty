@@ -84,7 +84,7 @@ export function Rows({ items }: { items: ShopItem[] }) {
   );
 }
 
-const CARD = "rounded-2xl border bg-white shadow-[0_1px_0_#cdd4c6]";
+const CARD = "rounded-2xl border bg-white";
 
 function Box({ it, opens }: { it: ShopItem; opens?: boolean }) {
   return (

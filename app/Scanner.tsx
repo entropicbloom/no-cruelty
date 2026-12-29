@@ -10,10 +10,12 @@ import { shownStanding, linkTo, offerOf, pageOf, standing } from "@/lib/compare"
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { AnimalGlyph, CameraIcon } from "../components/Animals";
 import { FishSigns } from "@/components/FishSigns";
+import ResultField, { FIELD_BOX } from "../components/ResultField";
+import { BigAnimal } from "../components/BigAnimals";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
-import { AllOf, Arrow, BothRules, Position, SideBySide, Suggest } from "../components/Compare";
+import { AllOf, Arrow, BothRules, Position, Suggest } from "../components/Compare";
 import { ScoreBox } from "../components/ScoreBox";
-import { CATEGORIES, GRADE_NAMES, OUR_CALL, getStore, getView, ratedAnimal, welfareScore, type Grade, type StoreId } from "../lib/base";
+import { CATEGORIES, FIELD, GRADE_NAMES, OUR_CALL, VEGAN_FIELD, getStore, getView, ratedAnimal, welfareScore, type AnimalKey, type Grade, type StoreId } from "../lib/base";
 import gear from "@/data/gear.json";
 import { useShop } from "../lib/useShop";
 import LiveCamera, { canStream } from "./LiveCamera";
@@ -50,6 +52,13 @@ type Looks = { of: Found | null; choice: Partial<Record<StoreId | "", number | n
 class Told extends Error {}
 const HOLD = "Strichcode ins Bild halten";
 const VEGAN = "Vegan. Hier ist kein Tier beteiligt.";
+/** The filled camera; the lens in the colour of the field above */
+const Camera = () => (
+  <svg width="40" height="33" viewBox="0 0 58 48" aria-hidden className="shrink-0">
+    <path d="M5 9h11l5-8h16l5 8h11a4 4 0 0 1 4 4v30a4 4 0 0 1-4 4H5a4 4 0 0 1-4-4V13a4 4 0 0 1 4-4Z" fill="currentColor" />
+    <circle cx="29" cy="27" r="11.5" fill={FIELD.cow} />
+  </svg>
+);
 const FRONT = "Vorderseite ins Bild halten";
 const EMPTY = { products: [] as ScanProduct[], others: {} as OtherArticles };
 /** Name and brand of a barcode we have no entry for (public/strichcodes, from Open Food Facts). */
@@ -310,8 +319,11 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
   const said = live ?? (waiting ? line : !view ? "" : vegan ? VEGAN : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
   return (
-    <div className={`flex flex-col gap-4 ${beside ? "lg:contents" : ""}`}>
-      <div ref={photoRef} className={`scroll-mt-3 ${right} ${beside ? "lg:row-span-2 lg:row-start-1" : ""}`}>
+    <div data-scan={live != null || result || waiting ? "" : undefined} className={`flex flex-col gap-4 ${beside ? "lg:contents" : ""}`}>
+      <div
+        ref={photoRef}
+        className={`scroll-mt-3 ${done ? "sticky bottom-3 z-20 order-last lg:static lg:order-none" : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : ""} ${right} ${beside ? "lg:row-span-2 lg:row-start-1" : ""}`}
+      >
         {live != null ? (
           <LiveCamera
             line={live}
@@ -330,11 +342,11 @@ export default function Scanner({ beside }: { beside?: boolean }) {
             type="button"
             onClick={pick}
             aria-disabled={waiting}
-            className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-3xl text-center ${done ? "min-h-[54px] bg-ink px-6 text-paper active:translate-y-px" : preview || waiting ? "aspect-[4/3] bg-line" : "min-h-[max(188px,35svh)] lg:min-h-[210px] bg-ink px-6 py-4 text-paper active:translate-y-px"}`}
+            className={`relative flex w-full items-center justify-center overflow-hidden text-center ${preview && !done || waiting ? "aspect-[4/3] rounded-3xl bg-line" : `h-[78px] rounded-full bg-ink px-6 text-paper active:translate-y-px ${done ? "shadow-[0_0_0_6px_#fff]" : ""}`}`}
           >
             {done ? (
-              <span className="flex items-center gap-2.5 text-[16px] font-medium">
-                <CameraIcon size={24} />
+              <span className="flex items-center gap-3 text-[21px] font-bold">
+                <Camera />
                 {retry ? "Strichcode probieren" : "Nächstes Produkt"}
               </span>
             ) : preview || waiting ? (
@@ -355,22 +367,18 @@ export default function Scanner({ beside }: { beside?: boolean }) {
                 </span>
               </>
             ) : (
-              <>
-                <CameraIcon size={72} />
-                <span className="mt-4 text-[24px] font-semibold leading-tight tracking-[-0.01em]">Packung scannen</span>
-                <span className="mt-1.5 text-[15px] leading-snug text-paper/75">
-                  Am besten den Strichcode,
-                  <br />
-                  sonst die Vorderseite
-                </span>
-              </>
+              <span className="flex items-center gap-3.5 text-[23px] font-bold">
+                <Camera />
+                Packung scannen
+              </span>
             )}
           </button>
         )}
       </div>
 
       {live == null && !waiting && !result && !error && (
-        <p className={`-mt-2 px-1 text-[13px] leading-snug text-muted ${right} ${beside ? "lg:row-start-3 lg:mt-2" : ""}`}>
+        <p className={`-mt-1 px-1 text-center text-[13px] leading-snug text-muted ${right} ${beside ? "lg:row-start-3 lg:mt-2" : ""}`}>
+          <span className="mb-1 block text-[15px] font-medium text-ink">Am besten den Strichcode, sonst die Vorderseite</span>
           Fotos liest ein KI-Dienst (Anthropic, USA). Wir speichern keines, ausser du schickst es uns.{" "}
           <Link href="/datenschutz" className={A}>
             Mehr
@@ -409,7 +417,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
         </div>
       )}
       {live == null && result && view && (
-        <div ref={resultRef} className={`scroll-mt-[104px] transition-opacity ${right} ${beside ? "lg:row-start-4 lg:mt-4" : ""} ${looking ? "opacity-50" : ""}`}>
+        <div ref={resultRef} className={`scroll-mt-3 transition-opacity ${right} ${beside ? "lg:row-start-4 lg:mt-4" : ""} ${looking ? "opacity-50" : ""}`}>
           {vegan ? (
             <VeganCard pack={result.pack} from={vegan} />
           ) : (
@@ -433,10 +441,19 @@ export default function Scanner({ beside }: { beside?: boolean }) {
 function VeganCard({ pack, from }: { pack: PackText; from: "code" | "pack" }) {
   const name = [pack.nameDe || pack.name, pack.brand].filter(Boolean).join(" · ");
   return (
-    <div className="flex flex-col gap-2 rounded-2xl border border-line bg-white p-4">
-      {name && <p className="text-[14px] leading-snug text-muted">{name}</p>}
-      <h2 className="text-[19px] font-medium leading-snug">{VEGAN}</h2>
-      <p className="text-[13px] leading-snug text-muted">{from === "code" ? "Vegan-Zeichen und Name laut Open Food Facts" : "So steht es auf der Packung"}</p>
+    <div className="flex flex-col gap-3">
+      <div className={`${FIELD_BOX} min-h-[min(58svh,460px)] !pb-0`} style={{ background: VEGAN_FIELD }}>
+        <h2 className="text-[clamp(72px,24vw,104px)] font-extrabold leading-none tracking-[-0.04em]">
+          Vegan<span className="sr-only">.</span>
+        </h2>
+        <p className="mt-2 text-[24px] font-medium leading-snug">Hier ist kein Tier beteiligt.</p>
+        <div className="relative mt-auto h-[170px]" aria-hidden>
+          <BigAnimal animal="pig" className="absolute -bottom-6 -left-14 w-[min(74%,280px)]" />
+          <BigAnimal animal="hen" className="absolute -bottom-4 -right-6 w-[min(44%,165px)]" />
+        </div>
+      </div>
+      {name && <p className="px-1 text-center text-[19px] font-semibold leading-snug">{name}</p>}
+      <p className="px-1 text-center text-[13px] leading-snug text-muted">{from === "code" ? "Vegan-Zeichen und Name laut Open Food Facts" : "So steht es auf der Packung"}</p>
     </div>
   );
 }
@@ -515,7 +532,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
   if (unknownCode && !sure && !hits.length)
     return (
       <div className="flex flex-col gap-3">
-        <h2 className="px-1 text-[19px] font-medium leading-snug">Diesen Strichcode kennen wir noch nicht.</h2>
+        <ResultField animal="cow" title="Diesen Strichcode kennen wir noch nicht." />
         <Again onPick={onFront}>Vorderseite fotografieren</Again>
         {send}
       </div>
@@ -544,17 +561,16 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
     return (
       <div className="flex flex-col gap-3">
         {elsewhere}
-        <div className="overflow-hidden rounded-2xl border border-ink/30 bg-white">
-          {pair ? (
-            <SideBySide offer={offer!} href={linkTo(p, first.article)} name={first.article} box={<ScoreBox grade={p.g} points={p.p} floor={p.k === "floor"} estimate={p.k === "estimate"} big bare />}>
-              {firstWord(first.article) !== firstWord(p.l) && <span className="block text-[13.5px] leading-snug text-muted">{p.l}</span>}
-              {(p.k === "estimate" || p.k === "floor") && <span className="block text-[13.5px] leading-snug text-muted">{p.k === "floor" ? MINIMUM : OUR_CALL}</span>}
-              {p.s !== chosen && <span className="block text-[13.5px] leading-snug text-muted">{getStore(p.s)?.name}</span>}
-            </SideBySide>
-          ) : (
-            <ProductCard hit={first} big chosen={chosen} />
-          )}
-          {offer && !pair && <Suggest offer={offer} />}
+        <ResultField
+          animal={animalOf(p)}
+          kicker={pair ? "Dieses Produkt" : undefined}
+          title={first.article}
+          value={p.w || p.f || p.k === "plant" ? undefined : <ScoreBox grade={p.g} points={p.k === "none" ? null : p.p} floor={p.k === "floor"} estimate={p.k === "estimate"} huge />}
+        >
+          <Facts hit={first} chosen={chosen} />
+        </ResultField>
+        <div className="empty:hidden [&>*:first-child]:border-t-0">
+          {offer && (pair ? <Suggest offer={offer} big head={`Alternative${offer.shop ? ` bei ${offer.shop}` : ` bei ${getStore(p.s)!.name}`}`} plain /> : <Suggest offer={offer} />)}
           {p.fo && (
             <BothRules
               offers={p.fo.flatMap(([id, name]) => {
@@ -565,9 +581,9 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
           )}
           {shown && !pair && <Position at={shown} store={p.s} value={welfareScore(p.p!)} sure={sureValue} animal={ratedAnimal(p.c, p.sp, p.k)} />}
           {at ? <AllOf store={p.s} view={at.view} name={at.name} /> : p.f && !p.gone && <AllOf store={p.s} view={pageOf(p, first.article)} name={getView(pageOf(p, first.article))!.name} />}
-          {!p.gone && !pair && (
-            <Link href={linkTo(p, first.article)} className="flex items-center gap-3 border-t border-line px-4 py-3 text-[15px] text-muted active:translate-y-px">
-              <span className="flex-1">{p.p != null && p.k !== "none" ? "Warum dieser Wert?" : "Mehr zu diesem Produkt"}</span>
+          {!p.gone && (
+            <Link href={linkTo(p, first.article)} className="flex items-center gap-3 border-t border-line px-4 py-3 text-[16px] font-medium active:translate-y-px">
+              <span className="flex-1 underline decoration-line underline-offset-4">{p.p != null && p.k !== "none" ? (pair ? "Warum diese Werte?" : "Warum dieser Wert?") : "Mehr zu diesem Produkt"}</span>
               <Arrow />
             </Link>
           )}
@@ -610,24 +626,23 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
     <div className="flex flex-col gap-3">
       {elsewhere}
       {other && (
-        <div className="flex flex-col gap-1 rounded-2xl border border-line bg-white p-4">
-          <h2 className="text-[17px] font-medium leading-snug">{other.article}</h2>
-          <p className="text-[14px] text-muted">{getStore(other.store)?.name}, keine Bewertung erfasst</p>
-        </div>
+        <ResultField animal={hits[0] ? animalOf(hits[0].product) : "cow"} title={other.article}>
+          <p className="text-[15px] font-medium">{getStore(other.store)?.name}, keine Bewertung erfasst</p>
+        </ResultField>
       )}
       {hits.length > 0 && (
         <>
-          {sign ? (
-            <div className="flex items-center justify-between gap-4 px-1">
-              <h2 className="text-[19px] font-medium leading-snug">Steht {logo ? "dieses Zeichen" : `«${sign}»`} auf der Packung?</h2>
+          {other ? (
+            <h2 className="px-1 text-[19px] font-bold leading-snug">Oder eines davon?</h2>
+          ) : sign ? (
+            <ResultField animal={animalOf(hits[0].product)} title={<span className="text-[30px] leading-[1.05]">Steht {logo ? "dieses Zeichen" : `«${sign}»`} auf der Packung?</span>}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              {logo && <img src={logo.src} alt={logo.alt} className="h-12 w-20 shrink-0 object-contain" />}
-            </div>
+              {logo && <img src={logo.src} alt={logo.alt} className="h-14 w-24 rounded-xl bg-white object-contain p-1.5" />}
+            </ResultField>
           ) : (
-            <h2 className="px-1 text-[19px] font-medium leading-snug">
-              {other ? "Oder eines davon?" : `Nicht sicher. ${hits.length > 1 ? "Ist es eines davon?" : "Ist es das?"}`}
-              {same && <span className="block text-[15px] font-normal text-muted">Die Bewertung ist bei allen gleich.</span>}
-            </h2>
+            <ResultField animal={animalOf(hits[0].product)} title={`Nicht sicher. ${hits.length > 1 ? "Ist es eines davon?" : "Ist es das?"}`}>
+              {same && <p className="text-[15px] font-medium">Die Bewertung ist bei allen gleich.</p>}
+            </ResultField>
           )}
           {(sign ? [...hits].sort((a, b) => Number(carries(b)) - Number(carries(a))) : hits).map((h) => (
             <div key={h.product.id}>
@@ -652,25 +667,68 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
 const MINIMUM = "Mindestwert, kann höher sein";
 const firstWord = (s: string) => s.toLowerCase().split(/[\s-]/)[0];
 
+const animalOf = (p: ScanProduct): AnimalKey => (p.f || p.w ? "fish" : p.k === "plant" ? "cow" : ratedAnimal(p.c, p.sp, p.k));
+
+/** Under the name on the field: what the number alone would hide (the same words as on the cards) */
+function Facts({ hit, chosen }: { hit: ProductHit; chosen: StoreId | null }) {
+  const p = hit.product, floor = p.k === "floor";
+  const value = p.k === "none" ? null : p.p ?? null;
+  const word = p.k === "estimate" ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Kein Tierwohl-Wert" : floor ? MINIMUM : null;
+  const shop = p.s !== chosen && getStore(p.s)?.name;
+  const entry = firstWord(hit.article) !== firstWord(p.l) ? p.l : null;
+  const logo = labelLogoFor({ label: p.l });
+  if (!word && !shop && !entry && !logo && !p.f && !p.gone) return null;
+  const line = `text-[15px] font-medium leading-snug ${p.f || p.w ? "text-white" : ""}`;
+  return (
+    <>
+      {entry && <p className={line}>{entry}</p>}
+      {(word || shop) && <p className={line}>{[word, shop].filter(Boolean).join(", ")}</p>}
+      {p.f && <span className="rounded-xl bg-white px-3 py-1.5"><FishSigns code={p.f} /></span>}
+      {logo && (
+        <span className="rounded-xl bg-white p-1.5">
+          <LabelLogo item={{ label: p.l }} size={38} />
+        </span>
+      )}
+      {p.gone && (
+        <details className="max-w-full rounded-xl bg-white px-3 py-2 text-[14px] text-ink">
+          <summary className="cursor-pointer underline decoration-line underline-offset-2">Zurzeit nicht online gefunden</summary>
+          <p className="mt-1 leading-snug">
+            {value != null && p.r && `Bewertet als ${p.r}. `}
+            {p.t}
+            {p.u && (
+              <>
+                {" "}
+                <a href={p.u} target="_blank" rel="noreferrer" className={A}>
+                  Quelle
+                </a>
+              </>
+            )}
+          </p>
+        </details>
+      )}
+    </>
+  );
+}
+
 /** A product of the rankings: leads to its place there, where reasons and sources stand. Says only what helps in front of the shelf. */
-function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /** the shop named above the card already */ chosen?: StoreId | null }) {
+function ProductCard({ hit, chosen }: { hit: ProductHit; /** the shop named above the card already */ chosen?: StoreId | null }) {
   const p = hit.product.k === "none" ? { ...hit.product, p: undefined, f: undefined, g: undefined } : hit.product;
   const floor = p.k === "floor", estimate = p.k === "estimate";
   const value = p.p ?? null;
   const word = estimate ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Kein Tierwohl-Wert" : floor ? MINIMUM : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
-  const Body = p.gone || big ? "div" : "span"; // the folded part of a `gone` card is no inline content
+  const Body = p.gone ? "div" : "span"; // the folded part of a `gone` card is no inline content
   const body = (
     <>
       {p.w || p.f ? (
-        <span className={`flex shrink-0 justify-center ${big ? "w-[68px]" : "w-14"}`}>
-          <AnimalGlyph animal="fish" size={big ? 52 : 42} />
+        <span className="flex w-14 shrink-0 justify-center">
+          <AnimalGlyph animal="fish" size={42} />
         </span>
       ) : (
-        <ScoreBox grade={p.g} points={p.p} floor={floor} estimate={estimate} big={big} />
+        <ScoreBox grade={p.g} points={p.p} floor={floor} estimate={estimate} />
       )}
       <Body className="min-w-0 flex-1">
-        <span className={`block font-medium leading-snug ${big ? "text-[19px]" : "text-[16.5px]"}`}>{hit.article}</span>
+        <span className="block text-[16.5px] font-medium leading-snug">{hit.article}</span>
         {/* the entry it counts to, where the article's name does not show the brand */}
         {firstWord(hit.article) !== firstWord(p.l) && <span className="block text-[14px] leading-snug text-muted">{p.l}</span>}
         {p.f && <FishSigns code={p.f} className="mt-0.5" />}
@@ -699,8 +757,8 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
           </details>
         )}
       </Body>
-      <LabelLogo item={{ label: p.l }} size={big ? 34 : 28} />
-      {!p.gone && !big && (
+      <LabelLogo item={{ label: p.l }} size={28} />
+      {!p.gone && (
         <>
           <span className="sr-only">, Begründung und Quellen</span>
           <Arrow />
@@ -708,16 +766,16 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
       )}
     </>
   );
-  const box = `flex items-center gap-3 p-3 pr-4 ${big ? "" : "rounded-2xl border border-line bg-white"}`;
-  return p.gone || big ? <div className={box}>{body}</div> : <Link href={linkTo(p, hit.article)} className={box}>{body}</Link>;
+  const box = "flex items-center gap-3 rounded-2xl border border-line bg-white p-3 pr-4";
+  return p.gone ? <div className={box}>{body}</div> : <Link href={linkTo(p, hit.article)} className={box}>{body}</Link>;
 }
 
 function ResultPanel({ result }: { result: IdentifyResult }) {
   if (result.matches.length === 0) {
     return (
-      <div className="flex flex-col gap-2 rounded-2xl border border-line bg-white p-4">
-        <h2 className="text-[17px] font-medium">Keine Bewertung gefunden</h2>
-        <p className="text-[14px] leading-snug text-muted">
+      <div className="flex flex-col gap-3">
+        <ResultField animal="cow" title="Keine Bewertung gefunden" />
+        <p className="px-1 text-center text-[16px] leading-snug text-muted">
           {result.pack.nameDe ? `Gelesen: ${result.pack.nameDe}` : "Auf dem Foto ist kein Produkt zu lesen."}
         </p>
       </div>
@@ -727,6 +785,7 @@ function ResultPanel({ result }: { result: IdentifyResult }) {
   const [primary, ...others] = result.matches;
   return (
     <div className="flex flex-col gap-3">
+      <ResultField animal={categoryOf(primary.entry.productType)?.animal ?? "cow"} title="Label auf der Packung" />
       <MatchCard match={primary} big />
       {others.length > 0 && (
         <>
@@ -748,7 +807,7 @@ function MatchCard({ match, big }: { match: LookupMatch; big?: boolean }) {
   const floor = !!match.entry.floor;
   const cat = categoryOf(match.entry.productType);
   return (
-    <details className={`group rounded-2xl border bg-white shadow-[0_1px_0_#cdd4c6] ${big ? "border-ink/30" : "border-line"}`} open={big}>
+    <details className={`group rounded-2xl border bg-white ${big ? "border-ink/30" : "border-line"}`} open={big}>
       <summary className="flex cursor-pointer items-center gap-3 p-3">
         <ScoreBox grade={grade} points={points} floor={floor} big={big} />
         <span className="min-w-0 flex-1">

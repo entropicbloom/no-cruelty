@@ -171,6 +171,21 @@ export function norm(s: string) {
     .trim();
 }
 
+/** The colour of each animal's field (design B). It names the animal, it says nothing about how good a product is. */
+export const FIELD: Record<AnimalKey, string> = {
+  cow: "#8ccdf5",
+  pig: "#5cc97b",
+  hen: "#ffd038",
+  sheep: "#ff9d6e",
+  fish: "#3f7fe0",
+  calf: "#c9a8f0",
+  turkey: "#ff8fa8",
+  rabbit: "#8fd9c4",
+};
+
+/** The field of the vegan card: several animals on green */
+export const VEGAN_FIELD = "#5cc97b";
+
 /** STS points of the worst rating (54), the zero of the welfare score. Same as pointsMax in the catalog (checked in scripts/test_search.mjs). */
 export const POINTS_MAX = 54;
 /** Colour bands of the rail, as gradeThresholds in the catalog. */

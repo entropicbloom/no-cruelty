@@ -19,7 +19,7 @@ export default function ShopButtons() {
             type="button"
             aria-pressed={shop === s.id}
             onClick={() => setShop(shop === s.id ? null : s.id)}
-            className={`flex h-12 items-center lg:h-[72px] justify-center rounded-xl border-2 bg-white px-1 ${shop === s.id ? "border-ink" : "border-transparent"}`}
+            className={`flex h-12 items-center lg:h-[72px] justify-center rounded-xl border-[2.5px] px-1 ${shop === s.id ? "border-ink bg-white" : "border-transparent bg-soft"}`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={STORE_LOGO[s.id]} alt={s.name} className={`max-h-[26px] max-w-full lg:max-h-[34px] lg:max-w-[70%] object-contain transition-opacity ${shop && shop !== s.id ? "opacity-40" : ""}`} />

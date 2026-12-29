@@ -3,7 +3,7 @@
 
 import type { SVGProps } from "react";
 
-const INK = "var(--ink, #1e2b23)";
+const INK = "var(--ink, #1b2130)";
 const S = { stroke: INK, strokeWidth: 1.6, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
 
 type P = SVGProps<SVGSVGElement> & { size?: number };

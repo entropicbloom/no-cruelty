@@ -4,13 +4,13 @@
 
 :root {
   color-scheme: light;
-  --ink: #1e2b23;
+  --ink: #1b2130;
 }
 
 html,
 body {
-  background: #edf0e8;
-  color: #1e2b23;
+  background: #ffffff;
+  color: #1b2130;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -20,7 +20,7 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid #1e2b23;
+  outline: 2px solid #1b2130;
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -35,8 +35,8 @@ details > summary::-webkit-details-marker { display: none; }
   height: 14px;
   width: 14px;
   cursor: pointer;
-  background: linear-gradient(45deg, transparent 43%, #1e2b23 43%, #1e2b23 57%, transparent 57%),
-    linear-gradient(-45deg, transparent 43%, #1e2b23 43%, #1e2b23 57%, transparent 57%);
+  background: linear-gradient(45deg, transparent 43%, #1b2130 43%, #1b2130 57%, transparent 57%),
+    linear-gradient(-45deg, transparent 43%, #1b2130 43%, #1b2130 57%, transparent 57%);
 }
 
 /* While a photo is being read: one line of text that changes, one thin line that moves. */
@@ -45,3 +45,6 @@ details > summary::-webkit-details-marker { display: none; }
 @keyframes scan-in { from { opacity: 0; } }
 @keyframes scan-run { 0% { transform: scaleX(0); } 60%, 100% { transform: scaleX(1); } 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .scan-step, .scan-line { animation: none; } }
+
+/* One field per page: the field of the start and scan page gives way to the camera, the photo and the result. */
+main:has([data-scan]) .home-field { display: none; }

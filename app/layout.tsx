@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Familjen_Grotesk } from "next/font/google";
+import { Gabarito } from "next/font/google";
 import "./globals.css";
 import { OG_IMAGE, SITE, SITE_NAME } from "../lib/seo";
 
-const familjen = Familjen_Grotesk({ subsets: ["latin"], variable: "--font-familjen", display: "swap" });
+// served by the site itself (next/font): the visitor's browser asks Google for nothing
+const gabarito = Gabarito({ subsets: ["latin"], variable: "--font-gabarito", display: "swap" });
 
 const DESCRIPTION =
   "Welches Label im Regal ist für die Tiere am besten? Nach Laden und Produkt sortiert, mit Bewertungen des Schweizer Tierschutz STS.";
@@ -29,12 +30,12 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#edf0e8",
+  themeColor: "#8ccdf5",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="de-CH" className={familjen.variable}>
+    <html lang="de-CH" className={gabarito.variable}>
       <body className="min-h-screen font-sans">{children}</body>
     </html>
   );

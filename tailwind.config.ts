@@ -5,17 +5,17 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["var(--font-familjen)", "-apple-system", "system-ui", "sans-serif"],
+        sans: ["var(--font-gabarito)", "-apple-system", "system-ui", "sans-serif"],
       },
       colors: {
-        ink: "#1e2b23",
-        paper: "#edf0e8",
-        sheet: "#f6f8f2",
-        muted: "#5d6a61",
-        line: "#cdd4c6",
+        ink: "#1b2130",
+        paper: "#ffffff",
+        soft: "#eef1f5",
+        muted: "#565d6e",
+        line: "#dbdfe7",
         /** an alternative next to the scanned product */
         alt: "#2b6432",
-        altbg: "#eef4ea",
+        altbg: "#eef1f5",
         g1: "#3b7a3a",
         g2: "#86861c",
         g3: "#b5682b",

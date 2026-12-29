@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CategoryGlyph } from "../../../components/Animals";
-import BackLink from "../../../components/BackLink";
+import { PageField } from "../../../components/Field";
 import { FishLegend } from "../../../components/FishSigns";
 import { Arrow } from "../../../components/Compare";
 import OpenTarget from "../../../components/OpenTarget";
@@ -12,6 +11,7 @@ import { JsonLd } from "../../../components/JsonLd";
 import { articleFor, kindsOf, linkTo, short } from "../../../lib/compare";
 import { isRegional, overallView, slugOf } from "../../../lib/overall";
 import { SITE, SITE_NAME, pageMetadata, rankingDescription, sourcesOf, verdictText } from "../../../lib/seo";
+import { FIELD } from "../../../lib/base";
 import {
   bestTitle,
   CATEGORIES,
@@ -54,6 +54,11 @@ export function generateMetadata({ params }: { params: { store: string; category
 }
 
 const sourceById = new Map(catalog.sources.map((s) => [s.id, s]));
+
+export function generateViewport({ params }: { params: { category: string } }) {
+  const view = getView(params.category);
+  return view ? { themeColor: FIELD[view.animal] } : {};
+}
 
 export default function RankingPage({ params }: { params: { store: string; category: string } }) {
   const store = getStore(params.store);
@@ -129,19 +134,12 @@ export default function RankingPage({ params }: { params: { store: string; categ
   );
 
   return (
-    <main className="mx-auto w-full max-w-md px-5 pb-16 pt-4">
-      {view.sort ? (
-        <BackLink href={`/${store.id}/${cat.id}`}>
-          {cat.name} bei {store.name}
-        </BackLink>
-      ) : (
-        <BackLink href={`/${store.id}`}>{store.name}</BackLink>
-      )}
-
-      <header className="mt-2 flex items-center justify-between gap-4">
-        <h1 className="hyphens-auto text-[32px] font-semibold leading-none tracking-[-0.02em]">{view.name}</h1>
-        <CategoryGlyph animal={view.animal} product={view.product} size={60} />
-      </header>
+    <main className="mx-auto w-full max-w-md px-5 pb-16 sm:pt-2">
+      <PageField
+        animal={view.animal}
+        title={view.name}
+        back={view.sort ? { href: `/${store.id}/${cat.id}`, label: `${cat.name} bei ${store.name}` } : { href: `/${store.id}`, label: store.name }}
+      />
 
       {items.length > 0 && !signsOnly && <p className="mt-2 text-[13.5px] text-muted">Tierwohl-Wert von 0 bis 100, mehr ist besser</p>}
 

@@ -10,7 +10,7 @@ import { search, type SearchIndex, type SearchItem } from "../../lib/search";
 
 const GROUPS = ["Fleisch", "Milch und Eier", "Fisch", "Fertigprodukte", "Süsses"] as const;
 const TILE =
-  "flex h-full flex-col items-center justify-center gap-2 rounded-2xl border border-line bg-white px-1.5 pb-3 pt-4 text-center shadow-[0_1px_0_#cdd4c6] active:translate-y-px active:shadow-none";
+  "flex h-full flex-col items-center justify-center gap-2 rounded-2xl border border-line bg-white px-1.5 pb-3 pt-4 text-center active:translate-y-px";
 /** Products shown before «Alle anzeigen» */
 const FIRST = 12;
 

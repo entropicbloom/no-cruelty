@@ -1,5 +1,5 @@
 import Link from "next/link";
-import BackLink from "../../components/BackLink";
+import { PageField } from "../../components/Field";
 import Scanner from "../Scanner";
 import { SITE_NAME, pageMetadata } from "../../lib/seo";
 
@@ -11,9 +11,10 @@ export const metadata = pageMetadata({
 
 export default function Page() {
   return (
-    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-5 pb-12 pt-4">
-      <BackLink href="/">Start</BackLink>
-      <h1 className="mb-5 mt-2 text-[32px] font-semibold leading-none tracking-[-0.02em]">Packung scannen</h1>
+    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-5 pb-12 sm:pt-2">
+      <div className="home-field">
+        <PageField animal="cow" title="Packung scannen" back={{ href: "/", label: "Start" }} roomy />
+      </div>
       <Scanner />
       <footer className="mt-auto pt-10 text-[14px] text-muted">
         <Link href="/quellen" className="underline decoration-line underline-offset-2">
