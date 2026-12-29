@@ -50,6 +50,14 @@ async function codeFile(browser, code) {
 async function play(browser, story) {
   const wide = story.screen === "wide";
   const context = await browser.newContext(wide ? { viewport: { width: 1280, height: 800 }, locale: "de-CH" } : { viewport: { width: 390, height: 664 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, locale: "de-CH" });
+  // a barcode reader that fails: the phone's own never answers, or there is none that finds and the other one never loads
+  if (story.leser) {
+    await context.addInitScript((kind) => {
+      if (!window.BarcodeDetector) return;
+      BarcodeDetector.prototype.detect = kind === "haengt" ? () => new Promise(() => {}) : async () => [];
+    }, story.leser);
+    if (story.leser === "ohne-wasm") await context.route("**/*.wasm", () => {});
+  }
   const page = await context.newPage(), wrong = [];
   let allowed = false, replies = null, sending = "ok";
   page.on("pageerror", (e) => wrong.push(`Fehler in der Seite: ${e.message}`));
@@ -91,7 +99,7 @@ async function play(browser, story) {
       const file = what === "foto" ? await photoFile(value) : await codeFile(browser, value), kept = join(here, "readings", `${value}.json`);
       replies = !record && existsSync(kept) ? JSON.parse(readFileSync(kept, "utf8")) : {};
       await page.setInputFiles("input[type=file] >> nth=1", file);
-      await page.waitForSelector("[data-result], main [role=alert]", { timeout: 60000 }).catch(() => wrong.push("keine Antwort nach 60 Sekunden"));
+      await page.waitForSelector("[data-result], main [role=alert]", { timeout: story.leser ? 12000 : 60000 }).catch(() => wrong.push(`keine Antwort nach ${story.leser ? 12 : 60} Sekunden`));
       await page.waitForTimeout(900);
       if (record && replies.identify) writeFileSync(kept, JSON.stringify(replies) + "\n");
     } else if (what === "suche") {

@@ -44,21 +44,43 @@ function zxingReader() {
   return zxing;
 }
 
+/** How long a picture may take: a reader that never answers must not hold up the scan. */
+const NATIVE_MS = 1500, ZXING_MS = 6000;
+const LATE = Symbol("late");
+/** The answer of `p`, or `LATE`. A later answer or failure of `p` is ignored. */
+function within<T>(p: Promise<T>, ms: number): Promise<T | typeof LATE> {
+  let timer: ReturnType<typeof setTimeout>;
+  return Promise.race([p, new Promise<typeof LATE>((done) => (timer = setTimeout(() => done(LATE), ms)))]).finally(() => clearTimeout(timer));
+}
+/** A read of zxing that is still running: the camera asks again and again, no second one is started beside it */
+let reading = false;
+
 /** Every different valid barcode in the picture */
 export async function readBarcodes(image: ImageData): Promise<string[]> {
   const valid = (codes: string[]) => [...new Set(codes.filter(validBarcode))];
   const own = nativeReader();
   if (own) {
     try {
-      const codes = valid((await own.detect(image)).map((f) => f.rawValue));
-      if (codes.length) return codes;
+      const answer = await within(own.detect(image), NATIVE_MS);
+      // one that does not answer is not asked again
+      if (answer === LATE) native = null;
+      else {
+        const codes = valid(answer.map((f) => f.rawValue));
+        if (codes.length) return codes;
+      }
     } catch {
       native = null;
     }
   }
+  if (reading) return [];
+  reading = true;
+  // loading goes on after the time is up, for the next picture
+  const read = zxingReader()
+    .then((z) => z.readBarcodes(image, { formats: ["EAN13", "EAN8", "UPCA"], tryHarder: true }))
+    .finally(() => (reading = false));
   try {
-    const found = await (await zxingReader()).readBarcodes(image, { formats: ["EAN13", "EAN8", "UPCA"], tryHarder: true });
-    return valid(found.filter((f) => f.isValid).map((f) => f.text));
+    const found = await within(read, ZXING_MS);
+    return found === LATE ? [] : valid(found.filter((f) => f.isValid).map((f) => f.text));
   } catch {
     return []; // without a barcode the front of the pack decides
   }

@@ -14,6 +14,8 @@
    "schokolade": "https://images.openfoodfacts.org/images/products/000/954/203/1695/front_en.48.full.jpg"
  },
  "stories": [
+    { "id": "leser-haengt", "geschichte": "Der Strichcode-Leser meines Telefons antwortet nicht. Der Strichcode wird trotzdem gelesen.", "leser": "haengt", "steps": [{ "strichcode": "7624841978583" }, { "sieht": ["Vegan", "Hier ist kein Tier beteiligt."] }] },
+    { "id": "leser-ohne-netz", "geschichte": "Bei schlechtem Empfang lädt der zweite Leser nicht. Dann wird die Packung gelesen.", "leser": "ohne-wasm", "steps": [{ "laden": "coop" }, { "foto": "cervelas-coop" }, { "sieht": ["Cervelas", "33"] }] },
   {"id": "start", "geschichte": "Ich öffne die App zum ersten Mal und sehe sofort, was ich tun kann.", "steps": [
     {"sieht": ["Packung scannen", "Wo kaufst du ein?", "Alle Ranglisten"]},
     {"getrennt": ["h1", ".field-art"]}

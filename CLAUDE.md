@@ -106,6 +106,10 @@ Cloudflare Workers free tier: 30 s wall time per request, 100 k req/day. Anthrop
 
 `python3 scripts/migipedia_gaps.py` lists the regional articles in Migipedia's search that our data do not know by number (`--all`: not only regional ones). Run it before each new round. It changes nothing, reads about one page per second, leaves out a page that does not load twice, and stops when the site refuses; it then reports what it has read (`NOT COMPLETE`). The search does not know every page: seasonal articles can be missing (220660525011 was one).
 
+## User stories
+
+`node stories/run.mjs [--base http://localhost:<port>]` plays the stories in `stories/` in Chrome (free: what the model read is replayed). Run them before a change of the scanner, the search or the design goes live.
+
 ## Data layer (scanner, `/scan`)
 
 - Curated sources in `data/sources/*.json`.
@@ -134,6 +138,7 @@ Cost ballpark: vision about $0.018 per scan (measured 2026-12-24 on 103 phone ph
 - `app/page.tsx`, `app/scan/page.tsx` + interactive `app/Scanner.tsx` (client component). Uses the Label-Kompass source above.
 - Photo only (the list mode was removed; the rankings per store cover that). Same `ScoreBox` (`components/ScoreBox.tsx`), comparison and label logos as the rankings; the result scrolls into view.
 - Camera inside the page (user wish 2026-12-24): `app/LiveCamera.tsx` (`getUserMedia`, needs https or localhost) looks for a barcode by itself, all on the phone, no request. Only what is visible is read, several codes at once count as none. The same code read twice counts: a known one shows the product at once, an unknown one asks for the front with the camera still open; a code is never carried over to that photo (it may be of another pack), only the brand from Open Food Facts, for a question at most (`openCode`). Weighing codes without a shop: choosing the shop settles it. Without a camera or permission the file input (`capture="environment"`) takes over; «Bild wählen» opens it too. The camera stops when a result is there, on closing and when the page is hidden. Test in Chrome with `--use-file-for-fake-video-capture`; not testable here: real iPhones and Android phones
+- The barcode readers have time limits (`lib/barcode.ts`: the phone's own 1.5 s and is then dropped, zxing 6 s including its load): a reader that never answers must not hold up the scan. Stories `leser-haengt` and `leser-ohne-netz`
 - Client-side resize to max 1280 px before upload
 - Photo field: one line that changes while waiting. Hint: barcode first, else the front. No mode to choose: a barcode in the picture decides.
 - Sure: one card with score, shop and link to its place in the ranking, the others folded away. Not sure: a question with up to three cards, or the sign to look for with «Ja» and «Nein», and «Strichcode probieren». A barcode nobody knows: ask for the front; the brand from Open Food Facts is kept for that photo
