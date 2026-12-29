@@ -19,7 +19,7 @@ Mobile web app «Tierwohl-Check» (until 2026-12-24 «Tierwohl im Laden», still
 Static frontend + serverless edge backend:
 
 - Static (CDN): `/`, all JS/CSS bundles, the product index of the scanner
-- Edge Workers (`runtime = "edge"`): `/api/identify`, `/api/choose`
+- Edge Workers (`runtime = "edge"`): `/api/identify`, `/api/choose`, `/api/miss`, `/api/miss/photo`
 
 No Node.js filesystem at runtime. JSON data is imported via ESM (`import x from "../data/sources/foo.json"`) so it gets bundled into the worker at build time.
 
@@ -82,6 +82,13 @@ Cloudflare Workers free tier: 30 s wall time per request, 100 k req/day. Anthrop
 - `SAME` in `lib/products.ts` maps French, Italian and English food words to the German ones. All weights are in `T`, set on the first test set. Keep the second set and half 1 of the barcode names for measuring, not for tuning.
 - A pack showing bio, demeter, vegan, protein etc. is held against articles without the word, and the other way round.
 - Tests: `node scripts/test_products.mjs`. Before every deploy that touches the scanner the whole picture set runs (`scripts/scan_measure.mjs`, kept with `scripts/scan_report.mjs`): runs side by side in `research/scan-tests/README.md`, two kinds of error never merged (not detected, wrongly detected), no rate may get worse without a reason named. Older tests: `node scripts/scan_eval.mjs <dir>`, `research/scan-test-2026-12-22.md`. The shops' pictures used for it stay out of the repository.
+
+## What the scanner did not find (since 2026-12-29)
+
+- Cloudflare D1, binding `DB` (database `tierwohl`, jurisdiction EU, as /datenschutz says). Tables make themselves (`lib/misses-db.ts`). Without the binding nothing is saved and the scan works as before. D1 because it needs no card; R2 needs a subscription checkout, KV allows 1,000 writes a day.
+- `/api/miss`: a barcode no entry has (weighed goods counted by their first seven digits), or brand and name of a photographed food product without any entry to offer. No IP, no id. `/api/miss/photo`: only after the tap on «Foto an uns schicken», which shows only when a scan found nothing (user, 2026-12-29: keep that state uncluttered). Metadata stripped in browser and server, at most 200 photos of 300 kB, 20 a day, deleted after 90 days: every report and scan purges, so does `scripts/misses.py`. Nothing stored is ever answered by a route.
+- Read it: `python3 scripts/misses.py` (needs `npx wrangler login` once, by the user). Test: `node scripts/test_misses.mjs`; end to end without sign-in with `wrangler pages dev .vercel/output/static --d1 DB=<any id> --persist-to <dir>`, then `misses.py --local <dir>` with a wrangler.toml naming the database in that folder.
+- **`/datenschutz` states what the code and the providers' terms do** (checked 2026-12-29: Anthropic retention and DPA, Cloudflare privacy policy). Change it with every change to what is sent or stored. Responsible: Francesco Lässig, kontakt@tierwohlcheck.ch.
 
 ## Gaps at Migros
 

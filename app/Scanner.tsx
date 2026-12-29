@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
 import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import { betterElsewhere, betterOption } from "@/lib/better";
+import { PHOTO_BYTES, PHOTO_DAYS, reportMiss } from "@/lib/misses";
 import { shownStanding, linkTo, offerOf, pageOf, standing } from "@/lib/compare";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { AnimalGlyph, CameraIcon } from "../components/Animals";
@@ -153,6 +154,13 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   const view = products ?? (held.current?.of === result ? held.current?.products : null);
   const sureByCode = names?.by === "barcode";
 
+  // a photographed food product without any entry to offer: note brand and name, so that it can be added
+  useEffect(() => {
+    if (!result?.photo?.productType || !products || products.hits.length) return;
+    const { brand, name, nameDe } = result.photo.pack;
+    if (name || nameDe) reportMiss({ type: "name", brand: brand ?? "", name: name || nameDe!, shop: shop ?? "" });
+  }, [result, products, shop]);
+
   // the result sits below the photo: bring it into view with the shops above it, once per photo
   const shown = useRef<Found | null>(last?.result ?? null);
   useEffect(() => {
@@ -168,12 +176,12 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     // a weighing code without the shop leaves it open: then the pack is read too
     if (known.by === "barcode" && verdict(index.products, index.others, pack, known, null).sure)
       return { found: { index, pack: { barcode: code }, photo: null, at: shop }, named: null };
-    const named = byBarcode(index.products, code).length ? null : await nameOf(code);
-    if (named) {
-      const byName = { ...named, inShop: shop };
-      if (sureByName(byName, findProducts(index.products, index.others, byName))) return { found: { index, pack: named, photo: null, at: shop, openFood: true }, named };
-    }
-    return { found: null, named };
+    const ours = byBarcode(index.products, code).length > 0;
+    const named = ours ? null : await nameOf(code);
+    const byName = named && { ...named, inShop: shop };
+    const answered = !!byName && sureByName(byName, findProducts(index.products, index.others, byName));
+    if (!ours) reportMiss({ type: "code", code, shop: shop ?? "", answered });
+    return { found: answered ? { index, pack: named!, photo: null, at: shop, openFood: true } : null, named };
   }
 
   /** The open camera has read a barcode: the product at once, else ask for the front with the camera still open. */
@@ -351,6 +359,15 @@ export default function Scanner({ beside }: { beside?: boolean }) {
         )}
       </div>
 
+      {live == null && !waiting && !result && (
+        <p className={`-mt-2 px-1 text-[13px] leading-snug text-muted ${right} ${beside ? "lg:row-start-3 lg:mt-2" : ""}`}>
+          Fotos liest ein KI-Dienst (Anthropic, USA). Wir speichern keines, ausser du schickst es uns.{" "}
+          <Link href="/datenschutz" className={A}>
+            Mehr
+          </Link>
+        </p>
+      )}
+
       <p aria-live="polite" className="sr-only">
         {said}
       </p>
@@ -383,7 +400,15 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       )}
       {live == null && result && view && (
         <div ref={resultRef} className={`scroll-mt-[104px] transition-opacity ${right} ${beside ? "lg:row-start-4 lg:mt-4" : ""} ${looking ? "opacity-50" : ""}`}>
-          <FoundPanel products={view} sureByCode={sureByCode} shop={shop} found={result} onFront={() => open(true)} />
+          <FoundPanel
+            products={view}
+            sureByCode={sureByCode}
+            shop={shop}
+            found={result}
+            onFront={() => open(true)}
+            // only when the scan found nothing to show, and only with a photo to send
+            send={!waiting && preview && result.photo && !view.hits.length && !result.photo.matches.length ? <SendPhoto key={preview} photo={preview} shop={shop} pack={result.pack} /> : null}
+          />
         </div>
       )}
     </div>
@@ -407,13 +432,62 @@ function Again({ onPick, children }: { onPick: () => void; children: React.React
   );
 }
 
-function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo, openFood, unknownCode }, onFront }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onFront: () => void }) {
+/** Photos sent in this visit and their numbers: coming back to the result does not offer them again */
+const sentPhotos = new Map<string, string>();
+
+/** One button and one sentence; after the tap a thank you, and only once the photo is really stored. */
+function SendPhoto({ photo, shop, pack }: { photo: string; shop: StoreId | null; pack: PackText }) {
+  const [state, setState] = useState<"ask" | "sending" | "sent" | "failed">(sentPhotos.has(photo) ? "sent" : "ask");
+  const number = sentPhotos.get(photo);
+  async function send() {
+    setState("sending");
+    try {
+      // small: enough to read the pack again
+      let image = (await resizeImage(photo, 1200, 0.7)).url;
+      if (image.length > (PHOTO_BYTES * 4) / 3) image = (await resizeImage(photo, 800, 0.6)).url;
+      const res = await fetch("/api/miss/photo", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ image, shop: shop ?? "", code: pack.barcode ?? "", brand: pack.brand ?? "", name: pack.name || pack.nameDe || "" }),
+        signal: AbortSignal.timeout?.(20000),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      sentPhotos.set(photo, ((await res.json()) as { number: string }).number);
+      setState("sent");
+    } catch {
+      setState("failed");
+    }
+  }
+  if (state === "sent")
+    return (
+      <p role="status" className="px-1 text-[15px] leading-snug">
+        Danke, das Foto ist angekommen. Nummer zum Löschen: <span className="font-semibold">{number}</span>
+      </p>
+    );
+  return (
+    <div className="flex flex-col gap-2">
+      <button type="button" onClick={() => void send()} disabled={state === "sending"} className="w-full rounded-2xl border border-ink/40 bg-white py-3.5 text-[16px] font-medium active:translate-y-px disabled:opacity-60">
+        {state === "sending" ? "Wird geschickt" : state === "failed" ? "Nochmals versuchen" : "Foto an uns schicken"}
+      </button>
+      <p className="px-1 text-[13px] leading-snug text-muted">
+        {state === "failed" && <span role="alert">Das Schicken ging nicht. </span>}
+        Nur um das Produkt zu ergänzen, spätestens nach {PHOTO_DAYS} Tagen gelöscht.{" "}
+        <Link href="/datenschutz" className={A}>
+          Mehr
+        </Link>
+      </p>
+    </div>
+  );
+}
+
+function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo, openFood, unknownCode }, onFront, send }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onFront: () => void; send: React.ReactNode }) {
   const { sure, hits, other, shop, sign } = products;
   if (unknownCode && !sure && !hits.length)
     return (
       <div className="flex flex-col gap-3">
         <h2 className="px-1 text-[19px] font-medium leading-snug">Diesen Strichcode kennen wir noch nicht.</h2>
         <Again onPick={onFront}>Vorderseite fotografieren</Again>
+        {send}
       </div>
     );
   const elsewhere = shop && chosen && shop !== chosen && (
@@ -425,7 +499,8 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
     return (
       <div className="flex flex-col gap-3">
         {elsewhere}
-        {photo && <ResultPanel result={photo} shop={chosen} />}
+        {photo && <ResultPanel result={photo} />}
+        {send}
       </div>
     );
   if (sure && hits.length) {
@@ -539,6 +614,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
           <MatchCard match={photo.matches[0]} />
         </>
       )}
+      {send}
     </div>
   );
 }
@@ -606,18 +682,13 @@ function ProductCard({ hit, big, chosen }: { hit: ProductHit; big?: boolean; /**
   return p.gone || big ? <div className={box}>{body}</div> : <Link href={linkTo(p, hit.article)} className={box}>{body}</Link>;
 }
 
-function ResultPanel({ result, shop }: { result: IdentifyResult; shop: StoreId | null }) {
+function ResultPanel({ result }: { result: IdentifyResult }) {
   if (result.matches.length === 0) {
     return (
       <div className="flex flex-col gap-2 rounded-2xl border border-line bg-white p-4">
         <h2 className="text-[17px] font-medium">Keine Bewertung gefunden</h2>
         <p className="text-[14px] leading-snug text-muted">
-          {result.pack.nameDe ? `Gelesen: ${result.pack.nameDe}. Dazu haben wir nichts Sicheres gefunden.` : "Auf dem Foto ist kein Produkt zu lesen."}{" "}
-          {shop && (
-            <Link href={`/${shop}`} className={A}>
-              Rangliste {getStore(shop)?.name}
-            </Link>
-          )}
+          {result.pack.nameDe ? `Gelesen: ${result.pack.nameDe}` : "Auf dem Foto ist kein Produkt zu lesen."}
         </p>
       </div>
     );
@@ -698,7 +769,7 @@ function fileToDataUrl(file: File): Promise<string> {
   });
 }
 
-function resizeImage(dataUrl: string, maxDim: number): Promise<{ url: string; pixels: ImageData }> {
+function resizeImage(dataUrl: string, maxDim: number, quality = 0.85): Promise<{ url: string; pixels: ImageData }> {
   return new Promise((resolve, reject) => {
     const img = new Image();
     img.onload = () => {
@@ -712,7 +783,7 @@ function resizeImage(dataUrl: string, maxDim: number): Promise<{ url: string; pi
       const ctx = canvas.getContext("2d");
       if (!ctx) return reject(new Error("Canvas not available"));
       ctx.drawImage(img, 0, 0, w, h);
-      resolve({ url: canvas.toDataURL("image/jpeg", 0.85), pixels: ctx.getImageData(0, 0, w, h) });
+      resolve({ url: canvas.toDataURL("image/jpeg", quality), pixels: ctx.getImageData(0, 0, w, h) });
     };
     img.onerror = () => reject(new Told("Dieses Bild lässt sich nicht öffnen."));
     img.src = dataUrl;

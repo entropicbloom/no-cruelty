@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { AnimalGlyph } from "../../components/Animals";
 import BackLink from "../../components/BackLink";
 import { JsonLd } from "../../components/JsonLd";
@@ -316,6 +317,11 @@ export default function Quellen() {
           ],
         }}
       />
+      <p className="mt-9">
+        <Link href="/datenschutz" className={A}>
+          Datenschutz
+        </Link>
+      </p>
     </main>
   );
 }
