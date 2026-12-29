@@ -161,8 +161,13 @@ export function getView(id: string): View | undefined {
  * piece that starts small or with a number is no name of its own and never stands as a title: the entry's does.
  */
 export const isName = (article: string) => /\s/.test(article.trim()) && /^(\p{Lu}|[«(]|aha!|yfood |yaz )/u.test(article.trim());
-/** What an article of an entry is called on the page */
-export const titleOf = (article: string, label: string) => (article === label || isName(article) ? article : label);
+const telling = (s: string) => norm(s).split(" ").filter((w) => w.length >= 4);
+/**
+ * What an article of an entry is called on the page. A piece such as «Fleisch aus CH» reads like a name, so it must
+ * also share a word with the entry; else the entry's name stands, which is what is rated.
+ */
+export const titleOf = (article: string, label: string) =>
+  article === label || (isName(article) && telling(article).some((a) => telling(label).some((b) => a.includes(b) || b.includes(a)))) ? article : label;
 
 export function norm(s: string) {
   return s

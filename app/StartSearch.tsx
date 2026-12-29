@@ -7,7 +7,7 @@ import { AllOf, Suggest } from "../components/Compare";
 import { STORE_LOGO } from "../components/StoreLogos";
 import { betterElsewhere, betterOption } from "../lib/better";
 import { linkTo, offerOf, standing } from "../lib/compare";
-import { getStore, isName, norm, type StoreId } from "../lib/base";
+import { getStore, norm, titleOf, type StoreId } from "../lib/base";
 import { searchIn, type SearchIndex, type SearchItem } from "../lib/search";
 import { useShop } from "../lib/useShop";
 import { FishSigns } from "../components/FishSigns";
@@ -85,7 +85,7 @@ export default function StartSearch() {
   /** the article that was typed, where the entry's name does not say it: «Bio Weiderind Hackfleisch» */
   const meant = (it: Item) => {
     const toks = norm(r?.corrected ?? query).split(" ").filter(Boolean), says = (t: string) => toks.every((w) => norm(t).includes(w));
-    return says(it.label) ? undefined : byId.get(it.id)?.n?.find((n) => isName(n) && says(n));
+    return says(it.label) ? undefined : byId.get(it.id)?.n?.find((n) => titleOf(n, it.label) === n && says(n));
   };
   // the logo says nothing new when every hit is from the chosen shop
   const logos = !shop || r !== found?.here;

@@ -29,6 +29,9 @@ try {
   // Swiss and German words that mean the same
   for (const [a, b] of [["pouletbrüstli", "pouletbrust"], ["gehacktes", "hackfleisch"]])
     ok(search(index.coop, a).items.length === search(index.coop, b).items.length && search(index.coop, a).items.length > 0, `${a} finds what ${b} finds`);
+  // pieces of a list are no titles
+  const { titleOf } = await load("base");
+  ok(["vorgeschnitten", "Fleisch aus CH", "Eier aus Freilandhaltung"].every((a) => titleOf(a, "Prix Garantie Cervelas") === "Prix Garantie Cervelas") && titleOf("Coop Cervelas", "Qualité & Prix Cervelas") === "Coop Cervelas", "titles are names");
   const text = (i) => (i ? shop.norm(`${i.label} ${i.t}`) : ""); // everything the search reads of an entry
   const label = (r, rx) => r.items.some((i) => rx.test(i.label) || rx.test(i.t));
   const sort = (r, id) => r.sorts.some((s) => s.sort.id === id);
