@@ -9,7 +9,9 @@ import ts from "typescript";
 const tmp = mkdtempSync(join(tmpdir(), "tierwohl-mw-"));
 try {
   const js = ts.transpileModule(readFileSync("middleware.ts", "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
-  writeFileSync(join(tmp, "m.mjs"), js.replace(/^import .*next\/server.*$/m, "const NextResponse = { next: () => null, redirect: (to, status) => ({ to: String(to), status }) };"));
+  writeFileSync(join(tmp, "m.mjs"), js.replace(/^import .*next\/server.*$/m, "const NextResponse = { next: () => null, redirect: (to, status) => ({ to: String(to), status }) };")
+    // no database here: the purge of sent photos stays out
+    .replace(/^import .*lib\/miss.*$/gm, "").replace(/^/, "const database = () => undefined, later = () => {}, purgeDaily = () => {};\n"));
   const { middleware } = await import(pathToFileURL(join(tmp, "m.mjs")).href);
   const go = (host, pathname, search = "") => middleware({ headers: new Map([["host", host]]), nextUrl: { pathname, search } });
   for (const host of ["tierwohl.flaessig.com", "www.tierwohlcheck.ch", "tierwohl.flaessig.com:443"])

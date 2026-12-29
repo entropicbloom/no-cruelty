@@ -154,9 +154,10 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   const view = products ?? (held.current?.of === result ? held.current?.products : null);
   const sureByCode = names?.by === "barcode";
 
-  // a photographed food product without any entry to offer: note brand and name, so that it can be added
+  // a photographed product without any entry to offer: note brand and name, so that it can be added
   useEffect(() => {
-    if (!result?.photo?.productType || !products || products.hits.length) return;
+    // without the index nothing can be found: that says nothing about the product
+    if (!result?.photo || !result.index.products.length || !products || products.hits.length) return;
     const { brand, name, nameDe } = result.photo.pack;
     if (name || nameDe) reportMiss({ type: "name", brand: brand ?? "", name: name || nameDe!, shop: shop ?? "" });
   }, [result, products, shop]);
@@ -407,7 +408,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
             found={result}
             onFront={() => open(true)}
             // only when the scan found nothing to show, and only with a photo to send
-            send={!waiting && preview && result.photo && !view.hits.length && !result.photo.matches.length ? <SendPhoto key={preview} photo={preview} shop={shop} pack={result.pack} /> : null}
+            send={!waiting && preview && result.photo && result.index.products.length > 0 && !view.hits.length && !result.photo.matches.length ? <SendPhoto key={preview} photo={preview} shop={shop} pack={result.pack} /> : null}
           />
         </div>
       )}

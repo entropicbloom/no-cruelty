@@ -41,7 +41,7 @@ async function withTables<T>(db: Database, run: () => Promise<T>): Promise<T> {
 /** The last day whose photos have to go */
 export const expired = (today: string) => new Date(Date.parse(today) - PHOTO_DAYS * 86400000).toISOString().slice(0, 10);
 
-/** Delete photos older than PHOTO_DAYS. Cloudflare Pages has no timer, so every scan and report does it. */
+/** Delete photos older than PHOTO_DAYS. Cloudflare Pages has no timer, so page requests (middleware.ts), scans and reports do it. */
 export async function purgePhotos(db: Database, today: string) {
   await withTables(db, () => db.prepare("DELETE FROM photos WHERE day <= ?1").bind(expired(today)).run());
 }
@@ -60,6 +60,19 @@ export async function savePhoto(db: Database, p: SentPhoto, day: string): Promis
   await db.prepare("DELETE FROM photos WHERE id IN (SELECT id FROM photos ORDER BY id DESC LIMIT -1 OFFSET ?1)").bind(PHOTO_MAX).run();
   await db.prepare("DELETE FROM photo_days WHERE day < ?1").bind(day).run();
   return number;
+}
+
+let purged = "";
+/** The same, once a day in each running copy of the site: cheap enough to hang on every page request */
+export async function purgeDaily(db: Database, today: string) {
+  if (purged === today) return;
+  purged = today;
+  try {
+    await purgePhotos(db, today);
+  } catch (e) {
+    purged = "";
+    throw e;
+  }
 }
 
 /** false: the day is full */

@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { identifyFromImage } from "@/lib/vision";
 import { allProductTypes, lookup } from "@/lib/sources";
 import { database, later } from "@/lib/miss-route";
-import { purgePhotos } from "@/lib/misses-db";
+import { purgeDaily } from "@/lib/misses-db";
 import type { IdentifyResult } from "@/lib/types";
 
 export const runtime = "edge";
@@ -10,7 +10,7 @@ export const runtime = "edge";
 export async function POST(req: NextRequest): Promise<NextResponse<IdentifyResult | { error: string }>> {
   // sent photos past their time go with the next scan
   const db = database();
-  if (db) later(purgePhotos(db, new Date().toISOString().slice(0, 10)));
+  if (db) later(purgeDaily(db, new Date().toISOString().slice(0, 10)));
   try {
     const body = await req.json();
     const dataUrl: string | undefined = body?.image;
