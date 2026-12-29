@@ -67,8 +67,8 @@ export default function Page() {
       <Part title="Was wir nicht gefunden haben">
         <p>
           Haben wir zu einem Strichcode keinen Eintrag oder findet die Suche zu einem Foto nichts, notieren wir den Strichcode oder Marke und Name
-          von der Packung, dazu den gewählten Laden, den ersten und letzten Tag, wie oft es vorkam und bei Strichcodes, ob der Scan trotzdem etwas
-          zeigte. Damit ergänzen wir die Datenbank. Die Einträge enthalten keine IP-Adresse, kein Gerät und keine Kennung. Wir behalten sie ohne
+          von der Packung, dazu den gewählten Laden, den ersten und letzten Tag, wie oft es vorkam und bei Strichcodes, ob wir das Produkt beim letzten Mal am Namen
+          erkannt haben. Damit ergänzen wir die Datenbank. Die Einträge enthalten keine IP-Adresse, kein Gerät und keine Kennung. Wir behalten sie ohne
           feste Frist, höchstens 5000 je Liste.
         </p>
       </Part>

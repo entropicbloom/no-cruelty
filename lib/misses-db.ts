@@ -15,7 +15,6 @@ interface Statement {
 export const PER_DAY = 500;
 /** Lines kept per table; beyond that the rarest and oldest go */
 export const MAX_ROWS = 5000;
-const TRIM_EVERY = 50;
 
 export const SCHEMA = [
   "CREATE TABLE IF NOT EXISTS codes (key TEXT NOT NULL, shop TEXT NOT NULL, code TEXT NOT NULL, answered INTEGER NOT NULL, first TEXT NOT NULL, last TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (key, shop))",
@@ -96,10 +95,9 @@ async function save(db: Database, miss: Miss, key: string, day: string): Promise
       .prepare("INSERT INTO names (key, shop, brand, name, first, last, n) VALUES (?1, ?2, ?3, ?4, ?5, ?5, 1) ON CONFLICT (key, shop) DO UPDATE SET n = n + 1, last = ?5")
       .bind(key, miss.shop, miss.brand, miss.name, day)
       .run();
-  if (today.n % TRIM_EVERY === 0) {
-    await db.prepare(`DELETE FROM ${table} WHERE rowid IN (SELECT rowid FROM ${table} ORDER BY n DESC, last DESC LIMIT -1 OFFSET ?1)`).bind(MAX_ROWS).run();
-    await db.prepare("DELETE FROM days WHERE day < ?1").bind(day).run();
-  }
+  // every time: /datenschutz promises the limit, and reports are few
+  await db.prepare(`DELETE FROM ${table} WHERE rowid IN (SELECT rowid FROM ${table} ORDER BY n DESC, last DESC LIMIT -1 OFFSET ?1)`).bind(MAX_ROWS).run();
+  await db.prepare("DELETE FROM days WHERE day < ?1").bind(day).run();
   return true;
 }
 
