@@ -628,7 +628,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
       {elsewhere}
       {other && (
         <ResultField animal={hits[0] ? animalOf(hits[0].product) : "cow"} title={other.article}>
-          <p className="text-[15px] font-medium">{getStore(other.store)?.name}, keine Bewertung erfasst</p>
+          <p className={`text-[15px] font-medium ${onField(hits[0] ? animalOf(hits[0].product) : "cow")}`}>{getStore(other.store)?.name}, keine Bewertung erfasst</p>
         </ResultField>
       )}
       {hits.length > 0 && (
@@ -642,7 +642,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
             </ResultField>
           ) : (
             <ResultField animal={animalOf(hits[0].product)} title={`Nicht sicher. ${hits.length > 1 ? "Ist es eines davon?" : "Ist es das?"}`}>
-              {same && <p className="text-[15px] font-medium">Die Bewertung ist bei allen gleich.</p>}
+              {same && <p className={`text-[15px] font-medium ${onField(animalOf(hits[0].product))}`}>Die Bewertung ist bei allen gleich.</p>}
             </ResultField>
           )}
           {(sign ? [...hits].sort((a, b) => Number(carries(b)) - Number(carries(a))) : hits).map((h) => (
