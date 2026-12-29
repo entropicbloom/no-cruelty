@@ -63,6 +63,8 @@ export interface ProductResult {
   other?: { store: StoreId; article: string; score: number };
   /** The second look found none that fits: what came close, to be shown as a question only */
   near?: ProductHit[];
+  /** by the rule for an own brand's plain yoghurt (`ownYoghurt`) */
+  own?: boolean;
 }
 
 /** Check digit of EAN-8, UPC-A and EAN-13. */
@@ -438,6 +440,44 @@ function otherNumber(pack: PackText, article: string): boolean {
 /** From this score on, and with the brand of the pack, a hit counts as sure. */
 export const SURE = 0.6;
 
+/** Not Prix Garantie: its entry rests on a logo seen on few flavours. The plain fruit yoghurt of each other own brand: the only entry a bare name «own brand, yoghurt, flavour» can be */
+const PLAIN_YOGHURT: [RegExp, StoreId, string][] = [
+  [/\b(m classic|mclassic)\b/, "migros", "Migros Joghurt"],
+  [/\b(m budget|mbudget)\b/, "migros", "M-Budget Joghurt"],
+  [/\bqualite (and )?prix\b/, "coop", "Qualité & Prix Joghurt"],
+];
+const YOGHURT = /^(jogh?urt|yogh?urt|yaourt|yogourt|iogurt|yoghourt)$/;
+/** Flavours and the words around them, as `norm()` writes them. Anything else («bio», «grec», «protein», a brand) stops the rule. */
+const FLAVOUR = new Set(
+  ("abricot aprikose albicocca apricot ananas pineapple apfel pomme mela apple banane banana birne poire pera pear brombeer brombeere mure mora cassis " +
+    "erdbeer erdbeere erdbeeren fraise fraises fragola strawberry himbeer himbeere framboise lampone raspberry heidelbeer heidelbeere myrtille myrtilles mirtillo blueberry " +
+    "kirsche kirschen cerise cerises ciliegia cherry mango mangue pfirsich peche pesca peach passionsfrucht passion maracuja kiwi orange zitrone citron limone lemon limette " +
+    "rhabarber rhubarbe rabarbaro zwetschge zwetschgen pruneau prugna feige figue fico kokos kokosnuss coco cocco coconut vanille vaniglia vanilla mokka moka mocca cafe caffe kaffee coffee " +
+    "caramel karamell caramello schokolade schoko chocolat cioccolato chocolate haselnuss noisette nocciola hazelnut baumnuss noix nuss marroni marrons honig miel miele honey " +
+    "waldbeere waldbeeren fruits bois rouges rote beeren fruechte fruchte frutti bosco melone melon zimt cannelle stracciatella " +
+    "au aux a al alla la le les de du des d et e und and with mit con saveur").split(" "),
+);
+
+/**
+ * A bare product name (from Open Food Facts, no photo) that says no more than an own brand, yoghurt and a flavour:
+ * the entry of that brand's plain yoghurt. Flavours are not all recorded as article names, so the names alone miss them.
+ */
+export function ownYoghurt(index: ScanProduct[], pack: PackText): ScanProduct | null {
+  if (pack.nameDe || pack.words?.length || pack.labels?.length) return null;
+  const brand = norm(pack.brand ?? ""), all = norm(`${pack.brand ?? ""} ${pack.name ?? ""}`);
+  const own = PLAIN_YOGHURT.filter(([re]) => re.test(all));
+  if (own.length !== 1) return null;
+  const [re, store, label] = own[0];
+  if (pack.inShop && pack.inShop !== store) return null;
+  // the brand field names that brand, its shop, or nothing
+  const clean = (t: string) => t.replace(re, " ").replace(/\b(migros|coop)\b/g, " ").replace(/\b\d+( ?x ?\d+)? ?(g|gr|ml|kg)\b/g, " ");
+  if (clean(brand).trim()) return null;
+  const toks = clean(norm(pack.name ?? "")).split(" ").filter(Boolean);
+  if (!toks.some((t) => YOGHURT.test(t)) || !toks.every((t) => YOGHURT.test(t) || FLAVOUR.has(t))) return null;
+  if (!toks.some((t) => FLAVOUR.has(t) && t.length > 2)) return null;
+  return index.find((p) => p.s === store && p.l === label && !p.gone) ?? null;
+}
+
 /** The product on the pack: by its barcode if that is known, else by what the pack says. */
 export function findProducts(index: ScanProduct[], others: OtherArticles, pack: PackText): ProductResult {
   const code = pack.barcode ? byBarcode(index, pack.barcode) : [];
@@ -455,6 +495,8 @@ export function findProducts(index: ScanProduct[], others: OtherArticles, pack: 
       if (agree.length) return { by: "barcode", hits: agree };
     } else if (hits.length) return { by: "barcode", hits };
   }
+  const yoghurt = ownYoghurt(index, pack);
+  if (yoghurt) return { by: "name", own: true, hits: [{ product: yoghurt, article: yoghurt.l, score: 1, brand: true }] };
   const { hits, others: plain } = byName(index, others, pack);
   const other: ProductResult["other"] = plain[0];
   const best = hits[0]?.score ?? 0;
@@ -466,7 +508,8 @@ export function findProducts(index: ScanProduct[], others: OtherArticles, pack: 
 }
 
 /** Whether a bare name, without a photo, settles it: more than one telling word, all found in a clear hit with the brand, and no close one with another rating. */
-export function sureByName(pack: PackText, { hits, other }: ProductResult): boolean {
+export function sureByName(pack: PackText, { hits, other, own }: ProductResult): boolean {
+  if (own) return true;
   const [first, ...rest] = hits;
   const name = tokens(pack.name ?? "");
   if (other || !first?.brand || first.score < 0.7 || name.length < 2) return false;

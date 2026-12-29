@@ -106,6 +106,15 @@ try {
   // the pure cheese before the mix, when the rating is the same
   const gruyere = { brand: "Le Gruyère", name: "Le Gruyère gerieben", nameDe: "Gruyère gerieben", labels: ["AOP"], inShop: "migros" };
   assert.doesNotMatch(verdict(index, others, gruyere, find(gruyere), null).hits[0].product.l, /Emmentaler/);
+  // an own brand, yoghurt and a flavour is that brand's plain yoghurt; anything more stops the rule
+  const bare = (brand, name, inShop = "migros") => find({ brand, name, inShop });
+  assert.equal(bare("M-Classic", "Yogourt pomme et mangue").hits[0]?.product.l, "Migros Joghurt");
+  assert(bare("M-Classic", "Yogourt myrtille").own && sureByName({ name: "Yogourt myrtille" }, bare("M-Classic", "Yogourt myrtille")));
+  assert.equal(bare("Qualité & Prix", "Jogurt Ananas", "coop").hits[0]?.product.l, "Qualité & Prix Joghurt");
+  for (const [brand, name] of [["Migros", "Yogourt mangue"], ["M-Classic", "Bio Yogourt mangue"], ["M-Classic", "Yogourt à la grecque fraise"], ["M-Classic", "Skyr yogourt fraise"], ["M-Classic", "Yogourt brebis moka"], ["M-Classic", "Yogourt nature"], ["M-Classic Bio", "Yogourt fraise"], ["Elsa", "Yogourt fraise M-Classic"], ["Prix Garantie", "Jogurt Myrtille"], ["M-Classic", "Yogourt drink fraise"]])
+    assert(!bare(brand, name).own, `${brand} ${name}`);
+  assert(!find({ brand: "M-Classic", name: "Yogourt fraise", nameDe: "Erdbeerjoghurt", inShop: "migros" }).own, "not for a photo");
+  assert(!bare("M-Classic", "Yogourt fraise", "coop").own, "another shop");
   // only a clear hit does without a photo
   const sure = (pack) => sureByName(pack, find(pack));
   assert(sure({ name: "Torino Lait", brand: "Torino" }) && sure({ name: "Mini Landjäger Scharf", brand: "Bell" }));
