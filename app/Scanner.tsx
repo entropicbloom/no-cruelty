@@ -1,14 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
 import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, saysVegan, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import { betterElsewhere, betterOption } from "@/lib/better";
 import { PHOTO_BYTES, PHOTO_DAYS, reportMiss } from "@/lib/misses";
 import { shownStanding, linkTo, offerOf, pageOf, standing } from "@/lib/compare";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
-import { AnimalGlyph, CameraIcon } from "../components/Animals";
+import { AnimalGlyph, CameraIcon, SendIcon } from "../components/Animals";
 import { FishSigns } from "@/components/FishSigns";
 import ResultField, { FIELD_BOX } from "../components/ResultField";
 import { BigAnimal } from "../components/BigAnimals";
@@ -43,6 +43,8 @@ interface Found {
   openFood?: boolean;
   /** the barcode is that of a product confirmed vegan (scripts/vegan.py) */
   vegan?: boolean;
+  /** a barcode was read on the way to this result: it is not offered as the next step again */
+  tried?: boolean;
   /** a barcode nobody knows, and nothing else to read */
   unknownCode?: boolean;
 }
@@ -119,6 +121,8 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   /** the camera cannot be used inside the page: take a photo with the phone's own camera */
   const [noLive, setNoLive] = useState(false);
   const resultRef = useRef<HTMLDivElement | null>(null);
+  /** draws again once a photo is with us (sentPhotos) */
+  const [, setSentCount] = useState(0);
   /** Answers of the second look for this result, per chosen shop: the shop changes the list. */
   const [looks, setLooks] = useState<Looks>(() => last?.looks ?? { of: null, choice: {} });
   useEffect(() => {
@@ -291,7 +295,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       const read = { ...photo.pack, barcode: photo.pack.barcode ?? barcode };
       const pack = legible || !named ? { ...read, brand: photo.pack.brand ?? brand } : named;
       if (!legible && barcode) openCode.current = { code: barcode, named };
-      setResult({ index, pack, photo, at: shop, ask: !!brand || (!legible && !!named), openFood: !legible && !!named, unknownCode: !!barcode && !legible && !byBarcode(index.products, barcode).length });
+      setResult({ index, pack, photo, at: shop, ask: !!brand || (!legible && !!named), openFood: !legible && !!named, tried: !!(seen || before?.code), unknownCode: !!barcode && !legible && !byBarcode(index.products, barcode).length });
     } catch (e) {
       console.error(e);
       setError(e instanceof Told ? e.message : "Das Foto konnte nicht ausgewertet werden. Bitte nochmals versuchen.");
@@ -315,15 +319,19 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   };
   const pick = () => open(false);
   const done = live == null && !waiting && !!result && !!view;
-  // one button only: after an unclear photo it asks for the barcode
-  const retry = done && !vegan && !view!.sure && !result!.unknownCode && !result!.photo?.pack.barcode && !result!.pack.barcode;
+  // the offer to send us the photo: only when the scan found nothing to show
+  const offer = done && !vegan && !!preview && !!result!.photo && result!.index.products.length > 0 && !view!.hits.length && !result!.photo.matches.length;
+  /** the photo is with us: nothing is left to do about this product */
+  const sent = offer && sentPhotos.has(preview!);
+  // one button only: after an unclear photo it asks for the barcode, unless one was tried already
+  const retry = done && !sent && !vegan && !view!.sure && !result!.tried && !result!.unknownCode && !result!.photo?.pack.barcode && !result!.pack.barcode;
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
   const said = live ?? (waiting ? line : !view ? "" : vegan ? VEGAN : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
   const photo = (
     <div
         key="photo"
         ref={photoRef}
-        className={`scroll-mt-3 ${done ? "sticky bottom-3 z-20 lg:static" : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : error && !result ? "mt-4 lg:mt-0" : ""} ${!beside ? "" : done ? "lg:col-span-2 lg:row-start-2 lg:mt-5 lg:max-w-[360px]" : "lg:col-start-2 lg:row-span-2 lg:row-start-1"}`}
+        className={`scroll-mt-3 ${done ? (offer ? "" : "sticky bottom-3 z-20 lg:static") : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : error && !result ? "mt-4 lg:mt-0" : ""} ${!beside ? "" : offer ? `lg:col-start-2 ${retry ? "lg:row-start-1" : "lg:row-start-2"}` : done ? "lg:col-span-2 lg:row-start-2 lg:mt-5 lg:max-w-[360px]" : "lg:col-start-2 lg:row-span-2 lg:row-start-1"}`}
       >
         {live != null ? (
           <LiveCamera
@@ -343,7 +351,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
             type="button"
             onClick={pick}
             aria-disabled={waiting}
-            className={`relative flex w-full items-center justify-center overflow-hidden text-center ${preview && !done || waiting ? "aspect-[4/3] rounded-3xl bg-line" : `h-[78px] rounded-full bg-ink px-6 text-paper active:translate-y-px ${done ? "shadow-[0_0_0_6px_#fff]" : ""}`}`}
+            className={`relative flex w-full items-center justify-center overflow-hidden text-center ${preview && !done || waiting ? "aspect-[4/3] rounded-3xl bg-line" : `h-[78px] rounded-full bg-ink px-6 text-paper active:translate-y-px ${done && !offer ? "shadow-[0_0_0_6px_#fff]" : ""}`}`}
           >
             {done ? (
               <span className="flex items-center gap-3 text-[21px] font-bold">
@@ -378,7 +386,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       </div>
   );
   const shops = (
-    <div key="shops" className={beside ? `lg:col-start-1 ${done ? "lg:row-start-3 lg:mt-4" : "lg:row-start-1"}` : ""}>
+    <div key="shops" className={beside ? `lg:col-start-1 ${offer ? "lg:row-start-5 lg:mt-4" : done ? "lg:row-start-3 lg:mt-4" : "lg:row-start-1"}` : ""}>
         <ShopButtons />
       </div>
   );
@@ -388,7 +396,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     </div>
   );
   const answer = live == null && result && view && (
-        <div key="answer" ref={resultRef} className={`answer scroll-mt-3 transition-opacity ${!beside ? "" : done ? "lg:col-span-2 lg:row-start-1" : "lg:col-start-2 lg:row-start-4 lg:mt-4"} ${looking ? "opacity-50" : ""}`}>
+        <div key="answer" ref={resultRef} data-empty={offer || undefined} className={`${offer ? "" : "answer "}scroll-mt-3 transition-opacity ${!beside ? "" : offer ? "lg:col-start-1 lg:row-span-4 lg:row-start-1" : done ? "lg:col-span-2 lg:row-start-1" : "lg:col-start-2 lg:row-start-4 lg:mt-4"} ${looking ? "opacity-50" : ""}`}>
           {vegan ? (
             <VeganCard pack={result.pack} from={vegan} />
           ) : (
@@ -398,12 +406,16 @@ export default function Scanner({ beside }: { beside?: boolean }) {
             shop={shop}
             found={result}
             onFront={() => open(true)}
-            // only when the scan found nothing to show, and only with a photo to send
-            send={!waiting && preview && result.photo && result.index.products.length > 0 && !view.hits.length && !result.photo.matches.length ? <SendPhoto key={preview} photo={preview} shop={shop} pack={result.pack} /> : null}
           />
           )}
         </div>
       );
+  // below the barcode button where that is the next step, else above the button for the next product
+  const send = offer && (
+    <div key="send" className={beside ? `lg:col-start-2 ${retry ? "lg:row-start-2 lg:mt-4" : "lg:row-start-1 lg:mb-4"}` : ""}>
+      <SendPhoto key={preview} photo={preview!} shop={shop} pack={result!.pack} onSent={() => setSentCount((n) => n + 1)} />
+    </div>
+  );
   const hint = live == null && !waiting && !result && !error && (
         <p key="hint" className={`-mt-1 px-1 text-center text-[15px] font-medium leading-snug text-ink ${right} ${beside ? "lg:row-start-3 lg:mt-2" : ""}`}>
           Am besten den Strichcode, sonst die Vorderseite
@@ -411,7 +423,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       );
   return (
     <div data-scan={live != null || result || waiting ? "" : undefined} data-result={done ? "" : undefined} className={`flex flex-col gap-4 ${beside ? "lg:contents" : ""}`}>
-      {done ? [answer, photo, message, shops] : [photo, hint, message, shops, answer]}
+      {done ? [answer, ...(retry ? [photo, send] : [send, photo]), message, shops] : [photo, hint, message, shops, answer]}
 
       <p aria-live="polite" className="sr-only">
         {said}
@@ -478,11 +490,13 @@ function Again({ onPick, children }: { onPick: () => void; children: React.React
 /** Photos sent in this visit and their numbers: coming back to the result does not offer them again */
 const sentPhotos = new Map<string, string>();
 
-/** One button and one sentence; after the tap a thank you, and only once the photo is really stored. */
-function SendPhoto({ photo, shop, pack }: { photo: string; shop: StoreId | null; pack: PackText }) {
+/** One button and why to press it; after the tap a thank you, and only once the photo is really stored. */
+function SendPhoto({ photo, shop, pack, onSent }: { photo: string; shop: StoreId | null; pack: PackText; onSent: () => void }) {
   const [state, setState] = useState<"ask" | "sending" | "sent" | "failed">(sentPhotos.has(photo) ? "sent" : "ask");
+  const why = useId();
   const number = sentPhotos.get(photo);
   async function send() {
+    if (state === "sending") return;
     setState("sending");
     try {
       // small: enough to read the pack again
@@ -497,6 +511,7 @@ function SendPhoto({ photo, shop, pack }: { photo: string; shop: StoreId | null;
       if (!res.ok) throw new Error(String(res.status));
       sentPhotos.set(photo, ((await res.json()) as { number: string }).number);
       setState("sent");
+      onSent();
     } catch {
       setState("failed");
     }
@@ -512,25 +527,39 @@ function SendPhoto({ photo, shop, pack }: { photo: string; shop: StoreId | null;
       </p>
     );
   return (
-    <div className="flex flex-col gap-2">
-      <button type="button" onClick={() => void send()} disabled={state === "sending"} className="w-full rounded-2xl border border-ink/40 bg-white py-3.5 text-[16px] font-medium active:translate-y-px disabled:opacity-60">
+    <div className="flex flex-col gap-2.5">
+      <button
+        type="button"
+        onClick={() => void send()}
+        aria-disabled={state === "sending"}
+        aria-describedby={why}
+        className="relative flex h-[68px] w-full items-center justify-center gap-3 overflow-hidden rounded-full bg-[#ffd038] px-5 text-[19px] font-bold text-ink hover:bg-[#f7c41c] focus-visible:rounded-full active:translate-y-px active:bg-[#ecb70a] aria-disabled:bg-[#ffe38a]"
+      >
+        {state === "sending" && <span aria-hidden className="scan-line absolute inset-x-0 top-0 h-[4px] bg-ink/60" />}
+        <SendIcon />
         {state === "sending" ? "Wird geschickt" : state === "failed" ? "Nochmals versuchen" : "Foto an uns schicken"}
       </button>
-      <p role={state === "failed" ? "alert" : undefined} className="px-1 text-[13px] leading-snug text-muted">
-        {state === "failed" ? "Das Schicken ging nicht." : `Wird nach ${PHOTO_DAYS} Tagen gelöscht.`}
+      <p id={why} role={state === "failed" ? "alert" : undefined} className="px-1 text-center text-[13.5px] leading-snug text-muted">
+        {state === "failed" ? (
+          "Das Schicken ging nicht."
+        ) : (
+          <>
+            Damit wir das Produkt ergänzen können.
+            <span className="block">Wird nach {PHOTO_DAYS} Tagen gelöscht.</span>
+          </>
+        )}
       </p>
     </div>
   );
 }
 
-function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo, openFood, unknownCode }, onFront, send }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onFront: () => void; send: React.ReactNode }) {
+function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo, openFood, unknownCode }, onFront }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onFront: () => void }) {
   const { sure, hits, other, shop, sign } = products;
   if (unknownCode && !sure && !hits.length)
     return (
       <div className="flex flex-col gap-3">
         <ResultField animal="cow" title="Diesen Strichcode kennen wir noch nicht." />
         <Again onPick={onFront}>Vorderseite fotografieren</Again>
-        {send}
       </div>
     );
   const elsewhere = shop && chosen && shop !== chosen && (
@@ -543,7 +572,6 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
       <div className="flex flex-col gap-3">
         {elsewhere}
         {photo && <ResultPanel result={photo} />}
-        {send}
       </div>
     );
   if (sure && hits.length) {
@@ -655,7 +683,6 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
           <MatchCard match={photo.matches[0]} />
         </>
       )}
-      {send}
     </div>
   );
 }

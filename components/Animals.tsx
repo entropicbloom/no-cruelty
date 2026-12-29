@@ -447,6 +447,12 @@ export const CameraIcon = ({ size = 28 }: { size?: number }) => (
     <circle cx="14" cy="13" r="4.5" fill="#8fb3c9" {...S} />
   </Svg>
 );
+export const SendIcon = ({ size = 28 }: { size?: number }) => (
+  <Svg size={size} vb="0 0 28 24">
+    <path d="M25 3 3 10.5l8.5 3.5 3.5 8.5Z" fill="none" {...S} />
+    <path d="M25 3 11.5 14" {...S} />
+  </Svg>
+);
 export const BookIcon = ({ size = 28 }: { size?: number }) => (
   <Svg size={size} vb="0 0 28 24">
     <path d="M14 6c-3-2-7-2.5-11-2v15c4-.5 8 0 11 2 3-2 7-2.5 11-2V4c-4-.5-8 0-11 2Z" fill="#fbfcf8" {...S} />
