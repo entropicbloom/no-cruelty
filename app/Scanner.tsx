@@ -463,7 +463,11 @@ function SendPhoto({ photo, shop, pack }: { photo: string; shop: StoreId | null;
   if (state === "sent")
     return (
       <p role="status" className="px-1 text-[15px] leading-snug">
-        Danke, das Foto ist angekommen. Nummer zum Löschen: <span className="font-semibold">{number}</span>
+        Danke, das Foto ist angekommen. Willst du es löschen lassen,{" "}
+        <a href={`mailto:kontakt@tierwohlcheck.ch?subject=${encodeURIComponent(`Foto löschen ${number}`)}`} className={A}>
+          schreib uns
+        </a>{" "}
+        diese Nummer: <span className="font-semibold">{number}</span>
       </p>
     );
   return (
