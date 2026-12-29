@@ -65,9 +65,12 @@ export default function Start() {
         </svg>
       </Link>
 
-      <footer className="mt-auto flex flex-wrap gap-x-5 px-1 pt-8 text-[14px] text-muted lg:px-0 lg:pt-14">
+      <footer className="mt-auto flex flex-wrap gap-x-3 px-1 pt-8 text-[13.5px] text-muted lg:px-0 lg:pt-14">
         <Link href="/quellen" className="py-1.5 underline decoration-line underline-offset-2">
           Quellen und Methode
+        </Link>
+        <Link href="/datenschutz" className="py-1.5 underline decoration-line underline-offset-2">
+          Datenschutz
         </Link>
         <details className="group open:order-last open:w-full">
           <summary className="cursor-pointer py-1.5 underline decoration-line underline-offset-2">Über diese Seite</summary>

@@ -351,6 +351,15 @@ export default function Scanner({ beside }: { beside?: boolean }) {
         )}
       </div>
 
+      {live == null && !waiting && !result && (
+        <p className={`-mt-2 px-1 text-[13px] leading-snug text-muted ${right} ${beside ? "lg:row-start-3 lg:mt-2" : ""}`}>
+          Fotos liest ein KI-Dienst (Anthropic, USA). Wir speichern keines.{" "}
+          <Link href="/datenschutz" className={A}>
+            Mehr
+          </Link>
+        </p>
+      )}
+
       <p aria-live="polite" className="sr-only">
         {said}
       </p>

@@ -19,6 +19,9 @@ export default function Page() {
         <Link href="/quellen" className="underline decoration-line underline-offset-2">
           Quellen und Methode
         </Link>
+        <Link href="/datenschutz" className="ml-5 underline decoration-line underline-offset-2">
+          Datenschutz
+        </Link>
       </footer>
     </main>
   );

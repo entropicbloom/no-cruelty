@@ -84,6 +84,10 @@ Cloudflare Workers free tier: 30 s wall time per request, 100 k req/day. Anthrop
 - A pack showing bio, demeter, vegan, protein etc. is held against articles without the word, and the other way round.
 - Tests: `node scripts/test_products.mjs`. Before every deploy that touches the scanner the whole picture set runs (`scripts/scan_measure.mjs`, kept with `scripts/scan_report.mjs`): runs side by side in `research/scan-tests/README.md`, two kinds of error never merged (not detected, wrongly detected), no rate may get worse without a reason named. Older tests: `node scripts/scan_eval.mjs <dir>`, `research/scan-test-2026-12-22.md`. The shops' pictures used for it stay out of the repository.
 
+## Privacy page
+
+`/datenschutz` states what the code and the providers' terms do (checked 2026-12-29 against Anthropic's retention, server and DPA pages and Cloudflare's privacy policy and DPA). Change it with every change to what is sent or stored. Responsible: Francesco Lässig, kontakt@tierwohlcheck.ch (forwarded by Cloudflare to a Proton mailbox; never publish the private address). Linked from the start page, `/scan`, `/quellen` and the line under the scan button.
+
 ## Gaps at Migros
 
 `python3 scripts/migipedia_gaps.py` lists the regional articles in Migipedia's search that our data do not know by number (`--all`: not only regional ones). Run it before each new round. It changes nothing, reads about one page per second, leaves out a page that does not load twice, and stops when the site refuses; it then reports what it has read (`NOT COMPLETE`). The search does not know every page: seasonal articles can be missing (220660525011 was one).
