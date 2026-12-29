@@ -388,7 +388,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     </div>
   );
   const answer = live == null && result && view && (
-        <div key="answer" ref={resultRef} className={`answer scroll-mt-3 transition-opacity ${beside ? "lg:col-span-2 lg:row-start-1" : ""} ${looking ? "opacity-50" : ""}`}>
+        <div key="answer" ref={resultRef} className={`answer scroll-mt-3 transition-opacity ${!beside ? "" : done ? "lg:col-span-2 lg:row-start-1" : "lg:col-start-2 lg:row-start-4 lg:mt-4"} ${looking ? "opacity-50" : ""}`}>
           {vegan ? (
             <VeganCard pack={result.pack} from={vegan} />
           ) : (
