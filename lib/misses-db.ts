@@ -23,6 +23,7 @@ export const SCHEMA = [
   "CREATE TABLE IF NOT EXISTS days (day TEXT PRIMARY KEY, n INTEGER NOT NULL)",
   "CREATE TABLE IF NOT EXISTS photos (id INTEGER PRIMARY KEY AUTOINCREMENT, day TEXT NOT NULL, shop TEXT NOT NULL, code TEXT NOT NULL, brand TEXT NOT NULL, name TEXT NOT NULL, number TEXT NOT NULL, image BLOB NOT NULL)",
   "CREATE TABLE IF NOT EXISTS photo_days (day TEXT PRIMARY KEY, n INTEGER NOT NULL)",
+  "CREATE TABLE IF NOT EXISTS reads (key TEXT PRIMARY KEY, n INTEGER NOT NULL)",
 ];
 /** Photos taken per day, from everyone together */
 export const PHOTOS_PER_DAY = 20;
@@ -100,4 +101,22 @@ async function save(db: Database, miss: Miss, key: string, day: string): Promise
     await db.prepare("DELETE FROM days WHERE day < ?1").bind(day).run();
   }
   return true;
+}
+
+/** Photos the model reads per day, for everyone together: what an abuser can cost at most (about 0.018 dollars each) */
+export const READS_PER_DAY = 300;
+
+/** One more call of a model today? Without the database, or when it fails or hangs, the answer is yes: the scan goes first. */
+export async function mayRead(db: Database | undefined, what: "photo" | "choice", day: string, cap: number): Promise<boolean> {
+  if (!db) return true;
+  const count = withTables(db, () => db.prepare("INSERT INTO reads (key, n) VALUES (?1, 1) ON CONFLICT (key) DO UPDATE SET n = n + 1 WHERE n < ?2 RETURNING n").bind(`${what}:${day}`, cap).first<{ n: number }>());
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  try {
+    return await Promise.race([count.then((row) => !!row), new Promise<boolean>((yes) => (timer = setTimeout(yes, 1500, true)))]);
+  } catch (e) {
+    console.error(e);
+    return true;
+  } finally {
+    clearTimeout(timer);
+  }
 }

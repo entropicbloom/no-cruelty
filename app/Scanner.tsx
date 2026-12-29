@@ -265,6 +265,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
         throw new Told("Keine Verbindung. Bitte nochmals versuchen.");
       });
       const json = await res.json().catch(() => ({}));
+      if (res.status === 429) throw new Told("Heute wurden sehr viele Fotos gelesen, morgen geht es wieder. Strichcode und Suche gehen weiter.");
       if (!res.ok || !json.pack) throw new Error(json.error ?? String(res.status));
       const photo = json as IdentifyResult;
       const legible = !!(photo.pack.name || photo.pack.nameDe);

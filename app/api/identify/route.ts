@@ -1,13 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
 import { identifyFromImage } from "@/lib/vision";
 import { allProductTypes, lookup } from "@/lib/sources";
-import { database, later } from "@/lib/miss-route";
-import { purgeDaily } from "@/lib/misses-db";
+import { database, foreign, later } from "@/lib/miss-route";
+import { READS_PER_DAY, mayRead, purgeDaily } from "@/lib/misses-db";
 import type { IdentifyResult } from "@/lib/types";
 
 export const runtime = "edge";
 
 export async function POST(req: NextRequest): Promise<NextResponse<IdentifyResult | { error: string }>> {
+  if (foreign(req)) return NextResponse.json({ error: "Nicht erlaubt" }, { status: 403 });
   // sent photos past their time go with the next scan
   const db = database();
   if (db) later(purgeDaily(db, new Date().toISOString().slice(0, 10)));
@@ -23,6 +24,8 @@ export async function POST(req: NextRequest): Promise<NextResponse<IdentifyResul
     }
     const mediaType = m[1] as "image/jpeg" | "image/png" | "image/webp" | "image/gif";
     const base64 = m[3];
+
+    if (!(await mayRead(db, "photo", new Date().toISOString().slice(0, 10), READS_PER_DAY))) return NextResponse.json({ error: "limit" }, { status: 429 });
 
     const vision = await identifyFromImage({ base64, mediaType });
     const matches = lookup({

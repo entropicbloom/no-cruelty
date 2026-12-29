@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { choose, MAX_CANDIDATES } from "@/lib/choose";
+import { database, foreign } from "@/lib/miss-route";
+import { READS_PER_DAY, mayRead } from "@/lib/misses-db";
 
 export const runtime = "edge";
 
@@ -8,6 +10,7 @@ const list = (v: unknown, n: number, max: number) => (Array.isArray(v) ? v.slice
 
 /** { pack, candidates: ["migros: article (group)"] } -> { choice }: position from 1, 0 for none, null without an answer. */
 export async function POST(req: NextRequest) {
+  if (foreign(req)) return NextResponse.json({ error: "Nicht erlaubt" }, { status: 403 });
   try {
     const body = await req.json();
     const p = body?.pack ?? {};
@@ -19,6 +22,8 @@ export async function POST(req: NextRequest) {
     const raw: unknown[] = Array.isArray(body?.candidates) ? body.candidates : [];
     const candidates = raw.map((c) => text(c, 220));
     if (!candidates.length || candidates.length > MAX_CANDIDATES || candidates.some((c) => !c)) return NextResponse.json({ error: "Bad 'candidates'" }, { status: 400 });
+    // twice the photos: a change of shop asks again. Over the limit the names decide, as without an answer
+    if (!(await mayRead(database(), "choice", new Date().toISOString().slice(0, 10), 2 * READS_PER_DAY))) return NextResponse.json({ choice: null });
     return NextResponse.json({ choice: await choose(pack, candidates) });
   } catch (err) {
     return NextResponse.json({ error: err instanceof Error ? err.message : String(err) }, { status: 500 });

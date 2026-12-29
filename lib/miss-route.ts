@@ -10,10 +10,15 @@ export const later = (p: Promise<unknown>) => context()?.ctx?.waitUntil(p.catch(
 
 export const done = (status = 204) => new Response(null, { status });
 
-/** The body as JSON, or the status that refuses it. Other sites' pages cannot send from a visitor's browser; anything else can, the daily limits hold for that. */
-export async function read(req: NextRequest, max: number): Promise<{ body: unknown } | { refused: Response }> {
+/** Another site's page sending from a visitor's browser. Anything that is no browser can claim what it likes: the daily limits hold for that. */
+export function foreign(req: NextRequest) {
   const origin = req.headers.get("origin");
-  if (origin && origin.replace(/^https?:\/\//, "") !== req.headers.get("host")) return { refused: done(403) };
+  return !!origin && origin.replace(/^https?:\/\//, "") !== req.headers.get("host");
+}
+
+/** The body as JSON, or the status that refuses it. */
+export async function read(req: NextRequest, max: number): Promise<{ body: unknown } | { refused: Response }> {
+  if (foreign(req)) return { refused: done(403) };
   if (Number(req.headers.get("content-length") ?? 0) > max) return { refused: done(413) };
   try {
     const text = await req.text();
