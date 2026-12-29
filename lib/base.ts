@@ -156,6 +156,14 @@ export function getView(id: string): View | undefined {
   }
 }
 
+/**
+ * Article names are partly pieces of a list split at commas («…geräuchert, vorgeschnitten»). A single word or a
+ * piece that starts small or with a number is no name of its own and never stands as a title: the entry's does.
+ */
+export const isName = (article: string) => /\s/.test(article.trim()) && /^(\p{Lu}|[«(]|aha!|yfood |yaz )/u.test(article.trim());
+/** What an article of an entry is called on the page */
+export const titleOf = (article: string, label: string) => (article === label || isName(article) ? article : label);
+
 export function norm(s: string) {
   return s
     .toLowerCase()

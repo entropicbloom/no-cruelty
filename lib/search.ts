@@ -36,6 +36,12 @@ const words = (s: string) => norm(s).split(" ").filter(Boolean);
 /** A typed word fits a word of the text at its start, or inside it from 4 letters on («käse» in «Weichkäse»). */
 const fits = (word: string, tok: string) => word.startsWith(tok) || (tok.length >= 4 && word.includes(tok));
 
+/** Words that mean the same here, as `norm()` writes them: Swiss and German forms. */
+const SAME = [["brustli", "brust"], ["gehacktes", "ghacktes", "ghackets", "hackfleisch"], ["cervelat", "cervelas"], ["rahm", "sahne"], ["crevetten", "garnelen", "shrimps"], ["poulet", "hahnchen"]];
+const alike = (tok: string) => [tok, ...SAME.flatMap((g) => g.filter((w) => tok.includes(w)).flatMap((w) => g.filter((o) => o !== w).map((o) => tok.replace(w, o))))];
+/** The query itself, and with one word said the other way */
+const readings = (toks: string[]) => [toks, ...toks.flatMap((t, i) => alike(t).slice(1).map((a) => toks.map((x, j) => (i === j ? a : x))))];
+
 /** Groups and sorts: the whole query in the name or a keyword, or one typed word that starts like one («prix garantie brie»). */
 function matchesName(names: string[], toks: string[]): boolean {
   const q = toks.join(" ");
@@ -48,10 +54,11 @@ function matchesName(names: string[], toks: string[]): boolean {
 }
 
 function run(index: SearchIndex, toks: string[]): SearchResult {
-  const cats = CATEGORIES.filter((c) => index.cats[c.id] && matchesName([c.name, ...c.keywords], toks));
+  const said = readings(toks), named = (names: string[]) => said.some((r) => matchesName(names, r));
+  const cats = CATEGORIES.filter((c) => index.cats[c.id] && named([c.name, ...c.keywords]));
   const sorts = CATEGORIES.flatMap((cat) =>
     (cat.sorts ?? [])
-      .filter((s) => index.sorts[s.id] && matchesName([s.name, ...(s.keywords ?? [])], toks))
+      .filter((s) => index.sorts[s.id] && named([s.name, ...(s.keywords ?? [])]))
       .map((sort) => ({ sort, cat, count: index.sorts[sort.id] })),
   );
   const q = toks.join(" ");
@@ -60,10 +67,10 @@ function run(index: SearchIndex, toks: string[]): SearchResult {
   for (const it of index.items) {
     const label = words(it.label);
     const ws = [...label, ...it.t.split(" ")];
-    if (!toks.every((t) => ws.some((w) => fits(w, t)))) continue;
+    if (!toks.every((t) => alike(t).some((a) => ws.some((w) => fits(w, a))))) continue;
     // relevance: label has it as a whole word («ei» in «Bio Eier», not in «Einsiedler»), starts with it, contains it, only an example or the sort does
-    const whole = toks.every((t) => label.some((w) => w.startsWith(t) && /^(e|n|s|en|er|ern)?$/.test(w.slice(t.length))));
-    const s = whole ? 0 : label.join(" ").startsWith(q) ? 1 : toks.every((t) => label.some((w) => fits(w, t))) ? 2 : 3;
+    const whole = toks.every((t) => alike(t).some((a) => label.some((w) => w.startsWith(a) && /^(e|n|s|en|er|ern)?$/.test(w.slice(a.length)))));
+    const s = whole ? 0 : label.join(" ").startsWith(q) ? 1 : toks.every((t) => alike(t).some((a) => label.some((w) => fits(w, a)))) ? 2 : 3;
     hits.push({ it, s });
   }
   hits.sort((x, y) => x.s - y.s); // stable: the index is already in ranking order

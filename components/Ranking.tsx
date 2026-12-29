@@ -164,8 +164,14 @@ function Tile({ item: it, big, shops, page }: Look & { item: ShopItem }) {
             {shops && <Shop it={it} />}
             <span className={`block font-medium leading-snug text-[16.5px] group-open/card:text-[19px]`}>{it.label}</span>
             {it.fish ? <FishSigns code={it.fish.code} className="mt-0.5" /> : <Verdict it={it} className="mt-0.5" />}
+            {/* opened on a phone, the logo stands below: beside it the name runs over many lines */}
+            <span className="mt-1.5 hidden max-sm:group-open/card:flex">
+              <LabelLogo item={it} size={32} />
+            </span>
           </span>
-          <LabelLogo item={it} size={big ? 44 : 38} />
+          <span className="shrink-0 max-sm:group-open/card:hidden">
+            <LabelLogo item={it} size={big ? 44 : 38} />
+          </span>
           <Chevron />
         </summary>
       </Fold>

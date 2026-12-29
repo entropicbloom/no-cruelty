@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
-import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, saysVegan, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
+import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, saysVegan, packTitle, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import { betterElsewhere, betterOption } from "@/lib/better";
 import { PHOTO_BYTES, PHOTO_DAYS, reportMiss } from "@/lib/misses";
 import { shownStanding, linkTo, offerOf, pageOf, standing } from "@/lib/compare";
@@ -15,7 +15,7 @@ import { BigAnimal } from "../components/BigAnimals";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
 import { AllOf, Arrow, BothRules, Position, Suggest } from "../components/Compare";
 import { ScoreBox } from "../components/ScoreBox";
-import { CATEGORIES, FIELD, GRADE_NAMES, OUR_CALL, VEGAN_FIELD, getStore, getView, ratedAnimal, welfareScore, type AnimalKey, type Grade, type StoreId } from "../lib/base";
+import { CATEGORIES, FIELD, GRADE_NAMES, OUR_CALL, VEGAN_FIELD, getStore, getView, ratedAnimal, welfareScore, type AnimalKey, type Grade, type StoreId, titleOf } from "../lib/base";
 import gear from "@/data/gear.json";
 import { useShop } from "../lib/useShop";
 import LiveCamera, { canStream } from "./LiveCamera";
@@ -142,7 +142,8 @@ export default function Scanner({ beside }: { beside?: boolean }) {
 
   // after a photo, and only when the names leave it open: ask for a second look at the closest articles
   const list = useMemo(() => {
-    if (!result?.photo || !names || settled(names)) return [];
+    // vegan by mark and word: no value to look for
+    if (!result?.photo || !names || settled(names) || saysVegan(result.pack)) return [];
     return candidates(result.index.products, result.index.others, { ...result.pack, inShop: shop });
   }, [result, names, shop]);
   const choice = looks.of === result ? looks.choice[shop ?? ""] : undefined;
@@ -326,7 +327,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   // one button only: after an unclear photo it asks for the barcode, unless one was tried already
   const retry = done && !sent && !vegan && !view!.sure && !result!.tried && !result!.unknownCode && !result!.photo?.pack.barcode && !result!.pack.barcode;
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
-  const said = live ?? (waiting ? line : !view ? "" : vegan ? VEGAN : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
+  const said = live ?? (waiting ? line : !view ? "" : vegan ? VEGAN : view.sure && view.hits.length ? `Gefunden: ${titleOf(view.hits[0].article, view.hits[0].product.l)}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
   const photo = (
     <div
         key="photo"
@@ -451,7 +452,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
 
 /** No score: nothing to rate. The name stays in view, so that a mix-up of barcodes can be noticed. */
 function VeganCard({ pack, from }: { pack: PackText; from: "code" | "pack" }) {
-  const name = [pack.nameDe || pack.name, pack.brand].filter(Boolean).join(" · ");
+  const name = packTitle(pack);
   return (
     <div className="flex flex-col gap-3">
       <div className={`${FIELD_BOX} min-h-[min(58svh,460px)] !pb-0`} style={{ background: VEGAN_FIELD }}>
@@ -588,7 +589,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
         <ResultField
           animal={animalOf(p)}
           kicker={pair ? "Dieses Produkt" : undefined}
-          title={first.article}
+          title={titleOf(first.article, p.l)}
           value={p.w || p.f || p.k === "plant" ? undefined : <ScoreBox grade={p.g} points={p.k === "none" ? null : p.p} floor={p.k === "floor"} estimate={p.k === "estimate"} huge />}
         >
           <Facts hit={first} chosen={chosen} />
@@ -705,7 +706,7 @@ function Facts({ hit, chosen }: { hit: ProductHit; chosen: StoreId | null }) {
   const value = p.k === "none" ? null : p.p ?? null;
   const word = p.k === "estimate" ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Kein Tierwohl-Wert" : floor ? MINIMUM : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
-  const entry = firstWord(hit.article) !== firstWord(p.l) ? p.l : null;
+  const entry = firstWord(titleOf(hit.article, p.l)) !== firstWord(p.l) ? p.l : null;
   const logo = labelLogoFor({ label: p.l });
   if (!word && !shop && !entry && !logo && !p.f && !p.gone) return null;
   const line = `text-[15px] font-medium leading-snug ${onField(animalOf(p))}`;
@@ -758,9 +759,9 @@ function ProductCard({ hit, chosen }: { hit: ProductHit; /** the shop named abov
         <ScoreBox grade={p.g} points={p.p} floor={floor} estimate={estimate} />
       )}
       <Body className="min-w-0 flex-1">
-        <span className="block text-[16.5px] font-medium leading-snug">{hit.article}</span>
+        <span className="block text-[16.5px] font-medium leading-snug">{titleOf(hit.article, p.l)}</span>
         {/* the entry it counts to, where the article's name does not show the brand */}
-        {firstWord(hit.article) !== firstWord(p.l) && <span className="block text-[14px] leading-snug text-muted">{p.l}</span>}
+        {firstWord(titleOf(hit.article, p.l)) !== firstWord(p.l) && <span className="block text-[14px] leading-snug text-muted">{p.l}</span>}
         {p.f && <FishSigns code={p.f} className="mt-0.5" />}
         {(word || shop) && (
           <span className="mt-0.5 block text-[14px] text-muted">

@@ -100,6 +100,12 @@ try {
     assert(!r.other && word.test(`${r.hits[0]?.product.l} ${r.hits[0]?.article}`), `${name}: ${r.other?.article ?? r.hits[0]?.product.l}`);
   }
   for (const name of ["Shampoing au lait et miel", "Crème pour les mains au lait"]) assert.equal(find({ brand: "Coop", name }).by, null, name);
+  // an unrated article with another percent is not stated as the product on the pack
+  const choc = { brand: "Lindt", name: "Excellence 78% Cocoa", nameDe: "Dunkle Schokolade 78% Kakao", inShop: "coop" };
+  assert.equal(verdict(index, others, choc, find(choc), null).other?.article, "Lindt Excellence 78% Cocoa");
+  // the pure cheese before the mix, when the rating is the same
+  const gruyere = { brand: "Le Gruyère", name: "Le Gruyère gerieben", nameDe: "Gruyère gerieben", labels: ["AOP"], inShop: "migros" };
+  assert.doesNotMatch(verdict(index, others, gruyere, find(gruyere), null).hits[0].product.l, /Emmentaler/);
   // only a clear hit does without a photo
   const sure = (pack) => sureByName(pack, find(pack));
   assert(sure({ name: "Torino Lait", brand: "Torino" }) && sure({ name: "Mini Landjäger Scharf", brand: "Bell" }));

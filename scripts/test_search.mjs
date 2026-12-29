@@ -26,6 +26,9 @@ try {
   const shop = await load("shop");
   const index = Object.fromEntries(shop.STORES.map((s) => [s.id, shop.searchIndex(s.id)]));
   const find = (store, q) => search(index[store], q);
+  // Swiss and German words that mean the same
+  for (const [a, b] of [["pouletbrüstli", "pouletbrust"], ["gehacktes", "hackfleisch"]])
+    ok(search(index.coop, a).items.length === search(index.coop, b).items.length && search(index.coop, a).items.length > 0, `${a} finds what ${b} finds`);
   const text = (i) => (i ? shop.norm(`${i.label} ${i.t}`) : ""); // everything the search reads of an entry
   const label = (r, rx) => r.items.some((i) => rx.test(i.label) || rx.test(i.t));
   const sort = (r, id) => r.sorts.some((s) => s.sort.id === id);
