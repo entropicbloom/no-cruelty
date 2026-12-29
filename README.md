@@ -37,6 +37,10 @@ node scripts/test_seo_output.mjs    # after npm run build
 
 `CLAUDE.md` documents the architecture and the rating rules in detail.
 
+## User stories
+
+`stories/` holds short stories of people using the app, played in Chrome with real pack photos: `node stories/run.mjs` (free). See `stories/README.md`.
+
 ## License
 
 Code: MIT. Welfare ratings: owned by the respective source organisation, shown here with attribution.
