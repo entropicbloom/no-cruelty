@@ -684,6 +684,8 @@ print(f"scanner source: {len(scan_entries)} entries")
 # photo, research/article-eans.json (shop article -> barcodes).
 # ---------------------------------------------------------------------------
 _eans = json.loads((R / "article-eans.json").read_text())["articles"]
+# barcodes read on a pack itself, by entry
+_packs = json.loads((R / "pack-codes.json").read_text())["entries"]
 _off = re.compile(r"openfoodfacts\.org/product/(\d{8,14})")
 _status = {k: e["status"] for a in AVAIL["stores"].values() for k, e in a["entries"].items()}
 _fresh = {"beef", "veal", "pork", "chicken", "turkey", "lamb"}
@@ -735,7 +737,7 @@ products = []
 for i in researched:
     arts = (i.get("links") or []) + unsold.get(i["id"], [])
     names = [l["name"] for l in arts] + re.split(r" \| |, ", i.get("examples") or "") + (i.get("search") or "").split(" | ")
-    eans = _off.findall(" ".join(i["evidence"] or [])) + [e for l in arts for e in _eans.get(l["url"], [])]
+    eans = _off.findall(" ".join(i["evidence"] or [])) + [e for l in arts for e in _eans.get(l["url"], [])] + [c["code"] for c in _packs.get(i["id"], [])]
     products.append({k: v for k, v in {
         "id": i["id"], "s": i["store"], "c": i["category"], "l": i["label"], "k": i["kind"], "g": i.get("grade"), "p": i.get("points"),
         "f": (i.get("fish") or {}).get("code"), "gone": i["id"] in _h, "n": sorted({n.strip() for n in names if n.strip() and n.strip() != i["label"]}),
@@ -772,6 +774,8 @@ _codes = {}
 for p in products:
     for e in p.get("e", []):
         _codes.setdefault(e, []).append(p)
+if set(_packs) - {p["id"] for p in products}:
+    sys.exit(f"pack-codes.json names entries that are not there: {set(_packs) - {p['id'] for p in products}}")
 _clash = {k: v for k, v in _codes.items() if len({(p.get("p"), p.get("f")) for p in v}) > 1 and k not in SAME_CODE}
 if _clash:
     sys.exit("one barcode, two ratings: " + "; ".join(f"{e}: " + ", ".join(f"{p['id']} {p['l']} ({p.get('p')})" for p in v) for e, v in _clash.items()))

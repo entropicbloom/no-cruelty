@@ -472,7 +472,7 @@ function SendPhoto({ photo, shop, pack }: { photo: string; shop: StoreId | null;
       </button>
       <p className="px-1 text-[13px] leading-snug text-muted">
         {state === "failed" && <span role="alert">Das Schicken ging nicht. </span>}
-        Nur um das Produkt zu ergänzen, spätestens nach {PHOTO_DAYS} Tagen gelöscht.{" "}
+        Nur um das Produkt zu ergänzen, nach {PHOTO_DAYS} Tagen gelöscht.{" "}
         <Link href="/datenschutz" className={A}>
           Mehr
         </Link>

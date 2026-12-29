@@ -2,7 +2,7 @@
 """What the scanner did not find, most frequent first, and the photos visitors sent.
 
   python3 scripts/misses.py                    the two lists
-  python3 scripts/misses.py --photos <dir>     also save the sent photos there
+  python3 scripts/misses.py --photos           also look at the sent photos (a person at a terminal only)
   python3 scripts/misses.py --delete <number>  delete one photo (a visitor asks with this number)
   --local <dir>                                the local database of `wrangler pages dev --persist-to <dir>`
 
@@ -13,6 +13,7 @@ barcode in `products`; after the catalog build it leaves this list by itself.
 import json
 import subprocess
 import sys
+import tempfile
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -90,15 +91,23 @@ def main():
 
     photos = query("SELECT id, day, shop, code, brand, name, number, length(image) AS size FROM photos ORDER BY id")
     print(f"\nSent photos: {len(photos)}")
-    target = opt("--photos")
+    show = "--photos" in args
+    # a visitor's photo is for a person's eyes: never for a tool that runs this script (see CLAUDE.md)
+    if show and not (sys.stdin.isatty() and sys.stdout.isatty()):
+        sys.exit("--photos only in a terminal with a person in front of it")
+    # outside iCloud, and gone when the script ends
+    folder = tempfile.TemporaryDirectory(prefix="tierwohl-fotos-") if show else None
     for p in photos:
         print(f"  {p['number']}  {p['day']}  {p['shop'] or '-'}  {p['code'] or '-'}  {' '.join(filter(None, [p['brand'], p['name']])) or '-'}  {p['size'] // 1000} kB")
-        if target:
-            Path(target).mkdir(parents=True, exist_ok=True)
+        if folder:
             data = query(f"SELECT hex(image) AS h FROM photos WHERE id = {int(p['id'])}")[0]["h"]
-            (Path(target) / f"{p['day']}-{p['number']}.jpg").write_bytes(bytes.fromhex(data))
-    if target:
-        print(f"saved to {target}. These are visitors' photos: delete the folder when done.")
+            (Path(folder.name) / f"{p['day']}-{p['number']}.jpg").write_bytes(bytes.fromhex(data))
+    if folder:
+        try:
+            subprocess.run(["open", folder.name])
+            input("The photos are open. Press Enter to delete the copies.")
+        finally:
+            folder.cleanup()
 
 
 if __name__ == "__main__":

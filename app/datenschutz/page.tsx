@@ -1,14 +1,14 @@
 import BackLink from "../../components/BackLink";
-import { PHOTO_DAYS, PHOTO_MAX } from "@/lib/misses";
+import { PHOTO_DAYS } from "@/lib/misses";
 import { SITE_NAME, pageMetadata } from "../../lib/seo";
 
 export const metadata = pageMetadata({
   title: `Datenschutz · ${SITE_NAME}`,
-  description: "Was beim Scannen mit Fotos und Daten passiert, wer verantwortlich ist und wie du etwas löschen lässt.",
+  description: "Was beim Scannen mit Fotos und Daten passiert, wer verantwortlich ist und wohin Daten gehen.",
   path: "/datenschutz",
 });
 
-/** Every sentence here states what the code and the providers' terms do: change it with them (app/api, lib/misses*.ts). */
+/** Every sentence here states what the code and the providers' terms do: change it with them (app/api, middleware.ts, lib/misses*.ts). */
 const CONTACT = "kontakt@tierwohlcheck.ch";
 
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
@@ -38,10 +38,14 @@ export default function Page() {
             {CONTACT}
           </a>
         </p>
+        <p>
+          Schreibst du uns, brauchen wir deine E-Mail, um zu antworten. Cloudflare leitet sie an ein Postfach beim Schweizer Anbieter Proton
+          weiter.
+        </p>
       </Part>
 
       <Part title="Beim Scannen">
-        <p>Den Strichcode liest dein Telefon selbst. Kennen wir ihn, verschickt es kein Bild.</p>
+        <p>Den Strichcode liest dein Telefon selbst. Genügt er, verschickt es kein Bild.</p>
         <p>
           Sonst geht das Foto über unsere Seite an Anthropic, deren KI-Modell Claude die Packung liest. Bleibt unklar, welcher Artikel es ist, gehen
           der gelesene Packungstext, der Laden und die Namen ähnlicher Artikel nochmals dorthin. Wir speichern das Foto dabei nicht.
@@ -49,10 +53,9 @@ export default function Page() {
         <p>
           Anthropic{" "}
           <Out href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">
-            löscht Eingaben und Antworten nach eigenen Angaben innert 30 Tagen
+            löscht Eingaben und Antworten nach eigenen Angaben in der Regel innert 30 Tagen
           </Out>
-          . Länger bleiben sie, wenn das Gesetz es verlangt oder es nötig ist, um Verstösse gegen die Nutzungsregeln zu verfolgen; schlägt deren
-          automatische Prüfung an, bis zu zwei Jahre. Zum Trainieren der Modelle{" "}
+          , bei gesetzlicher Pflicht oder Verstössen gegen die Nutzungsregeln später. Zum Trainieren der Modelle{" "}
           <Out href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">
             nutzt Anthropic sie dabei standardmässig nicht
           </Out>
@@ -64,7 +67,8 @@ export default function Page() {
         <p>
           Haben wir zu einem Strichcode keinen Eintrag oder findet die Suche zu einem Foto nichts, notieren wir den Strichcode oder Marke und Name
           von der Packung, dazu den gewählten Laden, den ersten und letzten Tag, wie oft es vorkam und bei Strichcodes, ob der Scan trotzdem etwas
-          zeigte. Damit ergänzen wir die Datenbank. Die Einträge enthalten keine IP-Adresse, kein Gerät und keine Kennung.
+          zeigte. Damit ergänzen wir die Datenbank. Die Einträge enthalten keine IP-Adresse, kein Gerät und keine Kennung. Wir behalten sie ohne
+          feste Frist, höchstens 5000 je Liste.
         </p>
       </Part>
 
@@ -75,9 +79,9 @@ export default function Page() {
           und einer Nummer.
         </p>
         <p>
-          Es liegt in einer Datenbank bei Cloudflare in der EU und wird nicht veröffentlicht. Wir sehen es an, auch mit KI-Werkzeugen von
-          Anthropic. Nach spätestens {PHOTO_DAYS} Tagen löschen wir es, in den Sicherungen der Datenbank bleibt es höchstens 7 weitere Tage. Wir
-          behalten höchstens {PHOTO_MAX} Fotos, die ältesten gehen zuerst.
+          Es liegt in einer Datenbank bei Cloudflare in der EU und wird nicht veröffentlicht. Wir sehen es an, auch mit Claude über denselben Zugang
+          wie beim Scannen. Nach {PHOTO_DAYS} Tagen löschen wir es, ausgelöst vom ersten Seitenaufruf danach. In den Sicherungen der Datenbank
+          bleibt es bis zu 30 Tage länger.
         </p>
         <p>
           Schick kein Foto, auf dem Personen oder Persönliches zu sehen sind. Willst du eines früher löschen lassen, schreib uns die Nummer, die nach
@@ -87,38 +91,36 @@ export default function Page() {
 
       <Part title="Cloudflare">
         <p>
-          Die Seite läuft bei Cloudflare. Bei jedem Aufruf sieht Cloudflare technische Angaben wie IP-Adresse, Browser und aufgerufene Adresse und
-          führt darüber Protokolle nach{" "}
-          <Out href="https://www.cloudflare.com/privacypolicy/">eigenen Regeln</Out>. Wir sehen Auswertungen zum Verkehr der Seite. Scheitert eine
-          Verbindung, kann dein Browser das an Cloudflare melden.
+          Die Seite läuft bei Cloudflare. Um sie auszuliefern und zu schützen, verarbeitet Cloudflare bei jedem Aufruf technische Angaben wie
+          IP-Adresse, Browser und aufgerufene Adresse und führt darüber Protokolle, als unser Auftragsbearbeiter (
+          <Out href="https://www.cloudflare.com/cloudflare-customer-dpa/">Vertrag zur Datenbearbeitung</Out>,{" "}
+          <Out href="https://www.cloudflare.com/privacypolicy/">Datenschutzerklärung von Cloudflare</Out>). Wir sehen Auswertungen zum Verkehr der
+          Seite.
         </p>
       </Part>
 
       <Part title="Auf deinem Gerät">
-        <p>Den gewählten Laden merkt sich dein Browser (lokaler Speicher «laden»). Das Bild der Kamera bleibt auf dem Telefon, bis du scannst wie oben.</p>
+        <p>Den gewählten Laden merkt sich dein Browser (lokaler Speicher «laden»). Solange du nicht scannst, bleibt das Kamerabild auf dem Telefon.</p>
       </Part>
 
       <Part title="Ins Ausland">
         <p>
-          Cloudflare ist eine US-Firma mit Servern in vielen Ländern. Sie ist nach dem{" "}
-          <Out href="https://www.cloudflare.com/privacypolicy/">Swiss-U.S. Data Privacy Framework</Out> zertifiziert.
+          Cloudflare verarbeitet Daten in den USA, im Europäischen Wirtschaftsraum und in weiteren Ländern, in denen Server stehen. Die Firma ist
+          nach dem <Out href="https://www.cloudflare.com/privacypolicy/">Swiss-U.S. Data Privacy Framework</Out> zertifiziert. Fällt die
+          Zertifizierung weg, gelten laut dem Vertrag oben Standardvertragsklauseln.
         </p>
         <p>
-          Anthropic speichert die Daten in den USA und{" "}
+          Vertragspartner für das Lesen der Fotos ist Anthropic Ireland. Die Daten werden in den USA gespeichert und{" "}
           <Out href="https://privacy.claude.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers">
-            kann sie auch in Europa, Asien und Australien verarbeiten
+            können auch in Europa, Asien, Australien und weiteren Ländern verarbeitet werden
           </Out>
-          . Grundlage sind die Standardvertragsklauseln mit Zusatz für die Schweiz in Anthropics{" "}
-          <Out href="https://www.anthropic.com/legal/data-processing-addendum">Vertrag zur Datenbearbeitung</Out>.
+          , in denen Anthropic oder verbundene Firmen tätig sind. Grundlage sind die Standardvertragsklauseln mit Zusatz für die Schweiz in
+          Anthropics <Out href="https://www.anthropic.com/legal/data-processing-addendum">Vertrag zur Datenbearbeitung</Out>.
         </p>
       </Part>
 
       <Part title="Deine Rechte">
-        <p>
-          Du kannst Auskunft, Berichtigung und Löschung verlangen, über den Kontakt oben. Beschweren kannst du dich beim{" "}
-          <Out href="https://www.edoeb.admin.ch/">Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB)</Out>. Es gilt das
-          Schweizer Datenschutzgesetz.
-        </p>
+        <p>Du kannst Auskunft, Berichtigung und Löschung verlangen, über den Kontakt oben.</p>
       </Part>
       <p className="mt-8 text-[14px] text-muted">Stand: 29. Dezember 2026</p>
     </main>
