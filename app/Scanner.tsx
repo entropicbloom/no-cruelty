@@ -405,12 +405,8 @@ export default function Scanner({ beside }: { beside?: boolean }) {
         </div>
       );
   const hint = live == null && !waiting && !result && !error && (
-        <p key="hint" className={`-mt-1 px-1 text-center text-[13px] leading-snug text-muted ${right} ${beside ? "lg:row-start-3 lg:mt-2" : ""}`}>
-          <span className="mb-1 block text-[15px] font-medium text-ink">Am besten den Strichcode, sonst die Vorderseite</span>
-          Fotos liest ein KI-Dienst (Anthropic, USA). Wir speichern keines, ausser du schickst es uns.{" "}
-          <Link href="/datenschutz" className={A}>
-            Mehr
-          </Link>
+        <p key="hint" className={`-mt-1 px-1 text-center text-[15px] font-medium leading-snug text-ink ${right} ${beside ? "lg:row-start-3 lg:mt-2" : ""}`}>
+          Am besten den Strichcode, sonst die Vorderseite
         </p>
       );
   return (
@@ -520,12 +516,8 @@ function SendPhoto({ photo, shop, pack }: { photo: string; shop: StoreId | null;
       <button type="button" onClick={() => void send()} disabled={state === "sending"} className="w-full rounded-2xl border border-ink/40 bg-white py-3.5 text-[16px] font-medium active:translate-y-px disabled:opacity-60">
         {state === "sending" ? "Wird geschickt" : state === "failed" ? "Nochmals versuchen" : "Foto an uns schicken"}
       </button>
-      <p className="px-1 text-[13px] leading-snug text-muted">
-        {state === "failed" && <span role="alert">Das Schicken ging nicht. </span>}
-        Nur um das Produkt zu ergänzen, nach {PHOTO_DAYS} Tagen gelöscht.{" "}
-        <Link href="/datenschutz" className={A}>
-          Mehr
-        </Link>
+      <p role={state === "failed" ? "alert" : undefined} className="px-1 text-[13px] leading-snug text-muted">
+        {state === "failed" ? "Das Schicken ging nicht." : `Wird nach ${PHOTO_DAYS} Tagen gelöscht.`}
       </p>
     </div>
   );
