@@ -164,6 +164,8 @@ Cost ballpark: vision about $0.018 per scan (measured 2026-12-24 on 103 phone ph
 
 ## Open questions / things to revisit
 
+- Google Play and the App Store: on the roadmap only (user, 2026-12-29), nothing built for them. Today the site is installable from the browser (`public/manifest.webmanifest`, no service worker, no install banner)
+
 - Origin-country law note (no points) for imported turkey/lamb: offered to the user, not decided
 - Logos for ASC, Naturaplan, Migros Bio are missing
 

@@ -19,6 +19,10 @@ export const metadata: Metadata = {
     ],
     apple: "/apple-icon.png",
   },
+  // installable on the home screen; no service worker, the site needs the network anyway. iOS keeps the page below
+  // the status bar and above the home bar by itself, as long as the viewport does not ask to cover them
+  manifest: "/manifest.webmanifest",
+  appleWebApp: { capable: true, title: "Tierwohl", statusBarStyle: "default" },
   metadataBase: new URL(SITE),
   title: SITE_NAME,
   description: DESCRIPTION,
