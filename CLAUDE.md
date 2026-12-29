@@ -85,6 +85,8 @@ Cloudflare Workers free tier: 30 s wall time per request, 100 k req/day. Anthrop
 - A pack showing bio, demeter, vegan, protein etc. is held against articles without the word, and the other way round.
 - Tests: `node scripts/test_products.mjs`. Before every deploy that touches the scanner the whole picture set runs (`scripts/scan_measure.mjs`, kept with `scripts/scan_report.mjs`): runs side by side in `research/scan-tests/README.md`, two kinds of error never merged (not detected, wrongly detected), no rate may get worse without a reason named. Older tests: `node scripts/scan_eval.mjs <dir>`, `research/scan-test-2026-12-22.md`. The shops' pictures used for it stay out of the repository.
 
+- Vegan products (2026-12-29): the scanner says «Vegan. Hier ist kein Tier beteiligt.», never a score, only when two signs agree. By barcode: `scripts/vegan.py` (label tag and word in the name, no animal ingredient, only substitutes, spreads and ready meals; flag in `public/strichcodes`). By photo: `saysVegan()` (vegan mark and word), and a sure rated hit wins. «Vegetarisch» and «pflanzlich» are not enough.
+
 ## What the scanner did not find (since 2026-12-29)
 
 - Cloudflare D1, binding `DB` (database `tierwohl`, jurisdiction EU, as /datenschutz says). Tables make themselves (`lib/misses-db.ts`). Without the binding nothing is saved and the scan works as before. D1 because it needs no card; R2 needs a subscription checkout, KV allows 1,000 writes a day.

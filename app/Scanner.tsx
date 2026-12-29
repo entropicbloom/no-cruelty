@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
-import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
+import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, saysVegan, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import { betterElsewhere, betterOption } from "@/lib/better";
 import { PHOTO_BYTES, PHOTO_DAYS, reportMiss } from "@/lib/misses";
 import { shownStanding, linkTo, offerOf, pageOf, standing } from "@/lib/compare";
@@ -38,6 +38,8 @@ interface Found {
   ask?: boolean;
   /** the name stands for the barcode in Open Food Facts */
   openFood?: boolean;
+  /** the barcode is that of a product confirmed vegan (scripts/vegan.py) */
+  vegan?: boolean;
   /** a barcode nobody knows, and nothing else to read */
   unknownCode?: boolean;
 }
@@ -47,15 +49,16 @@ type Looks = { of: Found | null; choice: Partial<Record<StoreId | "", number | n
 /** A message for the visitor; everything else that goes wrong gets a general one. */
 class Told extends Error {}
 const HOLD = "Strichcode ins Bild halten";
+const VEGAN = "Vegan. Hier ist kein Tier beteiligt.";
 const FRONT = "Vorderseite ins Bild halten";
 const EMPTY = { products: [] as ScanProduct[], others: {} as OtherArticles };
 /** Name and brand of a barcode we have no entry for (public/strichcodes, from Open Food Facts). */
-async function nameOf(barcode: string): Promise<PackText | null> {
+async function nameOf(barcode: string): Promise<(PackText & { vegan?: boolean }) | null> {
   const key = barcode.replace(/^0+/, "");
   try {
     const res = await fetch(`/strichcodes/${key.slice(-2)}.json`);
-    const hit = res.ok ? ((await res.json()) as Record<string, [string, string]>)[key] : null;
-    return hit ? { name: hit[0], brand: hit[1] || null } : null;
+    const hit = res.ok ? ((await res.json()) as Record<string, [string, string, 1?]>)[key] : null;
+    return hit ? { name: hit[0], brand: hit[1] || null, vegan: !!hit[2] } : null;
   } catch {
     return null;
   }
@@ -153,11 +156,12 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   if (result && products) held.current = { of: result, products };
   const view = products ?? (held.current?.of === result ? held.current?.products : null);
   const sureByCode = names?.by === "barcode";
+  const vegan = result?.vegan ? "code" : result?.photo && view && !(view.sure && view.hits.length) && saysVegan(result.pack, view.other?.article) ? "pack" : null;
 
   // a photographed product without any entry to offer: note brand and name, so that it can be added
   useEffect(() => {
     // without the index nothing can be found: that says nothing about the product
-    if (!result?.photo || !result.index.products.length || !products || products.hits.length) return;
+    if (!result?.photo || !result.index.products.length || !products || products.hits.length || saysVegan(result.pack)) return;
     const { brand, name, nameDe } = result.photo.pack;
     if (name || nameDe) reportMiss({ type: "name", brand: brand ?? "", name: name || nameDe!, shop: shop ?? "" });
   }, [result, products, shop]);
@@ -180,6 +184,10 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     const ours = byBarcode(index.products, code).length > 0;
     const named = ours ? null : await nameOf(code);
     const byName = named && { ...named, inShop: shop };
+    if (!ours && named?.vegan) {
+      reportMiss({ type: "code", code, shop: shop ?? "", answered: true });
+      return { found: { index, pack: named, photo: null, at: shop, openFood: true, vegan: true }, named };
+    }
     const answered = !!byName && !contested(code) && sureByName(byName, findProducts(index.products, index.others, byName));
     if (!ours) reportMiss({ type: "code", code, shop: shop ?? "", answered });
     return { found: answered ? { index, pack: named!, photo: null, at: shop, openFood: true } : null, named };
@@ -298,9 +306,9 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   const pick = () => open(false);
   const done = live == null && !waiting && !!result && !!view;
   // one button only: after an unclear photo it asks for the barcode
-  const retry = done && !view!.sure && !result!.unknownCode && !result!.photo?.pack.barcode && !result!.pack.barcode;
+  const retry = done && !vegan && !view!.sure && !result!.unknownCode && !result!.photo?.pack.barcode && !result!.pack.barcode;
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
-  const said = live ?? (waiting ? line : !view ? "" : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
+  const said = live ?? (waiting ? line : !view ? "" : vegan ? VEGAN : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
   return (
     <div className={`flex flex-col gap-4 ${beside ? "lg:contents" : ""}`}>
       <div ref={photoRef} className={`scroll-mt-3 ${right} ${beside ? "lg:row-span-2 lg:row-start-1" : ""}`}>
@@ -402,6 +410,9 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       )}
       {live == null && result && view && (
         <div ref={resultRef} className={`scroll-mt-[104px] transition-opacity ${right} ${beside ? "lg:row-start-4 lg:mt-4" : ""} ${looking ? "opacity-50" : ""}`}>
+          {vegan ? (
+            <VeganCard pack={result.pack} from={vegan} />
+          ) : (
           <FoundPanel
             products={view}
             sureByCode={sureByCode}
@@ -411,8 +422,21 @@ export default function Scanner({ beside }: { beside?: boolean }) {
             // only when the scan found nothing to show, and only with a photo to send
             send={!waiting && preview && result.photo && result.index.products.length > 0 && !view.hits.length && !result.photo.matches.length ? <SendPhoto key={preview} photo={preview} shop={shop} pack={result.pack} /> : null}
           />
+          )}
         </div>
       )}
+    </div>
+  );
+}
+
+/** No score: nothing to rate. The name stays in view, so that a mix-up of barcodes can be noticed. */
+function VeganCard({ pack, from }: { pack: PackText; from: "code" | "pack" }) {
+  const name = [pack.nameDe || pack.name, pack.brand].filter(Boolean).join(" · ");
+  return (
+    <div className="flex flex-col gap-2 rounded-2xl border border-line bg-white p-4">
+      {name && <p className="text-[14px] leading-snug text-muted">{name}</p>}
+      <h2 className="text-[19px] font-medium leading-snug">{VEGAN}</h2>
+      <p className="text-[13px] leading-snug text-muted">{from === "code" ? "Vegan-Zeichen und Name laut Open Food Facts" : "So steht es auf der Packung"}</p>
     </div>
   );
 }

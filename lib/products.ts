@@ -99,6 +99,12 @@ export function contested(code: string): boolean {
   return c.length === 13 && CONTESTED.has(c.slice(0, 7));
 }
 
+/** A photographed pack that says vegan twice: a vegan mark, and the word in its name or in the listed article that fits. */
+export function saysVegan(pack: PackText, article?: string): boolean {
+  const word = (s?: string | null) => /(^|[^a-z])vegan/.test(norm(s ?? ""));
+  return (pack.labels ?? []).some(word) && [pack.name, pack.nameDe, article].some(word);
+}
+
 /** Spellings and languages that mean the same on Swiss packs: German word first, then what stands for it. */
 const SAME: Record<string, string> = Object.fromEntries(
   `joghurt jogurt yogurt yoghurt yogourt yaourt jog jogurts

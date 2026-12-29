@@ -14,7 +14,7 @@ try {
     const js = ts.transpileModule(readFileSync(`lib/${f}.ts`, "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
     writeFileSync(join(tmp, `${f}.mjs`), js.replace(/from "\.\/(base|products)"/g, 'from "./$1.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
   }
-  const { findProducts, byBarcode, validBarcode, sureByName, settled, candidates, candidateLine, withChoice, verdict, packShop } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
+  const { findProducts, byBarcode, validBarcode, saysVegan, sureByName, settled, candidates, candidateLine, withChoice, verdict, packShop } = await import(pathToFileURL(join(tmp, "products.mjs")).href);
   const raw = readFileSync("data/scan-products.json"), rawOthers = readFileSync("data/scan-others.json");
   const index = JSON.parse(raw), others = JSON.parse(rawOthers);
   const find = (pack) => findProducts(index, others, pack);
@@ -47,6 +47,13 @@ try {
     const r = find({ ...pack, barcode: check });
     if (r.by === "barcode") assert(!verdict(index, others, { ...pack, barcode: check }, r, null).sure, `contested ${shop}`);
   }
+
+  // vegan by photo takes two signs: the mark and the word
+  assert(saysVegan({ name: "Vegane Mühlen Salami", labels: ["V-Label vegan"] }));
+  assert(saysVegan({ name: "Mühlen Salami", labels: ["Vegan"] }, "Rügenwalder Mühle Salami vegan"));
+  assert(!saysVegan({ name: "Vegane Salami", labels: [] }));
+  assert(!saysVegan({ name: "Veggie Salami", labels: ["V-Label vegetarisch"] }));
+  assert(!saysVegan({ name: "Salami", labels: ["Vegan"] }));
 
   // front of the pack: [what was read, shop and part of the label of the first hit]
   const cases = [
