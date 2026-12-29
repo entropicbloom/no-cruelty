@@ -98,7 +98,7 @@ Cloudflare Workers free tier: 30 s wall time per request, 100 k req/day. Anthrop
 
 ## Privacy page
 
-`/datenschutz` states what the code and the providers' terms do (checked 2026-12-29 against Anthropic's retention, server and DPA pages and Cloudflare's privacy policy and DPA). Change it with every change to what is sent or stored. Responsible: Francesco Lässig, kontakt@tierwohlcheck.ch (forwarded by Cloudflare to a Proton mailbox; never publish the private address). Linked from the start page, `/scan`, `/quellen` and the line under the scan button.
+`/datenschutz` states what the code and the providers' terms do (checked 2026-12-29 against Anthropic's retention, server and DPA pages and Cloudflare's privacy policy and DPA). Change it with every change to what is sent or stored. Responsible: Francesco Lässig, kontakt@tierwohlcheck.ch (forwarded by Cloudflare to a Proton mailbox; never publish the private address). Linked from the footer of the start page, `/scan` and `/quellen`. No notice at the scan button or in the camera (user, 2026-12-29: the line about the AI service disturbed and the privacy page is enough; under «Foto an uns schicken», where we store the photo, stands only «Wird nach 90 Tagen gelöscht.», in the error state only «Das Schicken ging nicht.»).
 
 ## Gaps at Migros
 
