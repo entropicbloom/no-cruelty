@@ -1,5 +1,5 @@
 {
- "about": "Ordinary barcodes from Open Food Facts (ODbL) that no shop page gives: entry id -> code and the name found there. The most scanned open ones, matched by hand on 2026-12-29, only where shop or brand, product and label are clear; no value of its own.",
+ "about": "Ordinary barcodes from Open Food Facts (ODbL) that no shop page gives: entry id -> code and the name found there. The most scanned open ones, matched by hand on 2026-12-29, only where shop or brand, product and label are clear; no value of its own. Includes the flavoured M-Classic and Qualité & Prix yoghurts: a name rule for them was measured the same day (branch yoghurt, 34 barcodes, 72 of 24,564 scans) and not taken; do not measure it again.",
  "entries": {
   "al02f9a67a": [
    {
@@ -205,6 +205,34 @@
    {
     "code": "7613413180110",
     "article": "jogurt naturalny · Qualité & Prix"
+   },
+   {
+    "code": "7610848288695",
+    "article": "Qualité & Prix Apricot Jogurt · coop"
+   },
+   {
+    "code": "7613331125255",
+    "article": "Qualité & Prix Jogurt Moka · Coop"
+   },
+   {
+    "code": "7613331819772",
+    "article": "Qualité & Prix Jogurt Lampone · Coop"
+   },
+   {
+    "code": "7613331823465",
+    "article": "Jogurt Heidelbeere-Banane · Coop Qualité & Prix"
+   },
+   {
+    "code": "7613379930187",
+    "article": "Jogurt Ananas · Qualité & Prix"
+   },
+   {
+    "code": "7613413959457",
+    "article": "Yogourt Banane · Qualité & Prix"
+   },
+   {
+    "code": "7627534199265",
+    "article": "Yogourt rhubarbe vanille · Qualité & Prix"
    }
   ],
   "de03cbb8a7": [
@@ -349,6 +377,110 @@
    {
     "code": "7613269780267",
     "article": "Yogourt Rhubarbe/Vanille, M Classic · M Classic"
+   },
+   {
+    "code": "22016072",
+    "article": "Yogourt Ananas · M-Classic"
+   },
+   {
+    "code": "22016201",
+    "article": "Citron Yogourt · M Classic"
+   },
+   {
+    "code": "22016287",
+    "article": "Joghurt pomme mangue · M-Classic"
+   },
+   {
+    "code": "22016348",
+    "article": "Schokolade Joghurt · M Classic"
+   },
+   {
+    "code": "22016362",
+    "article": "Joghurt Caramel · M Classic"
+   },
+   {
+    "code": "7613269779568",
+    "article": "Ananas joghurt · M-CLASSIC"
+   },
+   {
+    "code": "7613269779643",
+    "article": "Yogourt noisette · M Classic"
+   },
+   {
+    "code": "7613269779902",
+    "article": "Yogourt Moka · M-Classic"
+   },
+   {
+    "code": "7613269779957",
+    "article": "Yogourt pomme et mangue · M-Classic"
+   },
+   {
+    "code": "7613269779964",
+    "article": "yaourt coco chocolat · M Classic"
+   },
+   {
+    "code": "7613269780014",
+    "article": "Joghurt Myrtille · M-CLASSIC"
+   },
+   {
+    "code": "7616600711401",
+    "article": "Joghurt Noix de coco · M Classic"
+   },
+   {
+    "code": "7613269779704",
+    "article": "Yaourt Banane · M-Classic"
+   },
+   {
+    "code": "8900200024016",
+    "article": "Myrtille Joghurt · M Classic"
+   },
+   {
+    "code": "78477797",
+    "article": "Joghurt Erdbeere Fraise Fragola · M Classic"
+   },
+   {
+    "code": "7613404162415",
+    "article": "Mokka-Joghurt · M-Classic"
+   },
+   {
+    "code": "7613404162354",
+    "article": "Yogourt Noix de Coco M Classic · M Classic"
+   },
+   {
+    "code": "7613404162316",
+    "article": "Yogourt myrtille · M Classic"
+   },
+   {
+    "code": "7613404162675",
+    "article": "Yaourt Au Citron · M Classic"
+   },
+   {
+    "code": "7613404168783",
+    "article": "Yogourt Moka · M Classic"
+   },
+   {
+    "code": "04417200",
+    "article": "Yogourt chocolat · M-Classic"
+   },
+   {
+    "code": "7613404168844",
+    "article": "Yaourt noisette · M Classic"
+   },
+   {
+    "code": "7613404538999",
+    "article": "Yogourt MClassic Ananas · M-Classic"
+   },
+   {
+    "code": "71658414",
+    "article": "Yaourt citron · M Classic"
+   },
+   {
+    "code": "7613404202364",
+    "article": "M-Classic Joghurt Rhabarber-Vanille (Migros) · M-Classic"
+   },
+   {
+    "code": "7673404578975",
+    "article": "Yaourt pomme mangue · M classic"
    }
   ],
   "mi5a1178bf": [
