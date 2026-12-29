@@ -1,0 +1,169 @@
+{
+ "photos": {
+   "bell-bratwurst": "https://images.openfoodfacts.org/images/products/761/016/229/0275/front_fr.15.full.jpg",
+   "cervelas-coop": "https://images.openfoodfacts.org/images/products/761/082/765/8181/front_en.59.full.jpg",
+   "eier-coop": "https://images.openfoodfacts.org/images/products/761/080/712/5832/front_fr.55.full.jpg",
+   "gruyere-migros": "https://images.openfoodfacts.org/images/products/762/318/651/9567/front_fr.7.full.jpg",
+   "lachs-aldi": "https://images.openfoodfacts.org/images/products/406/936/520/0704/front_de.3.400.jpg",
+   "lasagne-betty": "https://images.openfoodfacts.org/images/products/762/753/440/6554/front_en.20.full.jpg",
+   "mozzarella-lidl": "https://images.openfoodfacts.org/images/products/000/002/000/2268/front_en.191.full.jpg",
+   "optigal-brust": "https://images.openfoodfacts.org/images/products/761/340/457/1088/front_fr.3.full.jpg",
+   "planted": "https://images.openfoodfacts.org/images/products/764/999/406/3023/front_fr.54.full.jpg",
+   "rohschinken-migros": "https://images.openfoodfacts.org/images/products/762/318/636/0572/front_de.14.full.jpg",
+   "saumon-mbudget": "https://images.openfoodfacts.org/images/products/761/020/043/2346/front_en.3.full.jpg",
+   "schokolade": "https://images.openfoodfacts.org/images/products/000/954/203/1695/front_en.48.full.jpg"
+ },
+ "stories": [
+    { "id": "leser-haengt", "geschichte": "Der Strichcode-Leser meines Telefons antwortet nicht. Der Strichcode wird trotzdem gelesen.", "leser": "haengt", "steps": [{ "strichcode": "7624841978583" }, { "sieht": ["Vegan", "Hier ist kein Tier beteiligt."] }] },
+    { "id": "leser-ohne-netz", "geschichte": "Bei schlechtem Empfang lädt der zweite Leser nicht. Dann wird die Packung gelesen.", "leser": "ohne-wasm", "steps": [{ "laden": "coop" }, { "foto": "cervelas-coop" }, { "sieht": ["Cervelas", "33"] }] },
+  {"id": "start", "geschichte": "Ich öffne die App zum ersten Mal und sehe sofort, was ich tun kann.", "steps": [
+    {"sieht": ["Packung scannen", "Wo kaufst du ein?", "Alle Ranglisten"]},
+    {"getrennt": ["h1", ".field-art"]}
+  ]},
+  {"id": "eier-verkehrt", "geschichte": "Ich fotografiere eine Eierschachtel verkehrt herum, ohne Laden. Der Strichcode ist im Bild.", "steps": [
+    {"foto": "eier-coop"},
+    {"sieht": ["Naturafarm Freilandeier", "76", "Alternative bei Coop", "Naturaplan Bio Eier"]}
+  ]},
+  {"id": "bratwurst-aktion", "geschichte": "Bei Coop ist die Bell-Bratwurst in Aktion. Ich will wissen, ob es etwas Besseres gibt.", "steps": [
+    {"laden": "coop"},
+    {"foto": "bell-bratwurst"},
+    {"sieht": ["Metzgerbratwurst", "35", "Naturaplan Bio Schweinsbratwurst"]}
+  ]},
+  {"id": "cervelat-unscharf", "geschichte": "Mein Foto vom Cervelat ist klein und unscharf.", "steps": [
+    {"laden": "coop"},
+    {"foto": "cervelas-coop"},
+    {"sieht": ["Cervelas", "33", "Naturaplan Bio Cervelas"]}
+  ]},
+  {"id": "mozzarella", "geschichte": "Ich nehme bei Lidl den günstigen Mozzarella.", "steps": [
+    {"laden": "lidl"},
+    {"foto": "mozzarella-lidl"},
+    {"sieht": ["Milbona Mozzarella", "Zuordnung von uns, nicht vom STS", "Alternative bei Lidl"]}
+  ]},
+  {"id": "pouletaufschnitt", "geschichte": "Ich halte bei Migros Optigal-Aufschnitt in der Hand und frage mich, warum er diesen Wert hat.", "steps": [
+    {"laden": "migros"},
+    {"foto": "optigal-brust"},
+    {"sieht": ["Optigal Pouletbrust geschnitten", "44", "Migros Bio Pouletbrust"]},
+    {"tippe": "Warum dieser Wert?"},
+    {"sieht": ["Optigal"]}
+  ]},
+  {"id": "falscher-laden", "geschichte": "Ich habe noch Denner gewählt, stehe aber in der Migros.", "steps": [
+    {"laden": "denner"},
+    {"foto": "rohschinken-migros"},
+    {"sieht": ["Das sieht nach Migros aus, nicht nach Denner.", "M-Budget Rohschinken"]}
+  ]},
+  {"id": "vegan-foto", "geschichte": "Ich fotografiere Planted Chicken und bin gespannt, was die App dazu sagt.", "steps": [
+    {"foto": "planted"},
+    {"sieht": ["Vegan", "Hier ist kein Tier beteiligt.", "planted.chicken"]},
+    {"siehtNicht": ["Pflanzliches Poulet-Alternative", "von 100"]}
+  ]},
+  {"id": "vegan-strichcode", "geschichte": "Ich scanne den Strichcode einer veganen Packung.", "steps": [
+    {"strichcode": "7624841978583"},
+    {"sieht": ["Vegan", "Hier ist kein Tier beteiligt."]},
+    {"siehtNicht": ["von 100"]}
+  ]},
+  {"id": "fertiggericht", "geschichte": "Heute Abend gibt es Fertiglasagne von Coop.", "steps": [
+    {"laden": "coop"},
+    {"foto": "lasagne-betty"},
+    {"sieht": ["Betty Bossi Lasagne Bolognese", "33"]}
+  ]},
+  {"id": "wildlachs", "geschichte": "Ich kaufe bei Aldi Wildlachs mit MSC-Zeichen.", "steps": [
+    {"laden": "aldi"},
+    {"foto": "lachs-aldi"},
+    {"sieht": ["Sockeye-Wildlachs", "Wildfang"]},
+    {"siehtNicht": ["von 100"]}
+  ]},
+  {"id": "broetlilachs", "geschichte": "Ich fotografiere den M-Budget-Brötlilachs, ohne einen Laden zu wählen.", "steps": [
+    {"foto": "saumon-mbudget"},
+    {"sieht": ["lachs"]},
+    {"siehtNicht": ["Ist es eines davon? vorgeschnitten"]}
+  ]},
+  {"id": "reibkaese", "geschichte": "Ich nehme bei Migros reinen Gruyère gerieben, keine Mischung.", "steps": [
+    {"laden": "migros"},
+    {"foto": "gruyere-migros"},
+    {"sieht": ["Gruyère"]},
+    {"reihenfolge": ["Gruyère AOP Reibkäse", "Emmentaler & Le Gruyère"]}
+  ]},
+  {"id": "schokolade", "geschichte": "Ich halte eine Lindt mit 78 % Kakao in der Hand.", "steps": [
+    {"laden": "coop"},
+    {"foto": "schokolade"},
+    {"sieht": ["78%"]},
+    {"siehtNicht": ["70% Cacao", "von 100"]}
+  ]},
+  {"id": "waagencode-mit-laden", "geschichte": "Das abgewogene Trutenfleisch hat nur eine Etikette von der Waage. Ich habe Coop gewählt.", "steps": [
+    {"laden": "coop"},
+    {"strichcode": "2107659003951"},
+    {"sieht": ["Coop Trutenbrust", "6", "Zuordnung von uns, nicht vom STS"]}
+  ]},
+  {"id": "unbekannter-strichcode", "geschichte": "Diesen Strichcode kennt niemand. Ich schicke das Foto, damit das Produkt dazukommt.", "steps": [
+    {"laden": "coop"},
+    {"strichcode": "4012345678901"},
+    {"sieht": ["Foto an uns schicken", "Wird nach 90 Tagen gelöscht."]},
+    {"tippe": "Foto an uns schicken"},
+    {"sieht": ["Danke, das Foto ist angekommen", "AB12CD"]}
+  ]},
+  {"id": "schicken-ohne-netz", "geschichte": "Im Laden ist das Netz schlecht, das Schicken klappt nicht. Ich versuche es nochmals.", "steps": [
+    {"laden": "coop"},
+    {"strichcode": "4012345678901"},
+    {"netz": "weg"},
+    {"tippe": "Foto an uns schicken"},
+    {"sieht": ["Das Schicken ging nicht."]},
+    {"netz": "ok"},
+    {"tippe": "Nochmals"},
+    {"sieht": ["Danke, das Foto ist angekommen"]}
+  ]},
+  {"id": "viel-betrieb", "geschichte": "Heute wurden schon sehr viele Fotos gelesen.", "limit": true, "steps": [
+    {"foto": "cervelas-coop"},
+    {"sieht": ["Heute wurden sehr viele Fotos gelesen", "Strichcode und Suche gehen weiter"]}
+  ]},
+  {"id": "laden-wechseln", "geschichte": "Ich habe Eier gescannt und tippe danach auf einen anderen Laden. Das Ergebnis bleibt.", "steps": [
+    {"foto": "eier-coop"},
+    {"sieht": ["Naturafarm Freilandeier"]},
+    {"laden": "migros"},
+    {"sieht": ["Naturafarm Freilandeier"]}
+  ]},
+  {"id": "suche-hackfleisch", "geschichte": "Ich mache Spaghetti Bolognese und suche in der Migros Hackfleisch.", "steps": [
+    {"laden": "migros"},
+    {"suche": "hackfleisch"},
+    {"ueberTastatur": "Hackfleisch gemischt"},
+    {"sieht": ["57"]}
+  ]},
+  {"id": "suche-gehacktes", "geschichte": "Meine Grossmutter sagt Gehacktes.", "steps": [
+    {"suche": "gehacktes"},
+    {"sieht": ["Hackfleisch gemischt"]}
+  ]},
+  {"id": "suche-pouletbruestli", "geschichte": "Ich tippe Pouletbrüstli, so wie ich es sage.", "steps": [
+    {"suche": "pouletbrüstli"},
+    {"sieht": ["Bio Pouletbrust"]}
+  ]},
+  {"id": "suche-verschrieben", "geschichte": "Ich vertippe mich: Mozarella.", "steps": [
+    {"suche": "mozarella"},
+    {"sieht": ["Ähnlich geschrieben", "Mozzarella"]}
+  ]},
+  {"id": "suche-nichts", "geschichte": "Ich suche etwas, das es nicht gibt.", "steps": [
+    {"suche": "xyzabc"},
+    {"sieht": ["haben wir nichts erfasst"]}
+  ]},
+  {"id": "suche-und-zurueck", "geschichte": "Ich suche bei Coop Cordon bleu, schaue eines an und gehe zurück zu den Treffern.", "steps": [
+    {"laden": "coop"},
+    {"suche": "cordon bleu"},
+    {"tippe": "Naturaplan Bio Schweins-Cordon-bleu"},
+    {"sieht": ["Cordon bleu bei Coop"]},
+    {"zurueck": true},
+    {"sieht": ["Naturaplan Bio Schweins-Cordon-bleu"]}
+  ]},
+  {"id": "eier-vergleichen", "geschichte": "Ich plane zu Hause den Einkauf und vergleiche Eier in allen Läden.", "steps": [
+    {"tippe": "Alle Ranglisten"},
+    {"sieht": ["Alle Läden im Vergleich"]},
+    {"oeffne": "/rangliste/eier"},
+    {"sieht": ["Eier", "89"]}
+  ]},
+  {"id": "datenschutz", "geschichte": "Ich will wissen, was mit meinem Foto passiert.", "steps": [
+    {"tippe": "Datenschutz"},
+    {"sieht": ["90 Tage"]}
+  ]},
+  {"id": "am-computer", "geschichte": "Ich öffne die Seite zu Hause am Computer und suche Salami.", "screen": "wide", "steps": [
+    {"suche": "salami"},
+    {"sieht": ["Bio Salami"]}
+  ]}
+ ]
+}

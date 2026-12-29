@@ -7,7 +7,7 @@ import { AllOf, Suggest } from "../components/Compare";
 import { STORE_LOGO } from "../components/StoreLogos";
 import { betterElsewhere, betterOption } from "../lib/better";
 import { linkTo, offerOf, standing } from "../lib/compare";
-import { getStore, norm, type StoreId } from "../lib/base";
+import { getStore, norm, titleOf, type StoreId } from "../lib/base";
 import { searchIn, type SearchIndex, type SearchItem } from "../lib/search";
 import { useShop } from "../lib/useShop";
 import { FishSigns } from "../components/FishSigns";
@@ -31,6 +31,16 @@ export default function StartSearch() {
   /** the words and the shop for which the visitor asked for the other shops too */
   const [wide, setWide] = useState(lastWide);
   const listRef = useRef<HTMLUListElement | null>(null);
+  const boxRef = useRef<HTMLElement | null>(null);
+  // once used on a phone, the page is long enough for the field to stand at the top
+  const [used, setUsed] = useState(false);
+  /** On a phone the keyboard covers the lower half: the field goes to the top, the hits below it. */
+  function toTop() {
+    if (!window.matchMedia("(max-width: 1023px)").matches) return;
+    setUsed(true);
+    const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    setTimeout(() => boxRef.current?.scrollIntoView({ block: "start", behavior: smooth ? "smooth" : "auto" }), 50);
+  }
   const query = useDeferredValue(q);
   const typed = query.trim().length > 1;
 
@@ -75,13 +85,13 @@ export default function StartSearch() {
   /** the article that was typed, where the entry's name does not say it: «Bio Weiderind Hackfleisch» */
   const meant = (it: Item) => {
     const toks = norm(r?.corrected ?? query).split(" ").filter(Boolean), says = (t: string) => toks.every((w) => norm(t).includes(w));
-    return says(it.label) ? undefined : byId.get(it.id)?.n?.find(says);
+    return says(it.label) ? undefined : byId.get(it.id)?.n?.find((n) => titleOf(n, it.label) === n && says(n));
   };
   // the logo says nothing new when every hit is from the chosen shop
   const logos = !shop || r !== found?.here;
 
   return (
-    <section aria-label="Suche">
+    <section ref={boxRef} aria-label="Suche" className={`scroll-mt-3 ${used ? "max-lg:min-h-[100svh]" : ""}`}>
       <label className="flex items-center gap-3 border-b-2 border-ink pb-2">
         <span className="sr-only">Produkt, Marke oder Label suchen</span>
         <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden className="shrink-0">
@@ -91,8 +101,12 @@ export default function StartSearch() {
         <input
           type="search"
           value={q}
-          onFocus={() => void load()}
+          onFocus={() => {
+            void load();
+            toTop();
+          }}
           onChange={(e) => {
+            if (!q && e.target.value) toTop();
             setQ(e.target.value);
             setAll(false);
           }}

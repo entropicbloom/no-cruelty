@@ -411,6 +411,30 @@ export function byName(index: ScanProduct[], others: OtherArticles, pack: PackTe
   return { hits: [...byProduct.values()].sort((a, b) => Math.round(50 * (b.score - a.score)) || byRating(a.product, b.product)).slice(0, max), others: plain.sort((a, b) => b.score - a.score) };
 }
 
+/** The pack as it names itself, the brand once. */
+export function packTitle({ brand, name, nameDe }: PackText): string {
+  const bare = (s: string) => norm(s).replace(/[^a-z0-9]/g, "");
+  const n = (name || nameDe || "").trim();
+  return !brand || bare(n).includes(bare(brand)) ? n : `${brand} ${n}`.trim();
+}
+
+/**
+ * Brands that say themselves that all they make is plant-based. A barcode Open Food Facts knows without the vegan mark
+ * is settled by them. Only checked ones: planted (eatplanted.com, «100% auf pflanzlicher Basis», read 2026-12-29).
+ */
+export const plantBrand = (brand?: string | null) => !!brand && /^planted\.?( foods)?$/i.test(brand.trim());
+
+/** A percent the pack shows and the article does not, or two weights with none in common: another variety, or another size. */
+function otherNumber(pack: PackText, article: string): boolean {
+  const said = `${pack.name ?? ""} ${pack.nameDe ?? ""}`;
+  return [/(\d+(?:[.,]\d+)?)\s*%/g, /(\d+(?:[.,]\d+)?)\s*(?:g|kg|ml|cl|dl|l)\b/gi].some((re) => {
+    const read = (s: string) => [...s.matchAll(re)].map((m) => m[0].toLowerCase().replace(/\s/g, "").replace(",", "."));
+    const [a, b] = [read(said), read(article)];
+    // a percent names the variety: an article without it is not stated as that one. A weight only counts against another weight
+    return a.length > 0 && (b.length > 0 || re.source.includes("%")) && !a.some((x) => b.includes(x));
+  });
+}
+
 /** From this score on, and with the brand of the pack, a hit counts as sure. */
 export const SURE = 0.6;
 
@@ -555,7 +579,11 @@ export function verdict(index: ScanProduct[], others: OtherArticles, pack: PackT
     const sure = !weighed(pack.barcode ?? "") || (!contested(pack.barcode!) && here === first.product.s && others.every((h) => sameRating(h.product, first.product)));
     return { sure, hits: sure ? result.hits : result.hits.slice(0, 3) };
   }
-  if (result.other) return { sure: false, hits: result.hits.slice(0, 3), other: result.other, shop };
+  if (result.other) {
+    // an article without a value was picked by its name alone: with another number it is not stated as this product
+    const other = otherNumber(pack, result.other.article) && packTitle(pack) ? { ...result.other, article: packTitle(pack) } : result.other;
+    return { sure: false, hits: result.hits.slice(0, 3), other, shop };
+  }
   const [first, ...rest] = result.hits;
   if (!first) return { sure: false, hits: result.near ?? [], shop };
   const { min, rival } = LEVELS[level];
@@ -592,6 +620,16 @@ export function verdict(index: ScanProduct[], others: OtherArticles, pack: PackT
   }
   const near = rest.filter((h) => !sameRating(h.product, first.product));
   const open = near.some((h) => h.score >= first.score * (choice ? rival + 0.07 : rival) && !(proven && !has(h).some((x) => seen.includes(x))) && carried(index, others, pack, h));
-  if (ask || open || first.score < min || !carried(index, others, pack, first)) return { sure: false, hits: result.hits.slice(0, 3), shop };
+  if (ask || open || first.score < min || !carried(index, others, pack, first)) {
+    const hits = result.hits.slice(0, 3);
+    // the same rating for all: the one that adds no other kind first («Emmentaler & Le Gruyère» for a pack of Gruyère)
+    const read = tokens(`${pack.name ?? ""} ${pack.nameDe ?? ""}`);
+    const adds = (h: ProductHit) => {
+      const parts = h.product.l.split(/\s*(?:&|\/|\bund\b)\s*/);
+      return Number(parts.length > 1 && parts.some((p) => !tokens(p).some((t) => read.some((q) => fit(q, t)))));
+    };
+    if (read.length && hits.every((h) => sameRating(h.product, hits[0].product))) hits.sort((a, b) => adds(a) - adds(b));
+    return { sure: false, hits, shop };
+  }
   return { sure: true, hits: result.hits, shop };
 }
