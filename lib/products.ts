@@ -418,13 +418,20 @@ export function packTitle({ brand, name, nameDe }: PackText): string {
   return !brand || bare(n).includes(bare(brand)) ? n : `${brand} ${n}`.trim();
 }
 
-/** Percent or weight on both sides and none in common: another variety, or another size. */
+/**
+ * Brands that say themselves that all they make is plant-based. A barcode Open Food Facts knows without the vegan mark
+ * is settled by them. Only checked ones: planted (eatplanted.com, «100% auf pflanzlicher Basis», read 2026-12-29).
+ */
+export const plantBrand = (brand?: string | null) => !!brand && /^planted\.?( foods)?$/i.test(brand.trim());
+
+/** A percent the pack shows and the article does not, or two weights with none in common: another variety, or another size. */
 function otherNumber(pack: PackText, article: string): boolean {
   const said = `${pack.name ?? ""} ${pack.nameDe ?? ""}`;
   return [/(\d+(?:[.,]\d+)?)\s*%/g, /(\d+(?:[.,]\d+)?)\s*(?:g|kg|ml|cl|dl|l)\b/gi].some((re) => {
     const read = (s: string) => [...s.matchAll(re)].map((m) => m[0].toLowerCase().replace(/\s/g, "").replace(",", "."));
     const [a, b] = [read(said), read(article)];
-    return a.length > 0 && b.length > 0 && !a.some((x) => b.includes(x));
+    // a percent names the variety: an article without it is not stated as that one. A weight only counts against another weight
+    return a.length > 0 && (b.length > 0 || re.source.includes("%")) && !a.some((x) => b.includes(x));
   });
 }
 

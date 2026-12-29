@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
-import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, saysVegan, packTitle, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
+import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, saysVegan, packTitle, plantBrand, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import { betterElsewhere, betterOption } from "@/lib/better";
 import { PHOTO_BYTES, PHOTO_DAYS, reportMiss } from "@/lib/misses";
 import { shownStanding, linkTo, offerOf, pageOf, standing } from "@/lib/compare";
@@ -199,7 +199,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     const ours = byBarcode(index.products, code).length > 0;
     const named = ours ? null : await nameOf(code);
     const byName = named && { ...named, inShop: shop };
-    if (!ours && named?.vegan && !contested(code)) {
+    if (!ours && named && (named.vegan || plantBrand(named.brand)) && !contested(code)) {
       reportMiss({ type: "code", code, shop: shop ?? "", answered: true });
       return { found: { index, pack: named, photo: null, at: shop, openFood: true, vegan: true }, named };
     }
@@ -466,7 +466,7 @@ function VeganCard({ pack, from }: { pack: PackText; from: "code" | "pack" }) {
         </div>
       </div>
       {name && <p className="px-1 text-center text-[19px] font-semibold leading-snug">{name}</p>}
-      <p className="px-1 text-center text-[13px] leading-snug text-muted">{from === "code" ? "Vegan-Zeichen und Name laut Open Food Facts" : "So steht es auf der Packung"}</p>
+      <p className="px-1 text-center text-[13px] leading-snug text-muted">{from === "pack" ? "So steht es auf der Packung" : plantBrand(pack.brand) ? "Die Marke macht nach eigener Angabe nur Pflanzliches" : "Vegan-Zeichen und Name laut Open Food Facts"}</p>
     </div>
   );
 }
