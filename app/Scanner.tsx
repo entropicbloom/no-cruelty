@@ -176,7 +176,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     if (name || nameDe) reportMiss({ type: "name", brand: brand ?? "", name: name || nameDe!, shop: shop ?? "" });
   }, [result, products, shop]);
 
-  // the result sits below the photo: bring it into view with the shops above it, once per photo
+  // bring a new result into view, once per photo
   const shown = useRef<Found | null>(last?.result ?? null);
   useEffect(() => {
     if (!result || looking || shown.current === result) return;
@@ -319,11 +319,11 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   const retry = done && !vegan && !view!.sure && !result!.unknownCode && !result!.photo?.pack.barcode && !result!.pack.barcode;
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
   const said = live ?? (waiting ? line : !view ? "" : vegan ? VEGAN : view.sure && view.hits.length ? `Gefunden: ${view.hits[0].article}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
-  return (
-    <div data-scan={live != null || result || waiting ? "" : undefined} className={`flex flex-col gap-4 ${beside ? "lg:contents" : ""}`}>
-      <div
+  const photo = (
+    <div
+        key="photo"
         ref={photoRef}
-        className={`scroll-mt-3 ${done ? "sticky bottom-3 z-20 order-last lg:static lg:order-none" : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : ""} ${right} ${beside ? "lg:row-span-2 lg:row-start-1" : ""}`}
+        className={`scroll-mt-3 ${done ? "sticky bottom-3 z-20 lg:static" : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : error && !result ? "mt-4 lg:mt-0" : ""} ${!beside ? "" : done ? "lg:col-span-2 lg:row-start-2 lg:mt-5 lg:max-w-[360px]" : "lg:col-start-2 lg:row-span-2 lg:row-start-1"}`}
       >
         {live != null ? (
           <LiveCamera
@@ -376,24 +376,50 @@ export default function Scanner({ beside }: { beside?: boolean }) {
           </button>
         )}
       </div>
-
-      {live == null && !waiting && !result && !error && (
-        <p className={`-mt-1 px-1 text-center text-[13px] leading-snug text-muted ${right} ${beside ? "lg:row-start-3 lg:mt-2" : ""}`}>
+  );
+  const shops = (
+    <div key="shops" className={beside ? `lg:col-start-1 ${done ? "lg:row-start-3 lg:mt-4" : "lg:row-start-1"}` : ""}>
+        <ShopButtons />
+      </div>
+  );
+  const message = error && (
+    <div key="message" className={`${right} ${beside ? "lg:row-start-3 lg:mt-4" : ""}`}>
+      <Notice error>{error}</Notice>
+    </div>
+  );
+  const answer = live == null && result && view && (
+        <div key="answer" ref={resultRef} className={`answer scroll-mt-3 transition-opacity ${beside ? "lg:col-span-2 lg:row-start-1" : ""} ${looking ? "opacity-50" : ""}`}>
+          {vegan ? (
+            <VeganCard pack={result.pack} from={vegan} />
+          ) : (
+          <FoundPanel
+            products={view}
+            sureByCode={sureByCode}
+            shop={shop}
+            found={result}
+            onFront={() => open(true)}
+            // only when the scan found nothing to show, and only with a photo to send
+            send={!waiting && preview && result.photo && result.index.products.length > 0 && !view.hits.length && !result.photo.matches.length ? <SendPhoto key={preview} photo={preview} shop={shop} pack={result.pack} /> : null}
+          />
+          )}
+        </div>
+      );
+  const hint = live == null && !waiting && !result && !error && (
+        <p key="hint" className={`-mt-1 px-1 text-center text-[13px] leading-snug text-muted ${right} ${beside ? "lg:row-start-3 lg:mt-2" : ""}`}>
           <span className="mb-1 block text-[15px] font-medium text-ink">Am besten den Strichcode, sonst die Vorderseite</span>
           Fotos liest ein KI-Dienst (Anthropic, USA). Wir speichern keines, ausser du schickst es uns.{" "}
           <Link href="/datenschutz" className={A}>
             Mehr
           </Link>
         </p>
-      )}
+      );
+  return (
+    <div data-scan={live != null || result || waiting ? "" : undefined} data-result={done ? "" : undefined} className={`flex flex-col gap-4 ${beside ? "lg:contents" : ""}`}>
+      {done ? [answer, photo, message, shops] : [photo, hint, message, shops, answer]}
 
       <p aria-live="polite" className="sr-only">
         {said}
       </p>
-
-      <div className={`${done ? "order-last lg:order-none" : ""} ${beside ? "lg:col-start-1 lg:row-start-1" : ""}`}>
-        <ShopButtons />
-      </div>
 
       {[fileRef, libraryRef].map((ref, i) => (
         <input
@@ -411,29 +437,6 @@ export default function Scanner({ beside }: { beside?: boolean }) {
           }}
         />
       ))}
-
-      {error && (
-        <div className={`${right} ${beside ? "lg:row-start-3 lg:mt-4" : ""}`}>
-          <Notice error>{error}</Notice>
-        </div>
-      )}
-      {live == null && result && view && (
-        <div ref={resultRef} className={`scroll-mt-3 transition-opacity ${right} ${beside ? "lg:row-start-4 lg:mt-4" : ""} ${looking ? "opacity-50" : ""}`}>
-          {vegan ? (
-            <VeganCard pack={result.pack} from={vegan} />
-          ) : (
-          <FoundPanel
-            products={view}
-            sureByCode={sureByCode}
-            shop={shop}
-            found={result}
-            onFront={() => open(true)}
-            // only when the scan found nothing to show, and only with a photo to send
-            send={!waiting && preview && result.photo && result.index.products.length > 0 && !view.hits.length && !result.photo.matches.length ? <SendPhoto key={preview} photo={preview} shop={shop} pack={result.pack} /> : null}
-          />
-          )}
-        </div>
-      )}
     </div>
   );
 }
@@ -584,7 +587,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
           {at ? <AllOf store={p.s} view={at.view} name={at.name} /> : p.f && !p.gone && <AllOf store={p.s} view={pageOf(p, first.article)} name={getView(pageOf(p, first.article))!.name} />}
           {!p.gone && (
             <Link href={linkTo(p, first.article)} className="flex items-center gap-3 border-t border-line px-4 py-3 text-[16px] font-medium active:translate-y-px">
-              <span className="flex-1 underline decoration-line underline-offset-4">{p.p != null && p.k !== "none" ? (pair ? "Warum diese Werte?" : "Warum dieser Wert?") : "Mehr zu diesem Produkt"}</span>
+              <span className="flex-1 underline decoration-line underline-offset-4">{p.p != null && p.k !== "none" ? "Warum dieser Wert?" : "Mehr zu diesem Produkt"}</span>
               <Arrow />
             </Link>
           )}
@@ -774,7 +777,7 @@ function ProductCard({ hit, chosen }: { hit: ProductHit; /** the shop named abov
 function ResultPanel({ result }: { result: IdentifyResult }) {
   if (result.matches.length === 0) {
     return (
-      <div className="flex flex-col gap-3">
+      <div className="flex flex-col gap-3 lg:contents">
         <ResultField animal="cow" title="Keine Bewertung gefunden" />
         <p className="px-1 text-center text-[16px] leading-snug text-muted">
           {result.pack.nameDe ? `Gelesen: ${result.pack.nameDe}` : "Auf dem Foto ist kein Produkt zu lesen."}
@@ -785,7 +788,7 @@ function ResultPanel({ result }: { result: IdentifyResult }) {
 
   const [primary, ...others] = result.matches;
   return (
-    <div className="flex flex-col gap-3">
+    <div className="flex flex-col gap-3 lg:contents">
       <ResultField animal={categoryOf(primary.entry.productType)?.animal ?? "cow"} title="Label auf der Packung" />
       <MatchCard match={primary} big />
       {others.length > 0 && (

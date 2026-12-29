@@ -27,6 +27,8 @@ assert confirmed(p("Aufstrich vegan", cats="en:spreads", ingredients="veganer Fr
 for name in ("Eisen vegan", "Vegan Eistee", "Einhorn Zucker vegan"):
     assert not confirmed(p(name, cats="en:dietary-supplements")), name
 assert confirmed(p("Vegan Ei", cats="en:foods"))
+assert not confirmed(p("vegan protein extreme vanilla creme", cats="en:dietary-supplements"))
+assert confirmed(p("Vegan Protein Drink", cats="en:plant-based-milk-alternatives", ingredients="Wasser, Sojabohnen"))
 # the card would not help
 assert not confirmed(p("Ei!Ei!Ei! Lolly vegan", cats="en:foods"))
 assert not confirmed(p("Limonade vegan", cats="en:beverages"))

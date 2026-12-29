@@ -52,3 +52,13 @@ main:has([data-scan]) :is(header.home-field, .home-field > header) { background:
 main:has([data-scan]) .home-field h1 { margin-top: 8px; font-size: 22px; line-height: 1.1; color: theme("colors.ink"); }
 main:has([data-scan]) .home-field h1 br { display: none; }
 main:has([data-scan]) .home-field a { background: theme("colors.soft"); }
+
+/* A result on a wide screen: the field on the left, what belongs to it beside it; the search moves below both. */
+@media (min-width: 1024px) {
+  main:has([data-result]) .start-search { grid-row: 4; margin-top: 16px; }
+  main.scan-wide .answer div:has(.result-field) { display: flow-root; }
+  main.scan-wide .answer .result-field { float: left; width: calc(55% - 12px); min-height: 320px; }
+  main.scan-wide .answer div:has(> .result-field) > :not(.result-field),
+  main.scan-wide .answer div:has(> div > .result-field) > :not(:has(.result-field)),
+  main.scan-wide .answer .result-field ~ * { margin-left: calc(55% + 12px); max-width: calc(45% - 12px); margin-bottom: 12px; }
+}
