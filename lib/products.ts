@@ -89,6 +89,16 @@ export function byBarcode(index: ScanProduct[], code: string): ScanProduct[] {
   return [];
 }
 
+/**
+ * Weighing codes (first seven digits) under which the known names speak of different things, read on 2026-12-29:
+ * shops assign them themselves and may reuse them. No value from such a code alone, a question instead.
+ */
+const CONTESTED = new Set(["2040001", "2099461", "2109515", "2131085", "2170974", "2189890"]);
+export function contested(code: string): boolean {
+  const c = code.replace(/\D/g, "").replace(/^0+/, "");
+  return c.length === 13 && CONTESTED.has(c.slice(0, 7));
+}
+
 /** Spellings and languages that mean the same on Swiss packs: German word first, then what stands for it. */
 const SAME: Record<string, string> = Object.fromEntries(
   `joghurt jogurt yogurt yoghurt yogourt yaourt jog jogurts
@@ -536,7 +546,7 @@ export function verdict(index: ScanProduct[], others: OtherArticles, pack: PackT
   const shop = printed && pack.inShop && printed !== pack.inShop ? printed : undefined;
   if (result.by === "barcode") {
     const here = printed ?? pack.inShop, [first, ...others] = result.hits;
-    const sure = !weighed(pack.barcode ?? "") || (here === first.product.s && others.every((h) => sameRating(h.product, first.product)));
+    const sure = !weighed(pack.barcode ?? "") || (!contested(pack.barcode!) && here === first.product.s && others.every((h) => sameRating(h.product, first.product)));
     return { sure, hits: sure ? result.hits : result.hits.slice(0, 3) };
   }
   if (result.other) return { sure: false, hits: result.hits.slice(0, 3), other: result.other, shop };

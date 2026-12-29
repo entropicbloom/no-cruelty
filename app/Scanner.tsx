@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
-import { byBarcode, candidateLine, candidates, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
+import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import { betterElsewhere, betterOption } from "@/lib/better";
 import { PHOTO_BYTES, PHOTO_DAYS, reportMiss } from "@/lib/misses";
 import { shownStanding, linkTo, offerOf, pageOf, standing } from "@/lib/compare";
@@ -180,7 +180,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     const ours = byBarcode(index.products, code).length > 0;
     const named = ours ? null : await nameOf(code);
     const byName = named && { ...named, inShop: shop };
-    const answered = !!byName && sureByName(byName, findProducts(index.products, index.others, byName));
+    const answered = !!byName && !contested(code) && sureByName(byName, findProducts(index.products, index.others, byName));
     if (!ours) reportMiss({ type: "code", code, shop: shop ?? "", answered });
     return { found: answered ? { index, pack: named!, photo: null, at: shop, openFood: true } : null, named };
   }

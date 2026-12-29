@@ -41,6 +41,13 @@ try {
     assert(verdict(index, others, { barcode: code, inShop: "coop" }, r, null).sure, code);
   }
 
+  // names under this code speak of crevettes and of Emmentaler: a question, never a value from the code alone
+  for (const shop of ["coop", "migros"]) {
+    const pack = { barcode: "2131085000004", inShop: shop }, check = [0,1,2,3,4,5,6,7,8,9].map((d) => pack.barcode.slice(0, 12) + d).find(validBarcode);
+    const r = find({ ...pack, barcode: check });
+    if (r.by === "barcode") assert(!verdict(index, others, { ...pack, barcode: check }, r, null).sure, `contested ${shop}`);
+  }
+
   // front of the pack: [what was read, shop and part of the label of the first hit]
   const cases = [
     [{ shop: "coop", brand: "Naturaplan", name: "Bio Skyr Heidelbeere", nameDe: "Bio-Skyr Heidelbeere", words: ["Bio", "Skyr"] }, "coop", "Naturaplan Bio Skyr"],
