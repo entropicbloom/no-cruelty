@@ -52,8 +52,8 @@ function within<T>(p: Promise<T>, ms: number): Promise<T | typeof LATE> {
   let timer: ReturnType<typeof setTimeout>;
   return Promise.race([p, new Promise<typeof LATE>((done) => (timer = setTimeout(() => done(LATE), ms)))]).finally(() => clearTimeout(timer));
 }
-/** A read of zxing that is still running: the camera asks again and again, no second one is started beside it */
-let reading = false;
+/** The read of zxing that is running: a second caller (the photo, while the camera loads the reader) waits for it */
+let running: Promise<unknown> | null = null;
 
 /** Every different valid barcode in the picture */
 export async function readBarcodes(image: ImageData): Promise<string[]> {
@@ -72,14 +72,14 @@ export async function readBarcodes(image: ImageData): Promise<string[]> {
       native = null;
     }
   }
-  if (reading) return [];
-  reading = true;
+  const until = Date.now() + ZXING_MS;
+  if (running && (await within(running, ZXING_MS)) === LATE) return [];
   // loading goes on after the time is up, for the next picture
-  const read = zxingReader()
-    .then((z) => z.readBarcodes(image, { formats: ["EAN13", "EAN8", "UPCA"], tryHarder: true }))
-    .finally(() => (reading = false));
+  const read = zxingReader().then((z) => z.readBarcodes(image, { formats: ["EAN13", "EAN8", "UPCA"], tryHarder: true }));
+  const mine: Promise<unknown> = read.catch(() => {}).finally(() => running === mine && (running = null));
+  running = mine;
   try {
-    const found = await within(read, ZXING_MS);
+    const found = await within(read, until - Date.now());
     return found === LATE ? [] : valid(found.filter((f) => f.isValid).map((f) => f.text));
   } catch {
     return []; // without a barcode the front of the pack decides
