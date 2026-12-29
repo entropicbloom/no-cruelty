@@ -33,7 +33,7 @@ const GROUPS: GroupTile[] = CATEGORIES.map((c) => {
 /** Phones: above all the photo field. Wide screens (`lg`): shops and search first, scanning beside them, all groups below. */
 export default function Start() {
   return (
-    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-5 pb-8 sm:pt-2 lg:max-w-[1080px] lg:px-8">
+    <main className="scan-wide mx-auto flex min-h-screen w-full max-w-md flex-col px-5 pb-8 sm:pt-2 lg:max-w-[1080px] lg:px-8">
       {/* gives way to the field of a result: one field per page (globals.css) */}
       <header className={`home-field ${BLEED} relative flex h-[clamp(250px,40svh,380px)] flex-col overflow-hidden px-6 pt-6 lg:mb-10 lg:h-[300px] lg:px-10 lg:pt-10`} style={{ background: FIELD.cow }}>
         <h1 className="relative z-10 text-[clamp(38px,12.5vw,50px)] font-extrabold leading-[0.94] tracking-[-0.025em] lg:text-[64px]">
@@ -47,7 +47,7 @@ export default function Start() {
       {/* on wide screens the parts of the scanner become cells of this grid (`lg:contents`) */}
       <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:grid-rows-[auto_auto_auto_1fr] lg:gap-x-14">
         <Scanner beside />
-        <div className="mt-4 lg:col-start-1 lg:row-span-3 lg:row-start-2 lg:mt-7">
+        <div className="start-search mt-4 lg:col-start-1 lg:row-span-3 lg:row-start-2 lg:mt-7">
           <StartSearch />
         </div>
       </div>

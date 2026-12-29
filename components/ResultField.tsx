@@ -3,7 +3,7 @@ import { FIELD, type AnimalKey } from "../lib/base";
 import { BigAnimal } from "./BigAnimals";
 import { BLEED, onField } from "./Field";
 
-export const FIELD_BOX = `${BLEED} relative flex flex-col overflow-hidden px-6 pb-5 pt-5 lg:mx-0 lg:rounded-3xl`;
+export const FIELD_BOX = `result-field ${BLEED} relative flex flex-col overflow-hidden px-6 pb-5 pt-5 lg:mx-0 lg:rounded-3xl`;
 
 /** A long name gets smaller type, so that it stays a few lines */
 const size = (s: string) => (s.length > 60 ? "text-[24px] leading-[1.05]" : s.length > 28 ? "text-[30px] leading-[1.02]" : "text-[38px] leading-[0.96]");
@@ -28,7 +28,7 @@ export default function ResultField({
         {title}
       </h2>
       {children && <div className="relative z-10 mt-2 flex flex-col items-start gap-1.5">{children}</div>}
-      <div className={`relative flex items-end ${value ? "mt-3 min-h-[150px]" : "mt-1 min-h-[120px] justify-end"}`}>
+      <div className={`relative flex items-end lg:mt-auto ${value ? "mt-3 min-h-[150px]" : "mt-1 min-h-[120px] justify-end"}`}>
         {value && <div className="relative z-10">{value}</div>}
         <BigAnimal animal={animal} className={`pointer-events-none absolute -bottom-7 -right-10 h-auto ${value ? "w-[min(64%,270px)]" : "w-[min(52%,210px)]"}`} />
       </div>

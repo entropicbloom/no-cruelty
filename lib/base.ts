@@ -174,7 +174,7 @@ export function norm(s: string) {
 /** The colour of each animal's field (design B). It names the animal, it says nothing about how good a product is. */
 export const FIELD: Record<AnimalKey, string> = {
   cow: "#8ccdf5",
-  pig: "#5cc97b",
+  pig: "#5fd3d8",
   hen: "#ffd038",
   sheep: "#ff9d6e",
   fish: "#2f6bd0",
