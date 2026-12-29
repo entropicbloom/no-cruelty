@@ -643,6 +643,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
       </div>
     );
   }
+  const labelAnimal: AnimalKey = (photo?.matches[0] && categoryOf(photo.matches[0].entry.productType)?.animal) || "cow";
   const carries = (h: ProductHit) => !!sign && hitSigns(h.product, h.article).includes(sign);
   const logo = sign && labelLogoFor({ label: sign });
   const same = hits.length > 1 && hits.every((h) => h.product.p === hits[0].product.p && h.product.f === hits[0].product.f && h.product.k === hits[0].product.k) && (hits[0].product.p ?? hits[0].product.f) != null;
@@ -650,9 +651,10 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
     <div className="flex flex-col gap-3">
       {elsewhere}
       {other &&
-        (hits.length ? (
-          <ResultField animal={animalOf(hits[0].product)} title={other.article}>
-            <p className={`text-[15px] font-medium ${onField(animalOf(hits[0].product))}`}>{getStore(other.store)?.name}, keine Bewertung erfasst</p>
+        (hits.length || photo?.matches.length ? (
+          // something to offer: a candidate, or the label read on the pack
+          <ResultField animal={hits.length ? animalOf(hits[0].product) : labelAnimal} title={other.article}>
+            <p className={`text-[15px] font-medium ${onField(hits.length ? animalOf(hits[0].product) : labelAnimal)}`}>{getStore(other.store)?.name}, keine Bewertung erfasst</p>
           </ResultField>
         ) : (
           <UnknownField title={other.article}>
