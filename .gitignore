@@ -23,3 +23,6 @@ public/denner/
 public/daten/
 public/rangliste/
 public/recherche/
+
+# pictures of node stories/run.mjs
+stories/out/
