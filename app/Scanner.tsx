@@ -10,7 +10,7 @@ import { shownStanding, linkTo, offerOf, pageOf, standing } from "@/lib/compare"
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { AnimalGlyph, CameraIcon, SendIcon } from "../components/Animals";
 import { FishSigns } from "@/components/FishSigns";
-import ResultField, { FIELD_BOX } from "../components/ResultField";
+import ResultField, { FIELD_BOX, UnknownField } from "../components/ResultField";
 import { BigAnimal } from "../components/BigAnimals";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
 import { AllOf, Arrow, BothRules, Position, Suggest } from "../components/Compare";
@@ -537,7 +537,7 @@ function SendPhoto({ photo, shop, pack, onSent }: { photo: string; shop: StoreId
       >
         {state === "sending" && <span aria-hidden className="scan-line absolute inset-x-0 top-0 h-[4px] bg-ink/60" />}
         <SendIcon />
-        {state === "sending" ? "Wird geschickt" : state === "failed" ? "Nochmals versuchen" : "Foto an uns schicken"}
+        {state === "sending" ? "Wird geschickt" : state === "failed" ? "Nochmals schicken" : "Foto an uns schicken"}
       </button>
       <p id={why} role={state === "failed" ? "alert" : undefined} className="px-1 text-center text-[13.5px] leading-snug text-muted">
         {state === "failed" ? (
@@ -558,7 +558,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
   if (unknownCode && !sure && !hits.length)
     return (
       <div className="flex flex-col gap-3">
-        <ResultField animal="cow" title="Diesen Strichcode kennen wir noch nicht." />
+        <UnknownField title="Diesen Strichcode kennen wir noch nicht." />
         <Again onPick={onFront}>Vorderseite fotografieren</Again>
       </div>
     );
@@ -643,17 +643,24 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
       </div>
     );
   }
+  const labelAnimal: AnimalKey = (photo?.matches[0] && categoryOf(photo.matches[0].entry.productType)?.animal) || "cow";
   const carries = (h: ProductHit) => !!sign && hitSigns(h.product, h.article).includes(sign);
   const logo = sign && labelLogoFor({ label: sign });
   const same = hits.length > 1 && hits.every((h) => h.product.p === hits[0].product.p && h.product.f === hits[0].product.f && h.product.k === hits[0].product.k) && (hits[0].product.p ?? hits[0].product.f) != null;
   return (
     <div className="flex flex-col gap-3">
       {elsewhere}
-      {other && (
-        <ResultField animal={hits[0] ? animalOf(hits[0].product) : "cow"} title={other.article}>
-          <p className={`text-[15px] font-medium ${onField(hits[0] ? animalOf(hits[0].product) : "cow")}`}>{getStore(other.store)?.name}, keine Bewertung erfasst</p>
-        </ResultField>
-      )}
+      {other &&
+        (hits.length || photo?.matches.length ? (
+          // something to offer: a candidate, or the label read on the pack
+          <ResultField animal={hits.length ? animalOf(hits[0].product) : labelAnimal} title={other.article}>
+            <p className={`text-[15px] font-medium ${onField(hits.length ? animalOf(hits[0].product) : labelAnimal)}`}>{getStore(other.store)?.name}, keine Bewertung erfasst</p>
+          </ResultField>
+        ) : (
+          <UnknownField title={other.article}>
+            <p className="text-[15px] font-medium text-ink">{getStore(other.store)?.name}, keine Bewertung erfasst</p>
+          </UnknownField>
+        ))}
       {hits.length > 0 && (
         <>
           {other ? (
@@ -797,7 +804,7 @@ function ResultPanel({ result }: { result: IdentifyResult }) {
   if (result.matches.length === 0) {
     return (
       <div className="flex flex-col gap-3 lg:contents">
-        <ResultField animal="cow" title="Keine Bewertung gefunden" />
+        <UnknownField title="Keine Bewertung gefunden" />
         <p className="px-1 text-center text-[16px] leading-snug text-muted">
           {result.pack.nameDe ? `Gelesen: ${result.pack.nameDe}` : "Auf dem Foto ist kein Produkt zu lesen."}
         </p>

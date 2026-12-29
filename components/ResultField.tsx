@@ -35,3 +35,18 @@ export default function ResultField({
     </div>
   );
 }
+
+/** Nothing known about this pack: no animal, no colour, a «?» where the value would stand. */
+export function UnknownField({ title, children }: { title: string; children?: React.ReactNode }) {
+  return (
+    <div className={`${FIELD_BOX} bg-soft`}>
+      <h2 lang="de" className={`hyphens-auto font-extrabold tracking-[-0.02em] text-ink [overflow-wrap:anywhere] ${size(title)}`}>
+        {title}
+      </h2>
+      {children && <div className="mt-2 flex flex-col items-start gap-1.5">{children}</div>}
+      <span aria-hidden className="mt-6 flex h-[112px] w-[112px] shrink-0 items-center justify-center self-center rounded-full border-4 border-dashed border-ink bg-white text-[66px] font-extrabold text-ink">
+        ?
+      </span>
+    </div>
+  );
+}
