@@ -70,7 +70,7 @@ async function nameOf(barcode: string): Promise<(PackText & { vegan?: boolean })
   try {
     const res = await fetch(`/strichcodes/${key.slice(-2)}.json`);
     const hit = res.ok ? ((await res.json()) as Record<string, [string, string, 1?]>)[key] : null;
-    return hit ? { name: hit[0], brand: hit[1] || null, vegan: !!hit[2] } : null;
+    return hit ? { name: hit[0], brand: hit[1] || null, vegan: !!hit[2], listed: true } : null;
   } catch {
     return null;
   }

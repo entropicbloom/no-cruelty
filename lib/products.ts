@@ -32,6 +32,7 @@ export interface ScanProduct {
 
 /** What was read on the pack. */
 export interface PackText {
+  /** a bare name from Open Food Facts, not read on a photo */ listed?: boolean;
   barcode?: string | null;
   /** as the pack shows it */ shop?: string | null;
   /** as the visitor chose it */ inShop?: StoreId | null;
@@ -463,7 +464,8 @@ const FLAVOUR = new Set(
  * the entry of that brand's plain yoghurt. Flavours are not all recorded as article names, so the names alone miss them.
  */
 export function ownYoghurt(index: ScanProduct[], pack: PackText): ScanProduct | null {
-  if (pack.nameDe || pack.words?.length || pack.labels?.length) return null;
+  // a photo can lack the German name, words and labels too: only the list of barcode names says so itself
+  if (!pack.listed) return null;
   const brand = norm(pack.brand ?? ""), all = norm(`${pack.brand ?? ""} ${pack.name ?? ""}`);
   const own = PLAIN_YOGHURT.filter(([re]) => re.test(all));
   if (own.length !== 1) return null;
