@@ -18,12 +18,16 @@ try {
   globalThis.zxing = () => later(2000, { prepareZXingModule: async () => {}, purgeZXingModule() {}, readBarcodes: async () => found });
   // the phone's own reader never answers
   globalThis.BarcodeDetector = class { detect() { return new Promise(() => {}); } };
-  const { readBarcodes } = await import(pathToFileURL(join(tmp, "barcode.mjs")).href);
+  const { readBarcode, readBarcodes } = await import(pathToFileURL(join(tmp, "barcode.mjs")).href);
   const start = Date.now();
   // the camera asks, and the photo while the reader still loads: both get the code
-  const [camera, photo] = await Promise.all([readBarcodes({}), later(1700).then(() => readBarcodes({}))]);
+  // the camera itself does not wait: it has to go on asking the phone's own reader
+  let asked;
+  const [camera, photo, again] = await Promise.all([readBarcodes({}), later(1700).then(() => readBarcode({})), later(1700).then(() => ((asked = Date.now()), readBarcodes({}).then((c) => [c, Date.now() - asked])))]);
+  assert.deepEqual(again[0], []);
+  assert(again[1] < 200, String(again[1]));
   assert.deepEqual(camera, ["7610807125832"]);
-  assert.deepEqual(photo, ["7610807125832"]);
+  assert.equal(photo, "7610807125832");
   assert(Date.now() - start < 6000);
   console.log("ok: barcode readers");
 } finally {

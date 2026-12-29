@@ -52,11 +52,11 @@ function within<T>(p: Promise<T>, ms: number): Promise<T | typeof LATE> {
   let timer: ReturnType<typeof setTimeout>;
   return Promise.race([p, new Promise<typeof LATE>((done) => (timer = setTimeout(() => done(LATE), ms)))]).finally(() => clearTimeout(timer));
 }
-/** The read of zxing that is running: a second caller (the photo, while the camera loads the reader) waits for it */
+/** The read of zxing that is running. A photo waits for it; the camera, which asks again anyway, goes on without it */
 let running: Promise<unknown> | null = null;
 
 /** Every different valid barcode in the picture */
-export async function readBarcodes(image: ImageData): Promise<string[]> {
+export async function readBarcodes(image: ImageData, wait = false): Promise<string[]> {
   const valid = (codes: string[]) => [...new Set(codes.filter(validBarcode))];
   const own = nativeReader();
   if (own) {
@@ -73,7 +73,7 @@ export async function readBarcodes(image: ImageData): Promise<string[]> {
     }
   }
   const until = Date.now() + ZXING_MS;
-  if (running && (await within(running, ZXING_MS)) === LATE) return [];
+  if (running && (!wait || (await within(running, ZXING_MS)) === LATE)) return [];
   // loading goes on after the time is up, for the next picture
   const read = zxingReader().then((z) => z.readBarcodes(image, { formats: ["EAN13", "EAN8", "UPCA"], tryHarder: true }));
   const mine: Promise<unknown> = read.catch(() => {}).finally(() => running === mine && (running = null));
@@ -88,6 +88,6 @@ export async function readBarcodes(image: ImageData): Promise<string[]> {
 
 /** The barcode of a photo; none when several are in it (a price label beside the pack): then the pack decides. */
 export async function readBarcode(image: ImageData): Promise<string | null> {
-  const codes = await readBarcodes(image);
+  const codes = await readBarcodes(image, true);
   return codes.length === 1 ? codes[0] : null;
 }
