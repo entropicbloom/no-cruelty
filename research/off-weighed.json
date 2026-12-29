@@ -1,6 +1,50 @@
 {
  "about": "Weighing codes (the first seven digits name the article) from Open Food Facts (ODbL) that no shop page gives: entry id -> one code per prefix, with the name found there. Matched by hand on 2026-12-29, only where shop, product and label are clear from the names and labels of that prefix; no value of its own.",
  "entries": {
+  "al12fd7cb6": [
+   {
+    "code": "2800081004090",
+    "article": "Bio Pouletbrust-Filet · Aldi"
+   },
+   {
+    "code": "2800082004211",
+    "article": "Chicken Breast · Aldi Bio"
+   },
+   {
+    "code": "2800083004173",
+    "article": "Bio Poulet Brust · Aldi"
+   },
+   {
+    "code": "2800084004158",
+    "article": "Filet De Poulet Bio · Aldi"
+   },
+   {
+    "code": "2800086004088",
+    "article": "Bio Poulet brust · Aldi"
+   }
+  ],
+  "al19c90e90": [
+   {
+    "code": "2845412002727",
+    "article": "Schweinshüftstake · BBQ Aldi"
+   }
+  ],
+  "al7c462228": [
+   {
+    "code": "2802753002502",
+    "article": "Pouletbrust Curry Mohn · BBQ Aldi"
+   }
+  ],
+  "alb32d4274": [
+   {
+    "code": "2312752003368",
+    "article": "Kabeljaufilets · Aldi almare"
+   },
+   {
+    "code": "2312758001764",
+    "article": "Kabeljaufilet · Aldi Almare"
+   }
+  ],
   "co01db107c": [
    {
     "code": "2115933009605",
@@ -47,6 +91,10 @@
    {
     "code": "2411333009604",
     "article": "BIO-Schweinefleisch · coop naturaplan"
+   },
+   {
+    "code": "2409696019453",
+    "article": "Schweinsfilet · Naturaplan"
    }
   ],
   "co1fdf7979": [
@@ -91,6 +139,18 @@
    {
     "code": "2409730026553",
     "article": "Lamm Gigot-Braten · Coop"
+   },
+   {
+    "code": "2108384009102",
+    "article": "Lamm Nierstück · Coop"
+   },
+   {
+    "code": "2108386018904",
+    "article": "Lamm Rack · Coop"
+   },
+   {
+    "code": "2155157016706",
+    "article": "Lamm Nierstück mariniert · Coop"
    }
   ],
   "co38d5f01a": [
@@ -117,6 +177,12 @@
     "article": "Trockenfleisch Gruyères · Coop Qualité & Prix"
    }
   ],
+  "co41d058ab": [
+   {
+    "code": "2107935006850",
+    "article": "Luzerner Rahmkäse Rustico · Emmi"
+   }
+  ],
   "co41e7f27f": [
    {
     "code": "2112506009352",
@@ -137,6 +203,10 @@
    {
     "code": "2114103008059",
     "article": "Crunchy Chicken Nuggets · Betty Bossi"
+   },
+   {
+    "code": "2030647870009",
+    "article": "Crunchy chicken nuggets · Coop Betty Bossi"
    }
   ],
   "co46f26090": [
@@ -153,6 +223,12 @@
    {
     "code": "2412501007002",
     "article": "Parmigiano reggiano dop naturaplan · Naturaplan"
+   }
+  ],
+  "co4cb481b0": [
+   {
+    "code": "2495534179045",
+    "article": "Chicken strips herbs · Betty Bossi"
    }
   ],
   "co543f77f9": [
@@ -179,6 +255,12 @@
     "article": "Haut De Cuisse De Poulet · Coop Qualité Et Prix"
    }
   ],
+  "co571075fb": [
+   {
+    "code": "2130539021301",
+    "article": "Raclette morceau · COOP Prix Garantie"
+   }
+  ],
   "co59c51796": [
    {
     "code": "2114719009303",
@@ -191,6 +273,10 @@
    {
     "code": "2447833006508",
     "article": "Bio Pouletflügel · Naturaplan"
+   },
+   {
+    "code": "2114702016851",
+    "article": "Poulet BIO · Coop naturaplan"
    }
   ],
   "co5ccb926b": [
@@ -207,6 +293,12 @@
    {
     "code": "2415484009858",
     "article": "Schweins Halssteak · Coop"
+   }
+  ],
+  "co5ea4af2b": [
+   {
+    "code": "2388621857721",
+    "article": "Schlemmerfilet · Coop Prix Garantie"
    }
   ],
   "co60ef675a": [
@@ -249,6 +341,10 @@
    {
     "code": "2108578005804",
     "article": "Viqnde poulet hachée · Coop"
+   },
+   {
+    "code": "2113796012305",
+    "article": "2 blanc de poulet · Coop"
    }
   ],
   "co766063f1": [
@@ -275,6 +371,14 @@
    {
     "code": "2115589007956",
     "article": "Bio Appenzeller Mostbröckli IGP · Naturaplan"
+   },
+   {
+    "code": "2115801009706",
+    "article": "Bio Bündnerfleisch · naturaplan"
+   },
+   {
+    "code": "2115802009002",
+    "article": "Bio Hobelfleisch · Naturaplan"
    }
   ],
   "co7a924e43": [
@@ -321,6 +425,26 @@
    {
     "code": "2412064008508",
     "article": "Naturafarm  Porc · coop"
+   },
+   {
+    "code": "2114607008609",
+    "article": "2 Schweins Kotletts mager · Coop Naturafarm"
+   },
+   {
+    "code": "2413561007155",
+    "article": "Spare ribs de porc · naturafarm coop"
+   },
+   {
+    "code": "2415289035601",
+    "article": "Nierstück Schwein · Naturafarm"
+   },
+   {
+    "code": "2427278012807",
+    "article": "Schweins Filet · Coop Naturafarm"
+   },
+   {
+    "code": "2412925003901",
+    "article": "Schweinefleisch · naturafarm"
    }
   ],
   "co85a41734": [
@@ -373,6 +497,28 @@
    {
     "code": "2410656005256",
     "article": "Gstaader Käse"
+   },
+   {
+    "code": "2110871005450",
+    "article": "Urner Musenalpkäse · Coop Pro Montagna"
+   }
+  ],
+  "coac5c9947": [
+   {
+    "code": "2407667004651",
+    "article": "Jambon Serrano Coop · Coop"
+   }
+  ],
+  "coacf0a356": [
+   {
+    "code": "2929556006886",
+    "article": "Raclette Mazot · Cremo"
+   }
+  ],
+  "coad1090e1": [
+   {
+    "code": "2115575005959",
+    "article": "Rinder Pastrami · Coop"
    }
   ],
   "coae3ca665": [
@@ -453,6 +599,16 @@
    {
     "code": "2411011003702",
     "article": "Le Gruyère · Coop"
+   },
+   {
+    "code": "2749667003457",
+    "article": "Gruyère suisse aop · Coop Naturaplan"
+   }
+  ],
+  "cocac8f086": [
+   {
+    "code": "2149572029304",
+    "article": "2 Lamm Gigotsteak BIO-Lammfleisch 100% (CH) · Naturaplan"
    }
   ],
   "cocf9e77b6": [
@@ -503,6 +659,10 @@
    {
     "code": "2165205012956",
     "article": "Natura-Beef · Naturafarm"
+   },
+   {
+    "code": "2414314010606",
+    "article": "Rindsschulterplätzli Natura Beef · Naturafarm Coop"
    }
   ],
   "coee695ad4": [
@@ -557,6 +717,16 @@
     "article": "Pouletbrust · Denner"
    }
   ],
+  "de4f691127": [
+   {
+    "code": "2202434005554",
+    "article": "Kochspeck · Denner"
+   },
+   {
+    "code": "2229565007509",
+    "article": "Kochspeck geräuchert · Denner"
+   }
+  ],
   "de5214def1": [
    {
     "code": "2290131007650",
@@ -565,12 +735,32 @@
    {
     "code": "2291510006554",
     "article": "Lammnierstück"
+   },
+   {
+    "code": "2291514014456",
+    "article": "Lammnierstuck · Denner"
+   },
+   {
+    "code": "2291544013405",
+    "article": "Lammfleisch · Denner"
    }
   ],
   "deb8bb5849": [
    {
     "code": "2276832005058",
     "article": "Trutensteaks · Denner"
+   }
+  ],
+  "dec2bf61d6": [
+   {
+    "code": "2230649018502",
+    "article": "Schweinsfilet · Denner"
+   }
+  ],
+  "li1051bfac": [
+   {
+    "code": "2820988003187",
+    "article": "Pouletbrust Bio Organic · Carnesi (Lidl)"
    }
   ],
   "li67d88952": [
@@ -611,6 +801,12 @@
     "article": "Surchoix de chèvre"
    }
   ],
+  "mi03a6f91e": [
+   {
+    "code": "2164473008104",
+    "article": "Seelisberger Bergkäse · Migros Aus der Region"
+   }
+  ],
   "mi0875b1d2": [
    {
     "code": "2186386006954",
@@ -641,6 +837,10 @@
    {
     "code": "2151891009554",
     "article": "Saumon filet"
+   },
+   {
+    "code": "2171437009503",
+    "article": "Saumon ASC Peau Gaucho · M-Classic"
    }
   ],
   "mi15168ac8": [
@@ -769,12 +969,56 @@
    {
     "code": "2228568009503",
     "article": "Escalope de poulet · Optigal"
+   },
+   {
+    "code": "2070591006305",
+    "article": "Poulet Schenkel · Optigal Migros"
+   },
+   {
+    "code": "2127199005505",
+    "article": "Mini filets de poulet · Optigal"
+   },
+   {
+    "code": "2127202008301",
+    "article": "Escalopes de poulet · Optigal"
+   },
+   {
+    "code": "2127230011656",
+    "article": "Emince de poulet · Optigal"
+   },
+   {
+    "code": "2137906005803",
+    "article": "Poulet Schenkel · Optigal"
+   },
+   {
+    "code": "2144492005506",
+    "article": "Cuisses Poulet · Optigal"
+   },
+   {
+    "code": "2146908007500",
+    "article": "Pouletflügeli · Optigal"
+   },
+   {
+    "code": "2150276006201",
+    "article": "Mini-filets de poulet · Optigal"
+   },
+   {
+    "code": "2151252011950",
+    "article": "Poulet Geschnetzeltes · Migros Optigal"
+   },
+   {
+    "code": "2187947011455",
+    "article": "Escalope de poulet Ail · Optigal"
    }
   ],
   "mi4ba21b23": [
    {
     "code": "2156111007501",
     "article": "Hackfleisch Rind · M Budget"
+   },
+   {
+    "code": "2164560008659",
+    "article": "Rindshackfleisch · M-Budget"
    }
   ],
   "mi506047d7": [
@@ -819,10 +1063,20 @@
     "article": "Schüfeli Schinken · IP Suisse"
    }
   ],
+  "mi6d419e2c": [
+   {
+    "code": "2168161007509",
+    "article": "Fleischkäse Cordonbleu · Migros"
+   }
+  ],
   "mi761bceaa": [
    {
     "code": "2163191006850",
     "article": "Bio Weide Beef Burger · Migros"
+   },
+   {
+    "code": "2154307015101",
+    "article": "Bio Weide Beef · Migros"
    }
   ],
   "mi771af15d": [
@@ -873,10 +1127,22 @@
     "article": "Pouletfleisch · Migros"
    }
   ],
+  "mi9407d88b": [
+   {
+    "code": "2147664006400",
+    "article": "Poulet Flügeli Migros Mariniert · Optigal Migros"
+   }
+  ],
   "mi979601cc": [
    {
     "code": "2135978011852",
     "article": "Raclette ail"
+   }
+  ],
+  "mi9bf3f2b4": [
+   {
+    "code": "2150816009150",
+    "article": "Schweins Pariserschnitzel · MClassic"
    }
   ],
   "miaa8acc6a": [
@@ -915,6 +1181,12 @@
    {
     "code": "2164498005805",
     "article": "Salami · Migros Bio"
+   }
+  ],
+  "mic2cb5451": [
+   {
+    "code": "2173390010251",
+    "article": "Raclette Surchoix · Migros Bio"
    }
   ],
   "mica386c8d": [
@@ -959,6 +1231,12 @@
     "article": "Lards aux herbes BIO · Migros Bio"
    }
   ],
+  "midc2fe305": [
+   {
+    "code": "2174101007256",
+    "article": "BIO GRUYERE AOP SURCHOIX · Migros"
+   }
+  ],
   "mide133eb8": [
    {
     "code": "2129590002701",
@@ -969,6 +1247,12 @@
    {
     "code": "2150713007006",
     "article": "Parmigiano Reggiano · Migros"
+   }
+  ],
+  "mie866697f": [
+   {
+    "code": "2172429007705",
+    "article": "Kalbsplätzli · M-Classic"
    }
   ],
   "miea466f7a": [
@@ -1011,6 +1295,10 @@
    {
     "code": "2152428005209",
     "article": "Rippli Nierstück roh"
+   },
+   {
+    "code": "2161682007201",
+    "article": "Halssteak Mariniert Schwein · Migros IP-Suisse"
    }
   ]
  }

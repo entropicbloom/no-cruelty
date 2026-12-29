@@ -1,0 +1,735 @@
+{
+ "about": "Of the 200 most scanned ordinary barcodes without an entry (Open Food Facts scans), those not matched: noEntry = no entry of the shop fits, open = an entry may fit but the name leaves doubt.",
+ "noEntry": [
+  {
+   "code": "10614594",
+   "shop": "aldi",
+   "scans": 135,
+   "name": "Heumilch Emmentaler",
+   "brand": "Milsani"
+  },
+  {
+   "code": "4056489267331",
+   "shop": "lidl",
+   "scans": 25,
+   "name": "Mixed berries with a fruity sauce",
+   "brand": "Gelatelli, Lidl"
+  },
+  {
+   "code": "4056489038351",
+   "shop": "lidl",
+   "scans": 19,
+   "name": "Şuncă de porc în crustă cu piper / Деликатесна печена шунка",
+   "brand": "Dulano"
+  },
+  {
+   "code": "4061458046077",
+   "shop": "aldi",
+   "scans": 11,
+   "name": "ALDI HOFBURGER Cremia Mit Frischkäse Natur Aus der Kühlung 1.19€ 175g Packung 1kg 6.80€",
+   "brand": "Aldi, Bonifaz Kohler, Hofburger"
+  },
+  {
+   "code": "4061458043298",
+   "shop": "aldi",
+   "scans": 9,
+   "name": "Der französische Camembert",
+   "brand": "Aldi, Roi de trèfle"
+  },
+  {
+   "code": "4061461337179",
+   "shop": "aldi",
+   "scans": 9,
+   "name": "Peanut Butter",
+   "brand": "Grandessa"
+  },
+  {
+   "code": "7613404140147",
+   "shop": "migros",
+   "scans": 8,
+   "name": "YOU Breakfast Drink",
+   "brand": "You"
+  },
+  {
+   "code": "4061458145077",
+   "shop": "aldi",
+   "scans": 8,
+   "name": "Buffet-Koch-Hinterschinken",
+   "brand": "Aldi, Gut Drei Eichen, Sauels"
+  },
+  {
+   "code": "4099200041469",
+   "shop": "aldi",
+   "scans": 7,
+   "name": "Filets de Truite arc-en-ciel",
+   "brand": "Almare"
+  },
+  {
+   "code": "7624841321488",
+   "shop": "coop",
+   "scans": 7,
+   "name": "Banane-Kakao",
+   "brand": "Coop Naturaplan,Coop"
+  },
+  {
+   "code": "4056489168997",
+   "shop": "lidl",
+   "scans": 7,
+   "name": "Pork Meat Pie",
+   "brand": "Lidl"
+  },
+  {
+   "code": "4061461000950",
+   "shop": "aldi",
+   "scans": 7,
+   "name": "Ayran",
+   "brand": "Berglandmilch, Milsani"
+  },
+  {
+   "code": "7610845188967",
+   "shop": "coop",
+   "scans": 6,
+   "name": "Lait partiellement écrémé 2.5% de matière grasse",
+   "brand": "Coop"
+  },
+  {
+   "code": "7613404050439",
+   "shop": "migros",
+   "scans": 6,
+   "name": "Marrons caramel",
+   "brand": "Migros Bio"
+  },
+  {
+   "code": "4009700032683",
+   "shop": "coop",
+   "scans": 6,
+   "name": "All I Want Cottage Cheese Natur mit einem Hauch von Alpensalz 175g",
+   "brand": "All I Want"
+  },
+  {
+   "code": "7613413958849",
+   "shop": "coop",
+   "scans": 6,
+   "name": "Jogurt Mangue, sans sucres ajoutés",
+   "brand": "Coop,Qualité & Prix"
+  },
+  {
+   "code": "4061458180481",
+   "shop": "aldi",
+   "scans": 6,
+   "name": "Heringsfilets in Pfeffer-Creme",
+   "brand": "Almare Seafood"
+  },
+  {
+   "code": "7610900256341",
+   "shop": "coop",
+   "scans": 6,
+   "name": "Whey Protein Yogurt Mango Passionfruit",
+   "brand": "Emmi,Energy Milk"
+  },
+  {
+   "code": "80006756",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Tonno pinne gialle",
+   "brand": "Coop"
+  },
+  {
+   "code": "7627534828035",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Cottage Chesese Sans Lactose",
+   "brand": "Coop"
+  },
+  {
+   "code": "4061459599787",
+   "shop": "aldi",
+   "scans": 5,
+   "name": "15 Fischstäbchen Classic",
+   "brand": "Golden Seafood"
+  },
+  {
+   "code": "7613404831182",
+   "shop": "migros",
+   "scans": 5,
+   "name": "",
+   "brand": "Migros,Migros Bio"
+  },
+  {
+   "code": "7640147862302",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Nori Chips Wasabi",
+   "brand": "Zenbu Coop"
+  },
+  {
+   "code": "4061463398826",
+   "shop": "aldi",
+   "scans": 5,
+   "name": "Pork Scratchings",
+   "brand": "Aldi Snackrite"
+  },
+  {
+   "code": "7627537659605",
+   "shop": "coop",
+   "scans": 5,
+   "name": "",
+   "brand": "Naturaplan"
+  },
+  {
+   "code": "7623186827839",
+   "shop": "migros",
+   "scans": 5,
+   "name": "Erdnussbutter",
+   "brand": "Migros"
+  },
+  {
+   "code": "7610029140941",
+   "shop": "denner",
+   "scans": 4,
+   "name": "Denner, Gratin & Pizza Käsemischung",
+   "brand": "Denner"
+  },
+  {
+   "code": "5202258096162",
+   "shop": "denner",
+   "scans": 4,
+   "name": "Feta",
+   "brand": "Denner, Pilion"
+  }
+ ],
+ "open": [
+  {
+   "code": "4056489258346",
+   "shop": "lidl",
+   "scans": 124,
+   "name": "High Protein Blueberry milk product",
+   "brand": "LIDL, Pilos"
+  },
+  {
+   "code": "4056489920045",
+   "shop": "lidl",
+   "scans": 105,
+   "name": "Crème dessert saveur chocolat caramel",
+   "brand": "LIDL"
+  },
+  {
+   "code": "4056489234159",
+   "shop": "lidl",
+   "scans": 44,
+   "name": "Delikatess Hähnchenbrust",
+   "brand": "Dulano"
+  },
+  {
+   "code": "4056489110118",
+   "shop": "lidl",
+   "scans": 43,
+   "name": "CREAMY YOGURT mild Vanilla",
+   "brand": "Milbona"
+  },
+  {
+   "code": "4061458047708",
+   "shop": "aldi",
+   "scans": 30,
+   "name": "Körnige Frischkäse-Zubereitung",
+   "brand": "Milsani"
+  },
+  {
+   "code": "4056489128854",
+   "shop": "lidl",
+   "scans": 20,
+   "name": "Mild Cheddar",
+   "brand": "Milbona"
+  },
+  {
+   "code": "4056489203216",
+   "shop": "lidl",
+   "scans": 16,
+   "name": "Cow Cheese in Brine",
+   "brand": "Milbona"
+  },
+  {
+   "code": "7610029117547",
+   "shop": "denner",
+   "scans": 13,
+   "name": "Joghurt Stichfest Mokka",
+   "brand": "Denner, Elsa"
+  },
+  {
+   "code": "7613269779957",
+   "shop": "migros",
+   "scans": 13,
+   "name": "Yogourt pomme et mangue",
+   "brand": "M-Classic,Migros"
+  },
+  {
+   "code": "7613404538944",
+   "shop": "migros",
+   "scans": 13,
+   "name": "Saison rhubarbe vanille",
+   "brand": "Migros"
+  },
+  {
+   "code": "4056489781554",
+   "shop": "lidl",
+   "scans": 12,
+   "name": "Milk",
+   "brand": "Milbona"
+  },
+  {
+   "code": "7616600708272",
+   "shop": "migros",
+   "scans": 11,
+   "name": "Lait écrémé",
+   "brand": "Léger,Migros"
+  },
+  {
+   "code": "7610271658201",
+   "shop": "denner",
+   "scans": 11,
+   "name": "Schweizer Salami",
+   "brand": "Denner"
+  },
+  {
+   "code": "4056489406464",
+   "shop": "lidl",
+   "scans": 10,
+   "name": "Tonijn in zonnebloemolie",
+   "brand": "Nixe"
+  },
+  {
+   "code": "7613269779711",
+   "shop": "migros",
+   "scans": 9,
+   "name": "Yaourt muesli",
+   "brand": "M-Classic,Migros"
+  },
+  {
+   "code": "7613404092699",
+   "shop": "migros",
+   "scans": 9,
+   "name": "Beurre High Protein",
+   "brand": "Oh!"
+  },
+  {
+   "code": "7627534848682",
+   "shop": "coop",
+   "scans": 9,
+   "name": "Skyr Lemon/Citron",
+   "brand": "Qualité & Prix"
+  },
+  {
+   "code": "7610200060013",
+   "shop": "migros",
+   "scans": 8,
+   "name": "Käse, Le Gruyère Switzerland A.O.P., gerieben - 04.05.23",
+   "brand": "LE GRUYÈRE, Migros"
+  },
+  {
+   "code": "7610846320762",
+   "shop": "coop",
+   "scans": 8,
+   "name": "Qualité & Prix Charcuterie de volaille",
+   "brand": "Qualité & Prix"
+  },
+  {
+   "code": "7610848981374",
+   "shop": "coop",
+   "scans": 8,
+   "name": "Salade de pâtes au poulet et au pesto",
+   "brand": "Coop, Betty Bossi"
+  },
+  {
+   "code": "7610848300632",
+   "shop": "coop",
+   "scans": 8,
+   "name": "Milch | Lait | Latte",
+   "brand": "Coop, Coop Qualité & Prix"
+  },
+  {
+   "code": "4061458025683",
+   "shop": "aldi",
+   "scans": 8,
+   "name": "Deutsche Markenbutter",
+   "brand": "DMK, milfina"
+  },
+  {
+   "code": "7627534003814",
+   "shop": "coop",
+   "scans": 8,
+   "name": "Bio-jogurt",
+   "brand": "Coop"
+  },
+  {
+   "code": "7613404538739",
+   "shop": "migros",
+   "scans": 8,
+   "name": "",
+   "brand": "Migros"
+  },
+  {
+   "code": "4068706879098",
+   "shop": "aldi",
+   "scans": 8,
+   "name": "gouda Holland",
+   "brand": "Milsani"
+  },
+  {
+   "code": "7611654780403",
+   "shop": "coop",
+   "scans": 7,
+   "name": "Mix of grated cheeses",
+   "brand": "Coop, Qualité & Prix"
+  },
+  {
+   "code": "7613269453000",
+   "shop": "migros",
+   "scans": 7,
+   "name": "Cheese",
+   "brand": "Migros Bio"
+  },
+  {
+   "code": "76108143",
+   "shop": "coop",
+   "scans": 7,
+   "name": "Half cream",
+   "brand": "Coop, Qualité & Prix"
+  },
+  {
+   "code": "7613404007990",
+   "shop": "migros",
+   "scans": 7,
+   "name": "M-Dessert Sauermilch",
+   "brand": "Valflora"
+  },
+  {
+   "code": "4056489655305",
+   "shop": "lidl",
+   "scans": 7,
+   "name": "Żywiecka",
+   "brand": "Dulano"
+  },
+  {
+   "code": "7610029235265",
+   "shop": "denner",
+   "scans": 7,
+   "name": "Nature",
+   "brand": "Denner"
+  },
+  {
+   "code": "7610827658211",
+   "shop": "coop",
+   "scans": 6,
+   "name": "Wienerli",
+   "brand": "Coop"
+  },
+  {
+   "code": "7610829116368",
+   "shop": "coop",
+   "scans": 6,
+   "name": "Lait demi-écrémé UHT",
+   "brand": "Coop,Coop Qualité&Prix"
+  },
+  {
+   "code": "7610829367876",
+   "shop": "coop",
+   "scans": 6,
+   "name": "PR!X Garantie Melted cheese",
+   "brand": "coop"
+  },
+  {
+   "code": "7616600702539",
+   "shop": "migros",
+   "scans": 6,
+   "name": "Demi-crème UHT",
+   "brand": "Léger,Migros,Migros léger"
+  },
+  {
+   "code": "7617027977692",
+   "shop": "migros",
+   "scans": 6,
+   "name": "Séré maigre nature",
+   "brand": "Migros"
+  },
+  {
+   "code": "7613413116614",
+   "shop": "coop",
+   "scans": 6,
+   "name": "Lait entier",
+   "brand": "Coop"
+  },
+  {
+   "code": "7610029185447",
+   "shop": "denner",
+   "scans": 6,
+   "name": "Filets d'anchois cantabriques à l'huile d'olive",
+   "brand": "Denner"
+  },
+  {
+   "code": "7610029214628",
+   "shop": "denner",
+   "scans": 6,
+   "name": "Mokka",
+   "brand": "Denner"
+  },
+  {
+   "code": "4335619255562",
+   "shop": "lidl",
+   "scans": 6,
+   "name": "Joghurt Yogourt Yogurt",
+   "brand": "Qualité Suisse"
+  },
+  {
+   "code": "7610809000199",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Mozzarella",
+   "brand": "Coop"
+  },
+  {
+   "code": "7613269847441",
+   "shop": "migros",
+   "scans": 5,
+   "name": "Migros Grande Caffè Intenso",
+   "brand": "Migros"
+  },
+  {
+   "code": "7613331362704",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Qualité & Prix Fish Sticks",
+   "brand": "Qualité & Prix, Qualité & Prix/Findus"
+  },
+  {
+   "code": "7613331649478",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Coop Qualité & Prix Crème vanille",
+   "brand": "Coop, Qualité& Prix"
+  },
+  {
+   "code": "7613356136137",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Qualité & Prix Yogurt with skim milk Coffee",
+   "brand": "coop"
+  },
+  {
+   "code": "7610845188974",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Milch Standardisierte Vollmilch 3,5% Milchfett",
+   "brand": "Coop"
+  },
+  {
+   "code": "8001120783806",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Fresh cheese",
+   "brand": "Coop"
+  },
+  {
+   "code": "8001120024299",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Natural white skinny yogurt",
+   "brand": "Coop"
+  },
+  {
+   "code": "4099200011103",
+   "shop": "aldi",
+   "scans": 5,
+   "name": "Thunfisch Filets in Sonnenblumenöl",
+   "brand": "Aldi, Almare, Hofer"
+  },
+  {
+   "code": "7613404066874",
+   "shop": "migros",
+   "scans": 5,
+   "name": "Muesli Pomme, Fraise et Chia",
+   "brand": "Migros"
+  },
+  {
+   "code": "7613404162477",
+   "shop": "migros",
+   "scans": 5,
+   "name": "Yogourt Sirop d'érable",
+   "brand": "Migros"
+  },
+  {
+   "code": "7613404094402",
+   "shop": "migros",
+   "scans": 5,
+   "name": "Saladbowl poulet caprese",
+   "brand": "Migros"
+  },
+  {
+   "code": "4099200407197",
+   "shop": "aldi",
+   "scans": 5,
+   "name": "Joghurt 3.5 % Nature",
+   "brand": "Milfina"
+  },
+  {
+   "code": "7613312266151",
+   "shop": "migros",
+   "scans": 5,
+   "name": "Caramel & sel des Alpes",
+   "brand": "Migros Selection"
+  },
+  {
+   "code": "7624841873543",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Blanc de dinde",
+   "brand": "Coop"
+  },
+  {
+   "code": "7613312222911",
+   "shop": "migros",
+   "scans": 5,
+   "name": "Thon rosé",
+   "brand": "Migros"
+  },
+  {
+   "code": "7613404431412",
+   "shop": "migros",
+   "scans": 5,
+   "name": "Gouda 8 tranches",
+   "brand": "Migros"
+  },
+  {
+   "code": "4056489697664",
+   "shop": "lidl",
+   "scans": 5,
+   "name": "Herring fillets",
+   "brand": "Lidl"
+  },
+  {
+   "code": "7623186154072",
+   "shop": "migros",
+   "scans": 5,
+   "name": "Bündner Rohschinken",
+   "brand": "Migros"
+  },
+  {
+   "code": "7640147862401",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Bio Sushi Nori",
+   "brand": "Zenbu"
+  },
+  {
+   "code": "7627536745422",
+   "shop": "coop",
+   "scans": 5,
+   "name": "Gouda",
+   "brand": "Coop"
+  },
+  {
+   "code": "7623186153662",
+   "shop": "migros",
+   "scans": 5,
+   "name": "Maasdam",
+   "brand": "M Classic"
+  },
+  {
+   "code": "3292070101696",
+   "shop": "migros",
+   "scans": 4,
+   "name": "TARAMA au saumon",
+   "brand": "Migros"
+  },
+  {
+   "code": "7610809127179",
+   "shop": "coop",
+   "scans": 4,
+   "name": "Crème à café",
+   "brand": "Coop"
+  },
+  {
+   "code": "7610845600551",
+   "shop": "coop",
+   "scans": 4,
+   "name": "Qualité & Prix Butter",
+   "brand": "Coop, Coop Qualité&Prix"
+  },
+  {
+   "code": "7610849464265",
+   "shop": "coop",
+   "scans": 4,
+   "name": "Jambon arrière prix garanti",
+   "brand": "Coop"
+  },
+  {
+   "code": "7613269423980",
+   "shop": "migros",
+   "scans": 4,
+   "name": "Lilibiggs : Yogurt Drink : Fraise",
+   "brand": "Migros"
+  },
+  {
+   "code": "7613269475576",
+   "shop": "migros",
+   "scans": 4,
+   "name": "Schokolade Joghurt stichfest",
+   "brand": "M-Classic"
+  },
+  {
+   "code": "7613331590039",
+   "shop": "coop",
+   "scans": 4,
+   "name": "Lait",
+   "brand": "Coop"
+  },
+  {
+   "code": "7613331703187",
+   "shop": "coop",
+   "scans": 4,
+   "name": "Qualité & Prix Hamburger",
+   "brand": "coop"
+  },
+  {
+   "code": "7616600708500",
+   "shop": "migros",
+   "scans": 4,
+   "name": "Demi-Crème Fouettée",
+   "brand": "Léger,Migros,Migros léger"
+  },
+  {
+   "code": "7616800650586",
+   "shop": "migros",
+   "scans": 4,
+   "name": "Thonpain",
+   "brand": "Migros"
+  },
+  {
+   "code": "7617027159098",
+   "shop": "migros",
+   "scans": 4,
+   "name": "Beurre de choix",
+   "brand": "Valflora"
+  },
+  {
+   "code": "7617027753586",
+   "shop": "migros",
+   "scans": 4,
+   "name": "Mozzarella - M Budget",
+   "brand": "M Budget"
+  },
+  {
+   "code": "7613269779865",
+   "shop": "migros",
+   "scans": 4,
+   "name": "COFFEE MILK",
+   "brand": "Migros"
+  },
+  {
+   "code": "7610200070845",
+   "shop": "migros",
+   "scans": 4,
+   "name": "Saucisse de Viene",
+   "brand": "M-Classic"
+  }
+ ]
+}
