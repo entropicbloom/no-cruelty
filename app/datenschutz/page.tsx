@@ -55,7 +55,8 @@ export default function Page() {
           <Out href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">
             löscht Eingaben und Antworten nach eigenen Angaben in der Regel innert 30 Tagen
           </Out>
-          , bei gesetzlicher Pflicht oder Verstössen gegen die Nutzungsregeln später. Zum Trainieren der Modelle{" "}
+          , bei gesetzlicher Pflicht oder Verstössen gegen die Nutzungsregeln später. Stuft deren automatische Prüfung etwas als Verstoss ein, bleibt
+          es bis zu zwei Jahre, die Einstufung bis zu sieben. Zum Trainieren der Modelle{" "}
           <Out href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">
             nutzt Anthropic sie dabei standardmässig nicht
           </Out>
@@ -107,7 +108,7 @@ export default function Page() {
         <p>
           Cloudflare verarbeitet Daten in den USA, im Europäischen Wirtschaftsraum und in weiteren Ländern, in denen Server stehen. Die Firma ist
           nach dem <Out href="https://www.cloudflare.com/privacypolicy/">Swiss-U.S. Data Privacy Framework</Out> zertifiziert. Fällt die
-          Zertifizierung weg, gelten laut dem Vertrag oben Standardvertragsklauseln.
+          Zertifizierung weg, gelten laut dem Vertrag oben Standardvertragsklauseln, wie auch für andere Länder ohne angemessenen Datenschutz.
         </p>
         <p>
           Vertragspartner für das Lesen der Fotos ist Anthropic Ireland. Die Daten werden in den USA gespeichert und{" "}
