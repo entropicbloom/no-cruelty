@@ -67,12 +67,6 @@
     "article": "Roh Schinken · Coop Prix Garantie"
    }
   ],
-  "co2c14395d": [
-   {
-    "code": "2115589007956",
-    "article": "Bio Appenzeller Mostbröckli IGP · Naturaplan"
-   }
-  ],
   "co2dada82c": [
    {
     "code": "2112413009650",
@@ -277,6 +271,10 @@
    {
     "code": "2412735009506",
     "article": "Bio Viande des Grissons · Naturaplan"
+   },
+   {
+    "code": "2115589007956",
+    "article": "Bio Appenzeller Mostbröckli IGP · Naturaplan"
    }
   ],
   "co7a924e43": [
@@ -811,12 +809,6 @@
     "article": "Raccard Tradition Mini · Migros"
    }
   ],
-  "mi5e11eed4": [
-   {
-    "code": "2151822004658",
-    "article": "Le maréchal · Migros"
-   }
-  ],
   "mi6b909107": [
    {
     "code": "2152729017109",
@@ -977,12 +969,6 @@
    {
     "code": "2150713007006",
     "article": "Parmigiano Reggiano · Migros"
-   }
-  ],
-  "mie2a6814a": [
-   {
-    "code": "2125415002451",
-    "article": "Charcuterie volaille · Migros"
    }
   ],
   "miea466f7a": [
