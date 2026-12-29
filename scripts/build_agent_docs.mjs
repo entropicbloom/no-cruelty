@@ -370,7 +370,7 @@ Unabhängiges Projekt ohne Verbindung zu Migros, Coop, Aldi, Lidl, Denner, dem S
 mkdirSync(join(out, "daten"), { recursive: true });
 cpSync(join(root, "data/shop-catalog.json"), join(out, "daten/katalog.json"));
 // for the repository only: dates of access, and the input of the photo scanner
-const INTERNAL = new Set(["sources.json", "article-eans.json", "other-articles.json", "pack-codes.json"]);
+const INTERNAL = new Set(["sources.json", "article-eans.json", "other-articles.json", "pack-codes.json", "off-weighed.json"]);
 const research = readdirSync(join(root, "research")).filter((f) => /\.(md|json)$/.test(f) && !INTERNAL.has(f))
   .sort();
 for (const f of research) cpSync(join(root, "research", f), join(out, "recherche", f));
