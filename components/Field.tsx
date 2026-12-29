@@ -29,7 +29,7 @@ export function PageField({ animal, title, back, children, roomy }: { animal: An
         {title}
       </h1>
       {children}
-      <BigAnimal animal={animal} className="pointer-events-none -mb-7 -mr-6 ml-auto mt-1 block h-auto w-[190px]" />
+      <BigAnimal animal={animal} className="field-art pointer-events-none -mb-7 -mr-6 ml-auto mt-1 block h-auto w-[190px]" />
     </header>
   );
 }

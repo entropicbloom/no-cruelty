@@ -177,7 +177,7 @@ export const FIELD: Record<AnimalKey, string> = {
   pig: "#5cc97b",
   hen: "#ffd038",
   sheep: "#ff9d6e",
-  fish: "#3f7fe0",
+  fish: "#2f6bd0",
   calf: "#c9a8f0",
   turkey: "#ff8fa8",
   rabbit: "#8fd9c4",

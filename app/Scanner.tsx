@@ -20,6 +20,7 @@ import gear from "@/data/gear.json";
 import { useShop } from "../lib/useShop";
 import LiveCamera, { canStream } from "./LiveCamera";
 import ShopButtons from "./ShopButtons";
+import { onField } from "../components/Field";
 
 const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
 const asGrade = (tier: string): Grade | null => (tier in GRADE_NAMES ? (tier as Grade) : null);
@@ -193,7 +194,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     const ours = byBarcode(index.products, code).length > 0;
     const named = ours ? null : await nameOf(code);
     const byName = named && { ...named, inShop: shop };
-    if (!ours && named?.vegan) {
+    if (!ours && named?.vegan && !contested(code)) {
       reportMiss({ type: "code", code, shop: shop ?? "", answered: true });
       return { found: { index, pack: named, photo: null, at: shop, openFood: true, vegan: true }, named };
     }
@@ -556,7 +557,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
     const offer = better && { ...offerOf(better, first.article), shop: better.product.s === p.s ? undefined : getStore(better.product.s)!.name };
     // what is no longer sold is not among those compared: it cannot be the best of them
     const shown = shownStanding(at, offer), sureValue = p.k !== "floor" && p.k !== "estimate" && !p.gone;
-    // side by side says it all: the line with all values and the reasons stay on its card, a tap on the left side
+    // with a pair the two values say it all: the line with all values and the reasons stay on the product's card, linked below
     const pair = !!offer && offer.p != null && p.p != null && !p.gone;
     return (
       <div className="flex flex-col gap-3">
@@ -570,7 +571,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
           <Facts hit={first} chosen={chosen} />
         </ResultField>
         <div className="empty:hidden [&>*:first-child]:border-t-0">
-          {offer && (pair ? <Suggest offer={offer} big head={`Alternative${offer.shop ? ` bei ${offer.shop}` : ` bei ${getStore(p.s)!.name}`}`} plain /> : <Suggest offer={offer} />)}
+          {offer && (pair ? <Suggest offer={offer} big head={`Alternative bei ${offer.shop ?? getStore(p.s)!.name}`} plain /> : <Suggest offer={offer} />)}
           {p.fo && (
             <BothRules
               offers={p.fo.flatMap(([id, name]) => {
@@ -678,7 +679,7 @@ function Facts({ hit, chosen }: { hit: ProductHit; chosen: StoreId | null }) {
   const entry = firstWord(hit.article) !== firstWord(p.l) ? p.l : null;
   const logo = labelLogoFor({ label: p.l });
   if (!word && !shop && !entry && !logo && !p.f && !p.gone) return null;
-  const line = `text-[15px] font-medium leading-snug ${p.f || p.w ? "text-white" : ""}`;
+  const line = `text-[15px] font-medium leading-snug ${onField(animalOf(p))}`;
   return (
     <>
       {entry && <p className={line}>{entry}</p>}

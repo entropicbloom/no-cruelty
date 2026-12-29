@@ -47,4 +47,8 @@ details > summary::-webkit-details-marker { display: none; }
 @media (prefers-reduced-motion: reduce) { .scan-step, .scan-line { animation: none; } }
 
 /* One field per page: the field of the start and scan page gives way to the camera, the photo and the result. */
-main:has([data-scan]) .home-field { display: none; }
+main:has([data-scan]) .home-field .field-art { display: none; }
+main:has([data-scan]) :is(header.home-field, .home-field > header) { background: none !important; height: auto; margin: 0; padding: 12px 4px; }
+main:has([data-scan]) .home-field h1 { margin-top: 8px; font-size: 22px; line-height: 1.1; color: theme("colors.ink"); }
+main:has([data-scan]) .home-field h1 br { display: none; }
+main:has([data-scan]) .home-field a { background: theme("colors.soft"); }

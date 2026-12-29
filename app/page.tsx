@@ -41,7 +41,7 @@ export default function Start() {
           <br />
           Check
         </h1>
-        <BigAnimal animal="cow" className="pointer-events-none absolute bottom-5 left-0 h-[57%] w-full max-w-[380px] lg:bottom-0 lg:left-auto lg:right-8 lg:h-full lg:max-w-[400px]" />
+        <BigAnimal animal="cow" className="field-art pointer-events-none absolute bottom-5 left-0 h-[57%] w-full max-w-[380px] lg:bottom-0 lg:left-auto lg:right-8 lg:h-full lg:max-w-[400px]" />
       </header>
 
       {/* on wide screens the parts of the scanner become cells of this grid (`lg:contents`) */}
