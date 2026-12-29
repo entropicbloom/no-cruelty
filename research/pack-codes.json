@@ -1,0 +1,13 @@
+{
+ "about": "Barcodes read on a pack itself, for entries whose article has none from a shop page: entry id -> codes. For goods sold by weight the first seven digits name the article, the rest is the price.",
+ "entries": {
+  "co735b8102": [
+   {
+    "code": "2170873010951",
+    "article": "Pouletinnenfilet",
+    "seen": "2026-12-29",
+    "how": "photo of the back label in a Coop store: Pouletfleisch, Herkunft Schweiz, «Besonders tierfreundliche Stallhaltung», Suisse Garantie. No brand line on the back; Coop Poulet Schweiz and Prix Garantie Poulet Schweiz have the same value."
+   }
+  ]
+ }
+}

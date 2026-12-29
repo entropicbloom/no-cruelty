@@ -33,6 +33,14 @@ try {
     assert.equal(byBarcode(index, wrong).length, 0, "wrong check digit");
   }
 
+  // goods sold by weight: every price has its own code, the first seven digits name the article (pack of 2026-12-29)
+  for (const code of ["2170873010951", "2170873008903"]) {
+    const r = find({ barcode: code, inShop: "coop" });
+    assert.equal(r.by, "barcode", code);
+    assert.deepEqual(r.hits.map((h) => h.product.l), ["Coop Poulet Schweiz"], code);
+    assert(verdict(index, others, { barcode: code, inShop: "coop" }, r, null).sure, code);
+  }
+
   // front of the pack: [what was read, shop and part of the label of the first hit]
   const cases = [
     [{ shop: "coop", brand: "Naturaplan", name: "Bio Skyr Heidelbeere", nameDe: "Bio-Skyr Heidelbeere", words: ["Bio", "Skyr"] }, "coop", "Naturaplan Bio Skyr"],
