@@ -252,6 +252,12 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     wasLive.current = live != null;
   }, [live]);
 
+  // Camera and photo stand at the top of the page. Only once they are drawn: the big field above them goes away in the same step.
+  const scanning = live != null || busy;
+  useEffect(() => {
+    if (scanning) window.scrollTo(0, 0);
+  }, [scanning]);
+
   async function handleFile(file: File) {
     return handlePicture(fileToDataUrl(file));
   }
@@ -262,7 +268,6 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     setError(null);
     setResult(null);
     setPreview(null);
-    photoRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
     // only for the photo right after the barcode
     const before = openCode.current;
     openCode.current = null;
@@ -316,7 +321,6 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     session.current++;
     setLive(front ? FRONT : HOLD);
     void loadIndex().catch(() => {});
-    photoRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
   const pick = () => open(false);
   const done = live == null && !waiting && !!result && !!view;

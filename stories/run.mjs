@@ -49,7 +49,7 @@ async function codeFile(browser, code) {
 
 async function play(browser, story) {
   const wide = story.screen === "wide";
-  const context = await browser.newContext(wide ? { viewport: { width: 1280, height: 800 }, locale: "de-CH" } : { viewport: { width: 390, height: 664 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, locale: "de-CH" });
+  const context = await browser.newContext(wide ? { viewport: { width: 1280, height: 800 }, locale: "de-CH", permissions: ["camera"] } : { viewport: { width: 390, height: 664 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, locale: "de-CH", permissions: ["camera"] });
   // a barcode reader that fails: the phone's own never answers, or there is none that finds and the other one never loads
   if (story.leser) {
     await context.addInitScript((kind) => {
@@ -109,6 +109,11 @@ async function play(browser, story) {
     } else if (what === "tippe") await page.locator("main").getByText(value, { exact: false }).first().click().then(() => page.waitForTimeout(1200));
     else if (what === "zurueck") await page.goBack().then(() => page.waitForTimeout(1200));
     else if (what === "oeffne") await page.goto(BASE + value, { waitUntil: "networkidle" });
+    else if (what === "kamera") await page.locator("main button").filter({ hasText: value }).first().click().then(() => page.waitForTimeout(1500)); // Chrome's invented camera picture
+    else if (what === "ganzImBild") {
+      const box = await page.locator(value).first().boundingBox(), high = page.viewportSize().height;
+      if (!box || box.y < 0 || box.y + box.height > high) wrong.push(`${value} ist nicht ganz im Bild (y ${Math.round(box?.y ?? -1)} bis ${Math.round((box?.y ?? 0) + (box?.height ?? 0))} von ${high})`);
+    } else if (what === "scrolle") await page.evaluate((y) => window.scrollTo(0, y), value);
     else if (what === "netz") sending = value; // "weg": sending the photo fails
     else if (what === "sieht") await see(value, true);
     else if (what === "siehtNicht") await see(value, false);
@@ -128,7 +133,7 @@ async function play(browser, story) {
       }, value);
       if (hit) wrong.push(`${value.join(" und ")} berühren sich`);
     } else throw new Error(`${story.id}: unbekannter Schritt ${what}`);
-    if (!/^(sieht|siehtNicht|reihenfolge|ueberTastatur|getrennt|netz)$/.test(what)) {
+    if (!/^(sieht|siehtNicht|reihenfolge|ueberTastatur|getrennt|netz|ganzImBild)$/.test(what)) {
       await shot();
       if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) wrong.push("die Seite ist breiter als der Bildschirm");
     }
@@ -137,7 +142,7 @@ async function play(browser, story) {
   return [...new Set(wrong)];
 }
 
-const browser = await chromium.launch({ channel: "chrome" });
+const browser = await chromium.launch({ channel: "chrome", args: ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"] });
 let bad = 0, count = 0;
 for (const story of stories) {
   if (only.length && !only.some((w) => story.id.includes(w))) continue;

@@ -33,6 +33,9 @@ Add it to `stories/stories.json`: an `id`, the story in one or two sentences (`g
 | `{"reihenfolge": ["A", "B"]}` | A stands before B |
 | `{"ueberTastatur": "..."}` | the text is in the upper half, where the phone's keyboard does not cover it |
 | `{"getrennt": ["h1", ".field-art"]}` | the title does not touch the drawing |
+| `{"kamera": "Packung scannen"}` | tap this button: the camera opens, with the picture Chrome invents |
+| `{"scrolle": 150}` | move the page to this place |
+| `{"ganzImBild": "[aria-label=\"Kamera\"]"}` | this part of the page is fully on the screen |
 
 For the whole story: `"leser": "haengt"` lets the phone's own barcode reader never answer, `"leser": "ohne-wasm"` the other one never load (the result must be there within 12 seconds), `"screen": "wide"` plays it on a computer screen, `"limit": true` as if the daily number of photos was used up. After a new photo run once with `--record` and its id. Errors in the page, failed requests and a page wider than the screen count as faults in every story.
 
