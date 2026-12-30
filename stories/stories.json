@@ -164,6 +164,10 @@
   {"id": "am-computer", "geschichte": "Ich öffne die Seite zu Hause am Computer und suche Salami.", "screen": "wide", "steps": [
     {"suche": "salami"},
     {"sieht": ["Bio Salami"]}
-  ]}
- ]
+  ]},
+    {"id": "kamera-start", "geschichte": "Ich tippe auf «Packung scannen». Das Kamerafenster ist sofort ganz im Bild.", "steps": [{"kamera": "Packung scannen"}, {"ganzImBild": "[aria-label=\"Kamera\"]"}]},
+    {"id": "kamera-gescrollt", "geschichte": "Ich habe die Seite schon etwas nach unten geschoben und tippe auf «Packung scannen».", "steps": [{"scrolle": 150}, {"kamera": "Packung scannen"}, {"ganzImBild": "[aria-label=\"Kamera\"]"}]},
+    {"id": "kamera-naechstes", "geschichte": "Nach einem Ergebnis scanne ich gleich das nächste Produkt.", "steps": [{"strichcode": "7624841978583"}, {"scrolle": 400}, {"kamera": "Nächstes Produkt"}, {"ganzImBild": "[aria-label=\"Kamera\"]"}]},
+    {"id": "kamera-breit", "screen": "wide", "geschichte": "Am Laptop öffne ich die Kamera.", "steps": [{"kamera": "Packung scannen"}, {"ganzImBild": "[aria-label=\"Kamera\"]"}]}
+  ]
 }
