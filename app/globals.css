@@ -15,6 +15,10 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* Phones without a frame: nothing under the camera notch or the home bar (0 everywhere else). */
+body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+main.min-h-screen { min-height: calc(100vh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+
 * {
   -webkit-tap-highlight-color: transparent;
 }

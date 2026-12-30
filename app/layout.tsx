@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Gabarito } from "next/font/google";
 import "./globals.css";
+import EdgeColour from "../components/EdgeColour";
 import { OG_IMAGE, SITE, SITE_NAME } from "../lib/seo";
 
 // served by the site itself (next/font): the visitor's browser asks Google for nothing
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     apple: "/apple-icon.png",
   },
   // installable on the home screen; no service worker, the site needs the network anyway. iOS keeps the page below
-  // the status bar and above the home bar by itself, as long as the viewport does not ask to cover them
+  // the status bar by itself (statusBarStyle default)
   manifest: "/manifest.webmanifest",
   appleWebApp: { capable: true, title: "Tierwohl", statusBarStyle: "default" },
   metadataBase: new URL(SITE),
@@ -34,13 +35,19 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  // the page also lies under the home bar, so that the strip there is white like the page (globals.css keeps the content clear of it)
+  viewportFit: "cover",
+  // the start page; EdgeColour then follows the page
   themeColor: "#8ccdf5",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="de-CH" className={gabarito.variable}>
-      <body className="min-h-screen font-sans">{children}</body>
+      <body className="min-h-screen font-sans">
+        {children}
+        <EdgeColour />
+      </body>
     </html>
   );
 }

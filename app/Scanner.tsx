@@ -336,7 +336,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     <div
         key="photo"
         ref={photoRef}
-        className={`scroll-mt-3 ${done ? (offer ? "" : "sticky bottom-3 z-20 lg:static") : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : error && !result ? "mt-4 lg:mt-0" : ""} ${!beside ? "" : offer ? `lg:col-start-2 ${retry ? "lg:row-start-1" : "lg:row-start-2"}` : done ? "lg:col-span-2 lg:row-start-2 lg:mt-5 lg:max-w-[360px]" : "lg:col-start-2 lg:row-span-2 lg:row-start-1"}`}
+        className={`scroll-mt-3 ${done ? (offer ? "" : "sticky bottom-[max(12px,env(safe-area-inset-bottom))] z-20 lg:static") : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : error && !result ? "mt-4 lg:mt-0" : ""} ${!beside ? "" : offer ? `lg:col-start-2 ${retry ? "lg:row-start-1" : "lg:row-start-2"}` : done ? "lg:col-span-2 lg:row-start-2 lg:mt-5 lg:max-w-[360px]" : "lg:col-start-2 lg:row-span-2 lg:row-start-1"}`}
       >
         {live != null ? (
           <LiveCamera
@@ -401,7 +401,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     </div>
   );
   const answer = live == null && result && view && (
-        <div key="answer" ref={resultRef} data-empty={offer || undefined} className={`${offer ? "" : "answer "}scroll-mt-3 transition-opacity ${!beside ? "" : offer ? "lg:col-start-1 lg:row-span-4 lg:row-start-1" : done ? "lg:col-span-2 lg:row-start-1" : "lg:col-start-2 lg:row-start-4 lg:mt-4"} ${looking ? "opacity-50" : ""}`}>
+        <div key="answer" ref={resultRef} data-empty={offer || undefined} className={`${offer ? "" : "answer "}lg:scroll-mt-3 transition-opacity ${!beside ? "" : offer ? "lg:col-start-1 lg:row-span-4 lg:row-start-1" : done ? "lg:col-span-2 lg:row-start-1" : "lg:col-start-2 lg:row-start-4 lg:mt-4"} ${looking ? "opacity-50" : ""}`}>
           {vegan ? (
             <VeganCard pack={result.pack} from={vegan} />
           ) : (
