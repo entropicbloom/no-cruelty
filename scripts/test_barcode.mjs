@@ -18,7 +18,7 @@ try {
   globalThis.zxing = () => later(2000, { prepareZXingModule: async () => {}, purgeZXingModule() {}, readBarcodes: async () => found });
   // the phone's own reader never answers
   globalThis.BarcodeDetector = class { detect() { return new Promise(() => {}); } };
-  const { readBarcode, readBarcodes } = await import(pathToFileURL(join(tmp, "barcode.mjs")).href);
+  const { articleNumber, readBarcode, readBarcodes } = await import(pathToFileURL(join(tmp, "barcode.mjs")).href);
   const start = Date.now();
   // the camera asks, and the photo while the reader still loads: both get the code
   // the camera itself does not wait: it has to go on asking the phone's own reader
@@ -29,6 +29,11 @@ try {
   assert.deepEqual(camera, ["7610807125832"]);
   assert.equal(photo, "7610807125832");
   assert(Date.now() - start < 6000);
+  // square codes: zxing writes brackets, a phone's own reader the bare text, some with a mark in front
+  for (const text of ["(01)07627534906054(10)1019728712(17)270101", "\x1d010762753490605417270101", "]d20107627534906054101019728712", "0107627534906054"]) assert.equal(articleNumber("DataMatrix", text), "7627534906054");
+  assert.equal(articleNumber("data_matrix", "0100000040123455"), "40123455"); // 8 digits
+  for (const text of ["7627534906054", "https://example.ch/01/07627534906054", "(10)0107627534906054", ""]) assert.equal(articleNumber("data_matrix", text), "");
+  assert.equal(articleNumber("ean_13", "7610807125832"), "7610807125832");
   console.log("ok: barcode readers");
 } finally {
   rmSync(tmp, { recursive: true, force: true });

@@ -25,6 +25,7 @@ Add it to `stories/stories.json`: an `id`, the story in one or two sentences (`g
 | `{"laden": "coop"}` | tap a shop: migros, coop, aldi, lidl, denner |
 | `{"foto": "eier-coop"}` | choose a photo, listed under `photos` with its address |
 | `{"strichcode": "7610807125832"}` | choose a picture of this barcode (13 digits), drawn by the runner |
+| `{"quadratcode": "[01]07627534906054[10]1019728712"}` | choose a picture of this square code (GS1 DataMatrix), drawn by the runner |
 | `{"suche": "salami"}` | type into the search |
 | `{"tippe": "Warum dieser Wert?"}` | tap the first thing with this text |
 | `{"zurueck": true}`, `{"oeffne": "/rangliste/eier"}` | back, open a page |
