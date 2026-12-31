@@ -79,7 +79,7 @@ async function play(browser, story) {
   await context.route(/\/api\/(identify|choose)/, async (route) => {
     const choose = route.request().url().includes("choose");
     if (story.limit) return json(route, 429, { error: "limit" });
-    if (!live) {
+    if (!live || story.gelesen) {
       if (!choose) return replies?.identify ? json(route, 200, replies.identify) : (wrong.push("keine Aufnahme: --record"), json(route, 500, {}));
       // the list can change with the data: the line counts, not its place
       const place = route.request().postDataJSON().candidates.indexOf(replies?.choose);
@@ -109,11 +109,11 @@ async function play(browser, story) {
     if (what === "laden") await page.click(`main button:has(img[alt="${SHOPS[value]}"])`);
     else if (what === "foto" || what === "strichcode" || what === "quadratcode") {
       const file = what === "foto" ? await photoFile(value) : what === "quadratcode" ? await squareFile(browser, value) : await codeFile(browser, value), kept = join(here, "readings", `${value}.json`);
-      replies = !record && existsSync(kept) ? JSON.parse(readFileSync(kept, "utf8")) : {};
+      replies = story.gelesen ? { identify: { pack: { barcode: null, shop: null, brand: null, words: [], labels: [], ...story.gelesen }, matches: [] } } : !record && existsSync(kept) ? JSON.parse(readFileSync(kept, "utf8")) : {};
       await page.setInputFiles("input[type=file] >> nth=1", file);
       await page.waitForSelector("[data-result], main [role=alert]", { timeout: story.leser ? 12000 : 60000 }).catch(() => wrong.push(`keine Antwort nach ${story.leser ? 12 : 60} Sekunden`));
       await page.waitForTimeout(900);
-      if (record && replies.identify) writeFileSync(kept, JSON.stringify(replies) + "\n");
+      if (record && !story.gelesen && replies.identify) writeFileSync(kept, JSON.stringify(replies) + "\n");
     } else if (what === "suche") {
       await search.click();
       await search.fill(value);

@@ -10,7 +10,7 @@ import ts from "typescript";
 const tmp = mkdtempSync(join(tmpdir(), "tierwohl-products-"));
 try {
   writeFileSync(join(tmp, "taxonomy.json"), readFileSync("lib/taxonomy.json"));
-  for (const f of ["base", "products", "better", "compare"]) {
+  for (const f of ["base", "products", "better", "compare", "fish"]) {
     const js = ts.transpileModule(readFileSync(`lib/${f}.ts`, "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
     writeFileSync(join(tmp, `${f}.mjs`), js.replace(/from "\.\/(base|products)"/g, 'from "./$1.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
   }
@@ -335,6 +335,20 @@ try {
   // nothing legible, nothing found
   assert.deepEqual(find({ brand: null, name: null, nameDe: null, words: [] }), { by: null, hits: [] });
   assert.equal(find({ name: "Xyzzy Quux" }).hits.length, 0);
+
+  // fish: only one with both signs is ever named, on sale, no shrimp, nothing for wild fish and dishes
+  const { fishWithBoth, isFish } = await import(pathToFileURL(join(tmp, "fish.mjs")).href);
+  const fishOf = (label, shop, article) => fishWithBoth(index, index.find((p) => p.l === label && p.s === shop), article);
+  for (const p of index) {
+    const b = fishWithBoth(index, p);
+    if (!b) continue;
+    assert(isFish(p) && !p.w && p.f !== "++" && b.product.f === "++" && b.product.v && !b.product.gone, p.l);
+    assert(!/crevett|muschel|knusperli/i.test(p.l), p.l);
+  }
+  assert.equal(fishOf("Coop Lachsstreifen", "coop").product.l, "Naturaplan Bio Lachsfilet");
+  assert.equal(fishOf("Fine Food Graved Salmon ASC", "coop").product.l, "Naturaplan Bio Rauchlachs");
+  assert.deepEqual([fishOf("ASC Pangasius", "migros").other, fishOf("M-Classic ASC Lachs", "migros").other], [true, false]);
+  for (const [l, s] of [["Coop ASC Crevetten", "coop"], ["Naturaplan Bio Lachsfilet", "coop"], ["Prix Garantie Rauchlachs Sockeye MSC", "coop"], ["Coop Dorschfilet Royal", "coop"], ["Swiss Lachs Knusperli", "coop"]]) assert.equal(fishOf(l, s), null, l);
 
   const t = performance.now();
   for (let i = 0; i < 20; i++) find(cases[i % cases.length][0]);

@@ -16,6 +16,7 @@ import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
 import { AllOf, Arrow, BothRules, Position, Suggest } from "../components/Compare";
 import { ScoreBox } from "../components/ScoreBox";
 import { CATEGORIES, FIELD, GRADE_NAMES, OUR_CALL, VEGAN_FIELD, getStore, getView, ratedAnimal, welfareScore, type AnimalKey, type Grade, type StoreId, titleOf } from "../lib/base";
+import { fishWithBoth, isFish } from "../lib/fish";
 import gear from "@/data/gear.json";
 import { useShop } from "../lib/useShop";
 import LiveCamera, { canStream } from "./LiveCamera";
@@ -49,7 +50,7 @@ interface Found {
   unknownCode?: boolean;
 }
 /** The last result, for the way back from a product: lost only with a reload. */
-let last: { result: Found; preview: string | null; looks: Looks } | null = null;
+let last: { result: Found; preview: string | null; looks: Looks; picked: ProductHit | null } | null = null;
 type Looks = { of: Found | null; choice: Partial<Record<StoreId | "", number | null>> };
 /** A message for the visitor; everything else that goes wrong gets a general one. */
 class Told extends Error {}
@@ -123,11 +124,19 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   const resultRef = useRef<HTMLDivElement | null>(null);
   /** draws again once a photo is with us (sentPhotos) */
   const [, setSentCount] = useState(0);
+  /** «Ist es eines davon?»: the one tapped, shown like any other result */
+  const [picked, setPicked] = useState<{ of: Found; hit: ProductHit } | null>(() => (last?.picked ? { of: last.result, hit: last.picked } : null));
   /** Answers of the second look for this result, per chosen shop: the shop changes the list. */
   const [looks, setLooks] = useState<Looks>(() => last?.looks ?? { of: null, choice: {} });
   useEffect(() => {
-    last = result && { result, preview, looks };
-  }, [result, preview, looks]);
+    last = result && { result, preview, looks, picked: picked?.of === result ? picked.hit : null };
+  }, [result, preview, looks, picked]);
+  // the phone's way back leads from the picked product to the question again
+  useEffect(() => {
+    const back = () => setPicked(null);
+    addEventListener("popstate", back);
+    return () => removeEventListener("popstate", back);
+  }, []);
   const photoRef = useRef<HTMLDivElement | null>(null);
 
   const names = useMemo(() => {
@@ -169,7 +178,8 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   // while a new shop is being looked at, the old answer stays in its place, dimmed
   const held = useRef<{ of: Found; products: Verdict } | null>(null);
   if (result && products) held.current = { of: result, products };
-  const view = products ?? (held.current?.of === result ? held.current?.products : null);
+  const answered = products ?? (held.current?.of === result ? held.current?.products : null);
+  const view = result && answered && picked?.of === result ? ({ sure: true, hits: [picked.hit] } as Verdict) : answered;
   const sureByCode = names?.by === "barcode";
   const vegan = result?.vegan ? "code" : result?.photo && view && !(view.sure && view.hits.length) && saysVegan(result.pack, view.other?.article) ? "pack" : null;
 
@@ -411,6 +421,12 @@ export default function Scanner({ beside }: { beside?: boolean }) {
             shop={shop}
             found={result}
             onFront={() => open(true)}
+            onPick={(hit) => {
+              history.pushState(null, "");
+              setPicked({ of: result, hit });
+              requestAnimationFrame(() => resultRef.current?.scrollIntoView({ block: "start" }));
+            }}
+            onBack={picked?.of === result ? () => history.back() : undefined}
           />
           )}
         </div>
@@ -558,7 +574,7 @@ function SendPhoto({ photo, shop, pack, onSent }: { photo: string; shop: StoreId
   );
 }
 
-function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo, openFood, unknownCode }, onFront }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onFront: () => void }) {
+function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo, openFood, unknownCode }, onFront, onPick, onBack }: { products: Verdict; sureByCode: boolean; shop: StoreId | null; found: Found; onFront: () => void; onPick: (hit: ProductHit) => void; /** picked from a question: back to it */ onBack?: () => void }) {
   const { sure, hits, other, shop, sign } = products;
   if (unknownCode && !sure && !hits.length)
     return (
@@ -583,6 +599,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
     const [first, ...rest] = hits;
     const p = first.product, better = betterOption(index.products, p, first.article) ?? betterElsewhere(index.products, p, first.article), at = standing(index.products, p, first.article);
     const offer = better && { ...offerOf(better, first.article), shop: better.product.s === p.s ? undefined : getStore(better.product.s)!.name };
+    const fish = fishWithBoth(index.products, p, first.article);
     // what is no longer sold is not among those compared: it cannot be the best of them
     const shown = shownStanding(at, offer), sureValue = p.k !== "floor" && p.k !== "estimate" && !p.gone;
     // with a pair the two values say it all: the line with all values and the reasons stay on the product's card, linked below
@@ -594,14 +611,16 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
           animal={animalOf(p)}
           kicker={pair ? "Dieses Produkt" : undefined}
           title={titleOf(first.article, p.l)}
-          value={p.w || p.f || p.k === "plant" ? undefined : <ScoreBox grade={p.g} points={p.k === "none" ? null : p.p} floor={p.k === "floor"} estimate={p.k === "estimate"} huge />}
+          value={isFish(p) || p.k === "plant" ? undefined : <ScoreBox grade={p.g} points={p.k === "none" ? null : p.p} floor={p.k === "floor"} estimate={p.k === "estimate"} huge />}
         >
           <Facts hit={first} chosen={chosen} />
         </ResultField>
         <div className="empty:hidden [&>*:first-child]:border-t-0">
           {offer && (pair ? <Suggest offer={offer} big head={`Alternative bei ${offer.shop ?? getStore(p.s)!.name}`} plain /> : <Suggest offer={offer} />)}
+          {!p.fo && fish && <BothRules store={p.s} other={fish.other} offers={[{ ...offerOf({ product: fish.product, name: fish.product.l }), p: null, of: undefined, img: fish.product.i, shop: fish.product.s === p.s ? undefined : getStore(fish.product.s)!.name }]} />}
           {p.fo && (
             <BothRules
+              store={p.s}
               offers={p.fo.flatMap(([id, name]) => {
                 const to = index.products.find((x) => x.id === id);
                 return to ? [{ ...offerOf({ product: to, name }), p: null, of: undefined, img: to.i, shop: to.s === p.s ? undefined : getStore(to.s)!.name }] : [];
@@ -624,6 +643,11 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
               Quelle: fishcount
             </a>
           </p>
+        )}
+        {onBack && (
+          <button type="button" onClick={onBack} className="self-start px-1 py-1 text-[15px] text-muted underline decoration-line underline-offset-2">
+            Doch ein anderes Produkt?
+          </button>
         )}
         {openFood && (
           <p className="px-1 text-[13px] leading-snug text-muted">
@@ -662,7 +686,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
             <p className={`text-[15px] font-medium ${onField(hits.length ? animalOf(hits[0].product) : labelAnimal)}`}>{getStore(other.store)?.name}, keine Bewertung erfasst</p>
           </ResultField>
         ) : (
-          <UnknownField title={other.article}>
+          <UnknownField title={other.article} fish={FISH_NAME.test(other.article)}>
             <p className="text-[15px] font-medium text-ink">{getStore(other.store)?.name}, keine Bewertung erfasst</p>
           </UnknownField>
         ))}
@@ -683,7 +707,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
           {(sign ? [...hits].sort((a, b) => Number(carries(b)) - Number(carries(a))) : hits).map((h) => (
             <div key={h.product.id}>
               {sign && <p className="mb-1 px-1 text-[15px] font-medium">{carries(h) ? "Ja" : "Nein"}</p>}
-              <ProductCard hit={h} chosen={chosen} />
+              <ProductCard hit={h} chosen={chosen} onPick={onPick} />
             </div>
           ))}
           {sign && hits.every(carries) && <p className="px-1 text-[15px] text-muted">Nein: Dann haben wir dieses Produkt nicht erfasst.</p>}
@@ -699,16 +723,19 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
   );
 }
 
+/** Fish of which neither farm rules nor the way of catching are known */
+const FISH_NAME = /fisch|lachs|forelle|thon|thun|crevett|garnele|muschel|dorsch|kabeljau|pangasius|egli|zander|felchen|dorade|barsch|hering|sardine|makrele|saibling/i;
+const NO_FACTS = "Zucht oder Fang: keine Angaben";
 const MINIMUM = "Mindestwert, kann höher sein";
 const firstWord = (s: string) => s.toLowerCase().split(/[\s-]/)[0];
 
-const animalOf = (p: ScanProduct): AnimalKey => (p.f || p.w ? "fish" : p.k === "plant" ? "cow" : ratedAnimal(p.c, p.sp, p.k));
+const animalOf = (p: ScanProduct): AnimalKey => (isFish(p) ? "fish" : p.k === "plant" ? "cow" : ratedAnimal(p.c, p.sp, p.k));
 
 /** Under the name on the field: what the number alone would hide (the same words as on the cards) */
 function Facts({ hit, chosen }: { hit: ProductHit; chosen: StoreId | null }) {
   const p = hit.product, floor = p.k === "floor";
   const value = p.k === "none" ? null : p.p ?? null;
-  const word = p.k === "estimate" ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Kein Tierwohl-Wert" : floor ? MINIMUM : null;
+  const word = p.k === "estimate" ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : isFish(p) ? NO_FACTS : value == null ? "Kein Tierwohl-Wert" : floor ? MINIMUM : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
   const entry = firstWord(titleOf(hit.article, p.l)) !== firstWord(p.l) ? p.l : null;
   const logo = labelLogoFor({ label: p.l });
@@ -746,16 +773,16 @@ function Facts({ hit, chosen }: { hit: ProductHit; chosen: StoreId | null }) {
 }
 
 /** A product of the rankings: leads to its place there, where reasons and sources stand. Says only what helps in front of the shelf. */
-function ProductCard({ hit, chosen }: { hit: ProductHit; /** the shop named above the card already */ chosen?: StoreId | null }) {
+function ProductCard({ hit, chosen, onPick }: { /** in a question: this is it */ onPick?: (hit: ProductHit) => void; hit: ProductHit; /** the shop named above the card already */ chosen?: StoreId | null }) {
   const p = hit.product.k === "none" ? { ...hit.product, p: undefined, f: undefined, g: undefined } : hit.product;
   const floor = p.k === "floor", estimate = p.k === "estimate";
   const value = p.p ?? null;
-  const word = estimate ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : value == null ? "Kein Tierwohl-Wert" : floor ? MINIMUM : null;
+  const word = estimate ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : isFish(p) ? NO_FACTS : value == null ? "Kein Tierwohl-Wert" : floor ? MINIMUM : null;
   const shop = p.s !== chosen && getStore(p.s)?.name;
-  const Body = p.gone ? "div" : "span"; // the folded part of a `gone` card is no inline content
+  const Body = p.gone && !onPick ? "div" : "span"; // the folded part of a `gone` card is no inline content
   const body = (
     <>
-      {p.w || p.f ? (
+      {isFish(p) ? (
         <span className="flex w-14 shrink-0 justify-center">
           <AnimalGlyph animal="fish" size={42} />
         </span>
@@ -774,7 +801,8 @@ function ProductCard({ hit, chosen }: { hit: ProductHit; /** the shop named abov
             {shop}
           </span>
         )}
-        {p.gone && (
+        {p.gone && onPick && <span className="mt-0.5 block text-[14px] text-muted">Zurzeit nicht online gefunden</span>}
+        {p.gone && !onPick && (
           <details className="mt-1 text-[14px] text-muted">
             <summary className="cursor-pointer underline decoration-line underline-offset-2">Zurzeit nicht online gefunden</summary>
             <p className="mt-1 leading-snug">
@@ -793,7 +821,9 @@ function ProductCard({ hit, chosen }: { hit: ProductHit; /** the shop named abov
         )}
       </Body>
       <LabelLogo item={{ label: p.l }} size={28} />
-      {!p.gone && (
+      {onPick ? (
+        <Arrow />
+      ) : !p.gone && (
         <>
           <span className="sr-only">, Begründung und Quellen</span>
           <Arrow />
@@ -802,6 +832,7 @@ function ProductCard({ hit, chosen }: { hit: ProductHit; /** the shop named abov
     </>
   );
   const box = "flex items-center gap-3 rounded-2xl border border-line bg-white p-3 pr-4";
+  if (onPick) return <button type="button" onClick={() => onPick(hit)} className={`${box} w-full text-left active:translate-y-px`}>{body}</button>;
   return p.gone ? <div className={box}>{body}</div> : <Link href={linkTo(p, hit.article)} className={box}>{body}</Link>;
 }
 
@@ -809,7 +840,7 @@ function ResultPanel({ result }: { result: IdentifyResult }) {
   if (result.matches.length === 0) {
     return (
       <div className="flex flex-col gap-3 lg:contents">
-        <UnknownField title="Keine Bewertung gefunden" />
+        <UnknownField title="Keine Bewertung gefunden" fish={FISH_NAME.test(result.pack.nameDe ?? result.pack.name ?? "")} />
         <p className="px-1 text-center text-[16px] leading-snug text-muted">
           {result.pack.nameDe ? `Gelesen: ${result.pack.nameDe}` : "Auf dem Foto ist kein Produkt zu lesen."}
         </p>
