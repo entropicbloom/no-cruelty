@@ -13,7 +13,7 @@ export default function Page() {
   return (
     <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-5 pb-12 sm:pt-2">
       <div className="home-field">
-        <PageField animal="pig" title="Packung scannen" back={{ href: "/", label: "Start" }} roomy />
+        <PageField animal="cow" title="Packung scannen" back={{ href: "/", label: "Start" }} roomy />
       </div>
       <Scanner />
       <footer className="mt-auto pt-10 text-[14px] text-muted">

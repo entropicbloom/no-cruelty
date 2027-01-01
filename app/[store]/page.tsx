@@ -23,7 +23,7 @@ export default function StorePage({ params }: { params: { store: string } }) {
   if (!store) notFound();
   return (
     <main className="mx-auto w-full max-w-md px-5 pb-16 sm:pt-2">
-      <PageField animal="pig" title={store.name} back={{ href: "/rangliste", label: "Laden wechseln" }} />
+      <PageField animal="cow" title={store.name} back={{ href: "/rangliste", label: "Laden wechseln" }} />
       <CategoryPicker store={store.id} index={searchIndex(store.id)} />
     </main>
   );
