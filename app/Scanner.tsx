@@ -327,7 +327,8 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     if (waiting) return;
     // only «Vorderseite fotografieren» goes on with the code just asked about
     if (!front) openCode.current = null;
-    if (noLive || !canStream()) return fileRef.current?.click();
+    // in the apps not the input that opens the camera: Android does nothing with it once the camera was refused
+    if (noLive || !canStream()) return (process.env.NEXT_PUBLIC_APP ? libraryRef : fileRef).current?.click();
     setError(null);
     session.current++;
     setLive(front ? FRONT : HOLD);
@@ -359,7 +360,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
             onFail={() => {
               setNoLive(true);
               closeLive();
-              setError("Die Kamera ist hier nicht verfügbar oder nicht erlaubt. Tippe nochmals für ein normales Foto.");
+              setError(`Die Kamera ist hier nicht verfügbar oder nicht erlaubt. Tippe nochmals ${process.env.NEXT_PUBLIC_APP ? "und wähle ein Bild" : "für ein normales Foto"}.`);
             }}
           />
         ) : (

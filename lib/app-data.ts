@@ -1,7 +1,8 @@
 // Only in the app: the data the pages are drawn from, and newer data from the server without a new version in the stores.
 // Data only, never code. scripts/app_data.mjs writes the files and a manifest with every build, of the website and of the
 // app. The manifest built in says what the app has; is the server's newer, the files that differ are loaded, checked and
-// stored in one step, else nothing changes. A newer version of the app outweighs what was stored before it.
+// stored in one step, else nothing changes. The server counts, also after it went back to an earlier state, but a newer
+// version of the app outweighs what was stored before it. Stored data a page fails on is thrown away (components/Live.tsx).
 // What the app is made of stays as installed: pages, product groups, sorts, logos, and with them the code.
 import { SERVER } from "./app";
 import { CATEGORIES, STORES } from "./base";
@@ -51,6 +52,28 @@ export async function stored(name: string): Promise<string | undefined> {
   }
 }
 
+/** One step: all of it or nothing */
+async function write(change: (store: IDBObjectStore) => void) {
+  const store = await files("readwrite");
+  change(store);
+  await new Promise<void>((ok, no) => ((store.transaction.oncomplete = () => ok()), (store.transaction.onabort = () => no(store.transaction.error))));
+}
+
+/** Throws the stored data away and does not take that state again. false: there was none, the fault is not in it */
+export async function discard(): Promise<boolean> {
+  try {
+    const kept = await done<Manifest | undefined>((await files("readonly")).get("manifest"));
+    if (!kept) return false;
+    await write((store) => {
+      store.clear();
+      store.put(kept.made, "bad");
+    });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 /** "new": other data than before is in place now. "old": the server's data needs a newer app. */
 export async function update(): Promise<"new" | "old" | "same"> {
   const load = async (path: string) => {
@@ -61,23 +84,31 @@ export async function update(): Promise<"new" | "old" | "same"> {
   const built = await builtIn();
   const live = JSON.parse(await load("/daten/app/manifest.json")) as Manifest;
   if (live.format > DATA_FORMAT) return "old";
-  const kept = await done<Manifest | undefined>((await files("readonly")).get("manifest"));
+  const before = await files("readonly");
+  const [kept, bad] = await Promise.all([done<Manifest | undefined>(before.get("manifest")), done<string | undefined>(before.get("bad"))]);
   const now = counts(kept, built) ? kept : built;
-  if (live.format !== DATA_FORMAT || live.made <= now.made) return "same";
+  if (live.format !== DATA_FORMAT || live.made === now.made || live.made === bad) return "same";
+  // the server is back at a state from before this version of the app: the built in data again
+  if (live.made <= built.made) {
+    if (now === built) return "same";
+    await write((store) => store.delete("manifest"));
+    return "new";
+  }
   const todo = Object.entries(live.files).filter(([name, [, h]]) => built.files[name]?.[1] !== h);
   const loaded: [string, string][] = [];
   for (const [name, [path, h]] of todo) {
     const text = now.files[name]?.[1] === h ? await stored(name) : undefined;
-    const got = text ?? (await load(path));
+    // a damaged copy is loaded again
+    const got = text !== undefined && hash(text) === h ? text : await load(path);
     // another build went live in between: the next check takes it
     if (hash(got) !== h) throw new Error(`changed ${path}`);
     loaded.push([name, got]);
   }
-  const store = await files("readwrite");
-  store.clear();
-  for (const [name, text] of loaded) store.put(text, name);
-  await done(store.put(live, "manifest"));
-  await new Promise<void>((ok, no) => ((store.transaction.oncomplete = () => ok()), (store.transaction.onabort = () => no(store.transaction.error))));
+  await write((store) => {
+    store.clear();
+    for (const [name, text] of loaded) store.put(text, name);
+    store.put(live, "manifest");
+  });
   return Object.keys(live.files).some((name) => live.files[name][1] !== now.files[name]?.[1]) ? "new" : "same";
 }
 

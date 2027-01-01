@@ -11,6 +11,17 @@ export default function AppShell() {
     // asked of process.env right here, so that the website's build leaves out what this loads
     if (!process.env.NEXT_PUBLIC_APP) return;
     let over = false, busy = false, waiting = false;
+    // a jump to a field or a card ends below the status bar, not behind the strip there
+    document.documentElement.style.scrollPaddingTop = "env(safe-area-inset-top)";
+    // the text versions of the pages are not in the app: the website's
+    const text = (e: MouseEvent) => {
+      const a = (e.target as Element).closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!a || a.origin !== location.origin || !/\.(md|txt)$/.test(a.pathname)) return;
+      e.preventDefault();
+      // not on to `next` below: it would also load the address in the app
+      e.stopImmediatePropagation();
+      window.open(SERVER + a.pathname, "_blank");
+    };
     // Newer data never changes the page on the screen: it counts from the next page on, which is then loaded anew.
     // Not while a scan or a search stands there, that would be lost.
     const next = (e: MouseEvent) => {
@@ -45,6 +56,7 @@ export default function AppShell() {
     document.addEventListener("visibilitychange", seen);
     addEventListener("online", seen);
     addEventListener("error", missing, true);
+    addEventListener("click", text, true);
     addEventListener("click", next, true);
 
     // as in a browser: back one page; on the first one the app goes to the background
@@ -55,6 +67,7 @@ export default function AppShell() {
       document.removeEventListener("visibilitychange", seen);
       removeEventListener("online", seen);
       removeEventListener("error", missing, true);
+      removeEventListener("click", text, true);
       removeEventListener("click", next, true);
       void back.then((l) => l.remove()).catch(() => {});
     };

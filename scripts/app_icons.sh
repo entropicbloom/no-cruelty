@@ -21,6 +21,15 @@ rsvg-convert -w 2732 -h 2732 "$tmp/start.svg" -o "$tmp/start.png"
 magick "$tmp/start.png" -background '#8ccdf5' -flatten -strip PNG8:"$ios/Splash.imageset/splash-2732x2732.png"
 for n in 1 2; do cp "$ios/Splash.imageset/splash-2732x2732.png" "$ios/Splash.imageset/splash-2732x2732-$n.png"; done
 
+# Android 7.0 and 7.1 know no adaptive icons: the square one of the web, and a round one
+sed 's/ rx="5.26"/ rx="12"/' public/icon.svg > "$tmp/round.svg"
+for d in mdpi:48 hdpi:72 xhdpi:96 xxhdpi:144 xxxhdpi:192; do
+  rsvg-convert -w "${d#*:}" -h "${d#*:}" public/icon.svg -o "$tmp/old.png"
+  png "$tmp/old.png" "android/app/src/main/res/mipmap-${d%:*}/ic_launcher.png"
+  rsvg-convert -w "${d#*:}" -h "${d#*:}" "$tmp/round.svg" -o "$tmp/old.png"
+  png "$tmp/old.png" "android/app/src/main/res/mipmap-${d%:*}/ic_launcher_round.png"
+done
+
 for d in mdpi:108 hdpi:162 xhdpi:216 xxhdpi:324 xxxhdpi:432; do
   rsvg-convert -w "${d#*:}" -h "${d#*:}" "$tmp/cow.svg" -o "$tmp/fg.png"
   png "$tmp/fg.png" "android/app/src/main/res/mipmap-${d%:*}/ic_launcher_foreground.png"

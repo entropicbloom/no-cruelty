@@ -36,6 +36,13 @@
         </provider>
     </application>
 
+    <!-- so that Android 11 and newer finds a camera app for a photo -->
+    <queries>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE" />
+        </intent>
+    </queries>
+
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />

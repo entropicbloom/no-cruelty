@@ -181,11 +181,6 @@ try {
   assert.match(await search("Zebraei"), /Zebraei/);
   ok("geänderter Wert, neues und entferntes Produkt, neue Reihenfolge");
 
-  published = null;
-  await start();
-  await checkNew();
-  ok("ein älterer Stand auf dem Server ersetzt den neueren nicht");
-
   down = true;
   await start();
   await checkNew();
@@ -200,10 +195,46 @@ try {
   down = false;
   ok("erster Start ohne Netz: die eingebauten Daten");
 
-  publish(() => {}, { made: "2999-02-01" });
+  // the server goes back to a state older than the stored one
+  publish(() => {}, { made: "2998-01-01" });
   await start();
   assert.deepEqual(await list(), before);
-  ok("zurück zum früheren Stand");
+  publish(change);
+  await start();
+  await checkNew();
+  published = null;
+  await start();
+  assert.deepEqual(await list(), before);
+  ok("zurück zum früheren Stand auf dem Server, auch bis hinter die App-Version");
+
+  // data no page can draw: back to the built in, and that state is not taken again
+  publish(({ catalog }) => (catalog.items = null), { made: "2999-01-15" });
+  await start();
+  await until("eingebaute Daten", async () => (await list()).length === before.length);
+  await start();
+  assert.deepEqual(await list(), before);
+  errors.length = 0;
+  ok("unbrauchbare Daten: weg damit, die App läuft mit den eingebauten weiter");
+
+  await page.goto(`${APP_URL}/quellen`);
+  await page.locator('a[href="/llms.txt"]').waitFor({ state: "attached" });
+  await page.evaluate(() => {
+    window.open = (u) => void (window.__opened = String(u));
+    document.querySelector('a[href="/llms.txt"]').click();
+  });
+  assert.equal(await page.evaluate(() => window.__opened), `http://localhost:${SERVER}/llms.txt`);
+  // also while newer data waits for the next page
+  publish(() => {}, { made: "2999-03-01" });
+  await page.evaluate(() => dispatchEvent(new Event("online")));
+  await page.waitForTimeout(2500);
+  await page.evaluate(() => {
+    window.__opened = "";
+    document.querySelector('a[href="/llms.txt"]').click();
+  });
+  await page.waitForTimeout(1500);
+  assert.equal(await page.evaluate(() => window.__opened), `http://localhost:${SERVER}/llms.txt`);
+  assert.equal(new URL(page.url()).pathname.replace(/\/$/, ""), "/quellen");
+  ok("die Textfassungen öffnen die Website, auch wenn neue Daten warten");
 
   publish(() => {}, { format: DATA_FORMAT + 1, made: "2999-03-01" });
   await page.goto(`${APP_URL}/`);
