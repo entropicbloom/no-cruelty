@@ -20,7 +20,8 @@ export default function AppShell() {
       e.preventDefault();
       // not on to `next` below: it would also load the address in the app
       e.stopImmediatePropagation();
-      window.open(SERVER + a.pathname, "_blank");
+      // an address outside the app: the system opens it in the browser
+      location.assign(SERVER + a.pathname);
     };
     // Newer data never changes the page on the screen: it counts from the next page on, which is then loaded anew.
     // Not while a scan or a search stands there, that would be lost.
@@ -56,6 +57,13 @@ export default function AppShell() {
     document.addEventListener("visibilitychange", seen);
     addEventListener("online", seen);
     addEventListener("error", missing, true);
+    // iOS moves the page up under its keyboard and the strip with it: keep it under the clock
+    const follow = () => {
+      const strip = document.getElementById("status-bar");
+      if (strip) strip.style.transform = `translateY(${window.visualViewport!.offsetTop}px)`;
+    };
+    window.visualViewport?.addEventListener("scroll", follow);
+    window.visualViewport?.addEventListener("resize", follow);
     addEventListener("click", text, true);
     addEventListener("click", next, true);
 
@@ -67,6 +75,8 @@ export default function AppShell() {
       document.removeEventListener("visibilitychange", seen);
       removeEventListener("online", seen);
       removeEventListener("error", missing, true);
+      window.visualViewport?.removeEventListener("scroll", follow);
+      window.visualViewport?.removeEventListener("resize", follow);
       removeEventListener("click", text, true);
       removeEventListener("click", next, true);
       void back.then((l) => l.remove()).catch(() => {});

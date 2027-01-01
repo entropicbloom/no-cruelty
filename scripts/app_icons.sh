@@ -10,16 +10,18 @@ box='viewBox="-0.51 1.24 23.91 23.91"'
 sed 's/ rx="5.26"//' public/icon.svg > "$tmp/square.svg"
 # the cow alone, on Android's larger canvas: 72 of 108 parts are visible, so it looks like the web icon
 sed -e 's/<rect [^>]*\/>//' -e "s/$box/viewBox=\"-6.49 -4.74 35.87 35.87\"/" public/icon.svg > "$tmp/cow.svg"
-# the cow alone, small in the middle of a large picture, for the start of the iOS app
-sed -e 's/<rect [^>]*\/>//' -e "s/$box/viewBox=\"-36.4 -34.5 95.6 95.6\"/" public/icon.svg > "$tmp/start.svg"
+# the cow alone, for the start of the iOS app (the storyboard puts it in the middle of the blue)
+sed 's/<rect [^>]*\/>//' public/icon.svg > "$tmp/start.svg"
 png() { magick "$1" -strip "$2"; }
 
 ios=ios/App/App/Assets.xcassets
 rsvg-convert -w 1024 -h 1024 "$tmp/square.svg" -o "$tmp/icon.png"
 magick "$tmp/icon.png" -alpha off -strip PNG24:"$ios/AppIcon.appiconset/AppIcon-512@2x.png"
-rsvg-convert -w 2732 -h 2732 "$tmp/start.svg" -o "$tmp/start.png"
-magick "$tmp/start.png" -background '#8ccdf5' -flatten -strip PNG8:"$ios/Splash.imageset/splash-2732x2732.png"
-for n in 1 2; do cp "$ios/Splash.imageset/splash-2732x2732.png" "$ios/Splash.imageset/splash-2732x2732-$n.png"; done
+# small files: iOS did not show a start picture of 2732 px at all (Simulator, iOS 26.3)
+for n in 1:220 2:440 3:660; do
+  rsvg-convert -w "${n#*:}" -h "${n#*:}" "$tmp/start.svg" -o "$tmp/start.png"
+  png "$tmp/start.png" "$ios/Splash.imageset/splash-${n%:*}x.png"
+done
 
 # Android 7.0 and 7.1 know no adaptive icons: the square one of the web, and a round one
 sed 's/ rx="5.26"/ rx="12"/' public/icon.svg > "$tmp/round.svg"

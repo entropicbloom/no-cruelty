@@ -36,6 +36,7 @@ const server = http.createServer((req, res) => {
   }
   // Cloudflare Pages lets any origin read its fixed files
   const send = (body) => (res.writeHead(body === undefined ? 404 : 200, { "Access-Control-Allow-Origin": "*", "Content-Type": "application/json" }), res.end(body));
+  if (req.url === "/llms.txt") return (res.writeHead(200, { "Content-Type": "text/plain" }), res.end("llms.txt"));
   if (req.url === "/daten/app/manifest.json") return send(published ? JSON.stringify(published.manifest) : readFileSync(join(DIR, "daten/app/manifest.json")));
   send(published?.files[req.url]);
 });
@@ -216,24 +217,24 @@ try {
   errors.length = 0;
   ok("unbrauchbare Daten: weg damit, die App läuft mit den eingebauten weiter");
 
-  await page.goto(`${APP_URL}/quellen`);
-  await page.locator('a[href="/llms.txt"]').waitFor({ state: "attached" });
-  await page.evaluate(() => {
-    window.open = (u) => void (window.__opened = String(u));
-    document.querySelector('a[href="/llms.txt"]').click();
-  });
-  assert.equal(await page.evaluate(() => window.__opened), `http://localhost:${SERVER}/llms.txt`);
+  // the server stands for the website here: the link leaves the app
+  const textLink = async () => {
+    await page.goto(`${APP_URL}/quellen`);
+    await page.locator('a[href="/llms.txt"]').waitFor({ state: "attached" });
+  };
+  const leaves = async () => {
+    await page.evaluate(() => document.querySelector('a[href="/llms.txt"]').click());
+    await until("Website", async () => page.url() === `http://localhost:${SERVER}/llms.txt`);
+  };
+  await textLink();
+  await leaves();
   // also while newer data waits for the next page
+  await textLink();
   publish(() => {}, { made: "2999-03-01" });
   await page.evaluate(() => dispatchEvent(new Event("online")));
   await page.waitForTimeout(2500);
-  await page.evaluate(() => {
-    window.__opened = "";
-    document.querySelector('a[href="/llms.txt"]').click();
-  });
-  await page.waitForTimeout(1500);
-  assert.equal(await page.evaluate(() => window.__opened), `http://localhost:${SERVER}/llms.txt`);
-  assert.equal(new URL(page.url()).pathname.replace(/\/$/, ""), "/quellen");
+  await leaves();
+  errors.length = 0;
   ok("die Textfassungen öffnen die Website, auch wenn neue Daten warten");
 
   publish(() => {}, { format: DATA_FORMAT + 1, made: "2999-03-01" });
