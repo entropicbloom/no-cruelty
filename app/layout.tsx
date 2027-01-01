@@ -39,7 +39,7 @@ export const viewport: Viewport = {
   // the page also lies under the home bar, so that the strip there is white like the page (globals.css keeps the content clear of it)
   viewportFit: "cover",
   // the start page; EdgeColour then follows the page
-  themeColor: "#8ccdf5",
+  themeColor: "#5fd3d8",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
