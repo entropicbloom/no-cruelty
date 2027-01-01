@@ -111,6 +111,22 @@ Cloudflare Workers free tier: 30 s wall time per request, 100 k req/day. Anthrop
 
 `node stories/run.mjs [--base http://localhost:<port>]` plays the stories in `stories/` in Chrome (free: what the model read is replayed). Run them before a change of the scanner, the search or the design goes live.
 
+## Apps for iOS and Android (Capacitor, since 2027-01-01)
+
+Same code base, id `ch.tierwohlcheck.app` (cannot be changed after the first publication), projects in `ios/` and `android/`. Nothing published yet.
+
+    npm run app        # builds the pages into out-app/ and copies them into ios/ and android/
+
+- Then iOS: `npx cap open ios`, build in Xcode. Android test build: `cd android && JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home ANDROID_HOME=/opt/homebrew/share/android-commandlinetools ./gradlew --no-daemon assembleDebug` (APK in `app/build/outputs/apk/debug/`). For a store: raise `versionCode`/`versionName` (`android/app/build.gradle`) and build/version in Xcode; signing is not set up.
+- **Capacitor 8, not 9**, because of macOS 15 on this Mac (Capacitor 9 needs Xcode 27, which needs macOS 26.6). Capacitor 8 is maintained until 30 May 2027: switch to 9 by then. Capacitor 8 needs Xcode 26.0 or newer (26.3 is the newest for macOS 15) and Node 22 (Cloudflare builds the website with Node 20 and only warns).
+- `scripts/build_app.mjs` builds from a copy without `app/api`, middleware, sitemap, robots and the agent texts (static export, `trailingSlash`); the website's build is unchanged. The web view of both systems answers an address without a file ending with the start page, so the script puts a small redirect into every page's head.
+- In the app (`process.env.NEXT_PUBLIC_APP`): `components/AppShell.tsx` instead of `components/Offline.tsx` (no service worker), `/api/*` goes to `https://tierwohlcheck.ch` (`lib/app.ts`), barcodes are read by zxing only (**Android's web view has `BarcodeDetector`, and using it ends the app**).
+- The routes allow exactly the origins `capacitor://localhost` and `https://localhost` (`forApps`, `preflight` in `lib/miss-route.ts`). Reading photos and reports work in the apps only once this is on `main`.
+- **Newer data without a store version** (data only, never code): every build writes `/daten/app/manifest.json` with the index files and the barcode names (`scripts/app_data.mjs`). The app asks at start and on return, loads what differs, checks it and stores all or nothing in IndexedDB (`lib/app-data.ts`); an older server state and a newer app version both win over what is stored. The ranking pages stay those of the installed version: entries that changed open on the website, and the pages say that there are newer values. Raise `DATA_FORMAT` (`lib/app-data.ts` and `scripts/app_data.mjs`) when older code cannot read the data any more (new kind of value, field renamed or removed): old apps then ask to be updated. Entries of a shop or group an app does not know are left out.
+- Icons and start picture: `sh scripts/app_icons.sh` from `public/icon.svg`. iPhone only, portrait.
+- Tests: `npm run build && node scripts/test_app.mjs` (routes, pages, data updates, barcode, in Chrome) and `npm run app && node stories/run.mjs --app` (all stories on the app's files). There `bratwurst-aktion` fails: only Chrome's own reader finds the barcode on that photo, zxing does not (so not on iPhones either); the app then reads the photo instead.
+- Installed on this Mac for Android (2027-01-01): `brew install openjdk@21` (remove: `brew uninstall openjdk@21`); with `sdkmanager` into `/opt/homebrew/share/android-commandlinetools`: `platforms;android-36`, `emulator`, `system-images;android-37.0;default;arm64-v8a` (remove: `sdkmanager --uninstall <name>`); the emulator `tierwohl-test` (remove: `avdmanager delete avd -n tierwohl-test`); Gradle 8.14.3 and libraries in `~/.gradle` (loaded again when needed). The command line tools, platform tools and the SDK licence acceptance were there before.
+
 ## Data layer (scanner, `/scan`)
 
 - Curated sources in `data/sources/*.json`.
@@ -175,8 +191,8 @@ Cost ballpark: vision about $0.018 per scan (measured 2026-12-24 on 103 phone ph
 ## Open questions / things to revisit
 
 - Without a network (user, 2027-01-01), only in the version on the home screen: `components/Offline.tsx` stores the start page, its parts, the index, the reader and `public/strichcodes` (about 3 MB) in one cache per build, "/" last; `public/sw.js` answers from it. Nobody may stay on an old version (user): with a network the page always comes from it, the copy only after 4 s or a failure; on return to the app `/version.json` (`scripts/build_id.mjs`) is compared and the page reloads itself, not during a scan. Pages other than the start page say that they need the network. Test: `node scripts/test_offline.mjs`
-- Apps for both stores later with Capacitor, one shell for Android and iOS (user, 2027-01-01), from this code base
-- Google Play and the App Store: on the roadmap only (user, 2026-12-29), nothing built for them. Today the site is installable from the browser (`public/manifest.webmanifest`, no install banner; `orientation` portrait (user, 2027-01-01) holds on Android, iOS ignores it)
+- Apps for both stores: see «Apps for iOS and Android»; open: Xcode, signing, store accounts, a paragraph in `/datenschutz` before publishing
+- Google Play and the App Store: nothing published. Today the site is installable from the browser (`public/manifest.webmanifest`, no install banner; `orientation` portrait (user, 2027-01-01) holds on Android, iOS ignores it)
 
 - Origin-country law note (no points) for imported turkey/lamb: offered to the user, not decided
 - Logos for ASC, Naturaplan, Migros Bio are missing

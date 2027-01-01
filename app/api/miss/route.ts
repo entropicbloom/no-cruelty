@@ -1,12 +1,12 @@
 import { NextRequest } from "next/server";
-import { database, done, read } from "@/lib/miss-route";
+import { database, done, read, forApps, preflight } from "@/lib/miss-route";
 import { codeKey, parseMiss } from "@/lib/misses";
 import { saveMiss } from "@/lib/misses-db";
 
 export const runtime = "edge";
 
 /** Takes reports of what the scanner did not find. It only writes: nothing stored is ever answered. */
-export async function POST(req: NextRequest) {
+async function post(req: NextRequest) {
   const got = await read(req, 2000);
   if ("refused" in got) return got.refused;
   const miss = parseMiss(got.body);
@@ -21,3 +21,6 @@ export async function POST(req: NextRequest) {
     return done();
   }
 }
+
+export const POST = forApps(post);
+export const OPTIONS = preflight;

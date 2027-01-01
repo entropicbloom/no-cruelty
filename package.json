@@ -5,20 +5,26 @@
   "scripts": {
     "predev": "rm -f public/version.json && node scripts/build_agent_docs.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/build_id.mjs && node scripts/build_agent_docs.mjs",
+    "prebuild": "node scripts/build_id.mjs && node scripts/build_agent_docs.mjs && node scripts/app_data.mjs",
     "build": "next build",
+    "app": "node scripts/build_app.mjs && cap sync",
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.32.1",
+    "@capacitor/app": "^8.1.3",
+    "@capacitor/core": "^8.7.2",
     "next": "^14.2.30",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "zxing-wasm": "^3.1.9"
   },
   "devDependencies": {
+    "@capacitor/android": "^8.7.2",
+    "@capacitor/cli": "^8.7.2",
+    "@capacitor/ios": "^8.7.2",
     "@types/node": "^20.14.10",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",

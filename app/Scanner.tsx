@@ -2,7 +2,9 @@
 
 import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { SERVER } from "@/lib/app";
 import { readBarcode } from "@/lib/barcode";
+import { codeNames, loadOthers, loadProducts } from "@/lib/data";
 import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, saysVegan, packTitle, plantBrand, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import { betterElsewhere, betterOption } from "@/lib/better";
 import { PHOTO_BYTES, PHOTO_DAYS, reportMiss } from "@/lib/misses";
@@ -27,8 +29,8 @@ const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
 const asGrade = (tier: string): Grade | null => (tier in GRADE_NAMES ? (tier as Grade) : null);
 /** All known articles, about 0.4 MB compressed: loaded with the first photo only. */
 const loadIndex = async () => {
-  const [products, others] = await Promise.all([import("@/data/scan-products.json"), import("@/data/scan-others.json")]);
-  return { products: products.default as unknown as ScanProduct[], others: others.default as OtherArticles };
+  const [products, others] = await Promise.all([loadProducts(), loadOthers()]);
+  return { products, others };
 };
 /** What is known about the photo; the search runs over it again when the visitor names the shop. */
 interface Found {
@@ -69,8 +71,7 @@ const EMPTY = { products: [] as ScanProduct[], others: {} as OtherArticles };
 async function nameOf(barcode: string): Promise<(PackText & { vegan?: boolean }) | null> {
   const key = barcode.replace(/^0+/, "");
   try {
-    const res = await fetch(`/strichcodes/${key.slice(-2)}.json`);
-    const hit = res.ok ? ((await res.json()) as Record<string, [string, string, 1?]>)[key] : null;
+    const hit = (await codeNames(key.slice(-2)))?.[key];
     return hit ? { name: hit[0], brand: hit[1] || null, vegan: !!hit[2] } : null;
   } catch {
     return null;
@@ -82,7 +83,7 @@ async function secondLook(pack: PackText, lines: string[]): Promise<number | nul
   const timer = setTimeout(() => abort.abort(), 8000);
   try {
     const { shop, brand, name, nameDe, words, labels } = pack;
-    const res = await fetch("/api/choose", {
+    const res = await fetch(`${SERVER}/api/choose`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ pack: { shop, brand, name, nameDe, words, labels }, candidates: lines }),
@@ -294,7 +295,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       // a code from before may belong to another pack: it is never taken over. Only the brand helps to search, for a question at most
       const barcode = seen, borrowed = !seen || seen === before?.code ? before?.named?.brand ?? null : null;
       setStep("Lese die Packung");
-      const res = await fetch("/api/identify", {
+      const res = await fetch(`${SERVER}/api/identify`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ image: resized }),
@@ -346,7 +347,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     <div
         key="photo"
         ref={photoRef}
-        className={`scroll-mt-3 ${done ? (offer ? "" : "sticky bottom-[max(12px,env(safe-area-inset-bottom))] z-20 lg:static") : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : error && !result ? "mt-4 lg:mt-0" : ""} ${!beside ? "" : offer ? `lg:col-start-2 ${retry ? "lg:row-start-1" : "lg:row-start-2"}` : done ? "lg:col-span-2 lg:row-start-2 lg:mt-5 lg:max-w-[360px]" : "lg:col-start-2 lg:row-span-2 lg:row-start-1"}`}
+        className={`scroll-mt-3 ${done ? (offer ? "" : "sticky bottom-[max(12px,var(--bottom))] z-20 lg:static") : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : error && !result ? "mt-4 lg:mt-0" : ""} ${!beside ? "" : offer ? `lg:col-start-2 ${retry ? "lg:row-start-1" : "lg:row-start-2"}` : done ? "lg:col-span-2 lg:row-start-2 lg:mt-5 lg:max-w-[360px]" : "lg:col-start-2 lg:row-span-2 lg:row-start-1"}`}
       >
         {live != null ? (
           <LiveCamera
@@ -523,7 +524,7 @@ function SendPhoto({ photo, shop, pack, onSent }: { photo: string; shop: StoreId
       // small: enough to read the pack again
       let image = (await resizeImage(photo, 1200, 0.7)).url;
       if (image.length > (PHOTO_BYTES * 4) / 3) image = (await resizeImage(photo, 800, 0.6)).url;
-      const res = await fetch("/api/miss/photo", {
+      const res = await fetch(`${SERVER}/api/miss/photo`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ image, shop: shop ?? "", code: pack.barcode ?? "", brand: pack.brand ?? "", name: pack.name || pack.nameDe || "" }),

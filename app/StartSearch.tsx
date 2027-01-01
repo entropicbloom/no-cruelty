@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import type { ScanProduct } from "@/lib/products";
 import { AllOf, Suggest } from "../components/Compare";
+import { loadProducts } from "../lib/data";
 import { STORE_LOGO } from "../components/StoreLogos";
 import { betterElsewhere, betterOption } from "../lib/better";
 import { linkTo, offerOf, standing } from "../lib/compare";
@@ -47,7 +48,7 @@ export default function StartSearch() {
   async function load() {
     if (index) return;
     try {
-      const products = (await import("@/data/scan-products.json")).default as unknown as ScanProduct[];
+      const products = await loadProducts();
       const value = (p: ScanProduct) => p.p ?? (p.f === "++" ? 60 : p.f ? 61 : 99); // farmed fish has no value
       setProducts(products.filter((p) => !p.gone));
       const items: Item[] = products

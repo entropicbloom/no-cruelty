@@ -1,0 +1,9 @@
+{
+  "appId": "ch.tierwohlcheck.app",
+  "appName": "Tierwohl-Check",
+  "webDir": "out-app",
+  "backgroundColor": "#ffffff",
+  "plugins": {
+    "SystemBars": { "style": "LIGHT" }
+  }
+}

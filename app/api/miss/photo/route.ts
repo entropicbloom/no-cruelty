@@ -1,12 +1,12 @@
 import { NextRequest } from "next/server";
-import { database, done, read } from "@/lib/miss-route";
+import { database, done, read, forApps, preflight } from "@/lib/miss-route";
 import { PHOTO_BYTES, parsePhoto } from "@/lib/misses";
 import { savePhoto } from "@/lib/misses-db";
 
 export const runtime = "edge";
 
 /** Takes a photo the visitor chose to send. { number } only when it is stored: the page says thank you on that alone. */
-export async function POST(req: NextRequest) {
+async function post(req: NextRequest) {
   const got = await read(req, (PHOTO_BYTES * 4) / 3 + 2000);
   if ("refused" in got) return got.refused;
   const photo = parsePhoto(got.body);
@@ -21,3 +21,6 @@ export async function POST(req: NextRequest) {
     return done(500);
   }
 }
+
+export const POST = forApps(post);
+export const OPTIONS = preflight;

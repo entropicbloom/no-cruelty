@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Gabarito } from "next/font/google";
 import "./globals.css";
 import Offline from "../components/Offline";
+import AppShell from "../components/AppShell";
+import { APP } from "../lib/app";
 import EdgeColour from "../components/EdgeColour";
 import { OG_IMAGE, SITE, SITE_NAME } from "../lib/seo";
 
@@ -46,7 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="de-CH" data-build={process.env.NEXT_PUBLIC_BUILD} className={gabarito.variable}>
       <body className="min-h-screen font-sans">
-        <Offline />
+        {APP ? <AppShell /> : <Offline />}
         {children}
         <EdgeColour />
       </body>

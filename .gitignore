@@ -30,3 +30,8 @@ public/version.json
 
 # pictures of node stories/run.mjs
 stories/out/
+
+# scripts/build_app.mjs
+out-app/
+.app-build/
+.app-test/

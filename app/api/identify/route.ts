@@ -1,13 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
 import { identifyFromImage } from "@/lib/vision";
 import { allProductTypes, lookup } from "@/lib/sources";
-import { database, foreign, later } from "@/lib/miss-route";
+import { database, foreign, later, forApps, preflight } from "@/lib/miss-route";
 import { READS_PER_DAY, mayRead, purgeDaily } from "@/lib/misses-db";
 import type { IdentifyResult } from "@/lib/types";
 
 export const runtime = "edge";
 
-export async function POST(req: NextRequest): Promise<NextResponse<IdentifyResult | { error: string }>> {
+async function post(req: NextRequest): Promise<NextResponse<IdentifyResult | { error: string }>> {
   if (foreign(req)) return NextResponse.json({ error: "Nicht erlaubt" }, { status: 403 });
   // sent photos past their time go with the next scan
   const db = database();
@@ -50,3 +50,6 @@ export async function POST(req: NextRequest): Promise<NextResponse<IdentifyResul
     return NextResponse.json({ error: "Das Foto konnte nicht ausgewertet werden." }, { status: 500 });
   }
 }
+
+export const POST = forApps(post);
+export const OPTIONS = preflight;

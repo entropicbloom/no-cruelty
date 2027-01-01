@@ -1,4 +1,4 @@
-// Reads barcodes in the browser: the phone's own reader where it has one, else zxing (loaded only then).
+// Reads barcodes in the browser: the phone's own reader where it has one, else zxing (loaded only then). The apps: zxing only.
 import { validBarcode } from "./products";
 
 interface NativeDetector {
@@ -9,6 +9,8 @@ type NativeClass = new (o: { formats: string[] }) => NativeDetector;
 // both are made once: the open camera asks several times a second
 let native: NativeDetector | null | undefined;
 function nativeReader(): NativeDetector | null {
+  // not in the apps: Android's web view has the class, but its first use ends the app (it wants Google Play services)
+  if (process.env.NEXT_PUBLIC_APP) return null;
   if (native === undefined) {
     try {
       const Native = (globalThis as { BarcodeDetector?: NativeClass }).BarcodeDetector;

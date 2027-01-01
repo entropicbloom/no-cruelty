@@ -10,10 +10,29 @@ export const later = (p: Promise<unknown>) => context()?.ctx?.waitUntil(p.catch(
 
 export const done = (status = 204) => new Response(null, { status });
 
+/** The pages inside the iOS and the Android app have these origins (capacitor.config.json) */
+const APP_ORIGINS = ["capacitor://localhost", "https://localhost"];
+
+/** A route the apps may call from their own origin: the answer says so, else their web view keeps it from the page */
+export const forApps = <R extends Response>(route: (req: NextRequest) => Promise<R>) => async (req: NextRequest) => {
+  const res = await route(req), origin = req.headers.get("origin");
+  if (origin && APP_ORIGINS.includes(origin)) {
+    res.headers.set("Access-Control-Allow-Origin", origin);
+    res.headers.append("Vary", "Origin");
+  }
+  return res;
+};
+/** What the web view asks before it sends JSON from another origin */
+export const preflight = forApps(async (req) =>
+  APP_ORIGINS.includes(req.headers.get("origin") ?? "")
+    ? new Response(null, { status: 204, headers: { "Access-Control-Allow-Methods": "POST", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "86400" } })
+    : done(403),
+);
+
 /** Another site's page sending from a visitor's browser. Anything that is no browser can claim what it likes: the daily limits hold for that. */
 export function foreign(req: NextRequest) {
   const origin = req.headers.get("origin");
-  return !!origin && origin.replace(/^https?:\/\//, "") !== req.headers.get("host");
+  return !!origin && !APP_ORIGINS.includes(origin) && origin.replace(/^https?:\/\//, "") !== req.headers.get("host");
 }
 
 /** The body as JSON, or the status that refuses it. */

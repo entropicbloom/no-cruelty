@@ -110,7 +110,7 @@ export function reportMiss(miss: Miss) {
   if (!id || sent.has(id)) return;
   sent.add(id);
   try {
-    void fetch("/api/miss", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(miss), keepalive: true }).catch(() => {});
+    void fetch(`${process.env.NEXT_PUBLIC_SERVER ?? ""}/api/miss`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(miss), keepalive: true }).catch(() => {});
   } catch {
     // an old browser without keepalive or fetch: nothing to do
   }

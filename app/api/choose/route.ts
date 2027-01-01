@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { choose, MAX_CANDIDATES } from "@/lib/choose";
-import { database, foreign } from "@/lib/miss-route";
+import { database, foreign, forApps, preflight } from "@/lib/miss-route";
 import { READS_PER_DAY, mayRead } from "@/lib/misses-db";
 
 export const runtime = "edge";
@@ -9,7 +9,7 @@ const text = (v: unknown, max: number) => (typeof v === "string" ? v.replace(/\s
 const list = (v: unknown, n: number, max: number) => (Array.isArray(v) ? v.slice(0, n).map((x) => text(x, max)).filter(Boolean) : []);
 
 /** { pack, candidates: ["migros: article (group)"] } -> { choice }: position from 1, 0 for none, null without an answer. */
-export async function POST(req: NextRequest) {
+async function post(req: NextRequest) {
   if (foreign(req)) return NextResponse.json({ error: "Nicht erlaubt" }, { status: 403 });
   try {
     const body = await req.json();
@@ -29,3 +29,6 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: err instanceof Error ? err.message : String(err) }, { status: 500 });
   }
 }
+
+export const POST = forApps(post);
+export const OPTIONS = preflight;

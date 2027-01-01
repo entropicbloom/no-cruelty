@@ -1,6 +1,7 @@
 // Plays the user stories in stories/stories.json in Chrome, at the size of a phone.
 //   node stories/run.mjs                          all, on the live site, free: what the model read is replayed
 //   node stories/run.mjs --base http://localhost:3000 eier lachs     only stories whose id contains one of the words
+//   node stories/run.mjs --app                    on the files of the app (out-app/, `npm run app`), in Chrome
 //   node stories/run.mjs --live [words]           the photos go to the model again (about $0.02 each)
 //   node stories/run.mjs --record [words]         like --live, and keeps what the model read in stories/readings/
 // Pictures of every story: stories/out/. Nothing is written to the database: /api/miss is answered here.
@@ -8,9 +9,11 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { join } from "node:path";
 import { chromium } from "playwright-core";
+import { APP_URL, serveApp } from "../scripts/app_server.mjs";
 
 const here = import.meta.dirname, args = process.argv.slice(2);
-const at = args.indexOf("--base"), BASE = at < 0 ? "https://tierwohlcheck.ch" : args.splice(at, 2)[1].replace(/\/$/, "");
+const app = args.includes("--app"), appDir = join(here, "..", "out-app");
+const at = args.indexOf("--base"), BASE = app ? APP_URL : at < 0 ? "https://tierwohlcheck.ch" : args.splice(at, 2)[1].replace(/\/$/, "");
 const record = args.includes("--record"), live = record || args.includes("--live");
 const only = args.filter((a) => !a.startsWith("--"));
 const { photos, stories } = JSON.parse(readFileSync(join(here, "stories.json"), "utf8"));
@@ -70,11 +73,16 @@ async function play(browser, story) {
     }, story.leser);
     if (story.leser === "ohne-wasm") await context.route("**/*.wasm", () => {});
   }
+  if (app) {
+    await serveApp(context, appDir);
+    // no newer data than the built in: the app's own manifest as the server's
+    await context.route("https://tierwohlcheck.ch/daten/app/manifest.json", (route) => route.fulfill({ contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: readFileSync(join(appDir, "daten/app/manifest.json")) }));
+  }
   const page = await context.newPage(), wrong = [];
   let allowed = false, replies = null, sending = "ok";
   page.on("pageerror", (e) => wrong.push(`Fehler in der Seite: ${e.message}`));
   page.on("response", (r) => r.status() >= 400 && !allowed && wrong.push(`${r.status()} ${r.url()}`));
-  const json = (route, status, body) => route.fulfill({ status, contentType: "application/json", body: JSON.stringify(body) });
+  const json = (route, status, body) => route.fulfill({ status, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify(body) });
   await context.route("**/api/miss**", (route) => (sending === "ok" ? json(route, 200, { number: "AB12CD" }) : json(route, 500, {})));
   await context.route(/\/api\/(identify|choose)/, async (route) => {
     const choose = route.request().url().includes("choose");
