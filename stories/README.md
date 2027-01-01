@@ -25,6 +25,7 @@ Add it to `stories/stories.json`: an `id`, the story in one or two sentences (`g
 | `{"laden": "coop"}` | tap a shop: migros, coop, aldi, lidl, denner |
 | `{"foto": "eier-coop"}` | choose a photo, listed under `photos` with its address |
 | `{"strichcode": "7610807125832"}` | choose a picture of this barcode (13 digits), drawn by the runner |
+| `{"quadratcode": "[01]07627534906054[10]1019728712"}` | choose a picture of this square code (GS1 DataMatrix), drawn by the runner |
 | `{"suche": "salami"}` | type into the search |
 | `{"tippe": "Warum dieser Wert?"}` | tap the first thing with this text |
 | `{"zurueck": true}`, `{"oeffne": "/rangliste/eier"}` | back, open a page |
@@ -37,7 +38,7 @@ Add it to `stories/stories.json`: an `id`, the story in one or two sentences (`g
 | `{"scrolle": 150}` | move the page to this place |
 | `{"ganzImBild": "[aria-label=\"Kamera\"]"}` | this part of the page is fully on the screen |
 
-For the whole story: `"leser": "haengt"` lets the phone's own barcode reader never answer, `"leser": "ohne-wasm"` the other one never load (the result must be there within 12 seconds), `"screen": "wide"` plays it on a computer screen, `"limit": true` as if the daily number of photos was used up. After a new photo run once with `--record` and its id. Errors in the page, failed requests and a page wider than the screen count as faults in every story.
+For the whole story: `"leser": "haengt"` lets the phone's own barcode reader never answer, `"leser": "ohne-wasm"` the other one never load (the result must be there within 12 seconds), `"screen": "wide"` plays it on a computer screen, `"gelesen": {"nameDe": "Lachsfilet"}` as if this had been read on the photo, `"limit": true` as if the daily number of photos was used up. After a new photo run once with `--record` and its id. Errors in the page, failed requests and a page wider than the screen count as faults in every story.
 
 A value in a story can change when the ratings are updated. Then check the new value and change the story.
 

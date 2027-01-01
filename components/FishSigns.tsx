@@ -16,7 +16,7 @@ export function Mark({ sign, size = 12 }: { sign: Answer; size?: number }) {
   );
 }
 
-/** Farmed fish: «✓ Betäubung ✕ Höchstdichte im Label». A sign never stands without its word, and no sum is made of them. */
+/** Farmed fish: «✓ Betäubung Pflicht ✕ Höchstdichte im Label»: stunning by law or label, density by the label only, because laws set a limit too. A sign never stands without its word, and no sum is made of them. */
 export function FishSigns({ code, className = "" }: { code: string; className?: string }) {
   return (
     <span className={`flex flex-wrap gap-x-3.5 text-[13.5px] font-normal leading-snug ${className}`}>
@@ -42,7 +42,8 @@ export function FishSigns({ code, className = "" }: { code: string; className?: 
 export const FishLegend = () => (
   <p className="mt-2 text-[14px] leading-snug text-muted">
     Zuchtfisch: <Mark sign="+" /> vorgeschrieben, <Mark sign="-" /> nicht vorgeschrieben, <Mark sign="?" /> wissen wir nicht. Bei der Betäubung
-    zählen Gesetz und Label, bei der Höchstdichte nur das Label. Wo beides vorgeschrieben ist, steht der Eintrag zuerst, alle anderen haben
+    zählen Gesetz und Label. Bei der Höchstdichte zählt nur das Label,
+    gesetzliche Grenzen stehen beim Eintrag, soweit wir sie gelesen haben. Wo beides vorgeschrieben ist, steht der Eintrag zuerst, alle anderen haben
     keine Reihenfolge. Einen Tierwohl-Wert ergeben die Zeichen nicht.
   </p>
 );

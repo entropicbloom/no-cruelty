@@ -248,9 +248,11 @@ export default function RankingPage({ params }: { params: { store: string; categ
 
 /** The narrow kinds of a group, each with the best of it: salami with salami, ham with ham. */
 function Kinds({ store, sorts }: { store: StoreId; sorts: ReturnType<typeof sortsWithItems> }) {
+  // fish has no value at all
+  const fish = sorts.some(({ view }) => itemsOf(store, view).some((i) => i.category === "fish_seafood" && i.fish));
   return (
     <nav aria-label="Arten" className="mt-5">
-      <h2 className="text-[15px] font-medium text-muted">Höchster Wert pro Art</h2>
+      <h2 className="text-[15px] font-medium text-muted">{fish ? "Nach Art" : "Höchster Wert pro Art"}</h2>
       <ul className="mt-1 divide-y divide-line">
         {sorts.map(({ view }) => {
           const { best, estimated, farmed } = ranking(itemsOf(store, view));
@@ -258,10 +260,10 @@ function Kinds({ store, sorts }: { store: StoreId; sorts: ReturnType<typeof sort
           return (
             <li key={view.id}>
               <Link href={`/${store}/${view.id}`} className="flex items-center gap-3 py-2.5">
-                {first && !first.fish && <ScoreBox grade={first.grade} points={first.points} floor={first.kind === "floor"} estimate={first.kind === "estimate"} />}
+                {first && !first.fish && first.category !== "fish_seafood" && <ScoreBox grade={first.grade} points={first.points} floor={first.kind === "floor"} estimate={first.kind === "estimate"} />}
                 <span className="min-w-0 flex-1">
                   <span className="block text-[16.5px] font-medium leading-snug">{view.name}</span>
-                  <span className="block text-[13.5px] leading-snug text-muted">{first ? articleFor(view.id, first.label, [...(first.links ?? []).map((l) => l.name), ...(first.examples?.split(", ") ?? [])]) : "ohne Tierwohl-Wert"}</span>
+                  {(first || !fish) && <span className="block text-[13.5px] leading-snug text-muted">{first ? articleFor(view.id, first.label, [...(first.links ?? []).map((l) => l.name), ...(first.examples?.split(", ") ?? [])]) : "ohne Tierwohl-Wert"}</span>}
                 </span>
                 <Arrow />
               </Link>

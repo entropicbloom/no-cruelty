@@ -11,7 +11,7 @@ interface Data {
   it: ShopItem;
   at: Standing | null;
   offer: Offer | null;
-  /** farmed fish */ others?: Offer[];
+  /** farmed fish */ others?: { offers: Offer[]; other: boolean };
   /** id of the page: no link to itself */ page?: string;
   src?: { name: string; url: string };
   animal: AnimalKey;
@@ -56,7 +56,7 @@ function Body({ it, at, offer, others, page, src, animal }: Data) {
   return (
     <>
       {offer && <Suggest offer={offer} />}
-      {others && <BothRules form={it.fish!.others!.form} offers={others} />}
+      {others && <BothRules store={it.store} {...others} />}
       {shown && <Position at={shown} store={it.store} value={welfareScore(it.points!)} sure={it.kind !== "floor" && it.kind !== "estimate"} animal={animal} />}
       {at && at.view !== page && <AllOf store={it.store} view={at.view} name={at.name} />}
       <details className="group/why border-t border-line">

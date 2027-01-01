@@ -1,6 +1,7 @@
 // The comparison on an opened card and under a scan: where the value stands in its narrow kind, one product with a higher one, all of the kind.
 import Link from "next/link";
 import { AnimalGlyph } from "./Animals";
+import { FishSigns } from "./FishSigns";
 import { Bands } from "./Rail";
 import { ScoreBox } from "./ScoreBox";
 import { getStore, type AnimalKey, type StoreId } from "../lib/base";
@@ -46,7 +47,7 @@ function Look({ offer, small }: { offer: Offer; small?: boolean }) {
 }
 
 /** One product with a clearly higher value, of the same kind in the same shop: what to look for */
-export function Suggest({ offer, head = "Höherer Wert", plain, big }: { offer: Offer; head?: string | null; /** not below something else in the same card */ plain?: boolean; /** under the field of a scan */ big?: boolean }) {
+export function Suggest({ offer, head = "Höherer Wert", plain, big, signs }: { /** farmed fish: its two signs */ signs?: string; offer: Offer; head?: string | null; /** not below something else in the same card */ plain?: boolean; /** under the field of a scan */ big?: boolean }) {
   return (
     <Link href={offer.href} className={`${ROW} ${plain ? "border-t-0" : ""}`}>
       {offer.p != null && <ScoreBox grade={offer.g} points={offer.p} floor={offer.k === "floor"} big={big} bare={big} />}
@@ -54,6 +55,7 @@ export function Suggest({ offer, head = "Höherer Wert", plain, big }: { offer: 
         {(head || offer.shop) && <span className="block text-[13.5px] leading-snug text-muted">{offer.shop && !big && <span className="font-medium text-ink">Bei {offer.shop}{head && ": "}</span>}{head}{big && <span className="sr-only">, höherer Wert:</span>}</span>}
         <span className={`block leading-snug ${big ? "text-[18px] font-bold leading-[1.15] [hyphens:auto] [overflow-wrap:anywhere]" : "text-[16.5px] font-medium"}`}>{offer.name}</span>
         {offer.of && <span className="block text-[13.5px] leading-snug text-muted">{offer.of}</span>}
+        {signs && <FishSigns code={signs} className="mt-0.5" />}
       </span>
       <Look offer={offer} small={big} />
       <Arrow />
@@ -61,15 +63,16 @@ export function Suggest({ offer, head = "Höherer Wert", plain, big }: { offer: 
   );
 }
 
-/** Farmed fish has no value: others for which both rules exist, and right below what that does not say */
-export function BothRules({ form, offers }: { form?: string; offers: Offer[] }) {
+/** Fish has no value: others for which both rules exist, and right below what that does not say */
+export function BothRules({ store, offers, other }: { store: StoreId; offers: Offer[]; /** not the same kind of fish */ other?: boolean }) {
   return (
     <div className="border-t border-line pt-3">
       <p className="px-4 text-[13.5px] leading-snug text-muted">
-        {form ?? "Der gleiche Fisch"}, Betäubung vorgeschrieben und Höchstdichte im Label:
+        Alternative bei {offers[0].shop ?? getStore(store)!.name}
+        {other && ", anderer Fisch"}
       </p>
       {offers.map((o, i) => (
-        <Suggest key={o.href} offer={o} head={null} plain={i === 0} />
+        <Suggest key={o.href} offer={{ ...o, shop: undefined }} head={null} plain={i === 0} signs="++" />
       ))}
       <p className="px-4 pb-3 text-[13.5px] leading-snug text-muted">Das sind Vorschriften. Ob der Betrieb sie einhält, wissen wir nicht.</p>
     </div>

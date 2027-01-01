@@ -2,7 +2,7 @@
 import { validBarcode } from "./products";
 
 interface NativeDetector {
-  detect(image: ImageBitmapSource): Promise<{ rawValue: string }[]>;
+  detect(image: ImageBitmapSource): Promise<{ rawValue: string; format: string }[]>;
 }
 type NativeClass = new (o: { formats: string[] }) => NativeDetector;
 
@@ -12,7 +12,7 @@ function nativeReader(): NativeDetector | null {
   if (native === undefined) {
     try {
       const Native = (globalThis as { BarcodeDetector?: NativeClass }).BarcodeDetector;
-      native = Native ? new Native({ formats: ["ean_13", "ean_8", "upc_a"] }) : null;
+      native = Native ? new Native({ formats: ["ean_13", "ean_8", "upc_a", "data_matrix"] }) : null;
     } catch {
       native = null; // not every browser that has the reader knows these formats
     }
@@ -55,6 +55,16 @@ function within<T>(p: Promise<T>, ms: number): Promise<T | typeof LATE> {
 /** The read of zxing that is running. A photo waits for it; the camera, which asks again anyway, goes on without it */
 let running: Promise<unknown> | null = null;
 
+/**
+ * The article number in a code. The square codes on fresh fish and meat (GS1 DataMatrix) hold it after the mark 01, with 14 digits,
+ * then batch, date, weight and price. Written as under a barcode, so that a pack with both has one number. Other square codes hold none.
+ */
+export function articleNumber(format: string, text: string): string {
+  if (!/^data_?matrix$/i.test(format)) return text;
+  const digits = /^(?:\]d2)?\x1d?(?:01|\(01\))(\d{14})/.exec(text)?.[1] ?? "";
+  return digits.replace(/^000000(?=\d{8}$)|^0/, "");
+}
+
 /** Every different valid barcode in the picture */
 export async function readBarcodes(image: ImageData, wait = false): Promise<string[]> {
   const valid = (codes: string[]) => [...new Set(codes.filter(validBarcode))];
@@ -65,7 +75,7 @@ export async function readBarcodes(image: ImageData, wait = false): Promise<stri
       // one that does not answer is not asked again
       if (answer === LATE) native = null;
       else {
-        const codes = valid(answer.map((f) => f.rawValue));
+        const codes = valid(answer.map((f) => articleNumber(f.format, f.rawValue)));
         if (codes.length) return codes;
       }
     } catch {
@@ -75,12 +85,12 @@ export async function readBarcodes(image: ImageData, wait = false): Promise<stri
   const until = Date.now() + ZXING_MS;
   if (running && (!wait || (await within(running, ZXING_MS)) === LATE)) return [];
   // loading goes on after the time is up, for the next picture
-  const read = zxingReader().then((z) => z.readBarcodes(image, { formats: ["EAN13", "EAN8", "UPCA"], tryHarder: true }));
+  const read = zxingReader().then((z) => z.readBarcodes(image, { formats: ["EAN13", "EAN8", "UPCA", "DataMatrix"], tryHarder: true }));
   const mine: Promise<unknown> = read.catch(() => {}).finally(() => running === mine && (running = null));
   running = mine;
   try {
     const found = await within(read, until - Date.now());
-    return found === LATE ? [] : valid(found.filter((f) => f.isValid).map((f) => f.text));
+    return found === LATE ? [] : valid(found.filter((f) => f.isValid).map((f) => articleNumber(f.format, f.text)));
   } catch {
     return []; // without a barcode the front of the pack decides
   }

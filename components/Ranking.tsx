@@ -9,7 +9,7 @@ import { Fold } from "./Fold";
 import { ScoreBox } from "./ScoreBox";
 import { STORE_LOGO } from "./StoreLogos";
 import { OUR_CALL, catalog, getStore, ratedAnimal, welfareScore, type AnimalKey, type ShopItem } from "../lib/shop";
-import { compared, offerFor } from "../lib/offers";
+import { compared, fishOffers } from "../lib/offers";
 
 const sourceById = new Map(catalog.sources.map((s) => [s.id, s]));
 export { A };
@@ -38,6 +38,8 @@ function tieKey(it: ShopItem): string {
   return [it.kind === "floor", it.kind === "estimate", welfareScore(it.points!), verdict(it)?.text].join("|");
 }
 
+/** Fish and seafood never have a value: no circle with a «?» */
+const noValue = (it: ShopItem) => !!it.fish || !!it.catch || it.category === "fish_seafood";
 const hasValue = (it: ShopItem) => it.kind !== "none" && it.points != null;
 
 /** A section of the ranking: three or more products in a row with the same value become one card with a line per product. */
@@ -70,7 +72,7 @@ export function Rows({ items }: { items: ShopItem[] }) {
         return (
           <li key={it.id} id={own ? it.id : undefined} data-page={own ? linkTo(short(it)) : undefined}>
             <Link href={own ? linkTo(short(it)) : `#${it.id}`} prefetch={false} className="flex items-center gap-3 py-2">
-              {!it.fish && <Box it={it} />}
+              {!noValue(it) && <Box it={it} />}
               <span className="min-w-0 flex-1 text-[16px] font-medium leading-snug">
                 {it.label}
                 {it.fish ? <FishSigns code={it.fish.code} /> : <Verdict it={it} className="font-normal" />}
@@ -143,12 +145,12 @@ function Group({ items, big, shops, page }: Look & { items: ShopItem[] }) {
 
 /** What a card needs when it is opened: sent as data, drawn in the browser (components/Fold.tsx). Keeps long lists light. */
 function folded(it: ShopItem, page?: string) {
-  const { at, offer } = compared(it), src = it.sourceId ? sourceById.get(it.sourceId) : undefined, others = it.fish?.others;
+  const { at, offer } = compared(it), src = it.sourceId ? sourceById.get(it.sourceId) : undefined;
   const { search: _s, sorts: _o, packName: _p, evidence, ...rest } = it as ShopItem & { search?: unknown; packName?: unknown };
   return {
     it: { ...rest, evidence: evidence.slice(0, 4) } as ShopItem,
     at, offer, page,
-    others: others && others.items.map((o) => offerFor(o.id, o.name, it.store)),
+    others: fishOffers(it),
     src: src && { name: src.name, url: src.url },
     animal: railAnimal(it),
   };
@@ -159,7 +161,7 @@ function Tile({ item: it, big, shops, page }: Look & { item: ShopItem }) {
     <div id={it.id} className="scroll-mt-6">
       <Fold {...folded(it, page)} className={`${CARD} ${big ? "border-ink/30" : "border-line"}`}>
         <summary className="flex cursor-pointer items-center gap-3 p-3">
-          {!it.fish && <Box it={it} opens />}
+          {!noValue(it) && <Box it={it} opens />}
           <span className="min-w-0 flex-1">
             {shops && <Shop it={it} />}
             <span className={`block font-medium leading-snug text-[16.5px] group-open/card:text-[19px]`}>{it.label}</span>

@@ -23,7 +23,7 @@ export type RatingKind = "direct" | "mapped" | "derived" | "floor" | "estimate" 
 export type Answer = "+" | "-" | "?";
 /** The two questions on farmed fish, in the order of the signs in `FishRules.code`; the page and the text files name them alike. */
 export const FISH_QUESTIONS = [
-  { short: "Betäubung", long: "Betäubung vorgeschrieben", ask: "Ist die Betäubung vor dem Töten vorgeschrieben?" },
+  { short: "Betäubung Pflicht", long: "Betäubung vorgeschrieben", ask: "Ist die Betäubung vor dem Töten vorgeschrieben?" },
   { short: "Höchstdichte im Label", long: "Höchstdichte im Label vorgeschrieben", ask: "Schreibt das Label eine feste Höchstdichte vor?" },
 ];
 /** Above a list of farmed fish, once */
