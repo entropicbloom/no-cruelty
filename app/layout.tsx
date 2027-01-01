@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Gabarito } from "next/font/google";
 import "./globals.css";
+import Offline from "../components/Offline";
 import EdgeColour from "../components/EdgeColour";
 import { OG_IMAGE, SITE, SITE_NAME } from "../lib/seo";
 
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     ],
     apple: "/apple-icon.png",
   },
-  // installable on the home screen; no service worker, the site needs the network anyway. iOS keeps the page below
+  // installable on the home screen, there also without a network (components/Offline.tsx). iOS keeps the page below
   // the status bar by itself (statusBarStyle default)
   manifest: "/manifest.webmanifest",
   appleWebApp: { capable: true, title: "Tierwohl", statusBarStyle: "default" },
@@ -43,10 +44,11 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="de-CH" className={gabarito.variable}>
+    <html lang="de-CH" data-build={process.env.NEXT_PUBLIC_BUILD} className={gabarito.variable}>
       <body className="min-h-screen font-sans">
         {children}
         <EdgeColour />
+        <Offline />
       </body>
     </html>
   );

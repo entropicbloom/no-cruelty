@@ -1,5 +1,6 @@
 node_modules/
 .next/
+.next-*/
 out/
 .env
 .env.local
@@ -23,6 +24,9 @@ public/denner/
 public/daten/
 public/rangliste/
 public/recherche/
+
+# scripts/build_id.mjs
+public/version.json
 
 # pictures of node stories/run.mjs
 stories/out/

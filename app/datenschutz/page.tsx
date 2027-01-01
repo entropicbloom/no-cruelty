@@ -106,6 +106,7 @@ export default function Page() {
 
       <Part title="Auf deinem Gerät">
         <p>Den gewählten Laden merkt sich dein Browser (lokaler Speicher «laden»). Solange du nicht scannst, bleibt das Kamerabild auf dem Telefon.</p>
+        <p>Öffnest du die App vom Startbildschirm, speichert sie auf dem Telefon eine Kopie ihrer Seite und der Produktdaten (etwa 3 MB), damit das Scannen auch ohne Verbindung geht. Über dich steht darin nichts.</p>
       </Part>
 
       <Part title="Ins Ausland">

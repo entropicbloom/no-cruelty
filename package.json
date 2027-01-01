@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "predev": "node scripts/build_agent_docs.mjs",
+    "predev": "rm -f public/version.json && node scripts/build_agent_docs.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/build_agent_docs.mjs",
+    "prebuild": "node scripts/build_id.mjs && node scripts/build_agent_docs.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",

@@ -300,7 +300,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
         body: JSON.stringify({ image: resized }),
         signal: AbortSignal.timeout?.(35000),
       }).catch(() => {
-        throw new Told("Keine Verbindung. Bitte nochmals versuchen.");
+        throw new Told(navigator.onLine ? "Keine Verbindung. Bitte nochmals versuchen." : "Ohne Verbindung geht nur der Strichcode, nicht das Foto der Packung.");
       });
       const json = await res.json().catch(() => ({}));
       if (res.status === 429) throw new Told("Heute wurden sehr viele Fotos gelesen, morgen geht es wieder. Strichcode und Suche gehen weiter.");

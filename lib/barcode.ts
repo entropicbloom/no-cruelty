@@ -44,6 +44,9 @@ function zxingReader() {
   return zxing;
 }
 
+/** Loads zxing ahead, for the version that works without a network */
+export const loadReader = (): Promise<unknown> => zxingReader();
+
 /** How long a picture may take: a reader that never answers must not hold up the scan. */
 const NATIVE_MS = 1500, ZXING_MS = 6000;
 const LATE = Symbol("late");

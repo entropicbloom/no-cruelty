@@ -174,7 +174,9 @@ Cost ballpark: vision about $0.018 per scan (measured 2026-12-24 on 103 phone ph
 
 ## Open questions / things to revisit
 
-- Google Play and the App Store: on the roadmap only (user, 2026-12-29), nothing built for them. Today the site is installable from the browser (`public/manifest.webmanifest`, no service worker, no install banner; `orientation` portrait (user, 2027-01-01) holds on Android, iOS ignores it)
+- Without a network (user, 2027-01-01), only in the version on the home screen: `components/Offline.tsx` stores the start page, its parts, the index, the reader and `public/strichcodes` (about 3 MB) in one cache per build, "/" last; `public/sw.js` answers from it. Nobody may stay on an old version (user): with a network the page always comes from it, the copy only after 4 s or a failure; on return to the app `/version.json` (`scripts/build_id.mjs`) is compared and the page reloads itself, not during a scan. Pages other than the start page say that they need the network. Test: `node scripts/test_offline.mjs`
+- Apps for both stores later with Capacitor, one shell for Android and iOS (user, 2027-01-01), from this code base
+- Google Play and the App Store: on the roadmap only (user, 2026-12-29), nothing built for them. Today the site is installable from the browser (`public/manifest.webmanifest`, no install banner; `orientation` portrait (user, 2027-01-01) holds on Android, iOS ignores it)
 
 - Origin-country law note (no points) for imported turkey/lamb: offered to the user, not decided
 - Logos for ASC, Naturaplan, Migros Bio are missing
