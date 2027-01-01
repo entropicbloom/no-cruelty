@@ -86,7 +86,7 @@ export default function Offline() {
   }, []);
   if (!off) return null;
   return (
-    <p role="status" className="fixed inset-x-0 bottom-0 z-40 bg-ink px-4 pb-[max(10px,env(safe-area-inset-bottom))] pt-2.5 text-center text-[14px] text-paper">
+    <p role="status" className="bg-ink px-4 py-2 text-center text-[14px] text-paper">
       Offline, Stand {new Date(DATE).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" })}
     </p>
   );

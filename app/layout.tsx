@@ -46,9 +46,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="de-CH" data-build={process.env.NEXT_PUBLIC_BUILD} className={gabarito.variable}>
       <body className="min-h-screen font-sans">
+        <Offline />
         {children}
         <EdgeColour />
-        <Offline />
       </body>
     </html>
   );
