@@ -17,7 +17,7 @@ export const OLD_NAME = "Tierwohl im Laden";
 
 /** Link preview image (public/og-image.png). Set on every page: a page's openGraph replaces the layout's. */
 export const OG_IMAGE = {
-  url: "/og-image.png?v=2",
+  url: "/og-image.png?v=3",
   width: 1200,
   height: 630,
   alt: "Tierwohl-Check: Kuh, Schwein, Huhn und Schaf als Zeichnungen, darunter der Name der Seite und die Frage, was im Regal für die Tiere am besten ist.",

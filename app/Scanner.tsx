@@ -60,7 +60,7 @@ const VEGAN = "Vegan. Hier ist kein Tier beteiligt.";
 const Camera = () => (
   <svg width="40" height="33" viewBox="0 0 58 48" aria-hidden className="shrink-0">
     <path d="M5 9h11l5-8h16l5 8h11a4 4 0 0 1 4 4v30a4 4 0 0 1-4 4H5a4 4 0 0 1-4-4V13a4 4 0 0 1 4-4Z" fill="currentColor" />
-    <circle cx="29" cy="27" r="11.5" fill={FIELD.pig} />
+    <circle cx="29" cy="27" r="11.5" fill={FIELD.cow} />
   </svg>
 );
 const FRONT = "Vorderseite ins Bild halten";

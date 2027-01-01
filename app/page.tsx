@@ -35,13 +35,13 @@ export default function Start() {
   return (
     <main className="scan-wide mx-auto flex min-h-screen w-full max-w-md flex-col px-5 pb-8 sm:pt-2 lg:max-w-[1080px] lg:px-8">
       {/* gives way to the field of a result: one field per page (globals.css) */}
-      <header className={`home-field ${BLEED} relative flex h-[clamp(250px,40svh,380px)] flex-col overflow-hidden px-6 pt-6 lg:mb-10 lg:h-[300px] lg:px-10 lg:pt-10`} style={{ background: FIELD.pig }}>
+      <header className={`home-field ${BLEED} relative flex h-[clamp(270px,44svh,400px)] flex-col overflow-hidden px-6 pt-6 lg:mb-10 lg:h-[300px] lg:px-10 lg:pt-10`} style={{ background: FIELD.cow }}>
         <h1 className="relative z-10 text-[clamp(38px,12.5vw,50px)] font-extrabold leading-[0.94] tracking-[-0.025em] lg:text-[64px]">
           Tierwohl-
           <br />
           Check
         </h1>
-        <BigAnimal animal="pig" className="field-art pointer-events-none absolute bottom-5 right-1 aspect-[4/3] h-[57%] lg:bottom-0 lg:right-8 lg:aspect-auto lg:h-full lg:w-full lg:max-w-[400px]" />
+        <BigAnimal animal="cow" className="field-art pointer-events-none absolute bottom-[34px] right-1 aspect-[4/3] h-[50%] lg:bottom-0 lg:right-8 lg:aspect-auto lg:h-full lg:w-full lg:max-w-[400px]" />
       </header>
 
       {/* on wide screens the parts of the scanner become cells of this grid (`lg:contents`) */}
