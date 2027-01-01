@@ -2,10 +2,12 @@ import type { Metadata, Viewport } from "next";
 import { Gabarito } from "next/font/google";
 import "./globals.css";
 import Offline from "../components/Offline";
-import AppShell from "../components/AppShell";
-import { APP } from "../lib/app";
 import EdgeColour from "../components/EdgeColour";
 import { OG_IMAGE, SITE, SITE_NAME } from "../lib/seo";
+
+// what runs beside every page: the home screen version's part on the website, the apps' part in the apps. Chosen while
+// building, so that neither carries the other
+const Shell: () => React.ReactNode = process.env.NEXT_PUBLIC_APP ? require("../components/AppShell").default : Offline;
 
 // served by the site itself (next/font): the visitor's browser asks Google for nothing
 const gabarito = Gabarito({ subsets: ["latin"], variable: "--font-gabarito", display: "swap" });
@@ -48,7 +50,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="de-CH" data-build={process.env.NEXT_PUBLIC_BUILD} className={gabarito.variable}>
       <body className="min-h-screen font-sans">
-        {APP ? <AppShell /> : <Offline />}
+        <Shell />
         {children}
         <EdgeColour />
       </body>

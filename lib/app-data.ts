@@ -1,8 +1,10 @@
-// Only in the app: newer product data from the server, without a new version in the stores. Data only, never code.
-// scripts/app_data.mjs writes a manifest with every build, of the website and of the app. The one built in says what the app
-// has; is the server's newer, the files that differ are loaded, checked and stored in one step, else nothing changes.
-// A newer version of the app outweighs what was stored before it.
+// Only in the app: the data the pages are drawn from, and newer data from the server without a new version in the stores.
+// Data only, never code. scripts/app_data.mjs writes the files and a manifest with every build, of the website and of the
+// app. The manifest built in says what the app has; is the server's newer, the files that differ are loaded, checked and
+// stored in one step, else nothing changes. A newer version of the app outweighs what was stored before it.
+// What the app is made of stays as installed: pages, product groups, sorts, logos, and with them the code.
 import { SERVER } from "./app";
+import { CATEGORIES, STORES } from "./base";
 
 /** Raise it, and DATA_FORMAT in scripts/app_data.mjs, when older code cannot read the data any more (scripts/test_app.mjs) */
 export const DATA_FORMAT = 1;
@@ -79,12 +81,19 @@ export async function update(): Promise<"new" | "old" | "same"> {
   return Object.keys(live.files).some((name) => live.files[name][1] !== now.files[name]?.[1]) ? "new" : "same";
 }
 
-/** The entries whose value or text differs from the built in data: the built in pages do not show them */
-export async function changed(): Promise<Set<string>> {
-  const newer = await stored("scan-products.json");
-  if (!newer) return new Set();
-  const built = (await import("@/data/scan-products.json")).default as { id: string }[];
-  const before = new Map(built.map((p) => [p.id, JSON.stringify(p)]));
-  const after = JSON.parse(newer) as { id: string }[], there = new Set(after.map((p) => p.id));
-  return new Set([...after.filter((p) => before.get(p.id) !== JSON.stringify(p)), ...built.filter((p) => !there.has(p.id))].map((p) => p.id));
+/** The files the pages are made of, as in scripts/app_data.mjs; the barcode names are read when needed */
+const PAGE_DATA = ["shop-catalog.json", "scan-products.json", "scan-others.json", "elsewhere.json", "gear.json", "moved.json", "fish-gear.json"];
+
+/** Loads the data the pages are drawn from, before any of them is: the stored newer files, else the built in ones. */
+export async function ready() {
+  const loaded = await Promise.all(
+    PAGE_DATA.map(async (name) => {
+      const newer = await stored(name);
+      return [name, newer ? JSON.parse(newer) : await (await fetch(`/daten/app/${name}`)).json()] as const;
+    }),
+  );
+  const data = Object.fromEntries(loaded);
+  // an older app cannot show a shop or group added since: such entries are left out of scanner and search
+  data["scan-products.json"] = (data["scan-products.json"] as { s: string; c: string }[]).filter((p) => STORES.some((s) => s.id === p.s) && CATEGORIES.some((c) => c.id === p.c));
+  (globalThis as { __tierwohl?: object }).__tierwohl = data;
 }

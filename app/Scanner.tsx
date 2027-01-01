@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { SERVER } from "@/lib/app";
 import { readBarcode } from "@/lib/barcode";
-import { codeNames, loadOthers, loadProducts } from "@/lib/data";
+import { codeNames } from "@/lib/data";
 import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, saysVegan, packTitle, plantBrand, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import { betterElsewhere, betterOption } from "@/lib/better";
 import { PHOTO_BYTES, PHOTO_DAYS, reportMiss } from "@/lib/misses";
@@ -29,8 +29,8 @@ const A = "underline decoration-line underline-offset-2 hover:decoration-ink";
 const asGrade = (tier: string): Grade | null => (tier in GRADE_NAMES ? (tier as Grade) : null);
 /** All known articles, about 0.4 MB compressed: loaded with the first photo only. */
 const loadIndex = async () => {
-  const [products, others] = await Promise.all([loadProducts(), loadOthers()]);
-  return { products, others };
+  const [products, others] = await Promise.all([import("@/data/scan-products.json"), import("@/data/scan-others.json")]);
+  return { products: products.default as unknown as ScanProduct[], others: others.default as OtherArticles };
 };
 /** What is known about the photo; the search runs over it again when the visitor names the shop. */
 interface Found {
@@ -347,7 +347,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     <div
         key="photo"
         ref={photoRef}
-        className={`scroll-mt-3 ${done ? (offer ? "" : "sticky bottom-[max(12px,var(--bottom))] z-20 lg:static") : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : error && !result ? "mt-4 lg:mt-0" : ""} ${!beside ? "" : offer ? `lg:col-start-2 ${retry ? "lg:row-start-1" : "lg:row-start-2"}` : done ? "lg:col-span-2 lg:row-start-2 lg:mt-5 lg:max-w-[360px]" : "lg:col-start-2 lg:row-span-2 lg:row-start-1"}`}
+        className={`scroll-mt-3 ${done ? (offer ? "" : "sticky bottom-[max(12px,env(safe-area-inset-bottom))] z-20 lg:static") : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : error && !result ? "mt-4 lg:mt-0" : ""} ${!beside ? "" : offer ? `lg:col-start-2 ${retry ? "lg:row-start-1" : "lg:row-start-2"}` : done ? "lg:col-span-2 lg:row-start-2 lg:mt-5 lg:max-w-[360px]" : "lg:col-start-2 lg:row-span-2 lg:row-start-1"}`}
       >
         {live != null ? (
           <LiveCamera

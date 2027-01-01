@@ -11,13 +11,38 @@ const server = process.env.TW_SERVER ?? "https://tierwohlcheck.ch";
 /** not in the app: server routes, what is for search engines and agents, what only the website's home screen version uses */
 const LEFT_OUT = /^(app\/(api|sitemap\.ts|robots\.ts)|public\/(.*\.md|llms\.txt|recherche|daten|sw\.js|version\.json|manifest\.webmanifest|og-image\.png))($|\/)/;
 
+/**
+ * In the copy, each page that shows data becomes an empty shell that draws it on the phone (components/Live.tsx), so that
+ * newer data counts everywhere. The shells cover every group and sort of the app, also those without entries so far.
+ */
+function drawOnThePhone(work) {
+  const shell = (dir, page, params = "") => {
+    const folder = join(work, "app", dir);
+    renameSync(join(folder, "page.tsx"), join(folder, "view.tsx"));
+    writeFileSync(
+      join(folder, "page.tsx"),
+      `import Live from "@/components/Live";\n${params}export default function Page(props: { params?: Record<string, string> }) {\n  return <Live page="${page}" params={props.params} />;\n}\n`,
+    );
+  };
+  const fixed = (imports, list) => `${imports}export const dynamicParams = false;\nexport const generateStaticParams = () => ${list};\n`;
+  const base = `import { CATEGORIES, STORES } from "@/lib/base";\n`;
+  shell("", "start");
+  shell("scan", "scan");
+  shell("quellen", "quellen");
+  shell("rangliste", "overall");
+  shell("[store]", "store", fixed(base, "STORES.map((s) => ({ store: s.id }))"));
+  shell("[store]/[category]", "ranking", fixed(base, "STORES.flatMap((s) => CATEGORIES.flatMap((c) => [c.id, ...(c.sorts ?? []).map((x) => x.id)]).map((category) => ({ store: s.id, category })))"));
+  shell("rangliste/[gruppe]", "group", fixed(`${base}import { slugOf } from "@/lib/overall";\n`, "CATEGORIES.map((c) => ({ gruppe: slugOf(c) }))"));
+  const views = join(work, "lib/app-views.ts");
+  writeFileSync(views, readFileSync(views, "utf8").replaceAll('/page";', '/view";'));
+}
+
 rmSync(work, { recursive: true, force: true });
 try {
   for (const part of ["app", "components", "lib", "data", "research", "public", "package.json", "next.config.js", "tsconfig.json", "postcss.config.js", "tailwind.config.ts"])
     cpSync(join(root, part), join(work, part), { recursive: true, filter: (from) => !LEFT_OUT.test(relative(root, from).split(sep).join("/")) });
   writeAppData(work);
-  // the data files themselves are part of the scripts already, only their manifest is read
-  for (const f of ["scan-products.json", "scan-others.json"]) rmSync(join(work, "public/daten/app", f));
+  drawOnThePhone(work);
   execFileSync(process.execPath, [join(root, "node_modules/next/dist/bin/next"), "build"], { cwd: work, stdio: "inherit", env: { ...process.env, NEXT_PUBLIC_APP: "1", NEXT_PUBLIC_SERVER: server, TW_DIST: "" } });
   rmSync(out, { recursive: true, force: true });
   renameSync(join(work, "out"), out);

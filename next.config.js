@@ -10,6 +10,12 @@ const app = process.env.NEXT_PUBLIC_APP ? { output: "export", trailingSlash: tru
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   ...app,
+  // in the app the data is not part of the scripts: it is loaded first, then the pages are drawn (lib/app-data.ts)
+  webpack(config, { isServer }) {
+    if (process.env.NEXT_PUBLIC_APP && !isServer)
+      config.module.rules.push({ test: /[\\/](data|research)[\\/](shop-catalog|scan-products|scan-others|elsewhere|gear|moved|fish-gear)\.json$/, type: "javascript/auto", use: require.resolve("./lib/app-json-loader.js") });
+    return config;
+  },
   distDir: process.env.TW_DIST || ".next", // scripts/test_offline.mjs keeps two builds
   env: {
     NEXT_PUBLIC_BUILD: version.build ?? "",

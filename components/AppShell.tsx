@@ -1,50 +1,42 @@
 "use client";
-// Only in the iOS and Android app: Android's back button, newer product data from the server, and what the built in pages lack.
+// Only in the iOS and Android app: Android's back button and newer product data from the server.
 import { useEffect, useState } from "react";
 import { SERVER } from "../lib/app";
 
-const online = (path: string, hash = "") => SERVER + path.replace(/(?<=.)\/$/, "") + hash;
-
 export default function AppShell() {
+  /** the server's data can only be read by a newer version of the app */
   const [old, setOld] = useState(false);
-  /** newer data is in use; the ranking pages are still those of the installed version */
-  const [newer, setNewer] = useState("");
 
   useEffect(() => {
     // asked of process.env right here, so that the website's build leaves out what this loads
     if (!process.env.NEXT_PUBLIC_APP) return;
-    const data = import("../lib/app-data");
-    let ids = new Set<string>(), over = false, busy = false;
-    const look = async () => setNewerThan((ids = await (await data).changed()));
-    const setNewerThan = (set: Set<string>) => {
-      const path = location.pathname;
-      if (!over) setNewer(set.size && !["/", "/scan/", "/datenschutz/"].includes(path) ? online(path) : "");
+    let over = false, busy = false, waiting = false;
+    // Newer data never changes the page on the screen: it counts from the next page on, which is then loaded anew.
+    // Not while a scan or a search stands there, that would be lost.
+    const next = (e: MouseEvent) => {
+      const a = (e.target as Element).closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!waiting || !a || a.target || a.origin !== location.origin || a.pathname === location.pathname) return;
+      if (document.querySelector("[data-scan]") || [...document.querySelectorAll("input")].some((i) => i.type !== "file" && i.value)) return;
+      e.preventDefault();
+      e.stopPropagation();
+      location.assign(a.href);
     };
     async function check() {
       if (busy) return;
       busy = true;
       try {
-        const got = await (await data).update();
-        if (!over) setOld(got === "old");
+        const got = await (await import("../lib/app-data")).update();
+        if (!over) {
+          setOld(got === "old");
+          waiting ||= got === "new";
+        }
       } catch {
         // without a network: what is there stays
       }
-      await look().catch(() => {});
       busy = false;
     }
     void check();
     const seen = () => document.visibilityState === "visible" && void check();
-    const moved = () => requestAnimationFrame(() => setNewerThan(ids));
-    // a card that changed since this version: shown by the website, not by the built in page
-    const click = (e: MouseEvent) => {
-      const a = (e.target as Element).closest?.("a[href]") as HTMLAnchorElement | null;
-      if (a && a.origin === location.origin && ids.has(decodeURIComponent(a.hash.slice(1)))) {
-        e.preventDefault();
-        e.stopPropagation();
-        window.open(online(a.pathname, a.hash), "_blank");
-      }
-      moved();
-    };
     // a photo or logo added since: from the server
     const missing = (e: Event) => {
       const img = e.target as HTMLImageElement;
@@ -52,9 +44,8 @@ export default function AppShell() {
     };
     document.addEventListener("visibilitychange", seen);
     addEventListener("online", seen);
-    addEventListener("popstate", moved);
-    addEventListener("click", click, true);
     addEventListener("error", missing, true);
+    addEventListener("click", next, true);
 
     // as in a browser: back one page; on the first one the app goes to the background
     const back = import("@capacitor/app").then(({ App }) => App.addListener("backButton", ({ canGoBack }) => (canGoBack ? history.back() : void App.minimizeApp())));
@@ -63,29 +54,23 @@ export default function AppShell() {
       over = true;
       document.removeEventListener("visibilitychange", seen);
       removeEventListener("online", seen);
-      removeEventListener("popstate", moved);
-      removeEventListener("click", click, true);
       removeEventListener("error", missing, true);
+      removeEventListener("click", next, true);
       void back.then((l) => l.remove()).catch(() => {});
     };
   }, []);
 
-  const line = "block bg-ink px-4 py-2 text-center text-[14px] text-paper";
+  // styles of its own, not utility classes: the website's style sheet would get them too
+  const strip = (edge: "top" | "bottom"): React.CSSProperties => ({ position: "fixed", insetInline: 0, [edge]: 0, height: `env(safe-area-inset-${edge})`, background: "#fff", zIndex: 50, pointerEvents: "none" });
   return (
     <>
-      <div id="status-bar" aria-hidden className="pointer-events-none fixed inset-x-0 top-0 z-50 h-[var(--top)] bg-white" />
+      <div id="status-bar" aria-hidden style={strip("top")} />
       {/* Android's buttons and the iPhone's home bar: the page does not show through behind them */}
-      <div aria-hidden className="pointer-events-none fixed inset-x-0 bottom-0 z-50 h-[var(--bottom)] bg-white" />
-      {old ? (
-        <p role="status" className={line}>
+      <div aria-hidden style={strip("bottom")} />
+      {old && (
+        <p role="status" style={{ background: "var(--ink)", color: "#fff", padding: "8px 16px", textAlign: "center", fontSize: 14 }}>
           Bitte die App aktualisieren, sonst bleiben die Werte alt.
         </p>
-      ) : (
-        newer && (
-          <a href={newer} target="_blank" rel="noreferrer" className={line}>
-            Neuere Werte auf <span className="underline">tierwohlcheck.ch</span>
-          </a>
-        )
       )}
     </>
   );

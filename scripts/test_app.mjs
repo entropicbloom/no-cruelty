@@ -26,8 +26,9 @@ const products = JSON.parse(readFileSync("data/scan-products.json", "utf8"));
 const SERVER = 34990, WEB = 34991, DIR = ".app-test";
 const tmp = mkdtempSync(join(tmpdir(), "tw-app-"));
 /** what the server publishes: null: the manifest built into the app */
-let published = null;
+let published = null, down = false;
 const server = http.createServer((req, res) => {
+  if (down) return void req.socket.destroy();
   if (req.url.startsWith("/api/")) {
     const up = http.request({ port: WEB, path: req.url, method: req.method, headers: { ...req.headers, host: `localhost:${WEB}` } }, (r) => (res.writeHead(r.statusCode, r.headers), r.pipe(res)));
     up.on("error", () => res.destroy());
@@ -38,14 +39,18 @@ const server = http.createServer((req, res) => {
   if (req.url === "/daten/app/manifest.json") return send(published ? JSON.stringify(published.manifest) : readFileSync(join(DIR, "daten/app/manifest.json")));
   send(published?.files[req.url]);
 });
-/** newer data: `edit` changes the index */
+/** newer data: `edit` changes the search index and the catalog the pages are drawn from */
 function publish(edit, { format = DATA_FORMAT, broken = false, made = "2999-01-01" } = {}) {
   const manifest = JSON.parse(readFileSync(join(DIR, "daten/app/manifest.json"), "utf8"));
-  const list = structuredClone(products);
-  edit(list);
-  const text = JSON.stringify(list), path = "/daten/app/scan-products.json";
-  manifest.files["scan-products.json"] = [path, hash(text)];
-  published = { manifest: { ...manifest, format, made }, files: { [path]: broken ? text.slice(0, -10) : text } };
+  const data = { index: structuredClone(products), catalog: JSON.parse(readFileSync("data/shop-catalog.json", "utf8")) };
+  edit(data);
+  const files = {};
+  for (const [name, value] of [["scan-products.json", data.index], ["shop-catalog.json", data.catalog]]) {
+    const text = JSON.stringify(value), path = `/daten/app/${name}`;
+    manifest.files[name] = [path, hash(text)];
+    files[path] = broken ? text.slice(0, -10) : text;
+  }
+  published = { manifest: { ...manifest, format, made }, files };
 }
 
 let web, context, browser;
@@ -85,8 +90,7 @@ try {
   browser = await chromium.launch({ channel: "chrome", args: ["--disable-features=LocalNetworkAccessChecks,BlockInsecurePrivateNetworkRequests,PrivateNetworkAccessSendPreflights"] });
   context = await browser.newContext({ viewport: { width: 390, height: 664 }, isMobile: true, hasTouch: true, locale: "de-CH" });
   await serveApp(context, DIR);
-  const opened = [], errors = [];
-  await context.addInitScript(() => (window.open = (u) => void (window.__opened = [...(window.__opened ?? []), String(u)])));
+  const errors = [];
   const page = await context.newPage();
   page.on("pageerror", (e) => errors.push(e.message));
   const until = async (what, f, ms = 15000) => { const end = Date.now() + ms; while (Date.now() < end) { const v = await f().catch(() => false); if (v) return v; await new Promise((d) => setTimeout(d, 200)); } assert.fail(`nicht eingetreten: ${what}`); };
@@ -101,46 +105,104 @@ try {
   assert(!(await page.evaluate(() => navigator.serviceWorker.getRegistration())), "kein Service Worker in der App");
   ok("Seiten werden auch direkt und nach dem Neuladen gefunden");
 
-  // an entry with a number, found by a word of its own
-  const one = products.find((p) => !p.gone && p.k === "direct" && p.s === "coop" && p.c === "eggs");
+  // back from a product: the list is there at once, where it was scrolled
+  await page.goto(`${APP_URL}/coop`);
+  await page.getByRole("link", { name: /^Eier/ }).first().click();
+  await until("Liste", async () => new URL(page.url()).pathname === "/coop/eggs/" && /Eier/.test(await page.innerText("h1")));
+  await page.goto(`${APP_URL}/rangliste`);
+  await page.locator('a[href^="/rangliste/"]').first().waitFor();
+  await page.evaluate(() => scrollTo(0, 900));
+  await page.waitForTimeout(500);
+  // clicked in the page: Playwright's click would scroll first
+  await page.evaluate(() => document.querySelectorAll('a[href^="/rangliste/"]')[12].click());
+  await until("Gruppe", async () => new URL(page.url()).pathname.split("/").filter(Boolean).length === 2);
+  await page.goBack();
+  await until("zurück an dieselbe Stelle", async () => Math.abs((await page.evaluate(() => scrollY)) - 900) < 120);
+  ok("zurück zur Liste an dieselbe Stelle");
+
+  // two entries with different numbers, named by the store alone
+  const [one, two] = [...new Map(products.filter((p) => !p.gone && p.k === "direct" && p.s === "coop" && p.c === "eggs" && !/Region/.test(p.l)).map((p) => [p.p, p])).values()].sort((x, y) => x.p - y.p);
+  assert(one && two);
   const search = async (words) => {
     await page.goto(`${APP_URL}/`);
     await page.locator("main input:not([type=file])").first().fill(words);
-    await until("Treffer", async () => (await page.locator('ul[aria-label="Treffer"] li').count()) > 0);
-    return page.locator('ul[aria-label="Treffer"]').innerText();
+    await page.waitForTimeout(1200);
+    return (await page.locator('ul[aria-label="Treffer"]').allInnerTexts()).join();
   };
-  const NEW = "Neuer Name Zebraei";
-  const rename = (list) => Object.assign(list.find((p) => p.id === one.id), { l: NEW, n: [NEW] });
+  const shown = () => page.evaluate(() => [...document.querySelectorAll("main [id]")].map((e) => e.id));
+  const list = async (path = "/coop/eggs") => {
+    await page.goto(APP_URL + path);
+    await until("Liste", async () => (await page.locator("main h1").count()) > 0);
+    await page.waitForTimeout(500);
+    return shown();
+  };
+  const value = (id) => page.evaluate((id) => document.getElementById(id)?.innerText, id);
+  const start = async () => {
+    await page.goto(`${APP_URL}/`);
+    await page.waitForTimeout(2500);
+  };
+  const before = await list(), beforeValue = await value(two.id);
+  assert(before.indexOf(one.id) >= 0 && before.indexOf(one.id) < before.indexOf(two.id));
 
-  publish(rename, { broken: true });
-  await page.goto(`${APP_URL}/`);
-  await page.waitForTimeout(2000);
-  assert.doesNotMatch(await search(one.l), /Zebraei/);
-  ok("halb geladene Daten zählen nicht");
+  /** the worse of the two becomes the best, the better one leaves, a new one joins */
+  const change = ({ index, catalog }) => {
+    const item = (id) => catalog.items.find((i) => i.id === id);
+    Object.assign(item(two.id), { points: 1, label: "Zebraei" });
+    Object.assign(index.find((p) => p.id === two.id), { p: 1, n: ["Zebraei"], l: "Zebraei" });
+    catalog.items.push({ ...item(two.id), id: "neu-zebra", label: "Zweites Zebraei", points: 2 });
+    catalog.items = catalog.items.filter((i) => i.id !== one.id);
+    index.splice(index.findIndex((p) => p.id === one.id), 1);
+  };
+  const checkNew = async () => {
+    const ids = await list();
+    assert(ids.includes("neu-zebra"), "neues Produkt fehlt");
+    assert(!ids.includes(one.id), "entferntes Produkt steht noch da");
+    assert.equal(ids[0], two.id, "Reihenfolge");
+    assert.notEqual(await value(two.id), beforeValue);
+    assert.match(await value(two.id), /98/);
+  };
 
-  publish(rename);
-  await page.goto(`${APP_URL}/`);
-  await page.waitForTimeout(2000);
+  publish(change, { broken: true });
+  await start();
+  assert.deepEqual(await list(), before);
+  ok("kaputte Antwort: es bleibt alles, wie es war");
+
+  // the update arrives while a list is on the screen
+  published = null;
+  await list();
+  publish(change);
+  await page.evaluate(() => dispatchEvent(new Event("online")));
+  await page.waitForTimeout(2500);
+  assert.deepEqual(await shown(), before);
+  await page.getByRole("link", { name: /Eier in allen fünf Läden/ }).click();
+  await until("nächste Seite", async () => /Zebraei/.test(await text()));
+  ok("neuere Daten sortieren nichts unter dem Finger um und gelten ab der nächsten Seite");
+  await checkNew();
   assert.match(await search("Zebraei"), /Zebraei/);
-  ok("neuere Daten vom Server gelten in der Suche");
-
-  await page.locator('ul[aria-label="Treffer"] a').first().click();
-  await until("Webseite", async () => (await page.evaluate(() => window.__opened))?.[0] === `http://localhost:${SERVER}/coop/eggs#${one.id}`);
-  await page.goto(`${APP_URL}/coop/eggs`);
-  await until("Hinweis", async () => /Neuere Werte auf/.test(await text()));
-  ok("geänderte Einträge führen auf die Webseite, die Ranglisten sagen es");
+  ok("geänderter Wert, neues und entferntes Produkt, neue Reihenfolge");
 
   published = null;
-  await page.goto(`${APP_URL}/`);
-  assert.match(await search("Zebraei"), /Zebraei/);
+  await start();
+  await checkNew();
   ok("ein älterer Stand auf dem Server ersetzt den neueren nicht");
 
+  down = true;
+  await start();
+  await checkNew();
+  ok("ohne Netz: der neuste gespeicherte Stand, gleich beim Öffnen");
+  const fresh = await browser.newContext({ viewport: { width: 390, height: 664 } });
+  await serveApp(fresh, DIR);
+  const first = await fresh.newPage();
+  await first.goto(`${APP_URL}/coop/eggs`);
+  await first.locator("main h1").waitFor();
+  assert.deepEqual(await first.evaluate(() => [...document.querySelectorAll("main [id]")].map((e) => e.id)), before);
+  await fresh.close();
+  down = false;
+  ok("erster Start ohne Netz: die eingebauten Daten");
+
   publish(() => {}, { made: "2999-02-01" });
-  await page.goto(`${APP_URL}/`);
-  await page.waitForTimeout(2000);
-  await page.goto(`${APP_URL}/coop/eggs`);
-  await page.waitForTimeout(1000);
-  assert.doesNotMatch(await text(), /Neuere Werte auf/);
+  await start();
+  assert.deepEqual(await list(), before);
   ok("zurück zum früheren Stand");
 
   publish(() => {}, { format: DATA_FORMAT + 1, made: "2999-03-01" });
