@@ -631,7 +631,11 @@ function AddCode({ code, product, shop }: { code: string; product: string; shop:
       </p>
     );
   return (
-    <div className="flex flex-col gap-2">
+    <div className="flex flex-col gap-1.5">
+      {/* above the button, so that it is read first; the number is printed under the bars: it shows whether this is the same pack */}
+      <p id={why} className="px-1 text-center text-[13.5px] leading-snug text-muted">
+        Gehört {code} zu diesem Produkt?
+      </p>
       <button
         type="button"
         onClick={() => void send()}
@@ -643,10 +647,11 @@ function AddCode({ code, product, shop }: { code: string; product: string; shop:
         <BarcodeIcon />
         {state === "sending" ? "Wird geschickt" : state === "failed" ? "Nochmals schicken" : "Strichcode ergänzen"}
       </button>
-      {/* the number is printed under the bars: it shows whether this is the same pack */}
-      <p id={why} role={state === "failed" ? "alert" : undefined} className="px-1 text-center text-[13.5px] leading-snug text-muted">
-        {state === "failed" ? "Das Schicken ging nicht." : `Gehört ${code} zu diesem Produkt?`}
-      </p>
+      {state === "failed" && (
+        <p role="alert" className="px-1 text-center text-[13.5px] leading-snug text-muted">
+          Das Schicken ging nicht.
+        </p>
+      )}
     </div>
   );
 }

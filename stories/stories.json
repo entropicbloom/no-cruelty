@@ -148,7 +148,10 @@
     {"siehtNicht": ["Strichcode ergänzen"]},
     {"foto": "optigal-brust"},
     {"sieht": ["Optigal Pouletbrust geschnitten", "44"]},
-    {"reihenfolge": ["Mehr zu diesem Produkt", "Strichcode ergänzen", "Gehört 4012345678901 zu diesem Produkt?", "Nächstes Produkt"]},
+    {"reihenfolge": ["Mehr zu diesem Produkt", "Gehört 4012345678901 zu diesem Produkt?", "Strichcode ergänzen", "Nächstes Produkt"]},
+    {"scrolle": 420},
+    {"ganzImBild": "[data-add]"},
+    {"untereinander": ["[data-add] button", "main button:has-text(\"Nächstes Produkt\")"]},
     {"tippe": "Strichcode ergänzen"},
     {"sieht": ["Danke! Wir prüfen es."]},
     {"siehtNicht": ["Strichcode ergänzen", "Gehört 4012345678901"]}
