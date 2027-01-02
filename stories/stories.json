@@ -1,5 +1,9 @@
 {
  "photos": {
+    "eigen-mozzarella": "lokal:migros-mbudget-mozzarella-stange-7613269772958.jpg",
+    "eigen-feta": "lokal:migros-bio-feta-hinten-7623186463235.jpg",
+    "eigen-riomare": "lokal:migros-riomare-messicana-hinten-8004030026018.jpg",
+    "eigen-emmi": "lokal:migros-emmi-luzerner-rahmkaese-5x27g-hinten-7610900081196.jpg",
    "bell-bratwurst": "https://images.openfoodfacts.org/images/products/761/016/229/0275/front_fr.15.full.jpg",
    "cervelas-coop": "https://images.openfoodfacts.org/images/products/761/082/765/8181/front_en.59.full.jpg",
    "eier-coop": "https://images.openfoodfacts.org/images/products/761/080/712/5832/front_fr.55.full.jpg",
@@ -200,6 +204,11 @@
     {"id": "kamera-start", "geschichte": "Ich tippe auf «Packung scannen». Das Kamerafenster ist sofort ganz im Bild.", "steps": [{"kamera": "Packung scannen"}, {"ganzImBild": "[aria-label=\"Kamera\"]"}]},
     {"id": "kamera-gescrollt", "geschichte": "Ich habe die Seite schon etwas nach unten geschoben und tippe auf «Packung scannen».", "steps": [{"scrolle": 150}, {"kamera": "Packung scannen"}, {"ganzImBild": "[aria-label=\"Kamera\"]"}]},
     {"id": "kamera-naechstes", "geschichte": "Nach einem Ergebnis scanne ich gleich das nächste Produkt.", "steps": [{"strichcode": "7624841978583"}, {"scrolle": 400}, {"kamera": "Nächstes Produkt"}, {"ganzImBild": "[aria-label=\"Kamera\"]"}]},
-    {"id": "kamera-breit", "screen": "wide", "geschichte": "Am Laptop öffne ich die Kamera.", "steps": [{"kamera": "Packung scannen"}, {"ganzImBild": "[aria-label=\"Kamera\"]"}]}
+    {"id": "kamera-breit", "screen": "wide", "geschichte": "Am Laptop öffne ich die Kamera.", "steps": [{"kamera": "Packung scannen"}, {"ganzImBild": "[aria-label=\"Kamera\"]"}]},
+    {"id": "foto-mozzarella", "geschichte": "Ich fotografiere die M-Budget Mozzarella im Laden, mit Spiegelungen.", "steps": [{"foto": "eigen-mozzarella"}, {"sieht": ["M-Budget Mozzarella", "28"]}]},
+    {"id": "foto-feta", "geschichte": "Ich fotografiere die Rückseite vom Migros Bio Feta.", "steps": [{"foto": "eigen-feta"}, {"sieht": ["Migros Bio Feta"]}, {"siehtNicht": ["von 100"]}, {"tippe": "Mehr zu diesem Produkt"}, {"sieht": ["87 Prozent Schafmilch", "GR-BIO-01"]}]},
+    {"id": "foto-riomare", "geschichte": "Ich fotografiere die Rückseite vom Rio Mare Thunfischsalat Messicana.", "steps": [{"foto": "eigen-riomare"}, {"sieht": ["Rio Mare Insalatissime Messicana", "Wildfang", "Ringwaden"]}]},
+    {"id": "foto-emmi", "geschichte": "Ich fotografiere die Rückseite vom Emmi Rahmkäse.", "steps": [{"foto": "eigen-emmi"}, {"sieht": ["Emmi Luzerner Rahmkäse", "28"]}]},
+    {"id": "messicana-strichcode", "geschichte": "Ich scanne den Strichcode vom Rio Mare Thunfischsalat Messicana.", "steps": [{"strichcode": "8004030026018"}, {"sieht": ["Rio Mare Insalatissime Messicana", "Wildfang", "Ringwaden"]}, {"tippe": "Mehr zu diesem Produkt"}, {"sieht": ["MSC-C-53440", "fotografiert am 02.01.2027", "nennen die Angel"]}]}
   ]
 }

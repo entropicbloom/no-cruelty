@@ -17,11 +17,15 @@ const { photos, stories } = JSON.parse(readFileSync(join(here, "stories.json"), 
 const cache = join(homedir(), ".cache", "tierwohl-stories"), out = join(here, "out");
 mkdirSync(cache, { recursive: true });
 mkdirSync(out, { recursive: true });
+// Francesco's own photos («lokal:<file>»): not in git, the repository is public. Stories with them are skipped without the folder.
+const OWN = process.env.TIERWOHL_TESTFOTOS ?? join(homedir(), "Documents", "repos", "no-cruelty-testfotos");
+const ownFile = (name) => (photos[name]?.startsWith("lokal:") ? join(OWN, photos[name].slice(6)) : null);
 const SHOPS = { migros: "Migros", coop: "Coop", aldi: "Aldi", lidl: "Lidl", denner: "Denner" };
 const plain = (s) => s.replace(/\u00ad/g, "").replace(/\s+/g, " ").toLowerCase();
 
 /** The pack photo, kept after the first download */
 async function photoFile(name) {
+  if (ownFile(name)) return ownFile(name);
   const file = join(cache, `${name}.jpg`);
   if (!existsSync(file)) {
     const res = await fetch(photos[name], { signal: AbortSignal.timeout(180000) });
@@ -72,6 +76,13 @@ async function play(browser, story) {
   }
   const page = await context.newPage(), wrong = [];
   let allowed = false, replies = null, sending = "ok";
+  // an own photo never goes to the model: it is read on the phone, or the story fails
+  if (story.steps.some((s) => s.foto && ownFile(s.foto))) {
+    await context.route(/\/api\/(identify|choose)$/, (route) => {
+      wrong.push("das Foto wurde nicht auf dem Gerät gelesen (nicht an das Modell geschickt)");
+      return route.abort();
+    });
+  }
   page.on("pageerror", (e) => wrong.push(`Fehler in der Seite: ${e.message}`));
   page.on("response", (r) => r.status() >= 400 && !allowed && wrong.push(`${r.status()} ${r.url()}`));
   const json = (route, status, body) => route.fulfill({ status, contentType: "application/json", body: JSON.stringify(body) });
@@ -155,9 +166,14 @@ async function play(browser, story) {
 }
 
 const browser = await chromium.launch({ channel: "chrome", args: ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"] });
-let bad = 0, count = 0;
+let bad = 0, count = 0, skipped = 0;
 for (const story of stories) {
   if (only.length && !only.some((w) => story.id.includes(w))) continue;
+  if (story.steps.some((s) => s.foto && ownFile(s.foto) && !existsSync(ownFile(s.foto)))) {
+    console.log(`– ${story.id}: übersprungen, Testfoto fehlt in ${OWN}`);
+    skipped++;
+    continue;
+  }
   count++;
   const wrong = await play(browser, story).catch((e) => [e.message.split("\n")[0]]);
   console.log(`${wrong.length ? "✗" : "✓"} ${story.id}: ${story.geschichte}`);
@@ -165,5 +181,5 @@ for (const story of stories) {
   if (wrong.length) bad++;
 }
 await browser.close();
-console.log(`\n${count - bad} von ${count} gut (${BASE}${live ? ", Fotos neu gelesen" : ""})`);
+console.log(`\n${count - bad} von ${count} gut${skipped ? `, ${skipped} übersprungen` : ""} (${BASE}${live ? ", Fotos neu gelesen" : ""})`);
 process.exit(bad ? 1 : 0);

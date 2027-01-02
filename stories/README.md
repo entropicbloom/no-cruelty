@@ -45,3 +45,5 @@ A value in a story can change when the ratings are updated. Then check the new v
 ## Photos
 
 From Open Food Facts, taken by its contributors, CC BY-SA 3.0. They are not in git: the runner loads each one once into `~/.cache/tierwohl-stories`. Photos sent to us by visitors never belong here.
+
+Photos listed as `lokal:<file>` are Francesco's own, taken in the shop. They are read from `~/Documents/repos/no-cruelty-testfotos` (or `TIERWOHL_TESTFOTOS`), stay outside git because the repository is public, and are never sent to the model: they have to be readable on the phone. Without the folder their stories are skipped.
