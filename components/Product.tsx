@@ -71,6 +71,7 @@ export default function ProductView({ p, article, chosen, at, offer, others, why
   const shown = shownStanding(at, offer), sure = p.k !== "floor" && p.k !== "estimate" && !p.gone;
   const pair = !!offer && offer.p != null && p.p != null && !p.gone;
   const shop = getStore(p.s)!.name, said = shown && !offer && standingText(shown, shop, sure, welfareScore(p.p!));
+  const view = at?.view ?? pageOf(p, article);
   const catching = p.x && gear[p.x as keyof typeof gear];
   return (
     <>
@@ -96,7 +97,9 @@ export default function ProductView({ p, article, chosen, at, offer, others, why
             </a>
           </p>
         )}
-        {!p.gone && <More p={p} at={at} why={why} unfolded={!!back}>{shown && <Position at={shown} store={p.s} value={welfareScore(p.p!)} sure={sure} animal={ratedAnimal(p.c, p.sp, p.k)} quiet={!!said} />}</More>}
+        {/* the others, should the alternative be sold out; on its own page the button at the top leads there */}
+        {!back && !p.gone && <AllOf store={p.s} view={view} name={getView(view)!.name} />}
+        {!p.gone && <More p={p} why={why} unfolded={!!back}>{shown && <Position at={shown} store={p.s} value={welfareScore(p.p!)} sure={sure} animal={ratedAnimal(p.c, p.sp, p.k)} quiet={!!said} />}</More>}
       </div>
     </>
   );
@@ -105,10 +108,10 @@ export default function ProductView({ p, article, chosen, at, offer, others, why
 const HEAD = "px-4 text-[15px] font-medium text-muted";
 
 /** Folded: first the short part, the comparison, then the long one, the reasons (user, 2027-01-02) */
-function More({ p, at, why: known, unfolded = false, children }: { /** coming from a list one has time to read, after a scan one stands in the shop (user, 2027-01-02) */ unfolded?: boolean; p: ScanProduct; at: Against["at"]; why?: Why; /** the line with all values */ children: React.ReactNode }) {
+function More({ p, why: known, unfolded = false, children }: { /** coming from a list one has time to read, after a scan one stands in the shop (user, 2027-01-02) */ unfolded?: boolean; p: ScanProduct; why?: Why; /** the line with all values */ children: React.ReactNode }) {
   const [open, setOpen] = useState(unfolded);
   const loaded = useProduct(open && !known ? p.id : null);
-  const why = known ?? (loaded && loaded !== "failed" ? loaded : undefined), view = at?.view ?? pageOf(p);
+  const why = known ?? (loaded && loaded !== "failed" ? loaded : undefined);
   return (
     <details open={open} className="group/more border-t border-line" onToggle={(e) => e.target === e.currentTarget && setOpen(e.currentTarget.open)}>
       <summary className="flex min-h-[52px] cursor-pointer items-center justify-between gap-3 px-4 py-3 text-[16px] font-medium">
@@ -117,9 +120,7 @@ function More({ p, at, why: known, unfolded = false, children }: { /** coming fr
       </summary>
       {children && <h3 className={`${HEAD} pt-1`}>Im Vergleich</h3>}
       {children}
-      {/* on its own page the button at the top leads there */}
-      {!unfolded && <AllOf store={p.s} view={view} name={getView(view)!.name} />}
-      <div className={`pb-4 ${unfolded && !children ? "pt-1" : "border-t border-line pt-4"}`}>
+      <div className={`pb-4 ${children ? "border-t border-line pt-4" : "pt-1"}`}>
         <h3 className={`${HEAD} mb-1.5`}>{p.f ? "Warum diese Zeichen" : p.p != null && p.k !== "none" ? "Warum dieser Wert" : "Angaben und Quellen"}</h3>
         <div className="px-4">{why ? <Reasons {...why} /> : loaded === "failed" ? <p className="text-[14.5px] text-muted">Dafür braucht es eine Verbindung.</p> : <p className="min-h-[120px]" />}</div>
       </div>

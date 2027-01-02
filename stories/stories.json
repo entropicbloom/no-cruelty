@@ -23,6 +23,7 @@
   {"id": "eier-verkehrt", "geschichte": "Ich fotografiere eine Eierschachtel verkehrt herum, ohne Laden. Der Strichcode ist im Bild.", "steps": [
     {"foto": "eier-coop"},
     {"sieht": ["Naturafarm Freilandeier", "76", "Alternative bei Coop", "Naturaplan Bio Eier"]},
+    {"sieht": ["Zur Liste Eier bei Coop"]},
     {"siehtNicht": ["Im Vergleich"]}
   ]},
   {"id": "bratwurst-aktion", "geschichte": "Bei Coop ist die Bell-Bratwurst in Aktion. Ich will wissen, ob es etwas Besseres gibt.", "steps": [
@@ -45,7 +46,7 @@
     {"foto": "optigal-brust"},
     {"sieht": ["Optigal Pouletbrust geschnitten", "44", "Migros Bio Pouletbrust"]},
     {"tippe": "Mehr zu diesem Produkt"},
-    {"reihenfolge": ["Im Vergleich", "Zur Liste", "Warum dieser Wert", "laut "]}
+    {"reihenfolge": ["Alternative bei", "Zur Liste", "Mehr zu diesem Produkt", "Im Vergleich", "Warum dieser Wert", "laut "]}
   ]},
   {"id": "liste-produkt", "geschichte": "Ich schaue die Salami der Migros durch, tippe eine an, dann die Alternative, und gehe zurück zur Liste.", "steps": [
     {"oeffne": "/migros/salami"},
