@@ -1,5 +1,5 @@
 // The list of what was not found, in Cloudflare D1 (binding DB). The tables make themselves on the first report.
-import { PHOTO_DAYS, PHOTO_MAX, type Miss, type SentPhoto } from "./misses";
+import { PHOTO_DAYS, PHOTO_MAX, type CodeLink, type Miss, type SentPhoto } from "./misses";
 
 /** The part of D1 used here */
 export interface Database {
@@ -23,6 +23,8 @@ export const SCHEMA = [
   "CREATE TABLE IF NOT EXISTS photos (id INTEGER PRIMARY KEY AUTOINCREMENT, day TEXT NOT NULL, shop TEXT NOT NULL, code TEXT NOT NULL, brand TEXT NOT NULL, name TEXT NOT NULL, number TEXT NOT NULL, image BLOB NOT NULL)",
   "CREATE TABLE IF NOT EXISTS photo_days (day TEXT PRIMARY KEY, n INTEGER NOT NULL)",
   "CREATE TABLE IF NOT EXISTS reads (key TEXT PRIMARY KEY, n INTEGER NOT NULL)",
+  "CREATE TABLE IF NOT EXISTS links (code TEXT NOT NULL, product TEXT NOT NULL, shop TEXT NOT NULL, first TEXT NOT NULL, last TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (code, product, shop))",
+  "CREATE TABLE IF NOT EXISTS link_days (day TEXT PRIMARY KEY, n INTEGER NOT NULL)",
 ];
 /** Photos taken per day, from everyone together */
 export const PHOTOS_PER_DAY = 20;
@@ -99,6 +101,22 @@ async function save(db: Database, miss: Miss, key: string, day: string): Promise
   await db.prepare(`DELETE FROM ${table} WHERE rowid IN (SELECT rowid FROM ${table} ORDER BY n DESC, last DESC LIMIT -1 OFFSET ?1)`).bind(MAX_ROWS).run();
   await db.prepare("DELETE FROM days WHERE day < ?1").bind(day).run();
   return true;
+}
+
+/** A proposed code for an entry. It is only a proposal: nothing reads this table but scripts/misses.py. false: the day is full */
+export async function saveLink(db: Database, link: CodeLink, day: string): Promise<boolean> {
+  await purgePhotos(db, day);
+  return withTables(db, async () => {
+    const today = await db.prepare("INSERT INTO link_days (day, n) VALUES (?1, 1) ON CONFLICT (day) DO UPDATE SET n = n + 1 WHERE n < ?2 RETURNING n").bind(day, PER_DAY).first<{ n: number }>();
+    if (!today) return false;
+    await db
+      .prepare("INSERT INTO links (code, product, shop, first, last, n) VALUES (?1, ?2, ?3, ?4, ?4, 1) ON CONFLICT (code, product, shop) DO UPDATE SET n = n + 1, last = ?4")
+      .bind(link.code, link.product, link.shop, day)
+      .run();
+    await db.prepare("DELETE FROM links WHERE rowid IN (SELECT rowid FROM links ORDER BY n DESC, last DESC LIMIT -1 OFFSET ?1)").bind(MAX_ROWS).run();
+    await db.prepare("DELETE FROM link_days WHERE day < ?1").bind(day).run();
+    return true;
+  });
 }
 
 /** Photos the model reads per day, for everyone together: what an abuser can cost at most (about 0.018 dollars each) */

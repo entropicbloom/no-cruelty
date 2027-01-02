@@ -148,6 +148,9 @@ async function play(browser, story) {
       // the lower part of a phone is covered while typing
       const box = await page.locator("main").getByText(value, { exact: false }).first().boundingBox();
       if (!box || box.y < 0 || box.y + box.height > 340) wrong.push(`«${value}» liegt unter der Tastatur (y ${Math.round(box?.y ?? -1)})`);
+    } else if (what === "untereinander") {
+      const [a, b] = await Promise.all(value.map((s) => page.locator(s).first().boundingBox()));
+      if (!a || !b || a.y + a.height > b.y) wrong.push(`${value.join(" steht nicht über ")}`);
     } else if (what === "getrennt") {
       const hit = await page.evaluate(([a, b]) => {
         const range = document.createRange();
@@ -157,7 +160,7 @@ async function play(browser, story) {
       }, value);
       if (hit) wrong.push(`${value.join(" und ")} berühren sich`);
     } else throw new Error(`${story.id}: unbekannter Schritt ${what}`);
-    if (!/^(sieht|siehtNicht|reihenfolge|ueberTastatur|getrennt|netz|ganzImBild)$/.test(what)) {
+    if (!/^(sieht|siehtNicht|reihenfolge|ueberTastatur|getrennt|netz|ganzImBild|untereinander)$/.test(what)) {
       await shot();
       if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) wrong.push("die Seite ist breiter als der Bildschirm");
     }

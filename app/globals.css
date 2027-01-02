@@ -60,6 +60,8 @@ main:has([data-scan]) .home-field a { background: theme("colors.soft"); }
 /* A result on a wide screen: the field on the left, what belongs to it beside it; the search moves below both. */
 @media (min-width: 1024px) {
   main:has([data-result]) .start-search { grid-row: 4; margin-top: 16px; }
+  /* «Strichcode ergänzen» takes a row of its own above the next button */
+  main:has([data-add]) .start-search { grid-row: 5; }
   /* nothing found: the field on the left over all rows, the two buttons beside it */
   main:has([data-empty]) .start-search { grid-row: 6; }
   main.scan-wide:has([data-result]) .answer div:has(.result-field) { display: flow-root; }

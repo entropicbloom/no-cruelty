@@ -9,11 +9,11 @@ import ts from "typescript";
 const tmp = mkdtempSync(join(tmpdir(), "tierwohl-misses-"));
 try {
   writeFileSync(join(tmp, "taxonomy.json"), readFileSync("lib/taxonomy.json"));
-  for (const f of ["base", "products", "misses"]) {
+  for (const f of ["base", "products", "misses", "misses-db"]) {
     const js = ts.transpileModule(readFileSync(`lib/${f}.ts`, "utf8"), { compilerOptions: { module: "ESNext", target: "ES2022" } }).outputText;
-    writeFileSync(join(tmp, `${f}.mjs`), js.replace(/from "\.\/(base|products)"/g, 'from "./$1.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
+    writeFileSync(join(tmp, `${f}.mjs`), js.replace(/from "\.\/(base|products|misses)"/g, 'from "./$1.mjs"').replace('from "./taxonomy.json"', 'from "./taxonomy.json" with { type: "json" }'));
   }
-  const { codeKey, parseMiss, parsePhoto, stripJpeg, PHOTO_BYTES } = await import(pathToFileURL(join(tmp, "misses.mjs")).href);
+  const { codeKey, linkableCode, parseLink, parseMiss, parsePhoto, stripJpeg, PHOTO_BYTES } = await import(pathToFileURL(join(tmp, "misses.mjs")).href);
 
   // one product, many codes: weighed goods carry the price
   assert.deepEqual(codeKey("2170873010951"), { key: "2170873", code: "2170873010951" });
@@ -40,6 +40,41 @@ try {
   assert.deepEqual([photo.shop, photo.code, photo.brand, photo.name], ["coop", "2170873010951", "Coop", "Poulet"]);
   assert.deepEqual([...photo.image], [...clean]);
   for (const bad of [{}, { image: "data:image/png;base64,AAAA" }, { image: "data:image/jpeg;base64,!!" }, { image: url(Buffer.alloc(PHOTO_BYTES + 100)) }]) assert.equal(parsePhoto(bad), null);
+  // «Strichcode ergänzen»: only codes that name one article
+  assert.equal(linkableCode("4012345678901"), "4012345678901");
+  assert.equal(linkableCode("20002268"), "20002268", "a shop's own 8-digit code names one article");
+  assert.equal(linkableCode("0000020002268"), "20002268");
+  assert.equal(linkableCode("036000291452"), "36000291452", "UPC-A, sent on as read");
+  for (const code of ["2170873010951", "2000000000008", "0212345678909", "0412345678903", "4012345678902", "123"]) assert.equal(linkableCode(code), null, code);
+
+  const ids = JSON.parse(readFileSync("data/product-ids.json", "utf8"));
+  assert.deepEqual(ids, JSON.parse(readFileSync("data/scan-products.json", "utf8")).map((p) => p.id), "the ids the server accepts are those of the index");
+  const known = (id) => id === ids[0];
+  const link = { code: "4012345678901", product: ids[0], shop: "coop" };
+  assert.deepEqual(parseLink({ ...link, image: "x", ip: "1.2.3.4" }, known), link, "nothing else is taken");
+  assert.equal(parseLink({ ...link, shop: "x" }, known).shop, "");
+  for (const bad of [null, "x", {}, { ...link, code: "4012345678902" }, { ...link, code: "2170873010951" }, { ...link, code: 4012345678901 }, { ...link, product: "nothing" }, { ...link, product: [ids[0]] }]) assert.equal(parseLink(bad, known), null);
+
+  // the table, on the SQLite of Node behind the calls of D1
+  const { saveLink, PER_DAY, MAX_ROWS } = await import(pathToFileURL(join(tmp, "misses-db.mjs")).href);
+  const { DatabaseSync } = await import("node:sqlite");
+  const sqlite = new DatabaseSync(":memory:");
+  const statement = (sql, values = []) => ({ bind: (...v) => statement(sql, v), run: async () => sqlite.prepare(sql).run(...numbered(sql, values)), first: async () => sqlite.prepare(sql).get(...numbered(sql, values)) ?? null });
+  const numbered = (sql, values) => (values.length ? [Object.fromEntries(values.map((v, i) => [`?${i + 1}`, v]).filter(([k]) => sql.includes(k)))] : []);
+  const db = { prepare: (sql) => statement(sql), batch: async (all) => { for (const s of all) await s.run(); } };
+  const rows = () => sqlite.prepare("SELECT code, product, shop, first, last, n FROM links ORDER BY n DESC, last DESC").all().map((r) => ({ ...r }));
+  assert.equal(await saveLink(db, link, "2027-01-02"), true, "the tables make themselves");
+  assert.equal(await saveLink(db, link, "2027-01-03"), true);
+  assert.deepEqual(rows(), [{ ...link, first: "2027-01-02", last: "2027-01-03", n: 2 }]);
+  sqlite.prepare("UPDATE link_days SET n = ?").run(PER_DAY);
+  assert.equal(await saveLink(db, link, "2027-01-03"), false, "the day is full");
+  assert.equal(await saveLink(db, link, "2027-01-04"), true);
+  assert.equal(sqlite.prepare("SELECT count(*) AS n FROM link_days").get().n, 1);
+  const insert = sqlite.prepare("INSERT INTO links VALUES (?, 'p', '', '2026-01-01', '2026-01-01', 1)");
+  for (let i = 0; i < MAX_ROWS; i++) insert.run(String(i));
+  await saveLink(db, { ...link, code: "20002268" }, "2027-01-04");
+  assert.equal(sqlite.prepare("SELECT count(*) AS n FROM links").get().n, MAX_ROWS);
+  assert.ok(rows().some((r) => r.code === "20002268"), "the newest stays");
   console.log("misses: all tests passed");
 } finally {
   rmSync(tmp, { recursive: true, force: true });

@@ -453,6 +453,11 @@ export const SendIcon = ({ size = 28 }: { size?: number }) => (
     <path d="M25 3 11.5 14" {...S} />
   </Svg>
 );
+export const BarcodeIcon = ({ size = 26 }: { size?: number }) => (
+  <Svg size={size} vb="0 0 28 24">
+    <path d="M2 4h3v16H2zM7.5 4H9v16H7.5zM11.5 4h3v16h-3zM17 4h1.5v16H17zM21 4h1.5v16H21zM24.5 4H26v16h-1.5z" fill="currentColor" />
+  </Svg>
+);
 export const BookIcon = ({ size = 28 }: { size?: number }) => (
   <Svg size={size} vb="0 0 28 24">
     <path d="M14 6c-3-2-7-2.5-11-2v15c4-.5 8 0 11 2 3-2 7-2.5 11-2V4c-4-.5-8 0-11 2Z" fill="#fbfcf8" {...S} />

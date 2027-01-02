@@ -142,6 +142,44 @@
     {"tippe": "Nochmals"},
     {"sieht": ["Danke, das Foto ist angekommen"]}
   ]},
+  {"id": "code-ergaenzen", "geschichte": "Den Strichcode kennt die App nicht. Ich fotografiere die Vorderseite und ergänze den Code mit einem Knopf.", "steps": [
+    {"laden": "migros"},
+    {"strichcode": "4012345678901"},
+    {"siehtNicht": ["Strichcode ergänzen"]},
+    {"foto": "optigal-brust"},
+    {"sieht": ["Optigal Pouletbrust geschnitten", "44"]},
+    {"reihenfolge": ["Mehr zu diesem Produkt", "Strichcode ergänzen", "Gehört 4012345678901 zu diesem Produkt?", "Nächstes Produkt"]},
+    {"tippe": "Strichcode ergänzen"},
+    {"sieht": ["Danke! Wir prüfen es."]},
+    {"siehtNicht": ["Strichcode ergänzen", "Gehört 4012345678901"]}
+  ]},
+  {"id": "code-ergaenzen-ohne-netz", "geschichte": "Das Ergänzen des Strichcodes klappt bei schlechtem Netz nicht. Ich versuche es nochmals.", "steps": [
+    {"laden": "migros"},
+    {"strichcode": "4012345678901"},
+    {"foto": "optigal-brust"},
+    {"netz": "weg"},
+    {"tippe": "Strichcode ergänzen"},
+    {"sieht": ["Das Schicken ging nicht.", "Nochmals schicken"]},
+    {"netz": "ok"},
+    {"tippe": "Nochmals schicken"},
+    {"sieht": ["Danke! Wir prüfen es."]}
+  ]},
+  {"id": "code-ergaenzen-breit", "geschichte": "Am Computer steht der Knopf unter dem Ergebnis, und die Suche rutscht unter die Läden.", "screen": "wide", "steps": [
+    {"laden": "migros"},
+    {"strichcode": "4012345678901"},
+    {"foto": "optigal-brust"},
+    {"reihenfolge": ["Strichcode ergänzen", "Nächstes Produkt", "Wo kaufst du ein?"]},
+    {"untereinander": ["main button:has(img[alt=\"Denner\"])", ".start-search input"]}
+  ]},
+  {"id": "code-bekannt", "geschichte": "Der Strichcode ist bekannt, oder das Foto hat keinen. Dann gibt es nichts zu ergänzen.", "steps": [
+    {"foto": "eier-coop"},
+    {"sieht": ["Naturafarm Freilandeier", "Nächstes Produkt"]},
+    {"siehtNicht": ["Strichcode ergänzen"]},
+    {"laden": "migros"},
+    {"foto": "optigal-brust"},
+    {"sieht": ["Optigal Pouletbrust geschnitten"]},
+    {"siehtNicht": ["Strichcode ergänzen"]}
+  ]},
   {"id": "viel-betrieb", "geschichte": "Heute wurden schon sehr viele Fotos gelesen.", "limit": true, "steps": [
     {"foto": "cervelas-coop"},
     {"sieht": ["Heute wurden sehr viele Fotos gelesen", "Strichcode und Suche gehen weiter"]}

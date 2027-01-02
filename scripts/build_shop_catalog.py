@@ -784,5 +784,7 @@ _clash = {k: v for k, v in _codes.items() if len({(p.get("p"), p.get("f")) for p
 if _clash:
     sys.exit("one barcode, two ratings: " + "; ".join(f"{e}: " + ", ".join(f"{p['id']} {p['l']} ({p.get('p')})" for p in v) for e, v in _clash.items()))
 (ROOT / "data" / "scan-products.json").write_text(json.dumps(products, ensure_ascii=False, separators=(",", ":")) + "\n")
+# what /api/miss/link accepts as a product
+(ROOT / "data" / "product-ids.json").write_text(json.dumps([p["id"] for p in products], separators=(",", ":")) + "\n")
 (ROOT / "data" / "scan-others.json").write_text(json.dumps(json.loads((R / "other-articles.json").read_text())["articles"], ensure_ascii=False, separators=(",", ":")) + "\n")
 print(f"scanner products: {len(products)} entries, {len({e for x in products for e in x.get('e', [])})} barcodes")

@@ -14,7 +14,7 @@ Playing is free. What the model read on each photo is kept in `stories/readings/
 
 `--live` sends the photos to the model again, about 0.02 dollars each. `--record` does the same and keeps the new readings. Use them after a change of the model or its instructions (`lib/vision.ts`).
 
-The runner answers `/api/miss` itself: nothing from a story gets into the database, no photo is stored.
+The runner answers `/api/miss` itself: nothing from a story gets into the database, no photo or barcode is stored.
 
 ## A new story
 
@@ -29,10 +29,11 @@ Add it to `stories/stories.json`: an `id`, the story in one or two sentences (`g
 | `{"suche": "salami"}` | type into the search |
 | `{"tippe": "Mehr zu diesem Produkt"}` | tap the first thing with this text |
 | `{"zurueck": true}`, `{"oeffne": "/rangliste/eier"}` | back, open a page |
-| `{"netz": "weg"}`, `{"netz": "ok"}` | sending a photo fails, or works again |
+| `{"netz": "weg"}`, `{"netz": "ok"}` | sending a photo or a barcode fails, or works again |
 | `{"sieht": ["..."]}`, `{"siehtNicht": ["..."]}` | these words are on the page, or are not |
 | `{"reihenfolge": ["A", "B"]}` | A stands before B |
 | `{"ueberTastatur": "..."}` | the text is in the upper half, where the phone's keyboard does not cover it |
+| `{"untereinander": ["A", "B"]}` | part A of the page ends above part B (selectors) |
 | `{"getrennt": ["h1", ".field-art"]}` | the title does not touch the drawing |
 | `{"kamera": "Packung scannen"}` | tap this button: the camera opens, with the picture Chrome invents |
 | `{"scrolle": 150}` | move the page to this place |

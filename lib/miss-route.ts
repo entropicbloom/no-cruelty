@@ -1,4 +1,4 @@
-// What the two routes that take reports share. Edge only.
+// What the routes that take reports share. Edge only.
 import { NextRequest } from "next/server";
 import type { Database } from "./misses-db";
 

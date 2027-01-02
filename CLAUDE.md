@@ -19,7 +19,7 @@ Mobile web app «Tierwohl-Check» (until 2026-12-24 «Tierwohl im Laden», still
 Static frontend + serverless edge backend:
 
 - Static (CDN): `/`, all JS/CSS bundles, the product index of the scanner
-- Edge Workers (`runtime = "edge"`): `/api/identify`, `/api/choose`, `/api/miss`, `/api/miss/photo`
+- Edge Workers (`runtime = "edge"`): `/api/identify`, `/api/choose`, `/api/miss`, `/api/miss/photo`, `/api/miss/link`
 
 No Node.js filesystem at runtime. JSON data is imported via ESM (`import x from "../data/sources/foo.json"`) so it gets bundled into the worker at build time.
 
@@ -95,6 +95,7 @@ Cloudflare Workers free tier: 30 s wall time per request, 100 k req/day. Anthrop
 
 - Cloudflare D1, binding `DB` (database `tierwohl`, jurisdiction EU, as /datenschutz says). Tables make themselves (`lib/misses-db.ts`). Without the binding nothing is saved and the scan works as before. D1 because it needs no card; R2 needs a subscription checkout, KV allows 1,000 writes a day.
 - `/api/miss`: a barcode no entry has (weighed goods counted by their first seven digits), or brand and name of a photographed product without any entry to offer. No IP, no id. `/api/miss/photo`: only after the tap on «Foto an uns schicken», which shows only when a scan found nothing (user, 2026-12-29: keep that state uncluttered). Metadata stripped in browser and server, at most 200 photos of 300 kB, 20 a day, deleted after 90 days: the first page request of a day purges (`middleware.ts`), as do scans, reports and `scripts/misses.py`. Nothing stored is ever answered by a route.
+- **«Strichcode ergänzen»** (2027-01-02): yellow button under one certain product when this scan has a code no entry has (read on the phone, in this photo or just before; `Found.addable`, nothing searches with it, the visitor is asked «Gehört <code> zu diesem Produkt?»). Not for weighed or other shop-assigned 13-digit codes (`linkableCode()`). `/api/miss/link` stores code, entry id, shop, first and last day, count (table `links`, same limits as the other lists), 204 only when stored. `data/product-ids.json` (catalog build) says which ids are accepted. `misses.py` lists the proposals; each is checked by hand before it goes into the data.
 - **Visitors' photos are never opened in Claude Code or a private Claude account** (that falls under other terms than the site states): a person looks at them, or they are read through the same API access as the scan. `misses.py --photos` shows them only in a terminal with a person, from a temporary folder outside iCloud that it deletes afterwards. Never read such a file with a tool.
 - Protection of the model calls (2026-12-29): `identify` and `choose` refuse a foreign Origin; `READS_PER_DAY` (300 photos, twice that for the second look, `lib/misses-db.ts`) counted in D1. Over it the scanner says so and barcode and search go on; without or with a failing database nothing is limited. The monthly limit at Anthropic is the backstop.
 - Cloudflare specifics of this: `lib/miss-route.ts` (binding, `waitUntil`) and `lib/misses-db.ts` (plain SQLite SQL). What a move elsewhere would take: `docs/MOVING.md`.

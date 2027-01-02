@@ -75,6 +75,10 @@ export default function Page() {
           erkannt haben. Damit ergänzen wir die Datenbank. Die Einträge enthalten keine IP-Adresse, kein Gerät und keine Kennung. Wir behalten sie ohne
           feste Frist, höchstens 5000 je Liste.
         </p>
+        <p>
+          Tippst du nach einem Scan auf «Strichcode ergänzen», gehen nur der Strichcode, das angezeigte Produkt und der gewählte Laden an uns, kein
+          Foto. Wir speichern sie mit dem ersten und letzten Tag und der Anzahl, ebenso ohne feste Frist und höchstens 5000 Einträge.
+        </p>
       </Part>
 
       <Part title="Fotos, die du uns schickst">
@@ -128,7 +132,7 @@ export default function Page() {
       <Part title="Deine Rechte">
         <p>Du kannst Auskunft, Berichtigung und Löschung verlangen, über den Kontakt oben.</p>
       </Part>
-      <p className="mt-8 text-[14px] text-muted">Stand: 29. Dezember 2026</p>
+      <p className="mt-8 text-[14px] text-muted">Stand: 2. Januar 2027</p>
     </main>
   );
 }

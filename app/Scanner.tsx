@@ -5,10 +5,10 @@ import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
 import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, saysVegan, packTitle, plantBrand, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
 import { against } from "@/lib/against";
-import { PHOTO_BYTES, PHOTO_DAYS, reportMiss } from "@/lib/misses";
+import { PHOTO_BYTES, PHOTO_DAYS, linkableCode, reportMiss } from "@/lib/misses";
 import { linkTo } from "@/lib/compare";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
-import { AnimalGlyph, CameraIcon, SendIcon } from "../components/Animals";
+import { AnimalGlyph, BarcodeIcon, CameraIcon, SendIcon } from "../components/Animals";
 import { FishSigns } from "@/components/FishSigns";
 import ResultField, { FIELD_BOX, UnknownField } from "../components/ResultField";
 import { BigAnimal } from "../components/BigAnimals";
@@ -48,6 +48,8 @@ interface Found {
   tried?: boolean;
   /** a barcode nobody knows, and nothing else to read */
   unknownCode?: boolean;
+  /** a code of this scan that no entry has: the visitor may say it belongs to the product shown. Nothing searches with it */
+  addable?: string;
 }
 /** The last result, for the way back from a product: lost only with a reload. */
 let last: { result: Found; preview: string | null; looks: Looks; picked: ProductHit | null } | null = null;
@@ -65,6 +67,8 @@ const Camera = () => (
 );
 const FRONT = "Vorderseite ins Bild halten";
 const EMPTY = { products: [] as ScanProduct[], others: {} as OtherArticles };
+/** The code, where no entry has it and it names one article */
+const addableCode = (products: ScanProduct[], code: string | null | undefined) => (code && linkableCode(code) && !byBarcode(products, code).length ? code : undefined);
 /** Name and brand of a barcode we have no entry for (public/strichcodes, from Open Food Facts). */
 async function nameOf(barcode: string): Promise<(PackText & { vegan?: boolean }) | null> {
   const key = barcode.replace(/^0+/, "");
@@ -215,7 +219,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
     }
     const answered = !!byName && !contested(code) && sureByName(byName, findProducts(index.products, index.others, byName));
     if (!ours) reportMiss({ type: "code", code, shop: shop ?? "", answered });
-    return { found: answered ? { index, pack: named!, photo: null, at: shop, openFood: true } : null, named };
+    return { found: answered ? { index, pack: named!, photo: null, at: shop, openFood: true, addable: addableCode(index.products, code) } : null, named };
   }
 
   /** The open camera has read a barcode: the product at once, else ask for the front with the camera still open. */
@@ -311,7 +315,9 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       const read = { ...photo.pack, barcode: photo.pack.barcode ?? barcode };
       const pack = legible || !named ? { ...read, brand: photo.pack.brand ?? brand } : named;
       if (!legible && barcode) openCode.current = { code: barcode, named };
-      setResult({ index, pack, photo, at: shop, ask: !!brand || (!legible && !!named), openFood: !legible && !!named, tried: !!(seen || before?.code), unknownCode: !!barcode && !legible && !byBarcode(index.products, barcode).length });
+      // the code of this photo, else the one asked about just before: kept for the button only, not searched with
+      const addable = addableCode(index.products, seen ?? before?.code);
+      setResult({ index, pack, photo, at: shop, addable, ask: !!brand || (!legible && !!named), openFood: !legible && !!named, tried: !!(seen || before?.code), unknownCode: !!barcode && !legible && !byBarcode(index.products, barcode).length });
     } catch (e) {
       console.error(e);
       setError(e instanceof Told ? e.message : "Das Foto konnte nicht ausgewertet werden. Bitte nochmals versuchen.");
@@ -340,13 +346,15 @@ export default function Scanner({ beside }: { beside?: boolean }) {
   const sent = offer && sentPhotos.has(preview!);
   // one button only: after an unclear photo it asks for the barcode, unless one was tried already
   const retry = done && !sent && !vegan && !view!.sure && !result!.tried && !result!.unknownCode && !result!.photo?.pack.barcode && !result!.pack.barcode;
+  /** «Strichcode ergänzen»: for one certain product only */
+  const add = done && !vegan && view!.sure && view!.hits.length && result!.addable ? { code: result!.addable, product: view!.hits[0].product.id } : null;
   const line = looking ? "Vergleiche ähnliche Artikel" : step;
   const said = live ?? (waiting ? line : !view ? "" : vegan ? VEGAN : view.sure && view.hits.length ? `Gefunden: ${titleOf(view.hits[0].article, view.hits[0].product.l)}` : view.hits.length ? "Nicht sicher, bitte vergleichen" : view.other ? view.other.article : "Keine Bewertung gefunden");
   const photo = (
     <div
         key="photo"
         ref={photoRef}
-        className={`scroll-mt-3 ${done ? (offer ? "" : "sticky bottom-[max(12px,env(safe-area-inset-bottom))] z-20 lg:static") : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : error && !result ? "mt-4 lg:mt-0" : ""} ${!beside ? "" : offer ? `lg:col-start-2 ${retry ? "lg:row-start-1" : "lg:row-start-2"}` : done ? "lg:col-span-2 lg:row-start-2 lg:mt-5 lg:max-w-[360px]" : "lg:col-start-2 lg:row-span-2 lg:row-start-1"}`}
+        className={`scroll-mt-3 ${done ? (offer ? "" : "sticky bottom-[max(12px,env(safe-area-inset-bottom))] z-20 lg:static") : live == null && !preview && !waiting && !result && !error ? "relative z-10 -mt-[55px] lg:mt-0" : error && !result ? "mt-4 lg:mt-0" : ""} ${!beside ? "" : offer ? `lg:col-start-2 ${retry ? "lg:row-start-1" : "lg:row-start-2"}` : done ? `lg:col-span-2 ${add ? "lg:row-start-3" : "lg:row-start-2 lg:mt-5"} lg:max-w-[360px]` : "lg:col-start-2 lg:row-span-2 lg:row-start-1"}`}
       >
         {live != null ? (
           <LiveCamera
@@ -401,7 +409,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       </div>
   );
   const shops = (
-    <div key="shops" className={beside ? `lg:col-start-1 ${offer ? "lg:row-start-5 lg:mt-4" : done ? "lg:row-start-3 lg:mt-4" : "lg:row-start-1"}` : ""}>
+    <div key="shops" className={beside ? `lg:col-start-1 ${offer ? "lg:row-start-5 lg:mt-4" : done ? `${add ? "lg:row-start-4" : "lg:row-start-3"} lg:mt-4` : "lg:row-start-1"}` : ""}>
         <ShopButtons />
       </div>
   );
@@ -437,6 +445,11 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       <SendPhoto key={preview} photo={preview!} shop={shop} pack={result!.pack} onSent={() => setSentCount((n) => n + 1)} />
     </div>
   );
+  const addCode = add && (
+    <div key="add" data-add className={beside ? "lg:col-span-2 lg:row-start-2 lg:mt-5 lg:w-full lg:max-w-[360px]" : ""}>
+      <AddCode key={`${add.code}|${add.product}`} {...add} shop={shop} />
+    </div>
+  );
   const hint = live == null && !waiting && !result && !error && (
         <p key="hint" className={`-mt-1 px-1 text-center text-[15px] font-medium leading-snug text-ink ${right} ${beside ? "lg:row-start-3 lg:mt-2" : ""}`}>
           Am besten den Strichcode, sonst die Vorderseite
@@ -444,7 +457,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       );
   return (
     <div data-scan={live != null || result || waiting ? "" : undefined} data-result={done ? "" : undefined} className={`flex flex-col gap-4 ${beside ? "lg:contents" : ""}`}>
-      {done ? [answer, ...(retry ? [photo, send] : [send, photo]), message, shops] : [photo, hint, message, shops, answer]}
+      {done ? [answer, addCode, ...(retry ? [photo, send] : [send, photo]), message, shops] : [photo, hint, message, shops, answer]}
 
       <p aria-live="polite" className="sr-only">
         {said}
@@ -569,6 +582,70 @@ function SendPhoto({ photo, shop, pack, onSent }: { photo: string; shop: StoreId
             <span className="block">Wird nach {PHOTO_DAYS} Tagen gelöscht.</span>
           </>
         )}
+      </p>
+    </div>
+  );
+}
+
+/** Codes proposed in this visit: coming back to the result does not ask again */
+const proposed = new Set<string>();
+
+/** The pack in hand has a code we do not know. One tap sends code, product and shop; thanks only once they are stored. */
+function AddCode({ code, product, shop }: { code: string; product: string; shop: StoreId | null }) {
+  const id = `${code}|${product}`;
+  const [state, setState] = useState<"ask" | "sending" | "sent" | "failed">(proposed.has(id) ? "sent" : "ask");
+  const why = useId();
+  /** the button is gone after the tap: the focus goes to the thanks, which is read out */
+  const tapped = useRef(false);
+  const thanks = useRef<HTMLParagraphElement | null>(null);
+  useEffect(() => {
+    if (state === "sent" && tapped.current) thanks.current?.focus({ preventScroll: true });
+  }, [state]);
+  async function send() {
+    if (state === "sending") return;
+    tapped.current = true;
+    setState("sending");
+    try {
+      const res = await fetch("/api/miss/link", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ code, product, shop: shop ?? "" }),
+        signal: AbortSignal.timeout?.(20000),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      proposed.add(id);
+      setState("sent");
+    } catch {
+      setState("failed");
+    }
+  }
+  if (state === "sent")
+    return (
+      <p ref={thanks} tabIndex={-1} role="status" className="flex min-h-[54px] items-center gap-3 px-1 text-[16.5px] font-bold leading-snug focus:outline-none">
+        <span aria-hidden className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#ffd038]">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+            <path d="m3 8.5 3.2 3L13 4.5" />
+          </svg>
+        </span>
+        Danke! Wir prüfen es.
+      </p>
+    );
+  return (
+    <div className="flex flex-col gap-2">
+      <button
+        type="button"
+        onClick={() => void send()}
+        aria-disabled={state === "sending"}
+        aria-describedby={why}
+        className="relative flex h-[54px] w-full items-center justify-center gap-3 overflow-hidden rounded-full bg-[#ffd038] px-5 text-[17px] font-bold text-ink hover:bg-[#f7c41c] focus-visible:rounded-full active:translate-y-px active:bg-[#ecb70a] aria-disabled:bg-[#ffe38a]"
+      >
+        {state === "sending" && <span aria-hidden className="scan-line absolute inset-x-0 top-0 h-[4px] bg-ink/60" />}
+        <BarcodeIcon />
+        {state === "sending" ? "Wird geschickt" : state === "failed" ? "Nochmals schicken" : "Strichcode ergänzen"}
+      </button>
+      {/* the number is printed under the bars: it shows whether this is the same pack */}
+      <p id={why} role={state === "failed" ? "alert" : undefined} className="px-1 text-center text-[13.5px] leading-snug text-muted">
+        {state === "failed" ? "Das Schicken ging nicht." : `Gehört ${code} zu diesem Produkt?`}
       </p>
     </div>
   );

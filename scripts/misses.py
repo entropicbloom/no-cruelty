@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """What the scanner did not find, most frequent first, and the photos visitors sent.
 
-  python3 scripts/misses.py                    the two lists
+  python3 scripts/misses.py                    the lists
   python3 scripts/misses.py --photos           also look at the sent photos (a person at a terminal only)
   python3 scripts/misses.py --delete <number>  delete one photo (a visitor asks with this number)
   --local <dir>                                the local database of `wrangler pages dev --persist-to <dir>`
@@ -9,6 +9,8 @@
 Reads the D1 database with wrangler (sign in once: npx wrangler login). Deletes photos older than 90 days first.
 To add a product: research it by the rules in CLAUDE.md and add a line in the fitting research/store-*.json with its
 barcode in `products`; after the catalog build it leaves this list by itself.
+Barcodes proposed with «Strichcode ergänzen» are claims of visitors: check each one (the pack, the names below), then
+add it to research/pack-codes.json or the research line. Nothing takes them over by itself.
 """
 import json
 import subprocess
@@ -83,6 +85,20 @@ def main():
         print(f"{c['n']:>4}x  {code}  {', '.join(sorted(c['shops'])) or 'no shop chosen'}  {c['first']}..{c['last']}  {state}")
         if names:
             print(f"       {'; '.join(names[:4])}" + (f"; {len(names) - 4} more" if len(names) > 4 else ""))
+
+    entries = {p["id"]: p for p in index}
+    links = query("SELECT code, product, shop, first, last, n FROM links ORDER BY n DESC, last DESC, code")
+    waiting = [r for r in links if r["code"] not in known]
+    print(f"\nProposed by visitors, to be checked: {len(waiting)} (added since: {len(links) - len(waiting)})")
+    for r in waiting:
+        p = entries.get(r["product"])
+        several = "  ! proposed for more than one product" if len({x["product"] for x in waiting if x["code"] == r["code"]}) > 1 else ""
+        print(f"{r['n']:>4}x  {r['code']} -> {r['product']}  {p['s'] + ': ' + p['l'] if p else 'no such entry any more'}  {r['shop'] or 'no shop chosen'}  {r['first']}..{r['last']}{several}")
+        if p and p.get("n"):
+            print(f"       its articles: {'; '.join(p['n'][:3])}" + (f"; {len(p['n']) - 3} more" if len(p["n"]) > 3 else ""))
+        names = names_for(r["code"])
+        if names:
+            print(f"       Open Food Facts on the code: {'; '.join(names[:4])}")
 
     rows = query("SELECT shop, brand, name, first, last, n FROM names ORDER BY n DESC, last DESC")
     print(f"\nPhotographed, no entry to offer: {len(rows)}")

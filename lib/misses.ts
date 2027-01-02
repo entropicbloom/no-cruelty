@@ -1,6 +1,6 @@
 // What the scanner did not find, so that it can be added later. Nothing about the visitor is in a report: only the
 // code or the name on the pack, and the chosen shop. The server adds the day and counts (lib/misses-db.ts).
-import { validBarcode } from "./products";
+import { contested, validBarcode } from "./products";
 
 export type Miss =
   /** a barcode no entry has; answered: the name from Open Food Facts led to an entry all the same */
@@ -81,6 +81,31 @@ export function codeKey(code: string): { key: string; code: string } | null {
   const full = c.replace(/^0+/, "");
   const weighed = full.length === 13 && full[0] === "2" && !full.startsWith("2000000");
   return { key: weighed ? full.slice(0, 7) : full, code: full };
+}
+
+/** The code as stored, if a visitor may be asked which product it belongs to: it has to name one article. Not the codes
+ *  of goods sold by weight and other codes a shop assigns as it likes (13 digits starting with 2, 02 or 04), not the
+ *  ones known to carry several products. The 8-digit own codes of a shop name one article each and count. */
+export function linkableCode(code: string): string | null {
+  const full = codeKey(code)?.code;
+  if (!full || full.length < 8 || contested(full)) return null;
+  return full.length > 8 && full.length < 14 && /^(2|02|04)/.test(full.padStart(13, "0")) ? null : full;
+}
+
+/** «Strichcode ergänzen»: a visitor says this code is on the product that was shown. Nothing else is sent. */
+export interface CodeLink {
+  code: string;
+  /** id of the entry */ product: string;
+  shop: string;
+}
+
+/** As it arrives at the server, or null. `known`: whether there is an entry with this id */
+export function parseLink(body: unknown, known: (id: string) => boolean): CodeLink | null {
+  if (!body || typeof body !== "object") return null;
+  const b = body as Record<string, unknown>;
+  const code = typeof b.code === "string" && b.code.length <= 20 ? linkableCode(b.code) : null;
+  if (!code || typeof b.product !== "string" || !known(b.product)) return null;
+  return { code, product: b.product, shop: typeof b.shop === "string" && SHOPS.includes(b.shop) ? b.shop : "" };
 }
 
 const line = (v: unknown, max: number) => (typeof v === "string" ? v.replace(/[\u0000-\u001f\u007f\s]+/g, " ").trim().slice(0, max) : "");
