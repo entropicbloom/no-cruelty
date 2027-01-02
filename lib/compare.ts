@@ -45,7 +45,8 @@ export function pageOf(x: Pick<Rated, "o" | "c" | "l">, article = x.l): string {
   const all = kindsOf(x);
   return all.find((s) => named(s, article)) ?? all[0] ?? x.c;
 }
-export const linkTo = (x: Pick<Rated, "id" | "s" | "o" | "c" | "l">, article?: string) => `/${x.s}/${pageOf(x, article)}#${x.id}`;
+/** The one page of a product (app/produkt): value, alternative, comparison, reasons. Lists, search and scan lead there. */
+export const linkTo = (x: { id: string }) => `/produkt?id=${x.id}`;
 
 /** What a suggestion shows: name, value and what to look for on the shelf */
 export interface Offer {
@@ -68,7 +69,7 @@ export const offerOf = ({ product: b, name }: { product: Rated & { g?: Grade; i?
   const has = new Set(norm(b.l).split(" "));
   if (!twin && norm(name).split(" ").every((w) => has.has(w) || STORES.some((s) => s.id === w))) name = b.l;
   const known = name === b.l || b.i?.[3] === name;
-  return { href: linkTo(b, article || name), name: twin ? b.l : name, label: b.lg ?? "", of: twin ? name : name === b.l || norm(name).split(" ")[0] === norm(b.l).split(" ")[0] ? undefined : b.l, g: b.g, p: b.p, k: b.k, img: known ? b.i : undefined };
+  return { href: linkTo(b), name: twin ? b.l : name, label: b.lg ?? "", of: twin ? name : name === b.l || norm(name).split(" ")[0] === norm(b.l).split(" ")[0] ? undefined : b.l, g: b.g, p: b.p, k: b.k, img: known ? b.i : undefined };
 };
 
 /** Null when there is nothing honest to say: no value, or too few rated ones even in the group. */

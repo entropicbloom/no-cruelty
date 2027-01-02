@@ -43,8 +43,34 @@
     {"laden": "migros"},
     {"foto": "optigal-brust"},
     {"sieht": ["Optigal Pouletbrust geschnitten", "44", "Migros Bio Pouletbrust"]},
-    {"tippe": "Warum dieser Wert?"},
-    {"sieht": ["Optigal"]}
+    {"tippe": "Mehr zu diesem Produkt"},
+    {"reihenfolge": ["Im Vergleich", "Zur Liste", "Warum dieser Wert", "laut "]}
+  ]},
+  {"id": "liste-produkt", "geschichte": "Ich schaue die Salami der Migros durch, tippe eine an, dann die Alternative, und gehe zurück zur Liste.", "steps": [
+    {"oeffne": "/migros/salami"},
+    {"siehtNicht": ["Alternative bei"]},
+    {"tippe": "Aus der Region Salami und Trockenwurst"},
+    {"sieht": ["35", "Alternative bei Migros", "Mehr zu diesem Produkt"]},
+    {"siehtNicht": ["Im Vergleich"]},
+    {"tippe": "Alternative bei Migros"},
+    {"sieht": ["69"]},
+    {"siehtNicht": ["Aus der Region Salami und Trockenwurst"]},
+    {"zurueck": ""},
+    {"zurueck": ""},
+    {"sieht": ["Beste Wahl", "Weitere, nach Tierwohl"]}
+  ]},
+  {"id": "suche-produkt", "geschichte": "Ich suche Cervelas und will wissen, woher der Wert kommt. Danach ist meine Suche noch da.", "steps": [
+    {"laden": "coop"},
+    {"suche": "naturaplan bio cervelas"},
+    {"tippe": "Naturaplan Bio Cervelas"},
+    {"tippe": "Mehr zu diesem Produkt"},
+    {"sieht": ["Im Vergleich", "Warum dieser Wert"]},
+    {"zurueck": ""},
+    {"sieht": ["Naturaplan Bio Cervelas"]}
+  ]},
+  {"id": "alter-link", "geschichte": "Jemand hat mir vor Wochen den Link auf ein Produkt in der Rangliste geschickt.", "steps": [
+    {"oeffne": "/coop/lachs#co627b25db"},
+    {"sieht": ["Coop ASC Lachsfilet", "Alternative bei Coop"]}
   ]},
   {"id": "falscher-laden", "geschichte": "Ich habe noch Denner gewählt, stehe aber in der Migros.", "steps": [
     {"laden": "denner"},

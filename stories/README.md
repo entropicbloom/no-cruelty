@@ -27,7 +27,7 @@ Add it to `stories/stories.json`: an `id`, the story in one or two sentences (`g
 | `{"strichcode": "7610807125832"}` | choose a picture of this barcode (13 digits), drawn by the runner |
 | `{"quadratcode": "[01]07627534906054[10]1019728712"}` | choose a picture of this square code (GS1 DataMatrix), drawn by the runner |
 | `{"suche": "salami"}` | type into the search |
-| `{"tippe": "Warum dieser Wert?"}` | tap the first thing with this text |
+| `{"tippe": "Mehr zu diesem Produkt"}` | tap the first thing with this text |
 | `{"zurueck": true}`, `{"oeffne": "/rangliste/eier"}` | back, open a page |
 | `{"netz": "weg"}`, `{"netz": "ok"}` | sending a photo fails, or works again |
 | `{"sieht": ["..."]}`, `{"siehtNicht": ["..."]}` | these words are on the page, or are not |

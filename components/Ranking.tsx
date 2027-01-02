@@ -1,17 +1,13 @@
 // The cards of a ranking, shared by the page of one shop and the ranking over all shops.
 import Link from "next/link";
-import { kindsOf, linkTo, short } from "../lib/compare";
+import { linkTo } from "../lib/compare";
 import { FishSigns } from "./FishSigns";
 import { LabelLogo } from "./LabelLogo";
-import { A, Chevron } from "./Chevron";
+import { A } from "./Chevron";
 import { Arrow } from "./Compare";
-import { Fold } from "./Fold";
 import { ScoreBox } from "./ScoreBox";
 import { STORE_LOGO } from "./StoreLogos";
-import { OUR_CALL, catalog, getStore, ratedAnimal, welfareScore, type AnimalKey, type ShopItem } from "../lib/shop";
-import { compared, fishOffers } from "../lib/offers";
-
-const sourceById = new Map(catalog.sources.map((s) => [s.id, s]));
+import { OUR_CALL, getStore, welfareScore, type ShopItem } from "../lib/base";
 export { A };
 
 /** The shop's logo, only where products of several shops stand together */
@@ -19,9 +15,6 @@ function Shop({ it }: { it: ShopItem }) {
   // eslint-disable-next-line @next/next/no-img-element
   return <img src={STORE_LOGO[it.store]} alt={getStore(it.store)?.name} className="h-[18px] w-12 shrink-0 object-contain object-left" />;
 }
-
-/** For derived ratings the rail shows the animal the rating comes from (e.g. a beef Landjäger shows a cow). */
-const railAnimal = (it: ShopItem): AnimalKey => ratedAnimal(it.category, it.ratedAs, it.kind); // on a sort page the item may come from another category
 
 /** The one line under a name: only what the number alone would hide. Grade, year and basis stand behind «Warum dieser Wert?». */
 function verdict(it: ShopItem): { text: string } | null {
@@ -46,9 +39,8 @@ const hasValue = (it: ShopItem) => it.kind !== "none" && it.points != null;
 interface Look {
   big?: boolean;
   shops?: boolean;
-  /** id of the page: no link to itself */ page?: string;
 }
-export function Items({ items, big, shops, page }: Look & { items: ShopItem[] }) {
+export function Items({ items, big, shops }: Look & { items: ShopItem[] }) {
   const runs: ShopItem[][] = [];
   for (const it of items) {
     const last = runs[runs.length - 1];
@@ -58,20 +50,18 @@ export function Items({ items, big, shops, page }: Look & { items: ShopItem[] })
   const min = big ? 4 : 3;
   return (
     <div className="space-y-2.5">
-      {runs.map((run) => (run.length >= min ? <Group key={run[0].id} items={run} big={big} shops={shops} page={page} /> : run.map((it) => <Tile key={it.id} item={it} big={big} shops={shops} page={page} />)))}
+      {runs.map((run) => (run.length >= min ? <Group key={run[0].id} items={run} big={big} shops={shops} /> : run.map((it) => <Tile key={it.id} item={it} big={big} shops={shops} />)))}
     </div>
   );
 }
 
-/** The whole list of a group in short lines: each leads to the page of its narrow kind, where its card stands. */
+/** The whole list of a group in short lines */
 export function Rows({ items }: { items: ShopItem[] }) {
   return (
     <ul className="divide-y divide-line">
-      {items.map((it) => {
-        const own = kindsOf({ o: it.sorts }).length > 0;
-        return (
-          <li key={it.id} id={own ? it.id : undefined} data-page={own ? linkTo(short(it)) : undefined}>
-            <Link href={own ? linkTo(short(it)) : `#${it.id}`} prefetch={false} className="flex items-center gap-3 py-2">
+      {items.map((it) => (
+          <li key={it.id} id={it.id}>
+            <Link href={linkTo(it)} prefetch={false} className="flex items-center gap-3 py-2">
               {!noValue(it) && <Box it={it} />}
               <span className="min-w-0 flex-1 text-[16px] font-medium leading-snug">
                 {it.label}
@@ -80,22 +70,20 @@ export function Rows({ items }: { items: ShopItem[] }) {
               <Arrow />
             </Link>
           </li>
-        );
-      })}
+      ))}
     </ul>
   );
 }
 
 const CARD = "rounded-2xl border bg-white";
 
-function Box({ it, opens }: { it: ShopItem; opens?: boolean }) {
+function Box({ it }: { it: ShopItem }) {
   return (
     <ScoreBox
       grade={it.grade}
       points={it.kind === "none" ? null : it.points}
       floor={it.kind === "floor"}
       estimate={it.kind === "estimate"}
-      opens={opens}
     />
   );
 }
@@ -108,7 +96,7 @@ function Verdict({ it, className = "" }: { it: ShopItem; className?: string }) {
   );
 }
 
-function Group({ items, big, shops, page }: Look & { items: ShopItem[] }) {
+function Group({ items, big, shops }: Look & { items: ShopItem[] }) {
   const first = items[0];
   const rated = hasValue(first);
   return (
@@ -125,17 +113,15 @@ function Group({ items, big, shops, page }: Look & { items: ShopItem[] }) {
       <ul className="divide-y divide-line">
         {items.map((it) => (
           <li key={it.id} id={it.id} className="scroll-mt-6">
-            <Fold {...folded(it, page)}>
-              <summary className="flex min-h-[46px] cursor-pointer items-center gap-3 px-3.5 py-2">
-                {shops && <Shop it={it} />}
-                <span className="min-w-0 flex-1">
-                  <span className="block text-[16px] font-medium leading-snug">{it.label}</span>
-                  {it.fish ? <FishSigns code={it.fish.code} className="mt-0.5" /> : !rated && <Verdict it={it} />}
-                </span>
-                <LabelLogo item={it} size={26} />
-                <Chevron />
-              </summary>
-            </Fold>
+            <Link href={linkTo(it)} prefetch={false} className="flex min-h-[46px] items-center gap-3 px-3.5 py-2 active:translate-y-px">
+              {shops && <Shop it={it} />}
+              <span className="min-w-0 flex-1">
+                <span className="block text-[16px] font-medium leading-snug">{it.label}</span>
+                {it.fish ? <FishSigns code={it.fish.code} className="mt-0.5" /> : !rated && <Verdict it={it} />}
+              </span>
+              <LabelLogo item={it} size={26} />
+              <Arrow />
+            </Link>
           </li>
         ))}
       </ul>
@@ -143,41 +129,17 @@ function Group({ items, big, shops, page }: Look & { items: ShopItem[] }) {
   );
 }
 
-/** What a card needs when it is opened: sent as data, drawn in the browser (components/Fold.tsx). Keeps long lists light. */
-function folded(it: ShopItem, page?: string) {
-  const { at, offer } = compared(it), src = it.sourceId ? sourceById.get(it.sourceId) : undefined;
-  const { search: _s, sorts: _o, packName: _p, evidence, ...rest } = it as ShopItem & { search?: unknown; packName?: unknown };
-  return {
-    it: { ...rest, evidence: evidence.slice(0, 4) } as ShopItem,
-    at, offer, page,
-    others: fishOffers(it),
-    src: src && { name: src.name, url: src.url },
-    animal: railAnimal(it),
-  };
-}
-
-function Tile({ item: it, big, shops, page }: Look & { item: ShopItem }) {
+function Tile({ item: it, big, shops }: Look & { item: ShopItem }) {
   return (
-    <div id={it.id} className="scroll-mt-6">
-      <Fold {...folded(it, page)} className={`${CARD} ${big ? "border-ink/30" : "border-line"}`}>
-        <summary className="flex cursor-pointer items-center gap-3 p-3">
-          {!noValue(it) && <Box it={it} opens />}
-          <span className="min-w-0 flex-1">
-            {shops && <Shop it={it} />}
-            <span className={`block font-medium leading-snug text-[16.5px] group-open/card:text-[19px]`}>{it.label}</span>
-            {it.fish ? <FishSigns code={it.fish.code} className="mt-0.5" /> : <Verdict it={it} className="mt-0.5" />}
-            {/* opened on a phone, the logo stands below: beside it the name runs over many lines */}
-            <span className="mt-1.5 hidden max-sm:group-open/card:flex">
-              <LabelLogo item={it} size={32} />
-            </span>
-          </span>
-          <span className="shrink-0 max-sm:group-open/card:hidden">
-            <LabelLogo item={it} size={big ? 44 : 38} />
-          </span>
-          <Chevron />
-        </summary>
-      </Fold>
-    </div>
+    <Link id={it.id} href={linkTo(it)} prefetch={false} className={`${CARD} ${big ? "border-ink/30" : "border-line"} flex scroll-mt-6 items-center gap-3 p-3 pr-4 active:translate-y-px`}>
+      {!noValue(it) && <Box it={it} />}
+      <span className="min-w-0 flex-1">
+        {shops && <Shop it={it} />}
+        <span className="block text-[16.5px] font-medium leading-snug">{it.label}</span>
+        {it.fish ? <FishSigns code={it.fish.code} className="mt-0.5" /> : <Verdict it={it} className="mt-0.5" />}
+      </span>
+      <LabelLogo item={it} size={big ? 44 : 38} />
+      <Arrow />
+    </Link>
   );
 }
-

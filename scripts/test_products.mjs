@@ -243,7 +243,7 @@ try {
     assert.equal(better("migros", "Migros Bio Poulet"), null, "already the best");
     // where a product stands: salami with salami, only rated ones, the group where a kind has too few
     {
-      const { standing, standingText, shownStanding, linkTo } = await import(pathToFileURL(join(tmp, "compare.mjs")).href);
+      const { standing, standingText, shownStanding, pageOf } = await import(pathToFileURL(join(tmp, "compare.mjs")).href);
       const shown = index.filter((p) => !p.gone), at = (s, l, a) => standing(shown, of(s, l), a);
       const salami = at("migros", "Citterio Salami Milano");
       assert.equal(salami.view, "salami");
@@ -268,7 +268,7 @@ try {
       assert.equal(shownStanding({ higher: 0 }, {}), null);
       assert(shownStanding({ higher: 0 }, { shop: "Migros" }) && shownStanding({ higher: 3 }, {}) && shownStanding({ higher: 0 }, null));
       assert.match(standingText({ ...salami, floor: false, open: 0, higher: 0 }, "Migros", true, 22), /keines von \d+ hat einen höheren/);
-      assert.equal(linkTo(of("migros", "Citterio Salami Milano")).split("#")[0], "/migros/salami");
+      assert.equal(pageOf(of("migros", "Citterio Salami Milano")), "salami");
       // barn eggs stand among all eggs, not among barn eggs only
       const barn = shown.find((p) => p.s === "coop" && p.o?.includes("bodenhaltung") && !p.o.includes("gekochte-eier") && p.p != null);
       assert.equal(standing(shown, barn).view, "eggs");

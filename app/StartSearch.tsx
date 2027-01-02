@@ -134,7 +134,7 @@ export default function StartSearch() {
         <ul ref={listRef} tabIndex={-1} aria-label="Treffer" className="mt-1 divide-y divide-line outline-none">
           {(all ? items.slice(0, 100) : items.slice(0, FIRST)).map((it) => (
             <li key={it.id}>
-              <Link href={byId.has(it.id) ? linkTo(byId.get(it.id)!) : `/${it.s}/${it.cat}#${it.id}`} className="flex items-center gap-3 py-2.5">
+              <Link href={linkTo(it)} className="flex items-center gap-3 py-2.5">
                 {logos && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={STORE_LOGO[it.s]} alt={getStore(it.s)?.name} className="h-5 w-12 shrink-0 object-contain object-left" />

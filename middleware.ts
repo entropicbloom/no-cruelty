@@ -22,4 +22,4 @@ export function middleware(req: NextRequest) {
 }
 
 // not for pages still open in a browser: their scripts and requests must go on working at the old address
-export const config = { matcher: ["/((?!api/|_next/|strichcodes/).*)"] };
+export const config = { matcher: ["/((?!api/|_next/|strichcodes/|produktdaten/).*)"] };

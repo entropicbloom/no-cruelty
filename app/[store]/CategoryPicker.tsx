@@ -6,6 +6,7 @@ import { CategoryGlyph } from "../../components/Animals";
 import { FishSigns } from "../../components/FishSigns";
 import { ScoreBox } from "../../components/ScoreBox";
 import { getCategory, type AnimalKey, type ProductKey, type StoreId } from "../../lib/base";
+import { linkTo } from "../../lib/compare";
 import { search, type SearchIndex, type SearchItem } from "../../lib/search";
 
 const GROUPS = ["Fleisch", "Milch und Eier", "Fisch", "Fertigprodukte", "Süsses"] as const;
@@ -86,7 +87,7 @@ export default function CategoryPicker({ store, index }: { store: StoreId; index
           <ul className="mt-2 divide-y divide-line border-y border-line">
             {items.map((it) => (
               <li key={it.id}>
-                <Link href={`/${store}/${it.pg == null ? it.cat : index.pages![it.pg]}#${it.id}`} className="flex items-center justify-between gap-3 py-3">
+                <Link href={linkTo(it)} className="flex items-center justify-between gap-3 py-3">
                   <span className="min-w-0">
                     <span className="block text-[17px] font-medium leading-snug">{it.label}</span>
                     {it.f && <FishSigns code={it.f} />}

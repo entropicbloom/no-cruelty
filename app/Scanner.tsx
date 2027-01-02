@@ -4,20 +4,20 @@ import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { readBarcode } from "@/lib/barcode";
 import { byBarcode, candidateLine, candidates, contested, findProducts, hitSigns, packShop, saysVegan, packTitle, plantBrand, settled, sureByName, verdict, withChoice, type OtherArticles, type PackText, type ProductHit, type ProductResult, type ScanProduct, type Verdict } from "@/lib/products";
-import { betterElsewhere, betterOption } from "@/lib/better";
+import { against } from "@/lib/against";
 import { PHOTO_BYTES, PHOTO_DAYS, reportMiss } from "@/lib/misses";
-import { shownStanding, linkTo, offerOf, pageOf, standing } from "@/lib/compare";
+import { linkTo } from "@/lib/compare";
 import type { IdentifyResult, LookupMatch } from "@/lib/types";
 import { AnimalGlyph, CameraIcon, SendIcon } from "../components/Animals";
 import { FishSigns } from "@/components/FishSigns";
 import ResultField, { FIELD_BOX, UnknownField } from "../components/ResultField";
 import { BigAnimal } from "../components/BigAnimals";
 import { LabelLogo, labelLogoFor } from "../components/LabelLogo";
-import { AllOf, Arrow, BothRules, Position, Suggest } from "../components/Compare";
+import { Arrow } from "../components/Compare";
+import ProductView, { MINIMUM, NO_FACTS, animalOf, firstWord } from "../components/Product";
 import { ScoreBox } from "../components/ScoreBox";
-import { CATEGORIES, FIELD, GRADE_NAMES, OUR_CALL, VEGAN_FIELD, getStore, getView, ratedAnimal, welfareScore, type AnimalKey, type Grade, type StoreId, titleOf } from "../lib/base";
-import { fishWithBoth, isFish } from "../lib/fish";
-import gear from "@/data/gear.json";
+import { CATEGORIES, FIELD, GRADE_NAMES, OUR_CALL, VEGAN_FIELD, getStore, welfareScore, type AnimalKey, type Grade, type StoreId, titleOf } from "../lib/base";
+import { isFish } from "../lib/fish";
 import { useShop } from "../lib/useShop";
 import LiveCamera, { canStream } from "./LiveCamera";
 import ShopButtons from "./ShopButtons";
@@ -597,53 +597,11 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
     );
   if (sure && hits.length) {
     const [first, ...rest] = hits;
-    const p = first.product, better = betterOption(index.products, p, first.article) ?? betterElsewhere(index.products, p, first.article), at = standing(index.products, p, first.article);
-    const offer = better && { ...offerOf(better, first.article), shop: better.product.s === p.s ? undefined : getStore(better.product.s)!.name };
-    const fish = fishWithBoth(index.products, p, first.article);
-    // what is no longer sold is not among those compared: it cannot be the best of them
-    const shown = shownStanding(at, offer), sureValue = p.k !== "floor" && p.k !== "estimate" && !p.gone;
-    // with a pair the two values say it all: the line with all values and the reasons stay on the product's card, linked below
-    const pair = !!offer && offer.p != null && p.p != null && !p.gone;
+    const p = first.product;
     return (
       <div className="flex flex-col gap-3">
         {elsewhere}
-        <ResultField
-          animal={animalOf(p)}
-          kicker={pair ? "Dieses Produkt" : undefined}
-          title={titleOf(first.article, p.l)}
-          value={isFish(p) || p.k === "plant" ? undefined : <ScoreBox grade={p.g} points={p.k === "none" ? null : p.p} floor={p.k === "floor"} estimate={p.k === "estimate"} huge />}
-        >
-          <Facts hit={first} chosen={chosen} />
-        </ResultField>
-        <div className="empty:hidden [&>*:first-child]:border-t-0">
-          {offer && (pair ? <Suggest offer={offer} big head={`Alternative bei ${offer.shop ?? getStore(p.s)!.name}`} plain /> : <Suggest offer={offer} />)}
-          {!p.fo && fish && <BothRules store={p.s} other={fish.other} offers={[{ ...offerOf({ product: fish.product, name: fish.product.l }), p: null, of: undefined, img: fish.product.i, shop: fish.product.s === p.s ? undefined : getStore(fish.product.s)!.name }]} />}
-          {p.fo && (
-            <BothRules
-              store={p.s}
-              offers={p.fo.flatMap(([id, name]) => {
-                const to = index.products.find((x) => x.id === id);
-                return to ? [{ ...offerOf({ product: to, name }), p: null, of: undefined, img: to.i, shop: to.s === p.s ? undefined : getStore(to.s)!.name }] : [];
-              })}
-            />
-          )}
-          {shown && !pair && <Position at={shown} store={p.s} value={welfareScore(p.p!)} sure={sureValue} animal={ratedAnimal(p.c, p.sp, p.k)} />}
-          {at ? <AllOf store={p.s} view={at.view} name={at.name} /> : p.f && !p.gone && <AllOf store={p.s} view={pageOf(p, first.article)} name={getView(pageOf(p, first.article))!.name} />}
-          {!p.gone && (
-            <Link href={linkTo(p, first.article)} className="flex items-center gap-3 border-t border-line px-4 py-3 text-[16px] font-medium active:translate-y-px">
-              <span className="flex-1 underline decoration-line underline-offset-4">{p.p != null && p.k !== "none" ? "Warum dieser Wert?" : "Mehr zu diesem Produkt"}</span>
-              <Arrow />
-            </Link>
-          )}
-        </div>
-        {first.product.x && gear[first.product.x as keyof typeof gear] && (
-          <p className="px-1 text-[15px] leading-snug">
-            {gear[first.product.x as keyof typeof gear].text}{" "}
-            <a href={gear[first.product.x as keyof typeof gear].url} target="_blank" rel="noreferrer" className={`text-[13px] text-muted ${A}`}>
-              Quelle: fishcount
-            </a>
-          </p>
-        )}
+        <ProductView p={p} article={first.article} chosen={chosen} {...against(index.products, p, first.article)} />
         {onBack && (
           <button type="button" onClick={onBack} className="self-start px-1 py-1 text-[15px] text-muted underline decoration-line underline-offset-2">
             Doch ein anderes Produkt?
@@ -725,54 +683,7 @@ function FoundPanel({ products, sureByCode, shop: chosen, found: { index, photo,
 
 /** Fish of which neither farm rules nor the way of catching are known */
 const FISH_NAME = /fisch|lachs|forelle|thon|thun|crevett|garnele|muschel|dorsch|kabeljau|pangasius|egli|zander|felchen|dorade|barsch|hering|sardine|makrele|saibling/i;
-const NO_FACTS = "Zucht oder Fang: keine Angaben";
-const MINIMUM = "Mindestwert, kann höher sein";
-const firstWord = (s: string) => s.toLowerCase().split(/[\s-]/)[0];
-
-const animalOf = (p: ScanProduct): AnimalKey => (isFish(p) ? "fish" : p.k === "plant" ? "cow" : ratedAnimal(p.c, p.sp, p.k));
-
-/** Under the name on the field: what the number alone would hide (the same words as on the cards) */
-function Facts({ hit, chosen }: { hit: ProductHit; chosen: StoreId | null }) {
-  const p = hit.product, floor = p.k === "floor";
-  const value = p.k === "none" ? null : p.p ?? null;
-  const word = p.k === "estimate" ? OUR_CALL : p.k === "plant" ? "Ohne tierische Zutaten" : p.w ? (p.w === "-" ? "Wildfang, kein Tierwohl-Wert" : `Wildfang: ${p.w}`) : p.f ? null : isFish(p) ? NO_FACTS : value == null ? "Kein Tierwohl-Wert" : floor ? MINIMUM : null;
-  const shop = p.s !== chosen && getStore(p.s)?.name;
-  const entry = firstWord(titleOf(hit.article, p.l)) !== firstWord(p.l) ? p.l : null;
-  const logo = labelLogoFor({ label: p.l });
-  if (!word && !shop && !entry && !logo && !p.f && !p.gone) return null;
-  const line = `text-[15px] font-medium leading-snug ${onField(animalOf(p))}`;
-  return (
-    <>
-      {entry && <p className={line}>{entry}</p>}
-      {(word || shop) && <p className={line}>{[word, shop].filter(Boolean).join(", ")}</p>}
-      {p.f && <span className="rounded-xl bg-white px-3 py-1.5"><FishSigns code={p.f} /></span>}
-      {logo && (
-        <span className="rounded-xl bg-white p-1.5">
-          <LabelLogo item={{ label: p.l }} size={38} />
-        </span>
-      )}
-      {p.gone && (
-        <details className="max-w-full rounded-xl bg-white px-3 py-2 text-[14px] text-ink">
-          <summary className="cursor-pointer underline decoration-line underline-offset-2">Zurzeit nicht online gefunden</summary>
-          <p className="mt-1 leading-snug">
-            {value != null && p.r && `Bewertet als ${p.r}. `}
-            {p.t}
-            {p.u && (
-              <>
-                {" "}
-                <a href={p.u} target="_blank" rel="noreferrer" className={A}>
-                  Quelle
-                </a>
-              </>
-            )}
-          </p>
-        </details>
-      )}
-    </>
-  );
-}
-
-/** A product of the rankings: leads to its place there, where reasons and sources stand. Says only what helps in front of the shelf. */
+/** One of several that may be meant: leads to its page. Says only what helps in front of the shelf. */
 function ProductCard({ hit, chosen, onPick }: { /** in a question: this is it */ onPick?: (hit: ProductHit) => void; hit: ProductHit; /** the shop named above the card already */ chosen?: StoreId | null }) {
   const p = hit.product.k === "none" ? { ...hit.product, p: undefined, f: undefined, g: undefined } : hit.product;
   const floor = p.k === "floor", estimate = p.k === "estimate";
@@ -825,15 +736,14 @@ function ProductCard({ hit, chosen, onPick }: { /** in a question: this is it */
         <Arrow />
       ) : !p.gone && (
         <>
-          <span className="sr-only">, Begründung und Quellen</span>
-          <Arrow />
+                    <Arrow />
         </>
       )}
     </>
   );
   const box = "flex items-center gap-3 rounded-2xl border border-line bg-white p-3 pr-4";
   if (onPick) return <button type="button" onClick={() => onPick(hit)} className={`${box} w-full text-left active:translate-y-px`}>{body}</button>;
-  return p.gone ? <div className={box}>{body}</div> : <Link href={linkTo(p, hit.article)} className={box}>{body}</Link>;
+  return p.gone ? <div className={box}>{body}</div> : <Link href={linkTo(p)} className={box}>{body}</Link>;
 }
 
 function ResultPanel({ result }: { result: IdentifyResult }) {

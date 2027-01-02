@@ -1,4 +1,4 @@
-// The comparison on an opened card and under a scan: where the value stands in its narrow kind, one product with a higher one, all of the kind.
+// The comparison of a product: where the value stands in its narrow kind, one product with a higher one, all of the kind.
 import Link from "next/link";
 import { AnimalGlyph } from "./Animals";
 import { FishSigns } from "./FishSigns";
@@ -17,11 +17,11 @@ export const Arrow = () => (
 );
 
 /** One sentence and one line: a thin tick for every value of the others, the animal and a thick one for this product. */
-export function Position({ at, store, value, sure, animal }: { at: Standing; store: StoreId; /** 0 to 100 */ value: number; sure: boolean; animal: AnimalKey }) {
+export function Position({ at, store, value, sure, animal, quiet }: { /** its sentence stands above already */ quiet?: boolean; at: Standing; store: StoreId; /** 0 to 100 */ value: number; sure: boolean; animal: AnimalKey }) {
   const size = 28, x = (v: number) => `calc((100% - ${size}px) * ${v / 100} + ${size / 2}px)`;
   return (
-    <div className="border-t border-line px-4 pb-3 pt-3">
-      <p className="text-[15.5px] leading-snug">{standingText(at, getStore(store)!.name, sure, value)}</p>
+    <div className="px-4 pb-3 pt-1">
+      {!quiet && <p className="text-[15.5px] leading-snug">{standingText(at, getStore(store)!.name, sure, value)}</p>}
       {at.few && <p className="text-[13.5px] leading-snug text-muted">Zu wenige Werte für einen Vergleich nur mit {at.few}</p>}
       <div className="relative mt-1 h-[46px]" aria-hidden>
         <div className="absolute" style={{ left: `calc((100% - ${size}px) * ${value / 100})`, top: 0 }}>

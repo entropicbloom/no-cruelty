@@ -3,12 +3,13 @@ import { notFound } from "next/navigation";
 import { PageField } from "../../../components/Field";
 import { FishLegend } from "../../../components/FishSigns";
 import { Arrow } from "../../../components/Compare";
+import KeptOpen from "../../../components/KeptOpen";
 import OpenTarget from "../../../components/OpenTarget";
 import { A, Items, Rows } from "../../../components/Ranking";
 import { ScoreBox } from "../../../components/ScoreBox";
 import { Scale } from "../../../components/Rail";
 import { JsonLd } from "../../../components/JsonLd";
-import { articleFor, kindsOf, linkTo, short } from "../../../lib/compare";
+import { articleFor, kindsOf } from "../../../lib/compare";
 import { isRegional, overallView, slugOf } from "../../../lib/overall";
 import { SITE, SITE_NAME, pageMetadata, rankingDescription, sourcesOf, verdictText } from "../../../lib/seo";
 import { FIELD } from "../../../lib/base";
@@ -91,43 +92,43 @@ export default function RankingPage({ params }: { params: { store: string; categ
       {best.length > 0 && (
         <section className="mt-5">
           {sectionTitle(`${bestTitle(best[0].points)}${best.length > 1 ? ", gleich gut" : ""}`)}
-          <Items items={best} big page={view.id} />
+          <Items items={best} big />
         </section>
       )}
       {rest.length > 0 && (
         <section className="mt-7">
           {sectionTitle("Weitere, nach Tierwohl")}
-          <Items items={rest} page={view.id} />
+          <Items items={rest} />
         </section>
       )}
       {farmed.length > 0 && (
         <section className={best.length ? "mt-7" : "mt-5"}>
           {sectionTitle("Zuchtfisch, ohne Tierwohl-Wert", FISH_HEAD)}
-          <Items items={farmed} page={view.id} />
+          <Items items={farmed} />
         </section>
       )}
       {plant.length > 0 && (
         <section className="mt-7">
           {sectionTitle("Laut Packung ohne tierische Zutat")}
-          <Items items={plant} page={view.id} />
+          <Items items={plant} />
         </section>
       )}
       {estimated.length > 0 && (
         <section className="mt-7">
           {sectionTitle("Vom STS nicht bewertet, von uns zugeordnet")}
-          <Items items={estimated} page={view.id} />
+          <Items items={estimated} />
         </section>
       )}
       {wild.length > 0 && (
         <section className="mt-7">
           {sectionTitle("Wildfang, ohne Tierwohl-Wert")}
-          <Items items={wild} page={view.id} />
+          <Items items={wild} />
         </section>
       )}
       {unrated.length > 0 && (
         <section className="mt-7">
           {sectionTitle("Ohne Tierwohl-Wert", why)}
-          <Items items={unrated} page={view.id} />
+          <Items items={unrated} />
         </section>
       )}
     </>
@@ -153,13 +154,13 @@ export default function RankingPage({ params }: { params: { store: string; categ
           {single.length > 0 && (
             <section className="mt-7">
               {sectionTitle("Ohne eigene Art")}
-              <Items items={single} page={view.id} />
+              <Items items={single} />
             </section>
           )}
-          <details className="mt-5">
+          <KeptOpen name={`${store.id}/${view.id}`} className="mt-5">
             <summary className="cursor-pointer py-2 text-[15px] underline decoration-line underline-offset-2">Alle {items.length} in einer Liste</summary>
             <Rows items={ordered} />
-          </details>
+          </KeptOpen>
         </>
       ) : (
         list
@@ -236,7 +237,7 @@ export default function RankingPage({ params }: { params: { store: string; categ
               position: i + 1,
               name: it.label,
               description: verdictText(it),
-              url: byKind ? SITE + linkTo(short(it)) : `${SITE}/${store.id}/${view.id}#${it.id}`,
+              url: `${SITE}/${store.id}/${view.id}#${it.id}`,
             })),
             citation: sourcesOf(items).map((s) => ({ "@type": "CreativeWork", name: s.name, publisher: s.publisher, url: s.url })),
           }}
