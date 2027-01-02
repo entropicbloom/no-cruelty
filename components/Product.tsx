@@ -117,8 +117,9 @@ function More({ p, at, why: known, unfolded = false, children }: { /** coming fr
       </summary>
       {children && <h3 className={`${HEAD} pt-1`}>Im Vergleich</h3>}
       {children}
-      <AllOf store={p.s} view={view} name={getView(view)!.name} />
-      <div className="border-t border-line pb-4 pt-4">
+      {/* on its own page the button at the top leads there */}
+      {!unfolded && <AllOf store={p.s} view={view} name={getView(view)!.name} />}
+      <div className={`pb-4 ${unfolded && !children ? "pt-1" : "border-t border-line pt-4"}`}>
         <h3 className={`${HEAD} mb-1.5`}>{p.f ? "Warum diese Zeichen" : p.p != null && p.k !== "none" ? "Warum dieser Wert" : "Angaben und Quellen"}</h3>
         <div className="px-4">{why ? <Reasons {...why} /> : loaded === "failed" ? <p className="text-[14.5px] text-muted">Dafür braucht es eine Verbindung.</p> : <p className="min-h-[120px]" />}</div>
       </div>

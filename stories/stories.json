@@ -52,6 +52,7 @@
     {"siehtNicht": ["Alternative bei"]},
     {"tippe": "Aus der Region Salami und Trockenwurst"},
     {"sieht": ["35", "Alternative bei Migros", "Mehr zu diesem Produkt", "Im Vergleich", "Warum dieser Wert"]},
+    {"siehtNicht": ["Zur Liste"]},
     {"tippe": "Alternative bei Migros"},
     {"sieht": ["69"]},
     {"siehtNicht": ["Aus der Region Salami und Trockenwurst"]},
