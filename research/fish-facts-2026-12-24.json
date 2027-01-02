@@ -3524,6 +3524,65 @@
    "quote": null,
    "checked": "2026-12-24",
    "note": "nichts gefunden: keine lesbare Packung, keine Herstellerangabe"
+  },
+  {
+   "id": "mie8e518fe",
+   "label": "Rio Mare Insalatissime",
+   "product": "Rio Mare Insalatissime Messicana 160 g",
+   "article": "8004030026018",
+   "species": "Echter Bonito (Katsuwonus pelamis)",
+   "area": "Westpazifik (FAO 71)",
+   "gear": "Ringwade (Code PS)",
+   "gearVaries": true,
+   "source": null,
+   "sourceType": "Packung, fotografiert am 02.01.2027",
+   "quote": "WEST PACIFIC 71 PS",
+   "checked": "2027-01-02",
+   "note": "PS laut Rückverfolgungs-App der Marke: Ringwade; ältere Packungen: Angel",
+   "gearClass": [
+    "purse_seine"
+   ],
+   "appliesTo": "entry"
+  },
+  {
+   "id": "midf01f3e7",
+   "label": "Rio Mare Insalatissime",
+   "product": "Rio Mare Insalatissime Corn 160 g",
+   "article": "8004030022010",
+   "species": "Echter Bonito (Katsuwonus pelamis)",
+   "area": "Westpazifik (FAO 71)",
+   "gear": "Ringwade (Code PS)",
+   "gearVaries": true,
+   "source": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/002/2010/27.jpg",
+   "sourceType": "Packungsfoto (Open Food Facts)",
+   "photo": 27,
+   "quote": "WEST PACIFIC 71 PS",
+   "checked": "2027-01-02",
+   "note": "Legende auf der Packung PS/FF/FS; ältere Packungen: Angel",
+   "gearClass": [
+    "purse_seine"
+   ],
+   "appliesTo": "entry"
+  },
+  {
+   "id": "midc619b5b",
+   "label": "Rio Mare Insalatissime",
+   "product": "Rio Mare Insalatissime Lentils 160 g",
+   "article": "8004030475021",
+   "species": "Echter Bonito (Katsuwonus pelamis)",
+   "area": "Westpazifik (FAO 71)",
+   "gear": "Ringwade (Code PS)",
+   "gearVaries": true,
+   "source": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/047/5021/2.jpg",
+   "sourceType": "Packungsfoto (Open Food Facts)",
+   "photo": 2,
+   "quote": "WEST PACIFIC 71 PS",
+   "checked": "2027-01-02",
+   "note": "Packung haltbar bis 2023; Methode je Los aufgedruckt",
+   "gearClass": [
+    "purse_seine"
+   ],
+   "appliesTo": "entry"
   }
  ]
 }

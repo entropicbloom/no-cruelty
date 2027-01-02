@@ -25511,12 +25511,98 @@
    "search": "Neni Zaatar-Bulgur & Tzatziki Salat (200 g) | Neni Zaatar-Bulgur & Tzatziki Salat 200 g"
   },
   {
+   "id": "mie8e518fe",
+   "store": "migros",
+   "category": "salad",
+   "fishType": "wild",
+   "label": "Rio Mare Insalatissime Messicana",
+   "examples": "Rio Mare Insalatissime Messicana with red beans, corn and peppers",
+   "packName": "Rio Mare Insalatissime Messicana (Migros)",
+   "origin": null,
+   "kind": "none",
+   "grade": null,
+   "points": null,
+   "aliScore": null,
+   "ratedAs": null,
+   "sourceId": null,
+   "sourceUrl": null,
+   "basis": null,
+   "basisUrl": null,
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden. Ein ganzer Schwarm wird eingekreist und im Netz immer enger zusammengedrängt. Das ist vermutlich sehr belastend. Laut Produktangaben: Thunfisch 23 %: Echter Bonito (Katsuwonus pelamis), Westpazifik (FAO 71), MSC-Zeichen (MSC-C-53440). Quelle: Packung, fotografiert am 02.01.2027. Ältere Packungen mit demselben Strichcode (haltbar bis 2019 und 2021) nennen die Angel.",
+   "evidence": [
+    "https://migipedia.migros.ch/de/155129900000",
+    "https://traceability.riomare.com/?key=riomare-switzerland",
+    "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/002/6018/5.jpg",
+    "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/002/6018/6.jpg"
+   ],
+   "confidence": "high",
+   "sorts": [
+    "thonsalat"
+   ],
+   "search": "Rio Mare Insalatissime Messicana with red beans, corn and peppers (160 g) | Rio Mare Insalatissime Messicana with red beans, corn and peppers 160 g",
+   "gear": "purse_seine",
+   "catch": "Ringwaden",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/purse-seine",
+   "links": [
+    {
+     "name": "Rio Mare Insalatissime Messicana With red beans, corn and peppers",
+     "url": "https://www.migros.ch/de/product/155129900000"
+    }
+   ],
+   "image": {
+    "ean": "8004030026018",
+    "name": "Insalatissime Messicana",
+    "w": 192,
+    "h": 182
+   }
+  },
+  {
+   "id": "midf01f3e7",
+   "store": "migros",
+   "category": "salad",
+   "fishType": "wild",
+   "label": "Rio Mare Insalatissime Corn",
+   "examples": "Rio Mare Insalatissime Corn with peas, carrots and olives",
+   "packName": "Rio Mare Insalatissime Corn (Migros)",
+   "origin": null,
+   "kind": "none",
+   "grade": null,
+   "points": null,
+   "aliScore": null,
+   "ratedAs": null,
+   "sourceId": null,
+   "sourceUrl": null,
+   "basis": null,
+   "basisUrl": null,
+   "note": "Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut Packung: Ringwaden. Ein ganzer Schwarm wird eingekreist und im Netz immer enger zusammengedrängt. Das ist vermutlich sehr belastend. Laut Produktangaben: Thunfisch 23 %: Echter Bonito (Euthynnus (Katsuwonus) pelamis), MSC-Zeichen. Zwei Packungen nennen den Westpazifik (FAO 71), eine aus Kanada FAO 51. Ältere Packungen mit demselben Strichcode zeigen «Pole & Line» oder «Mit der Angel gefangen».",
+   "evidence": [
+    "https://migipedia.migros.ch/de/155130100000",
+    "https://world.openfoodfacts.org/product/8004030022010",
+    "https://traceability.riomare.com/?key=riomare-switzerland",
+    "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/002/2010/27.jpg"
+   ],
+   "confidence": "high",
+   "sorts": [
+    "thonsalat"
+   ],
+   "search": "Rio Mare Insalatissime Corn with peas, carrots and olives (160 g) | Rio Mare Insalatissime Corn with peas, carrots and olives 160 g",
+   "gear": "purse_seine",
+   "catch": "Ringwaden",
+   "catchUrl": "https://fishcount.org.uk/fish-welfare-in-commercial-fishing/capture/purse-seine",
+   "links": [
+    {
+     "name": "Rio Mare Insalatissime Corn With peas, carrots and olives",
+     "url": "https://www.migros.ch/de/product/155130100000"
+    }
+   ]
+  },
+  {
    "id": "mifbe011b3",
    "store": "migros",
    "category": "salad",
    "fishType": null,
    "label": "Rio Mare Insalatissime",
-   "examples": "Rio Mare Insalatissime Messicana with red beans, corn and peppers, Rio Mare Insalatissime Corn with peas, carrots and olives, Rio Mare Insalatissime Tuna Salad Lentils",
+   "examples": "Rio Mare Insalatissime Couscous With chickpeas, peas and cherry tomatoes",
    "packName": "Rio Mare Insalatissime (Migros)",
    "origin": null,
    "kind": "none",
@@ -25528,37 +25614,21 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte). Laut Produktangaben: Thunfisch 23 bis 26 %: Thunfisch Echter Bonito («Euthynnus (Katsuwonus) pelamis»); Fanggebiet und Fangmethode nicht angegeben; MSC-Label auf der Seite bei Messicana und Corn, bei Lentils kein Label angezeigt.",
+   "note": "Keine Bewertung: Fisch hat hier keinen Tierwohl-Wert (siehe Fisch und Meeresfrüchte).",
    "evidence": [
-    "https://migipedia.migros.ch/de/155129900000",
-    "https://migipedia.migros.ch/de/155130100000",
-    "https://migipedia.migros.ch/de/155134000000"
+    "https://www.migros.ch/de/product/155110500000"
    ],
-   "confidence": "high",
+   "confidence": "medium",
    "sorts": [
     "thonsalat"
    ],
-   "search": "Rio Mare Insalatissime Messicana with red beans, corn and peppers (160 g) | Rio Mare Insalatissime Corn with peas, carrots and olives (160 g) | Rio Mare Insalatissime Tuna Salad Lentils (160 g) | Rio Mare Insalatissime Messicana with red beans, corn and peppers 160 g | Rio Mare Insalatissime Corn with peas, carrots and olives 160 g | Rio Mare Insalatissime Tuna Salad Lentils 160 g",
+   "search": "Rio Mare Insalatissime Couscous With chickpeas, peas and cherry tomatoes (160 g)",
    "links": [
-    {
-     "name": "Rio Mare Insalatissime Messicana With red beans, corn and peppers",
-     "url": "https://www.migros.ch/de/product/155129900000"
-    },
-    {
-     "name": "Rio Mare Insalatissime Corn With peas, carrots and olives",
-     "url": "https://www.migros.ch/de/product/155130100000"
-    },
     {
      "name": "Rio Mare Insalatissime Couscous With chickpeas, peas and cherry tomatoes",
      "url": "https://www.migros.ch/de/product/155110500000"
     }
-   ],
-   "image": {
-    "ean": "8004030026018",
-    "name": "Light Tuna Salad",
-    "w": 192,
-    "h": 255
-   }
+   ]
   },
   {
    "id": "mi25f1f557",
@@ -34868,7 +34938,7 @@
    "sourceUrl": null,
    "basis": null,
    "basisUrl": null,
-   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung.",
+   "note": "Die STS-Milchbewertung gilt nur für Kuhmilch. Für Schaf- oder Ziegenmilch gibt es keine Bewertung. Laut Packung: 87 Prozent Schafmilch und 10 Prozent Ziegenmilch, griechische Bio-Landwirtschaft (EU-Bio, GR-BIO-01), hergestellt von Roussas Dairy in Almyros.",
    "evidence": [
     "https://migipedia.migros.ch/de/212581200000",
     "https://world.openfoodfacts.org/product/6625180073275"

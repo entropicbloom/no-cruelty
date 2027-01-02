@@ -59602,14 +59602,6 @@
      "status": "listed",
      "links": [
       {
-       "name": "Rio Mare Insalatissime Messicana With red beans, corn and peppers",
-       "url": "https://www.migros.ch/de/product/155129900000"
-      },
-      {
-       "name": "Rio Mare Insalatissime Corn With peas, carrots and olives",
-       "url": "https://www.migros.ch/de/product/155130100000"
-      },
-      {
        "name": "Rio Mare Insalatissime Couscous With chickpeas, peas and cherry tomatoes",
        "url": "https://www.migros.ch/de/product/155110500000"
       }
@@ -62801,6 +62793,27 @@
     },
     "mia54fc32d": {
      "status": "store_only"
+    },
+    "mie8e518fe": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Rio Mare Insalatissime Messicana With red beans, corn and peppers",
+       "url": "https://www.migros.ch/de/product/155129900000"
+      }
+     ]
+    },
+    "midf01f3e7": {
+     "status": "listed",
+     "links": [
+      {
+       "name": "Rio Mare Insalatissime Corn With peas, carrots and olives",
+       "url": "https://www.migros.ch/de/product/155130100000"
+      }
+     ]
+    },
+    "midc619b5b": {
+     "status": "not_listed"
     }
    }
   }

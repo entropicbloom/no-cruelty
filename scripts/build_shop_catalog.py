@@ -413,7 +413,7 @@ for iid, rows in _facts.items():
     it["catch"] = names[0] if one else f"{', '.join(names[:-1])} oder {names[-1]}, je nach Packung"
     it["evidence"] = list(dict.fromkeys([*it["evidence"], *(r["source"] for r in rows if r.get("source"))]))
     what = GEAR[one]["text"] if it.get("gear") else ""
-    it["note"] = re.sub(r"\s+", " ", f"Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut {' und '.join(dict.fromkeys('Migipedia' if r['sourceType'] == 'Migipedia' else 'Packung' if 'Open Food Facts' in r['sourceType'] else 'Hersteller' for r in rows))}: {it['catch']}. {what} {rest}").strip()
+    it["note"] = re.sub(r"\s+", " ", f"Für Wildfang gibt es keinen Tierwohl-Wert. Fangmethode laut {' und '.join(dict.fromkeys('Migipedia' if r['sourceType'] == 'Migipedia' else 'Packung' if 'Open Food Facts' in r['sourceType'] or r['sourceType'].startswith('Packung') else 'Hersteller' for r in rows))}: {it['catch']}. {what} {rest}").strip()
     if hand:
         it.update(catch=hand["catch"], note=f"{hand['note']} {rest}".strip())
     if it.get("gear"):

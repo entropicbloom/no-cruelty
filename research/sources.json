@@ -1,6 +1,13 @@
 {
  "about": "The day each source address was last read, as stated by the research (scripts/source_dates.py); for addresses first used in the round of 2026-12-22 the day of that round. `undated`: the day was not written down. Texts of Open Food Facts in the rounds of 2026-12-17 and 2026-12-22 come from its full export downloaded on 2026-12-17. Addresses of coop.ch, migros.ch and aldi-suisse.ch dated 2026-12-22 were mostly read in the listing of the shop, not page by page. Not shown in the app.",
  "accessed": {
+  "2027-01-02": [
+   "https://migipedia.migros.ch/de/155129900000",
+   "https://migipedia.migros.ch/de/212581200000",
+   "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/",
+   "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/002/2010/27.jpg",
+   "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/047/5021/2.jpg"
+  ],
   "2026-12-24": [
    "https://2021.aop-igp.ch/fileadmin/Dokumente/Pflichtenhefter/BZW_neues-PFH_2.2.24.pdf",
    "https://asc-aqua.org/producers/asc-standards/species-standards/",
@@ -13282,7 +13289,6 @@
    "https://migipedia.migros.ch/de/212576300000",
    "https://migipedia.migros.ch/de/212580100000",
    "https://migipedia.migros.ch/de/212580400000",
-   "https://migipedia.migros.ch/de/212581200000",
    "https://migipedia.migros.ch/de/212582902500",
    "https://migipedia.migros.ch/de/212586100000",
    "https://migipedia.migros.ch/de/212589800000",
@@ -16100,7 +16106,6 @@
    "https://migipedia.migros.ch/de/131358900000",
    "https://migipedia.migros.ch/de/131359000000",
    "https://migipedia.migros.ch/de/131362100000",
-   "https://migipedia.migros.ch/de/155129900000",
    "https://migipedia.migros.ch/de/155130100000",
    "https://migipedia.migros.ch/de/155134000000",
    "https://migipedia.migros.ch/de/agnesi-pesto-calabrese",
@@ -16234,6 +16239,8 @@
    "https://migipedia.migros.ch/de/wild-fond",
    "https://migipedia.migros.ch/de/wurstweggen",
    "https://migipedia.migros.ch/de/wurstweggen-113072005500",
+   "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/002/6018/5.jpg",
+   "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/002/6018/6.jpg",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/11285/s/knorr-bratensauce-0001447/",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/11288/s/knorr-bratensauce-0003429/",
    "https://sortiment.lidl.ch/de/catalog/product/view/id/11293/s/fleisch-bouillon-0036468/",
@@ -16272,6 +16279,7 @@
    "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5109620_SaladBowlPoulet_KI_PSXX.jpg",
    "https://sortiment.lidl.ch/media/catalog/product/cache/a4ee2587a2ccecf55b6fb41febdedaf3/5/1/5114148_FrischerSalatmitGruyereSchinkenE_PSXXi.jpg",
    "https://thomy.ch/de/produkte/warme-saucen/bearnaise-sauce/",
+   "https://traceability.riomare.com/?key=riomare-switzerland",
    "https://world.openfoodfacts.org/product/07973161",
    "https://world.openfoodfacts.org/product/20334239",
    "https://world.openfoodfacts.org/product/20334253",
@@ -16353,6 +16361,8 @@
    "https://world.openfoodfacts.org/product/7627538049337",
    "https://world.openfoodfacts.org/product/7627538407052",
    "https://world.openfoodfacts.org/product/7627538438292",
+   "https://world.openfoodfacts.org/product/8004030022010",
+   "https://world.openfoodfacts.org/product/8004030475021",
    "https://world.openfoodfacts.org/product/8018872002383",
    "https://world.openfoodfacts.org/product/8032649300014",
    "https://world.openfoodfacts.org/product/8032649300403",

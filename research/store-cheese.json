@@ -2249,13 +2249,13 @@
     "ingredient": "Schafmilch",
     "species": "milk",
     "standard": "andere Milch",
-    "origin": "Griechenland (g.U., Bio)"
+    "origin": "Griechenland (g.U., EU-Bio GR-BIO-01)"
    },
    {
     "ingredient": "Ziegenmilch",
     "species": "milk",
     "standard": "andere Milch",
-    "origin": "Griechenland (g.U., Bio)"
+    "origin": "Griechenland (g.U., EU-Bio GR-BIO-01)"
    }
   ],
   "producedIn": "Griechenland",
@@ -2269,13 +2269,14 @@
     "name": "Migros Bio Feta 180 g",
     "ean": "7623186463235",
     "url": "https://migipedia.migros.ch/de/212581200000",
-    "seen": "Migipedia, mit aktuellem Preis",
-    "checked": "2026-12-17"
+    "seen": "Packung, fotografiert am 02.01.2027 bei Migros (Strichcode, Schafmilch 87 %, Ziegenmilch 10 %, GR-BIO-01, Roussas Dairy)",
+    "checked": "2027-01-02"
    }
   ],
   "replaces": [],
   "confidence": "high",
-  "note": "Aus Bio-Schafmilch (87 %) und Bio-Ziegenmilch (10 %), laut Packung griechische Landwirtschaft. Für diese Tiere hat der STS keine Bewertung."
+  "note": "Aus Bio-Schafmilch (87 %) und Bio-Ziegenmilch (10 %), laut Packung griechische Landwirtschaft. Für diese Tiere hat der STS keine Bewertung.",
+  "caveat": "Laut Packung: 87 Prozent Schafmilch und 10 Prozent Ziegenmilch, griechische Bio-Landwirtschaft (EU-Bio, GR-BIO-01), hergestellt von Roussas Dairy in Almyros."
  },
  {
   "store": "migros",

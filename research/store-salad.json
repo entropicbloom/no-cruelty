@@ -796,44 +796,98 @@
   },
   {
     "store": "migros",
-    "brandLabel": "Rio Mare Insalatissime (Migros)",
+    "brandLabel": "Rio Mare Insalatissime Messicana (Migros)",
     "subcategory": "canned",
+    "fishKind": "wild",
     "examples": [
-      "Rio Mare Insalatissime Messicana with red beans, corn and peppers (160 g)",
-      "Rio Mare Insalatissime Corn with peas, carrots and olives (160 g)",
-      "Rio Mare Insalatissime Tuna Salad Lentils (160 g)"
+      "Rio Mare Insalatissime Messicana with red beans, corn and peppers (160 g)"
     ],
     "ingredients": [
       {
-        "ingredient": "Thunfisch 23 bis 26 %",
+        "ingredient": "Thunfisch 23 %",
         "species": "fish",
         "standard": "unbekannt",
-        "origin": "Thunfisch Echter Bonito («Euthynnus (Katsuwonus) pelamis»); Fanggebiet und Fangmethode nicht angegeben; MSC-Label auf der Seite bei Messicana und Corn, bei Lentils kein Label angezeigt"
+        "origin": "Echter Bonito (Katsuwonus pelamis), Westpazifik (FAO 71), MSC-Zeichen (MSC-C-53440). Quelle: Packung, fotografiert am 02.01.2027. Ältere Packungen mit demselben Strichcode (haltbar bis 2019 und 2021) nennen die Angel"
       }
     ],
     "retailerRule": null,
     "evidence": [
       "https://migipedia.migros.ch/de/155129900000",
-      "https://migipedia.migros.ch/de/155130100000",
-      "https://migipedia.migros.ch/de/155134000000"
+      "https://traceability.riomare.com/?key=riomare-switzerland",
+      "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/002/6018/5.jpg",
+      "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/002/6018/6.jpg"
     ],
     "confidence": "high",
-    "note": "Migipedia (Migros-Produktdaten, abgerufen 2026-12-16): «THUNFISCH** 26% … **Euthynnus (Katsuwonus) pelamis», «Herkunft: Italien» (Herstellungsland). Messicana und Corn mit «Label: MSC», Tuna Salad Lentils ohne Label-Angabe (Preis seit 2025). Der bestehende Eintrag Rio Mare (Migros) in store-fish-brands.json umfasst die Insalatissime nicht.",
+    "note": "Packung vom 02.01.2027: «WEST PACIFIC 71 PS», Legende innen nicht fotografiert. Die Rückverfolgungs-App von Rio Mare (Bolton) zeigt zum Code PS das Ringwadenschiff. Bilder 5 und 6 bei Open Food Facts: «Mit der Angel gefangen», haltbar bis 01.02.2019 und 2021.",
     "products": [
       {
         "name": "Rio Mare Insalatissime Messicana with red beans, corn and peppers 160 g",
         "ean": "8004030026018",
         "url": "https://migipedia.migros.ch/de/155129900000",
-        "seen": "Migipedia-Seite (Zutatenliste, Artikel 155129900000, Preis gültig seit 2023-03-07); Label MSC auf der Seite",
-        "checked": "2026-12-16"
-      },
+        "seen": "Packung, fotografiert am 02.01.2027 bei Migros (Strichcode, MSC-C-53440, «WEST PACIFIC 71 PS», 160 g)",
+        "checked": "2027-01-02"
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Rio Mare Insalatissime Corn (Migros)",
+    "subcategory": "canned",
+    "fishKind": "wild",
+    "examples": [
+      "Rio Mare Insalatissime Corn with peas, carrots and olives (160 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Thunfisch 23 %",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Echter Bonito (Euthynnus (Katsuwonus) pelamis), MSC-Zeichen. Zwei Packungen nennen den Westpazifik (FAO 71), eine aus Kanada FAO 51. Ältere Packungen mit demselben Strichcode zeigen «Pole & Line» oder «Mit der Angel gefangen»"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/155130100000",
+      "https://world.openfoodfacts.org/product/8004030022010",
+      "https://traceability.riomare.com/?key=riomare-switzerland"
+    ],
+    "confidence": "high",
+    "note": "Open Food Facts, Bilder 25 (FAO 71, PS), 27 (FAO 71, PS, Legende PS/FF/FS und PL/HL), 30 (FAO 51, PS), 15 und 33 (alte Packungen: Angel). Keine davon ist nachweislich bei Migros gekauft.",
+    "products": [
       {
         "name": "Rio Mare Insalatissime Corn with peas, carrots and olives 160 g",
         "ean": "8004030022010",
         "url": "https://migipedia.migros.ch/de/155130100000",
         "seen": "Migipedia-Seite (Zutatenliste, Artikel 155130100000, Preis gültig seit 2023-03-07); Label MSC auf der Seite",
         "checked": "2026-12-16"
-      },
+      }
+    ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Rio Mare Insalatissime Lentils (Migros)",
+    "subcategory": "canned",
+    "fishKind": "wild",
+    "examples": [
+      "Rio Mare Insalatissime Tuna Salad Lentils (160 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Thunfisch 23 %",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "Echter Bonito (Euthynnus (Katsuwonus) pelamis), Westpazifik (FAO 71). Die Packung trägt das MSC-Zeichen, Migipedia zeigt für diesen Artikel kein Label"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://migipedia.migros.ch/de/155134000000",
+      "https://world.openfoodfacts.org/product/8004030475021",
+      "https://traceability.riomare.com/?key=riomare-switzerland"
+    ],
+    "confidence": "high",
+    "note": "Open Food Facts, Bild 2 (haltbar bis 2023, «WEST PACIFIC 71 PS»), Bild 8 (haltbar bis 2029, FAO 71, Code abgeschnitten), Bild 1 (MSC auf der Vorderseite). Migipedia am 16.12.2026: keine Label-Angabe.",
+    "products": [
       {
         "name": "Rio Mare Insalatissime Tuna Salad Lentils 160 g",
         "ean": "8004030475021",
@@ -842,6 +896,29 @@
         "checked": "2026-12-16"
       }
     ]
+  },
+  {
+    "store": "migros",
+    "brandLabel": "Rio Mare Insalatissime (Migros)",
+    "subcategory": "canned",
+    "examples": [
+      "Rio Mare Insalatissime Couscous With chickpeas, peas and cherry tomatoes (160 g)"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Thunfisch",
+        "species": "fish",
+        "standard": "unbekannt",
+        "origin": "nicht angegeben"
+      }
+    ],
+    "retailerRule": null,
+    "evidence": [
+      "https://www.migros.ch/de/product/155110500000"
+    ],
+    "confidence": "medium",
+    "note": "Couscous (Migros-Artikel 155110500000): keine Quelle zu Art, Zucht oder Fang, Gebiet oder Zertifikat gefunden (02.01.2027). Die Zutatenliste kennen wir nicht. Messicana, Mais und Linsen haben eigene Zeilen.",
+    "products": []
   },
   {
     "store": "migros",
