@@ -25,6 +25,9 @@ public/daten/
 public/rangliste/
 public/recherche/
 
+# scripts/build_product_data.cjs
+public/produktdaten/
+
 # scripts/build_id.mjs
 public/version.json
 

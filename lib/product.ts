@@ -1,4 +1,4 @@
-// What the page of a product needs, for the pages built on the server (app/produktdaten). The scan has the same from its index.
+// What the page of a product needs, for its data file (scripts/build_product_data.cjs). The scan has the same from its index.
 import productsJson from "../data/scan-products.json";
 import { against, type Against } from "./against";
 import type { Why } from "../components/Reasons";

@@ -22,7 +22,8 @@
   ]},
   {"id": "eier-verkehrt", "geschichte": "Ich fotografiere eine Eierschachtel verkehrt herum, ohne Laden. Der Strichcode ist im Bild.", "steps": [
     {"foto": "eier-coop"},
-    {"sieht": ["Naturafarm Freilandeier", "76", "Alternative bei Coop", "Naturaplan Bio Eier"]}
+    {"sieht": ["Naturafarm Freilandeier", "76", "Alternative bei Coop", "Naturaplan Bio Eier"]},
+    {"siehtNicht": ["Im Vergleich"]}
   ]},
   {"id": "bratwurst-aktion", "geschichte": "Bei Coop ist die Bell-Bratwurst in Aktion. Ich will wissen, ob es etwas Besseres gibt.", "steps": [
     {"laden": "coop"},
@@ -50,8 +51,7 @@
     {"oeffne": "/migros/salami"},
     {"siehtNicht": ["Alternative bei"]},
     {"tippe": "Aus der Region Salami und Trockenwurst"},
-    {"sieht": ["35", "Alternative bei Migros", "Mehr zu diesem Produkt"]},
-    {"siehtNicht": ["Im Vergleich"]},
+    {"sieht": ["35", "Alternative bei Migros", "Mehr zu diesem Produkt", "Im Vergleich", "Warum dieser Wert"]},
     {"tippe": "Alternative bei Migros"},
     {"sieht": ["69"]},
     {"siehtNicht": ["Aus der Region Salami und Trockenwurst"]},
@@ -63,7 +63,6 @@
     {"laden": "coop"},
     {"suche": "naturaplan bio cervelas"},
     {"tippe": "Naturaplan Bio Cervelas"},
-    {"tippe": "Mehr zu diesem Produkt"},
     {"sieht": ["Im Vergleich", "Warum dieser Wert"]},
     {"zurueck": ""},
     {"sieht": ["Naturaplan Bio Cervelas"]}

@@ -96,7 +96,7 @@ export default function ProductView({ p, article, chosen, at, offer, others, why
             </a>
           </p>
         )}
-        {!p.gone && <More p={p} at={at} why={why}>{shown && <Position at={shown} store={p.s} value={welfareScore(p.p!)} sure={sure} animal={ratedAnimal(p.c, p.sp, p.k)} quiet={!!said} />}</More>}
+        {!p.gone && <More p={p} at={at} why={why} unfolded={!!back}>{shown && <Position at={shown} store={p.s} value={welfareScore(p.p!)} sure={sure} animal={ratedAnimal(p.c, p.sp, p.k)} quiet={!!said} />}</More>}
       </div>
     </>
   );
@@ -105,12 +105,12 @@ export default function ProductView({ p, article, chosen, at, offer, others, why
 const HEAD = "px-4 text-[15px] font-medium text-muted";
 
 /** Folded: first the short part, the comparison, then the long one, the reasons (user, 2027-01-02) */
-function More({ p, at, why: known, children }: { p: ScanProduct; at: Against["at"]; why?: Why; /** the line with all values */ children: React.ReactNode }) {
-  const [open, setOpen] = useState(false);
+function More({ p, at, why: known, unfolded = false, children }: { /** coming from a list one has time to read, after a scan one stands in the shop (user, 2027-01-02) */ unfolded?: boolean; p: ScanProduct; at: Against["at"]; why?: Why; /** the line with all values */ children: React.ReactNode }) {
+  const [open, setOpen] = useState(unfolded);
   const loaded = useProduct(open && !known ? p.id : null);
   const why = known ?? (loaded && loaded !== "failed" ? loaded : undefined), view = at?.view ?? pageOf(p);
   return (
-    <details className="group/more border-t border-line" onToggle={(e) => e.target === e.currentTarget && setOpen(e.currentTarget.open)}>
+    <details open={open} className="group/more border-t border-line" onToggle={(e) => e.target === e.currentTarget && setOpen(e.currentTarget.open)}>
       <summary className="flex min-h-[52px] cursor-pointer items-center justify-between gap-3 px-4 py-3 text-[16px] font-medium">
         Mehr zu diesem Produkt
         <Chevron className="group-open/more:rotate-180" />
