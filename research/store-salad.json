@@ -824,7 +824,22 @@
         "name": "Rio Mare Insalatissime Messicana with red beans, corn and peppers 160 g",
         "ean": "8004030026018",
         "url": "https://migipedia.migros.ch/de/155129900000",
-        "seen": "Packung, fotografiert am 02.01.2027 bei Migros (Strichcode, MSC-C-53440, «WEST PACIFIC 71 PS», 160 g)",
+        "seen": "Migipedia-Seite (Zutatenliste, Artikel 155129900000, Preis gültig seit 2023-03-07); Label MSC auf der Seite",
+        "checked": "2026-12-16",
+        "packPhoto": "Packung, fotografiert am 02.01.2027 bei Migros (Strichcode, MSC-C-53440, «WEST PACIFIC 71 PS», 160 g)"
+      }
+    ],
+    "sourcesRead": [
+      {
+        "url": "https://traceability.riomare.com/?key=riomare-switzerland",
+        "checked": "2027-01-02"
+      },
+      {
+        "url": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/002/6018/5.jpg",
+        "checked": "2027-01-02"
+      },
+      {
+        "url": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/800/403/002/6018/6.jpg",
         "checked": "2027-01-02"
       }
     ]
@@ -861,6 +876,16 @@
         "seen": "Migipedia-Seite (Zutatenliste, Artikel 155130100000, Preis gültig seit 2023-03-07); Label MSC auf der Seite",
         "checked": "2026-12-16"
       }
+    ],
+    "sourcesRead": [
+      {
+        "url": "https://world.openfoodfacts.org/product/8004030022010",
+        "checked": "2027-01-02"
+      },
+      {
+        "url": "https://traceability.riomare.com/?key=riomare-switzerland",
+        "checked": "2027-01-02"
+      }
     ]
   },
   {
@@ -894,6 +919,16 @@
         "url": "https://migipedia.migros.ch/de/155134000000",
         "seen": "Migipedia-Seite (Zutatenliste, Artikel 155134000000, Preis gültig seit 2025-06-11); kein Label auf der Seite",
         "checked": "2026-12-16"
+      }
+    ],
+    "sourcesRead": [
+      {
+        "url": "https://world.openfoodfacts.org/product/8004030475021",
+        "checked": "2027-01-02"
+      },
+      {
+        "url": "https://traceability.riomare.com/?key=riomare-switzerland",
+        "checked": "2027-01-02"
       }
     ]
   },

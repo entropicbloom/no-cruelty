@@ -76,13 +76,6 @@ async function play(browser, story) {
   }
   const page = await context.newPage(), wrong = [];
   let allowed = false, replies = null, sending = "ok";
-  // an own photo never goes to the model: it is read on the phone, or the story fails
-  if (story.steps.some((s) => s.foto && ownFile(s.foto))) {
-    await context.route(/\/api\/(identify|choose)$/, (route) => {
-      wrong.push("das Foto wurde nicht auf dem Gerät gelesen (nicht an das Modell geschickt)");
-      return route.abort();
-    });
-  }
   page.on("pageerror", (e) => wrong.push(`Fehler in der Seite: ${e.message}`));
   page.on("response", (r) => r.status() >= 400 && !allowed && wrong.push(`${r.status()} ${r.url()}`));
   const json = (route, status, body) => route.fulfill({ status, contentType: "application/json", body: JSON.stringify(body) });
@@ -103,6 +96,14 @@ async function play(browser, story) {
     }
     return route.fulfill({ response: res, json: body });
   });
+  // an own photo never goes to the model: it is read on the phone, or the story fails.
+  // Registered last: Playwright asks the last route first.
+  if (story.steps.some((s) => s.foto && ownFile(s.foto))) {
+    await context.route(/\/api\/(identify|choose)$/, (route) => {
+      wrong.push("das Foto wurde nicht auf dem Gerät gelesen (nicht an das Modell geschickt)");
+      return route.abort();
+    });
+  }
   const main = async () => plain(await page.innerText("main"));
   const see = async (words, wanted) => {
     for (const w of words) {

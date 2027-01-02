@@ -2269,8 +2269,9 @@
     "name": "Migros Bio Feta 180 g",
     "ean": "7623186463235",
     "url": "https://migipedia.migros.ch/de/212581200000",
-    "seen": "Packung, fotografiert am 02.01.2027 bei Migros (Strichcode, Schafmilch 87 %, Ziegenmilch 10 %, GR-BIO-01, Roussas Dairy)",
-    "checked": "2027-01-02"
+    "seen": "Migipedia, mit aktuellem Preis",
+    "checked": "2026-12-17",
+    "packPhoto": "Packung, fotografiert am 02.01.2027 bei Migros (Strichcode, Schafmilch 87 %, Ziegenmilch 10 %, GR-BIO-01, Roussas Dairy)"
    }
   ],
   "replaces": [],
