@@ -288,7 +288,7 @@ export default function Scanner({ beside }: { beside?: boolean }) {
       // without the index (bad connection) the labels on the pack still give a rating
       const index = await loadIndex().catch(() => EMPTY);
       // a barcode we know settles it on the phone, the photo is not sent anywhere
-      const seen = index.products.length > 0 ? await readBarcode((await resizeImage(dataUrl, 2000)).pixels) : null;
+      const seen = index.products.length > 0 ? await readBarcode((await resizeImage(dataUrl, 2000)).pixels, async (degrees) => (await resizeImage(dataUrl, 2000, 0.85, degrees)).pixels) : null;
       const { found, named } = seen && seen !== before?.code ? await byCode(index, seen) : { found: null, named: seen ? before!.named : null };
       if (found) return setResult(found);
       // a code from before may belong to another pack: it is never taken over. Only the brand helps to search, for a question at most
@@ -834,7 +834,7 @@ function fileToDataUrl(file: File): Promise<string> {
   });
 }
 
-function resizeImage(dataUrl: string, maxDim: number, quality = 0.85): Promise<{ url: string; pixels: ImageData }> {
+function resizeImage(dataUrl: string, maxDim: number, quality = 0.85, degrees = 0): Promise<{ url: string; pixels: ImageData }> {
   return new Promise((resolve, reject) => {
     const img = new Image();
     img.onload = () => {
@@ -847,8 +847,11 @@ function resizeImage(dataUrl: string, maxDim: number, quality = 0.85): Promise<{
       canvas.height = h;
       const ctx = canvas.getContext("2d");
       if (!ctx) return reject(new Error("Canvas not available"));
-      ctx.drawImage(img, 0, 0, w, h);
-      resolve({ url: canvas.toDataURL("image/jpeg", quality), pixels: ctx.getImageData(0, 0, w, h) });
+      // turned around the middle, for the barcode only
+      ctx.translate(w / 2, h / 2);
+      ctx.rotate((degrees * Math.PI) / 180);
+      ctx.drawImage(img, -w / 2, -h / 2, w, h);
+      resolve({ url: degrees ? "" : canvas.toDataURL("image/jpeg", quality), pixels: ctx.getImageData(0, 0, w, h) });
     };
     img.onerror = () => reject(new Told("Dieses Bild lässt sich nicht öffnen."));
     img.src = dataUrl;

@@ -209,6 +209,7 @@
     {"id": "foto-feta", "geschichte": "Ich fotografiere die Rückseite vom Migros Bio Feta.", "steps": [{"foto": "eigen-feta"}, {"sieht": ["Migros Bio Feta"]}, {"siehtNicht": ["von 100"]}, {"tippe": "Mehr zu diesem Produkt"}, {"sieht": ["87 Prozent Schafmilch", "GR-BIO-01"]}]},
     {"id": "foto-riomare", "geschichte": "Ich fotografiere die Rückseite vom Rio Mare Thunfischsalat Messicana.", "steps": [{"foto": "eigen-riomare"}, {"sieht": ["Rio Mare Insalatissime Messicana", "Wildfang", "Ringwaden"]}]},
     {"id": "foto-emmi", "geschichte": "Ich fotografiere die Rückseite vom Emmi Rahmkäse.", "steps": [{"foto": "eigen-emmi"}, {"sieht": ["Emmi Luzerner Rahmkäse", "28"]}]},
-    {"id": "messicana-strichcode", "geschichte": "Ich scanne den Strichcode vom Rio Mare Thunfischsalat Messicana.", "steps": [{"strichcode": "8004030026018"}, {"sieht": ["Rio Mare Insalatissime Messicana", "Wildfang", "Ringwaden"]}, {"tippe": "Mehr zu diesem Produkt"}, {"sieht": ["MSC-C-53440", "fotografiert am 02.01.2027", "nennen die Angel"]}]}
+    {"id": "messicana-strichcode", "geschichte": "Ich scanne den Strichcode vom Rio Mare Thunfischsalat Messicana.", "steps": [{"strichcode": "8004030026018"}, {"sieht": ["Rio Mare Insalatissime Messicana", "Wildfang", "Ringwaden"]}, {"tippe": "Mehr zu diesem Produkt"}, {"sieht": ["MSC-C-53440", "fotografiert am 02.01.2027", "nennen die Angel"]}]},
+    {"id": "foto-emmi-zweiter-leser", "geschichte": "Dasselbe Emmi-Foto auf einem Handy ohne eigenen Leser: dort wird der Code erst leicht gedreht gelesen.", "leser": "ohne-eigenen", "steps": [{"foto": "eigen-emmi"}, {"sieht": ["Emmi Luzerner Rahmkäse", "28"]}]}
   ]
 }

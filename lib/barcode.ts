@@ -21,6 +21,7 @@ function nativeReader(): NativeDetector | null {
 }
 let zxing: Promise<typeof import("zxing-wasm/reader")> | null = null;
 let retryAt = 0;
+let loaded = false;
 function zxingReader() {
   if (!zxing) {
     if (Date.now() < retryAt) return Promise.reject(new Error("reader not loaded yet"));
@@ -33,6 +34,7 @@ function zxingReader() {
         z.purgeZXingModule(); // it would keep the failure
         throw e;
       }
+      loaded = true;
       return z;
     });
     // no reception for a moment, common in shops: try again soon, not with every frame
@@ -99,8 +101,22 @@ export async function readBarcodes(image: ImageData, wait = false): Promise<stri
   }
 }
 
-/** The barcode of a photo; none when several are in it (a price label beside the pack): then the pack decides. */
-export async function readBarcode(image: ImageData): Promise<string | null> {
+/** zxing misses some sharp codes until the picture is turned a little; the order tries the angles that helped first */
+const TILTS = [5, 10], TILT_MS = 1500;
+
+/**
+ * The barcode of a photo; none when several are in it (a price label beside the pack): then the pack decides.
+ * Without any code in the photo it is tried turned (`turn`). A turned picture can give a wrong number with a right
+ * check digit, so a code counts only when two angles read it.
+ */
+export async function readBarcode(image: ImageData, turn?: (degrees: number) => Promise<ImageData>): Promise<string | null> {
   const codes = await readBarcodes(image, true);
-  return codes.length === 1 ? codes[0] : null;
+  // not while zxing is missing: every try would wait for it again
+  if (codes.length || !turn || !loaded) return codes.length === 1 ? codes[0] : null;
+  const once = new Set<string>(), twice = new Set<string>(), until = Date.now() + TILT_MS;
+  for (const degrees of TILTS) {
+    if (twice.size || Date.now() > until) break;
+    for (const code of await readBarcodes(await turn(degrees), true)) (once.has(code) ? twice : once).add(code);
+  }
+  return twice.size === 1 ? [...twice][0] : null;
 }

@@ -34,6 +34,21 @@ try {
   assert.equal(articleNumber("data_matrix", "0100000040123455"), "40123455"); // 8 digits
   for (const text of ["7627534906054", "https://example.ch/01/07627534906054", "(10)0107627534906054", ""]) assert.equal(articleNumber("data_matrix", text), "");
   assert.equal(articleNumber("ean_13", "7610807125832"), "7610807125832");
+  // a photo with no code is tried turned, and a code counts only when two angles read it
+  const turned = [], ean = (text) => [{ isValid: true, text }];
+  const answers = { 0: [], 5: ean("7610900081196"), 10: ean("7610900081196") };
+  globalThis.BarcodeDetector = undefined;
+  const fresh = await import(pathToFileURL(join(tmp, "barcode.mjs")).href + "?tilt");
+  globalThis.zxing = async () => ({ prepareZXingModule: async () => {}, purgeZXingModule() {}, readBarcodes: async (degrees) => answers[degrees] });
+  assert.equal(await fresh.readBarcode(0, async (d) => (turned.push(d), d)), "7610900081196");
+  assert.deepEqual(turned, [5, 10]);
+  // one angle alone, or two that read different numbers, are no code
+  for (const other of [[], ean("9001830026018")]) {
+    answers[10] = other;
+    assert.equal(await fresh.readBarcode(0, async (d) => d), null);
+  }
+  answers[0] = ean("7610807125832");
+  assert.equal(await fresh.readBarcode(0, () => assert.fail("read straight, not turned")), "7610807125832");
   console.log("ok: barcode readers");
 } finally {
   rmSync(tmp, { recursive: true, force: true });
